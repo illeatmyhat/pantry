@@ -1,0 +1,39 @@
+fdc_id: 172697
+slug: cake-chocolate-prepared-from-recipe-without-frosting
+description: Cake, chocolate, prepared from recipe without frosting
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate cake
+    - homemade chocolate cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Available in the bakery section as whole cakes or slices; boxed cake mix
+      is in the baking aisle if you prefer to make it yourself.
+    - Unfrosted chocolate cake is less common pre-made; check the bakery counter
+      or bake from a mix.
+ja-JP:
+  name: ケーキ、チョコレート、レシピから手作り・フロスティングなし
+  aliases:
+    - チョコレートケーキ
+    - 手作りチョコケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 市販のチョコレートケーキはスーパーのスイーツ・洋菓子コーナーで購入できます。
+    - フロスティングなしの状態で売られていることは少なく、手作りが一般的です。
+zh-CN:
+  name: 蛋糕，巧克力，按食谱自制，无糖霜
+  aliases:
+    - 巧克力蛋糕
+    - 自制巧克力蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区通常有现成的巧克力蛋糕出售，也可在烘焙原料区购买蛋糕预拌粉自行制作。
+    - 无糖霜版本较少见于门店，可在烘焙坊定制或自制。

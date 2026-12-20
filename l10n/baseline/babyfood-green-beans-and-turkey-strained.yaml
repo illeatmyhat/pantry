@@ -1,0 +1,33 @@
+fdc_id: 169049
+slug: babyfood-green-beans-and-turkey-strained
+description: Babyfood, green beans and turkey, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - green beans and turkey baby food
+    - strained green beans and turkey
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle among the jarred or pouched stage 2 dinners.
+ja-JP:
+  name: ベビーフード、いんげん豆と七面鳥、裏ごし
+  aliases:
+    - いんげんと七面鳥のベビーフード
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - 国産の和風ベビーフードが主流で、いんげんと七面鳥の組み合わせは輸入食品店や通販で探すことになる。
+zh-CN:
+  name: 婴儿食品，四季豆与火鸡，研磨细泥
+  aliases:
+    - 四季豆火鸡泥
+    - 婴儿菜泥
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内超市少见火鸡口味的成品泥，多通过进口超市或跨境电商购买。

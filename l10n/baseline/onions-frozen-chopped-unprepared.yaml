@@ -1,0 +1,39 @@
+fdc_id: 170410
+slug: onions-frozen-chopped-unprepared
+description: Onions, frozen, chopped, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen chopped onions
+    - frozen diced onions
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle, often near other frozen aromatics or
+      stir-fry blends.
+    - A convenient substitute for fresh onions in cooked dishes; no thawing
+      needed before sautéing.
+ja-JP:
+  name: タマネギ、冷凍、みじん切り、未調理
+  aliases:
+    - 冷凍みじん切り玉ねぎ
+    - 冷凍刻み玉ねぎ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されています。
+    - 炒め物や煮込み料理に生の玉ねぎの代わりとして使えます。
+zh-CN:
+  name: 洋葱，冷冻，切碎，未加工
+  aliases:
+    - 冷冻碎洋葱
+    - 冷冻洋葱丁
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 可替代新鲜洋葱用于烹饪，无需解冻可直接下锅炒制。

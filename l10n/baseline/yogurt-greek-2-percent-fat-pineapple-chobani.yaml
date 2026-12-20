@@ -1,0 +1,37 @@
+fdc_id: 170909
+slug: yogurt-greek-2-percent-fat-pineapple-chobani
+description: Yogurt, Greek, 2% fat, pineapple, CHOBANI
+category: Dairy and Egg Products
+brand: CHOBANI
+en-US:
+  aliases:
+    - Greek yogurt
+    - pineapple Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated yogurt section.
+    - Look for low-fat Greek yogurt cups with fruit flavors.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、脂肪分2%、パイナップル、CHOBANI
+  aliases:
+    - ギリシャヨーグルト
+    - パイナップル味ギリシャヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 冷蔵のヨーグルト売り場にあります。
+    - フルーツ入りギリシャヨーグルトとして販売されています。
+zh-CN:
+  name: 酸奶，希腊式，2%脂肪，菠萝味，CHOBANI
+  aliases:
+    - 希腊酸奶
+    - 菠萝味希腊酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在冷藏酸奶区可以找到。
+    - 希腊酸奶比普通酸奶更浓稠。

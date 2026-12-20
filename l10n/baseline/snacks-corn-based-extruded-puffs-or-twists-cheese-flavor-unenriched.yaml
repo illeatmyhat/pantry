@@ -1,0 +1,41 @@
+fdc_id: 170244
+slug: snacks-corn-based-extruded-puffs-or-twists-cheese-flavor-unenriched
+description: Snacks, corn-based, extruded, puffs or twists, cheese-flavor, unenriched
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - cheese puffs
+    - cheese twists
+    - cheesy popcorn snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle alongside other bagged snacks.
+    - Unenriched means no added vitamins/minerals, but flavor and texture are
+      similar to standard cheese puffs.
+ja-JP:
+  name: スナック、コーン系、押し出し成形、パフまたはツイスト、チーズ風味、無強化
+  aliases:
+    - チーズパフ
+    - コーンパフ
+    - チーズスナック
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスナック菓子コーナーで販売されています。
+    - 日本では「チーズ味コーンスナック」として広く流通しています。
+zh-CN:
+  name: 零食，玉米基，挤压成型，泡芙或麻花卷，奶酪口味，未强化
+  aliases:
+    - 芝士泡芙
+    - 奶酪玉米棒
+    - 奶酪条
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，与薯片类零食摆放在一起。
+    - 未强化指未添加额外维生素或矿物质，口感与普通奶酪泡芙相似。

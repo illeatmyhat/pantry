@@ -1,0 +1,36 @@
+fdc_id: 167551
+slug: snacks-popcorn-caramel-coated-with-peanuts
+description: Snacks, popcorn, caramel-coated, with peanuts
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - caramel corn with peanuts
+    - caramel popcorn with peanuts
+    - cracker jack style popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and pretzels. Look for bagged or
+      boxed varieties near other popcorn products.
+ja-JP:
+  name: スナック、ポップコーン、キャラメルコーティング、ピーナッツ入り
+  aliases:
+    - キャラメルポップコーン（ピーナッツ入り）
+    - キャラメルコーン（ピーナッツ入り）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - お菓子売り場のポップコーンコーナーで見つかります。輸入菓子コーナーにある場合もあります。
+zh-CN:
+  name: 零食，爆米花，焦糖口味，含花生
+  aliases:
+    - 焦糖花生爆米花
+    - 焦糖爆米花（含花生）
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区的爆米花货架上可以找到。也可在网上零食店购买。

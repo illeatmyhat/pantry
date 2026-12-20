@@ -1,0 +1,38 @@
+fdc_id: 170157
+slug: nuts-acorns-raw
+description: Nuts, acorns, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - acorns
+    - raw acorns
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Raw acorns are rarely sold in mainstream supermarkets; look at specialty
+      health food stores, foraging supply shops, or farmers markets in autumn.
+    - They require leaching of tannins before eating — sold primarily as a
+      novelty or for home processing.
+ja-JP:
+  name: ナッツ、どんぐり、生
+  aliases:
+    - どんぐり
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 一般のスーパーではほとんど販売されておらず、自然食品店やオンライン通販で入手可能な場合があります。
+    - タンニンが多いため、食用には水さらし（アク抜き）が必要です。
+zh-CN:
+  name: 坚果，橡子，生
+  aliases:
+    - 橡子
+    - 橡实
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 普通超市极少销售生橡子，可在山货店、特产店或网购平台找到。
+    - 生橡子含大量单宁，食用前需反复浸泡去涩。

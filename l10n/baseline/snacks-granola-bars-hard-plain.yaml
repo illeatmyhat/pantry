@@ -1,0 +1,40 @@
+fdc_id: 167542
+slug: snacks-granola-bars-hard-plain
+description: Snacks, granola bars, hard, plain
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - granola bar
+    - hard granola bar
+    - crunchy granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cereal aisle near other granola bars and energy bars.
+    - Look for varieties labeled 'crunchy' or 'hard' to distinguish from chewy
+      styles.
+ja-JP:
+  name: スナック、グラノーラバー、ハードタイプ、プレーン
+  aliases:
+    - グラノーラバー
+    - ハードグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - 輸入食品店やオンラインショップでも購入可能です。
+zh-CN:
+  name: 零食，格兰诺拉燕麦棒，硬质，原味
+  aliases:
+    - 格兰诺拉棒
+    - 燕麦棒
+    - 硬质麦片棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或进口食品区可以找到。
+    - 也可在线上购物平台购买到多种口味。

@@ -1,0 +1,40 @@
+fdc_id: 171838
+slug: crackers-multigrain
+description: Crackers, multigrain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - multigrain crackers
+    - multi-grain crackers
+    - seed crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle of any supermarket.
+    - Many varieties available; look for options labeled multigrain or
+      multi-seed.
+ja-JP:
+  name: クラッカー、マルチグレイン（雑穀）
+  aliases:
+    - マルチグレインクラッカー
+    - 雑穀クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クラッカーコーナーで見つかります。
+    - 輸入食品コーナーに置いている場合もあります。
+zh-CN:
+  name: 饼干，多谷物
+  aliases:
+    - 多谷物饼干
+    - 杂粮饼干
+    - 多粮饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干货架上可找到。
+    - 杂粮饼干在大型超市通常有多种品牌可选。

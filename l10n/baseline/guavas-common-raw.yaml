@@ -1,0 +1,40 @@
+fdc_id: 173044
+slug: guavas-common-raw
+description: Guavas, common, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - guava
+    - common guava
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the tropical fruit section; availability varies by season and
+      region — Latin or Asian markets are a reliable fallback.
+    - Pink-fleshed varieties are most common; all are interchangeable in most
+      recipes.
+ja-JP:
+  name: グアバ、一般種、生
+  aliases:
+    - グアバ
+    - バンジロウ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系スーパーの果物売り場で見つかることが多いです。
+    - 国産グアバは沖縄産が一部流通していますが、入手困難な場合はネット通販も検討してください。
+zh-CN:
+  name: 番石榴，普通种，生
+  aliases:
+    - 番石榴
+    - 芭乐
+    - 鸡矢果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市的热带水果区通常有售，也可在农贸市场购买。
+    - 南方地区（广东、广西、海南等）供应更为充足，北方城市可在进口超市找到。

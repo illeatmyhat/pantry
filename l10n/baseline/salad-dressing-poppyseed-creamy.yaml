@@ -1,0 +1,37 @@
+fdc_id: 171044
+slug: salad-dressing-poppyseed-creamy
+description: Salad dressing, poppyseed, creamy
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - poppy seed dressing
+    - creamy poppyseed dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Works well on fruit salads or spinach salads with strawberries and nuts.
+ja-JP:
+  name: サラダドレッシング、ポピーシード、クリーミータイプ
+  aliases:
+    - ポピーシードドレッシング
+    - けしの実ドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで見つけられることが多いです。
+    - フルーツサラダやほうれん草サラダによく合います。
+zh-CN:
+  name: 沙拉酱，罂粟籽，奶油型
+  aliases:
+    - 罂粟籽沙拉酱
+    - 奶油罂粟籽酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台上较易找到。
+    - 常用于水果沙拉或菠菜沙拉的调味。

@@ -1,0 +1,38 @@
+fdc_id: 173731
+slug: beans-baked-home-prepared
+description: Beans, baked, home prepared
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - homemade baked beans
+    - baked beans from scratch
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Dried navy or pea beans are the classic choice; find them in the dry goods
+      aisle alongside canned beans.
+    - Canned baked beans are a ready substitute if you skip the home-prepared
+      step.
+ja-JP:
+  name: 豆、ベイクドビーンズ、家庭調理
+  aliases:
+    - 手作りベイクドビーンズ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥インゲン豆（白インゲンなど）を乾物コーナーで購入し、自家製で仕上げます。
+    - 缶詰のベイクドビーンズは輸入食品コーナーや業務スーパーで入手可能です。
+zh-CN:
+  name: 豆类，烤豆，家庭自制
+  aliases:
+    - 自制烤豆
+    - 家常焗豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常选用白芸豆或海军豆，可在超市杂粮区购买干豆自行烹制。
+    - 如需方便替代，可在进口食品区找到罐装烤豆。

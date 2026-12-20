@@ -1,0 +1,36 @@
+fdc_id: 174146
+slug: beverages-amber-hard-cider
+description: Beverages, AMBER, hard cider
+category: Beverages
+brand: AMBER
+en-US:
+  aliases:
+    - hard cider
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found with beer and other alcoholic beverages.
+    - Check for hard cider specifically, not non-alcoholic apple cider.
+ja-JP:
+  name: 飲料、AMBER、ハードサイダー（発泡性りんご酒）
+  aliases:
+    - シードル
+    - ハードサイダー
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入酒を扱う酒販店や大型スーパーの酒類売り場で探すとよい。
+    - ノンアルコールのりんごジュースとは別物。
+zh-CN:
+  name: 饮料、AMBER、硬苹果酒（含酒精发酵苹果酒）
+  aliases:
+    - 硬苹果酒
+    - 苹果酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 在进口超市或精酿酒类区域更易找到。
+    - 与无酒精的苹果汁不同，属于含酒精饮品。

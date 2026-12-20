@@ -1,0 +1,38 @@
+fdc_id: 172187
+slug: egg-whole-cooked-scrambled
+description: Egg, whole, cooked, scrambled
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - scrambled eggs
+    - eggs
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Buy whole eggs in the dairy or refrigerated section and scramble at home.
+    - One dozen large eggs is the standard retail unit.
+ja-JP:
+  name: 鶏卵、全卵、調理済み、スクランブルエッグ
+  aliases:
+    - スクランブルエッグ
+    - 炒り卵
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 卵は冷蔵コーナーで購入し、自宅で調理します。
+    - コンビニやスーパーの惣菜コーナーでスクランブルエッグが販売されていることもあります。
+zh-CN:
+  name: 鸡蛋，全蛋，已烹饪，炒蛋
+  aliases:
+    - 炒鸡蛋
+    - 炒蛋
+    - 鸡蛋
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 超市蛋品区可购买鲜鸡蛋，回家自行炒制。
+    - 部分超市熟食区也有现成炒蛋出售。

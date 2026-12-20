@@ -1,0 +1,39 @@
+fdc_id: 171305
+slug: ice-cream-bar-covered-with-chocolate-and-nuts
+description: Ice cream bar, covered with chocolate and nuts
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - chocolate nut ice cream bar
+    - nutty ice cream bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside other ice cream bars and
+      pops.
+    - Many brands offer this classic combination; look for individually wrapped
+      bars or multipacks.
+ja-JP:
+  name: アイスクリームバー、チョコレートとナッツがけ
+  aliases:
+    - チョコナッツアイスバー
+    - ナッツチョコアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで個包装または複数本入りで販売されています。
+    - チョコレートコーティングにナッツをまぶしたアイスバーとして各社から販売されています。
+zh-CN:
+  name: 冰淇淋棒，裹巧克力和坚果
+  aliases:
+    - 巧克力坚果冰淇淋棒
+    - 坚果巧克力脆皮雪糕
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区雪糕/冰淇淋货柜中可以找到，通常有单支或多支装。
+    - 多个品牌均有此类产品，外层为巧克力脆皮并裹有碎坚果。

@@ -1,0 +1,41 @@
+fdc_id: 174252
+slug: lima-beans-large-mature-seeds-raw
+description: Lima beans, large, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - dried lima beans
+    - large dried lima beans
+    - butter beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dried beans and lentils aisle, often alongside other legumes.
+    - Large lima beans may also be labeled 'butter beans' depending on the
+      region.
+ja-JP:
+  name: ライマビーン（大粒）、完熟種子、乾燥（生）
+  aliases:
+    - ライマビーン
+    - バターピー
+    - 大粒ライマ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの国際食品コーナーで取り扱いがあることがあります。
+    - 見つからない場合はオンライン購入が確実です。
+zh-CN:
+  name: 利马豆（大粒），成熟种子，生
+  aliases:
+    - 利马豆
+    - 棉豆
+    - 皇帝豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的杂粮豆类区域可以找到，部分超市也在干货区销售。
+    - 皇帝豆是其常见别称，在南方地区较为普遍。

@@ -1,0 +1,37 @@
+fdc_id: 175029
+slug: rolls-dinner-rye
+description: Rolls, dinner, rye
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rye dinner rolls
+    - rye rolls
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or bread aisle of most supermarkets.
+    - If unavailable fresh, look for packaged rye rolls in the bread aisle.
+ja-JP:
+  name: ロールパン、ディナー用、ライ麦
+  aliases:
+    - ライ麦ロールパン
+    - ライ麦のディナーロール
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店やこだわりのベーカリーで取り扱いがある場合があります。
+    - 一般的なスーパーではライ麦パン自体の取り扱いが少ないため、専門店での購入が確実です。
+zh-CN:
+  name: 餐包，黑麦
+  aliases:
+    - 黑麦小餐包
+    - 黑麦面包卷
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 黑麦餐包在国内普通超市较少见，可在进口超市或精品烘焙店购买。
+    - 也可通过跨境电商平台购买包装成品。

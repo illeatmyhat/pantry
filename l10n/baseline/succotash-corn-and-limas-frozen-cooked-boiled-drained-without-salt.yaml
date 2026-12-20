@@ -1,0 +1,38 @@
+fdc_id: 168481
+slug: succotash-corn-and-limas-frozen-cooked-boiled-drained-without-salt
+description: Succotash, (corn and limas), frozen, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - succotash
+    - corn and lima bean mix
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen vegetables aisle; some stores also carry it canned.
+    - If unavailable, mix frozen corn and frozen lima beans in equal parts as a
+      substitute.
+ja-JP:
+  name: サクタッシュ（コーンとライマビーン）、冷凍、調理済み、ゆで、水切り、無塩
+  aliases:
+    - サクタッシュ
+    - コーンとライマビーンのミックス
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあることがあります。
+    - 代替として、冷凍コーンと冷凍そら豆（またはえだまめ）を同量混ぜて使うことができます。
+zh-CN:
+  name: 杂豆玉米（玉米与利马豆），冷冻，熟制，水煮，沥干，不加盐
+  aliases:
+    - 玉米杂豆
+    - 玉米利马豆混合
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用冷冻玉米粒与冷冻蚕豆（或毛豆）等比例混合代替。

@@ -1,0 +1,39 @@
+fdc_id: 175232
+slug: silk-french-vanilla-creamer
+description: SILK French Vanilla Creamer
+category: Legumes and Legume Products
+brand: Silk
+en-US:
+  aliases:
+    - French vanilla creamer
+    - soy coffee creamer
+    - non-dairy creamer
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near the milk and other coffee
+      creamers.
+    - Soy-based non-dairy creamer; oat or almond creamers are common substitutes.
+ja-JP:
+  name: シルク フレンチバニラ コーヒークリーマー(大豆ベース)
+  aliases:
+    - 豆乳コーヒークリーマー
+    - 植物性コーヒーミルク
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本の一般スーパーではほぼ扱いがなく、輸入食品店やネット通販で探すことになります。
+    - 代用として豆乳やアーモンドミルク、植物性コーヒーフレッシュが使えます。
+zh-CN:
+  name: 丝乐(SILK)法式香草咖啡伴侣(大豆基)
+  aliases:
+    - 植物咖啡伴侣
+    - 豆奶咖啡伴侣
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本没有,需通过进口商超或跨境电商购买。
+    - 可用豆奶、燕麦奶或普通咖啡伴侣替代。

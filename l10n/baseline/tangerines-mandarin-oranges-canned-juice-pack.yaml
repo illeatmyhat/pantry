@@ -1,0 +1,41 @@
+fdc_id: 169106
+slug: tangerines-mandarin-oranges-canned-juice-pack
+description: Tangerines, (mandarin oranges), canned, juice pack
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned mandarin oranges
+    - mandarin oranges in juice
+    - canned tangerines
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside peaches, pears, and other canned
+      citrus.
+    - Look for varieties packed in juice rather than syrup for a less sweet
+      option.
+ja-JP:
+  name: タンジェリン（マンダリンオレンジ）、缶詰、果汁漬け
+  aliases:
+    - みかん缶詰
+    - 缶みかん
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで販売されています。
+    - シロップ漬けではなく果汁漬けのタイプです。
+zh-CN:
+  name: 橘子（柑橘），罐头，果汁浸泡
+  aliases:
+    - 橘子罐头
+    - 砂糖橘罐头
+    - 糖水橘子罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，通常与其他水果罐头摆放在一起。
+    - 果汁浸泡款比糖水款甜度更低，注意区分。

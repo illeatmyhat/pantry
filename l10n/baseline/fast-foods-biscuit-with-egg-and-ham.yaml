@@ -1,0 +1,29 @@
+fdc_id: 173267
+slug: fast-foods-biscuit-with-egg-and-ham
+description: Fast foods, biscuit, with egg and ham
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - ham, egg and cheese biscuit
+    - breakfast biscuit sandwich
+  errand: null
+  notes:
+    - This is a fast-food breakfast item ordered from a restaurant, not a retail
+      product.
+ja-JP:
+  name: ファストフード、ビスケット、卵とハム入り
+  aliases:
+    - エッグ＆ハムビスケット
+    - 朝食ビスケットサンド
+  errand: null
+  notes:
+    - ファストフード店の朝食メニューであり、店頭で購入する商品ではありません。
+zh-CN:
+  name: 快餐，比司吉，加蛋和火腿
+  aliases:
+    - 火腿鸡蛋比司吉
+    - 早餐比司吉三明治
+  errand: null
+  notes:
+    - 这是快餐店的早餐餐品，不是零售商品。

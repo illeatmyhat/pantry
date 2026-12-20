@@ -1,0 +1,38 @@
+fdc_id: 170501
+slug: tomatoes-crushed-canned
+description: Tomatoes, crushed, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - crushed tomatoes
+    - canned crushed tomatoes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned tomato aisle alongside diced and whole peeled tomatoes.
+    - Crushed tomatoes are chunkier than purée but smoother than diced; either
+      can substitute depending on texture preference.
+ja-JP:
+  name: トマト、クラッシュド（粗つぶし）、缶詰
+  aliases:
+    - クラッシュドトマト缶
+    - つぶしトマト缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト缶売り場で見つかります。
+    - ホールトマト缶を手でつぶして代用できます。
+zh-CN:
+  name: 番茄，碎番茄，罐装
+  aliases:
+    - 碎番茄罐头
+    - 捣碎番茄罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄罐头货架上可以找到。
+    - 可用整粒番茄罐头压碎后代替，或用番茄泥适量稀释替代。

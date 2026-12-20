@@ -1,0 +1,39 @@
+fdc_id: 170579
+slug: nuts-coconut-meat-dried-desiccated-toasted
+description: Nuts, coconut meat, dried (desiccated), toasted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - toasted coconut flakes
+    - toasted desiccated coconut
+    - toasted shredded coconut
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle alongside shredded coconut and other baking
+      nuts.
+    - Unsweetened desiccated coconut toasted at home is a common DIY substitute.
+ja-JP:
+  name: ナッツ類、ココナッツ果肉、乾燥（デシケート）、トースト
+  aliases:
+    - ローストデシケートココナッツ
+    - トーストシュレッドココナッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで取り扱いがあることが多いです。
+    - 国内スーパーでは見つけにくい場合、無加糖のデシケートココナッツをフライパンで乾煎りして代用できます。
+zh-CN:
+  name: 坚果，椰肉，干燥（脱水椰蓉），烘烤
+  aliases:
+    - 烤椰蓉
+    - 烘烤椰丝
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区与椰蓉、椰片等一起陈列。
+    - 若购买不到烘烤版本，可将普通干椰蓉在平底锅中小火翻炒至金黄色代替。

@@ -1,0 +1,39 @@
+fdc_id: 171317
+slug: spices-basil-dried
+description: Spices, basil, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried basil
+    - basil flakes
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle; sold in small jars or bulk bins.
+    - Fresh basil can substitute when dried is unavailable — use about three
+      times the amount.
+ja-JP:
+  name: スパイス、バジル、乾燥
+  aliases:
+    - 乾燥バジル
+    - バジルフレーク
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで瓶入りが手に入ります。
+    - 生バジルで代用する場合は分量を約3倍にしてください。
+zh-CN:
+  name: 香料，罗勒，干燥
+  aliases:
+    - 干罗勒
+    - 罗勒碎
+    - 干紫苏叶（西式）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料区可以找到瓶装或袋装干罗勒。
+    - 若无干罗勒，可用新鲜罗勒代替，用量约为干品的3倍。

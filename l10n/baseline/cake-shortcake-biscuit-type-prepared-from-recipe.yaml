@@ -1,0 +1,40 @@
+fdc_id: 174941
+slug: cake-shortcake-biscuit-type-prepared-from-recipe
+description: Cake, shortcake, biscuit-type, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - shortcake biscuit
+    - strawberry shortcake biscuit
+    - homemade shortcake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section as pre-made biscuit-style shortcakes,
+      especially in spring and summer near strawberries in the produce section.
+    - If not available pre-made, the ingredients (flour, butter, sugar, baking
+      powder) are in the baking aisle.
+ja-JP:
+  name: ケーキ、ショートケーキ、ビスケットタイプ、レシピから調製
+  aliases:
+    - ショートケーキビスケット
+    - スコーン風ショートケーキ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 日本のショートケーキはスポンジケーキタイプが主流で、ビスケットタイプは一般的なスーパーではあまり見かけません。輸入食材店や製菓材料店で材料を揃えて手作りするのが現実的です。
+    - スコーンで代用することもできます。
+zh-CN:
+  name: 蛋糕，草莓短饼，饼干型，按食谱制作
+  aliases:
+    - 美式草莓短饼
+    - 黄油饼干蛋糕底
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 此类美式饼干型短饼在国内超市较少见，进口超市或西式烘焙店偶有售卖。
+    - 可用司康饼（scone）或市售饼干底替代。

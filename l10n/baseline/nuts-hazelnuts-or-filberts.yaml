@@ -1,0 +1,39 @@
+fdc_id: 170581
+slug: nuts-hazelnuts-or-filberts
+description: Nuts, hazelnuts or filberts
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - hazelnuts
+    - filberts
+    - cobnuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find shelled or in-shell hazelnuts in the snack nut aisle or baking
+      section of most supermarkets.
+    - Also sold in bulk bins at natural food stores.
+ja-JP:
+  name: ナッツ類、ヘーゼルナッツまたはフィルバート
+  aliases:
+    - ヘーゼルナッツ
+    - フィルバート
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのナッツ・乾物コーナーで購入できます。
+    - 製菓材料店でも扱っていることがあります。
+zh-CN:
+  name: 坚果，榛子
+  aliases:
+    - 榛子
+    - 榛仁
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 大型超市的坚果零食区或烘焙原料区通常有售。
+    - 也可在网上购买生榛子或熟榛子。

@@ -1,0 +1,36 @@
+fdc_id: 173581
+slug: butter-light-stick-with-salt
+description: Butter, light, stick, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light butter
+    - reduced-fat butter
+    - light salted butter
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near regular butter and margarine. Look for
+      sticks labeled 'light' or 'reduced fat' butter.
+ja-JP:
+  name: バター、ライト（減脂肪）、スティック、加塩
+  aliases:
+    - ライトバター
+    - 減脂肪バター
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 減脂肪タイプのスティックバターは国内では入手しにくく、輸入食品店やオンラインでの購入が現実的です。通常の加塩バターで代用可能です。
+zh-CN:
+  name: 黄油，低脂，条状，含盐
+  aliases:
+    - 低脂黄油
+    - 减脂黄油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 低脂条状黄油在国内普通超市较少见，可在进口超市或跨境电商平台购买。普通有盐黄油可作替代品。

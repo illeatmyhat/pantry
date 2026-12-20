@@ -1,0 +1,37 @@
+fdc_id: 168214
+slug: fruit-juice-smoothie-naked-juice-strawberry-banana
+description: Fruit juice smoothie, NAKED JUICE, strawberry banana
+category: Fruits and Fruit Juices
+brand: Naked Juice
+en-US:
+  aliases:
+    - Naked strawberry banana smoothie
+    - strawberry banana smoothie
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the refrigerated juice/smoothie case near other bottled juices.
+    - Other fruit smoothie brands work as substitutes.
+ja-JP:
+  name: フルーツジュース・スムージー、NAKED JUICE、ストロベリーバナナ
+  aliases:
+    - スムージー
+    - ストロベリーバナナスムージー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - この輸入ブランドは通販で探すのが確実です。
+    - 代わりに国内のチルドスムージーやフルーツジュースが使えます。
+zh-CN:
+  name: 果汁冰沙，NAKED JUICE 牌，草莓香蕉味
+  aliases:
+    - 草莓香蕉冰沙
+    - 果昔
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该进口品牌一般需通过跨境电商购买。
+    - 可用本地冷藏果汁或果昔代替。

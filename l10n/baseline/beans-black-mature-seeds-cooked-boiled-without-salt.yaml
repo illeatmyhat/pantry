@@ -1,0 +1,37 @@
+fdc_id: 173735
+slug: beans-black-mature-seeds-cooked-boiled-without-salt
+description: Beans, black, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - black beans
+    - cooked black beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned cooked black beans in the canned goods aisle; dried black
+      beans are in the dry goods or bean aisle and require boiling.
+    - Pinto beans or kidney beans are close substitutes in most recipes.
+ja-JP:
+  name: 黒インゲン豆、完熟種、調理済み、茹で、塩なし
+  aliases:
+    - ブラックビーンズ
+    - 黒豆（黒インゲン）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで水煮缶として販売されていることが多いです。乾燥豆はスーパーの乾物コーナーで入手できます。
+zh-CN:
+  name: 黑豆，成熟种子，熟制，水煮，不加盐
+  aliases:
+    - 黑豆
+    - 煮黑豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干黑豆在粮油区或杂粮区均可购得，部分超市也有即食罐装黑豆。
+    - 红豆或芸豆可作为相近替代品。

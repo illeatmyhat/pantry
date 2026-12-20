@@ -1,0 +1,42 @@
+fdc_id: 167534
+slug: cream-puff-eclair-custard-or-cream-filled-iced
+description: Cream puff, eclair, custard or cream filled, iced
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cream puff
+    - éclair
+    - custard puff
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section, often in the pastry or dessert display
+      case.
+    - Most supermarket bakeries carry éclairs and cream puffs; specialty pastry
+      shops offer more variety.
+ja-JP:
+  name: クリームパフ・エクレア、カスタードまたはクリーム入り、アイシングがけ
+  aliases:
+    - シュークリーム
+    - エクレア
+    - クリームパフ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツコーナーや洋菓子売り場で販売されています。
+    - シュークリームは広く流通しており、エクレアはケーキ屋や百貨店の洋菓子売り場でも購入できます。
+zh-CN:
+  name: 奶油泡芙・闪电泡芙，卡仕达奶油或鲜奶油夹心，糖霜装饰
+  aliases:
+    - 泡芙
+    - 闪电泡芙
+    - 奶油泡芙
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 一般超市烘焙区或西点柜台有售，也可在西式甜品店购买。
+    - 闪电泡芙（巧克力覆面）在连锁烘焙店较常见，普通泡芙更易买到。

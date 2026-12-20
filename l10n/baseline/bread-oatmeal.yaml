@@ -1,0 +1,37 @@
+fdc_id: 172678
+slug: bread-oatmeal
+description: Bread, oatmeal
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal bread
+    - oat bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle alongside whole-grain and specialty loaves.
+    - Whole wheat or multigrain bread can substitute if unavailable.
+ja-JP:
+  name: パン、オートミール
+  aliases:
+    - オートミールブレッド
+    - オーツ麦パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パンコーナーや輸入食品コーナーで見つかることがあります。
+    - 国内では取り扱いが少ない場合は、全粒粉パンで代用できます。
+zh-CN:
+  name: 面包，燕麦
+  aliases:
+    - 燕麦面包
+    - 燕麦吐司
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架可找到燕麦面包。
+    - 若买不到，可用全麦面包代替。

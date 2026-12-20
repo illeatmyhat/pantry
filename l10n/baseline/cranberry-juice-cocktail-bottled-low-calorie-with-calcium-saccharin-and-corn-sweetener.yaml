@@ -1,0 +1,41 @@
+fdc_id: 171904
+slug: cranberry-juice-cocktail-bottled-low-calorie-with-calcium-saccharin-and-corn-sweetener
+description: Cranberry juice cocktail, bottled, low calorie, with calcium,
+  saccharin and corn sweetener
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet cranberry juice cocktail
+    - light cranberry juice drink
+    - low-calorie cranberry cocktail
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and beverages aisle alongside other bottled cranberry
+      drinks.
+    - Look for 'low calorie' or 'diet' labeling; contains saccharin and corn
+      sweetener with added calcium.
+ja-JP:
+  name: クランベリージュースカクテル、瓶入り、低カロリー、カルシウム添加、サッカリン・コーンシロップ使用
+  aliases:
+    - 低カロリークランベリージュース
+    - ダイエットクランベリードリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの大型スーパーのジュース・飲料コーナーで見つかることがあります。
+    - 国内では類似商品が少ないため、通販での購入も選択肢の一つです。
+zh-CN:
+  name: 蔓越莓果汁鸡尾酒，瓶装，低卡路里，含钙，糖精及玉米甜味剂
+  aliases:
+    - 低卡蔓越莓果汁饮料
+    - 蔓越莓低糖饮料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的饮料区找到类似产品。
+    - 国内蔓越莓饮料多为普通甜度，含糖精的低卡版本较少见，可通过跨境电商购买。

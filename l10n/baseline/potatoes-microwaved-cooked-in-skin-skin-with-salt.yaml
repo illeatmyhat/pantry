@@ -1,0 +1,39 @@
+fdc_id: 170115
+slug: potatoes-microwaved-cooked-in-skin-skin-with-salt
+description: Potatoes, microwaved, cooked, in skin, skin with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - microwaved potato skin
+    - baked potato skin
+    - potato skin with salt
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole russet or baking potatoes from the produce section and microwave
+      them yourself — no special product needed.
+    - The skin is edible after cooking; simply salt before or after microwaving.
+ja-JP:
+  name: じゃがいも、電子レンジ調理、皮付きで加熱、皮・塩味
+  aliases:
+    - レンジポテト
+    - じゃがいもの皮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でじゃがいもを購入し、電子レンジで加熱するだけで再現できます。
+    - 皮はそのまま食べられます。塩は調理前後どちらでもかけられます。
+zh-CN:
+  name: 土豆，微波炉烹调，带皮加热，皮·加盐
+  aliases:
+    - 微波炉烤土豆皮
+    - 土豆皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买整个土豆，用微波炉加热即可，无需特殊产品。
+    - 带皮食用时可在加热前后撒盐调味。

@@ -1,0 +1,37 @@
+fdc_id: 173848
+slug: game-meat-beefalo-composite-of-cuts-cooked-roasted
+description: Game meat, beefalo, composite of cuts, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - beefalo
+    - beefalo roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Beefalo (cattle-bison hybrid) is rarely stocked; check specialty butchers,
+      ranch direct sales, or online meat retailers.
+    - Regular beef or bison can substitute in most recipes.
+ja-JP:
+  name: ジビエ肉、ビーファロー（牛とバイソンの交雑種）、各部位の混合、加熱調理、ロースト
+  aliases:
+    - ビーファロー
+  errand:
+    store: online
+    section: meat
+  notes:
+    - ビーファローは日本ではほぼ流通しておらず、専門の輸入精肉店や通販でしか入手できません。
+    - 牛肉やバイソン肉で代用できます。
+zh-CN:
+  name: 野味肉，比法罗肉（牛与野牛杂交种），各部位混合，熟制，烤制
+  aliases:
+    - 比法罗肉
+    - 牛野牛杂交肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 比法罗肉在中国基本无零售供应，需通过进口生鲜电商或跨境渠道购买。
+    - 可用普通牛肉或野牛肉替代。

@@ -1,0 +1,39 @@
+fdc_id: 169105
+slug: tangerines-mandarin-oranges-raw
+description: Tangerines, (mandarin oranges), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - tangerines
+    - mandarin oranges
+    - clementines
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section, typically sold loose or in small mesh bags.
+    - Clementines and halos are common varieties you'll find year-round at most
+      supermarkets.
+ja-JP:
+  name: タンジェリン（マンダリンオレンジ）、生
+  aliases:
+    - みかん
+    - タンジェリン
+    - マンダリンオレンジ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで年中購入できます。国産みかんや輸入マンダリンが並んでいます。
+zh-CN:
+  name: 橘子（砂糖橘/柑橘），生鲜
+  aliases:
+    - 橘子
+    - 砂糖橘
+    - 柑橘
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 各大超市水果区均有销售，常见品种有砂糖橘、椪柑等，按季节上市。

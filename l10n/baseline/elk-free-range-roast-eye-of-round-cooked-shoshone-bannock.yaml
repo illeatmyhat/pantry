@@ -1,0 +1,38 @@
+fdc_id: 168057
+slug: elk-free-range-roast-eye-of-round-cooked-shoshone-bannock
+description: Elk, free range, roast, eye of round, cooked (Shoshone Bannock)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - elk roast
+    - elk eye of round
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Game meat like elk is rarely in ordinary supermarkets; try a specialty
+      butcher, game meat dealer, or order online.
+    - Lean beef eye of round can substitute in most recipes.
+ja-JP:
+  name: エルク（アメリカアカシカ）、放し飼い、ロースト、内もも（アイ・オブ・ラウンド）、加熱調理済み（ショショーニ・バノック族）
+  aliases:
+    - エルク肉
+    - アカシカ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - エルク肉はジビエ専門店やオンラインでの取り寄せがほぼ必須です。
+    - 赤身の牛もも肉や鹿肉で代用できます。
+zh-CN:
+  name: 麋鹿（北美马鹿），散养，烤制，和尚头（眼肉外侧），熟（肖肖尼-班诺克部落）
+  aliases:
+    - 麋鹿肉
+    - 马鹿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 麋鹿肉属野味，普通超市基本没有，多需网购或专营野味店购买。
+    - 可用牛后腿瘦肉或鹿肉替代。

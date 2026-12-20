@@ -1,0 +1,40 @@
+fdc_id: 168552
+slug: mountain-yam-hawaii-cooked-steamed-with-salt
+description: Mountain yam, hawaii, cooked, steamed, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Hawaiian mountain yam
+    - steamed mountain yam
+    - taro-like yam
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for mountain yam (sometimes labeled 'ube' or 'Hawaiian yam') at Asian
+      grocery stores or Hawaiian specialty markets.
+    - Okinawan purple sweet potato or regular taro can sometimes substitute in
+      cooked preparations.
+ja-JP:
+  name: ヤマイモ（ハワイ産）、調理済み、蒸し、塩味
+  aliases:
+    - 山芋（ハワイ）
+    - 蒸し山芋
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - ハワイ産の山芋は輸入食材店や一部のアジア系スーパーで取り扱いがある場合があります。
+    - 日本の長芋や大和芋で代用が可能です。
+zh-CN:
+  name: 山药（夏威夷产），熟制，蒸制，加盐
+  aliases:
+    - 夏威夷山药
+    - 蒸山药
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 夏威夷山药在国内较少见，可在进口超市或部分东南亚食材店寻找。
+    - 普通山药（铁棍山药等）可作为替代品。

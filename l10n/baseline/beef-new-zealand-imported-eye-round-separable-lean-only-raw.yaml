@@ -1,0 +1,38 @@
+fdc_id: 174722
+slug: beef-new-zealand-imported-eye-round-separable-lean-only-raw
+description: Beef, New Zealand, imported, eye round, separable lean only, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - New Zealand eye round
+    - grass-fed eye of round
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - A lean roast cut sold with regular beef; New Zealand grass-fed beef is
+      often labeled as such.
+    - If unavailable, any domestic eye of round works the same way.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、アイラウンド（しんたま外側）、赤身のみ、生
+  aliases:
+    - ニュージーランド産牛肉
+    - 赤身ローストビーフ用肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛もも肉コーナーで探せます。
+    - 輸入牛肉として国産もも肉で代用できます。
+zh-CN:
+  name: 牛肉，新西兰，进口，和尚头（眼肉外侧/牛霖），仅瘦肉，生
+  aliases:
+    - 新西兰进口牛肉
+    - 牛霖瘦肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区的牛肉柜台可找到，进口草饲牛肉常有标注。
+    - 可用国产牛后腿瘦肉替代。

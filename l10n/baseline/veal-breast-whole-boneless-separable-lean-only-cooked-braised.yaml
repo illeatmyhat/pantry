@@ -1,0 +1,38 @@
+fdc_id: 174396
+slug: veal-breast-whole-boneless-separable-lean-only-cooked-braised
+description: Veal, breast, whole, boneless, separable lean only, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal breast
+    - boneless veal breast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in ordinary US supermarkets; ask a butcher or visit a
+      specialty meat market.
+    - Order boneless veal breast ahead since it's rarely stocked.
+ja-JP:
+  name: 仔牛肉、ブリスケット（胸肉）、骨なし、赤身のみ、加熱調理（蒸し煮）
+  aliases:
+    - 仔牛肉
+    - ヴィール
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般のスーパーではほとんど扱わず、輸入食材店や精肉専門店で探す必要があります。
+    - 入手しにくい場合は通販で取り寄せるのが確実です。
+zh-CN:
+  name: 小牛肉、胸肉、整块、去骨、仅瘦肉、烹制、焖
+  aliases:
+    - 小牛肉
+    - 乳牛肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市很少见，需到进口超市或精品肉铺购买。
+    - 也可通过电商或跨境平台订购。

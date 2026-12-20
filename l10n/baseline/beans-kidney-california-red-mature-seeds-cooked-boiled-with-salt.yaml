@@ -1,0 +1,41 @@
+fdc_id: 173793
+slug: beans-kidney-california-red-mature-seeds-cooked-boiled-with-salt
+description: Beans, kidney, california red, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - California red kidney beans
+    - red kidney beans
+    - kidney beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or dried kidney beans in the canned goods or dry beans aisle;
+      California red is a specific variety but standard red kidney beans are a
+      close substitute.
+    - If buying dried, look in the bulk bins or dry goods section.
+ja-JP:
+  name: インゲン豆、キドニー、カリフォルニアレッド、完熟種子、調理済み、茹で、塩入り
+  aliases:
+    - レッドキドニービーンズ
+    - 赤いんげん豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーやカルディなどの輸入食材店で見つかることが多いです。
+    - 乾燥タイプは製菓・製パン材料コーナーや輸入食材店でも取り扱いがあります。
+zh-CN:
+  name: 菜豆，腰豆，加利福尼亚红，成熟种子，熟制，水煮，加盐
+  aliases:
+    - 红腰豆
+    - 红芸豆
+    - 腰豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头区通常有售红腰豆罐头，也可在干货区找到干红腰豆。
+    - 加利福尼亚红腰豆与普通红腰豆可互相替代。

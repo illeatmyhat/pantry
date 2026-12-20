@@ -1,0 +1,39 @@
+fdc_id: 172769
+slug: muffins-oat-bran
+description: Muffins, oat bran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oat bran muffin
+    - oat bran muffin
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or the bread aisle; packaged varieties
+      are also stocked near other snack cakes and muffins.
+    - Can substitute with homemade using oat bran, or try a standard bran muffin
+      as a close alternative.
+ja-JP:
+  name: マフィン、オートブラン（燕麦ふすま）
+  aliases:
+    - オートブランマフィン
+    - ふすまマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーのベーカリーコーナーで見つかることがあります。
+    - オートブランが手に入らない場合は、ふすま（ブラン）マフィンや全粒粉マフィンで代用できます。
+zh-CN:
+  name: 燕麦麸皮马芬蛋糕
+  aliases:
+    - 燕麦麸马芬
+    - 麦麸玛芬
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 大型进口超市或烘焙专区偶有售卖，也可在跨境电商平台购买预拌粉自制。
+    - 可用全麦马芬或普通麸皮马芬代替。

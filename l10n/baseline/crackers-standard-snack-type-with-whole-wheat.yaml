@@ -1,0 +1,39 @@
+fdc_id: 171846
+slug: crackers-standard-snack-type-with-whole-wheat
+description: Crackers, standard snack-type, with whole wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat crackers
+    - wheat crackers
+    - whole grain crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle alongside other boxed crackers.
+    - Look for varieties labeled '100% whole wheat' or 'whole grain' for the
+      most fiber.
+ja-JP:
+  name: クラッカー、標準的なスナック型、全粒小麦入り
+  aliases:
+    - 全粒粉クラッカー
+    - ホールウィートクラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場でクラッカーコーナーをご確認ください。
+    - 輸入食品コーナーに置いてある場合もあります。
+zh-CN:
+  name: 饼干，标准零食型，含全麦
+  aliases:
+    - 全麦饼干
+    - 全谷物饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区的饼干货架上可以找到。
+    - 注意查看包装上标注

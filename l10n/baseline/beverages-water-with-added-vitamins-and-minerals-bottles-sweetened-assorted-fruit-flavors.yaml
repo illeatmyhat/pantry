@@ -1,0 +1,43 @@
+fdc_id: 174161
+slug: beverages-water-with-added-vitamins-and-minerals-bottles-sweetened-assorted-fruit-flavors
+description: Beverages, Water with added vitamins and minerals, bottles,
+  sweetened, assorted fruit flavors
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - vitamin water
+    - enhanced water
+    - flavored water with vitamins
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled water or beverages aisle alongside sports drinks and
+      enhanced waters.
+    - Available in many fruit flavor varieties; check labels for sweetener type
+      (sugar vs. artificial).
+ja-JP:
+  name: 飲料、ビタミン・ミネラル添加水、ボトル入り、加糖、各種フルーツフレーバー
+  aliases:
+    - ビタミンウォーター
+    - フレーバーウォーター
+    - 栄養補給ウォーター
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのペットボトル飲料コーナーで購入できます。
+    - スポーツドリンクコーナーや健康飲料コーナーにも置かれていることがあります。
+zh-CN:
+  name: 饮料，添加维生素和矿物质的水，瓶装，加糖，混合水果口味
+  aliases:
+    - 维他命水
+    - 维生素水
+    - 果味营养水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的瓶装水或功能性饮料货架上可找到。
+    - 注意区分含糖版和无糖版，口味种类较多。

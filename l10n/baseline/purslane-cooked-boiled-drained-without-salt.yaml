@@ -1,0 +1,37 @@
+fdc_id: 169275
+slug: purslane-cooked-boiled-drained-without-salt
+description: Purslane, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - purslane
+    - cooked purslane
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh purslane is most commonly found at farmers markets, Middle Eastern,
+      or Mexican grocery stores. It can also be found at some natural food
+      stores.
+ja-JP:
+  name: ポースレン（スベリヒユ）、加熱調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - スベリヒユ
+    - ポースレン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - スベリヒユは一般のスーパーではほとんど見かけず、自然食品店や農産物直売所で入手できる場合があります。
+zh-CN:
+  name: 马齿苋，熟，煮沸，沥水，不加盐
+  aliases:
+    - 马齿苋
+    - 长命菜
+    - 马齿草
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 马齿苋在国内菜市场和大型超市蔬菜区较为常见，尤其是夏季。

@@ -1,0 +1,40 @@
+fdc_id: 171009
+slug: salad-dressing-mayonnaise-regular
+description: Salad dressing, mayonnaise, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - mayonnaise
+    - mayo
+    - regular mayo
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near mustard and ketchup.
+    - Full-fat variety; light and reduced-fat versions are also widely available
+      nearby.
+ja-JP:
+  name: サラダドレッシング、マヨネーズ、レギュラー（通常脂肪）
+  aliases:
+    - マヨネーズ
+    - マヨ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで販売されています。
+    - 日本のマヨネーズは卵黄のみ使用でコクが強めなど、製品によって風味が異なります。
+zh-CN:
+  name: 沙拉酱、蛋黄酱、普通型
+  aliases:
+    - 蛋黄酱
+    - 沙拉酱
+    - 美乃滋
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可购买到。
+    - 普通型为全脂版本，也有低脂款可供选择。

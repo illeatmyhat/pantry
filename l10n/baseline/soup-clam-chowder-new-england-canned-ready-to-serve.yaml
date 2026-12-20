@@ -1,0 +1,39 @@
+fdc_id: 174062
+slug: soup-clam-chowder-new-england-canned-ready-to-serve
+description: Soup, clam chowder, new england, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - New England clam chowder
+    - canned clam chowder
+    - clam chowder
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket, typically alongside
+      other ready-to-serve soups.
+    - Can be used straight from the can without adding water or milk.
+ja-JP:
+  name: スープ、クラムチャウダー、ニューイングランド風、缶詰、そのまま食べられるタイプ
+  aliases:
+    - クラムチャウダー缶
+    - ニューイングランドクラムチャウダー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品を扱うスーパーやコストコなどで取り扱いがある場合があります。
+    - 国内では缶詰のクラムチャウダーは一般スーパーでは見つけにくく、輸入食品店やオンラインが確実です。
+zh-CN:
+  name: 汤，蛤蜊浓汤，新英格兰风味，罐装，即食
+  aliases:
+    - 新英格兰蛤蜊浓汤
+    - 罐装蛤蜊汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或大型会员店（如山姆会员店）的进口食品区可能有售。
+    - 国内普通超市较难找到，建议通过跨境电商购买。

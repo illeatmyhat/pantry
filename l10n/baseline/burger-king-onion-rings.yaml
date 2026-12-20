@@ -1,0 +1,29 @@
+fdc_id: 170771
+slug: burger-king-onion-rings
+description: BURGER KING, Onion Rings
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - onion rings
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at Burger King restaurants.
+    - For a home version, look for frozen onion rings in the supermarket freezer
+      aisle.
+ja-JP:
+  name: バーガーキング、オニオンリング
+  aliases:
+    - オニオンリング
+  errand: null
+  notes:
+    - バーガーキングの店舗で販売されるファストフードのメニューです。
+    - 家庭用には冷凍オニオンリングがスーパーの冷凍食品売り場にあります。
+zh-CN:
+  name: 汉堡王，洋葱圈
+  aliases:
+    - 洋葱圈
+  errand: null
+  notes:
+    - 这是汉堡王餐厅的快餐菜品，仅在门店供应。
+    - 家庭食用可在超市冷冻区购买冷冻洋葱圈。

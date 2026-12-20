@@ -1,0 +1,35 @@
+fdc_id: 173444
+slug: sour-cream-fat-free
+description: Sour cream, fat free
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free sour cream
+    - nonfat sour cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle alongside regular sour cream and other cultured
+      dairy products.
+    - Greek yogurt can substitute in most recipes if unavailable.
+ja-JP:
+  name: サワークリーム、無脂肪
+  aliases:
+    - ノンファットサワークリーム
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。通常のサワークリームでも代用可能です。
+zh-CN:
+  name: 酸奶油，无脂肪
+  aliases:
+    - 无脂酸奶油
+    - 脱脂酸奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 一般大型超市较少见，可在进口超市或山姆会员店等找到。普通低脂酸奶油或希腊酸奶可作为替代品。

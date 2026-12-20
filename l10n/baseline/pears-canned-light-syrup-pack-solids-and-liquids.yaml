@@ -1,0 +1,38 @@
+fdc_id: 169938
+slug: pears-canned-light-syrup-pack-solids-and-liquids
+description: Pears, canned, light syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned pears in light syrup
+    - pears in light syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside peaches and fruit cocktail.
+    - A no-sugar-added or juice-pack variety can substitute if you want less
+      sweetness.
+ja-JP:
+  name: 洋梨、缶詰、ライトシロップ漬け、固形分および液汁含む
+  aliases:
+    - 洋梨缶詰
+    - シロップ漬け洋梨缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーの果物缶詰売り場で購入できます。
+    - 果汁シロップ漬けタイプで代用することも可能です。
+zh-CN:
+  name: 梨，罐装，淡糖浆，含固形物及液体
+  aliases:
+    - 糖水梨罐头
+    - 淡糖水梨罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的水果罐头货架上可以找到。
+    - 也可用无糖或果汁浸泡型梨罐头代替，甜度较低。

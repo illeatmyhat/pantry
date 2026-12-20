@@ -1,0 +1,35 @@
+fdc_id: 174608
+slug: chicken-breast-roll-oven-roasted
+description: Chicken breast, roll, oven-roasted
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - oven-roasted chicken breast
+    - sliced chicken breast lunch meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the refrigerated lunch meat case or sliced fresh at
+      the deli counter.
+ja-JP:
+  name: 鶏むね肉、ロール、オーブンロースト
+  aliases:
+    - ローストチキンブレスト
+    - チキンスライス（ハム風）
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場のスライス肉コーナーにあります。
+zh-CN:
+  name: 鸡胸肉卷，烤箱烤制
+  aliases:
+    - 烤鸡胸肉片
+    - 鸡胸火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏熟食或火腿肠区可找到切片包装产品。

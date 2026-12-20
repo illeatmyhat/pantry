@@ -1,0 +1,38 @@
+fdc_id: 174426
+slug: game-meat-elk-ground-cooked-pan-broiled
+description: Game meat, elk, ground, cooked, pan-broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - ground elk
+    - elk burger meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at game/specialty butchers or ordered online; rarely in ordinary
+      supermarkets.
+    - Ground bison or lean ground beef are common substitutes.
+ja-JP:
+  name: ジビエ肉、エルク（ヘラジカ）、挽き肉、調理済み、フライパン焼き
+  aliases:
+    - エルクの挽き肉
+    - ヘラジカ挽き肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内ではほぼ流通せず、ジビエ専門店やネット通販での取り寄せが必要です。
+    - 入手困難な場合は鹿挽き肉や牛赤身挽き肉で代用できます。
+zh-CN:
+  name: 野味肉、马鹿（麋鹿）、绞碎、熟、平底锅煎制
+  aliases:
+    - 麋鹿肉馅
+    - 马鹿绞肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本没有，需通过进口或专营野味的渠道网购。
+    - 可用鹿肉馅或瘦牛肉馅替代。

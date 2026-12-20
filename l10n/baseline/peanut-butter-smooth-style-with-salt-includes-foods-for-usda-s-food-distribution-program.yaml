@@ -1,0 +1,41 @@
+fdc_id: 174266
+slug: peanut-butter-smooth-style-with-salt-includes-foods-for-usda-s-food-distribution-program
+description: Peanut butter, smooth style, with salt (Includes foods for USDA's
+  Food Distribution Program)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - smooth peanut butter
+    - creamy peanut butter
+    - regular peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the peanut butter and jelly aisle of any supermarket.
+    - Look for 'creamy' or 'smooth' on the label; avoid 'natural' or 'no salt
+      added' varieties if salt is needed.
+ja-JP:
+  name: ピーナッツバター、なめらかタイプ、食塩入り
+  aliases:
+    - ピーナッツバター
+    - クリーミーピーナッツバター
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのジャム・スプレッド売り場に置いてあることが多いです。
+    - 食塩無添加タイプと間違えないようラベルを確認してください。
+zh-CN:
+  name: 花生酱，顺滑型，含盐
+  aliases:
+    - 花生酱
+    - 细滑花生酱
+    - 奶油花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的酱料区或进口食品区可以找到。
+    - 购买时注意选择含盐款，避免买到无盐或颗粒型产品。

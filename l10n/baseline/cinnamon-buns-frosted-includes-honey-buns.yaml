@@ -1,0 +1,40 @@
+fdc_id: 167940
+slug: cinnamon-buns-frosted-includes-honey-buns
+description: Cinnamon buns, frosted (includes honey buns)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frosted cinnamon rolls
+    - cinnamon buns
+    - honey buns
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section (fresh) or in the bread/snack aisle
+      (packaged shelf-stable versions).
+    - Refrigerated dough versions are available in the dairy case.
+ja-JP:
+  name: シナモンバン、フロスティング掛け（ハニーバンを含む）
+  aliases:
+    - シナモンロール
+    - フロステッドシナモンバン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大型スーパーのパン売り場やベーカリーコーナーで販売されています。
+    - 輸入菓子店やコストコなどでも入手できることがあります。
+zh-CN:
+  name: 肉桂卷，糖霜款（含蜂蜜卷）
+  aliases:
+    - 肉桂卷
+    - 糖霜肉桂包
+    - 蜂蜜卷
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包区通常有售，部分门店有现烤版本。
+    - 进口超市或山姆会员店也常有包装版肉桂卷出售。

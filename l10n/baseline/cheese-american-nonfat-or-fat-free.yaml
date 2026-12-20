@@ -1,0 +1,40 @@
+fdc_id: 170863
+slug: cheese-american-nonfat-or-fat-free
+description: Cheese, American, nonfat or fat free
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free American cheese
+    - nonfat American cheese
+    - fat-free cheese slices
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it in the dairy aisle near regular American cheese slices and
+      singles.
+    - Less common than reduced-fat versions; some stores may only carry the
+      reduced-fat variety instead.
+ja-JP:
+  name: チーズ、アメリカンチーズ、無脂肪またはノンファット
+  aliases:
+    - ノンファットアメリカンチーズ
+    - 無脂肪チーズスライス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食料品店やコストコなどで取り扱いがある場合があります。
+    - 通常のアメリカンチーズスライスも日本では専門店やオンラインでの購入が一般的です。
+zh-CN:
+  name: 奶酪，美式奶酪，无脂或脱脂
+  aliases:
+    - 无脂美式奶酪
+    - 脱脂奶酪片
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型会员店的乳制品区找到，普通超市较少见。
+    - 普通美式奶酪片在国内也不常见，可用国产再制干酪片替代。

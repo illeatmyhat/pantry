@@ -1,0 +1,38 @@
+fdc_id: 172599
+slug: game-meat-bison-ribeye-separable-lean-only-1-steak-cooked-broiled
+description: Game meat, bison, ribeye, separable lean only, 1" steak, cooked, broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - bison ribeye
+    - buffalo steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Bison ribeye is sold at some larger supermarkets, butcher shops, or
+      ordered online frozen.
+    - Beef ribeye is the common substitute.
+ja-JP:
+  name: ジビエ肉、バイソン、リブアイ、赤身のみ、1インチステーキ、加熱調理、グリル
+  aliases:
+    - バイソンステーキ
+    - バッファロー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - バイソン肉は日本では一般的でなく、輸入肉専門店や通販で冷凍品を購入するのが現実的です。
+    - 入手困難な場合は牛リブロースで代用できます。
+zh-CN:
+  name: 野味肉、野牛（美洲野牛）、肋眼、仅瘦肉部分、1英寸厚牛排、烹制、炙烤
+  aliases:
+    - 野牛肋眼牛排
+    - 美洲野牛排
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 野牛肉在国内不常见，多通过进口超市或跨境电商冷冻购买。
+    - 可用牛肋眼（眼肉）替代。

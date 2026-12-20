@@ -1,0 +1,38 @@
+fdc_id: 172015
+slug: cornmeal-degermed-unenriched-white
+description: Cornmeal, degermed, unenriched, white
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white cornmeal
+    - degermed white cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle alongside other cornmeal and flour
+      products.
+    - Enriched white cornmeal is far more common; check labels if unenriched is
+      specifically needed.
+ja-JP:
+  name: コーンミール、胚芽除去、非強化、白
+  aliases:
+    - 白コーンミール
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで取り扱いがある場合があります。
+    - 見つからない場合はオンラインショップでの購入が確実です。
+zh-CN:
+  name: 玉米粉，去胚芽，未强化，白色
+  aliases:
+    - 白玉米粉
+    - 脱胚白玉米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常可在超市粮油区找到，部分超市也在烘焙区备货。
+    - 未强化（未添加营养素）的白玉米粉较少见，如需区分请仔细查看包装标注。

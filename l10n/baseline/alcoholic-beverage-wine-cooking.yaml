@@ -1,0 +1,41 @@
+fdc_id: 169070
+slug: alcoholic-beverage-wine-cooking
+description: Alcoholic beverage, wine, cooking
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cooking wine
+    - white cooking wine
+    - red cooking wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle or sometimes in the condiments aisle near vinegars
+      and oils.
+    - Shelf-stable cooking wines with added salt are sometimes stocked in the
+      condiments section instead.
+ja-JP:
+  name: アルコール飲料、ワイン、料理用
+  aliases:
+    - 料理用ワイン
+    - クッキングワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワイン売り場または調味料コーナーで販売されていることがあります。
+    - 塩分を加えた料理用ワインは調味料売り場に置かれる場合もあります。
+zh-CN:
+  name: 酒精饮料、葡萄酒、烹饪用
+  aliases:
+    - 料酒（葡萄酒）
+    - 烹饪葡萄酒
+    - 西餐料酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 通常陈列在超市酒水区，部分加盐的烹饪葡萄酒也可能出现在调味品区。
+    - 也可在进口商品区或大型会员店找到。

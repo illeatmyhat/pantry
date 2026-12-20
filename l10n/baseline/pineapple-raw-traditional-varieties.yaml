@@ -1,0 +1,41 @@
+fdc_id: 168193
+slug: pineapple-raw-traditional-varieties
+description: Pineapple, raw, traditional varieties
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pineapple
+    - fresh pineapple
+    - whole pineapple
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in the produce section, sold whole, halved, or
+      pre-cut.
+    - Pre-cut chunks are a convenient substitute if you don't want to trim a
+      whole fruit.
+ja-JP:
+  name: パイナップル、生、従来品種
+  aliases:
+    - パイナップル
+    - パイン
+    - 生パイン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年入手できます。カット済みのものも販売されています。
+zh-CN:
+  name: 菠萝，生，传统品种
+  aliases:
+    - 菠萝
+    - 凤梨
+    - 新鲜菠萝
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 超市水果区常年有售，整个或切块均可购买。
+    - 菠萝和凤梨在大陆超市均有销售，口感略有差异。

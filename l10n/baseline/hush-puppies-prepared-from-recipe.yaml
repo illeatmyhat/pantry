@@ -1,0 +1,38 @@
+fdc_id: 174999
+slug: hush-puppies-prepared-from-recipe
+description: Hush puppies, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - hush puppies
+    - cornmeal fritters
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Often found in the deli or prepared foods section of supermarkets in the
+      Southern US; less common elsewhere.
+    - You can easily make them from scratch using cornmeal, flour, egg, and
+      buttermilk.
+ja-JP:
+  name: ハッシュパピー、レシピから調製
+  aliases:
+    - ハッシュパピー
+    - コーンミールフリッター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ南部料理の揚げコーンミールボール。輸入食材店やアメリカン料理レストランで見つかることがあります。
+    - コーンミール、薄力粉、卵、バターミルクで自家製できます。
+zh-CN:
+  name: 炸玉米球（哈什木皮），按食谱制作
+  aliases:
+    - 哈什木皮
+    - 炸玉米饼球
+    - 美式炸玉米球
+  errand: null
+  notes:
+    - 这是美国南部特色炸玉米粉球，国内超市一般无售，可在进口食品店或美式餐厅找到。
+    - 可自行用玉米粉、面粉、鸡蛋和酪乳按食谱炸制。

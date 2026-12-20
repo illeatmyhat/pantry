@@ -1,0 +1,39 @@
+fdc_id: 170517
+slug: pigeonpeas-immature-seeds-cooked-boiled-drained-with-salt
+description: Pigeonpeas, immature seeds, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pigeon peas
+    - gandules
+    - toor dal (fresh)
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh or frozen pigeon peas are most commonly found at Caribbean, Indian,
+      or Latin grocery stores. Canned pigeon peas (gandules) are more widely
+      available at mainstream supermarkets in the international or canned goods
+      aisle.
+ja-JP:
+  name: キバンマメ（未熟種子）、茹で・塩加え・水切り済み
+  aliases:
+    - キバンマメ
+    - グリーンピジョンピー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では生の未熟キバンマメの入手は難しく、インド系・南アジア系の輸入食材店やネット通販が主な入手先です。缶詰であればインターネット通販でも購入できます。
+zh-CN:
+  name: 木豆（未熟种子），煮熟、水煮、沥干、加盐
+  aliases:
+    - 木豆
+    - 鸽豆
+    - 树豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜未熟木豆在中国大陆较为少见，可在部分南亚或东南亚特色食材店找到。干燥木豆在进口超市或网购平台上更易购得。

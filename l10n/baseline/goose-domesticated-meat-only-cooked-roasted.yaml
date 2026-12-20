@@ -1,0 +1,38 @@
+fdc_id: 172414
+slug: goose-domesticated-meat-only-cooked-roasted
+description: Goose, domesticated, meat only, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - goose meat
+    - roast goose
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Whole goose is most common around the winter holidays; order from a
+      butcher or specialty grocer.
+    - Frozen whole goose may be available seasonally at larger supermarkets.
+ja-JP:
+  name: ガチョウ、家禽、赤身肉のみ、調理済み、ロースト
+  aliases:
+    - ガチョウ肉
+    - がちょう
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱わず、精肉専門店や通販での取り寄せが現実的です。
+    - 入手しにくい場合は鴨肉が代用になります。
+zh-CN:
+  name: 鹅，家养，仅瘦肉，烹制，烤
+  aliases:
+    - 鹅肉
+    - 烤鹅
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见整鹅，可在农贸市场、卤味店或电商购买。
+    - 买不到时可用鸭肉替代。

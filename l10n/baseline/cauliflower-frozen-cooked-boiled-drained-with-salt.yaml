@@ -1,0 +1,38 @@
+fdc_id: 168521
+slug: cauliflower-frozen-cooked-boiled-drained-with-salt
+description: Cauliflower, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen cauliflower
+    - boiled cauliflower
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; plain frozen cauliflower florets are
+      widely available.
+    - Fresh cauliflower can be substituted and boiled or steamed to the same
+      result.
+ja-JP:
+  name: カリフラワー、冷凍、調理済み、茹で、水切り、塩味
+  aliases:
+    - 冷凍カリフラワー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されています。
+    - 生のカリフラワーを茹でても同様に代用できます。
+zh-CN:
+  name: 花椰菜（菜花），冷冻，熟制，水煮，沥水，加盐
+  aliases:
+    - 冷冻菜花
+    - 冷冻花椰菜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 也可用新鲜菜花焯水后替代。

@@ -1,0 +1,39 @@
+fdc_id: 170877
+slug: milk-dry-nonfat-regular-without-added-vitamin-a-and-vitamin-d
+description: Milk, dry, nonfat, regular, without added vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - nonfat dry milk
+    - skim milk powder
+    - dried skim milk
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle alongside other dry milk products.
+    - Can substitute with regular nonfat dry milk that has added vitamins, which
+      is far more common on store shelves.
+ja-JP:
+  name: 牛乳、粉末、無脂肪、レギュラー、ビタミンAおよびビタミンD無添加
+  aliases:
+    - 脱脂粉乳
+    - スキムミルクパウダー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーで取り扱いがあります。
+    - ビタミン添加なしの製品は少なく、一般的な脱脂粉乳で代用できます。
+zh-CN:
+  name: 牛奶，干燥，脱脂，普通型，未添加维生素A和维生素D
+  aliases:
+    - 脱脂奶粉
+    - 脱脂乳粉
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市奶制品区或烘焙原料区可以找到奶粉。
+    - 未添加维生素的版本较少见，普通脱脂奶粉可代替使用。

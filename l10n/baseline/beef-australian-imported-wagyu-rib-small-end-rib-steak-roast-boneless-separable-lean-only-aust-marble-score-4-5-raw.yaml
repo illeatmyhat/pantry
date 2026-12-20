@@ -1,0 +1,39 @@
+fdc_id: 171737
+slug: beef-australian-imported-wagyu-rib-small-end-rib-steak-roast-boneless-separable-lean-only-aust-marble-score-4-5-raw
+description: Beef, Australian, imported, Wagyu, rib, small end rib steak/roast,
+  boneless, separable lean only, Aust. marble score 4/5, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Wagyu ribeye
+    - Australian Wagyu rib roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported Australian Wagyu is sold at high-end butchers, gourmet grocers,
+      or ordered online.
+    - Domestic Wagyu or USDA Prime ribeye is a more available substitute.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、和牛、リブ、小端リブステーキ／ロースト、骨なし、赤身のみ、豪州マーブルスコア4/5、生
+  aliases:
+    - オージーワギュウ
+    - リブロース
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入オーストラリア産和牛は高級スーパーや精肉専門店、通販で扱われます。
+    - 国産和牛のリブロースで代用できます。
+zh-CN:
+  name: 牛肉、澳大利亚产、进口、和牛、肋部、小端肋眼牛排／烤肉、去骨、仅瘦肉、澳洲大理石纹评分4/5、生
+  aliases:
+    - 澳洲和牛肋眼
+    - 和牛眼肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口澳洲和牛多见于精品超市、进口超市或电商。
+    - 可用国产或其他高档眼肉牛排替代。

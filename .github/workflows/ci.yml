@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # The exact engines floor (proves require(ESM) works there) + latest
+        # LTS. 26 is the Current line (LTS Oct 2026) — a non-blocking canary so
+        # breakage surfaces before it becomes the recommended runtime.
+        node: ['22.12', '24']
+        include:
+          - node: '26'
+            canary: true
+    continue-on-error: ${{ matrix.canary == true }}
+    name: build (node ${{ matrix.node }})
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      # --ignore-scripts: dependency install hooks never run on CI (defense in
+      # depth — CI holds no publish credential, but the hygiene is free).
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      - run: npm test
+      # Generate the full module tree from the vendored, checksum-pinned zip —
+      # proves the "builds reproducibly in CI" claim, not just locally.
+      - run: npm run build
+      - run: npm run verify:types
+      # Guard the release path too: the four publish tarballs must keep
+      # building, and every export target in them must resolve to a shipped
+      # file (publint/attw OOM on the ~7,800-entry exports map; verify:exports
+      # is the O(n) stand-in — see docs/releasing.md).
+      - run: npm run build:packages
+      - run: npm run verify:exports
+      # Real ecosystem validators on a trimmed re-pack (they OOM on the full
+      # alias map; verify:exports covers the aliases they can't scale to).
+      - run: npm run verify:packaging

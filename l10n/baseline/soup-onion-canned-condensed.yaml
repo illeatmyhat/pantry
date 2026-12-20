@@ -1,0 +1,39 @@
+fdc_id: 171551
+slug: soup-onion-canned-condensed
+description: Soup, onion, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - condensed onion soup
+    - canned onion soup
+    - onion soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with one can of water before
+      serving.
+    - Can also be used undiluted as a seasoning base for roasts and casseroles.
+ja-JP:
+  name: スープ、オニオン、缶詰、濃縮
+  aliases:
+    - オニオンスープ缶
+    - 濃縮オニオンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - キャンベルなどの濃縮缶スープは輸入食品店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - 同量の水で薄めて使用します。
+zh-CN:
+  name: 汤，洋葱，罐装，浓缩
+  aliases:
+    - 浓缩洋葱汤罐头
+    - 洋葱浓汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 浓缩洋葱汤罐头在国内普通超市较少见，可在进口超市或会员店（如山姆会员商店）的进口食品区找到。
+    - 也可通过跨境电商购买。

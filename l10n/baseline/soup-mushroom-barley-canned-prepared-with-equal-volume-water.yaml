@@ -1,0 +1,37 @@
+fdc_id: 172914
+slug: soup-mushroom-barley-canned-prepared-with-equal-volume-water
+description: Soup, mushroom barley, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - mushroom barley soup
+    - canned mushroom barley soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; simply add an equal volume of water and
+      heat to prepare.
+    - Look for it near other condensed soups.
+ja-JP:
+  name: スープ、マッシュルームと大麦、缶詰、同量の水で調製済み
+  aliases:
+    - マッシュルーム麦スープ
+    - きのこと大麦のスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手可能です。国内では類似品が少ないため、乾燥スープの素や手作りで代用することが多いです。
+zh-CN:
+  name: 汤，蘑菇大麦汤，罐装，加等量水冲调
+  aliases:
+    - 蘑菇大麦汤
+    - 蘑菇麦仁汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商购买。
+    - 也可用国产蘑菇汤罐头加大麦自制代替。

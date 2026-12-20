@@ -1,0 +1,41 @@
+fdc_id: 170106
+slug: peppers-hot-chili-red-raw
+description: Peppers, hot chili, red, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - red chili pepper
+    - hot red pepper
+    - red chile pepper
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the fresh produce section, often near jalapeños and other hot
+      peppers.
+    - Dried red chilies are a common substitute if fresh are unavailable.
+ja-JP:
+  name: 唐辛子、辛味、赤、生
+  aliases:
+    - 赤唐辛子
+    - 鷹の爪（生）
+    - レッドチリ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で購入できます。
+    - 乾燥赤唐辛子や一味唐辛子で代用可能です。
+zh-CN:
+  name: 辣椒，红色，辣，新鲜
+  aliases:
+    - 红辣椒
+    - 红尖椒
+    - 小红椒
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可直接购买，通常与青辣椒摆放在一起。
+    - 若无新鲜红辣椒，可用干红辣椒代替。

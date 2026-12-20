@@ -1,0 +1,27 @@
+fdc_id: 169030
+slug: carrabba-s-italian-grill-lasagne
+description: CARRABBA'S ITALIAN GRILL, lasagne
+category: Restaurant Foods
+brand: CARRABBA'S ITALIAN GRILL
+en-US:
+  aliases:
+    - lasagna
+  errand: null
+  notes:
+    - This is a menu item from the Carrabba's Italian Grill restaurant chain and
+      is not sold at retail.
+ja-JP:
+  name: カラバズ・イタリアン・グリル、ラザニア
+  aliases:
+    - ラザニア
+  errand: null
+  notes:
+    - カラバズ・イタリアン・グリルというレストランのメニュー品で、店頭では販売されていません。
+zh-CN:
+  name: 卡拉巴意大利餐厅，千层面
+  aliases:
+    - 千层面
+    - 意式千层面
+  errand: null
+  notes:
+    - 这是卡拉巴意大利餐厅的餐厅菜品，零售商店不售卖。

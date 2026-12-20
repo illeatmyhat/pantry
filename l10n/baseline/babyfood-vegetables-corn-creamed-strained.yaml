@@ -1,0 +1,35 @@
+fdc_id: 172280
+slug: babyfood-vegetables-corn-creamed-strained
+description: Babyfood, vegetables, corn, creamed, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food creamed corn
+    - strained corn baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouched purees.
+ja-JP:
+  name: ベビーフード、野菜、コーン、クリーム状、裏ごし
+  aliases:
+    - ベビーフード コーン
+    - コーンの裏ごし(離乳食)
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 裏ごしコーンの瓶詰やレトルトで代用できます。
+zh-CN:
+  name: 婴儿食品、蔬菜、玉米、奶油状、过滤
+  aliases:
+    - 婴儿玉米泥
+    - 奶油玉米泥(辅食)
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的婴儿辅食区可找到瓶装或袋装玉米泥。

@@ -1,0 +1,42 @@
+fdc_id: 173157
+slug: snacks-peas-roasted-wasabi-flavored
+description: Snacks, peas, roasted, wasabi-flavored
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - wasabi peas
+    - roasted wasabi peas
+    - crunchy wasabi peas
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle or sometimes the international/Asian foods aisle
+      of most supermarkets.
+    - A common substitute is wasabi-flavored almonds or other wasabi-seasoned
+      snack nuts.
+ja-JP:
+  name: スナック、えんどう豆、ローストされた、わさび味
+  aliases:
+    - わさびグリーンピース
+    - わさびえんどう豆
+    - ワサビピーズ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで広く販売されています。
+    - おつまみコーナーにも並んでいることがあります。
+zh-CN:
+  name: 零食，豌豆，烤制，芥末味
+  aliases:
+    - 芥末豌豆
+    - 青豆零食
+    - 芥末青豆
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或进口食品区均可找到。
+    - 常见替代品为芥末味坚果或其他辛辣口味豆类零食。

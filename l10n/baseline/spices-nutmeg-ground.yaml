@@ -1,0 +1,38 @@
+fdc_id: 171326
+slug: spices-nutmeg-ground
+description: Spices, nutmeg, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground nutmeg
+    - nutmeg
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle; sold in small jars or tins.
+    - Whole nutmeg freshly grated on a microplane is a close substitute with
+      brighter flavor.
+ja-JP:
+  name: スパイス、ナツメグ、粉末
+  aliases:
+    - ナツメグパウダー
+    - 粉末ナツメグ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで小瓶入りで販売されています。
+    - ホールナツメグをすりおろして代用することもできます。
+zh-CN:
+  name: 香料，肉豆蔻，磨碎
+  aliases:
+    - 肉豆蔻粉
+    - 豆蔻粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或香料货架可找到瓶装产品。
+    - 可用现磨整粒肉豆蔻代替，香气更为鲜活。

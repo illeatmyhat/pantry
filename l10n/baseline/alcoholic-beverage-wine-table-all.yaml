@@ -1,0 +1,42 @@
+fdc_id: 173185
+slug: alcoholic-beverage-wine-table-all
+description: Alcoholic beverage, wine, table, all
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - table wine
+    - dinner wine
+    - house wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets and liquor stores; labeled by
+      varietal or blend.
+    - "'Table wine' refers to standard-strength still wine (typically 8–14%
+      ABV), as opposed to fortified or sparkling."
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、全種
+  aliases:
+    - テーブルワイン
+    - 食卓ワイン
+    - ハウスワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのお酒売り場やリカーショップで購入できます。
+    - テーブルワインとは、強化ワインやスパークリングワインを除いた一般的なスティルワイン（アルコール度数約8〜14%）の総称です。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、全类
+  aliases:
+    - 餐酒
+    - 佐餐葡萄酒
+    - 日常葡萄酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市的酒水区通常有售，按品种或混酿标注。
+    - "'餐酒'指酒精度约8–14%的普通静止葡萄酒，区别于加强型或起泡型葡萄酒。"

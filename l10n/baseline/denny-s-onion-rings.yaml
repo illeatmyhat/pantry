@@ -1,0 +1,26 @@
+fdc_id: 169844
+slug: denny-s-onion-rings
+description: DENNY'S, onion rings
+category: Restaurant Foods
+brand: DENNY'S
+en-US:
+  aliases:
+    - onion rings
+  errand: null
+  notes:
+    - This is a restaurant menu item from Denny's, not a retail product. Frozen
+      onion rings are sold in supermarket freezer sections as a substitute.
+ja-JP:
+  name: デニーズ、オニオンリング
+  aliases:
+    - オニオンリング
+  errand: null
+  notes:
+    - デニーズのレストランメニューであり、市販品ではありません。冷凍オニオンリングはスーパーの冷凍食品コーナーで代用品として入手できます。
+zh-CN:
+  name: 丹尼斯（DENNY'S），洋葱圈
+  aliases:
+    - 洋葱圈
+  errand: null
+  notes:
+    - 这是丹尼斯餐厅的菜单食品，并非零售商品。超市冷冻区有售冷冻洋葱圈可作替代。

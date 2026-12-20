@@ -1,0 +1,39 @@
+fdc_id: 171123
+slug: chicken-broilers-or-fryers-rotisserie-original-seasoning-breast-meat-and-skin-cooked
+description: Chicken, broilers or fryers, rotisserie, original seasoning,
+  breast, meat and skin, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken breast
+    - rotisserie chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold hot at the deli or prepared-foods counter as whole rotisserie
+      chickens.
+    - Buy a whole rotisserie chicken and use the breast portion.
+ja-JP:
+  name: 鶏肉、ブロイラー（若鶏）、ロティサリー、オリジナルシーズニング、胸肉、肉と皮、調理済み
+  aliases:
+    - ロティサリーチキン
+    - ローストチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで丸鶏のロティサリーチキンとして売られています。
+    - 入手しにくい場合はサラダチキンや市販のローストチキンで代用できます。
+zh-CN:
+  name: 鸡肉，肉用仔鸡，电烤（转烤），原味调味，鸡胸，肉带皮，熟
+  aliases:
+    - 烤鸡
+    - 电烤鸡胸
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区作为整只烤鸡出售。
+    - 也可买整只烤鸡取胸肉食用。

@@ -1,0 +1,38 @@
+fdc_id: 174294
+slug: peanut-butter-smooth-includes-foods-for-usda-s-food-distribution-program
+description: Peanut Butter, smooth (Includes foods for USDA's Food Distribution Program)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - creamy peanut butter
+    - smooth peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the peanut butter and jelly aisle of any supermarket.
+    - Look for 'creamy' or 'smooth' on the label.
+ja-JP:
+  name: ピーナッツバター、なめらかタイプ（米国農務省食料配給プログラム対象食品を含む）
+  aliases:
+    - ピーナッツバター（クリーミー）
+    - スムースピーナッツバター
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのジャム・スプレッドコーナーで販売されています。
+    - 「クリーミー」または「スムース」と表示されたものを選んでください。
+zh-CN:
+  name: 花生酱，顺滑型（含美国农业部食品分发计划用食品）
+  aliases:
+    - 花生酱
+    - 细滑花生酱
+    - 奶油花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市的酱料或烘焙食品区通常可以找到顺滑花生酱。
+    - 也可在进口商品区找到部分进口品牌。

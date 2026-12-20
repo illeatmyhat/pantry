@@ -1,0 +1,42 @@
+fdc_id: 168881
+slug: rice-white-short-grain-enriched-uncooked
+description: Rice, white, short-grain, enriched, uncooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - short-grain white rice
+    - sushi rice
+    - short-grain rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle; labeled 'sushi rice' or 'short-grain
+      rice' at most supermarkets.
+    - Calrose-style medium-grain rice is a common substitute if short-grain is
+      unavailable.
+ja-JP:
+  name: 米、白米、短粒種、強化米、未調理
+  aliases:
+    - 短粒米
+    - うるち米
+    - 白米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの精米・米売り場で広く販売されています。
+    - コシヒカリやあきたこまちなど国産短粒種が一般的です。
+zh-CN:
+  name: 大米，白米，短粒米，强化米，未煮熟
+  aliases:
+    - 短粒米
+    - 粳米
+    - 白米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可轻松找到，通常按品种（如东北粳米）销售。
+    - 圆粒粳米与此最为接近，可直接替代。

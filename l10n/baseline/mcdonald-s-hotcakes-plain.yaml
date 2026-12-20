@@ -1,0 +1,28 @@
+fdc_id: 173299
+slug: mcdonald-s-hotcakes-plain
+description: McDONALD'S, Hotcakes (plain)
+category: Fast Foods
+brand: McDonald's
+en-US:
+  aliases:
+    - McDonald's pancakes
+    - hotcakes
+  errand: null
+  notes:
+    - Menu item sold only at McDonald's restaurants; not a retail product.
+ja-JP:
+  name: マクドナルド、ホットケーキ（プレーン）
+  aliases:
+    - マックのホットケーキ
+    - パンケーキ
+  errand: null
+  notes:
+    - マクドナルド店舗で提供されるメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 麦当劳、热香饼（原味）
+  aliases:
+    - 麦当劳松饼
+    - 热香饼
+  errand: null
+  notes:
+    - 麦当劳餐厅供应的菜单食品，零售渠道无售。

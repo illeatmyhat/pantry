@@ -1,0 +1,42 @@
+fdc_id: 169389
+slug: cauliflower-green-raw
+description: Cauliflower, green, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green cauliflower
+    - broccoflower
+    - romanesco cauliflower
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for it in the produce section alongside regular cauliflower and
+      broccoli, especially in fall and winter months.
+    - If unavailable, white cauliflower or broccoli can substitute in most
+      recipes.
+ja-JP:
+  name: カリフラワー、グリーン、生
+  aliases:
+    - グリーンカリフラワー
+    - ブロッコフラワー
+    - ロマネスコ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やデパ地下の野菜売り場で見かけることがあります。
+    - 手に入らない場合は通常の白いカリフラワーやブロッコリーで代用できます。
+zh-CN:
+  name: 花椰菜，绿色，生
+  aliases:
+    - 绿花椰菜
+    - 绿菜花
+    - 宝塔花菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区或有机/进口超市较易找到，也可在网上生鲜平台购买。
+    - 不易购得时可用普通白花椰菜或西兰花代替。

@@ -1,0 +1,43 @@
+fdc_id: 174160
+slug: beverages-chocolate-flavor-beverage-mix-for-milk-powder-with-added-nutrients-prepared-with-whole-milk
+description: Beverages, chocolate-flavor beverage mix for milk, powder, with
+  added nutrients, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate milk mix
+    - cocoa powder drink mix
+    - chocolate beverage mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find powdered chocolate drink mixes in the beverages or breakfast aisle
+      near other instant drink mixes.
+    - Prepared by mixing the powder with whole milk; sold dry — look for the
+      powder, not the finished drink.
+ja-JP:
+  name: 飲料、チョコレート風味飲料ミックス（牛乳用、粉末、栄養素添加）、全乳で調製したもの
+  aliases:
+    - ミロ
+    - チョコレートドリンクミックス
+    - ココアパウダーミックス
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 粉末タイプのチョコレートドリンクミックスは、飲料コーナーやシリアル・調製粉乳売り場付近で販売されています。
+    - 牛乳に溶かして飲む商品で、粉末の状態で販売されています。
+zh-CN:
+  name: 饮料、巧克力风味牛奶饮料粉（添加营养素）、与全脂牛奶调配
+  aliases:
+    - 巧克力牛奶粉
+    - 朱古力冲调粉
+    - 可可饮料粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冲调饮品货架上可找到此类粉末产品。
+    - 需用全脂牛奶冲调，购买时请选购粉末形式的产品。

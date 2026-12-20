@@ -1,0 +1,37 @@
+fdc_id: 170948
+slug: babyfood-fruit-applesauce-and-apricots-junior
+description: Babyfood, fruit, applesauce and apricots, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - applesauce and apricots baby food
+    - apple apricot baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, usually in jars or pouches.
+    - '"Junior" indicates a stage 3 texture for older infants.'
+ja-JP:
+  name: ベビーフード、果物、アップルソースとアプリコット、ジュニア
+  aliases:
+    - りんごとあんずのベビーフード
+    - ベビーフード 果物
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食売り場にあります。
+    - 「ジュニア」は月齢の進んだ赤ちゃん向けの粗めの食感です。
+zh-CN:
+  name: 婴儿食品，水果，苹果泥与杏，较大婴儿装
+  aliases:
+    - 苹果杏泥婴儿辅食
+    - 婴儿果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到。
+    - '"较大婴儿装"指质地较粗、适合月龄稍大宝宝的产品。'

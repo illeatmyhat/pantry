@@ -1,0 +1,41 @@
+fdc_id: 168429
+slug: lettuce-butterhead-includes-boston-and-bibb-types-raw
+description: Lettuce, butterhead (includes boston and bibb types), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - butterhead lettuce
+    - Boston lettuce
+    - Bibb lettuce
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find it loose or in small heads in the produce section; sometimes sold as
+      a living plant in a plastic clamshell with roots attached.
+    - Butter lettuce is a good substitute if the specific variety (Boston vs.
+      Bibb) doesn't matter.
+ja-JP:
+  name: レタス、バターヘッド（ボストンおよびビブタイプを含む）、生
+  aliases:
+    - バターヘッドレタス
+    - ボストンレタス
+    - ビブレタス
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 大型スーパーや輸入食材店の野菜売り場で見かけることがあります。国内ではサニーレタスやサラダ菜が代替として使われることが多いです。
+zh-CN:
+  name: 生菜，奶油生菜（包括波士顿型和碧波型），生
+  aliases:
+    - 奶油生菜
+    - 波士顿生菜
+    - 碧波生菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区偶有售卖，进口超市或精品超市更易找到。
+    - 可用普通结球生菜或散叶生菜代替。

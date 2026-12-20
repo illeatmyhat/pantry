@@ -1,0 +1,38 @@
+fdc_id: 167590
+slug: andrea-s-gluten-free-soft-dinner-roll
+description: Andrea's, Gluten Free Soft Dinner Roll
+category: Baked Products
+brand: Andrea's
+en-US:
+  aliases:
+    - gluten-free dinner roll
+    - gluten-free soft roll
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - Found at gluten-free specialty bakeries or natural food stores;
+      occasionally stocked in the gluten-free section of larger supermarkets.
+    - Check the freezer section or fresh bakery area depending on the retailer.
+ja-JP:
+  name: Andrea's、グルテンフリー ソフトディナーロール
+  aliases:
+    - グルテンフリーディナーロール
+    - グルテンフリーロールパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 自然食品店や輸入食品店のグルテンフリーコーナーで取り扱いがある場合があります。
+    - 冷凍品として販売されていることもあります。
+zh-CN:
+  name: Andrea's，无麸质软晚餐面包卷
+  aliases:
+    - 无麸质餐包
+    - 无麸质软面包卷
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在进口超市或健康食品专卖店的无麸质专区找到。
+    - 部分门店冷冻区也有售。

@@ -1,0 +1,42 @@
+fdc_id: 172449
+slug: tofu-soft-prepared-with-calcium-sulfate-and-magnesium-chloride-nigari
+description: Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soft tofu
+    - silken tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Often found in the refrigerated produce section near other tofu varieties;
+      some brands are shelf-stable and stocked in the international or Asian
+      foods aisle.
+    - Firm tofu can substitute in most cooked dishes, though the texture will be
+      less delicate.
+ja-JP:
+  name: 豆腐、絹ごし、硫酸カルシウムと塩化マグネシウム（にがり）で凝固
+  aliases:
+    - 絹ごし豆腐
+    - 絹豆腐
+    - にがり豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーに広く流通しています。
+    - 木綿豆腐で代用できますが、食感はやや硬くなります。
+zh-CN:
+  name: 豆腐，嫩豆腐，以硫酸钙和氯化镁（卤水）制成
+  aliases:
+    - 嫩豆腐
+    - 内酯豆腐
+    - 软豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 各大超市豆制品区均有销售，通常有盒装或散装两种形式。
+    - 可用内酯豆腐（葡萄糖酸内酯豆腐）代替，口感更细嫩。

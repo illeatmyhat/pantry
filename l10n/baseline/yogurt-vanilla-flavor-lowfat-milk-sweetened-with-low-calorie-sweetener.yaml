@@ -1,0 +1,42 @@
+fdc_id: 173463
+slug: yogurt-vanilla-flavor-lowfat-milk-sweetened-with-low-calorie-sweetener
+description: Yogurt, vanilla flavor, lowfat milk, sweetened with low calorie sweetener
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - vanilla yogurt
+    - light vanilla yogurt
+    - low-fat vanilla yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section of the dairy aisle; look for labels saying
+      'light' or 'diet' indicating low-calorie sweeteners like aspartame or
+      sucralose.
+    - A full-fat or regular low-fat vanilla yogurt can substitute if the
+      calorie-sweetener aspect is not critical.
+ja-JP:
+  name: ヨーグルト、バニラ風味、低脂肪乳使用、低カロリー甘味料で加糖
+  aliases:
+    - バニラヨーグルト
+    - 低脂肪バニラヨーグルト
+    - ライトヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されています。低カロリー甘味料使用タイプは「カロリーオフ」「シュガーレス」と表示されていることが多いです。
+    - 日本では同タイプの製品が広く流通しており、代替品も見つけやすいです。
+zh-CN:
+  name: 酸奶，香草口味，低脂牛奶，以低卡路里甜味剂加糖
+  aliases:
+    - 香草酸奶
+    - 低脂香草酸奶
+    - 代糖酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的酸奶货架上可找到，注意查看标签上标有

@@ -1,0 +1,40 @@
+fdc_id: 172741
+slug: crackers-matzo-egg
+description: Crackers, matzo, egg
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - egg matzo
+    - egg matzah
+    - egg matzos
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found in the kosher or international aisle at most supermarkets,
+      especially around Passover season.
+    - Egg matzo is richer and slightly sweeter than plain matzo; not considered
+      kosher for Passover by all traditions.
+ja-JP:
+  name: クラッカー、マッツォ、エッグ
+  aliases:
+    - エッグマッツォ
+    - 卵入りマッツァ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - コーシャー食品を扱う輸入食品店やオンラインショップで入手できます。
+    - プレーンのマッツォより風味が豊かです。
+zh-CN:
+  name: 饼干，无酵饼，鸡蛋
+  aliases:
+    - 鸡蛋马扎饼
+    - 鸡蛋无酵饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或网购平台的进口食品区找到。
+    - 比普通无酵饼口感更丰富，略带甜味。

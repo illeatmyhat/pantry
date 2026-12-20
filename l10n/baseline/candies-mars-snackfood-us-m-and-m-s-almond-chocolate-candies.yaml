@@ -1,0 +1,35 @@
+fdc_id: 168108
+slug: candies-mars-snackfood-us-m-and-m-s-almond-chocolate-candies
+description: Candies, MARS SNACKFOOD US, M&M's Almond Chocolate Candies
+category: Sweets
+brand: M&M's
+en-US:
+  aliases:
+    - M&M's Almond
+    - Almond M&M's
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle; almond variety is seasonal or harder to find
+      than peanut or plain.
+ja-JP:
+  name: キャンディー、マーススナックフード US、M&M'sアーモンドチョコレートキャンディー
+  aliases:
+    - M&M'sアーモンド
+    - アーモンドM&M's
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や大型スーパーの輸入菓子コーナーで見かける。アーモンド味はピーナッツやミルクより入手しにくい。
+zh-CN:
+  name: 糖果，玛氏零食美国，M&M's杏仁巧克力豆
+  aliases:
+    - M&M's杏仁巧克力豆
+    - 杏仁版M&M豆
+  errand:
+    store: online
+    section: international
+  notes:
+    - 普通超市多见花生味和牛奶味，杏仁味较少，通常需在进口超市或电商购买。

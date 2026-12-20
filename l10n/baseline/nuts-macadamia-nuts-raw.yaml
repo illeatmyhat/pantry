@@ -1,0 +1,40 @@
+fdc_id: 170178
+slug: nuts-macadamia-nuts-raw
+description: Nuts, macadamia nuts, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - macadamia nuts
+    - raw macadamias
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find raw (unsalted, unroasted) macadamia nuts in the snack nut aisle or
+      bulk bins.
+    - If unavailable raw, roasted macadamias are a close substitute for eating;
+      for baking, raw is preferable.
+ja-JP:
+  name: ナッツ、マカダミアナッツ、生
+  aliases:
+    - マカダミアナッツ
+    - 生マカダミアナッツ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのナッツ・乾物コーナーで販売されていることが多いですが、生（ローストなし）タイプは取り扱いが少ない場合があります。
+    - ローストタイプはほぼどこでも入手できますが、生タイプは製菓材料店やオンラインでも探せます。
+zh-CN:
+  name: 坚果，澳洲坚果，生
+  aliases:
+    - 夏威夷果
+    - 澳洲坚果
+    - macadamia果仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 生（未烤）夏威夷果可在超市坚果零食区或进口食品区找到。
+    - 若找不到生的，烘焙坚果区的原味烤制款可作为替代。

@@ -1,0 +1,39 @@
+fdc_id: 171950
+slug: fish-burbot-raw
+description: Fish, burbot, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - burbot
+    - freshwater cod
+    - eelpout
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Burbot is a freshwater fish rarely sold in ordinary supermarkets; check
+      specialty fishmongers or regions where it's caught.
+    - Cod, ling, or other mild white fish can substitute.
+ja-JP:
+  name: 魚、カワメンタイ（ブラウン）、生
+  aliases:
+    - カワメンタイ
+    - 淡水タラ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本の店頭ではほとんど流通しないため、入手はオンラインや専門店に限られます。
+    - 白身魚のタラなどで代用できます。
+zh-CN:
+  name: 鱼，江鳕，生
+  aliases:
+    - 江鳕
+    - 淡水鳕鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 江鳕在普通超市极少见，通常需到专门水产店或网购。
+    - 可用鳕鱼等白肉鱼替代。

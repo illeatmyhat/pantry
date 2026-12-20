@@ -1,0 +1,37 @@
+fdc_id: 175135
+slug: fish-salmon-chum-canned-drained-solids-with-bone
+description: Fish, salmon, chum, canned, drained solids with bone
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned salmon
+    - canned chum salmon
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near tuna.
+    - The soft bones are edible and a good calcium source.
+ja-JP:
+  name: 魚、サケ、シロザケ、缶詰、汁を切った固形分、骨入り
+  aliases:
+    - 鮭の水煮缶
+    - サケ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - ツナ缶の近くの缶詰コーナーにあります。
+    - 骨ごと食べられカルシウム源になります。
+zh-CN:
+  name: 鱼，鲑鱼，大马哈鱼，罐装，沥干固形物含骨
+  aliases:
+    - 三文鱼罐头
+    - 大马哈鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区金枪鱼罐头附近可以找到。
+    - 罐头中的鱼骨较软可食用，是补钙来源。

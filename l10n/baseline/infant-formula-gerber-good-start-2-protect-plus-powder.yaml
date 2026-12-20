@@ -1,0 +1,36 @@
+fdc_id: 169787
+slug: infant-formula-gerber-good-start-2-protect-plus-powder
+description: Infant formula, GERBER, GOOD START 2, PROTECT PLUS, powder
+category: Baby Foods
+brand: GERBER
+en-US:
+  aliases:
+    - baby formula
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside diapers and baby food.
+ja-JP:
+  name: 乳児用調製粉乳、GERBER、GOOD START 2、PROTECT PLUS、粉末
+  aliases:
+    - 粉ミルク
+    - 乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この海外ブランドは輸入品で、通常は通販で購入します。
+    - 国産の粉ミルクはドラッグストアやスーパーのベビー用品売り場で入手できます。
+zh-CN:
+  name: 婴儿配方奶粉，GERBER（嘉宝），GOOD START 2，PROTECT PLUS，粉状
+  aliases:
+    - 婴儿奶粉
+    - 配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 该品牌为进口产品，通常通过跨境电商购买。
+    - 本土超市的母婴区有国产及常见进口婴儿奶粉可供替代。

@@ -1,0 +1,41 @@
+fdc_id: 170076
+slug: dock-raw
+description: Dock, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sorrel
+    - sour dock
+    - garden sorrel
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for dock or sorrel at farmers markets, natural food stores, or
+      specialty grocers — it is rarely stocked at conventional supermarkets.
+    - Sorrel (Rumex acetosa) is a close relative and common substitute.
+ja-JP:
+  name: ドック（スイバ）、生
+  aliases:
+    - スイバ
+    - ギシギシ
+    - ソレル
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではほとんど見かけず、自然食品店や農産物直売所で入手できることがあります。
+    - ソレルや近縁のスイバ類が代替品として使えます。
+zh-CN:
+  name: 酸模，生
+  aliases:
+    - 酸模
+    - 野菠菜
+    - 山菠菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较难找到，可在部分有机食品店或农贸市场购得。
+    - 菠菜可作为口感上的替代品，但酸味有所不同。

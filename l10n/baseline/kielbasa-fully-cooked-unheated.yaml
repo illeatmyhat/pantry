@@ -1,0 +1,35 @@
+fdc_id: 173879
+slug: kielbasa-fully-cooked-unheated
+description: Kielbasa, fully cooked, unheated
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - kielbasa
+    - Polish sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-cooked in the refrigerated sausage or deli case near other
+      smoked sausages like kielbasa and andouille.
+ja-JP:
+  name: キルバサ（ポーランド風ソーセージ）、加熱済み、未加温
+  aliases:
+    - ポーランドソーセージ
+    - キルバサ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - スーパーのハム・ソーセージ売り場で、加熱済みの太めのスモークソーセージとして見つかります。
+zh-CN:
+  name: 波兰熏肠（kielbasa），全熟，未加热
+  aliases:
+    - 波兰香肠
+    - 熏肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市的冷藏香肠区可找到，普通超市可用其他粗款熏肠或火腿肠替代。

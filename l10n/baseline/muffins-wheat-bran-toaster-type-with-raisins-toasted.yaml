@@ -1,0 +1,40 @@
+fdc_id: 175046
+slug: muffins-wheat-bran-toaster-type-with-raisins-toasted
+description: Muffins, wheat bran, toaster-type with raisins, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - bran muffin with raisins
+    - wheat bran raisin toaster muffin
+    - raisin bran muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for toaster-style bran muffins in the bread or breakfast pastry aisle
+      near English muffins and toaster pastries.
+    - If unavailable, regular wheat bran muffins with raisins from the bakery
+      section are a close substitute.
+ja-JP:
+  name: マフィン、小麦ブラン、トースター用・レーズン入り、トースト済み
+  aliases:
+    - ふすまマフィン（レーズン入り）
+    - ブランマフィン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では一般的なスーパーでの取り扱いは少ないため、製菓材料店や輸入食品専門店をご利用ください。
+zh-CN:
+  name: 松饼，小麦麸，烤面包机型含葡萄干，已烤制
+  aliases:
+    - 麸皮葡萄干松饼
+    - 全麦麸松饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 此类烤面包机型麸皮松饼在国内较少见，可在进口超市或山姆会员店的烘焙区寻找。
+    - 也可在跨境电商平台上购买。

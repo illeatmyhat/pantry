@@ -1,0 +1,36 @@
+fdc_id: 168461
+slug: soybeans-mature-seeds-sprouted-cooked-stir-fried
+description: Soybeans, mature seeds, sprouted, cooked, stir-fried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - stir-fried soybean sprouts
+    - cooked soybean sprouts
+    - soy sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh soybean sprouts in the produce section, often near other bean
+      sprouts. Mung bean sprouts are a widely available substitute.
+ja-JP:
+  name: 大豆、完熟種子、もやし、加熱調理済み、炒め
+  aliases:
+    - 大豆もやし炒め
+    - 炒り大豆もやし
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 大豆もやしは野菜売り場で販売されています。炒め調理済みのものはお惣菜コーナーで見つかることもあります。
+zh-CN:
+  name: 大豆，成熟种子，豆芽，熟制，炒制
+  aliases:
+    - 炒黄豆芽
+    - 大豆芽菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 黄豆芽在超市蔬菜区或农贸市场均有售。也可用绿豆芽代替，口感略有不同。

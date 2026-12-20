@@ -1,0 +1,33 @@
+fdc_id: 168200
+slug: plantains-yellow-fried-latino-restaurant
+description: Plantains, yellow, fried, Latino restaurant
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - fried sweet plantains
+    - tostones amarillos
+    - maduros
+  errand: null
+  notes:
+    - This is a restaurant-prepared dish; buy ripe yellow plantains in the
+      produce section and fry them at home.
+    - Frozen pre-fried sweet plantains are available in the freezer aisle at
+      many supermarkets as a shortcut.
+ja-JP:
+  name: プランテン（バナナの一種）、熟した黄色、揚げ調理済み、ラテン系レストラン提供品
+  aliases:
+    - 揚げプランテン
+  errand: null
+  notes:
+    - これはレストランの調理済み料理です。生の黄熟プランテンは輸入食材店などで入手可能で、自宅で揚げ調理できます。
+    - 冷凍の揚げプランテンはオンラインや一部の輸入食品店でも見つかることがあります。
+zh-CN:
+  name: 大蕉，黄熟，油炸，拉丁餐厅出品
+  aliases:
+    - 炸熟大蕉
+    - 炸甜大蕉
+  errand: null
+  notes:
+    - 此为餐厅制作的菜肴，零售门店不直接出售成品。
+    - 可在进口超市或电商平台购买新鲜黄熟大蕉，自行在家油炸制作。

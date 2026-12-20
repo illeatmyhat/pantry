@@ -1,0 +1,37 @@
+fdc_id: 175058
+slug: crackers-standard-snack-type-regular-low-salt
+description: Crackers, standard snack-type, regular, low salt
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - snack crackers
+    - low sodium crackers
+    - low salt crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or crackers aisle of any supermarket. Look for
+      packaging labeled 'low sodium' or 'reduced salt'.
+ja-JP:
+  name: クラッカー、標準スナック型、レギュラー、低塩
+  aliases:
+    - スナッククラッカー
+    - 減塩クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。減塩タイプは健康食品コーナーに置かれることもあります。
+zh-CN:
+  name: 饼干，标准休闲型，普通，低盐
+  aliases:
+    - 低盐苏打饼干
+    - 低钠饼干
+    - 低盐零食饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在各大超市的饼干零食区可以找到。低盐款式也可能陈列于健康食品专区。

@@ -1,0 +1,36 @@
+fdc_id: 170661
+slug: ice-creams-breyers-98-percent-fat-free-vanilla
+description: Ice creams, BREYERS, 98% Fat Free Vanilla
+category: Sweets
+brand: BREYERS
+en-US:
+  aliases:
+    - 98% fat free vanilla ice cream
+    - low fat vanilla ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - In the frozen dessert aisle near regular ice cream.
+ja-JP:
+  name: アイスクリーム、BREYERS、98%脂肪カット バニラ
+  aliases:
+    - 低脂肪バニラアイス
+    - バニラアイスクリーム
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - 冷凍アイスコーナーにあります。
+    - この特定の輸入ブランドは入手しにくいため、国産の低脂肪バニラアイスで代用できます。
+zh-CN:
+  name: 冰淇淋，BREYERS（布雷尔斯），98%脱脂香草味
+  aliases:
+    - 低脂香草冰淇淋
+    - 香草味冰淇淋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻冰淇淋区可以找到。
+    - 此进口品牌不易购得，可用国产低脂香草冰淇淋替代。

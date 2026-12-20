@@ -1,0 +1,41 @@
+fdc_id: 167544
+slug: snacks-granola-bars-soft-uncoated-raisin
+description: Snacks, granola bars, soft, uncoated, raisin
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - raisin granola bar
+    - soft granola bar
+    - chewy granola bar with raisins
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack bar or cereal bar aisle of most supermarkets.
+    - Look near other chewy granola bars; oat-based bars with raisins are widely
+      available.
+ja-JP:
+  name: スナック、グラノーラバー、ソフト、コーティングなし、レーズン入り
+  aliases:
+    - レーズングラノーラバー
+    - チューイーグラノーラバー
+    - ソフトグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - 輸入食品店やコンビニでも取り扱いがあることがあります。
+zh-CN:
+  name: 零食，格兰诺拉燕麦棒，软质，无涂层，葡萄干
+  aliases:
+    - 葡萄干燕麦棒
+    - 软燕麦棒
+    - 葡萄干谷物棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市的零食或饼干区可以找到。
+    - 进口超市或大型商超的麦片零食区通常也有售。

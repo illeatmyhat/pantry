@@ -1,0 +1,40 @@
+fdc_id: 170166
+slug: nuts-chestnuts-chinese-boiled-and-steamed
+description: Nuts, chestnuts, chinese, boiled and steamed
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - boiled chestnuts
+    - steamed chestnuts
+    - Chinese chestnuts
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh Chinese chestnuts are available at Asian grocery stores, especially
+      in autumn; pre-cooked vacuum-packed versions can also be found there or
+      online.
+    - Japanese or Italian chestnuts can substitute in most recipes.
+ja-JP:
+  name: ナッツ類、栗、中国栗、ゆでおよび蒸し
+  aliases:
+    - 栗
+    - 蒸し栗
+    - ゆで栗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋季には青果売り場や農産物コーナーで生栗として販売されており、真空パックの蒸し栗はスーパーの乾物・菓子コーナーでも通年入手できます。
+zh-CN:
+  name: 坚果，板栗，中国栗，煮熟及蒸熟
+  aliases:
+    - 板栗
+    - 熟栗子
+    - 蒸栗子
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 超市水果区或坚果干货区通常有售，秋季为应季旺季；真空包装熟板栗全年可在超市零食或坚果货架找到。

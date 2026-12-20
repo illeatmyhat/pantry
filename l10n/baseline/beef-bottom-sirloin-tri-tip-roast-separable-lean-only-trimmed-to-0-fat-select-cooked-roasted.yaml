@@ -1,0 +1,38 @@
+fdc_id: 174773
+slug: beef-bottom-sirloin-tri-tip-roast-separable-lean-only-trimmed-to-0-fat-select-cooked-roasted
+description: Beef, bottom sirloin, tri-tip roast, separable lean only, trimmed
+  to 0" fat, select, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - tri-tip
+    - tri-tip roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter, often labeled tri-tip roast.
+    - Most common in West Coast supermarkets; ask a butcher if not displayed.
+ja-JP:
+  name: 牛肉、ボトムサーロイン、トライチップロースト、赤身のみ、脂肪0インチに整形、セレクト、加熱、ロースト
+  aliases:
+    - トライチップ
+    - 牛もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - この部位は日本ではあまり流通しておらず、輸入肉店や精肉専門店で取り寄せが必要な場合がある。
+    - 代用として牛ももやランプの塊肉が使える。
+zh-CN:
+  name: 牛肉、下后腰脊、三角尖肉烤肉、仅瘦肉、修整至0英寸脂肪、Select级、烹制、烤
+  aliases:
+    - 三角尖肉
+    - 牛三角肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 该部位在国内不常见，多在进口超市或专业肉铺购买。
+    - 可用牛后腿或臀肉整块替代。

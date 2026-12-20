@@ -1,0 +1,40 @@
+fdc_id: 174289
+slug: hummus-commercial
+description: Hummus, commercial
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - hummus
+    - store-bought hummus
+    - chickpea dip
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated deli or prepared foods section near other dips
+      and spreads.
+    - Also sometimes shelved in the international or condiments aisle in
+      shelf-stable form.
+ja-JP:
+  name: フムス、市販品
+  aliases:
+    - フムス
+    - ひよこ豆ディップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - 見当たらない場合はオンラインショッピングでの購入が確実です。
+zh-CN:
+  name: 鹰嘴豆泥，商业成品
+  aliases:
+    - 鹰嘴豆泥
+    - 胡姆斯
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或会员制超市（如山姆会员店）的进口食品区可以找到。
+    - 也可通过跨境电商平台购买。

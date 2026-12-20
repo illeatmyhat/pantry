@@ -1,0 +1,37 @@
+fdc_id: 170928
+slug: spices-marjoram-dried
+description: Spices, marjoram, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried marjoram
+    - marjoram
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle; often sold ground or as dried leaves.
+    - Dried oregano is the closest substitute if marjoram is unavailable.
+ja-JP:
+  name: スパイス、マジョラム、乾燥
+  aliases:
+    - マジョラム
+    - 乾燥マジョラム
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイスコーナーで乾燥ハーブとして販売されています。
+    - 手に入らない場合はドライオレガノで代用できます。
+zh-CN:
+  name: 香料，马郁兰，干燥
+  aliases:
+    - 干马郁兰
+    - 马郁兰
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 国内普通超市较少见，建议在进口超市或网购购买。
+    - 可用干牛至（俄勒冈草）代替。

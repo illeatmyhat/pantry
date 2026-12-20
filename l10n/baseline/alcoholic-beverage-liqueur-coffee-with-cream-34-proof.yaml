@@ -1,0 +1,40 @@
+fdc_id: 175098
+slug: alcoholic-beverage-liqueur-coffee-with-cream-34-proof
+description: Alcoholic beverage, liqueur, coffee with cream, 34 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - coffee cream liqueur
+    - cream liqueur
+    - Irish cream-style liqueur
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Find it in the liquor or beer/wine/spirits aisle of most supermarkets or
+      at a liquor store.
+    - Common examples include Irish cream and coffee-cream style liqueurs; check
+      the liqueur section alongside amaretto and other flavored spirits.
+ja-JP:
+  name: アルコール飲料、リキュール、コーヒークリーム入り、34プルーフ
+  aliases:
+    - コーヒークリームリキュール
+    - クリームリキュール
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 酒類売り場のリキュールコーナーで取り扱いがあります。
+    - アイリッシュクリーム系のリキュールが代表的です。
+zh-CN:
+  name: 酒精饮料，利口酒，咖啡奶油口味，34普鲁夫
+  aliases:
+    - 咖啡奶油利口酒
+    - 奶油利口酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 可在大型超市或进口商品超市的洋酒区找到此类利口酒。
+    - 常见的爱尔兰奶油利口酒属于同类产品，可作参考。

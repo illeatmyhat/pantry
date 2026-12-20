@@ -1,0 +1,40 @@
+fdc_id: 171693
+slug: apples-dried-sulfured-stewed-with-added-sugar
+description: Apples, dried, sulfured, stewed, with added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried apples
+    - cooked dried apples
+    - sweetened dried apples
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned or jarred fruit aisle; some stores stock it near dried
+      fruits in the snack or baking section.
+    - You can make this at home by simmering sulfured dried apples with sugar
+      and water.
+ja-JP:
+  name: リンゴ、乾燥、硫黄処理、砂糖添加の煮物
+  aliases:
+    - ドライアップルの煮物
+    - 砂糖入り乾燥りんご煮
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーではあまり見かけないため、輸入食品店やオンラインでの購入が確実です。
+    - 硫黄処理済みのドライアップルは製菓材料店などで入手できる場合があります。
+zh-CN:
+  name: 苹果，干制，硫处理，炖煮，加糖
+  aliases:
+    - 炖干苹果
+    - 糖煮苹果干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，建议在进口超市或跨境电商平台购买。
+    - 可自行用硫处理苹果干加糖炖煮制作。

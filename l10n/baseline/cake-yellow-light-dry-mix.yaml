@@ -1,0 +1,37 @@
+fdc_id: 173244
+slug: cake-yellow-light-dry-mix
+description: Cake, yellow, light, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - yellow cake mix
+    - light yellow cake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry cake mixes.
+    - "'Light' indicates a reduced-calorie or lower-fat formulation; check
+      labels carefully as selection varies by store."
+ja-JP:
+  name: ケーキ、イエロー、ライト、ドライミックス
+  aliases:
+    - イエローケーキミックス
+    - 黄色いケーキの素
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店やオンラインで入手可能です。国内メーカーのスポンジケーキミックスで代用できる場合があります。
+zh-CN:
+  name: 蛋糕，黄色，低脂，干混合粉
+  aliases:
+    - 黄色蛋糕粉
+    - 黄蛋糕预拌粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般大型超市烘焙区较少见，可在进口超市或网购平台找到。
+    - 可用国产戚风蛋糕预拌粉代替，口感略有差异。

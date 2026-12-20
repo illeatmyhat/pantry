@@ -1,0 +1,38 @@
+fdc_id: 171691
+slug: apples-dried-sulfured-uncooked
+description: Apples, dried, sulfured, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried apples
+    - sulfured dried apples
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find them in the dried fruit and snack aisle; sometimes also stocked near
+      baking ingredients.
+    - Unsulfured dried apples can be substituted if you prefer no preservatives.
+ja-JP:
+  name: リンゴ、乾燥、亜硫酸処理、未調理
+  aliases:
+    - 乾燥リンゴ
+    - ドライアップル
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - ドライフルーツコーナーや製菓材料売り場で見つかります。
+    - 亜硫酸無添加のものも代用可能です。
+zh-CN:
+  name: 苹果，干制，硫磺熏制，未烹饪
+  aliases:
+    - 苹果干
+    - 硫磺干苹果
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 通常在超市的干果零食区或烘焙原料区可找到。
+    - 如不需要硫磺保色，可用无硫苹果干代替。

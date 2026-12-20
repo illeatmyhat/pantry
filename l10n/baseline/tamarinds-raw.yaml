@@ -1,0 +1,41 @@
+fdc_id: 167763
+slug: tamarinds-raw
+description: Tamarinds, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - tamarind
+    - fresh tamarind
+    - tamarind pods
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh tamarind pods in the produce section of Latin American, Indian,
+      or Asian grocery stores.
+    - Tamarind paste or concentrate is a widely available substitute at most
+      grocery stores in the international aisle.
+ja-JP:
+  name: タマリンド、生
+  aliases:
+    - タマリンド
+    - タマリンドの実
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - カルディやアジア系食料品店の青果コーナーで見つかることがあります。
+    - ペースト状のタマリンドはインド・東南アジア食材店でより入手しやすいです。
+zh-CN:
+  name: 罗望子，新鲜
+  aliases:
+    - 罗望子
+    - 酸角
+    - 酸豆
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 新鲜罗望子可在东南亚食材专卖店或进口超市的果蔬区找到。
+    - 罗望子膏或浓缩汁在各大电商平台上更容易购买。

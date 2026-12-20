@@ -1,0 +1,40 @@
+fdc_id: 170455
+slug: taro-tahitian-cooked-without-salt
+description: Taro, tahitian, cooked, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Tahitian taro
+    - giant taro
+    - ape
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for Tahitian taro (also called 'ape') at Pacific Islander or Asian
+      specialty grocery stores, distinct from common taro.
+    - Regular taro can substitute in most recipes but has a different texture
+      and flavor.
+ja-JP:
+  name: タロイモ（タヒチアン）、調理済み、塩なし
+  aliases:
+    - タヒチアンタロ
+    - アペ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - タヒチアンタロ（アペ）は一般のスーパーではほぼ入手困難で、輸入食材店や一部のアジア系食材店で探してください。
+    - 通常のタロイモで代用可能ですが、食感や風味が異なります。
+zh-CN:
+  name: 塔希提芋头，煮熟，不加盐
+  aliases:
+    - 大野芋
+    - 塔希提芋
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 塔希提芋头在普通超市较难找到，可前往东南亚食材专卖店或进口超市寻找。
+    - 普通芋头可作为替代品，但口感和风味有所不同。

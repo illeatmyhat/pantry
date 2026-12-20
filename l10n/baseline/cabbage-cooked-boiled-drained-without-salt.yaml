@@ -1,0 +1,39 @@
+fdc_id: 169976
+slug: cabbage-cooked-boiled-drained-without-salt
+description: Cabbage, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled cabbage
+    - cooked cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy a fresh head of green or savoy cabbage in the produce section and boil
+      at home.
+    - Napa cabbage or bok choy can substitute in many recipes.
+ja-JP:
+  name: キャベツ、調理済み、茹で、水切り、無塩
+  aliases:
+    - 茹でキャベツ
+    - ボイルキャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のキャベツを野菜売り場で購入し、自宅で茹でてください。
+    - ロールキャベツや炒め物にも使えます。
+zh-CN:
+  name: 卷心菜，熟，水煮，沥干，不加盐
+  aliases:
+    - 煮卷心菜
+    - 水煮包菜
+    - 煮包菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜卷心菜，回家水煮即可。
+    - 也可用大白菜或娃娃菜代替。

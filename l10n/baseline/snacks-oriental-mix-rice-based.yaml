@@ -1,0 +1,40 @@
+fdc_id: 167958
+slug: snacks-oriental-mix-rice-based
+description: Snacks, oriental mix, rice-based
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice cracker mix
+    - oriental snack mix
+    - Asian snack mix
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for it in the snacks aisle, often near mixed nuts and rice cakes.
+    - Common brands include Doo Dads or similar Asian-inspired trail mix blends.
+ja-JP:
+  name: スナック、オリエンタルミックス、米ベース
+  aliases:
+    - あられミックス
+    - おつまみミックス
+    - ライスクラッカーミックス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - あられや柿の種ミックスが類似品として代用できます。
+zh-CN:
+  name: 零食，东方混合米饼，以米为基础
+  aliases:
+    - 综合米饼
+    - 日式杂锦小吃
+    - 米果混合包
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与饼干和膨化食品摆放在一起。
+    - 日式杂锦米饼或柿种花生混合包可作为替代品。

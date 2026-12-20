@@ -1,0 +1,40 @@
+fdc_id: 168151
+slug: jujube-raw
+description: Jujube, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Chinese date
+    - red date
+    - jujube
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh jujubes are occasionally found at Asian grocery stores in season
+      (late summer to fall); dried jujubes are far more common year-round.
+    - Dried red dates can substitute in most recipes calling for fresh jujubes.
+ja-JP:
+  name: ナツメ、生
+  aliases:
+    - なつめ
+    - 棗
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生のナツメはアジア系食材店や中華食材店で秋頃に入手できることがあります。
+    - 乾燥ナツメ（干しなつめ）の方が通年で手に入りやすいです。
+zh-CN:
+  name: 枣，新鲜
+  aliases:
+    - 鲜枣
+    - 青枣
+    - 脆枣
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 鲜枣在秋季（8月至10月）大量上市，各大超市及农贸市场均有售。
+    - 非当季时可用干红枣代替。

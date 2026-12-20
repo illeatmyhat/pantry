@@ -1,0 +1,39 @@
+fdc_id: 170576
+slug: nuts-chestnuts-european-dried-unpeeled
+description: Nuts, chestnuts, european, dried, unpeeled
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dried chestnuts
+    - whole dried chestnuts
+    - unpeeled dried chestnuts
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for dried unpeeled chestnuts at specialty grocery stores, Italian or
+      Asian markets, or online. Peel before rehydrating; once soaked and cooked
+      they can substitute for fresh chestnuts in most recipes.
+ja-JP:
+  name: ナッツ類、クリ、ヨーロッパ産、乾燥、皮付き
+  aliases:
+    - 乾燥栗
+    - むき前乾燥栗
+    - ドライチェストナッツ
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 輸入食材店や製菓材料店で取り扱いがあることが多いです。水で戻してから調理し、生栗や甘栗の代わりに使えます。
+zh-CN:
+  name: 坚果，板栗，欧洲栗，干燥，带壳
+  aliases:
+    - 干板栗
+    - 风干栗子
+    - 带壳干栗
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 可在进口超市或网购平台找到欧洲产干板栗。使用前需泡发，可替代新鲜板栗用于炖煮或烘焙。

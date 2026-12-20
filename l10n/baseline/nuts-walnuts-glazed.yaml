@@ -1,0 +1,41 @@
+fdc_id: 170593
+slug: nuts-walnuts-glazed
+description: Nuts, walnuts, glazed
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - glazed walnuts
+    - candied walnuts
+    - sugared walnuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack nut or candy aisle; some stores also stock them in
+      the baking aisle near other nut products.
+    - Can substitute with honey-roasted walnuts or glazed pecans in most recipes.
+ja-JP:
+  name: ナッツ、クルミ、グレーズがけ
+  aliases:
+    - グレーズドウォールナッツ
+    - 飴がけくるみ
+    - 砂糖がけくるみ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーや製菓材料売り場で見かけることがあります。
+    - 見つからない場合は製菓材料専門店やオンラインショップで購入できます。
+zh-CN:
+  name: 坚果，核桃，裹糖衣
+  aliases:
+    - 琥珀核桃
+    - 糖衣核桃
+    - 蜜汁核桃
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 一般超市的零食坚果区或烘焙材料区可以找到。
+    - 也可在网上购买，品种更为丰富。

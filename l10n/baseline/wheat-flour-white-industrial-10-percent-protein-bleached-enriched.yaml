@@ -1,0 +1,41 @@
+fdc_id: 172018
+slug: wheat-flour-white-industrial-10-percent-protein-bleached-enriched
+description: Wheat flour, white (industrial), 10% protein, bleached, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bleached all-purpose flour
+    - white bread flour
+    - enriched white flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle; standard bleached all-purpose or bread flour is
+      the closest retail equivalent.
+    - Industrial-grade flour is not sold at retail; home bakers should look for
+      bleached enriched white flour with similar protein content (10–11%).
+ja-JP:
+  name: 小麦粉、白（業務用）、たんぱく質10%、漂白、強化
+  aliases:
+    - 薄力粉
+    - 中力粉
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 業務用の漂白強化小麦粉は一般流通していないため、スーパーの製菓・製パン売り場で販売されている薄力粉や中力粉が代替品となります。
+    - たんぱく質10%はおおむね中力粉に相当します。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量10%，漂白，营养强化
+  aliases:
+    - 漂白面粉
+    - 精白面粉
+    - 富强粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 工业级漂白强化面粉不在零售渠道销售，超市粮油区的普通精白面粉或富强粉可作为替代。
+    - 蛋白质含量10%接近中筋面粉，适合大多数面食和烘焙用途。

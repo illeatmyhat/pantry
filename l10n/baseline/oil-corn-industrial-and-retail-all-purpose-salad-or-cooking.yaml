@@ -1,0 +1,38 @@
+fdc_id: 171029
+slug: oil-corn-industrial-and-retail-all-purpose-salad-or-cooking
+description: Oil, corn, industrial and retail, all purpose salad or cooking
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - corn oil
+    - corn cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside vegetable and canola oil.
+    - A neutral-flavored all-purpose oil suitable for frying, sautéing, and
+      salad dressings.
+ja-JP:
+  name: 油、コーン（とうもろこし）、業務用および小売用、万能サラダ油または調理油
+  aliases:
+    - コーン油
+    - とうもろこし油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場でサラダ油やキャノーラ油の近くに置かれています。
+    - クセのない風味で、炒め物・揚げ物・ドレッシングなど幅広く使えます。
+zh-CN:
+  name: 油，玉米，工业及零售，通用沙拉油或烹饪油
+  aliases:
+    - 玉米油
+    - 粟米油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可找到，通常与大豆油、葵花籽油摆放在一起。
+    - 味道清淡中性，适合炒菜、煎炸及凉拌。

@@ -1,0 +1,39 @@
+fdc_id: 170287
+slug: bulgur-cooked
+description: Bulgur, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bulgur wheat
+    - cracked wheat
+    - bulgur pilaf
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find dry bulgur in the grains or pasta-rice aisle; cook at home as needed.
+    - Couscous or quinoa can substitute in most recipes.
+ja-JP:
+  name: ブルグア（割り小麦）、調理済み
+  aliases:
+    - ブルグア
+    - ひき割り小麦
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの国際食品コーナーで乾燥品を探してください。
+    - クスクスや押し麦で代用できる場合があります。
+zh-CN:
+  name: 布尔格麦（碎小麦），熟制
+  aliases:
+    - 布尔格麦
+    - 碾碎小麦
+    - 粗麦粒
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型超市的进口食品区找到干品布尔格麦。
+    - 可用古斯米或藜麦替代。

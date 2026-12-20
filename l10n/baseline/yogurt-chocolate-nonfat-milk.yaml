@@ -1,0 +1,38 @@
+fdc_id: 172208
+slug: yogurt-chocolate-nonfat-milk
+description: Yogurt, chocolate, nonfat milk
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - chocolate nonfat yogurt
+    - nonfat chocolate yogurt
+    - fat-free chocolate yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section alongside other flavored nonfat yogurts.
+    - Look for it labeled as 'fat-free' or '0% fat' chocolate yogurt.
+ja-JP:
+  name: ヨーグルト、チョコレート味、無脂肪乳使用
+  aliases:
+    - チョコレートヨーグルト
+    - 無脂肪チョコレートヨーグルト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではチョコレート風味の無脂肪ヨーグルトは一般的でなく、輸入食品店やオンラインでの購入が現実的です。
+    - プレーンヨーグルトにチョコレートシロップを加えることで代用できます。
+zh-CN:
+  name: 酸奶，巧克力味，脱脂牛奶
+  aliases:
+    - 巧克力脱脂酸奶
+    - 巧克力风味无脂酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 大型超市乳制品区通常有多种口味酸奶，巧克力味较为常见。
+    - 若找不到脱脂款，可选低脂巧克力酸奶替代。

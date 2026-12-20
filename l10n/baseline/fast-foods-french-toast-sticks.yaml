@@ -1,0 +1,26 @@
+fdc_id: 172035
+slug: fast-foods-french-toast-sticks
+description: Fast foods, french toast sticks
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - french toast sticks
+  errand: null
+  notes:
+    - This is a fast-food menu item; frozen french toast sticks for home are
+      sold in the freezer section instead.
+ja-JP:
+  name: ファストフード、フレンチトーストスティック
+  aliases:
+    - フレンチトーストスティック
+  errand: null
+  notes:
+    - ファストフード店のメニュー品です。家庭用は冷凍食品コーナーの冷凍フレンチトーストで代用できます。
+zh-CN:
+  name: 快餐、法式吐司条
+  aliases:
+    - 法式吐司条
+  errand: null
+  notes:
+    - 这是快餐店菜品；家庭食用可在冷冻区购买冷冻法式吐司类产品替代。

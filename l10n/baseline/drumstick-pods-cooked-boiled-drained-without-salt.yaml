@@ -1,0 +1,39 @@
+fdc_id: 170484
+slug: drumstick-pods-cooked-boiled-drained-without-salt
+description: Drumstick pods, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - moringa pods
+    - drumstick vegetable
+    - murungakkai
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen drumstick pods at Indian or South Asian grocery
+      stores. Frozen moringa pods are a practical substitute if fresh are
+      unavailable.
+ja-JP:
+  name: ドラムスティックポッド（モリンガの鞘）、調理済み、茹でて水切り、食塩不使用
+  aliases:
+    - モリンガポッド
+    - ドラムスティック野菜
+    - サジーナの鞘
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド系や南アジア系の食材店で入手できることがあります。見つからない場合はオンラインでの購入も検討してください。
+zh-CN:
+  name: 鼓槌荚（辣木荚），熟制，水煮沥水，不加盐
+  aliases:
+    - 辣木豆角
+    - 鼓槌菜
+    - 鼓槌豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少见，可在印度食品专卖店或进口食品超市寻找。也可在电商平台购买冷冻辣木荚。

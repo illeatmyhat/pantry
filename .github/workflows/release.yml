@@ -1,0 +1,131 @@
+name: Release
+
+# One-button release: pick the semver bump; the workflow bumps the version,
+# rebuilds the four packages in lockstep, verifies them, publishes to npm via
+# OIDC trusted publishing (no stored token), then records the release.
+#
+# Hardened against CI-borne supply-chain worms (e.g. IronWorm), which abuse a
+# job that BOTH runs third-party code AND can mint a publish credential:
+#   - the privileged publish step is split into its own job that runs no
+#     project/third-party code while the OIDC identity is available;
+#   - that job sits behind the `release` GitHub Environment, so a publish
+#     credential is only ever minted after a human approves;
+#   - `npm ci --ignore-scripts` blocks dependency install hooks (the worm's
+#     entry point) in the build job;
+#   - actions are pinned to commit SHAs.
+#
+# Arming (one-time): on npmjs.com, add a Trusted Publisher to each of the four
+# packages — GitHub Actions, repo illeatmyhat/pantry, workflow `release.yml`,
+# environment `release` — and add a required reviewer to the `release`
+# environment. No NPM_TOKEN secret is stored. See docs/releasing.md.
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: >-
+          Semver bump — patch: fix existing translations or metadata ·
+          minor: add a locale or add foods · major: a breaking /sr restructure.
+          (The generator hard-fails on any slug/identity drift, so a forbidden
+          change can't ship under any bump.)
+        required: true
+        default: patch
+        type: choice
+        options:
+          - patch
+          - minor
+          - major
+
+# Never let two releases race the lockstep version.
+concurrency: release
+
+jobs:
+  # Untrusted-code zone: installs and runs third-party deps, but holds no
+  # publish credential and no id-token — nothing here can mint a publish token.
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version: 24
+          cache: npm
+      # --ignore-scripts: a malicious (transitive) dependency's install hook
+      # never executes — the worm's usual entry point onto the runner.
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run verify:types
+      - run: npm version ${{ inputs.bump }} --no-git-tag-version
+      - run: npm run build:packages
+      - run: npm run verify:exports
+      - run: npm run verify:packaging
+      - id: v
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: release-${{ steps.v.outputs.version }}
+          path: |
+            dist/packages/*.tgz
+            package.json
+            package-lock.json
+          retention-days: 1
+
+  # Privileged zone: gated by the `release` environment (manual approval) and
+  # runs no project/third-party code while the OIDC identity is live — only npm
+  # itself and the prebuilt tarballs from the build job.
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      contents: write # commit the version bump + tag, create the release
+      id-token: write # trusted publishing (short-lived, scoped) + provenance
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          name: release-${{ needs.build.outputs.version }}
+          path: artifact
+      # The only install in the privileged job, and it's npm itself (recent npm
+      # is needed for trusted publishing). No project deps run here.
+      - run: npm install -g npm@latest
+      # Trusted publishing: no NODE_AUTH_TOKEN, and provenance is automatic
+      # (so no --provenance flag). Core first; locales peer-depend on it.
+      - name: Publish to npm
+        run: |
+          set -euo pipefail
+          for tgz in artifact/dist/packages/*.tgz; do
+            case "$tgz" in *-l10n-*) continue ;; esac
+            echo "publishing $tgz (core)"
+            npm publish "$tgz" --access public
+          done
+          for tgz in artifact/dist/packages/*-l10n-*.tgz; do
+            echo "publishing $tgz"
+            npm publish "$tgz" --access public
+          done
+      # Record the release in git only after a successful publish, so a failed
+      # publish never leaves a dangling bump commit or tag.
+      - name: Commit, tag, and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          set -euo pipefail
+          cp artifact/package.json artifact/package-lock.json .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "release: v${VERSION}"
+          git tag "v${VERSION}"
+          git push origin HEAD:${{ github.ref_name }} --follow-tags
+          gh release create "v${VERSION}" artifact/dist/packages/*.tgz \
+            --title "v${VERSION}" --generate-notes

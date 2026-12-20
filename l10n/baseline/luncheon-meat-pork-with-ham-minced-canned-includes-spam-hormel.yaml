@@ -1,0 +1,36 @@
+fdc_id: 172951
+slug: luncheon-meat-pork-with-ham-minced-canned-includes-spam-hormel
+description: Luncheon meat, pork with ham, minced, canned, includes Spam (Hormel)
+category: Sausages and Luncheon Meats
+brand: Spam
+en-US:
+  aliases:
+    - Spam
+    - canned luncheon meat
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned meat aisle near canned tuna and chicken.
+ja-JP:
+  name: ランチョンミート、豚肉とハム入り、ミンチ、缶詰、スパムを含む（ホーメル）
+  aliases:
+    - スパム
+    - ランチョンミート
+    - ポークランチョンミート
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで購入できる。沖縄系食材売り場にも置かれることが多い。
+zh-CN:
+  name: 午餐肉，猪肉加火腿，绞碎，罐装，含世棒（荷美尔）
+  aliases:
+    - 午餐肉
+    - 午餐肉罐头
+    - 世棒午餐肉
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头食品区，常与罐装鱼肉摆放在一起。

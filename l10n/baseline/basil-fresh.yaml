@@ -1,0 +1,41 @@
+fdc_id: 172232
+slug: basil-fresh
+description: Basil, fresh
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - fresh basil
+    - sweet basil
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find it in the fresh herb section of the produce aisle, often sold in
+      small bunches or potted plants.
+    - Dried basil can substitute in cooked dishes, though the flavor is less
+      bright.
+ja-JP:
+  name: バジル、生
+  aliases:
+    - バジル
+    - フレッシュバジル
+    - スイートバジル
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜・ハーブコーナーで袋入りや鉢植りで販売されています。
+    - 乾燥バジルで代用できますが、香りは若干弱くなります。
+zh-CN:
+  name: 罗勒，新鲜
+  aliases:
+    - 新鲜罗勒
+    - 甜罗勒
+    - 九层塔（青罗勒）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区的新鲜香草货架上可以找到，通常以小束或盆栽形式出售。
+    - 烹饪时可用干罗勒代替，但香气稍弱。

@@ -1,0 +1,41 @@
+fdc_id: 174145
+slug: alcoholic-beverage-beer-light-higher-alcohol
+description: Alcoholic beverage, beer, light, higher alcohol
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light beer
+    - low-calorie beer
+    - lite beer
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer aisle or refrigerated section of most supermarkets and
+      liquor stores.
+    - Higher-alcohol light beers are widely available; check the ABV on the
+      label, as most standard light beers are around 4–5%.
+ja-JP:
+  name: アルコール飲料、ビール、ライト、高アルコール
+  aliases:
+    - ライトビール
+    - 低カロリービール
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニのビール・発泡酒コーナーで購入可能です。
+    - アルコール度数が高めのライトビールは輸入ビールコーナーや酒類専門店で見つかることもあります。
+zh-CN:
+  name: 酒精饮料，啤酒，淡啤酒，高酒精度
+  aliases:
+    - 淡啤酒
+    - 低卡啤酒
+    - 轻啤
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市或便利店的啤酒区均可购买。
+    - 高酒精度淡啤酒在进口食品区或专业酒类商店也常有售。

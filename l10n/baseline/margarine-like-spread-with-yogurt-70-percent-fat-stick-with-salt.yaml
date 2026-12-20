@@ -1,0 +1,36 @@
+fdc_id: 172352
+slug: margarine-like-spread-with-yogurt-70-percent-fat-stick-with-salt
+description: Margarine-like spread with yogurt, 70% fat, stick, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - yogurt margarine stick
+    - margarine-like spread with yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or butter aisle near regular margarine sticks.
+    - Less common than standard margarine; check health-food sections or larger
+      supermarkets if not on the main shelf.
+ja-JP:
+  name: マーガリン様スプレッド（ヨーグルト入り）、脂肪分70%、スティックタイプ、加塩
+  aliases:
+    - ヨーグルト入りマーガリン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では一般的な商品ではなく、輸入食品店やオンラインでの入手が現実的です。
+    - 通常のマーガリンまたはバターで代用可能です。
+zh-CN:
+  name: 含酸奶的人造黄油类涂抹酱，脂肪含量70%，条状，加盐
+  aliases:
+    - 酸奶人造黄油条
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 国内超市较少见，可在进口超市或会员制商店的乳制品区寻找。
+    - 可用普通人造黄油或黄油代替。

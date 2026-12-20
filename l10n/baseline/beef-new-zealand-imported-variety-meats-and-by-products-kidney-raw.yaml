@@ -1,0 +1,34 @@
+fdc_id: 174727
+slug: beef-new-zealand-imported-variety-meats-and-by-products-kidney-raw
+description: Beef, New Zealand, imported, variety meats and by-products, kidney, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef kidney
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Beef kidney is an offal cut rarely stocked in ordinary supermarkets; ask a
+      butcher or order from a specialty meat supplier.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、内臓および副生物、腎臓、生
+  aliases:
+    - 牛の腎臓
+    - 牛マメ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛の腎臓は一般のスーパーでは扱いが少なく、精肉専門店や焼肉・ホルモン専門店、通販で入手しやすい。
+zh-CN:
+  name: 牛肉，新西兰，进口，杂碎及副产品，肾，生
+  aliases:
+    - 牛腰子
+    - 牛肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛腰子在普通超市少见，多在农贸市场肉摊或专门的牛杂店购买。

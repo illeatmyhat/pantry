@@ -1,0 +1,39 @@
+fdc_id: 173187
+slug: beverages-chocolate-almond-milk-unsweetened-shelf-stable-fortified-with-vitamin-d2-and-e
+description: Beverages, chocolate almond milk, unsweetened, shelf-stable,
+  fortified with vitamin D2 and E
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - unsweetened chocolate almond milk
+    - chocolate almond milk
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find shelf-stable cartons in the non-refrigerated beverage or natural
+      foods aisle, not in the dairy case.
+    - Refrigerated versions are also widely available if you prefer a chilled
+      option.
+ja-JP:
+  name: 飲料、チョコレートアーモンドミルク、無糖、常温保存可能、ビタミンD2・Eを添加したもの
+  aliases:
+    - チョコレートアーモンドミルク（無糖）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの健康食品コーナーで見つかることがあります。
+    - 国内流通は限られているため、オンラインでの購入も検討してください。
+zh-CN:
+  name: 饮料，巧克力杏仁奶，无糖，常温保存，添加维生素D2和E
+  aliases:
+    - 巧克力杏仁露（无糖）
+    - 无糖巧克力杏仁奶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在大型超市的植物奶或饮料货架上可以找到利乐装常温产品。
+    - 近年来杏仁奶在国内普及度提升，也可在进口超市或网购平台选购。

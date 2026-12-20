@@ -1,0 +1,40 @@
+fdc_id: 174675
+slug: grapefruit-raw-pink-and-red-florida
+description: Grapefruit, raw, pink and red, Florida
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pink grapefruit
+    - red grapefruit
+    - Florida grapefruit
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for Florida-grown pink or red grapefruit in the produce section,
+      especially from fall through spring.
+    - Ruby Red and Flame varieties are common Florida red grapefruits.
+ja-JP:
+  name: グレープフルーツ、生、ピンク・レッド、フロリダ産
+  aliases:
+    - ピンクグレープフルーツ
+    - レッドグレープフルーツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで販売されていることが多く、輸入品として通年流通しています。
+    - 国産グレープフルーツはほぼないため、アメリカ産（フロリダ・カリフォルニア）が主流です。
+zh-CN:
+  name: 葡萄柚，生，粉红和红肉，佛罗里达州产
+  aliases:
+    - 西柚
+    - 粉红西柚
+    - 红肉葡萄柚
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市水果区常见进口西柚，佛罗里达产粉红或红肉品种在秋冬季节供应较多。
+    - 国内也有广西等地产的葡萄柚，可作为替代选择。

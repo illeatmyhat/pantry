@@ -1,0 +1,40 @@
+fdc_id: 171034
+slug: salad-dressing-honey-mustard-dressing-reduced-calorie
+description: Salad dressing, honey mustard dressing, reduced calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light honey mustard dressing
+    - reduced calorie honey mustard
+    - low-fat honey mustard dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings; look
+      for 'light' or 'reduced calorie' labels.
+    - Regular honey mustard dressing can substitute if calorie count is not a
+      concern.
+ja-JP:
+  name: サラダドレッシング、ハニーマスタードドレッシング、カロリー控えめ
+  aliases:
+    - ハニーマスタードドレッシング（低カロリー）
+    - ライトハニーマスタード
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で瓶入りタイプが見つかります。
+    - カロリー制限がなければ通常のハニーマスタードドレッシングで代用できます。
+zh-CN:
+  name: 沙拉酱，蜂蜜芥末酱，减卡路里型
+  aliases:
+    - 低卡蜂蜜芥末酱
+    - 减脂蜂蜜芥末沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的瓶装沙拉酱货架上可以找到。
+    - 若不需控制热量，可用普通蜂蜜芥末酱代替。

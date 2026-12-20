@@ -1,0 +1,38 @@
+fdc_id: 175170
+slug: crustaceans-crayfish-mixed-species-farmed-cooked-moist-heat
+description: Crustaceans, crayfish, mixed species, farmed, cooked, moist heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - crawfish
+    - crayfish
+    - crawdads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most common at seafood counters or markets in the Gulf South; often sold
+      live or frozen.
+    - Look for frozen crawfish tail meat in the freezer section if fresh is
+      unavailable.
+ja-JP:
+  name: 甲殻類、ザリガニ、混合種、養殖、加熱調理（湿熱）
+  aliases:
+    - ザリガニ
+    - クレイフィッシュ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本の一般的なスーパーではほとんど扱わず、通販や輸入食材店で冷凍品を探すのが現実的です。
+zh-CN:
+  name: 甲壳类，小龙虾，混合品种，养殖，熟制（湿热法）
+  aliases:
+    - 小龙虾
+    - 小龙虾仁
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 生鲜或冷冻小龙虾在水产区或冷冻区常见，熟制即食小龙虾多在冷冻或熟食区。

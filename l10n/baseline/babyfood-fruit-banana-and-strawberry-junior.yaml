@@ -1,0 +1,34 @@
+fdc_id: 170998
+slug: babyfood-fruit-banana-and-strawberry-junior
+description: Babyfood, fruit, banana and strawberry, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - banana strawberry baby food
+    - banana strawberry fruit puree (junior)
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, sold in jars or pouches.
+ja-JP:
+  name: ベビーフード、果物、バナナ・いちご、ジュニア
+  aliases:
+    - バナナいちごの離乳食
+    - ベビーフード果物
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、水果、香蕉草莓、较大婴儿（junior）
+  aliases:
+    - 香蕉草莓婴儿果泥
+    - 婴儿水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到，多为瓶装或袋装。

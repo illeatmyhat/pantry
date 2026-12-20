@@ -1,0 +1,37 @@
+fdc_id: 169809
+slug: fish-lingcod-meat-raw-alaska-native
+description: Fish, lingcod, meat, raw (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - lingcod
+    - lingcod fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lingcod is a Pacific fish found mainly at West Coast fish markets or
+      seafood counters.
+    - Substitute cod, halibut, or other firm white fish if unavailable.
+ja-JP:
+  name: 魚、リングコッド、肉、生（アラスカ先住民）
+  aliases:
+    - リングコッド
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - リングコッドは日本ではほぼ流通しておらず、輸入品を通販で探す必要があります。
+    - タラやオヒョウなど身の締まった白身魚で代用できます。
+zh-CN:
+  name: 鱼，黯平鲉（lingcod），肉，生（阿拉斯加原住民）
+  aliases:
+    - 黯平鲉
+    - 北美鳕鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 这种北美太平洋鱼类在中国基本无销售，可通过进口生鲜电商寻找。
+    - 可用鳕鱼、比目鱼等紧实白肉鱼替代。

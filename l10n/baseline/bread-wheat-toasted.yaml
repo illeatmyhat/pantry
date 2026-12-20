@@ -1,0 +1,37 @@
+fdc_id: 172687
+slug: bread-wheat-toasted
+description: Bread, wheat, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat toast
+    - toasted wheat bread
+    - wheat bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; buy untoasted and toast at home.
+    - Any wheat sandwich bread works; look for '100% whole wheat' for more
+      fiber.'
+ja-JP:
+  name: パン、小麦、トースト
+  aliases:
+    - 食パン（小麦）トースト
+    - 小麦パントースト
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パンコーナーで小麦入り食パンを購入し、自宅でトーストしてください。
+zh-CN:
+  name: 面包，小麦，烤制
+  aliases:
+    - 全麦吐司
+    - 小麦面包片
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在烘焙区或面包货架可找到小麦面包，购买后自行烘烤即可。

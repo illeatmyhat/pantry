@@ -1,0 +1,37 @@
+fdc_id: 171156
+slug: soup-mushroom-with-beef-stock-canned-condensed
+description: Soup, mushroom with beef stock, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - mushroom beef broth soup
+    - condensed mushroom soup with beef stock
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; dilute with one can of water or broth
+      before serving.
+    - Less common than plain cream of mushroom; check stores that carry a wide
+      soup selection.
+ja-JP:
+  name: スープ、マッシュルームとビーフストック入り、缶詰、濃縮タイプ
+  aliases:
+    - マッシュルームビーフスープ缶
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食品店やオンラインで取り扱いがある場合があります。
+    - 国内では類似品が少ないため、ビーフコンソメとマッシュルームで代用も可能です。
+zh-CN:
+  name: 汤，蘑菇配牛肉清汤，罐装，浓缩
+  aliases:
+    - 浓缩蘑菇牛肉汤罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内较难找到，可用牛肉清汤加新鲜蘑菇自制代替。

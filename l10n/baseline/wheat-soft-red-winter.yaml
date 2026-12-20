@@ -1,0 +1,42 @@
+fdc_id: 168891
+slug: wheat-soft-red-winter
+description: Wheat, soft red winter
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - soft red winter wheat
+    - SRW wheat
+    - milling wheat
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Whole wheat berries can be found at natural food stores or bulk-bin
+      retailers; most supermarkets do not stock raw wheat berries.
+    - Often used for milling into pastry or all-purpose flour; look for
+      whole-grain or bulk sections at co-ops and health food stores.
+ja-JP:
+  name: 小麦、軟質赤色冬小麦
+  aliases:
+    - 冬小麦
+    - 軟質小麦
+    - 赤小麦
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがある場合があります。一般的なスーパーではほとんど流通していません。
+    - 薄力粉の原料として使われることが多く、粒のままの購入はオンラインが便利です。
+zh-CN:
+  name: 小麦，软质红色冬小麦
+  aliases:
+    - 软红冬小麦
+    - 冬小麦粒
+    - 红小麦
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 整粒小麦在普通超市较难买到，可前往粮油专卖店或有机食品店寻找。
+    - 通常用于磨制低筋面粉或全麦面粉，直接购买麦粒可考虑网购。

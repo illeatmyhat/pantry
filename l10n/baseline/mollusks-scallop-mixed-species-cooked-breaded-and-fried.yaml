@@ -1,0 +1,37 @@
+fdc_id: 174221
+slug: mollusks-scallop-mixed-species-cooked-breaded-and-fried
+description: Mollusks, scallop, mixed species, cooked, breaded and fried
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - breaded fried scallops
+    - fried scallops
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Breaded scallops are usually sold in the frozen seafood aisle.
+    - Fresh scallops to bread yourself are at the seafood counter.
+ja-JP:
+  name: 貝類、ホタテ貝、混合種、加熱調理、パン粉付け・揚げ
+  aliases:
+    - フライドホタテ
+    - ホタテフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - パン粉付きの冷凍シーフードコーナーで探してください。
+    - 生のホタテは鮮魚コーナーにあります。
+zh-CN:
+  name: 软体动物、扇贝、混合品种、熟、裹粉油炸
+  aliases:
+    - 炸扇贝
+    - 裹粉扇贝
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 裹粉扇贝通常在冷冻海鲜区。
+    - 新鲜扇贝可在水产柜台购买自行裹粉。

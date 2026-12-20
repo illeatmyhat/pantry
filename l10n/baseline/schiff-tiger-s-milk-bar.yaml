@@ -1,0 +1,35 @@
+fdc_id: 167946
+slug: schiff-tiger-s-milk-bar
+description: SCHIFF,TIGER'S MILK BAR
+category: Sweets
+brand: Tiger's Milk
+en-US:
+  aliases:
+    - Tiger's Milk bar
+    - protein nutrition bar
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - A vintage nutrition/protein bar that is hard to find in stores; usually
+      ordered online or found at some health-food shops.
+ja-JP:
+  name: シフ、タイガーズミルク・バー
+  aliases:
+    - プロテインバー
+    - 栄養補給バー
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本の店頭ではほぼ見かけないため、輸入食品の通販で入手するのが現実的です。
+zh-CN:
+  name: Schiff牌虎奶能量棒
+  aliases:
+    - 蛋白棒
+    - 营养棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内商超基本没有，需通过跨境电商购买。

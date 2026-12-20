@@ -1,0 +1,40 @@
+fdc_id: 173365
+slug: beef-chuck-shoulder-clod-shoulder-tender-medallion-separable-lean-and-fat-trimmed-to-0-fat-all-grades-raw
+description: Beef, chuck, shoulder clod, shoulder tender, medallion, separable
+  lean and fat, trimmed to 0" fat, all grades, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef shoulder tender
+    - petite tender
+    - teres major
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This is the teres major cut; ask a butcher counter since it's not always
+      pre-packaged.
+    - Often sold as 'petite tender' or 'shoulder tender medallions.'
+ja-JP:
+  name: 牛肉、肩肉、ショルダークロッド、ショルダーテンダー、メダリオン、赤身と脂身、外側脂肪0インチに整形、全等級、生
+  aliases:
+    - 牛肩肉
+    - トウガラシ（うで肉）
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や専門店で取り扱いがあり、一般スーパーでは入手しにくい部位です。
+    - 「うで肉」「肩肉」で代用できます。
+zh-CN:
+  name: 牛肉、前肩、肩胛肉块、肩里脊（嫩肉）、圆肉块、瘦肉带肥、修去外层脂肪至0英寸、所有等级、生
+  aliases:
+    - 牛肩里脊
+    - 板腱旁的嫩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 此为较少见的肩部嫩肉部位，建议到专门的牛肉档口或进口超市选购。
+    - 可用牛肩肉或里脊替代。

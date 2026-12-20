@@ -1,0 +1,38 @@
+fdc_id: 175053
+slug: cake-pound-commercially-prepared-other-than-all-butter-unenriched
+description: Cake, pound, commercially prepared, other than all butter, unenriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pound cake
+    - store-bought pound cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery or bread aisle of most supermarkets, often sold sliced
+      or as a loaf.
+    - All-butter pound cake is a separate product; check the label if that
+      distinction matters for your recipe.
+ja-JP:
+  name: ケーキ、パウンドケーキ、市販品、全バター以外の油脂使用、非強化小麦粉使用
+  aliases:
+    - パウンドケーキ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン・洋菓子売り場で市販のパウンドケーキとして販売されています。
+    - 全バター製品との区別が必要な場合は原材料表示を確認してください。
+zh-CN:
+  name: 蛋糕，磅蛋糕，市售成品，非全黄油型，未强化面粉
+  aliases:
+    - 磅蛋糕
+    - 重油蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包区可找到，通常以整条或切片形式出售。
+    - 注意区分全黄油款与非全黄油款，配方用途不同时需查看配料表。

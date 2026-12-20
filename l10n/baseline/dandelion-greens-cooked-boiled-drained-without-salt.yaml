@@ -1,0 +1,40 @@
+fdc_id: 169227
+slug: dandelion-greens-cooked-boiled-drained-without-salt
+description: Dandelion greens, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dandelion greens
+    - cooked dandelion greens
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh dandelion greens are most reliably found at farmers markets, natural
+      food stores, or specialty grocers; standard supermarkets rarely carry
+      them.
+    - Chicory, escarole, or blanched broccoli rabe can stand in as bitter-green
+      substitutes.
+ja-JP:
+  name: タンポポの葉、加熱済み、茹で、水切り、食塩不使用
+  aliases:
+    - たんぽぽの葉
+    - タンポポ菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 自然食品店や一部の輸入食材店で生のタンポポの葉が入手できる場合があります。
+    - 苦みのある代替野菜としては、菊菜やチコリが利用できます。
+zh-CN:
+  name: 蒲公英嫩叶，熟，煮熟，沥水，不加盐
+  aliases:
+    - 蒲公英菜
+    - 婆婆丁
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜蒲公英嫩叶在普通超市较少见，可在农贸市场或野菜专卖摊位购买。
+    - 可用苦菊、菊花菜等苦味叶菜代替。

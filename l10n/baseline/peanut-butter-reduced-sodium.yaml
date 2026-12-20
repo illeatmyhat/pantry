@@ -1,0 +1,38 @@
+fdc_id: 169869
+slug: peanut-butter-reduced-sodium
+description: Peanut butter, reduced sodium
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - low-sodium peanut butter
+    - reduced sodium peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually shelved alongside regular peanut butter in the condiments or nut
+      butters aisle; look for labels marked 'reduced sodium' or 'no salt added'.
+    - Natural or no-salt-added peanut butter is a common substitute.
+ja-JP:
+  name: ピーナッツバター、ナトリウム低減
+  aliases:
+    - 減塩ピーナッツバター
+    - 低塩ピーナッツバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。国内スーパーでは通常のピーナッツバターが主流で、減塩タイプの取り扱いは限られています。
+    - 無塩タイプのピーナッツバターで代用できる場合があります。
+zh-CN:
+  name: 花生酱，低钠
+  aliases:
+    - 低钠花生酱
+    - 减盐花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 部分大型超市的调味品区可找到低钠花生酱，也可在进口超市或网购平台购买。
+    - 普通无盐花生酱可作为替代品。

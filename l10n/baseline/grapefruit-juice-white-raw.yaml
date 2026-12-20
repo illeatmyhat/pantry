@@ -1,0 +1,39 @@
+fdc_id: 173039
+slug: grapefruit-juice-white-raw
+description: Grapefruit juice, white, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - fresh-squeezed grapefruit juice
+    - grapefruit juice
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section as whole white grapefruits to squeeze
+      yourself, or sometimes refrigerated near other fresh juices.
+    - Bottled white grapefruit juice in the refrigerated or shelf-stable juice
+      aisle is a convenient substitute.
+ja-JP:
+  name: グレープフルーツジュース、ホワイト、生搾り
+  aliases:
+    - グレープフルーツジュース
+    - 白グレープフルーツジュース
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生搾りジュース用には青果コーナーでホワイトグレープフルーツを購入できます。
+    - 冷蔵の市販グレープフルーツジュースで代用することも可能です。
+zh-CN:
+  name: 葡萄柚汁，白色，鲜榨
+  aliases:
+    - 西柚汁
+    - 鲜榨西柚汁
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 可在水果区购买白色葡萄柚自行榨汁，部分超市冷藏区也有现成的鲜榨西柚汁出售。
+    - 瓶装葡萄柚汁可作为替代品，在饮料区或冷藏区均可找到。

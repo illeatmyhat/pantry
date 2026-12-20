@@ -1,0 +1,39 @@
+fdc_id: 167955
+slug: snacks-granola-bars-soft-uncoated-peanut-butter
+description: Snacks, granola bars, soft, uncoated, peanut butter
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - peanut butter granola bar
+    - soft granola bar
+    - chewy granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack bar aisle alongside other granola and cereal bars.
+    - Widely available at most supermarkets and convenience stores.
+ja-JP:
+  name: スナック、グラノーラバー、ソフト、コーティングなし、ピーナッツバター
+  aliases:
+    - ピーナッツバターグラノーラバー
+    - ソフトグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかることが多いです。
+    - 輸入食品コーナーや輸入食品店にも置いてある場合があります。
+zh-CN:
+  name: 零食，燕麦棒，软质，无涂层，花生酱口味
+  aliases:
+    - 花生酱燕麦棒
+    - 软燕麦棒
+    - 花生酱谷物棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或进口食品区可以找到。
+    - 部分大型超市或进口超市有售，也可在电商平台购买。

@@ -1,0 +1,41 @@
+fdc_id: 167759
+slug: sapodilla-raw
+description: Sapodilla, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - sapodilla
+    - chiku
+    - sapota
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for sapodilla at Latin American or South Asian grocery stores,
+      especially in areas with Caribbean or Indian communities.
+    - Choose fruit that gives slightly to pressure, similar to a ripe pear.
+ja-JP:
+  name: サポジラ、生
+  aliases:
+    - サポジラ
+    - チクー
+    - チコサポテ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系スーパーで取り扱いがあることがあります。
+    - 熟したものは軽く押すと弾力があり、甘くねっとりした果肉が特徴です。
+zh-CN:
+  name: 人心果，生
+  aliases:
+    - 人心果
+    - 吴凤柿
+    - sapodilla
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 在东南亚进口水果专卖店或大型国际超市的进口水果区可能找到。
+    - 成熟的人心果按压时略有弹性，果肉甜糯，类似熟透的梨。

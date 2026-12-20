@@ -1,0 +1,36 @@
+fdc_id: 167740
+slug: puddings-chocolate-flavor-low-calorie-regular-dry-mix
+description: Puddings, chocolate flavor, low calorie, regular, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free chocolate pudding mix
+    - low-calorie chocolate pudding mix
+    - diet chocolate pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or dessert aisle alongside regular pudding mixes. Look
+      for boxes labeled 'sugar-free' or 'fat-free' dry pudding mix.
+ja-JP:
+  name: プディング、チョコレート風味、低カロリー、レギュラー、粉末ミックス
+  aliases:
+    - チョコレートプリンの素
+    - 低カロリープリンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱われることが多いです。国産の低カロリープリンミックスも一部スーパーで入手可能です。
+zh-CN:
+  name: 布丁，巧克力口味，低卡路里，普通型，干粉混合料
+  aliases:
+    - 低卡巧克力布丁粉
+    - 无糖巧克力布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。也可用普通巧克力布丁粉代替，自行控制用量。

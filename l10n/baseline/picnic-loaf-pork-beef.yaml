@@ -1,0 +1,36 @@
+fdc_id: 172933
+slug: picnic-loaf-pork-beef
+description: Picnic loaf, pork, beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - picnic loaf
+    - lunch meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced in the packaged lunch meat case or at the deli counter.
+ja-JP:
+  name: ピクニックローフ、豚肉・牛肉
+  aliases:
+    - ピクニックローフ
+    - ランチョンミート
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - この種のローフはあまり一般的でなく、輸入食品店やデパ地下で探すとよい。
+    - ボロニアソーセージなどで代用できる。
+zh-CN:
+  name: 野餐午餐肉肠，猪肉、牛肉
+  aliases:
+    - 午餐肉
+    - 野餐肉肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 此类西式午餐肉肠多见于进口超市的冷藏熟食区。
+    - 可用波罗尼亚肠等替代。

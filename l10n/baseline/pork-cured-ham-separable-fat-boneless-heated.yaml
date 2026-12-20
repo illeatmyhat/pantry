@@ -1,0 +1,33 @@
+fdc_id: 169155
+slug: pork-cured-ham-separable-fat-boneless-heated
+description: Pork, cured, ham, separable fat, boneless, heated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - ham fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This is the trimmed fat from boneless cured ham; ask a butcher or deli
+      counter for ham trimmings.
+ja-JP:
+  name: 豚肉、塩漬け、ハム、分離した脂身、骨なし、加熱
+  aliases:
+    - ハムの脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 骨なしハムの脂身部分。精肉店や対面ハムカウンターで端材として相談すると入手しやすい。
+zh-CN:
+  name: 猪肉，腌制，火腿，分离的肥肉，去骨，加热
+  aliases:
+    - 火腿肥肉
+    - 火腿肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是去骨腌火腿上分离出的肥肉部分，可在肉摊或熟食柜台询问火腿边角料。

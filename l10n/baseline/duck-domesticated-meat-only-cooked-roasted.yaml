@@ -1,0 +1,36 @@
+fdc_id: 172411
+slug: duck-domesticated-meat-only-cooked-roasted
+description: Duck, domesticated, meat only, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - duck breast
+    - duck meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold raw as whole duck or duck breast; large supermarkets and Asian
+      markets carry it, smaller stores may not.
+ja-JP:
+  name: アヒル肉、家禽、赤身肉のみ、加熱調理、ロースト
+  aliases:
+    - 鴨肉
+    - 合鴨肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 生の鴨肉・合鴨ロース肉として精肉売り場や輸入食材店で購入できる。
+    - 一般スーパーでは取り扱いが少なく、品揃えの良い店を選ぶとよい。
+zh-CN:
+  name: 鸭肉，家养，仅瘦肉，烹熟，烤
+  aliases:
+    - 鸭肉
+    - 鸭脯肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 以生鸭肉或鸭胸肉形式在生鲜肉类区出售。

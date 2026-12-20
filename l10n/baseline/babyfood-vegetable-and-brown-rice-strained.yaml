@@ -1,0 +1,36 @@
+fdc_id: 169864
+slug: babyfood-vegetable-and-brown-rice-strained
+description: Babyfood, vegetable and brown rice, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food vegetables and brown rice
+    - strained vegetable and brown rice baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、野菜と玄米、裏ごし
+  aliases:
+    - ベビーフード 野菜と玄米
+    - 離乳食 野菜玄米
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 瓶詰めやパウチタイプの離乳食を探してください。
+zh-CN:
+  name: 婴儿食品，蔬菜糙米泥（过滤）
+  aliases:
+    - 蔬菜糙米婴儿泥
+    - 婴儿辅食 蔬菜糙米
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可以找到。
+    - 通常为瓶装或袋装泥状产品。

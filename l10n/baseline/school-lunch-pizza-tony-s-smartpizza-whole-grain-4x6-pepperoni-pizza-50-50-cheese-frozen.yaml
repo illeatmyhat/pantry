@@ -1,0 +1,31 @@
+fdc_id: 170703
+slug: school-lunch-pizza-tony-s-smartpizza-whole-grain-4x6-pepperoni-pizza-50-50-cheese-frozen
+description: School Lunch, pizza, TONY'S SMARTPIZZA Whole Grain 4x6 Pepperoni
+  Pizza 50/50 Cheese, frozen
+category: Fast Foods
+brand: TONY'S
+en-US:
+  aliases:
+    - frozen pepperoni pizza
+  errand: null
+  notes:
+    - This is a food-service product made for school cafeterias and is not sold
+      in ordinary retail stores.
+    - For home use, choose any retail frozen pepperoni pizza in the freezer
+      aisle.
+ja-JP:
+  name: スクールランチ、ピザ、TONY'S SMARTPIZZA 全粒粉 4x6 ペパロニピザ 50/50チーズ、冷凍
+  aliases:
+    - 冷凍ペパロニピザ
+  errand: null
+  notes:
+    - これは学校給食向けの業務用商品で、一般の小売店では販売されていません。
+    - 家庭用には冷凍食品売り場の市販ペパロニピザを選んでください。
+zh-CN:
+  name: 学校午餐、比萨、TONY'S SMARTPIZZA 全谷物 4x6 意大利香肠比萨 50/50 奶酪、冷冻
+  aliases:
+    - 冷冻意大利香肠比萨
+  errand: null
+  notes:
+    - 这是供应学校餐厅的餐饮服务产品，普通零售店不出售。
+    - 家庭食用可在冷冻区选购市售的冷冻比萨。

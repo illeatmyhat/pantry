@@ -1,0 +1,33 @@
+fdc_id: 171961
+slug: fish-gefiltefish-commercial-sweet-recipe
+description: Fish, gefiltefish, commercial, sweet recipe
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - gefilte fish
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Found in the Jewish/kosher foods section, often jarred near other Passover
+      items.
+    - Larger supermarkets may carry it seasonally around Jewish holidays.
+ja-JP:
+  name: 魚、ゲフィルテフィッシュ、市販品、甘口レシピ
+  aliases:
+    - ゲフィルテフィッシュ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食品の通販で瓶詰めを探すのが現実的です。
+zh-CN:
+  name: 鱼,犹太鱼丸(gefilte fish),市售,甜味配方
+  aliases:
+    - 犹太鱼丸
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内基本无售,需通过进口食品网店购买瓶装产品。

@@ -1,0 +1,41 @@
+fdc_id: 169593
+slug: cocoa-dry-powder-unsweetened
+description: Cocoa, dry powder, unsweetened
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - unsweetened cocoa powder
+    - baking cocoa
+    - cocoa powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside flour and sugar.
+    - Natural and Dutch-process varieties are both common; check your recipe for
+      which type is needed.
+ja-JP:
+  name: ココア、乾燥粉末、無糖
+  aliases:
+    - 純ココア
+    - ピュアココア
+    - 無糖ココアパウダー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーや飲料コーナーで見つかります。
+    - 天然タイプとアルカリ処理タイプがあり、用途によって使い分けてください。
+zh-CN:
+  name: 可可粉，干粉，无糖
+  aliases:
+    - 无糖可可粉
+    - 纯可可粉
+    - 烘焙可可粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在烘焙原料区与面粉、糖等摆放在一起。
+    - 分天然可可粉和碱化可可粉两种，按食谱需求选购。

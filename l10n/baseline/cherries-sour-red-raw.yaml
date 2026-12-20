@@ -1,0 +1,40 @@
+fdc_id: 173954
+slug: cherries-sour-red-raw
+description: Cherries, sour, red, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - sour cherries
+    - tart cherries
+    - pie cherries
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh sour cherries have a very short season (late June–July); look for
+      them at farmers markets or well-stocked supermarkets during that window.
+    - Frozen or canned sour cherries are available year-round and work well as a
+      substitute.
+ja-JP:
+  name: サクランボ、酸味種、赤、生
+  aliases:
+    - サワーチェリー
+    - 酸っぱいさくらんぼ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 国産の酸味種サクランボは流通量が少なく、輸入食材店やデパ地下で取り扱われることがあります。
+    - 冷凍や缶詰のサワーチェリーはオンラインでも入手しやすいです。
+zh-CN:
+  name: 酸樱桃，红色，生
+  aliases:
+    - 酸樱桃
+    - 欧洲酸樱桃
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 新鲜酸樱桃在国内较为少见，可在进口超市或大型会员店尝试寻找。
+    - 冷冻酸樱桃或罐头酸樱桃可通过跨境电商购买，适合用于烘焙和制作果酱。

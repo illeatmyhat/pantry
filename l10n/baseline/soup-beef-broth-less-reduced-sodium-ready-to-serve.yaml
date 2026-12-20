@@ -1,0 +1,40 @@
+fdc_id: 172889
+slug: soup-beef-broth-less-reduced-sodium-ready-to-serve
+description: Soup, beef broth, less/reduced sodium, ready to serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - reduced sodium beef broth
+    - low sodium beef broth
+    - beef stock
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soups and broth aisle; also available in cartons
+      near the same section.
+    - Regular beef broth can substitute — just watch salt levels in your recipe.
+ja-JP:
+  name: スープ、ビーフブロス、塩分控えめ／減塩、そのまま使用可能
+  aliases:
+    - 減塩ビーフブロス
+    - 低塩牛肉スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - 国産の低塩コンソメや牛骨スープの素で代用可能です。
+zh-CN:
+  name: 汤，牛肉清汤，低钠／减钠，即食
+  aliases:
+    - 低钠牛肉清汤
+    - 减盐牛骨汤
+    - 即食牛肉汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市的罐头汤品或进口食品区可以找到。
+    - 可用普通牛肉清汤代替，注意调整整体用盐量。

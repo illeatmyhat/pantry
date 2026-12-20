@@ -1,0 +1,36 @@
+fdc_id: 171685
+slug: cereals-quaker-oatmeal-real-medleys-summer-berry-dry
+description: Cereals, QUAKER, oatmeal, REAL MEDLEYS, summer berry, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Quaker Real Medleys summer berry oatmeal
+    - summer berry oatmeal cup
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Look in the hot cereal/oatmeal aisle alongside other instant oatmeal cups.
+ja-JP:
+  name: シリアル、QUAKER（クエーカー）、オートミール、REAL MEDLEYS、サマーベリー、乾燥
+  aliases:
+    - オートミール
+    - オーツ麦シリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この特定の商品は輸入品で、輸入食品店や通販で探すのが現実的です。
+    - 一般的なオートミールはスーパーのシリアル売り場にあります。
+zh-CN:
+  name: 麦片，QUAKER（桂格），燕麦片，REAL MEDLEYS，夏季莓果味，干
+  aliases:
+    - 桂格燕麦片
+    - 水果燕麦杯
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此特定口味多为进口商品，建议通过跨境电商或进口超市购买。
+    - 普通燕麦片在超市谷物货架即可买到。

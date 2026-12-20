@@ -1,0 +1,36 @@
+fdc_id: 173886
+slug: cereals-ready-to-eat-quaker-quaker-crunchy-bran
+description: Cereals ready-to-eat, QUAKER, QUAKER CRUNCHY BRAN
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - bran cereal
+    - crunchy bran cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: そのまま食べられるシリアル、QUAKER（クエーカー）、QUAKER クランチー・ブラン
+  aliases:
+    - ブランシリアル
+    - シリアル
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで探すのが確実です。
+    - 一般的なスーパーではコーンフレーク等の国産シリアルが代替になります。
+zh-CN:
+  name: 即食谷物，桂格（QUAKER），桂格脆麸麦片
+  aliases:
+    - 麸皮麦片
+    - 早餐麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口品牌可在跨境电商或进口超市购买。
+    - 普通超市可用国产即食麦片替代。

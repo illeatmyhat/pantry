@@ -1,0 +1,39 @@
+fdc_id: 172910
+slug: soup-chicken-with-rice-canned-prepared-with-equal-volume-water
+description: Soup, chicken with rice, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken and rice soup
+    - canned chicken rice soup
+    - chicken with rice soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal volume of water before
+      heating.
+    - A condensed soup — follow label directions for the correct water ratio.
+ja-JP:
+  name: スープ、チキンとライス、缶詰、同量の水で調製済み
+  aliases:
+    - チキンライススープ
+    - 鶏肉とご飯のスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰スープコーナーで見つかります。同量の水を加えて温めるタイプです。
+    - 輸入食品売り場や大型スーパーの缶詰コーナーでも取り扱いがあります。
+zh-CN:
+  name: 汤，鸡肉米饭汤，罐装，加等量水调制
+  aliases:
+    - 鸡肉米饭汤
+    - 鸡汤米饭罐头汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，购买后按1:1加水加热即可。
+    - 国内部分进口超市或大型连锁超市有售。

@@ -1,0 +1,42 @@
+fdc_id: 173197
+slug: beverages-mixed-vegetable-and-fruit-juice-drink-with-added-nutrients
+description: Beverages, Mixed vegetable and fruit juice drink, with added nutrients
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - veggie fruit juice blend
+    - vegetable fruit juice drink
+    - fortified veggie fruit drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle near other blended fruit and vegetable drinks;
+      also check the refrigerated section for chilled varieties.
+    - Common examples include V8 Fusion-style blends; look for fortified
+      versions with added vitamins and minerals.
+ja-JP:
+  name: 飲料、野菜・果物混合ジュース飲料、栄養素添加
+  aliases:
+    - 野菜果物ミックスジュース
+    - ベジタブル＆フルーツドリンク
+    - 栄養強化野菜果汁飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや冷蔵ジュース売り場で見つかります。
+    - ビタミンやミネラルが添加された栄養強化タイプは健康飲料コーナーにある場合もあります。
+zh-CN:
+  name: 饮料，蔬菜与水果混合果汁饮料，添加营养素
+  aliases:
+    - 蔬果混合汁
+    - 营养强化蔬果饮料
+    - 蔬果复合饮品
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冷藏果汁区可以找到此类产品。
+    - 含有添加维生素和矿物质的强化版本有时也会陈列在健康饮品区。

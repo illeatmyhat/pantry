@@ -1,0 +1,32 @@
+fdc_id: 172087
+slug: popeyes-coleslaw
+description: POPEYES, Coleslaw
+category: Fast Foods
+brand: POPEYES
+en-US:
+  aliases:
+    - Popeyes coleslaw
+    - coleslaw
+  errand: null
+  notes:
+    - This is a fast-food side item served at Popeyes restaurants, not a retail
+      product.
+    - For a homemade version, buy shredded cabbage/coleslaw mix in produce and
+      dress with mayonnaise.
+ja-JP:
+  name: ポパイズ、コールスロー
+  aliases:
+    - コールスロー
+  errand: null
+  notes:
+    - これはポパイズの店舗で提供されるファストフードのサイドメニューで、小売商品ではありません。
+    - 自作する場合は、野菜売り場のカット千切りキャベツとマヨネーズで代用できます。
+zh-CN:
+  name: 博派斯（Popeyes）、凉拌卷心菜沙拉
+  aliases:
+    - 凉拌卷心菜
+    - 凉拌包菜沙拉
+  errand: null
+  notes:
+    - 这是博派斯餐厅供应的快餐配菜，并非零售商品。
+    - 如想自制，可在蔬菜区买切丝卷心菜，加蛋黄酱拌制。

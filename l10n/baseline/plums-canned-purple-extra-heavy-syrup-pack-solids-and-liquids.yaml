@@ -1,0 +1,38 @@
+fdc_id: 169133
+slug: plums-canned-purple-extra-heavy-syrup-pack-solids-and-liquids
+description: Plums, canned, purple, extra heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned plums in heavy syrup
+    - purple plums in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle alongside canned peaches and pears.
+    - Fresh plums or canned plums in light syrup can substitute if extra heavy
+      syrup is unavailable.
+ja-JP:
+  name: プラム、缶詰、紫、特濃シロップ漬け、固形分および液汁含む
+  aliases:
+    - 缶詰プラム
+    - シロップ漬けプラム
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで桃やみかんの缶詰の近くに置かれていることが多いです。
+    - 国内では取り扱いが少ない場合があり、輸入食材店やオンラインショップも選択肢です。
+zh-CN:
+  name: 梅子，罐装，紫色，超重糖浆，固形物及液体
+  aliases:
+    - 糖水梅子罐头
+    - 紫梅罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的水果罐头货架上可以找到，通常与糖水桃、糖水梨等摆放在一起。
+    - 若找不到超重糖浆款，可用普通糖水梅子罐头或新鲜李子代替。

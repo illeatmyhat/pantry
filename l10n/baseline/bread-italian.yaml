@@ -1,0 +1,40 @@
+fdc_id: 174913
+slug: bread-italian
+description: Bread, Italian
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - Italian bread
+    - Italian loaf
+    - crusty Italian bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or bakery section of most supermarkets; often
+      sold as a long oval or round crusty loaf.
+    - French bread makes a reasonable substitute if Italian is unavailable.
+ja-JP:
+  name: パン、イタリア式
+  aliases:
+    - イタリアンブレッド
+    - イタリアパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやベーカリーで取り扱いがあります。
+    - フランスパン（バゲット）で代用できる場合があります。
+zh-CN:
+  name: 面包，意式
+  aliases:
+    - 意大利面包
+    - 意式面包
+    - 意式硬皮面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包货架上通常有售。
+    - 若买不到，法棍面包可作为替代。

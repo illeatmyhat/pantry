@@ -1,0 +1,38 @@
+fdc_id: 169342
+slug: celery-cooked-boiled-drained-with-salt
+description: Celery, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled celery
+    - cooked celery
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh celery stalks from the produce section and boil at home; no
+      prepared version is typically sold.
+    - Celery is widely available year-round at any supermarket.
+ja-JP:
+  name: セロリ、加熱調理済み、ゆで、水切り、塩味
+  aliases:
+    - ゆでセロリ
+    - 塩ゆでセロリ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のセロリを購入して自宅でゆでる形が一般的です。
+    - セロリはスーパーの青果コーナーで通年販売されています。
+zh-CN:
+  name: 芹菜，熟制，水煮，沥干，加盐
+  aliases:
+    - 煮芹菜
+    - 焯水芹菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区常年有新鲜芹菜出售，购买后自行水煮即可。
+    - 中国芹菜（细芹）和西芹均可用于水煮，风味略有不同。

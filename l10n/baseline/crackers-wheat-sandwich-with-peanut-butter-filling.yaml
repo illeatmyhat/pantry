@@ -1,0 +1,39 @@
+fdc_id: 172748
+slug: crackers-wheat-sandwich-with-peanut-butter-filling
+description: Crackers, wheat, sandwich, with peanut butter filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter crackers
+    - peanut butter sandwich crackers
+    - wheat cracker sandwiches
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other packaged cracker sandwiches,
+      typically in single-serve or multi-pack formats.
+    - Also sold in vending machines and convenience stores.
+ja-JP:
+  name: クラッカー、小麦、サンドイッチ、ピーナッツバター入り
+  aliases:
+    - ピーナッツバタークラッカー
+    - クラッカーサンド
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子コーナーまたは輸入菓子コーナーで見つかることが多いです。
+    - 日本のスーパーでは輸入品として取り扱われる場合があります。
+zh-CN:
+  name: 饼干，小麦，三明治，花生酱夹心
+  aliases:
+    - 花生酱夹心饼干
+    - 花生酱三明治饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区通常可以找到袋装或盒装产品。
+    - 部分进口品牌也可在进口商品区或网购平台购买。

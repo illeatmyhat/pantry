@@ -1,0 +1,42 @@
+fdc_id: 172698
+slug: cake-white-prepared-from-recipe-with-coconut-frosting
+description: Cake, white, prepared from recipe with coconut frosting
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white cake with coconut frosting
+    - coconut layer cake
+    - homemade white cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find unfrosted white cake layers in the bakery or bake-your-own using
+      boxed mix from the baking aisle; shredded coconut for frosting is in the
+      baking section.
+    - This is a home-baked item; bakery departments sometimes carry
+      coconut-frosted cakes, especially around holidays.
+ja-JP:
+  name: ケーキ、ホワイト、レシピから手作り、ココナッツフロスティング仕上げ
+  aliases:
+    - ホワイトケーキ（ココナッツフロスティング）
+    - ココナッツケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 市販品としてはケーキ屋や製菓コーナーで類似品を探すことができます。
+    - 自家製が基本のため、材料（薄力粉、ココナッツフレーク）はスーパーのbakingコーナーで揃います。
+zh-CN:
+  name: 蛋糕，白色，按食谱自制，配椰子糖霜
+  aliases:
+    - 白蛋糕（椰蓉奶油霜）
+    - 椰子奶油蛋糕
+    - 自制白蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区有时售有类似的椰蓉奶油蛋糕成品，或可自行购买原料制作。
+    - 椰蓉和低筋面粉等材料可在超市烘焙原料区找到。

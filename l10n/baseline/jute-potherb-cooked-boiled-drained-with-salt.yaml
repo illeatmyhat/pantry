@@ -1,0 +1,37 @@
+fdc_id: 169354
+slug: jute-potherb-cooked-boiled-drained-with-salt
+description: Jute, potherb, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - jute leaves
+    - mulukhiyah
+    - molokhia
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen jute leaves at Middle Eastern, African, or Asian
+      grocery stores. Frozen molokhia is widely available at Middle Eastern
+      markets if fresh is unavailable.
+ja-JP:
+  name: ジュート（シマツナソ）、葉野菜、茹で・湯切り、塩味
+  aliases:
+    - モロヘイヤ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - モロヘイヤは夏季を中心にスーパーの野菜売り場で販売されています。冷凍品は業務スーパーなどでも入手できます。
+zh-CN:
+  name: 黄麻嫩叶，蔬菜，煮熟，沸水煮后沥干，加盐
+  aliases:
+    - 摩洛基亚
+    - 埃及菠菜
+    - 黄麻叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜黄麻叶在国内较少见，可在部分进口超市或网购平台找到冷冻摩洛基亚。也可用红薯叶或菠菜代替。

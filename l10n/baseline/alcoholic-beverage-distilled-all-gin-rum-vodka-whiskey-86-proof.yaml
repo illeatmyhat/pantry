@@ -1,0 +1,42 @@
+fdc_id: 171919
+slug: alcoholic-beverage-distilled-all-gin-rum-vodka-whiskey-86-proof
+description: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 86 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - liquor
+    - spirits
+    - distilled spirits
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or a dedicated liquor store depending on your
+      state's laws.
+    - 86 proof means 43% ABV; covers gin, rum, vodka, and whiskey
+      interchangeably at this proof level.
+ja-JP:
+  name: アルコール飲料、蒸留酒、全種類（ジン、ラム、ウォッカ、ウイスキー）86プルーフ
+  aliases:
+    - 蒸留酒
+    - スピリッツ
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーや酒販店の洋酒コーナーで購入できます。
+    - 86プルーフはアルコール度数43%に相当します。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，各类（金酒、朗姆酒、伏特加、威士忌）86度（美制）
+  aliases:
+    - 蒸馏酒
+    - 烈酒
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市或专卖店的酒类区域均可购得。
+    - 86美制酒度相当于酒精含量43%。

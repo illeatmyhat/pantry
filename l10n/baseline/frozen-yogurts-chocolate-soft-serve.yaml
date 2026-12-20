@@ -1,0 +1,41 @@
+fdc_id: 168848
+slug: frozen-yogurts-chocolate-soft-serve
+description: Frozen yogurts, chocolate, soft-serve
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate frozen yogurt
+    - chocolate soft-serve frozen yogurt
+    - chocolate fro-yo
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find pre-packaged pints or bars in the frozen desserts aisle; soft-serve
+      is typically served at restaurants or yogurt shops and not sold in
+      packaged retail form.
+    - Grocery store versions are scoopable or bar-style rather than true
+      soft-serve.
+ja-JP:
+  name: フローズンヨーグルト、チョコレート、ソフトサーブ
+  aliases:
+    - チョコレートフローズンヨーグルト
+    - チョコフロヨ
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーではカップやバー型のフローズンヨーグルトが冷凍コーナーに販売されています。
+    - ソフトサーブタイプはヨーグルト専門店やファストフード店で提供されるのが一般的です。
+zh-CN:
+  name: 冷冻酸奶，巧克力味，软冰淇淋型
+  aliases:
+    - 巧克力冻酸奶
+    - 巧克力软式冷冻酸奶
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 超市冷冻甜品区通常有杯装或条装的冷冻酸奶出售。
+    - 软冰淇淋形式一般在甜品店或快餐店现场供应，零售包装版本口感略有不同。

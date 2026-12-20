@@ -1,0 +1,38 @@
+fdc_id: 169916
+slug: oranges-raw-california-valencias
+description: Oranges, raw, California, valencias
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Valencia oranges
+    - Valencia
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in most supermarkets seasonally, typically spring through summer.
+    - Valencia oranges are especially good for juicing; navel oranges are a
+      common substitute for eating out of hand.
+ja-JP:
+  name: オレンジ、生、カリフォルニア産、バレンシア種
+  aliases:
+    - バレンシアオレンジ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで購入できます。旬は春から夏にかけてです。
+    - ネーブルオレンジで代用できます。
+zh-CN:
+  name: 橙子，生，加利福尼亚州，瓦伦西亚橙
+  aliases:
+    - Valencia橙
+    - 夏橙
+    - 晚熟橙
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市水果区通常有售，多为进口，春夏季节较易找到。
+    - 如买不到可用脐橙代替。

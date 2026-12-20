@@ -1,0 +1,39 @@
+fdc_id: 169908
+slug: loquats-raw
+description: Loquats, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - loquat
+    - Japanese plum
+    - Chinese plum
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh loquats are rarely stocked at mainstream supermarkets; try Asian
+      grocery stores or Latin markets, especially in spring.
+    - Canned loquats are sometimes easier to find at Asian markets if fresh are
+      unavailable.
+ja-JP:
+  name: ビワ、生
+  aliases:
+    - びわ
+    - 枇杷
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 初夏（5〜6月頃）が旬で、スーパーの青果売り場に並びます。
+    - 長崎産や千葉産のものが有名です。
+zh-CN:
+  name: 枇杷，生
+  aliases:
+    - 枇杷
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 每年4〜6月为枇杷上市季节，各大超市及水果摊均有销售。
+    - 产季外可在部分超市找到罐装枇杷作为替代。

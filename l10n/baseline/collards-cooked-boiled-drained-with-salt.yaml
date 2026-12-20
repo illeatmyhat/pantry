@@ -1,0 +1,39 @@
+fdc_id: 168523
+slug: collards-cooked-boiled-drained-with-salt
+description: Collards, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - collard greens
+    - cooked collards
+    - southern greens
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh collard greens in the produce section; they're especially common
+      in Southern US supermarkets year-round.
+    - Frozen collard greens are a convenient alternative found in the frozen
+      vegetable aisle.
+ja-JP:
+  name: コラードグリーン、調理済み、茹で、水切り、塩入り
+  aliases:
+    - コラード
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで入手できる場合があります。
+    - ケールや青梗菜で代用することもできます。
+zh-CN:
+  name: 羽衣甘蓝，熟制，水煮，沥干，加盐
+  aliases:
+    - 无头甘蓝
+    - 叶用甘蓝
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般大型超市或进口超市的蔬菜区可能有售，普通超市较难找到。
+    - 可用芥蓝或菠菜代替。

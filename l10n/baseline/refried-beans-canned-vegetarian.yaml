@@ -1,0 +1,40 @@
+fdc_id: 174296
+slug: refried-beans-canned-vegetarian
+description: Refried beans, canned, vegetarian
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned refried beans
+    - vegetarian refried beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans aisle; look for labels marked 'vegetarian' to
+      confirm no lard is used.
+    - Most canned refried beans are vegetarian by default, but always check the
+      label.
+ja-JP:
+  name: フライドビーンズ（豆の煮つぶし）、缶詰、ベジタリアン
+  aliases:
+    - リフライドビーンズ缶
+    - メキシカンビーンズ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで入手できます。
+    - メキシコ料理専門店やオンラインショッピングでも購入可能です。
+zh-CN:
+  name: 墨西哥炸豆泥，罐装，素食
+  aliases:
+    - 罐装炸豆泥
+    - 素食豆泥罐头
+    - 墨西哥豆泥
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台上可以找到。
+    - 也可在大型会员制超市的国际食品区找到。

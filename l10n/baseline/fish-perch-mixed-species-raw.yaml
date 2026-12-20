@@ -1,0 +1,38 @@
+fdc_id: 173678
+slug: fish-perch-mixed-species-raw
+description: Fish, perch, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - perch fillets
+    - raw perch
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the fresh fish counter; perch is more common in lake regions or
+      fish markets.
+    - Tilapia or other mild whitefish make good substitutes.
+ja-JP:
+  name: 魚、パーチ（スズキ類）、混合種、生
+  aliases:
+    - パーチ
+    - 淡水スズキ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - パーチは日本では入手しにくく、輸入食材店や鮮魚専門店で探す必要があります。
+    - スズキや白身魚で代用できます。
+zh-CN:
+  name: 鱼，鲈鱼，混合品种，生
+  aliases:
+    - 鲈鱼
+    - 河鲈
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在水产摊位或市场的活鲜区寻找；河鲈在国内不常见。
+    - 可用普通鲈鱼或其他白肉鱼替代。

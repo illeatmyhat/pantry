@@ -1,0 +1,40 @@
+fdc_id: 168832
+slug: pudding-lemon-dry-mix-regular-prepared-with-sugar-egg-yolk-and-water
+description: Pudding, lemon, dry mix, regular, prepared with sugar, egg yolk and water
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - lemon pudding mix
+    - lemon pudding
+    - lemon dessert mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find dry lemon pudding mix in the baking or dessert aisle near Jell-O and
+      similar products.
+    - Regular (cook-and-serve) variety requires stovetop preparation with sugar,
+      egg yolk, and water.
+ja-JP:
+  name: プリン、レモン、ドライミックス、レギュラー、砂糖・卵黄・水で調製したもの
+  aliases:
+    - レモンプリンの素
+    - レモンプリンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではレモン風味のプリンドライミックスはあまり一般的でなく、輸入食品店やオンラインでの購入が現実的です。
+    - 国内では市販のレモンカード等で代替できる場合があります。
+zh-CN:
+  name: 布丁，柠檬味，干混合粉，普通型，加糖、蛋黄和水调制
+  aliases:
+    - 柠檬布丁粉
+    - 柠檬布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见此类即冲柠檬布丁粉，可在进口超市或跨境电商平台购买。
+    - 可用国内市售柠檬口味果冻粉或自制蛋黄酱作为替代。

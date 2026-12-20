@@ -1,0 +1,39 @@
+fdc_id: 172896
+slug: soup-pea-green-canned-prepared-with-equal-volume-milk
+description: Soup, pea, green, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of green pea soup
+    - green pea soup with milk
+    - canned pea soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal volume of milk before
+      heating.
+    - Condensed green pea soup is the purchasable form — look for it near other
+      condensed soups.
+ja-JP:
+  name: スープ、グリーンピース、缶詰、牛乳と同量で調製済み
+  aliases:
+    - グリーンピーススープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインで缶詰のコンデンスタイプを入手できます。
+    - 国内ではグリーンピースポタージュの缶詰で代用可能です。
+zh-CN:
+  name: 汤，豌豆，绿豌豆，罐装，加等量牛奶调制
+  aliases:
+    - 青豌豆汤
+    - 绿豌豆奶油汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型超市国际食品区或进口超市可能有售，也可在跨境电商平台购买。
+    - 可用国产豌豆浓汤罐头加牛奶代替。

@@ -1,0 +1,40 @@
+fdc_id: 174819
+slug: alcoholic-beverage-distilled-whiskey-86-proof
+description: Alcoholic beverage, distilled, whiskey, 86 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - whiskey
+    - whisky
+    - 86 proof whiskey
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or dedicated spirits section of stores licensed
+      to sell alcohol.
+    - 86 proof means 43% ABV; most standard American, Scotch, and Irish whiskies
+      fall in this range.
+ja-JP:
+  name: アルコール飲料、蒸留酒、ウイスキー、86プルーフ
+  aliases:
+    - ウイスキー
+    - ウィスキー
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニの酒類コーナーで購入できます。
+    - 86プルーフはアルコール度数43%に相当します。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，威士忌，86度（酒精度43%）
+  aliases:
+    - 威士忌
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市均设有洋酒专区，可购买到各类威士忌。
+    - 86 proof即酒精度约43%vol，属于标准威士忌强度。

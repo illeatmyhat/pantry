@@ -1,0 +1,38 @@
+fdc_id: 171537
+slug: soup-cream-of-asparagus-canned-condensed
+description: Soup, cream of asparagus, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of asparagus soup
+    - canned cream of asparagus soup
+    - condensed asparagus soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soups aisle alongside other condensed cream soups.
+    - Less common than cream of mushroom or chicken; check a well-stocked
+      supermarket or try online if unavailable locally.
+ja-JP:
+  name: スープ、クリームオブアスパラガス、缶詰、濃縮
+  aliases:
+    - アスパラガスのクリームスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できる場合があります。
+    - 国内では流通が少ないため、オンライン購入が確実です。
+zh-CN:
+  name: 汤，奶油芦笋汤，罐装，浓缩
+  aliases:
+    - 奶油芦笋汤罐头
+    - 浓缩芦笋奶油汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台上可以找到此类浓缩汤罐头。
+    - 国内普通超市较少见，建议通过网购渠道购买。

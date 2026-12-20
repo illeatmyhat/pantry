@@ -1,0 +1,39 @@
+fdc_id: 175069
+slug: tart-breakfast-low-fat
+description: Tart, breakfast, low fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low fat breakfast tart
+    - toaster pastry
+    - low fat pop tart
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread or breakfast pastry aisle near toaster pastries and
+      cereal bars.
+    - Lower-fat versions are widely available alongside regular toaster pastries.
+ja-JP:
+  name: タルト、朝食用、低脂肪
+  aliases:
+    - 朝食用タルト
+    - 低脂肪トースタータルト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで取り扱いがあります。
+    - 日本では類似品として朝食用シリアルバーなどが代替になります。
+zh-CN:
+  name: 塔，早餐，低脂
+  aliases:
+    - 低脂早餐塔饼
+    - 低脂烤面包塔
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台上可以找到类似产品。
+    - 国内超市的饼干零食区偶尔有类似早餐塔饼出售。

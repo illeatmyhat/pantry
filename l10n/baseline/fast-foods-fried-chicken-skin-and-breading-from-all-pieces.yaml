@@ -1,0 +1,23 @@
+fdc_id: 170755
+slug: fast-foods-fried-chicken-skin-and-breading-from-all-pieces
+description: Fast Foods, Fried Chicken, Skin and breading from all pieces
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fried chicken skin and breading
+  errand: null
+  notes:
+    - This is a fast-food menu item component, not a retail product.
+ja-JP:
+  name: ファストフード、フライドチキン、全部位の皮と衣
+  aliases: []
+  errand: null
+  notes:
+    - ファストフードのメニュー構成要素であり、小売では販売されていません。
+zh-CN:
+  name: 快餐、炸鸡、各部位的鸡皮和裹粉
+  aliases: []
+  errand: null
+  notes:
+    - 这是快餐菜品的组成部分，并非零售商品。

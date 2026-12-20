@@ -1,0 +1,39 @@
+fdc_id: 167556
+slug: snacks-pretzels-hard-confectioner-s-coating-chocolate-flavor
+description: Snacks, pretzels, hard, confectioner's coating, chocolate-flavor
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - chocolate covered pretzels
+    - chocolate dipped pretzels
+    - chocolate pretzel snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle or candy section of most supermarkets, often
+      near the chocolate-covered nuts and dried fruit.
+    - Sometimes also stocked in the seasonal or checkout candy displays.
+ja-JP:
+  name: スナック、プレッツェル、ハード、コンフェクショナーズコーティング、チョコレート風味
+  aliases:
+    - チョコレートプレッツェル
+    - チョコがけプレッツェル
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかることが多いです。
+    - 輸入菓子コーナーに置かれている場合もあります。
+zh-CN:
+  name: 小吃，椒盐卷饼，硬质，糖果涂层，巧克力口味
+  aliases:
+    - 巧克力脆椒盐卷饼
+    - 巧克力涂层椒盐饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或进口食品区可以找到。
+    - 部分大型商超的散装糖果区也有类似产品出售。

@@ -1,0 +1,41 @@
+fdc_id: 173650
+slug: beverages-dairy-drink-mix-chocolate-reduced-calorie-with-aspartame-powder-prepared-with-water-and-ice
+description: Beverages, dairy drink mix, chocolate, reduced calorie, with
+  aspartame, powder, prepared with water and ice
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sugar-free chocolate milk mix
+    - diet chocolate drink mix
+    - low-calorie hot cocoa mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find powdered diet chocolate drink mixes in the beverage or hot cocoa
+      aisle near powdered drink mixes.
+    - Can substitute with regular cocoa powder mixed with a low-calorie
+      sweetener.
+ja-JP:
+  name: 飲料、乳製品ドリンクミックス、チョコレート、カロリー控えめ、アスパルテーム入り、粉末、水と氷で調製済み
+  aliases:
+    - カロリーオフチョコレートドリンクミックス
+    - ダイエットチョコレートパウダー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや輸入食品コーナーで粉末チョコレートドリンクミックスを探してください。
+    - 見つからない場合はオンラインショップでの購入が便利です。
+zh-CN:
+  name: 饮料、乳制品饮料粉、巧克力口味、低热量、含阿斯巴甜、粉末状、用水和冰调制
+  aliases:
+    - 低卡巧克力冲饮粉
+    - 无糖巧克力饮料粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 可在超市饮料冲调区找到低卡巧克力冲饮粉。
+    - 也可用无糖可可粉加代糖自行调配替代。

@@ -1,0 +1,38 @@
+fdc_id: 170610
+slug: beef-composite-of-trimmed-retail-cuts-separable-lean-only-trimmed-to-0-fat-select-cooked
+description: Beef, composite of trimmed retail cuts, separable lean only,
+  trimmed to 0" fat, select, cooked
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - lean beef
+    - beef (lean only)
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Buy select-grade beef cuts and trim off visible fat at home.
+    - Any lean beef cut works as a substitute.
+ja-JP:
+  name: 牛肉、小売用各部位の総合、赤身のみ、脂肪を0インチに整形、セレクト等級、調理済み
+  aliases:
+    - 牛赤身肉
+    - 牛肉(赤身)
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーの牛肉から脂身を取り除いて使う。
+    - 赤身の多い部位を選ぶとよい。
+zh-CN:
+  name: 牛肉，零售分割部位综合，仅瘦肉，修整至0英寸脂肪，select等级，熟制
+  aliases:
+    - 瘦牛肉
+    - 牛瘦肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买牛肉并去除可见脂肪即可。
+    - 可用任何瘦牛肉部位替代。

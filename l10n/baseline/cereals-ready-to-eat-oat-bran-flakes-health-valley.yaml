@@ -1,0 +1,35 @@
+fdc_id: 167725
+slug: cereals-ready-to-eat-oat-bran-flakes-health-valley
+description: Cereals ready-to-eat, OAT BRAN FLAKES, HEALTH VALLEY
+category: Breakfast Cereals
+brand: Health Valley
+en-US:
+  aliases:
+    - oat bran flakes
+    - oat bran cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle; health-food or natural sections may
+      carry this brand.
+ja-JP:
+  name: シリアル、そのまま食べられる、オーツブランフレーク、HEALTH VALLEY
+  aliases:
+    - オートブランフレーク
+    - シリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この銘柄は輸入食品店か通販で入手しやすい。一般的なシリアル売り場にある国産品で代用可。
+zh-CN:
+  name: 即食谷物麦片，燕麦麸片，HEALTH VALLEY
+  aliases:
+    - 燕麦麸麦片
+    - 即食麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌多见于进口超市或跨境电商。普通超市可买到燕麦片等替代品。

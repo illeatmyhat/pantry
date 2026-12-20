@@ -1,0 +1,34 @@
+fdc_id: 171319
+slug: spices-chili-powder
+description: Spices, chili powder
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - chili powder
+    - chile powder
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle; blends vary in heat and composition, so check
+      the label if you need a single-chile powder versus a seasoning blend.
+ja-JP:
+  name: スパイス、チリパウダー
+  aliases:
+    - チリパウダー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スパイスコーナーで購入できます。メキシコ料理用のブレンドタイプが一般的です。
+zh-CN:
+  name: 香料，辣椒粉（混合型）
+  aliases:
+    - 辣椒粉
+    - 墨西哥辣椒粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可以找到。注意这是混合香料型辣椒粉，与国内纯辣椒粉风味不同。

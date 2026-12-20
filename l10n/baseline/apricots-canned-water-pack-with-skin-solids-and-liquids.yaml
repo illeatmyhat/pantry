@@ -1,0 +1,38 @@
+fdc_id: 171698
+slug: apricots-canned-water-pack-with-skin-solids-and-liquids
+description: Apricots, canned, water pack, with skin, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned apricots in water
+    - apricots in water pack
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle; look for 'water pack' or 'in water' on
+      the label for no added sugar.
+    - Juice-pack or light-syrup canned apricots are easier to find and make a
+      reasonable substitute.
+ja-JP:
+  name: アンズ、缶詰、水煮、皮付き、固形分および液汁含む
+  aliases:
+    - アンズ水煮缶
+    - あんず缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで「水煮」タイプを探してください。
+    - 砂糖不使用の水煮缶はスーパーによっては取り扱いが少ない場合があり、果汁漬けで代用できます。
+zh-CN:
+  name: 杏，罐装，水浸，带皮，固形物及汤汁
+  aliases:
+    - 水浸杏罐头
+    - 杏罐头（无糖）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区查找，注意选择标注

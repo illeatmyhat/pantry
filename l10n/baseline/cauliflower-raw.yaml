@@ -1,0 +1,40 @@
+fdc_id: 169986
+slug: cauliflower-raw
+description: Cauliflower, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cauliflower
+    - raw cauliflower
+    - head of cauliflower
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in the produce section, typically sold as a whole
+      head or pre-cut florets.
+    - Broccoli can substitute in most cooked dishes if cauliflower is
+      unavailable.
+ja-JP:
+  name: カリフラワー、生
+  aliases:
+    - カリフラワー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年購入できます。丸ごとまたはカット済みで販売されています。
+    - ブロッコリーで代用できる料理も多いです。
+zh-CN:
+  name: 花椰菜（菜花），生
+  aliases:
+    - 菜花
+    - 花椰菜
+    - 白花菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区常年有售，通常按个或按斤销售。
+    - 西兰花可在大多数熟食菜肴中替代使用。

@@ -1,0 +1,33 @@
+fdc_id: 169784
+slug: jimmy-dean-sausage-egg-and-cheese-breakfast-biscuit-frozen-unprepared
+description: JIMMY DEAN, Sausage, Egg, and Cheese Breakfast Biscuit, frozen, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: JIMMY DEAN
+en-US:
+  aliases:
+    - sausage egg and cheese breakfast biscuit
+    - frozen breakfast biscuit
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the freezer aisle with other frozen breakfast sandwiches.
+ja-JP:
+  name: ジミー・ディーン、ソーセージ・エッグ・チーズ入りブレックファストビスケット、冷凍、未調理
+  aliases:
+    - 冷凍朝食ビスケットサンド
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本では一般販売されておらず、輸入食品店か通販でしか入手しにくい。
+zh-CN:
+  name: 吉米·迪恩，香肠鸡蛋奶酪早餐比斯吉，冷冻，未加工
+  aliases:
+    - 冷冻早餐三明治
+    - 香肠鸡蛋奶酪饼
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内普通超市少见，多通过进口商品渠道或跨境电商购买。

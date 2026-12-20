@@ -1,0 +1,41 @@
+fdc_id: 168517
+slug: cabbage-chinese-pak-choi-cooked-boiled-drained-with-salt
+description: Cabbage, chinese (pak-choi), cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bok choy
+    - pak choi
+    - Chinese cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh bok choy in the produce section; buy raw and boil at home.
+    - Napa cabbage can substitute in a pinch, though the texture differs
+      slightly.
+ja-JP:
+  name: キャベツ、チンゲン菜（パクチョイ）、調理済み、茹で、水切り、塩味
+  aliases:
+    - チンゲン菜
+    - パクチョイ
+    - 青梗菜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のチンゲン菜を購入し、塩茹でして使用します。
+    - 小松菜で代用することもできます。
+zh-CN:
+  name: 卷心菜、中国白菜（小白菜/青江菜），煮熟，水煮，沥干，加盐
+  aliases:
+    - 小白菜
+    - 青江菜
+    - 上海青
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可轻松购得新鲜小白菜，回家自行加盐水煮即可。
+    - 也可用油菜或菠菜代替。

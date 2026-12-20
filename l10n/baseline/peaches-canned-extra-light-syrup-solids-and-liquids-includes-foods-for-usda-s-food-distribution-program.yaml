@@ -1,0 +1,40 @@
+fdc_id: 169931
+slug: peaches-canned-extra-light-syrup-solids-and-liquids-includes-foods-for-usda-s-food-distribution-program
+description: Peaches, canned, extra light syrup, solids and liquids (Includes
+  foods for USDA's Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned peaches in extra light syrup
+    - peaches in extra light syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned peaches and fruit
+      cocktail.
+    - Extra light syrup has less sugar than heavy or light syrup; check labels
+      if substituting.
+ja-JP:
+  name: モモ、缶詰、エクストラライトシロップ漬け、固形分および液汁含む（USDAの食品配給プログラム対象食品を含む）
+  aliases:
+    - 缶詰もも
+    - シロップ漬け桃缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで購入できます。
+    - エクストラライトシロップはライトシロップより糖分が少なめです。
+zh-CN:
+  name: 桃子，罐装，超淡糖浆，固形物及液体（含美国农业部食品分配计划食品）
+  aliases:
+    - 糖水桃罐头
+    - 黄桃罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，通常与其他水果罐头陈列在一起。
+    - 超淡糖浆含糖量低于淡糖浆和重糖浆，购买时注意区分。

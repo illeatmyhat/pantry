@@ -1,0 +1,40 @@
+fdc_id: 170422
+slug: peas-mature-seeds-sprouted-raw
+description: Peas, mature seeds, sprouted, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pea sprouts
+    - sprouted peas
+    - pea shoots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the produce section near other sprouts and microgreens.
+    - Bean sprouts or lentil sprouts can substitute in most recipes.
+ja-JP:
+  name: エンドウ豆、成熟種子、発芽、生
+  aliases:
+    - 豆もやし
+    - えんどう豆スプラウト
+    - 発芽エンドウ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でスプラウトコーナーを探してください。
+    - 見つからない場合はカイワレ大根や緑豆もやしで代用できます。
+zh-CN:
+  name: 豌豆、成熟种子、发芽、生
+  aliases:
+    - 豌豆芽
+    - 豌豆苗
+    - 发芽豌豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区的豆芽或芽苗菜货架上寻找。
+    - 也可用绿豆芽或黄豆芽代替。

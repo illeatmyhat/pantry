@@ -1,0 +1,39 @@
+fdc_id: 171730
+slug: beef-australian-imported-wagyu-external-fat-aust-marble-score-4-5-raw
+description: Beef, Australian, imported, Wagyu, external fat, Aust. marble score 4/5, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Wagyu beef fat
+    - Australian Wagyu fat trim
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This is the external fat trim from Australian Wagyu beef, not a retail
+      cut; ask a butcher for beef fat or fat trimmings.
+    - Most shoppers buy the marbled Wagyu cut itself rather than separated
+      external fat.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、和牛、外部脂肪、豪州霜降りスコア4/5、生
+  aliases:
+    - 和牛の脂身
+    - 牛脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 和牛の外側脂肪部分で、通常は精肉店で牛脂や脂身として入手します。
+    - 一般的には脂身単体ではなく霜降りの和牛そのものを購入します。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，和牛，外部脂肪，澳洲雪花评分4/5，生
+  aliases:
+    - 和牛肥膘
+    - 牛油脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是澳洲和牛的外层脂肪修边，通常需到专门肉铺或进口超市索要牛脂。
+    - 一般消费者多购买带雪花纹的和牛肉块，而非单独的脂肪。

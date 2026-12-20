@@ -1,0 +1,37 @@
+fdc_id: 174588
+slug: sausage-new-england-brand-pork-beef
+description: Sausage, New england brand, pork, beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - New England sausage
+    - pork and beef sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated lunch meat or deli case.
+    - Look near other pre-cooked sausages and cold cuts.
+ja-JP:
+  name: ソーセージ、ニューイングランド風、豚肉・牛肉
+  aliases:
+    - ソーセージ
+    - ポーク&ビーフソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのハム・ソーセージ売り場で探すとよい。
+    - 一般的なポークソーセージで代用できる。
+zh-CN:
+  name: 香肠，新英格兰风味，猪肉、牛肉
+  aliases:
+    - 香肠
+    - 猪牛肉肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市的冷藏火腿肠区寻找。
+    - 可用普通混合肉香肠替代。

@@ -1,0 +1,40 @@
+fdc_id: 171165
+slug: soup-onion-dry-mix
+description: Soup, onion, dry, mix
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - onion soup mix
+    - dry onion soup mix
+    - French onion dip mix
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the soup or condiments aisle, usually near bouillon and gravy
+      packets.
+    - Also doubles as a seasoning mix for dips and roasts.
+ja-JP:
+  name: スープ、オニオン、乾燥、ミックス
+  aliases:
+    - オニオンスープの素
+    - 玉ねぎスープミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内ではコンソメやオニオンスープの素で代用できる場合があります。
+zh-CN:
+  name: 汤，洋葱，干燥，混合料
+  aliases:
+    - 洋葱汤料包
+    - 洋葱汤粉
+    - 法式洋葱汤料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，可在进口商品超市或跨境电商购买。
+    - 可用洋葱粉加鸡精等调味料自制替代。

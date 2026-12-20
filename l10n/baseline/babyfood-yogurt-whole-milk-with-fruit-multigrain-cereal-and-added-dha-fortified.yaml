@@ -1,0 +1,36 @@
+fdc_id: 170987
+slug: babyfood-yogurt-whole-milk-with-fruit-multigrain-cereal-and-added-dha-fortified
+description: Babyfood, yogurt, whole milk, with fruit, multigrain cereal and
+  added DHA fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby yogurt with fruit and cereal
+    - DHA fortified baby yogurt
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, often near refrigerated baby snacks or
+      shelf-stable pouches.
+ja-JP:
+  name: ベビーフード、ヨーグルト、全乳、果物・マルチグレインシリアル入り、DHA強化
+  aliases:
+    - 赤ちゃん用ヨーグルト
+    - ベビーヨーグルト
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で探す。DHA強化の果物入りヨーグルトは品揃えが限られることもある。
+zh-CN:
+  name: 婴儿食品、酸奶、全脂牛奶、含水果、多谷物谷物、添加DHA强化
+  aliases:
+    - 婴儿酸奶
+    - 宝宝酸奶
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在婴儿食品区查找，含水果和谷物的DHA强化酸奶选择有限，可在进口超市或网购。

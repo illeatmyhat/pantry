@@ -1,0 +1,38 @@
+fdc_id: 174715
+slug: beef-new-zealand-imported-bolar-blade-separable-lean-only-cooked-fast-roasted
+description: Beef, New Zealand, imported, bolar blade, separable lean only,
+  cooked, fast roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - bolar blade roast
+    - beef shoulder roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Bolar blade is a shoulder cut; ask a butcher, or substitute chuck roast.
+    - New Zealand-imported beef is uncommon in ordinary U.S. supermarkets.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ボーラーブレード（肩肉）、赤身のみ、調理済み、高温ロースト
+  aliases:
+    - 肩ロース
+    - ボーラーブレード
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 肩の塊肉で、精肉店や輸入食材店で扱われることが多い。
+    - 入手しにくい場合は肩ロースの塊肉で代用できる。
+zh-CN:
+  name: 牛肉，新西兰，进口，肩胛肉（bolar blade），仅瘦肉，烹制，高温烤制
+  aliases:
+    - 牛肩肉
+    - 肩胛瘦肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 属于肩部整块瘦肉，可在进口超市或肉档购买。
+    - 买不到时可用普通牛肩肉块代替。

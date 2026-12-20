@@ -1,0 +1,37 @@
+fdc_id: 174199
+slug: fish-haddock-smoked
+description: Fish, haddock, smoked
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - smoked haddock
+    - finnan haddie
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter; common in gourmet or British-style grocers.
+    - Fresh haddock or smoked cod are reasonable substitutes.
+ja-JP:
+  name: 魚、ハドック（コダラ）、燻製
+  aliases:
+    - スモークハドック
+    - 燻製ハドック
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内ではほとんど流通しておらず、輸入食材店か通販が現実的です。
+    - スモークサーモンや他の燻製白身魚で代用できます。
+zh-CN:
+  name: 鱼，黑线鳕，烟熏
+  aliases:
+    - 烟熏黑线鳕
+    - 熏鳕鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内超市基本无售，建议通过进口食品店或跨境电商购买。
+    - 可用烟熏三文鱼或其他烟熏白身鱼替代。

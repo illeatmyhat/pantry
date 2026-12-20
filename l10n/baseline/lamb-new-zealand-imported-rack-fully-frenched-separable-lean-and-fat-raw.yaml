@@ -1,0 +1,38 @@
+fdc_id: 172641
+slug: lamb-new-zealand-imported-rack-fully-frenched-separable-lean-and-fat-raw
+description: Lamb, New Zealand, imported, rack - fully frenched, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - frenched rack of lamb
+    - lamb rack
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - New Zealand frenched lamb racks are sold frozen at some supermarkets, but
+      a good fresh one usually comes from a butcher or gourcheck meat counter.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ラック(背肉)・フレンチカット済み、赤身と脂身、生
+  aliases:
+    - ラムラック
+    - 仔羊背肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ニュージーランド産ラムラックは輸入食材店や精肉店、冷凍コーナーで見つかることが多い。
+    - 一般スーパーでは扱いが少ないため業務スーパーや通販も選択肢。
+zh-CN:
+  name: 羊肉,新西兰,进口,肋排(羊架)—完全法式修整,瘦肉与肥肉分离,生
+  aliases:
+    - 羊排
+    - 法式羊架
+    - 新西兰羊架
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊架多见于进口超市、会员店或冷冻肉区。
+    - 普通超市较少,可在生鲜电商购买冷冻装。

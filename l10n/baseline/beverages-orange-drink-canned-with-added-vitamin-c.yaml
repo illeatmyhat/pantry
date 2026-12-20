@@ -1,0 +1,40 @@
+fdc_id: 174868
+slug: beverages-orange-drink-canned-with-added-vitamin-c
+description: Beverages, orange drink, canned, with added vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - orange drink
+    - canned orange drink
+    - orange beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the canned or bottled beverage aisle; not the same as orange
+      juice — check the label for juice content.
+    - Common in multipacks alongside other fruit-flavored drinks.
+ja-JP:
+  name: 飲料、オレンジドリンク、缶入り、ビタミンC添加
+  aliases:
+    - オレンジドリンク
+    - 缶入りオレンジ飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで缶ジュース類として販売されています。
+    - オレンジジュースとは異なり、果汁含有量が低い果汁飲料です。
+zh-CN:
+  name: 饮料，橙味饮料，罐装，添加维生素C
+  aliases:
+    - 橙味饮料
+    - 罐装橙汁饮料
+    - 橙味果汁饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的罐装饮料货架上可以找到。
+    - 注意与纯橙汁区分，此类产品果汁含量较低。

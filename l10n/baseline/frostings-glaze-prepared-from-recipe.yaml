@@ -1,0 +1,32 @@
+fdc_id: 169668
+slug: frostings-glaze-prepared-from-recipe
+description: Frostings, glaze, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - glaze
+    - homemade glaze
+    - cake glaze
+  errand: null
+  notes:
+    - This is a prepared-from-recipe item; ingredients like powdered sugar and
+      milk are found in the baking aisle of any supermarket.
+    - No retail equivalent exists for this exact prepared form.
+ja-JP:
+  name: フロスティング、グレーズ、レシピから手作り
+  aliases:
+    - グレーズ
+    - 手作りアイシング
+  errand: null
+  notes:
+    - これは手作りの仕上げ用糖衣で、市販品としては販売されていません。材料（粉砂糖など）はスーパーのお菓子・製菓材料コーナーで入手できます。
+zh-CN:
+  name: 糖霜，淋面糖衣，自制（按配方）
+  aliases:
+    - 淋面
+    - 糖衣
+    - 镜面糖浆
+  errand: null
+  notes:
+    - 此为按配方自制的成品糖衣，市面上无直接对应的零售商品。所需材料（如糖粉）可在超市烘焙原料区购买。

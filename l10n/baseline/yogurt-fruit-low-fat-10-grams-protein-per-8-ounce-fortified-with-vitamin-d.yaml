@@ -1,0 +1,39 @@
+fdc_id: 173457
+slug: yogurt-fruit-low-fat-10-grams-protein-per-8-ounce-fortified-with-vitamin-d
+description: Yogurt, fruit, low fat, 10 grams protein per 8 ounce, fortified with vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fruit yogurt
+    - low fat fruit yogurt
+    - fruited yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section of the dairy aisle, typically in single-serve
+      cups or multi-packs.
+    - Look for labels indicating 10g protein per 8 oz and added vitamin D if the
+      specification matters.
+ja-JP:
+  name: ヨーグルト、フルーツ入り、低脂肪、8オンスあたりタンパク質10グラム、ビタミンD強化
+  aliases:
+    - フルーツヨーグルト
+    - 低脂肪フルーツヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されている。ビタミンD強化・高タンパク仕様は輸入品コーナーやオンラインで探すと見つかりやすい場合がある。
+zh-CN:
+  name: 酸奶，水果味，低脂，每8盎司含蛋白质10克，添加维生素D强化
+  aliases:
+    - 水果酸奶
+    - 低脂水果酸奶
+    - 果味酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区的酸奶货架上可找到低脂水果酸奶，但含维生素D强化且蛋白质达10克/8盎司规格的产品，可能需在进口超市或线上渠道选购。

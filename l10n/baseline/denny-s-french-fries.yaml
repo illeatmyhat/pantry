@@ -1,0 +1,29 @@
+fdc_id: 167672
+slug: denny-s-french-fries
+description: DENNY'S, french fries
+category: Restaurant Foods
+brand: DENNY'S
+en-US:
+  aliases:
+    - fries
+    - french fries
+  errand: null
+  notes:
+    - This is a restaurant menu item from Denny's; order it at the restaurant.
+      For a store substitute, frozen french fries are in the freezer aisle.
+ja-JP:
+  name: デニーズ、フライドポテト
+  aliases:
+    - フライドポテト
+    - ポテトフライ
+  errand: null
+  notes:
+    - デニーズの店舗メニュー商品です。家庭用の代用品としては冷凍フライドポテトが冷凍食品売り場にあります。
+zh-CN:
+  name: 丹尼斯（DENNY'S）、炸薯条
+  aliases:
+    - 薯条
+    - 炸薯条
+  errand: null
+  notes:
+    - 这是丹尼斯餐厅的菜单食品，需到店点餐。若想在家替代，可买冷冻薯条，位于冷冻食品区。

@@ -1,0 +1,40 @@
+fdc_id: 174684
+slug: grapes-canned-thompson-seedless-water-pack-solids-and-liquids
+description: Grapes, canned, thompson seedless, water pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned grapes
+    - canned seedless grapes
+    - thompson seedless grapes in water
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle; less common than grapes in syrup but
+      carried by many supermarkets.
+    - Fresh or frozen seedless grapes are easy substitutes if canned are
+      unavailable.
+ja-JP:
+  name: ぶどう、缶詰、トンプソン・シードレス、水煮、固形分および液汁
+  aliases:
+    - 缶詰グレープ
+    - 種なしぶどう缶
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食材店やオンラインショップで見つかることが多いです。国産の缶詰ぶどうはほとんど流通していません。
+    - 生の種なしぶどうや白ぶどうで代用できます。
+zh-CN:
+  name: 葡萄，罐装，汤普森无核葡萄，清水浸泡，固形物及汁液
+  aliases:
+    - 罐装葡萄
+    - 无核葡萄罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 国内超市少见此类产品，可在进口超市或跨境电商平台购买。
+    - 可用新鲜无核葡萄代替。

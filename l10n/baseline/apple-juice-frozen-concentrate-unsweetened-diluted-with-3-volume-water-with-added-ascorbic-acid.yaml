@@ -1,0 +1,40 @@
+fdc_id: 167775
+slug: apple-juice-frozen-concentrate-unsweetened-diluted-with-3-volume-water-with-added-ascorbic-acid
+description: Apple juice, frozen concentrate, unsweetened, diluted with 3 volume
+  water, with added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apple juice
+    - frozen concentrate apple juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Sold as frozen concentrate in the freezer aisle; dilute with 3 parts water
+      before serving.
+    - Ready-to-drink apple juice is also widely available in the juice aisle if
+      you prefer a no-prep option.
+ja-JP:
+  name: アップルジュース、冷凍濃縮、無糖、水3倍希釈、アスコルビン酸添加
+  aliases:
+    - りんごジュース
+    - アップルジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 冷凍濃縮タイプはスーパーの冷凍コーナーで見つかります。水3倍で希釈して使用します。
+    - 希釈済みのストレートりんごジュースも飲料コーナーで広く販売されています。
+zh-CN:
+  name: 苹果汁，冷冻浓缩，无糖，加3倍水稀释，添加抗坏血酸
+  aliases:
+    - 苹果汁
+    - 苹果浓缩汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 冷冻浓缩苹果汁需在超市冷冻区购买，按1:3比例加水稀释饮用。
+    - 也可直接购买即饮装苹果汁，在饮料区均有销售。

@@ -1,0 +1,38 @@
+fdc_id: 171956
+slug: fish-cod-atlantic-cooked-dry-heat
+description: Fish, cod, Atlantic, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - cod
+    - Atlantic cod
+    - cod fillet
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold fresh or frozen at the seafood counter or in the frozen fish aisle.
+ja-JP:
+  name: 魚、タラ、大西洋産（マダラ）、加熱調理、乾熱
+  aliases:
+    - タラ
+    - 真鱈
+    - 大西洋タラ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 生または冷凍の切り身が鮮魚コーナーや冷凍食品売り場にあります。
+    - 入手しにくい場合は他の白身魚で代用できます。
+zh-CN:
+  name: 鱼、鳕鱼、大西洋鳕鱼、烹制、干热法
+  aliases:
+    - 鳕鱼
+    - 大西洋鳕鱼
+    - 鳕鱼柳
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区或冷冻区可买到鲜品或冷冻鳕鱼块。

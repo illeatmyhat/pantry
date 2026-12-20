@@ -1,0 +1,37 @@
+fdc_id: 170949
+slug: babyfood-fruit-applesauce-and-cherries-strained
+description: Babyfood, fruit, applesauce and cherries, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby applesauce and cherries
+    - strained applesauce cherries baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, usually in jars or pouches labeled for stage
+      1 or 2.
+ja-JP:
+  name: ベビーフード、果物、アップルソースとチェリー、裏ごし
+  aliases:
+    - ベビーフード りんごとチェリー
+    - 裏ごし果物 ベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食売り場で瓶詰やパウチで販売されています。
+    - アップルソースとチェリーの組み合わせは入手しにくく、りんごの裏ごしで代用できます。
+zh-CN:
+  name: 婴儿食品，水果，苹果泥拌樱桃，过滤
+  aliases:
+    - 婴儿苹果樱桃泥
+    - 宝宝水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架可找到，多为瓶装或袋装果泥。
+    - 苹果樱桃口味较少见，可用苹果泥替代。

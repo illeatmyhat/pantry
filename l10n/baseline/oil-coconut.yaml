@@ -1,0 +1,37 @@
+fdc_id: 171412
+slug: oil-coconut
+description: Oil, coconut
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - coconut oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or cooking oils aisle; also sometimes stocked near
+      health foods or organic products.
+    - Refined coconut oil has a neutral flavor; unrefined (virgin) coconut oil
+      has a pronounced coconut taste.
+ja-JP:
+  name: 油、ココナッツ
+  aliases:
+    - ココナッツオイル
+    - ヤシ油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの油・調味料コーナーで販売されています。精製タイプとバージンタイプがあります。
+zh-CN:
+  name: 油，椰子油
+  aliases:
+    - 椰子油
+    - 椰油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可找到，通常分为精炼椰子油和初榨椰子油两种。
+    - 健康食品专区有时也有售。

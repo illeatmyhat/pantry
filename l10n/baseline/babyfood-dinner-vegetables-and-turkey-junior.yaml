@@ -1,0 +1,36 @@
+fdc_id: 173502
+slug: babyfood-dinner-vegetables-and-turkey-junior
+description: Babyfood, dinner, vegetables and turkey, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food vegetable turkey dinner
+    - stage 3 vegetables and turkey
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle; junior/stage 3 jars are for older infants.
+ja-JP:
+  name: ベビーフード、ディナー、野菜と七面鳥、ジュニア（幼児用）
+  aliases:
+    - ベビーフード 野菜と七面鳥
+    - 幼児用ベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場にあります。
+    - 七面鳥入りは輸入品が多く、見つからない場合は鶏肉入りで代用できます。
+zh-CN:
+  name: 婴儿食品，正餐，蔬菜与火鸡肉，大龄婴儿装
+  aliases:
+    - 蔬菜火鸡肉婴儿辅食
+    - 大龄婴儿辅食泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区可找到。
+    - 含火鸡肉的产品多为进口，若买不到可用含鸡肉的辅食代替。

@@ -1,0 +1,39 @@
+fdc_id: 167966
+slug: snacks-rice-cracker-brown-rice-plain
+description: Snacks, rice cracker brown rice, plain
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - brown rice cracker
+    - brown rice rice cake
+    - brown rice snack cracker
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snacks or health food aisle alongside other rice
+      cakes and crackers.
+    - Look for them near gluten-free or natural/organic snack sections in larger
+      supermarkets.
+ja-JP:
+  name: スナック、玄米ライスクラッカー、プレーン
+  aliases:
+    - 玄米せんべい
+    - 玄米クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーや健康食品売り場で見つかることが多いです。
+zh-CN:
+  name: 零食，糙米米饼，原味
+  aliases:
+    - 糙米饼
+    - 糙米薄脆饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或健康食品区可以找到。
+    - 也可在有机食品专区或进口食品区购买。

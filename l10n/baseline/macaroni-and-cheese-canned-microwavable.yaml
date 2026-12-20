@@ -1,0 +1,33 @@
+fdc_id: 173337
+slug: macaroni-and-cheese-canned-microwavable
+description: Macaroni and Cheese, canned, microwavable
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - microwave mac and cheese
+    - canned mac and cheese
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned pasta aisle near ravioli and spaghetti cups.
+ja-JP:
+  name: マカロニ&チーズ、缶詰、電子レンジ調理可
+  aliases:
+    - マカロニチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店で扱われることが多く、一般のスーパーでは入手しにくい。
+zh-CN:
+  name: 芝士通心粉，罐装，可微波
+  aliases:
+    - 芝士通心粉
+    - 奶酪通心粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市或线上跨境电商购买，普通超市少见。

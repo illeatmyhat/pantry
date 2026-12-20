@@ -1,0 +1,35 @@
+fdc_id: 169781
+slug: sausage-egg-and-cheese-breakfast-biscuit
+description: Sausage, egg and cheese breakfast biscuit
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - sausage egg and cheese biscuit
+    - breakfast biscuit sandwich
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast aisle as microwaveable sandwiches.
+    - Also sold hot at many fast-food restaurants.
+ja-JP:
+  name: ソーセージ、卵、チーズの朝食用ビスケットサンド
+  aliases:
+    - ブレックファストサンド
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本のスーパーではほぼ扱いがなく、輸入食品店や通販が現実的です。
+    - イングリッシュマフィンの朝食サンドで代用できます。
+zh-CN:
+  name: 香肠、鸡蛋和奶酪早餐比司吉
+  aliases:
+    - 早餐三明治
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内超市基本没有，多见于进口食品电商或冷冻速食品类。
+    - 可用英式松饼夹蛋火腿自制替代。

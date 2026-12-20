@@ -1,0 +1,35 @@
+fdc_id: 174185
+slug: fish-carp-cooked-dry-heat
+description: Fish, carp, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - carp
+    - carp fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh carp is uncommon in ordinary US supermarkets; look at Asian or
+      live-fish markets.
+ja-JP:
+  name: 魚、コイ、加熱調理、乾式加熱
+  aliases:
+    - 鯉
+    - コイ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 一般のスーパーではあまり扱わず、専門店や一部の鮮魚店で入手できる。
+zh-CN:
+  name: 鱼，鲤鱼，烹制，干热法
+  aliases:
+    - 鲤鱼
+    - 鲤子
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 普通菜市场和超市的水产区常见，多为活鱼或鲜鱼。

@@ -1,0 +1,37 @@
+fdc_id: 171617
+slug: sausage-berliner-pork-beef
+description: Sausage, Berliner, pork, beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - Berliner sausage
+    - Berliner ham
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - This German-style cured sausage is most reliably found at German or
+      European delis.
+    - If unavailable, a mild cooked ham or bologna can substitute.
+ja-JP:
+  name: ソーセージ、ベルリーナー、豚肉・牛肉
+  aliases:
+    - ベルリーナーソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ系の専門店で見つかりやすいです。
+    - 入手できない場合はボロニアソーセージやハムで代用できます。
+zh-CN:
+  name: 香肠，柏林式（Berliner），猪肉、牛肉
+  aliases:
+    - 柏林香肠
+    - 德式香肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市或德式食品店的冷藏熟食区。
+    - 买不到时可用波隆那香肠或火腿替代。

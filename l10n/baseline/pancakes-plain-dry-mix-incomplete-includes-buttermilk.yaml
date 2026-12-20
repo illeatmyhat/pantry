@@ -1,0 +1,37 @@
+fdc_id: 175007
+slug: pancakes-plain-dry-mix-incomplete-includes-buttermilk
+description: Pancakes, plain, dry mix, incomplete (includes buttermilk)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pancake mix
+    - buttermilk pancake mix
+    - flapjack mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry mixes. Buttermilk and plain
+      varieties are widely available.
+ja-JP:
+  name: パンケーキ、プレーン、ドライミックス、不完全（バターミルク含む）
+  aliases:
+    - ホットケーキミックス
+    - パンケーキミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - スーパーの製菓・製パン材料コーナーで販売されています。「ホットケーキミックス」の名称で広く流通しています。
+zh-CN:
+  name: 煎饼，原味，干混合粉，非完全配方（含酪乳）
+  aliases:
+    - 松饼预拌粉
+    - 煎饼粉
+    - 热香饼粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市烘焙或粮油区可以找到。国内较少见酪乳口味，普通原味煎饼粉更为常见。

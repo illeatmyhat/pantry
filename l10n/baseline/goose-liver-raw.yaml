@@ -1,0 +1,39 @@
+fdc_id: 172415
+slug: goose-liver-raw
+description: Goose, liver, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - goose liver
+    - raw foie gras
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked at ordinary supermarkets; check gourmet grocers, specialty
+      butchers, or order online.
+    - Raw foie gras and goose liver are usually sold frozen or fresh through
+      specialty suppliers.
+ja-JP:
+  name: ガチョウ、肝臓、生
+  aliases:
+    - ガチョウのレバー
+    - フォアグラ（生）
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱いがなく、輸入食材店や通販で入手するのが現実的です。
+    - 冷凍のフォアグラとして販売されることが多いです。
+zh-CN:
+  name: 鹅，肝，生
+  aliases:
+    - 鹅肝
+    - 生鹅肝
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市少见，多通过进口超市或电商购买。
+    - 常以冷冻鹅肝（鲜鹅肝）形式出售。

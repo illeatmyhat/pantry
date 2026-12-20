@@ -1,0 +1,38 @@
+fdc_id: 169074
+slug: tomato-sauce-canned-no-salt-added
+description: Tomato sauce, canned, no salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato sauce
+    - no-salt tomato sauce
+    - unsalted tomato sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned tomatoes aisle alongside regular tomato sauce; look
+      for labels marked 'no salt added'.
+    - Regular canned tomato sauce can substitute if you control salt separately.
+ja-JP:
+  name: トマトソース、缶詰、食塩無添加
+  aliases:
+    - 無塩トマトソース缶
+    - 食塩無添加トマトソース
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト加工品売り場で「食塩無添加」と表示されたものを探してください。
+    - 輸入食品店やオンラインでも取り扱いがある場合があります。
+zh-CN:
+  name: 番茄酱，罐装，无盐添加
+  aliases:
+    - 无盐番茄酱罐头
+    - 无添加食盐番茄酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄制品货架上寻找标注

@@ -1,0 +1,37 @@
+fdc_id: 167943
+slug: bread-potato
+description: Bread, potato
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - potato bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle alongside white and wheat sandwich breads.
+    - A soft, slightly dense loaf; white sandwich bread can substitute if
+      unavailable.
+ja-JP:
+  name: パン、ポテト
+  aliases:
+    - ポテトブレッド
+    - じゃがいもパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店やベーカリー専門店で取り扱いがあります。
+    - 一般的な食パンで代用可能です。
+zh-CN:
+  name: 面包，土豆
+  aliases:
+    - 土豆面包
+    - 马铃薯面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 在进口超市或专门烘焙店较易找到。
+    - 可用普通白吐司代替。

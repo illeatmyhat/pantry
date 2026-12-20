@@ -1,0 +1,36 @@
+fdc_id: 171149
+slug: soup-chicken-vegetable-canned-condensed
+description: Soup, chicken vegetable, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken vegetable soup
+    - canned chicken vegetable soup
+    - condensed chicken vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other condensed soups. Dilute
+      with one can of water or milk before serving.
+ja-JP:
+  name: スープ、チキン野菜、缶詰、濃縮タイプ
+  aliases:
+    - チキン野菜スープ缶
+    - コンデンスドチキンベジタブルスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルスーパーの缶詰コーナーで見つかることがあります。使用前に同量の水で薄めてください。
+zh-CN:
+  name: 汤，鸡肉蔬菜，罐装，浓缩型
+  aliases:
+    - 鸡肉蔬菜浓缩汤罐头
+    - 浓缩鸡蔬汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市罐头食品区可找到，烹饪前需按比例加水稀释。

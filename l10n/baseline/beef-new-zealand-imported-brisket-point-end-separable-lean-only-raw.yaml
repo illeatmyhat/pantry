@@ -1,0 +1,39 @@
+fdc_id: 173074
+slug: beef-new-zealand-imported-brisket-point-end-separable-lean-only-raw
+description: Beef, New Zealand, imported, brisket point end, separable lean only, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brisket point
+    - beef brisket
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole brisket at a butcher counter; the point end is the fattier,
+      marbled section.
+    - Imported New Zealand beef is uncommon at ordinary supermarkets; a butcher
+      can supply brisket cuts.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ブリスケット（肩バラ）先端部、赤身のみ、生
+  aliases:
+    - 牛ブリスケット
+    - 牛肩バラ肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ブリスケット（肩バラ）は精肉店や専門の輸入肉店で扱うことが多いです。
+    - 一般的なスーパーでは入手しにくいため、肉専門店や通販を検討してください。
+zh-CN:
+  name: 牛肉，新西兰，进口，胸肉（前胸尖端部位），仅瘦肉，生
+  aliases:
+    - 牛胸肉
+    - 牛腩
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛胸肉可在大型超市进口肉区或专门肉铺购买。
+    - 进口新西兰牛肉普通超市较少见，可到精品超市或线上购买。

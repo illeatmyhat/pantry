@@ -1,0 +1,37 @@
+fdc_id: 174528
+slug: sauce-ready-to-serve-pepper-tabasco
+description: Sauce, ready-to-serve, pepper, TABASCO
+category: Soups, Sauces, and Gravies
+brand: TABASCO
+en-US:
+  aliases:
+    - hot sauce
+    - Tabasco sauce
+    - pepper sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or hot sauce aisle near ketchup and mustard.
+ja-JP:
+  name: ソース、そのまま使える、ペッパー、タバスコ
+  aliases:
+    - タバスコ
+    - ペッパーソース
+    - ホットソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料売り場のソース・スパイスコーナーにあります。
+zh-CN:
+  name: 调味酱，即食，辣椒，塔巴斯科
+  aliases:
+    - 塔巴斯科辣椒酱
+    - 辣椒仔
+    - 辣椒汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在调味品货架的辣酱区可以找到。

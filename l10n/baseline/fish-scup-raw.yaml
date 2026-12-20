@@ -1,0 +1,36 @@
+fdc_id: 175141
+slug: fish-scup-raw
+description: Fish, scup, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - scup
+    - porgy
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole fresh porgy at a fishmonger or coastal seafood counter; not
+      common in inland supermarkets.
+    - Sea bream or other porgy-family fish make good substitutes.
+ja-JP:
+  name: 魚、スカップ（タイ科）、生
+  aliases:
+    - スカップ
+    - タイ科の魚
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - スカップは日本ではほぼ流通しないため、代用としてマダイやチダイなどタイ科の魚を使うとよい。
+zh-CN:
+  name: 鱼，西鲷（美洲鲷），生
+  aliases:
+    - 西鲷
+    - 美洲鲷鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 国内难买到此鱼，可用真鲷或其他鲷科鱼替代。

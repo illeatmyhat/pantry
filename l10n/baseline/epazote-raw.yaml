@@ -1,0 +1,40 @@
+fdc_id: 169398
+slug: epazote-raw
+description: Epazote, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - epazote
+    - wormseed
+    - Mexican tea
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh epazote is most commonly found at Latin American or Mexican grocery
+      stores, often in the fresh herb section.
+    - Dried epazote is sometimes available at specialty spice shops; there is no
+      widely accepted fresh substitute.
+ja-JP:
+  name: エパソーテ、生
+  aliases:
+    - エパソーテ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ラテン系食材店や一部の輸入食材店で入手できることがあります。
+    - 乾燥品はオンラインでも購入可能です。
+zh-CN:
+  name: 土荆芥，新鲜
+  aliases:
+    - 臭草
+    - 墨西哥茶叶
+    - 土荆芥
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜土荆芥在国内较难找到，可前往拉丁美洲食材专卖店或进口超市碰运气。
+    - 干燥品可通过跨境电商平台购买。

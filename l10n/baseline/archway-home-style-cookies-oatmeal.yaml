@@ -1,0 +1,38 @@
+fdc_id: 175074
+slug: archway-home-style-cookies-oatmeal
+description: Archway Home Style Cookies, Oatmeal
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - oatmeal cookies
+    - Archway oatmeal cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie aisle of most supermarkets alongside other packaged
+      cookies.
+    - If unavailable, any store-brand or national-brand packaged oatmeal cookie
+      is a reasonable substitute.
+ja-JP:
+  name: アーチウェイ ホームスタイル クッキー、オートミール
+  aliases:
+    - オートミールクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内のオートミールクッキーで代用可能です。
+zh-CN:
+  name: Archway家常风格饼干，燕麦口味
+  aliases:
+    - 燕麦饼干
+    - 燕麦曲奇
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口食品超市或跨境电商平台购买。
+    - 国内燕麦饼干可作为替代品。

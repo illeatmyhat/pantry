@@ -1,0 +1,35 @@
+fdc_id: 170704
+slug: school-lunch-pizza-tony-s-breakfast-pizza-sausage-frozen
+description: School Lunch, pizza, TONY'S Breakfast Pizza Sausage, frozen
+category: Fast Foods
+brand: TONY'S
+en-US:
+  aliases:
+    - breakfast pizza
+    - frozen sausage breakfast pizza
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - This is a food-service product sold to schools; retail availability is
+      limited, so a foodservice supplier or bulk online order is most realistic.
+    - Regular frozen breakfast or sausage pizzas in the supermarket freezer are
+      the closest everyday substitute.
+ja-JP:
+  name: スクールランチ、ピザ、TONY'S ブレックファストピザ ソーセージ、冷凍
+  aliases:
+    - 朝食用ピザ
+    - 冷凍ピザ
+  errand: null
+  notes:
+    - 米国の給食向け業務用商品で、日本の小売では入手できません。
+    - 一般の冷凍ピザが代用品になります。
+zh-CN:
+  name: 学校午餐、比萨、TONY'S 早餐比萨 香肠味、冷冻
+  aliases:
+    - 早餐披萨
+    - 冷冻披萨
+  errand: null
+  notes:
+    - 这是美国校园餐饮专供的冷冻产品，中国零售渠道几乎买不到。
+    - 普通冷冻披萨可作替代。

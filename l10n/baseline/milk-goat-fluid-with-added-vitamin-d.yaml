@@ -1,0 +1,37 @@
+fdc_id: 171278
+slug: milk-goat-fluid-with-added-vitamin-d
+description: Milk, goat, fluid, with added vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - goat milk
+    - fresh goat milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle, often near specialty or organic milks. If your
+      supermarket doesn't carry it, a natural foods store or specialty grocer
+      likely will.
+ja-JP:
+  name: ミルク、ヤギ、液状、ビタミンD添加
+  aliases:
+    - ゴートミルク
+    - 山羊乳
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店や自然食品店で取り扱いがあることが多いです。通常のスーパーではあまり見かけないため、オンラインショップも選択肢の一つです。
+zh-CN:
+  name: 牛奶，山羊，液态，添加维生素D
+  aliases:
+    - 羊奶
+    - 山羊奶
+    - 鲜羊奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 大型超市的乳品区通常有售，部分地区也可在进口超市或会员店找到。

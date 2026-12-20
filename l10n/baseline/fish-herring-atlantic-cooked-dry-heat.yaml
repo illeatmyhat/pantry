@@ -1,0 +1,38 @@
+fdc_id: 175117
+slug: fish-herring-atlantic-cooked-dry-heat
+description: Fish, herring, Atlantic, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Atlantic herring
+    - fresh herring
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh herring is uncommon in U.S. supermarkets; check a fishmonger or
+      well-stocked seafood counter.
+    - Canned, pickled, or smoked herring is far easier to find on shelves.
+ja-JP:
+  name: 魚、ニシン、大西洋産、調理済み、乾式加熱
+  aliases:
+    - ニシン
+    - 大西洋ニシン
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 生のニシンは鮮魚コーナーで季節により入手できる。
+    - 身欠きニシンや塩ニシンなど加工品も一般的。
+zh-CN:
+  name: 鱼，鲱鱼，大西洋鲱，烹制，干热法
+  aliases:
+    - 大西洋鲱鱼
+    - 鲱鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜大西洋鲱鱼在普通超市少见，可到进口超市或较大水产摊位寻找。
+    - 常见替代为咸鲱鱼或罐头鲱鱼。

@@ -1,0 +1,39 @@
+fdc_id: 169116
+slug: peaches-frozen-sliced-sweetened
+description: Peaches, frozen, sliced, sweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen sliced peaches
+    - sweetened frozen peaches
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit aisle, typically near other frozen berries and
+      mixed fruits.
+    - Unsweetened frozen peaches can substitute if you reduce added sugar in
+      your recipe.
+ja-JP:
+  name: モモ、冷凍、スライス、加糖
+  aliases:
+    - 冷凍桃スライス
+    - 冷凍もも（甘味付き）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍フルーツコーナーで見つかります。
+    - 無糖の冷凍モモで代用する場合は、砂糖を適宜加えてください。
+zh-CN:
+  name: 桃，冷冻，切片，加糖
+  aliases:
+    - 冷冻桃片
+    - 冷冻甜桃片
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻水果区可以找到。
+    - 如果买不到加糖款，可用无糖冷冻桃片代替，烹饪时自行加糖调味。

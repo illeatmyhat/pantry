@@ -1,0 +1,38 @@
+fdc_id: 171330
+slug: spices-poppy-seed
+description: Spices, poppy seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - poppy seeds
+    - blue poppy seeds
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find in the spice aisle; also sold in bulk at natural food stores.
+    - White (Indian) poppy seeds can substitute in baking, though flavor differs
+      slightly.
+ja-JP:
+  name: スパイス、ポピーシード
+  aliases:
+    - ケシの実
+    - ポピーシード
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイスコーナーや製菓材料コーナーで入手できます。
+    - 白けし（インド系）と青けし（ヨーロッパ系）があり、用途により使い分けてください。
+zh-CN:
+  name: 香料，罂粟籽
+  aliases:
+    - 罂粟子
+    - 波比籽
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中国大陆对罂粟籽的销售有严格管制，普通超市通常不售卖，需在有进口食品资质的专门店或跨境电商购买。
+    - 可在部分进口超市或烘焙原料专卖店找到。

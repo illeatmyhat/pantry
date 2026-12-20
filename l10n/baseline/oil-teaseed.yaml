@@ -1,0 +1,42 @@
+fdc_id: 171425
+slug: oil-teaseed
+description: Oil, teaseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - tea seed oil
+    - camellia oil
+    - camellia seed oil
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for it at Asian grocery stores or gourmet oil shops; sometimes
+      labeled camellia oil or camellia seed oil.
+    - Not to be confused with tea tree oil — teaseed oil is a culinary cooking
+      oil.
+ja-JP:
+  name: 油、茶の実油
+  aliases:
+    - 茶油
+    - カメリアオイル
+    - ツバキ油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や自然食品店で取り扱いがあることが多いです。
+    - 国産のツバキ油（椿油）と近縁ですが、用途は食用です。
+zh-CN:
+  name: 油、茶籽油
+  aliases:
+    - 茶籽油
+    - 茶油
+    - 山茶油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在国内各大超市的食用油区通常有售，尤其在南方产区（如湖南、广西）更为常见。
+    - 与茶树油（tea tree oil）不同，茶籽油是日常烹饪食用油。

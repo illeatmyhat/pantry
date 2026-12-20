@@ -1,0 +1,28 @@
+fdc_id: 170786
+slug: fast-foods-grilled-chicken-in-tortilla-with-lettuce-cheese-and-ranch-sauce
+description: Fast foods, grilled chicken in tortilla, with lettuce, cheese, and ranch sauce
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - grilled chicken wrap
+    - chicken ranch wrap
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、トルティーヤのグリルチキン、レタス・チーズ・ランチソース入り
+  aliases:
+    - グリルチキンラップ
+    - チキンラップ
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、小売では購入できません。
+zh-CN:
+  name: 快餐，玉米饼烤鸡卷，含生菜、奶酪和牧场酱
+  aliases:
+    - 烤鸡卷
+    - 鸡肉卷
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，零售店不出售。

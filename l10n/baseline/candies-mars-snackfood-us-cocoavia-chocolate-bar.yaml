@@ -1,0 +1,32 @@
+fdc_id: 169651
+slug: candies-mars-snackfood-us-cocoavia-chocolate-bar
+description: Candies, MARS SNACKFOOD US, COCOAVIA Chocolate Bar
+category: Sweets
+brand: CocoaVia
+en-US:
+  aliases:
+    - CocoaVia chocolate bar
+  errand:
+    store: online
+    section: candy
+  notes:
+    - This was a discontinued cocoa-flavanol chocolate bar; CocoaVia now sells
+      supplement capsules and powders online instead.
+ja-JP:
+  name: キャンディー、マーズ・スナックフード US、ココアヴィア チョコレートバー
+  aliases:
+    - ココアヴィア チョコレートバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 米国向けの製品で、日本の店頭ではほぼ入手できません。通販での取り寄せが必要です。
+zh-CN:
+  name: 糖果，玛氏休闲食品（美国），CocoaVia 巧克力棒
+  aliases:
+    - CocoaVia 巧克力棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 美国品牌产品，国内零售难觅，需通过跨境电商购买。

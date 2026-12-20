@@ -1,0 +1,38 @@
+fdc_id: 172707
+slug: cake-sponge-prepared-from-recipe
+description: Cake, sponge, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - sponge cake
+    - homemade sponge cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find pre-made sponge cake in the bakery section; ladyfingers or angel food
+      cake are close substitutes.
+    - To make from scratch, all ingredients are available at any supermarket.
+ja-JP:
+  name: ケーキ、スポンジ、レシピから手作り
+  aliases:
+    - スポンジケーキ
+    - 手作りスポンジケーキ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのベーカリーコーナーやパン売り場でスポンジケーキが購入できます。
+    - 手作りする場合の材料はすべて一般のスーパーで揃います。
+zh-CN:
+  name: 蛋糕，海绵蛋糕，按食谱自制
+  aliases:
+    - 海绵蛋糕
+    - 自制海绵蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区可购买到现成的海绵蛋糕。
+    - 自制所需的材料在普通超市均可购齐。

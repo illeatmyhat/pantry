@@ -1,0 +1,38 @@
+fdc_id: 174303
+slug: tofu-dried-frozen-koyadofu-prepared-with-calcium-sulfate
+description: Tofu, dried-frozen (koyadofu), prepared with calcium sulfate
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - freeze-dried tofu
+    - koya-dofu
+    - dried frozen tofu
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find it at Japanese or Asian grocery stores, typically in the dry goods or
+      international aisle. Rehydrate in warm water before use.
+ja-JP:
+  name: 豆腐、凍り豆腐（高野豆腐）、硫酸カルシウム使用・調理済み
+  aliases:
+    - 高野豆腐
+    - 凍り豆腐
+    - こうや豆腐
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーや豆腐・大豆製品売り場に置かれていることが多い。水で戻してから使用する。
+zh-CN:
+  name: 豆腐，冷冻干燥（高野豆腐），以硫酸钙制备
+  aliases:
+    - 冻豆腐干
+    - 高野豆腐
+    - 冻干豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在日系超市或进口食品超市可购得，国内普通超市较少见。食用前需用温水泡发。

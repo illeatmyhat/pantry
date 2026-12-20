@@ -1,0 +1,36 @@
+fdc_id: 172023
+slug: millet-flour
+description: Millet flour
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - millet flour
+    - ground millet
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Find it at natural food stores, Indian grocery stores, or bulk bins at
+      specialty grocers. It is naturally gluten-free and can substitute for part
+      of the flour in baked goods.
+ja-JP:
+  name: キビ粉（ミレット粉）
+  aliases:
+    - きび粉
+    - ミレット粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。グルテンフリーの焼き菓子の材料として使われます。
+zh-CN:
+  name: 小米粉
+  aliases:
+    - 小米面
+    - 黍米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或杂粮区可以找到小米粉，也可在网上购买。可用于制作煎饼、面条等传统食品。

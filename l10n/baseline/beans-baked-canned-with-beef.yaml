@@ -1,0 +1,38 @@
+fdc_id: 175183
+slug: beans-baked-canned-with-beef
+description: Beans, baked, canned, with beef
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - beef baked beans
+    - canned baked beans with beef
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned beans or canned goods aisle alongside other baked bean
+      varieties.
+    - If unavailable, plain canned baked beans can be simmered with ground beef
+      as a substitute.
+ja-JP:
+  name: 豆、ベイクドビーンズ、缶詰、牛肉入り
+  aliases:
+    - ビーフベイクドビーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることがあります。
+    - 国産品では代替が難しいため、輸入スーパーや通販の利用をおすすめします。
+zh-CN:
+  name: 豆子，烤豆，罐装，含牛肉
+  aliases:
+    - 牛肉烤豆罐头
+    - 茄汁牛肉焗豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，可在进口超市或跨境电商平台购买。
+    - 若买不到，可用普通茄汁豆罐头加牛肉自行烹制代替。

@@ -1,0 +1,38 @@
+fdc_id: 174466
+slug: chicken-capons-giblets-cooked-simmered
+description: Chicken, capons, giblets, cooked, simmered
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - capon giblets
+    - chicken giblets
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Giblets sometimes come packed inside a whole bird; loose giblets usually
+      require a butcher.
+    - Regular chicken giblets are an easy substitute for capon giblets.
+ja-JP:
+  name: 鶏肉、去勢鶏（カポン）、内臓（ジブレット）、加熱、煮込み
+  aliases:
+    - 鶏もつ
+    - 鶏の内臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - カポンの内臓は入手しにくく、精肉店や専門店での取り寄せになります。
+    - 一般的な鶏のレバーや砂肝（鶏もつ）で代用できます。
+zh-CN:
+  name: 鸡肉、阉鸡、内脏杂碎、煮熟、文火炖
+  aliases:
+    - 鸡杂
+    - 鸡内脏
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 阉鸡内脏不常见，通常需到肉档或专门店购买。
+    - 可用普通鸡杂（鸡肝、鸡胗等）替代。

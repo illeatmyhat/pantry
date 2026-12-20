@@ -1,0 +1,39 @@
+fdc_id: 168430
+slug: lotus-root-cooked-boiled-drained-without-salt
+description: Lotus root, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lotus root
+    - cooked lotus root
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh or pre-cooked lotus root is most reliably found in Asian grocery
+      stores, usually in the produce or refrigerated section.
+    - Canned lotus root is available at many Asian markets as a convenient
+      substitute.
+ja-JP:
+  name: 蓮根、調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - れんこん
+    - 蓮根
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場や惣菜コーナーで広く入手できます。
+    - 水煮パックや缶詰も乾物・缶詰コーナーで手に入ります。
+zh-CN:
+  name: 莲藕，熟制，水煮，沥干，不加盐
+  aliases:
+    - 莲藕
+    - 藕
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有新鲜莲藕出售，熟制莲藕在部分超市熟食区也可购得。
+    - 也可在罐头区找到即食水煮藕片作为替代。

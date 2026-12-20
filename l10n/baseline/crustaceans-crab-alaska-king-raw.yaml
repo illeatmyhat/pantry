@@ -1,0 +1,38 @@
+fdc_id: 175164
+slug: crustaceans-crab-alaska-king-raw
+description: Crustaceans, crab, alaska king, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Alaskan king crab legs
+    - king crab
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most often sold frozen or pre-cooked at the seafood counter; raw is harder
+      to find.
+    - A good fishmonger or warehouse store is your best bet.
+ja-JP:
+  name: 甲殻類、カニ、アラスカ産タラバガニ、生
+  aliases:
+    - タラバガニ
+    - アラスカ産タラバガニ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生は入手しにくく、多くは冷凍やボイル済みで販売されます。
+    - 鮮魚店や百貨店の食品売場、通販で探すとよいでしょう。
+zh-CN:
+  name: 甲壳类、蟹、阿拉斯加帝王蟹、生
+  aliases:
+    - 帝王蟹
+    - 阿拉斯加帝王蟹
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生鲜帝王蟹多在海鲜专卖店、进口超市或电商冷链销售。
+    - 市面多为冷冻或熟制蟹腿。

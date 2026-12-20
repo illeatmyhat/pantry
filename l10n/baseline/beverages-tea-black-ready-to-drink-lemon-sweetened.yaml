@@ -1,0 +1,39 @@
+fdc_id: 171888
+slug: beverages-tea-black-ready-to-drink-lemon-sweetened
+description: Beverages, tea, black, ready-to-drink, lemon, sweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - lemon iced tea
+    - sweetened lemon black tea
+    - bottled lemon tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled beverages aisle alongside other ready-to-drink teas.
+    - Widely available in cans, plastic bottles, and multi-packs.
+ja-JP:
+  name: 飲料、紅茶、ブラック、レディトゥドリンク（そのまま飲める）、レモン、加糖
+  aliases:
+    - レモンティー（ペットボトル）
+    - 甘さ入りレモン紅茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナーで広く販売されています。
+    - 伊藤園やサントリーなど多くのメーカーから類似商品が出ています。
+zh-CN:
+  name: 饮料、红茶、即饮、柠檬味、加糖
+  aliases:
+    - 柠檬红茶（瓶装）
+    - 即饮柠檬茶
+    - 甜柠檬红茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可轻松找到，瓶装或罐装均有销售。
+    - 康师傅、统一等品牌均有类似产品，货源充足。

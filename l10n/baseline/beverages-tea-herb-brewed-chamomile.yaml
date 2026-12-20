@@ -1,0 +1,37 @@
+fdc_id: 174156
+slug: beverages-tea-herb-brewed-chamomile
+description: Beverages, tea, herb, brewed, chamomile
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chamomile tea
+    - chamomile herbal tea
+    - brewed chamomile
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Sold as loose-leaf or tea bags in the tea aisle of most supermarkets.
+    - Widely available; look for it alongside other herbal teas.
+ja-JP:
+  name: 飲料、ティー、ハーブ、抽出、カモミール
+  aliases:
+    - カモミールティー
+    - カモミールハーブティー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - ティーバッグまたはリーフタイプがスーパーの飲料・お茶コーナーで購入できます。
+zh-CN:
+  name: 饮料、茶、草本、冲泡、洋甘菊
+  aliases:
+    - 洋甘菊茶
+    - 甘菊花茶
+    - 菊花草本茶
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 大型超市的茶叶区通常有袋泡或散装洋甘菊茶出售。

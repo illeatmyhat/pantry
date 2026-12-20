@@ -1,0 +1,35 @@
+fdc_id: 169644
+slug: candies-mars-snackfood-us-pop-ables-milky-way-brand-bite-size-candies
+description: Candies, MARS SNACKFOOD US, POP'ABLES MILKY WAY Brand Bite Size Candies
+category: Sweets
+brand: Milky Way
+en-US:
+  aliases:
+    - Milky Way bite size candies
+    - Milky Way Pop'ables
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Find in the candy aisle alongside other chocolate bars and bagged candies.
+ja-JP:
+  name: キャンディー、マーズ・スナックフード US、ポッパブルズ ミルキーウェイ ブランド 一口サイズキャンディー
+  aliases:
+    - ミルキーウェイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や大型スーパーの輸入コーナーで見つかることがある。
+    - 通常のミルキーウェイ・チョコバーで代用できる。
+zh-CN:
+  name: 糖果、玛氏零食美国公司、Pop'ables 银河（Milky Way）品牌一口装糖果
+  aliases:
+    - 银河巧克力
+    - Milky Way一口装
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这一特定一口装产品通常需通过进口商品渠道或跨境电商购买。
+    - 可用普通银河巧克力棒替代。

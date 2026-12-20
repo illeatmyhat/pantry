@@ -1,0 +1,40 @@
+fdc_id: 168432
+slug: mountain-yam-hawaii-raw
+description: Mountain yam, hawaii, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Hawaiian mountain yam
+    - poi yam
+    - name yam
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for this in Asian or Hawaiian specialty markets; it is not commonly
+      found in mainstream supermarkets.
+    - Okinawan purple sweet potato or regular taro can sometimes substitute in
+      recipes.
+ja-JP:
+  name: ヤマイモ（ハワイ産）、生
+  aliases:
+    - ハワイ山芋
+    - ハワイヤマイモ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系スーパーで取り扱いがある場合があります。
+    - 国内産の長芋や大和芋で代用できることもあります。
+zh-CN:
+  name: 山药，夏威夷，生
+  aliases:
+    - 夏威夷山药
+    - 夏威夷薯蓣
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较难找到，可在进口食材店或东南亚食品店寻找。
+    - 普通山药（淮山）可作为替代品使用。

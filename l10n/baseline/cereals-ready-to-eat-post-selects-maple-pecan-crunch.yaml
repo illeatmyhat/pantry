@@ -1,0 +1,36 @@
+fdc_id: 174653
+slug: cereals-ready-to-eat-post-selects-maple-pecan-crunch
+description: Cereals ready-to-eat, POST SELECTS Maple Pecan Crunch
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - maple pecan crunch cereal
+    - granola cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられる）、ポスト・セレクツ メープルペカンクランチ
+  aliases:
+    - シリアル
+    - グラノーラ
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店や大型スーパーのシリアル売り場で扱う場合がある。
+    - 入手できない場合はオンライン購入が確実。
+zh-CN:
+  name: 即食谷物早餐，POST SELECTS 枫糖碧根果脆
+  aliases:
+    - 即食麦片
+    - 谷物早餐
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该进口品牌主要通过跨境电商或进口超市购买。
+    - 可用普通谷物麦片或燕麦片替代。

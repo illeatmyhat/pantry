@@ -1,0 +1,38 @@
+fdc_id: 168104
+slug: frozen-yogurts-chocolate
+description: Frozen yogurts, chocolate
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate frozen yogurt
+    - fro-yo
+    - chocolate fro-yo
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside ice cream and sorbet.
+    - A lower-fat alternative to chocolate ice cream; texture varies by brand.
+ja-JP:
+  name: フローズンヨーグルト、チョコレート味
+  aliases:
+    - フローズンヨーグルト
+    - チョコフロヨ
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - アイスクリームコーナーで販売されていることが多いですが、取り扱いの少ない店舗もあります。
+    - チョコレートアイスクリームの低脂肪代替品として利用できます。
+zh-CN:
+  name: 冷冻酸奶，巧克力口味
+  aliases:
+    - 巧克力冻酸奶
+    - 冻酸奶
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区与冰淇淋一同陈列销售。
+    - 可作为巧克力冰淇淋的低脂替代品，口感略有不同。

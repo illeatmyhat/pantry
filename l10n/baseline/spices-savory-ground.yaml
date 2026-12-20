@@ -1,0 +1,39 @@
+fdc_id: 170936
+slug: spices-savory-ground
+description: Spices, savory, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground savory
+    - summer savory
+    - winter savory
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle; both summer and winter savory varieties may be
+      available, though summer savory is more common.
+    - If unavailable, thyme or marjoram makes a reasonable substitute.
+ja-JP:
+  name: スパイス、セイボリー、粉末
+  aliases:
+    - セイボリー（粉末）
+    - コショウハッカ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 代替品としてタイムやマジョラムが使えます。
+zh-CN:
+  name: 香料，香薄荷，研磨粉
+  aliases:
+    - 香薄荷粉
+    - 风轮菜粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或网上商城可以找到。
+    - 可用百里香或马郁兰粉代替。

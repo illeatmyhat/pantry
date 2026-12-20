@@ -1,0 +1,39 @@
+fdc_id: 167552
+slug: snacks-popcorn-caramel-coated-without-peanuts
+description: Snacks, popcorn, caramel-coated, without peanuts
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - caramel popcorn
+    - caramel corn
+    - caramel-coated popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle alongside chips and other popcorn varieties.
+    - Plain caramel corn without peanuts is widely available in bags or tins at
+      most grocery stores.
+ja-JP:
+  name: スナック、ポップコーン、キャラメルコーティング、ピーナッツなし
+  aliases:
+    - キャラメルポップコーン
+    - キャラメルコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - ピーナッツなしのキャラメルコーンは袋入りで幅広く流通しています。
+zh-CN:
+  name: 小吃，爆米花，焦糖口味，不含花生
+  aliases:
+    - 焦糖爆米花
+    - 焦糖玉米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到袋装焦糖爆米花。
+    - 不含花生的焦糖爆米花在大多数超市均有销售。

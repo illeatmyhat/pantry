@@ -1,0 +1,41 @@
+fdc_id: 174121
+slug: beverages-tea-green-ready-to-drink-citrus-diet-fortified-with-vitamin-c
+description: Beverages, tea, green, ready-to-drink, citrus, diet, fortified with vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet green tea with citrus
+    - sugar-free citrus green tea
+    - ready-to-drink green tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the bottled water and tea aisle alongside other RTD teas.
+    - Look for diet or zero-calorie labels; citrus flavor is common in major RTD
+      green tea lines.
+ja-JP:
+  name: 飲料、緑茶、飲料用（ストレート）、シトラス風味、ダイエット、ビタミンC強化
+  aliases:
+    - シトラス緑茶（無糖）
+    - ダイエット緑茶飲料
+    - シトラス入りペットボトル緑茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ペットボトル飲料コーナーで販売されています。シトラス風味のダイエット緑茶は輸入品が多いため、見当たらない場合は輸入食品コーナーも確認してください。
+    - 国産の無糖緑茶で代用できます。
+zh-CN:
+  name: 饮料，茶，绿茶，即饮，柑橘味，低热量，强化维生素C
+  aliases:
+    - 柑橘味绿茶饮料
+    - 无糖柑橘绿茶
+    - 即饮绿茶（柑橘）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的瓶装茶货架上可以找到。
+    - 柑橘味无糖绿茶在国内市场较为常见，可选择类似的无糖果味绿茶代替。

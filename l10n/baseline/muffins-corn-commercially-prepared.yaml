@@ -1,0 +1,38 @@
+fdc_id: 175002
+slug: muffins-corn-commercially-prepared
+description: Muffins, corn, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - corn muffin
+    - cornbread muffin
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or near the bread aisle; packaged
+      versions are also sold in the snack/bread aisle.
+    - Homemade versions can be made from a boxed corn muffin mix found in the
+      baking aisle.
+ja-JP:
+  name: マフィン、コーン、市販品
+  aliases:
+    - コーンマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店やデパ地下のベーカリーで取り扱いがあることがあります。
+    - 国内のベーカリーではあまり一般的ではないため、オンラインでも購入可能です。
+zh-CN:
+  name: 松饼，玉米，商业制备
+  aliases:
+    - 玉米松饼
+    - 玉米马芬
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的烘焙区或面包区可以找到，部分进口超市也有销售。
+    - 也可购买玉米松饼预拌粉自行烘焙，预拌粉通常在烘焙原料区出售。

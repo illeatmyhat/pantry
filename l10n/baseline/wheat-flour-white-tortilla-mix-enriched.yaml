@@ -1,0 +1,41 @@
+fdc_id: 169724
+slug: wheat-flour-white-tortilla-mix-enriched
+description: Wheat flour, white, tortilla mix, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - flour tortilla mix
+    - tortilla mix
+    - white tortilla flour mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near other specialty flour mixes; also
+      check the international/Hispanic foods section.
+    - A bag of all-purpose flour plus salt and baking powder can substitute in
+      most homemade tortilla recipes.
+ja-JP:
+  name: 小麦粉、白、トルティーヤミックス、強化栄養添加
+  aliases:
+    - トルティーヤミックス粉
+    - トルティーヤ用ミックス粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコのような大型会員制店舗で見つかることがあります。
+    - 見つからない場合は薄力粉またはオールパーパスフラワーにベーキングパウダーと塩を加えて代用できます。
+zh-CN:
+  name: 小麦粉、白色、玉米饼预拌粉、营养强化型
+  aliases:
+    - 墨西哥薄饼粉
+    - 玉米饼粉
+    - 面饼预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型会员制超市（如山姆会员店）的进口食品区可以找到。
+    - 也可用普通中筋面粉加少量泡打粉和盐自行调配代替。

@@ -1,0 +1,40 @@
+fdc_id: 171677
+slug: cereals-whole-wheat-hot-natural-cereal-cooked-with-water-with-salt
+description: Cereals, whole wheat hot natural cereal, cooked with water, with salt
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - whole wheat hot cereal
+    - cracked wheat cereal
+    - whole wheat porridge
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Find dry whole wheat hot cereal (such as cracked wheat or bulgur-style
+      cereals) in the hot cereal aisle near oatmeal.
+    - Common substitutes include oatmeal or farina if whole wheat varieties are
+      unavailable.
+ja-JP:
+  name: シリアル、全粒小麦ホット天然シリアル、水で調理済み、塩入り
+  aliases:
+    - 全粒粉ホットシリアル
+    - クラックドウィート粥
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - オートミールや雑穀粥で代用できます。
+zh-CN:
+  name: 谷物，全麦热天然麦片，加盐水煮熟
+  aliases:
+    - 全麦热麦片
+    - 全麦粥
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或早餐麦片区可找到全麦热麦片（干品）。
+    - 如买不到，可用燕麦片或小麦胚芽替代。

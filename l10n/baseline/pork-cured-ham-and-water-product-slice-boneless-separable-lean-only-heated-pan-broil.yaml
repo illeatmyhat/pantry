@@ -1,0 +1,36 @@
+fdc_id: 168326
+slug: pork-cured-ham-and-water-product-slice-boneless-separable-lean-only-heated-pan-broil
+description: Pork, cured, ham and water product, slice, boneless, separable lean
+  only, heated, pan-broil
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - sliced ham
+    - deli ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced and packaged in the deli or refrigerated lunch meat
+      section.
+ja-JP:
+  name: 豚肉、塩漬け、ハム・水添加製品、スライス、骨なし、赤身のみ、加熱、フライパン焼き
+  aliases:
+    - スライスハム
+    - ロースハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場でパック入りのスライスハムとして売られています。
+zh-CN:
+  name: 猪肉，腌制，火腿加水制品，切片，去骨，仅瘦肉部分，加热，煎制
+  aliases:
+    - 火腿片
+    - 切片火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏熟食或火腿肠区可找到袋装切片火腿。

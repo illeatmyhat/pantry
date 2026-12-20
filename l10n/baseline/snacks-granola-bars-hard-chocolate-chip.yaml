@@ -1,0 +1,41 @@
+fdc_id: 167952
+slug: snacks-granola-bars-hard-chocolate-chip
+description: Snacks, granola bars, hard, chocolate chip
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - chocolate chip granola bar
+    - hard granola bar
+    - crunchy granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or cereal aisle alongside other granola and energy
+      bars.
+    - Look for varieties labeled 'crunchy' or 'hard' to distinguish from chewy
+      granola bars.
+ja-JP:
+  name: スナック、グラノーラバー、ハードタイプ、チョコチップ
+  aliases:
+    - グラノーラバー（チョコチップ）
+    - ハードグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーやシリアル売り場で見つかります。
+    - 輸入食品コーナーに置かれている場合もあります。
+zh-CN:
+  name: 零食，燕麦棒，硬质，巧克力豆
+  aliases:
+    - 巧克力豆燕麦棒
+    - 脆粒燕麦棒
+    - 格兰诺拉棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或进口食品区可找到。
+    - 国内品牌多为软质燕麦棒，硬质款可在进口超市或线上购买。

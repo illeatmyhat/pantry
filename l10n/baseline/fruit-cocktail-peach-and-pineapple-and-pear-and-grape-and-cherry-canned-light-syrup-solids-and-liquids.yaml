@@ -1,0 +1,43 @@
+fdc_id: 173027
+slug: fruit-cocktail-peach-and-pineapple-and-pear-and-grape-and-cherry-canned-light-syrup-solids-and-liquids
+description: Fruit cocktail, (peach and pineapple and pear and grape and
+  cherry), canned, light syrup, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in light syrup
+    - mixed fruit cocktail
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned peaches, pears, and
+      mixed fruits.
+    - Light syrup variety has less sugar than heavy syrup; drain and rinse if
+      you want less sweetness.
+ja-JP:
+  name: フルーツカクテル（桃・パイナップル・洋梨・ぶどう・チェリー）、缶詰、ライトシロップ漬け、固形分と液汁含む
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+    - フルーツミックス缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで「フルーツカクテル」や「ミックスフルーツ」として販売されています。
+    - シロップごと使う場合と、固形分のみ使う場合でレシピを使い分けてください。
+zh-CN:
+  name: 什锦水果（桃子、菠萝、梨、葡萄和樱桃），罐装，淡糖水，固形物和液体
+  aliases:
+    - 什锦水果罐头
+    - 水果沙拉罐头
+    - 混合水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，通常与其他水果罐头摆放在一起。
+    - 淡糖水含糖量较低，如不需要糖水可沥干后使用。

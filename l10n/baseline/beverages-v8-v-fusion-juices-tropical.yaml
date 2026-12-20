@@ -1,0 +1,35 @@
+fdc_id: 174169
+slug: beverages-v8-v-fusion-juices-tropical
+description: Beverages, V8 V-FUSION Juices, Tropical
+category: Beverages
+brand: V8
+en-US:
+  aliases:
+    - V8 V-Fusion Tropical
+    - tropical fruit and vegetable juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled juices.
+ja-JP:
+  name: 飲料、V8 V-FUSION ジュース、トロピカル
+  aliases:
+    - 野菜果実ジュース
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本の一般的なスーパーでは扱いが少なく、輸入食品店や通販が確実。
+    - 代替として野菜果実ミックスジュースが使える。
+zh-CN:
+  name: 饮料、V8 V-FUSION 果蔬汁、热带风味
+  aliases:
+    - 果蔬汁
+    - 热带风味果蔬汁
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内多通过进口超市或跨境电商购买。
+    - 可用普通果蔬混合汁替代。

@@ -1,0 +1,38 @@
+fdc_id: 174956
+slug: cookies-gingersnaps
+description: Cookies, gingersnaps
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gingersnaps
+    - ginger cookies
+    - ginger snaps
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie aisle alongside other packaged cookies.
+    - Also available in the bakery section at some supermarkets.
+ja-JP:
+  name: クッキー、ジンジャースナップ
+  aliases:
+    - ジンジャースナップ
+    - ジンジャークッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 国内では生姜風味のビスケットが代替品として使えます。
+zh-CN:
+  name: 饼干，姜味脆饼
+  aliases:
+    - 姜汁饼干
+    - 姜糖脆饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口商品超市或网购平台购买。
+    - 国内姜味饼干可作为替代品。

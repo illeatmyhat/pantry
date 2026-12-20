@@ -1,0 +1,40 @@
+fdc_id: 170243
+slug: puddings-tapioca-dry-mix-with-no-added-salt
+description: Puddings, tapioca, dry mix, with no added salt
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - tapioca pudding mix
+    - tapioca pudding powder
+    - instant tapioca mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking or pudding mix aisle near other dry dessert
+      mixes.
+    - Low-sodium versions may be harder to find; check the health food section
+      or order online if your store doesn't stock them.
+ja-JP:
+  name: プディング、タピオカ、ドライミックス、食塩無添加
+  aliases:
+    - タピオカプリンの素
+    - タピオカプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内ではタピオカパールを使って手作りするのが一般的です。
+zh-CN:
+  name: 布丁，木薯，干混合粉，无添加盐
+  aliases:
+    - 木薯布丁粉
+    - 西米布丁预拌粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在进口超市或烘焙专卖店可找到此类干混合粉。
+    - 国内较少见成品预拌粉，可用木薯粉自行调配替代。

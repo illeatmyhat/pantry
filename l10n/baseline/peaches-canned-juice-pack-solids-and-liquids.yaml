@@ -1,0 +1,37 @@
+fdc_id: 169930
+slug: peaches-canned-juice-pack-solids-and-liquids
+description: Peaches, canned, juice pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned peaches in juice
+    - peaches in fruit juice
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle; look for 'juice pack' or 'in 100% juice'
+      on the label, as opposed to syrup pack.
+    - A lighter-sweetened option than syrup-packed peaches; both solids and
+      liquid are included.
+ja-JP:
+  name: 桃、缶詰、果汁漬け、固形分および液汁込み
+  aliases:
+    - 桃缶（果汁漬け）
+    - もも缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。シロップ漬けではなく果汁漬けのものを選んでください。
+zh-CN:
+  name: 桃子，罐头，果汁浸泡，固体与液体
+  aliases:
+    - 果汁桃罐头
+    - 水蜜桃罐头（果汁装）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，注意选择标注

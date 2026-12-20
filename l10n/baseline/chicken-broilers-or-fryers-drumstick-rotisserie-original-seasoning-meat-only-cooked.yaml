@@ -1,0 +1,39 @@
+fdc_id: 171519
+slug: chicken-broilers-or-fryers-drumstick-rotisserie-original-seasoning-meat-only-cooked
+description: Chicken, broilers or fryers, drumstick, rotisserie, original
+  seasoning, meat only, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken drumstick
+    - rotisserie chicken leg
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold hot at the supermarket deli or hot-foods counter, often as part of a
+      whole rotisserie chicken.
+    - Buy raw drumsticks in the meat section if you prefer to roast your own.
+ja-JP:
+  name: 鶏肉、ブロイラー、ドラムスティック(骨付きもも)、ロティサリー、オリジナル味付け、赤身のみ、調理済み
+  aliases:
+    - ローストチキン(骨付き)
+    - ロティサリーチキンのドラム
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで温かいローストチキンとして売られています。
+    - 生の骨付きもも肉は精肉コーナーにあり、自分で焼くこともできます。
+zh-CN:
+  name: 鸡肉,肉鸡或炸用鸡,小腿(琵琶腿),旋转烤,原味调料,仅瘦肉,熟
+  aliases:
+    - 烤鸡腿
+    - 旋转烤鸡腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区可买到现烤的整只或分块烤鸡。
+    - 若想自己烤,可在生鲜肉类区购买生鸡腿。

@@ -1,0 +1,38 @@
+fdc_id: 167864
+slug: pork-fresh-variety-meats-and-by-products-lungs-raw
+description: Pork, fresh, variety meats and by-products, lungs, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork lungs
+    - pig lungs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sale of pork lungs for human consumption is banned by the USDA, so they
+      are not available at ordinary US retail.
+    - Occasionally found at ethnic butchers as pet food or for export markets.
+ja-JP:
+  name: 豚肉、生、内臓類および副生物、肺、生
+  aliases:
+    - 豚の肺
+    - ポークラング
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 国内の一般的なスーパーではほぼ流通していない。
+    - 食肉専門店や精肉卸で取り寄せが必要な場合がある。
+zh-CN:
+  name: 猪肉，鲜，杂碎及副产品，肺，生
+  aliases:
+    - 猪肺
+    - 猪肺子
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 菜市场的猪肉摊或专门的猪杂档口较易买到。
+    - 普通连锁超市通常不售，可到农贸市场购买。

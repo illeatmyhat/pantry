@@ -1,0 +1,41 @@
+fdc_id: 169921
+slug: orange-juice-frozen-concentrate-unsweetened-diluted-with-3-volume-water-with-added-calcium
+description: Orange juice, frozen concentrate, unsweetened, diluted with 3
+  volume water, with added calcium
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - orange juice
+    - OJ from frozen concentrate
+    - calcium-fortified orange juice
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find the frozen concentrate in the freezer aisle; mix with 3 parts water
+      before serving.
+    - Calcium-fortified ready-to-drink OJ is also widely available in the
+      refrigerated beverage section.
+ja-JP:
+  name: オレンジジュース、冷凍濃縮、無糖、水3倍希釈、カルシウム添加
+  aliases:
+    - オレンジジュース（濃縮還元）
+    - 冷凍オレンジジュース
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで冷凍濃縮タイプが見つかることがあります。
+    - 国内では濃縮還元の紙パックOJが一般的で、代替品として利用できます。
+zh-CN:
+  name: 橙汁，冷冻浓缩，不加糖，加3倍水稀释，添加钙
+  aliases:
+    - 冷冻浓缩橙汁
+    - 还原橙汁
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷冻浓缩橙汁可在大型超市冷冻区找到，按1:3比例加水稀释即可饮用。
+    - 也可用冷藏区的即饮纯橙汁代替。

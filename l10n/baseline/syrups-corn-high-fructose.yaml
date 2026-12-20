@@ -1,0 +1,39 @@
+fdc_id: 169659
+slug: syrups-corn-high-fructose
+description: Syrups, corn, high-fructose
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - high-fructose corn syrup
+    - HFCS
+    - corn syrup
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other syrups and sweeteners. Note that HFCS
+      in pure form is primarily an industrial ingredient; regular corn syrup
+      (Karo, etc.) is the common retail substitute.
+ja-JP:
+  name: シロップ類、コーン、高果糖（異性化糖）
+  aliases:
+    - 高果糖コーンシロップ
+    - 果糖ぶどう糖液糖
+    - 異性化液糖
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では果糖ぶどう糖液糖として食品加工用に流通しており、一般小売りではほぼ入手困難です。製菓材料専門店やオンラインショップでの購入をお勧めします。
+zh-CN:
+  name: 糖浆，玉米，高果糖
+  aliases:
+    - 高果糖玉米糖浆
+    - 果葡糖浆
+    - HFCS
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 高果糖玉米糖浆主要用于食品工业，零售渠道较少见，可在烘焙原料专卖店或跨境电商平台购买。普通超市可用麦芽糖浆或转化糖浆替代。

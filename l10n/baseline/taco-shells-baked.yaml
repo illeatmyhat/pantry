@@ -1,0 +1,39 @@
+fdc_id: 172800
+slug: taco-shells-baked
+description: Taco shells, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - taco shells
+    - hard taco shells
+    - crispy taco shells
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread or Mexican foods aisle near tortillas and other taco
+      supplies.
+    - Corn tortillas can be baked or fried at home as a substitute.
+ja-JP:
+  name: タコシェル、ベイクド（焼き）
+  aliases:
+    - タコシェル
+    - ハードタコシェル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあることが多い。
+    - 国内スーパーでは入手困難な場合があり、オンライン通販も選択肢の一つ。
+zh-CN:
+  name: 塔可壳，烘烤
+  aliases:
+    - 硬塔可壳
+    - 脆塔可饼壳
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或山姆会员店的国际食品区可以找到。
+    - 也可在电商平台购买，普通超市较少见。

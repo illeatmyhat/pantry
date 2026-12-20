@@ -1,0 +1,41 @@
+fdc_id: 168402
+slug: cowpeas-blackeyes-immature-seeds-cooked-boiled-drained-without-salt
+description: Cowpeas (blackeyes), immature seeds, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - black-eyed peas
+    - black-eyed beans
+    - cowpeas
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or dried black-eyed peas in the canned/dry beans aisle; frozen
+      are available in the freezer section. Dried must be soaked and boiled
+      before eating.
+    - Crowder peas or field peas are close substitutes.
+ja-JP:
+  name: ササゲ（ブラックアイピー）、未熟種子、調理済み、ゆで、水切り、食塩不使用
+  aliases:
+    - ブラックアイドピー
+    - ブラックアイピー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥または缶詰が入手できます。
+    - 小豆や白いんげん豆で代用できる場合があります。
+zh-CN:
+  name: 豇豆（黑眼豆），未成熟种子，熟制，水煮，沥干，不加盐
+  aliases:
+    - 黑眼豆
+    - 豇豆
+    - 眉豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干豆可在超市粮油区找到，部分超市熟食区也有即食豇豆。
+    - 可用红豆或白芸豆替代。

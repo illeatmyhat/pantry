@@ -1,0 +1,40 @@
+fdc_id: 172475
+slug: tofu-raw-firm-prepared-with-calcium-sulfate
+description: Tofu, raw, firm, prepared with calcium sulfate
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - firm tofu
+    - bean curd
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the refrigerated produce section, often near other soy products
+      and Asian foods.
+    - Calcium-sulfate tofu tends to be firmer and lower in moisture — ideal for
+      stir-fries and grilling.
+ja-JP:
+  name: 豆腐、生（未調理）、木綿豆腐、硫酸カルシウム使用
+  aliases:
+    - 木綿豆腐
+    - 豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーで販売されています。
+    - 硫酸カルシウム（石膏）を凝固剤に使用した木綿豆腐で、崩れにくく炒め物や揚げ出し豆腐に適しています。
+zh-CN:
+  name: 豆腐，生，老豆腐（硬豆腐），以硫酸钙点制
+  aliases:
+    - 老豆腐
+    - 北豆腐
+    - 硬豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区冷藏柜中可找到。
+    - 硫酸钙（石膏）点制的北豆腐质地较硬，适合煎、炒、炖等烹饪方式。

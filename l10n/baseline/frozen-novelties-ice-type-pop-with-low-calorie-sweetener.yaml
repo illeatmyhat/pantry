@@ -1,0 +1,41 @@
+fdc_id: 168132
+slug: frozen-novelties-ice-type-pop-with-low-calorie-sweetener
+description: Frozen novelties, ice type, pop, with low calorie sweetener
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - diet ice pop
+    - sugar-free popsicle
+    - low calorie freezer pop
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties aisle alongside regular ice pops and
+      popsicles.
+    - Often labeled 'sugar-free' or 'no sugar added'; look for varieties
+      sweetened with aspartame or sucralose.
+ja-JP:
+  name: 冷凍菓子、氷タイプ、アイスポップ、低カロリー甘味料使用
+  aliases:
+    - シュガーフリーアイスキャンディー
+    - 低カロリーアイスバー
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで通常のアイスキャンディーと並んで販売されています。
+    - 「シュガーフリー」や「カロリーオフ」と表示された商品が該当します。
+zh-CN:
+  name: 冷冻甜点，冰类，冰棍，含低卡路里甜味剂
+  aliases:
+    - 无糖冰棍
+    - 低卡冰棒
+    - 代糖雪糕
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的冰淇淋/冰棍货架上可以找到。
+    - 通常标注

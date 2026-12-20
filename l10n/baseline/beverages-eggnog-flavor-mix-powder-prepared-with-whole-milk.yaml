@@ -1,0 +1,40 @@
+fdc_id: 171905
+slug: beverages-eggnog-flavor-mix-powder-prepared-with-whole-milk
+description: Beverages, Eggnog-flavor mix, powder, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - eggnog mix
+    - powdered eggnog
+    - eggnog drink mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for powdered eggnog mix in the beverage aisle or seasonal section,
+      typically available around the holidays.
+    - Can be substituted with ready-to-drink refrigerated eggnog found in the
+      dairy section.
+ja-JP:
+  name: 飲料、エッグノッグ風味ミックス・粉末、全乳で調製したもの
+  aliases:
+    - エッグノッグミックス
+    - 粉末エッグノッグ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - エッグノッグは日本では一般的でないため、入手が難しい場合があります。
+zh-CN:
+  name: 饮料，蛋奶酒风味冲调粉，用全脂牛奶冲泡
+  aliases:
+    - 蛋奶酒粉
+    - 蛋诺格冲调粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 蛋奶酒风味冲调粉在国内较为少见，可在进口超市或跨境电商平台购买。
+    - 可用市售蛋奶酒饮料或自制蛋奶混合饮料代替。

@@ -1,0 +1,37 @@
+fdc_id: 171977
+slug: mollusks-clam-mixed-species-canned-liquid
+description: Mollusks, clam, mixed species, canned, liquid
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - clam juice
+    - clam liquid
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Sold as bottled clam juice near canned seafood or soup ingredients.
+    - Also usable as the liquid drained from canned clams.
+ja-JP:
+  name: 貝類、アサリ類、混合種、缶詰、液汁
+  aliases:
+    - クラムジュース
+    - あさり缶の汁
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 瓶詰めのクラムジュースは輸入食材店で見つかりやすいです。
+    - あさりの水煮缶の汁で代用できます。
+zh-CN:
+  name: 软体动物，蛤蜊，混合品种，罐头，汤汁
+  aliases:
+    - 蛤蜊汁
+    - 蛤蜊原汁
+  errand:
+    store: online
+    section: canned
+  notes:
+    - 瓶装蛤蜊汁通常需在进口超市或电商购买。
+    - 可用蛤蜊罐头里的汤汁代替。

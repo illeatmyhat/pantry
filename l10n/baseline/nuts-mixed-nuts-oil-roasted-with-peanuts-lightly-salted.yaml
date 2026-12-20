@@ -1,0 +1,39 @@
+fdc_id: 169427
+slug: nuts-mixed-nuts-oil-roasted-with-peanuts-lightly-salted
+description: Nuts, mixed nuts, oil roasted, with peanuts, lightly salted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - mixed nuts
+    - lightly salted mixed nuts
+    - oil roasted mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle near other nuts and trail mixes.
+    - Look for cans or resealable bags labeled 'lightly salted' to distinguish
+      from regular salted varieties.
+ja-JP:
+  name: ナッツ、ミックスナッツ、油で炒り、ピーナッツ入り、薄塩
+  aliases:
+    - ミックスナッツ
+    - 薄塩ミックスナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場やナッツコーナーで購入できます。
+    - 「薄塩」または「ライトソルト」と表示されたものを選ぶと塩分控えめです。
+zh-CN:
+  name: 坚果，混合坚果，油炸，含花生，轻度加盐
+  aliases:
+    - 混合坚果
+    - 什锦坚果
+    - 轻盐混合坚果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果专区通常有售，注意选择标注'低盐'或'轻盐'的产品。

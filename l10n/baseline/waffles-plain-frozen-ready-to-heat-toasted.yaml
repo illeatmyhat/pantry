@@ -1,0 +1,39 @@
+fdc_id: 175048
+slug: waffles-plain-frozen-ready-to-heat-toasted
+description: Waffles, plain, frozen, ready -to-heat, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen waffles
+    - toaster waffles
+    - breakfast waffles
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast aisle alongside pancakes and French toast
+      sticks.
+    - Many varieties available; plain/homestyle is the most common.
+ja-JP:
+  name: ワッフル、プレーン、冷凍、加熱調理済み、トースト済み
+  aliases:
+    - 冷凍ワッフル
+    - トースターワッフル
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで見つかります。
+    - 日本では輸入品や一部の大手スーパーで取り扱いがある場合があります。
+zh-CN:
+  name: 华夫饼，原味，冷冻，即热型，已烤制
+  aliases:
+    - 冷冻华夫饼
+    - 格子饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可找到，通常与冷冻早餐食品放在一起。
+    - 部分超市也有进口品牌可供选择。

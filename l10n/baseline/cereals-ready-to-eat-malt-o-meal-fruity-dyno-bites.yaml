@@ -1,0 +1,38 @@
+fdc_id: 173001
+slug: cereals-ready-to-eat-malt-o-meal-fruity-dyno-bites
+description: Cereals ready-to-eat, MALT-O-MEAL, Fruity DYNO-BITES
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - Fruity Dyno-Bites
+    - fruity cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle, often in a value-size bag rather than
+      a box.
+    - A budget equivalent of fruity ring cereals.
+ja-JP:
+  name: シリアル、そのまま食べられるもの、MALT-O-MEAL、フルーティー DYNO-BITES
+  aliases:
+    - フルーツシリアル
+    - フルーティーシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - このブランドは日本の店頭ではほぼ流通しておらず、輸入食品店か通販で探す必要があります。
+    - 類似品としてフルーツ味のリングシリアルで代用できます。
+zh-CN:
+  name: 即食谷物早餐、MALT-O-MEAL牌、水果味 DYNO-BITES
+  aliases:
+    - 水果味麦圈
+    - 水果谷物圈
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌在中国一般超市难以买到，多通过进口超市或跨境电商购买。
+    - 可用其他水果味环形麦圈替代。

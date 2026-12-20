@@ -1,0 +1,39 @@
+fdc_id: 175303
+slug: game-meat-goat-raw
+description: Game meat, goat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - goat meat
+    - raw goat
+    - cabrito
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for goat at halal butchers, Caribbean, or Latin American markets;
+      rarely stocked at ordinary supermarkets.
+    - Often sold frozen or cut into bone-in pieces for stew or curry.
+ja-JP:
+  name: ジビエ肉、ヤギ、生
+  aliases:
+    - 山羊肉
+    - ヤギ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般的なスーパーではほぼ扱いがなく、沖縄の食肉店や通販で入手するのが現実的です。
+    - 沖縄では「ヒージャー」と呼ばれ刺身や汁物に使われます。
+zh-CN:
+  name: 野味肉、山羊、生
+  aliases:
+    - 山羊肉
+    - 羊肉(山羊)
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可到清真肉铺、农贸市场或专门的羊肉店购买。
+    - 常见整块带骨出售，用于炖煮或烧烤。

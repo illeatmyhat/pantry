@@ -1,0 +1,39 @@
+fdc_id: 174996
+slug: muffins-english-mixed-grain-includes-granola
+description: Muffins, English, mixed-grain (includes granola)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - multigrain English muffin
+    - granola English muffin
+    - whole grain English muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other English muffins.
+    - Look for labels like 'multigrain' or 'whole grain' English muffins;
+      granola-style varieties may be seasonal or store-specific.
+ja-JP:
+  name: マフィン、イングリッシュ、雑穀混合（グラノーラ含む）
+  aliases:
+    - マルチグレインイングリッシュマフィン
+    - 雑穀イングリッシュマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーのパンコーナーで見つかることがあります。
+    - 通常のイングリッシュマフィンで代用可能です。
+zh-CN:
+  name: 英式松饼，混合谷物（含格兰诺拉麦片）
+  aliases:
+    - 杂粮英式松饼
+    - 多谷物英式松饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 进口超市或大型商超的烘焙区偶有销售。
+    - 可用普通英式松饼或全麦吐司代替。

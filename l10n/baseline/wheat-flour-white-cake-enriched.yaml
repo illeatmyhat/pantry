@@ -1,0 +1,39 @@
+fdc_id: 169723
+slug: wheat-flour-white-cake-enriched
+description: Wheat flour, white, cake, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cake flour
+    - white cake flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle next to all-purpose flour; look for boxes
+      labeled 'cake flour' or 'enriched cake flour'.
+    - All-purpose flour sifted with a little cornstarch is a common substitute.
+ja-JP:
+  name: 小麦粉、白、ケーキ用、強化（エンリッチ）
+  aliases:
+    - 薄力粉
+    - ケーキ用小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 薄力粉として製菓コーナーやベーキング売り場で手に入ります。
+    - アメリカ式のケーキ用薄力粉（低タンパク質）は国産薄力粉でほぼ代用可能です。
+zh-CN:
+  name: 小麦粉，白，蛋糕粉，强化
+  aliases:
+    - 蛋糕粉
+    - 低筋面粉
+    - 低筋粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市烘焙原料区或粮油区可找到低筋面粉/蛋糕粉。
+    - 可用普通低筋面粉代替；若买不到，可用中筋面粉加玉米淀粉调配。

@@ -1,0 +1,42 @@
+fdc_id: 174840
+slug: alcoholic-beverage-wine-table-red-carignane
+description: Alcoholic Beverage, wine, table, red, Carignane
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Carignan wine
+    - Carignane red wine
+    - table wine
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - Carignane (also spelled Carignan) is a red varietal wine rarely stocked at
+      ordinary supermarkets; look for it at a wine shop or specialty liquor
+      store.
+    - It is produced notably in California, France (Languedoc), and Spain (where
+      it is called Cariñena).
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、カリニャン
+  aliases:
+    - カリニャン
+    - カリニャンワイン
+    - 赤ワイン（カリニャン）
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - カリニャン種の赤ワインは一般的なスーパーではほとんど取り扱いがなく、輸入ワイン専門店やデパートのワイン売り場で探すのが確実です。
+    - フランスのラングドック地方やカリフォルニア産のものが比較的見つけやすいです。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、红葡萄酒、佳丽酿
+  aliases:
+    - 佳丽酿红葡萄酒
+    - 卡利尼昂红酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 佳丽酿（Carignan/Carignane）是小众红葡萄品种，普通超市较少见，建议前往进口食品超市或专业葡萄酒门店选购。
+    - 法国朗格多克及西班牙产区的佳丽酿相对较易找到。

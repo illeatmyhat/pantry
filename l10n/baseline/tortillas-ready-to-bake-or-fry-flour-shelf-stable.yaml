@@ -1,0 +1,41 @@
+fdc_id: 167535
+slug: tortillas-ready-to-bake-or-fry-flour-shelf-stable
+description: Tortillas, ready-to-bake or -fry, flour, shelf stable
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - flour tortillas
+    - raw flour tortillas
+    - uncooked tortillas
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or sometimes near the deli/refrigerated section
+      depending on the brand.
+    - Refrigerated versions are also common; check both the bread aisle and
+      dairy case.
+ja-JP:
+  name: トルティーヤ、焼き調理または揚げ調理用、小麦粉、常温保存
+  aliases:
+    - フラワートルティーヤ
+    - 小麦粉トルティーヤ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどの大型店の国際食品コーナーで見つかることが多いです。
+    - 見つからない場合はオンラインショッピングでも購入可能です。
+zh-CN:
+  name: 玉米饼，待烤或待炸，面粉，常温保存
+  aliases:
+    - 面粉薄饼
+    - 墨西哥面饼
+    - 面粉卷饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或大型会员店（如山姆会员店、Costco）的国际食品区可以找到。
+    - 也可通过跨境电商平台购买。

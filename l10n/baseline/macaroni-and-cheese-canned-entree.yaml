@@ -1,0 +1,36 @@
+fdc_id: 173325
+slug: macaroni-and-cheese-canned-entree
+description: Macaroni and Cheese, canned entree
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - canned mac and cheese
+    - mac and cheese
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned pasta aisle near canned ravioli and spaghetti.
+ja-JP:
+  name: マカロニ・アンド・チーズ、缶詰の主菜
+  aliases:
+    - マカロニチーズ缶
+    - マカロニチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店の缶詰・パスタコーナーで見つかることがあります。
+    - 一般的なスーパーではほとんど扱いがありません。
+zh-CN:
+  name: 通心粉芝士，罐装主菜
+  aliases:
+    - 罐装通心粉芝士
+    - 芝士通心粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市的罐头或意面区出售。
+    - 普通超市一般不售，可考虑跨境电商。

@@ -1,0 +1,41 @@
+fdc_id: 170845
+slug: cheese-mozzarella-whole-milk
+description: Cheese, mozzarella, whole milk
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole milk mozzarella
+    - fresh mozzarella
+    - mozzarella cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy section near other natural cheeses, often sold in
+      blocks, shredded bags, or fresh water-packed balls.
+    - Low-moisture part-skim mozzarella is more common; look for labels
+      specifying 'whole milk' for this richer variety.
+ja-JP:
+  name: チーズ、モッツァレラ、全乳
+  aliases:
+    - モッツァレラチーズ
+    - フレッシュモッツァレラ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで水入りパックまたはブロック状で販売されていることが多いです。
+    - 全乳タイプは輸入食材店やデパ地下のチーズ専門コーナーで見つかりやすいです。
+zh-CN:
+  name: 奶酪，马苏里拉，全脂牛奶
+  aliases:
+    - 马苏里拉奶酪
+    - 全脂马苏里拉
+    - 莫扎瑞拉奶酪
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市的乳制品区或进口食品区可以找到，通常以水泡装或块状出售。
+    - 全脂款风味更浓郁，如在普通超市找不到，可前往山姆会员店或进口超市选购。

@@ -1,0 +1,37 @@
+fdc_id: 173908
+slug: cereals-oats-instant-fortified-with-raisins-and-spice-prepared-with-water
+description: Cereals, oats, instant, fortified, with raisins and spice, prepared with water
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - instant oatmeal with raisins and spice
+    - raisin spice instant oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal aisle near other instant oatmeal packets and variety
+      boxes.
+    - Sold dry; prepare by adding hot water as directed on the packet.
+ja-JP:
+  name: シリアル、オーツ麦、インスタント、栄養強化、レーズンとスパイス入り、水で調理済み
+  aliases:
+    - インスタントオートミール（レーズン・スパイス入り）
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのシリアル・朝食コーナーで販売されています。
+    - 乾燥状態のパケットで販売され、熱湯を注いで調理します。
+zh-CN:
+  name: 谷物，燕麦，速食，强化营养，含葡萄干和香料，用水冲泡
+  aliases:
+    - 速食燕麦片（葡萄干香料味）
+    - 即食燕麦（葡萄干味）
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市谷物/早餐麦片区可以找到，通常以小袋装或盒装销售。
+    - 冲泡时加入热水按包装说明操作即可。

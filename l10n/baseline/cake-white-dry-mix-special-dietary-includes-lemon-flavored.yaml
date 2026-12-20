@@ -1,0 +1,41 @@
+fdc_id: 172705
+slug: cake-white-dry-mix-special-dietary-includes-lemon-flavored
+description: Cake, white, dry mix, special dietary (includes lemon-flavored)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white cake mix
+    - lemon cake mix
+    - dietary cake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside regular cake mixes; look for
+      sugar-free or gluten-free labeled varieties.
+    - Common substitutes include standard white or yellow cake mixes if dietary
+      restrictions are not a concern.
+ja-JP:
+  name: ケーキ、白、ドライミックス、特別食用（レモン風味含む）
+  aliases:
+    - 白ケーキミックス
+    - レモンケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 国内ではホットケーキミックスが代替品として使えることがあります。
+zh-CN:
+  name: 蛋糕，白色，干混合料，特殊膳食用（含柠檬口味）
+  aliases:
+    - 白蛋糕粉
+    - 柠檬蛋糕粉
+    - 特膳蛋糕预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，建议在进口超市或电商平台（如山姆会员店、盒马等）购买。
+    - 如无特殊饮食需求，可用普通白蛋糕预拌粉代替。

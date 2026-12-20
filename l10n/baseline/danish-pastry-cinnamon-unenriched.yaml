@@ -1,0 +1,37 @@
+fdc_id: 172824
+slug: danish-pastry-cinnamon-unenriched
+description: Danish pastry, cinnamon, unenriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon danish
+    - cinnamon danish pastry
+    - cinnamon roll danish
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section, either fresh-baked or packaged. Unenriched
+      flour versions are harder to find; most commercial danishes use enriched
+      flour.
+ja-JP:
+  name: デニッシュペストリー、シナモン、非強化小麦粉使用
+  aliases:
+    - シナモンデニッシュ
+    - シナモンデニッシュパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで販売されています。非強化小麦粉使用の製品は限られるため、一般的なシナモンデニッシュで代用できます。
+zh-CN:
+  name: 丹麦酥皮点心，肉桂味，未强化面粉
+  aliases:
+    - 肉桂丹麦面包
+    - 肉桂酥皮面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在超市烘焙区或面包房购买。未强化面粉的版本较少见，普通肉桂丹麦面包可替代。

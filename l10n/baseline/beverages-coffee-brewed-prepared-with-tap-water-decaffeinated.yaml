@@ -1,0 +1,43 @@
+fdc_id: 171889
+slug: beverages-coffee-brewed-prepared-with-tap-water-decaffeinated
+description: Beverages, coffee, brewed, prepared with tap water, decaffeinated
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - decaf coffee
+    - brewed decaf
+    - decaffeinated coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Sold as whole bean, ground, or pods in the coffee aisle; look for 'decaf'
+      or 'decaffeinated' on the label.
+    - Can also be brewed from decaf instant coffee found in the same aisle.
+ja-JP:
+  name: 飲料、コーヒー、ドリップ、水道水で抽出、デカフェ
+  aliases:
+    - デカフェコーヒー
+    - カフェインレスコーヒー
+    - デカフェ
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのコーヒー売り場でデカフェ（カフェインレス）と表示された豆・粉・ドリップバッグを購入できます。
+    - インスタントのカフェインレスコーヒーも同じ売り場で入手可能です。
+zh-CN:
+  name: 饮料、咖啡、冲泡、用自来水冲制、脱咖啡因
+  aliases:
+    - 低咖啡因咖啡
+    - 脱因咖啡
+    - 无因咖啡
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市咖啡/饮品区可找到脱咖啡因咖啡豆、咖啡粉或挂耳包，注意包装上的
+    - 脱咖啡因/低因
+    - 标识。
+    - 进口超市或线上渠道品类更丰富。

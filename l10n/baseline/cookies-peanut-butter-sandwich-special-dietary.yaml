@@ -1,0 +1,41 @@
+fdc_id: 174969
+slug: cookies-peanut-butter-sandwich-special-dietary
+description: Cookies, peanut butter sandwich, special dietary
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter sandwich cookies
+    - peanut butter cream cookies
+    - PB sandwich cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the snack/cookie aisle; gluten-free or allergen-friendly varieties
+      are often shelved in a dedicated 'special dietary' or natural foods
+      section.
+    - Common substitutes include regular peanut butter sandwich cookies if
+      dietary restrictions aren't a concern.
+ja-JP:
+  name: クッキー、ピーナッツバターサンドイッチ、特別食事制限対応
+  aliases:
+    - ピーナッツバターサンドクッキー
+    - PBサンドクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - グルテンフリーや特定原材料除去対応のクッキーは、輸入食品店や大型スーパーの自然食品コーナーで見つかることがあります。
+    - オンライン通販でも購入可能な場合があります。
+zh-CN:
+  name: 饼干，花生酱夹心，特殊膳食
+  aliases:
+    - 花生酱夹心饼干
+    - 花生酱三明治饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 特殊膳食（如无麸质）花生酱夹心饼干一般在进口超市或会员制超市的健康食品区可以找到。
+    - 普通花生酱夹心饼干在大型超市零食区较易购得，可作为替代。

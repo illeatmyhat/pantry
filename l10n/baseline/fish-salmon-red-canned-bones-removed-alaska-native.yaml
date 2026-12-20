@@ -1,0 +1,35 @@
+fdc_id: 167642
+slug: fish-salmon-red-canned-bones-removed-alaska-native
+description: Fish, salmon, red, canned, bones removed (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - canned red salmon
+    - canned sockeye salmon
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near tuna; sockeye (red) salmon is the
+      higher-priced canned salmon variety.
+ja-JP:
+  name: 魚、サケ、紅鮭、缶詰、骨を取り除いたもの（アラスカ先住民）
+  aliases:
+    - 紅鮭缶
+    - サケ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのツナ缶の近くにあります。紅鮭の水煮缶が一般的です。
+zh-CN:
+  name: 鱼、鲑鱼、红鲑、罐头、已去骨（阿拉斯加原住民）
+  aliases:
+    - 红鲑鱼罐头
+    - 三文鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区金枪鱼罐头附近可以找到；红鲑（红大马哈鱼）罐头属于较高档的品种。

@@ -1,0 +1,39 @@
+fdc_id: 167778
+slug: pears-raw-bosc-includes-foods-for-usda-s-food-distribution-program
+description: Pears, raw, bosc (Includes foods for USDA's Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Bosc pear
+    - Brown pear
+    - Russet pear
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in the produce section from late summer through winter; peak
+      season is fall.
+    - Can substitute Anjou or Comice pears in most recipes.
+ja-JP:
+  name: 洋ナシ、生、ボスク種
+  aliases:
+    - ボスクペア
+    - ボスク洋梨
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食品店やデパ地下の果物売り場で見つかることがあります。
+    - バートレットや二十世紀梨で代用可能です。
+zh-CN:
+  name: 梨，生，波士克梨
+  aliases:
+    - 波士克梨
+    - 褐色梨
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 波士克梨在国内较少见，可在进口超市或高端生鲜店找到。
+    - 可用普通西洋梨或砀山梨代替。

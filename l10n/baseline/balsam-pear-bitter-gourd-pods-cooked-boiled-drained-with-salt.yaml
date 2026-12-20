@@ -1,0 +1,42 @@
+fdc_id: 168496
+slug: balsam-pear-bitter-gourd-pods-cooked-boiled-drained-with-salt
+description: Balsam-pear (bitter gourd), pods, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bitter melon
+    - bitter gourd
+    - karela
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find bitter melon at Asian grocery stores, particularly Chinese, Indian,
+      or Southeast Asian markets.
+    - No close Western substitute; zucchini can replace it texturally but lacks
+      the distinctive bitterness.
+ja-JP:
+  name: ニガウリ（ゴーヤ）、さや、加熱調理済み、茹で、水切り、塩あり
+  aliases:
+    - ゴーヤ
+    - ゴーヤー
+    - にがうり
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で広く販売されており、沖縄産や国産のものが通年入手できます。
+    - 夏場は特に流通量が多く、地方によっては直売所でも購入できます。
+zh-CN:
+  name: 苦瓜（凉瓜），荚，烹饪熟，水煮，沥水，加盐
+  aliases:
+    - 苦瓜
+    - 凉瓜
+    - 苦癞瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，夏季最为常见，全年可在农贸市场购得。
+    - 可用丝瓜在口感上替代，但苦味无法复制。

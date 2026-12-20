@@ -1,0 +1,35 @@
+fdc_id: 169134
+slug: pomegranates-raw
+description: Pomegranates, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pomegranate
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in the fall and early winter; look for heavy, blemish-free fruit.
+    - Out of season, frozen arils or bottled pomegranate juice are common
+      substitutes.
+ja-JP:
+  name: ザクロ、生
+  aliases:
+    - ざくろ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 国内では流通量が少なく、輸入食材店や一部のデパ地下で見かける程度です。
+    - 旬は秋で、ざくろジュースや冷凍アリルの方が入手しやすい場合があります。
+zh-CN:
+  name: 石榴，生
+  aliases:
+    - 石榴
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 秋季大量上市，各大超市和水果摊均有售。
+    - 挑选时以果实沉甸甸、果皮光洁无破损者为佳。

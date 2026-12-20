@@ -1,0 +1,37 @@
+fdc_id: 169069
+slug: sandwich-spread-meatless
+description: Sandwich spread, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - vegetarian sandwich spread
+    - meatless sandwich spread
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it in the condiments or deli section; often chickpea- or
+      bean-based.
+    - Hummus or bean dip can serve as a substitute.
+ja-JP:
+  name: サンドイッチスプレッド、ミートレス（肉不使用）
+  aliases:
+    - ベジタリアンサンドイッチスプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店で取り扱われていることが多いです。
+    - フムスや豆のペーストで代用できます。
+zh-CN:
+  name: 三明治酱，无肉（纯素）
+  aliases:
+    - 素三明治酱
+    - 无肉夹心酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或有机食品店的调味品区找到。
+    - 鹰嘴豆泥或豆瓣酱可作为替代品。

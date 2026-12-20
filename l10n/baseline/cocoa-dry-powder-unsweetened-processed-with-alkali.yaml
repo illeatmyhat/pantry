@@ -1,0 +1,41 @@
+fdc_id: 169594
+slug: cocoa-dry-powder-unsweetened-processed-with-alkali
+description: Cocoa, dry powder, unsweetened, processed with alkali
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - Dutch-process cocoa powder
+    - alkalized cocoa powder
+    - Dutch cocoa
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle alongside other cocoa powders; packages
+      are often labeled 'Dutch-process' or 'Dutch-processed'.
+    - Not interchangeable with natural cocoa powder in recipes that rely on
+      baking soda for leavening — use baking powder instead.
+ja-JP:
+  name: ココア、粉末、無糖、アルカリ処理
+  aliases:
+    - ダッチプロセスココア
+    - アルカリ処理ココアパウダー
+    - 純ココア（アルカリ処理）
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーや飲料コーナーに置かれていることが多く、「ピュアコア（アルカリ処理）」や「ダッチプロセス」と表記された商品を選んでください。
+    - 天然ココアパウダーとは異なり重曹との相性が悪いため、ベーキングパウダーを使うレシピ向きです。
+zh-CN:
+  name: 可可粉，干粉，无糖，碱处理
+  aliases:
+    - 碱化可可粉
+    - 荷兰法可可粉
+    - 纯可可粉（碱处理）
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 在烘焙原料区可以找到，通常标注

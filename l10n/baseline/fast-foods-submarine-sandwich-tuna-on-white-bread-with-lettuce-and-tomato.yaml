@@ -1,0 +1,28 @@
+fdc_id: 170299
+slug: fast-foods-submarine-sandwich-tuna-on-white-bread-with-lettuce-and-tomato
+description: Fast foods, submarine sandwich, tuna on white bread with lettuce and tomato
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - tuna sub
+    - tuna submarine sandwich
+  errand: null
+  notes:
+    - This is a fast-food/sandwich-shop menu item, not a retail product.
+ja-JP:
+  name: ファストフード、サブマリンサンドイッチ、ツナ、白パン、レタスとトマト入り
+  aliases:
+    - ツナサブ
+    - ツナサンドイッチ
+  errand: null
+  notes:
+    - ファストフード店やサンドイッチ店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，潜艇三明治，金枪鱼、白面包、配生菜和番茄
+  aliases:
+    - 金枪鱼潜艇堡
+    - 金枪鱼三明治
+  errand: null
+  notes:
+    - 这是快餐或三明治店的现做食品，零售商店不出售。

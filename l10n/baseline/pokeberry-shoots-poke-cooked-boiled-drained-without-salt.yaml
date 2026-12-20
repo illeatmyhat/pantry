@@ -1,0 +1,32 @@
+fdc_id: 170433
+slug: pokeberry-shoots-poke-cooked-boiled-drained-without-salt
+description: Pokeberry shoots, (poke), cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - poke sallet
+    - pokeweed shoots
+    - poke greens
+  errand: null
+  notes:
+    - Pokeberry shoots are a foraged wild green rarely sold at retail; they are
+      not found in conventional supermarkets.
+    - If you forage your own, only very young shoots are safe to eat after
+      proper boiling and draining.
+ja-JP:
+  name: ポークベリーの新芽（ポーク）、調理済み、茹でて水切り、塩なし
+  aliases: []
+  errand: null
+  notes:
+    - ポークベリー（ヨウシュヤマゴボウ）の新芽は野生採取の食材で、日本の小売店ではほぼ流通していません。
+    - 毒性があるため、適切な下処理（複数回茹でこぼし）が必要です。
+zh-CN:
+  name: 美洲商陆嫩芽（垂序商陆），熟制，水煮后沥干，不加盐
+  aliases:
+    - 商陆芽
+    - 洋商陆嫩芽
+  errand: null
+  notes:
+    - 美洲商陆嫩芽为野生采集食材，国内零售市场基本无售。
+    - 该植物有毒，需多次焯水处理方可食用，不建议自行采集。

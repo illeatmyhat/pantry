@@ -1,0 +1,40 @@
+fdc_id: 170578
+slug: nuts-coconut-meat-dried-desiccated-sweetened-flaked-canned
+description: Nuts, coconut meat, dried (desiccated), sweetened, flaked, canned
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sweetened coconut flakes
+    - flaked coconut
+    - canned coconut flakes
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near chocolate chips and other baking mix-ins.
+    - Bags of sweetened shredded coconut are a common substitute if you can't
+      find the canned variety.
+ja-JP:
+  name: ナッツ、ココナッツ果肉、乾燥（デシケート）、加糖、フレーク状、缶詰
+  aliases:
+    - ドライココナッツ（加糖）
+    - ココナッツフレーク（甘味付き）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 製菓材料を扱う輸入食品店や大型スーパーのインポートコーナーで見つかることがあります。
+    - オンラインショップでも購入可能です。
+zh-CN:
+  name: 坚果，椰子果肉，干燥（脱水），加糖，薄片状，罐装
+  aliases:
+    - 甜椰丝
+    - 椰蓉（罐装）
+    - 加糖椰片
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在超市烘焙原料区可以找到，散装或袋装椰蓉更为常见。
+    - 罐装较少见，可用袋装加糖椰蓉代替。

@@ -1,0 +1,39 @@
+fdc_id: 168653
+slug: beef-chuck-under-blade-center-steak-boneless-denver-cut-separable-lean-only-trimmed-to-0-fat-select-raw
+description: Beef, chuck, under blade center steak, boneless, Denver Cut,
+  separable lean only, trimmed to 0" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Denver steak
+    - Denver cut steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A butcher cut from the chuck under blade; ask the meat counter or a
+      butcher, as it isn't always packaged on shelves.
+    - Flat iron or chuck steak make good substitutes.
+ja-JP:
+  name: 牛肉、肩肉（チャック）、ブレード下中心ステーキ、骨なし、デンバーカット、赤身のみ、脂肪0インチにトリミング、セレクト等級、生
+  aliases:
+    - デンバーステーキ
+    - 肩ロースステーキ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - デンバーカットは精肉店や輸入肉を扱う店で注文するのが確実です。
+    - 肩ロースやミスジで代用できます。
+zh-CN:
+  name: 牛肉、上脑（肩胛）、肩胛下中心牛排、去骨、丹佛牛排、仅瘦肉、修去全部脂肪、Select级、生
+  aliases:
+    - 丹佛牛排
+    - 肩胛牛排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是肩胛部位的分割牛排，建议到进口牛肉专卖店或电商选购。
+    - 可用板腱（嫩肩）或肩胛肉代替。

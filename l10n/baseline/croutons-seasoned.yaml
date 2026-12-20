@@ -1,0 +1,40 @@
+fdc_id: 172752
+slug: croutons-seasoned
+description: Croutons, seasoned
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - seasoned croutons
+    - salad croutons
+    - flavored croutons
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found near salad dressings or in the bread/bakery aisle of most
+      supermarkets.
+    - Can be made at home by toasting seasoned cubed bread in the oven.
+ja-JP:
+  name: クルトン、シーズニング済み
+  aliases:
+    - クルトン
+    - サラダクルトン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやサラダドレッシング売り場付近で見つかることが多いです。
+    - 輸入食品コーナーに置かれている場合もあります。
+zh-CN:
+  name: 油煎面包丁，调味
+  aliases:
+    - 调味面包丁
+    - 沙拉面包块
+    - 香料面包丁
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 通常在超市的烘焙食品区或沙拉酱附近可以找到。
+    - 也可在进口食品超市或网上购买。

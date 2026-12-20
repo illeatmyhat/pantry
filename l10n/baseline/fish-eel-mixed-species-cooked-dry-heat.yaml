@@ -1,0 +1,36 @@
+fdc_id: 174194
+slug: fish-eel-mixed-species-cooked-dry-heat
+description: Fish, eel, mixed species, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - eel
+    - unagi
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh eel is rare in ordinary supermarkets; check Asian markets or fish
+      counters.
+    - Prepared kabayaki eel is often sold frozen at Asian grocers.
+ja-JP:
+  name: 魚、ウナギ、混合種、調理済み、乾熱調理
+  aliases:
+    - うなぎ
+    - ウナギ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 生のうなぎは鮮魚コーナー、蒲焼きは惣菜や冷蔵の加工品コーナーで見つかります。
+zh-CN:
+  name: 鱼、鳗鱼、混合品种、熟、干热法烹制
+  aliases:
+    - 鳗鱼
+    - 河鳗
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鲜活鳗鱼在水产区，烤鳗（蒲烧）多为冷冻加工品。

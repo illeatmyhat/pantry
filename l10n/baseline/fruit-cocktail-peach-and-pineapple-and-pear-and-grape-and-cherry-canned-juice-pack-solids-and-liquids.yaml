@@ -1,0 +1,42 @@
+fdc_id: 174668
+slug: fruit-cocktail-peach-and-pineapple-and-pear-and-grape-and-cherry-canned-juice-pack-solids-and-liquids
+description: Fruit cocktail, (peach and pineapple and pear and grape and
+  cherry), canned, juice pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in juice
+    - mixed fruit can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned fruits and pie
+      fillings.
+    - Look for varieties packed in 100% juice rather than syrup for a less sweet
+      option.
+ja-JP:
+  name: フルーツカクテル（桃・パイナップル・洋梨・ぶどう・チェリー）、缶詰、果汁漬け、固形分および液汁含む
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+    - フルーツポンチ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで見つかります。果汁100%タイプはシロップ漬けより甘さ控えめです。
+zh-CN:
+  name: 水果鸡尾酒（桃子、菠萝、梨、葡萄和樱桃），罐装，果汁浸泡，固形物和液体
+  aliases:
+    - 什锦水果罐头
+    - 混合水果罐头
+    - 鸡尾果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与其他水果罐头陈列在一起。
+    - 选择果汁浸泡型比糖浆浸泡型更清淡健康。

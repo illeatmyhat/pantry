@@ -1,0 +1,37 @@
+fdc_id: 174994
+slug: muffins-english-plain-enriched-with-ca-prop-includes-sourdough
+description: Muffins, English, plain, enriched, with ca prop (includes sourdough)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - English muffin
+    - sourdough English muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or sometimes near the deli/bakery section.
+    - Look for both plain and sourdough varieties; whole wheat options are also
+      widely available.
+ja-JP:
+  name: マフィン、イングリッシュ、プレーン、栄養強化、カルシウム添加（サワードウを含む）
+  aliases:
+    - イングリッシュマフィン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大型スーパーのパンコーナーで販売されています。
+    - サワードウタイプも同じ売り場で見つかることがあります。
+zh-CN:
+  name: 英式松饼，原味，强化营养，添加钙（含酸面团类型）
+  aliases:
+    - 英式玛芬
+    - 英式松饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的烘焙或面包区可以找到。
+    - 部分进口超市或会员店也有售。

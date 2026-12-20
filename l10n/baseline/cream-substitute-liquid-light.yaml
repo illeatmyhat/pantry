@@ -1,0 +1,39 @@
+fdc_id: 168097
+slug: cream-substitute-liquid-light
+description: Cream substitute, liquid, light
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - coffee creamer
+    - non-dairy creamer
+    - liquid creamer
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found near coffee creamers in the dairy or coffee aisle; look for 'light'
+      or 'fat-free' varieties.
+    - Regular half-and-half or reduced-fat milk can substitute in most uses.
+ja-JP:
+  name: クリーム代替品、液体、ライト
+  aliases:
+    - コーヒーフレッシュ
+    - 液体クリーマー
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーまたはコーヒー用品売り場でコーヒーフレッシュとして販売されています。
+    - 低脂肪タイプは取り扱いが少ない場合があります。
+zh-CN:
+  name: 奶油替代品，液态，低脂
+  aliases:
+    - 液态咖啡伴侣
+    - 植脂末液态
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳品区或咖啡冲调品货架上可找到液态咖啡伴侣。
+    - 低脂款式选择较少，普通液态咖啡伴侣可替代。

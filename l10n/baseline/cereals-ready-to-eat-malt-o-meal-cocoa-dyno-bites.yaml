@@ -1,0 +1,37 @@
+fdc_id: 174647
+slug: cereals-ready-to-eat-malt-o-meal-cocoa-dyno-bites
+description: Cereals ready-to-eat, MALT-O-MEAL, Cocoa DYNO-BITES
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - cocoa puffs-style cereal
+    - chocolate cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle, often sold in large bags as a budget
+      alternative to Cocoa Puffs.
+ja-JP:
+  name: シリアル（そのまま食べられる）、MALT-O-MEAL、ココア・DYNO-BITES
+  aliases:
+    - ココアシリアル
+    - チョコレートシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この米国ブランドは日本の一般スーパーでは入手困難で、輸入食品店または通販が現実的です。
+    - 類似品としてチョコ味のコーンシリアルで代用できます。
+zh-CN:
+  name: 即食谷物麦片，MALT-O-MEAL牌，可可DYNO-BITES
+  aliases:
+    - 可可麦片
+    - 巧克力麦圈
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该美国品牌国内普通超市少见，建议通过进口超市或跨境电商购买。
+    - 可用其他巧克力味即食谷物圈替代。

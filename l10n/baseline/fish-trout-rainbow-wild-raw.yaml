@@ -1,0 +1,38 @@
+fdc_id: 175154
+slug: fish-trout-rainbow-wild-raw
+description: Fish, trout, rainbow, wild, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - rainbow trout
+    - wild trout
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most supermarket trout is farmed; wild rainbow trout usually requires a
+      good fish counter or specialty seafood shop.
+    - Farmed rainbow trout is a fine and more available substitute.
+ja-JP:
+  name: 魚、マス、ニジマス、天然、生
+  aliases:
+    - ニジマス
+    - 天然ニジマス
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - スーパーで売られるマスの多くは養殖物で、天然ニジマスは鮮魚店や産直で探す必要があります。
+    - 入手しにくい場合は養殖ニジマスで代用できます。
+zh-CN:
+  name: 鱼、鳟鱼、虹鳟、野生、生
+  aliases:
+    - 虹鳟
+    - 野生虹鳟
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 市售虹鳟多为养殖，野生虹鳟需到水产专卖或活鲜市场寻找。
+    - 买不到野生时可用养殖虹鳟替代。

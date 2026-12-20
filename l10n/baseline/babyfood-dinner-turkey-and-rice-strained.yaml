@@ -1,0 +1,36 @@
+fdc_id: 172269
+slug: babyfood-dinner-turkey-and-rice-strained
+description: Babyfood, dinner, turkey and rice, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - turkey and rice baby food
+    - strained turkey and rice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、ディナー、七面鳥と米、裏ごし
+  aliases:
+    - 離乳食 ターキーとライス
+    - ベビーフード 七面鳥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の瓶詰め・パウチ離乳食コーナーにあります。
+    - 七面鳥入りの離乳食は国産では少なく、鶏肉入りで代用されることが多いです。
+zh-CN:
+  name: 婴儿食品，正餐，火鸡肉拌米饭，研磨细泥
+  aliases:
+    - 火鸡米糊婴儿辅食
+    - 火鸡肉米泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装/袋装辅食货架查找。
+    - 火鸡口味较少见，可用鸡肉米糊类辅食替代。

@@ -1,0 +1,40 @@
+fdc_id: 174810
+slug: alcoholic-beverage-whiskey-sour-canned
+description: Alcoholic beverage, whiskey sour, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - whiskey sour cocktail
+    - canned whiskey sour
+    - ready-to-drink whiskey sour
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Find in the beer and malt beverage aisle or the ready-to-drink cocktail
+      section of most liquor-licensed supermarkets.
+    - Also available at liquor stores and convenience stores.
+ja-JP:
+  name: アルコール飲料、ウイスキーサワー、缶入り
+  aliases:
+    - 缶ウイスキーサワー
+    - RTDカクテル缶
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入食材店や大型酒販店のRTDカクテルコーナーで取り扱いがある場合があります。
+    - 国産の缶チューハイ・缶カクテルでは同様の酸味系カクテルが代替品になります。
+zh-CN:
+  name: 酒精饮料，威士忌酸，罐装
+  aliases:
+    - 罐装威士忌酸鸡尾酒
+    - 即饮威士忌酸
+    - 预调威士忌酸
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 可在进口超市或大型连锁商超的进口酒饮区找到，山姆会员店等会员制商超也有售。
+    - 国内预调鸡尾酒品牌中的柠檬口味产品可作为替代。

@@ -1,0 +1,37 @@
+fdc_id: 172928
+slug: pate-chicken-liver-canned
+description: Pate, chicken liver, canned
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - chicken liver pâté
+    - liver pâté
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the deli or specialty cheese/charcuterie area; canned versions may
+      also be near canned meats.
+ja-JP:
+  name: パテ、鶏レバー、缶詰
+  aliases:
+    - チキンレバーパテ
+    - レバーパテ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の洋食材コーナーで扱われることが多い。
+    - 一般スーパーでは取り扱いが少ない。
+zh-CN:
+  name: 肉酱（帕泰），鸡肝，罐装
+  aliases:
+    - 鸡肝酱
+    - 法式鸡肝酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品超市的西式食材区。
+    - 普通超市较难买到，可在跨境电商选购。

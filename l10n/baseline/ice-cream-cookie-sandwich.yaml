@@ -1,0 +1,39 @@
+fdc_id: 172227
+slug: ice-cream-cookie-sandwich
+description: Ice cream cookie sandwich
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - ice cream sandwich
+    - cookie ice cream sandwich
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside other ice cream bars and
+      treats.
+    - Many varieties are available; soft-baked cookie versions differ from the
+      classic wafer style.
+ja-JP:
+  name: アイスクリーム・クッキーサンドイッチ
+  aliases:
+    - アイスクリームサンド
+    - クッキーアイスサンド
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリーム売り場のアイスバー・アイスサンドコーナーで見つかります。
+    - ウエハースタイプとソフトクッキータイプがあります。
+zh-CN:
+  name: 冰淇淋夹心饼干三明治
+  aliases:
+    - 冰淇淋三明治
+    - 雪糕夹心饼干
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋/雪糕货架上可以找到。
+    - 饼干外皮口感和品种多样，软曲奇版和传统威化版均有售。

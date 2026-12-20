@@ -1,0 +1,35 @@
+fdc_id: 174500
+slug: chicken-dark-meat-thigh-meat-only-with-added-solution-cooked-roasted
+description: Chicken, dark meat, thigh, meat only, with added solution, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken thighs
+    - boneless skinless chicken thighs
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the poultry case; "with added solution" means enhanced/brined
+      thighs, common for boneless skinless packs.
+ja-JP:
+  name: 鶏肉、もも肉（赤身肉）、もも、肉のみ、加工液添加、加熱調理、ロースト
+  aliases:
+    - 鶏もも肉
+    - 鶏もも肉（皮なし）
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで生のもも肉として販売。加工液添加（うま味液注入）タイプは普通の鶏ももで代用可。
+zh-CN:
+  name: 鸡肉、红肉、鸡腿、仅肉、添加腌渍液、熟制、烤制
+  aliases:
+    - 鸡腿肉
+    - 去骨鸡腿肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买生鸡腿肉即可，普通鸡腿肉可替代。

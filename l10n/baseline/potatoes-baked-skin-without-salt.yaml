@@ -1,0 +1,36 @@
+fdc_id: 170034
+slug: potatoes-baked-skin-without-salt
+description: Potatoes, baked, skin, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato skin
+    - potato skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole russet potatoes and bake them; the skin is the outer portion
+      consumed after baking.
+    - Russet potatoes are the standard choice for baking and are widely
+      available in the produce section.
+ja-JP:
+  name: ジャガイモ、ベイクド、皮、塩なし
+  aliases:
+    - ベイクドポテトの皮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - ベイクドポテトの皮の部分。スーパーの青果コーナーでじゃがいも（男爵やメークインなど）を購入し、オーブンで丸ごと焼いて皮を食べます。
+zh-CN:
+  name: 土豆，烤，皮，不加盐
+  aliases:
+    - 烤土豆皮
+    - 土豆皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 购买整颗土豆（推荐褐皮土豆）烤熟后食用外皮，蔬菜区均有售。

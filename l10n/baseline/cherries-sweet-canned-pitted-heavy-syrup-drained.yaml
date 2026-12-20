@@ -1,0 +1,35 @@
+fdc_id: 167770
+slug: cherries-sweet-canned-pitted-heavy-syrup-drained
+description: Cherries, sweet, canned, pitted, heavy syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned sweet cherries
+    - cherries in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle. Drain before using as the syrup is very
+      sweet.
+ja-JP:
+  name: チェリー（甘味種）、缶詰、種抜き、ヘビーシロップ漬け、固形分のみ
+  aliases:
+    - 缶詰チェリー
+    - シロップ漬けチェリー
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで入手できます。固形分のみのため、開缶後はシロップを切った状態です。
+zh-CN:
+  name: 甜樱桃，罐装，去核，浓糖浆，固体部分
+  aliases:
+    - 罐装甜樱桃
+    - 糖水樱桃罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到。此为沥去糖浆后的固体部分，开罐后需沥干使用。

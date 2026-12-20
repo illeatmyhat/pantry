@@ -1,0 +1,39 @@
+fdc_id: 168024
+slug: fish-salmon-king-chinook-kippered-canned-alaska-native
+description: Fish, salmon, king, chinook, kippered, canned (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - kippered king salmon
+    - smoked canned salmon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This traditional Alaska Native preparation is not in ordinary
+      supermarkets; look for canned smoked or kippered salmon at specialty or
+      Alaskan seafood vendors.
+    - Standard canned smoked salmon is the closest widely available substitute.
+ja-JP:
+  name: 魚、サケ、キングサーモン（マスノスケ）、燻製（キッパー）、缶詰（アラスカ先住民食）
+  aliases:
+    - キングサーモンの燻製缶詰
+    - スモークサーモン缶
+  errand:
+    store: online
+    section: canned
+  notes:
+    - アラスカ先住民の伝統的な調理品で、日本の一般的なスーパーでは入手困難。
+    - 代用には市販のスモークサーモン缶が近い。
+zh-CN:
+  name: 鱼，鲑鱼，大鳞大马哈鱼（帝王鲑），熏制（kippered），罐装（阿拉斯加原住民食品）
+  aliases:
+    - 熏帝王鲑罐头
+    - 烟熏三文鱼罐头
+  errand:
+    store: online
+    section: canned
+  notes:
+    - 这是阿拉斯加原住民传统做法，国内普通超市没有，需海淘或进口渠道。
+    - 可用市售烟熏三文鱼罐头替代。

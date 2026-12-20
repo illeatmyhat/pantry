@@ -1,0 +1,41 @@
+fdc_id: 171718
+slug: cherries-sour-red-frozen-unsweetened-includes-foods-for-usda-s-food-distribution-program
+description: Cherries, sour, red, frozen, unsweetened (Includes foods for USDA's
+  Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen sour cherries
+    - frozen tart cherries
+    - frozen Montmorency cherries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen fruit aisle, often labeled 'tart cherries' or
+      'Montmorency cherries'.
+    - If unavailable frozen, canned tart cherries (water-packed) are a
+      reasonable substitute for cooked applications.
+ja-JP:
+  name: チェリー、サワー、赤、冷凍、無糖
+  aliases:
+    - 冷凍サワーチェリー
+    - 冷凍酸っぱいさくらんぼ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店や大型スーパーの冷凍フルーツコーナーで見つかることがあります。
+    - 国産の冷凍さくらんぼとは酸味が異なるため、代替品として缶詰のサワーチェリーをオンラインで探すのも手です。
+zh-CN:
+  name: 樱桃，酸味，红色，冷冻，无糖
+  aliases:
+    - 冷冻酸樱桃
+    - 冷冻车厘子（酸味）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般大型超市较少见，可在进口超市或山姆会员店的冷冻水果区找到。
+    - 如购买困难，可用罐装酸樱桃（水浸）代替用于烘焙或烹饪。

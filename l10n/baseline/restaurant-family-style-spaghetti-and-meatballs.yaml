@@ -1,0 +1,25 @@
+fdc_id: 169029
+slug: restaurant-family-style-spaghetti-and-meatballs
+description: Restaurant, family style, spaghetti and meatballs
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - spaghetti and meatballs
+  errand: null
+  notes:
+    - Restaurant menu item, not sold at retail.
+ja-JP:
+  name: レストラン、ファミリーレストラン、ミートボール入りスパゲッティ
+  aliases:
+    - ミートボールスパゲッティ
+  errand: null
+  notes:
+    - レストランのメニュー品で、小売では販売されていません。
+zh-CN:
+  name: 餐厅，家庭式，肉丸意大利面
+  aliases:
+    - 肉丸意面
+  errand: null
+  notes:
+    - 餐厅菜品，零售不出售。

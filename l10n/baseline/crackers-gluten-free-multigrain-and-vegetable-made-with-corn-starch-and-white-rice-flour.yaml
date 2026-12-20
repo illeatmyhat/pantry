@@ -1,0 +1,41 @@
+fdc_id: 174103
+slug: crackers-gluten-free-multigrain-and-vegetable-made-with-corn-starch-and-white-rice-flour
+description: Crackers, gluten-free, multigrain and vegetable, made with corn
+  starch and white rice flour
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free multigrain crackers
+    - gluten-free vegetable crackers
+    - rice flour crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the gluten-free or natural foods aisle of most supermarkets,
+      often near other specialty crackers.
+    - Regular multigrain crackers can substitute if gluten is not a concern.
+ja-JP:
+  name: クラッカー、グルテンフリー、マルチグレインと野菜、コーンスターチと白米粉使用
+  aliases:
+    - グルテンフリークラッカー
+    - 米粉クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのグルテンフリーコーナーや自然食品売り場で見つかることが多いです。
+    - 見つからない場合は輸入食品店やオンラインショップでも購入できます。
+zh-CN:
+  name: 饼干，无麸质，多谷物蔬菜味，以玉米淀粉和白米粉制成
+  aliases:
+    - 无麸质饼干
+    - 米粉饼干
+    - 无麸质蔬菜饼干
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 国内普通超市较少见，建议在进口超市、山姆会员店或跨境电商平台购买。
+    - 普通多谷物饼干可在不限制麸质的情况下替代使用。

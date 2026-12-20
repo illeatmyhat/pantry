@@ -1,0 +1,38 @@
+fdc_id: 167651
+slug: buffalo-free-range-top-round-steak-cooked-shoshone-bannock
+description: Buffalo, free range, top round steak, cooked (Shoshone Bannock)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - bison top round steak
+    - buffalo steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Bison steaks appear at some larger supermarkets but are most reliably
+      found at butchers, ranch-direct sellers, or online.
+    - Substitute lean beef top round if bison is unavailable.
+ja-JP:
+  name: バッファロー（バイソン）、放し飼い、内もも（トップラウンド）ステーキ、調理済み（ショショーニ・バノック）
+  aliases:
+    - バイソン肉
+    - バッファローステーキ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - バイソン肉は日本ではほとんど流通せず、輸入精肉店か通販での取り寄せになります。
+    - 代用には赤身の牛もも肉が使えます。
+zh-CN:
+  name: 水牛（野牛），散养，后腿上部（米龙）牛排，已烹制（肖肖尼-班诺克部落）
+  aliases:
+    - 野牛肉
+    - 水牛排
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 野牛肉在国内极少见，多通过进口生鲜或跨境电商购买。
+    - 可用瘦牛后腿肉替代。

@@ -1,0 +1,36 @@
+fdc_id: 167950
+slug: snacks-kraft-cornnuts-plain
+description: Snacks, KRAFT, CORNNUTS, plain
+category: Snacks
+brand: CORNNUTS
+en-US:
+  aliases:
+    - corn nuts
+    - toasted corn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle near chips and trail mix.
+ja-JP:
+  name: スナック菓子、KRAFT、CORNNUTS、プレーン
+  aliases:
+    - コーンナッツ
+    - 炒りトウモロコシ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで見つかりやすい。
+    - 一般のスーパーでは扱いが少ない。
+zh-CN:
+  name: 零食、KRAFT、CORNNUTS、原味
+  aliases:
+    - 玉米粒脆
+    - 炒玉米豆
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 国内多通过进口零食网店购买。
+    - 可用油炸玉米粒类零食替代。

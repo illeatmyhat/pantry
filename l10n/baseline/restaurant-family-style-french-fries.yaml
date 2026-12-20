@@ -1,0 +1,29 @@
+fdc_id: 169836
+slug: restaurant-family-style-french-fries
+description: Restaurant, family style, french fries
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - french fries
+    - fries
+  errand: null
+  notes:
+    - This is a restaurant menu item; for home use buy frozen french fries in
+      the freezer section.
+ja-JP:
+  name: レストラン、ファミリーレストラン、フライドポテト
+  aliases:
+    - フライドポテト
+    - ポテトフライ
+  errand: null
+  notes:
+    - これは外食メニューの項目です。家庭用には冷凍のフライドポテトを購入してください。
+zh-CN:
+  name: 餐厅，家庭式餐厅，炸薯条
+  aliases:
+    - 炸薯条
+    - 薯条
+  errand: null
+  notes:
+    - 这是餐厅菜品；家庭食用可购买冷冻薯条。

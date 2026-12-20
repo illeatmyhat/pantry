@@ -1,0 +1,35 @@
+fdc_id: 173533
+slug: babyfood-cereal-high-protein-with-apple-and-orange-prepared-with-whole-milk
+description: Babyfood, cereal, high protein, with apple and orange, prepared with whole milk
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby cereal with fruit
+    - high protein baby cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Sold as dry infant cereal in the baby aisle; you add the milk at home.
+ja-JP:
+  name: ベビーフード、シリアル、高たんぱく、りんご・オレンジ入り、全乳で調理
+  aliases:
+    - 乳児用シリアル
+    - ベビーシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 乾燥タイプの乳児用シリアルとしてベビー用品売り場で販売されています。牛乳は家庭で加えます。
+    - 日本ではこの種の乳児用シリアルは品揃えが少なく、輸入品や通販になる場合があります。
+zh-CN:
+  name: 婴儿食品、米糊（谷物）、高蛋白、含苹果和橙、用全脂牛奶冲调
+  aliases:
+    - 婴儿高蛋白米粉
+    - 水果味婴儿米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 以干粉形式在母婴/婴儿食品区出售，牛奶在家中冲调加入。

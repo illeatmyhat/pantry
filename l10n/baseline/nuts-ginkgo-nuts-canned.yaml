@@ -1,0 +1,39 @@
+fdc_id: 170176
+slug: nuts-ginkgo-nuts-canned
+description: Nuts, ginkgo nuts, canned
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - canned ginkgo nuts
+    - ginnan
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for canned ginkgo nuts at Asian grocery stores, usually in the
+      Japanese or Chinese foods aisle.
+    - Fresh or vacuum-packed ginkgo nuts can substitute if canned are
+      unavailable.
+ja-JP:
+  name: ナッツ類、ぎんなん（銀杏）、缶詰
+  aliases:
+    - 銀杏缶詰
+    - ぎんなん缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰の銀杏はスーパーの缶詰コーナーや和食材コーナーで見つかります。
+    - 生の銀杏や真空パックの銀杏で代用することもできます。
+zh-CN:
+  name: 坚果，银杏果，罐装
+  aliases:
+    - 罐装白果
+    - 白果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 罐装白果在超市罐头区通常可以找到。
+    - 也可用新鲜白果或真空包装白果代替。

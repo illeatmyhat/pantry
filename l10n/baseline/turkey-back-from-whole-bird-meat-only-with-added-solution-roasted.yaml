@@ -1,0 +1,37 @@
+fdc_id: 174521
+slug: turkey-back-from-whole-bird-meat-only-with-added-solution-roasted
+description: Turkey, back, from whole bird, meat only, with added solution, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey back meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Whole turkeys with added basting solution are sold around the holidays;
+      the back is part of the bird rather than a separate retail cut.
+    - Ask a butcher for turkey backs, often used for stock.
+ja-JP:
+  name: 七面鳥、背肉、丸鶏由来、赤身のみ、加水液添加、ロースト
+  aliases:
+    - ターキー
+    - 七面鳥の背肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥は日本では一般的でなく、輸入食材店やネット通販で丸鳥を扱うことが多いです。
+    - 背肉だけの販売はまれで、丸ごとの一部です。
+zh-CN:
+  name: 火鸡，背部，取自整鸡，仅瘦肉，添加盐水溶液，烤制
+  aliases:
+    - 火鸡背肉
+    - 火鸡
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内多通过进口超市或电商购买整只火鸡，背肉很少单独出售。
+    - 通常在节庆季节较易买到整鸡。

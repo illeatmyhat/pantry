@@ -1,0 +1,35 @@
+fdc_id: 168759
+slug: candies-mounds-candy-bar
+description: Candies, MOUNDS Candy Bar
+category: Sweets
+brand: MOUNDS
+en-US:
+  aliases:
+    - Mounds bar
+    - coconut chocolate bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+ja-JP:
+  name: キャンディー、MOUNDS（マウンズ）チョコレートバー
+  aliases:
+    - ココナッツチョコバー
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入菓子で、輸入食品店やオンラインで入手しやすい。
+    - 代用としてはココナッツ入りのチョコバーが使える。
+zh-CN:
+  name: 糖果，MOUNDS 椰蓉巧克力棒
+  aliases:
+    - 椰蓉巧克力棒
+    - Mounds巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 美国进口糖果，多通过进口超市或跨境电商购买。
+    - 可用其他椰蓉夹心巧克力棒替代。

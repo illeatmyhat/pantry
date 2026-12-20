@@ -1,0 +1,42 @@
+fdc_id: 174279
+slug: soy-sauce-made-from-hydrolyzed-vegetable-protein
+description: Soy sauce made from hydrolyzed vegetable protein
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - HVP soy sauce
+    - chemical soy sauce
+    - non-brewed soy sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it labeled as 'non-brewed condiment' or check the ingredient list
+      for hydrolyzed vegetable protein — it is common in budget or blended soy
+      sauces.
+    - Traditional brewed soy sauce (tamari or shoyu) is a widely available
+      substitute with a more complex flavor.
+ja-JP:
+  name: 加水分解植物性タンパク質を使用した醤油
+  aliases:
+    - 化学醤油
+    - アミノ酸醤油
+    - 非醸造醤油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 「アミノ酸液使用」と表示された醤油として一般のスーパーでも流通しています。
+    - 本醸造醤油で代用可能です。
+zh-CN:
+  name: 以水解植物蛋白制成的酱油
+  aliases:
+    - 化学酱油
+    - 配制酱油
+    - 氨基酸酱油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可找到标注

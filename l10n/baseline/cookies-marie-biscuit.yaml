@@ -1,0 +1,40 @@
+fdc_id: 171867
+slug: cookies-marie-biscuit
+description: Cookies, Marie biscuit
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - Marie biscuit
+    - Marie cookie
+    - tea biscuit
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Marie biscuits are a classic European-style plain tea biscuit; look for
+      them in the international or British foods aisle of specialty grocers.
+    - They are widely available online if not found locally.
+ja-JP:
+  name: クッキー、マリービスケット
+  aliases:
+    - マリービスケット
+    - マリークッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の輸入菓子コーナーで見つかることがあります。
+    - 国内では見かけにくい場合はオンラインでの購入も可能です。
+zh-CN:
+  name: 饼干，玛利亚饼干
+  aliases:
+    - 玛利亚饼干
+    - 玛丽饼干
+    - 茶饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 玛利亚饼干在国内大型超市的饼干零食区通常有售，也可在进口食品店找到。
+    - 常作为下午茶点心或搭配牛奶食用。

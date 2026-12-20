@@ -1,0 +1,39 @@
+fdc_id: 167926
+slug: pancakes-plain-frozen-ready-to-heat-microwave-includes-buttermilk
+description: Pancakes, plain, frozen, ready-to-heat, microwave (includes buttermilk)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen pancakes
+    - microwave pancakes
+    - buttermilk pancakes
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast section alongside waffles and French toast.
+    - Buttermilk varieties are common; heat in microwave or toaster per package
+      directions.
+ja-JP:
+  name: パンケーキ、プレーン、冷凍、加熱調理済み、電子レンジ対応（バターミルク含む）
+  aliases:
+    - 冷凍パンケーキ
+    - ホットケーキ（冷凍）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで見つかることがあります。
+    - 国内では冷凍パンケーキの流通は限られており、オンラインでの購入が確実な場合もあります。
+zh-CN:
+  name: 松饼，原味，冷冻，即热型，微波炉加热（含白脱牛奶口味）
+  aliases:
+    - 冷冻松饼
+    - 速热煎饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或大型会员店的冷冻早餐区找到。
+    - 国内普通超市较少见，建议前往山姆会员店、麦德龙等进口食品卖场或网购。

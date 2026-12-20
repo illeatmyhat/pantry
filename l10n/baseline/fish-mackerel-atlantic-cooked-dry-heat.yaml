@@ -1,0 +1,40 @@
+fdc_id: 175120
+slug: fish-mackerel-atlantic-cooked-dry-heat
+description: Fish, mackerel, Atlantic, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Atlantic mackerel
+    - mackerel fillets
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for fresh or frozen fillets at the seafood counter.
+    - If fresh Atlantic mackerel isn't available, Spanish mackerel or other oily
+      fish work as substitutes.
+ja-JP:
+  name: 魚、サバ、大西洋産、調理済み、乾式加熱
+  aliases:
+    - サバ
+    - 大西洋サバ
+    - 真サバ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで生または冷凍の切り身が手に入ります。
+    - 入手できない場合は国産のマサバやゴマサバで代用できます。
+zh-CN:
+  name: 鱼、鲭鱼、大西洋、烹制、干热法
+  aliases:
+    - 鲭鱼
+    - 青花鱼
+    - 大西洋鲭鱼
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区可买到鲜的或冷冻的鲭鱼。
+    - 买不到大西洋鲭鱼时可用其他青花鱼或鲐鱼代替。

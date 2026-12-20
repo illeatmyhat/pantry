@@ -1,0 +1,41 @@
+fdc_id: 169251
+slug: mushrooms-white-raw
+description: Mushrooms, white, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - white mushrooms
+    - button mushrooms
+    - cremini (white)
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found loose or in pre-packaged containers in the produce section.
+    - Baby bellas (cremini) are a common substitute with a slightly earthier
+      flavor.
+ja-JP:
+  name: マッシュルーム、ホワイト、生
+  aliases:
+    - マッシュルーム
+    - ホワイトマッシュルーム
+    - ボタンマッシュルーム
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでパック入りが購入できます。
+    - ブラウンマッシュルームで代用可能です。
+zh-CN:
+  name: 蘑菇，白色，生
+  aliases:
+    - 白蘑菇
+    - 口蘑
+    - 纽扣蘑菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区通常有袋装或散装出售。
+    - 可用普通平菇或棕色蘑菇代替。

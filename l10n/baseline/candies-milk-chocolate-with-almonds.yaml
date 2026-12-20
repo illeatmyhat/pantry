@@ -1,0 +1,39 @@
+fdc_id: 168754
+slug: candies-milk-chocolate-with-almonds
+description: Candies, milk chocolate, with almonds
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - milk chocolate almond bar
+    - chocolate almond candy
+    - almond chocolate
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle at any supermarket or convenience store.
+    - Available in bars or bite-sized pieces depending on the brand.
+ja-JP:
+  name: キャンディ、ミルクチョコレート、アーモンド入り
+  aliases:
+    - アーモンドチョコレート
+    - ミルクチョコ アーモンド
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーやコンビニのお菓子コーナーで広く販売されています。
+    - 板チョコタイプや小粒タイプなど様々な形状があります。
+zh-CN:
+  name: 糖果，牛奶巧克力，含杏仁
+  aliases:
+    - 杏仁牛奶巧克力
+    - 果仁巧克力
+    - 坚果巧克力
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在各大超市的零食或糖果货架均可购买。
+    - 有排块装和独立小粒装等多种规格可供选择。

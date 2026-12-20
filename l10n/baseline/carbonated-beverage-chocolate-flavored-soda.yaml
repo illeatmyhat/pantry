@@ -1,0 +1,38 @@
+fdc_id: 171921
+slug: carbonated-beverage-chocolate-flavored-soda
+description: Carbonated beverage, chocolate-flavored soda
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate soda
+    - chocolate-flavored carbonated drink
+    - chocolate pop
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Chocolate-flavored soda is a novelty item not commonly stocked in
+      mainstream supermarkets; look for it at specialty soda shops or online
+      retailers.
+    - Regular cola or cream soda can serve as a rough substitute in mixed drinks.
+ja-JP:
+  name: 炭酸飲料、チョコレート風味ソーダ
+  aliases:
+    - チョコレートソーダ
+    - チョコ炭酸飲料
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - チョコレート風味の炭酸飲料は一般的なスーパーではほとんど取り扱いがなく、輸入食品店やオンラインショップで探すのが確実です。
+zh-CN:
+  name: 碳酸饮料，巧克力口味苏打水
+  aliases:
+    - 巧克力苏打水
+    - 巧克力碳酸饮料
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 巧克力口味苏打水在普通超市较难找到，建议在进口食品店或网络平台购买。

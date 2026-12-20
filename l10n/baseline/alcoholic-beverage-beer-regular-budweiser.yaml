@@ -1,0 +1,35 @@
+fdc_id: 168747
+slug: alcoholic-beverage-beer-regular-budweiser
+description: Alcoholic beverage, beer, regular, BUDWEISER
+category: Beverages
+brand: BUDWEISER
+en-US:
+  aliases:
+    - Budweiser
+    - Bud
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer aisle or a separate liquor section depending on state
+      law.
+ja-JP:
+  name: アルコール飲料、ビール、レギュラー、バドワイザー
+  aliases:
+    - バドワイザー
+    - バド
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニの酒類売り場で購入できる。
+zh-CN:
+  name: 酒精饮料、啤酒、普通型、百威
+  aliases:
+    - 百威啤酒
+    - 百威
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市的酒类货架或便利店均可买到。

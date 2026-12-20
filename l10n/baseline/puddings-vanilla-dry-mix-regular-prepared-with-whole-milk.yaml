@@ -1,0 +1,40 @@
+fdc_id: 169610
+slug: puddings-vanilla-dry-mix-regular-prepared-with-whole-milk
+description: Puddings, vanilla, dry mix, regular, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - vanilla pudding
+    - cooked vanilla pudding
+    - stovetop pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find the cook-and-serve pudding mix boxes in the baking aisle; prepare
+      with whole milk at home.
+    - Instant pudding mix is a shelf-stable alternative that skips the stovetop
+      step.
+ja-JP:
+  name: プディング、バニラ、ドライミックス、レギュラー（要加熱タイプ）、全乳で調製済み
+  aliases:
+    - バニラプリンの素
+    - バニラプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 日本では市販の紙パック入りプリンや粉末プリンの素で代用できます。
+zh-CN:
+  name: 布丁，香草味，干混合粉，普通型（需烹煮），用全脂牛奶调制
+  aliases:
+    - 香草布丁粉
+    - 布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等渠道找到此类即冲布丁粉。
+    - 国内可用市售杯装布丁或自制吉利丁布丁代替。

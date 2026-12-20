@@ -1,0 +1,29 @@
+fdc_id: 169015
+slug: restaurant-family-style-fried-mozzarella-sticks
+description: Restaurant, family style, fried mozzarella sticks
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - fried mozzarella sticks
+    - mozzarella sticks
+  errand: null
+  notes:
+    - This is a restaurant menu item. For a store version, buy frozen mozzarella
+      sticks in the freezer aisle.
+ja-JP:
+  name: レストラン、ファミリーレストラン、揚げモッツァレラスティック
+  aliases:
+    - モッツァレラスティック
+    - モッツァレラフライ
+  errand: null
+  notes:
+    - これはレストランのメニュー品です。市販の冷凍モッツァレラスティックは冷凍食品売り場で探せます。
+zh-CN:
+  name: 餐厅，家庭式餐厅，炸马苏里拉奶酪条
+  aliases:
+    - 炸奶酪条
+    - 马苏里拉奶酪条
+  errand: null
+  notes:
+    - 这是餐厅菜品。如需自制，可在进口超市冷冻区购买速冻马苏里拉奶酪条。

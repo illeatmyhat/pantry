@@ -1,0 +1,39 @@
+fdc_id: 175271
+slug: veal-leg-top-round-separable-lean-only-cooked-pan-fried-breaded
+description: Veal, leg (top round), separable lean only, cooked, pan-fried, breaded
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal cutlet
+    - veal scallopini
+    - breaded veal
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for thin veal leg cutlets at a butcher shop; some larger supermarkets
+      carry them.
+    - Boneless chicken or pork cutlets work as a substitute.
+ja-JP:
+  name: 仔牛肉、もも(トップラウンド)、赤身のみ、調理済み、パン粉付け、フライパン揚げ
+  aliases:
+    - 仔牛カツレツ
+    - ヴィールカツレツ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は輸入食材店や精肉専門店で扱っていることが多いです。
+    - 薄切りの豚もも肉や鶏むね肉で代用できます。
+zh-CN:
+  name: 小牛肉、后腿(上后腿肉)、仅瘦肉、煮熟、平底锅煎、裹面包屑
+  aliases:
+    - 小牛肉排
+    - 炸小牛排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉一般在进口超市或高端肉铺才有售。
+    - 可用薄切猪里脊或鸡胸肉代替。

@@ -1,0 +1,41 @@
+fdc_id: 170270
+slug: ice-creams-regular-low-carbohydrate-chocolate
+description: Ice creams, regular, low carbohydrate, chocolate
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - low carb chocolate ice cream
+    - sugar-free chocolate ice cream
+    - keto chocolate ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen desserts aisle alongside regular ice cream; often
+      labeled 'keto' or 'low carb'.
+    - Common substitutes include low-carb chocolate frozen yogurt or
+      no-sugar-added chocolate ice cream.
+ja-JP:
+  name: アイスクリーム、レギュラー、低炭水化物、チョコレート
+  aliases:
+    - 低糖質チョコアイス
+    - 低カーボチョコレートアイスクリーム
+  errand:
+    store: specialty
+    section: ice_cream
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。
+    - 国内では低糖質アイスの種類は限られているため、糖質オフのアイスバーなどで代用できる場合があります。
+zh-CN:
+  name: 冰淇淋，普通型，低碳水化合物，巧克力口味
+  aliases:
+    - 低碳巧克力冰淇淋
+    - 生酮巧克力冰淇淋
+    - 低糖巧克力冰淇淋
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般大型超市较少见，可在进口超市、会员制仓储超市或线上跨境电商购买。
+    - 可用无糖或低糖巧克力冰淇淋替代。

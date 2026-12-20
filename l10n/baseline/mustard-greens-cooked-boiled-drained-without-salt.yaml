@@ -1,0 +1,41 @@
+fdc_id: 169257
+slug: mustard-greens-cooked-boiled-drained-without-salt
+description: Mustard greens, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked mustard greens
+    - boiled mustard greens
+    - mustard greens
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh mustard greens in the produce section; frozen versions are
+      available in the freezer aisle.
+    - A close substitute is turnip greens or collard greens, which cook
+      similarly.
+ja-JP:
+  name: マスタードグリーン（からし菜）、調理済み、茹で、水切り、塩なし
+  aliases:
+    - からし菜
+    - カラシナ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系スーパーや輸入食材店の青菜コーナーで見つかることがあります。
+    - 代替品としてチンゲン菜や小松菜が使えます。
+zh-CN:
+  name: 芥菜，熟，煮熟，沥干，不加盐
+  aliases:
+    - 芥菜
+    - 炒芥菜
+    - 煮芥菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有新鲜芥菜销售，部分地区也有冷冻芥菜。
+    - 可用菠菜或油菜代替。

@@ -1,0 +1,40 @@
+fdc_id: 171565
+slug: gravy-brown-dry
+description: Gravy, brown, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - brown gravy mix
+    - dry gravy mix
+    - gravy packet
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments or baking aisle near other sauce and seasoning
+      packets.
+    - Just-add-water packets and jars are widely available; canned
+      ready-to-serve brown gravy is an easy substitute.
+ja-JP:
+  name: グレービー、ブラウン、乾燥（粉末）
+  aliases:
+    - ブラウングレービーミックス
+    - グレービーの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの洋食材コーナーで見つかることがあります。
+    - 国内ではデミグラスソースの素やビーフシチュールーで代用できます。
+zh-CN:
+  name: 肉汁酱，棕色，干粉
+  aliases:
+    - 棕色肉汁粉
+    - 肉汁调料包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型商超的进口食品区找到。
+    - 可用国产牛肉酱汁调料包或浓缩牛骨汤代替。

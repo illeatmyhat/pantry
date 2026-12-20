@@ -1,0 +1,39 @@
+fdc_id: 170247
+slug: snacks-popcorn-oil-popped-white-popcorn-salt-added
+description: Snacks, popcorn, oil-popped, white popcorn, salt added
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - oil-popped popcorn
+    - white popcorn
+    - salted popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and other popcorn varieties.
+    - White popcorn is slightly smaller and tenderer than yellow; either can be
+      substituted.
+ja-JP:
+  name: スナック、ポップコーン、油でポップしたもの、ホワイトポップコーン、塩味
+  aliases:
+    - ポップコーン
+    - 塩ポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - ホワイトコーンのポップコーンは粒が小さめで食感が柔らかいのが特徴です。
+zh-CN:
+  name: 零食，爆米花，油爆，白玉米，加盐
+  aliases:
+    - 爆米花
+    - 咸味爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到袋装爆米花。
+    - 白玉米爆米花颗粒较小，口感细腻，可与黄玉米爆米花互换使用。

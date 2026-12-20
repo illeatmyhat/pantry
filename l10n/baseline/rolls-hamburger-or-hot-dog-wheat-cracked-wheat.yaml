@@ -1,0 +1,41 @@
+fdc_id: 174089
+slug: rolls-hamburger-or-hot-dog-wheat-cracked-wheat
+description: Rolls, hamburger or hot dog, wheat/cracked wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat hamburger buns
+    - wheat hot dog buns
+    - cracked wheat rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other packaged buns and rolls.
+    - Both hamburger and hot dog styles are widely available; cracked wheat
+      versions may have slightly more limited selection.
+ja-JP:
+  name: ロールパン、ハンバーガー用またはホットドッグ用、小麦/割り小麦
+  aliases:
+    - 小麦バンズ
+    - ハンバーガーバンズ（全粒小麦）
+    - ホットドッグバンズ（小麦）
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場に置かれていることが多いですが、一般的な白いバンズに比べ品揃えが少ない場合があります。
+    - 輸入食品店や大型スーパーの方が選択肢が豊富なことがあります。
+zh-CN:
+  name: 面包卷，汉堡或热狗用，小麦/碎小麦
+  aliases:
+    - 小麦汉堡胚
+    - 全麦汉堡包
+    - 小麦热狗面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架可以找到，全麦款式选择相对较少。
+    - 大型超市或进口超市的品种更为丰富。

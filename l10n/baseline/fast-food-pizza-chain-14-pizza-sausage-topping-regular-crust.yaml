@@ -1,0 +1,27 @@
+fdc_id: 170367
+slug: fast-food-pizza-chain-14-pizza-sausage-topping-regular-crust
+description: Fast Food, Pizza Chain, 14" pizza, sausage topping, regular crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sausage pizza
+    - pizza chain sausage pizza
+  errand: null
+  notes:
+    - This is a restaurant menu item ordered from a pizza chain, not a retail
+      product.
+ja-JP:
+  name: ファストフード、ピザチェーン店、14インチピザ、ソーセージトッピング、レギュラークラスト
+  aliases:
+    - ソーセージピザ
+  errand: null
+  notes:
+    - ピザチェーン店で注文するメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，比萨连锁店，14英寸比萨，香肠配料，普通饼底
+  aliases:
+    - 香肠披萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的堂食/外卖菜单品，并非零售商品。

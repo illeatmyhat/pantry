@@ -1,0 +1,41 @@
+fdc_id: 170050
+slug: tomatoes-red-ripe-cooked
+description: Tomatoes, red, ripe, cooked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked tomatoes
+    - stewed tomatoes
+    - simmered tomatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh ripe red tomatoes in the produce section and cook them at home;
+      canned cooked tomatoes are also available in the canned goods aisle.
+    - Canned diced or whole peeled tomatoes are a convenient substitute for
+      home-cooked tomatoes.
+ja-JP:
+  name: トマト、赤、熟した、加熱調理済み
+  aliases:
+    - 煮トマト
+    - 加熱トマト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の赤いトマトを青果コーナーで購入し、自宅で加熱調理します。缶詰のホールトマトやダイストマトも代用できます。
+    - 缶詰コーナーのホールトマト缶が手軽な代替品です。
+zh-CN:
+  name: 番茄，红色，成熟，煮熟
+  aliases:
+    - 熟番茄
+    - 煮番茄
+    - 西红柿
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜红番茄回家烹煮即可；罐头区的整番茄罐头或番茄丁罐头也是便捷替代品。
+    - 新鲜番茄全年在各大超市均有销售，选择色泽红润、成熟的果实风味更佳。

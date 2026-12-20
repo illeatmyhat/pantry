@@ -1,0 +1,37 @@
+fdc_id: 169720
+slug: wheat-soft-white
+description: Wheat, soft white
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - soft white wheat
+    - white wheat berries
+    - soft wheat
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Find whole soft white wheat berries at natural food stores, co-ops, or
+      bulk grain suppliers. Hard white or hard red wheat berries may be
+      substituted in most recipes.
+ja-JP:
+  name: 小麦、軟質白小麦
+  aliases:
+    - 軟質小麦
+    - 白小麦
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 製粉用の原粒小麦は一般スーパーではほぼ流通しておらず、製菓材料店や自然食品店での入手が現実的です。
+zh-CN:
+  name: 小麦，软质白小麦
+  aliases:
+    - 软白小麦
+    - 白粒小麦
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 整粒软质白小麦在普通超市较难买到，可在粮油专卖店或网购平台购买。面粉可作为加工替代品。

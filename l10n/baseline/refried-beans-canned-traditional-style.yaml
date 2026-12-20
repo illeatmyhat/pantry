@@ -1,0 +1,38 @@
+fdc_id: 172438
+slug: refried-beans-canned-traditional-style
+description: Refried beans, canned, traditional style
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned refried beans
+    - refried beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle, often near other beans and Mexican foods.
+    - Vegetarian and fat-free varieties are widely available alongside the
+      traditional lard-based version.
+ja-JP:
+  name: フリホーレス・レフリトス（豆のペースト）、缶詰、トラディショナルスタイル
+  aliases:
+    - リフライドビーンズ缶詰
+    - 缶入りレフリトス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - メキシコ食材を扱う輸入食品店やインターナショナルスーパーの缶詰コーナーで見つかることがあります。
+    - オンラインショップでも購入可能です。
+zh-CN:
+  name: 墨西哥炒豆泥，罐装，传统风味
+  aliases:
+    - 罐装墨西哥豆泥
+    - 豆泥罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员制超市的国际食品区找到。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,40 @@
+fdc_id: 172720
+slug: cookies-chocolate-sandwich-with-extra-creme-filling
+description: Cookies, chocolate sandwich, with extra creme filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - double stuff chocolate sandwich cookies
+    - extra creme chocolate cookies
+    - chocolate cream-filled cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of any supermarket.
+    - Oreo Double Stuf is the most widely recognized version, but store brands
+      are common.
+ja-JP:
+  name: クッキー、チョコレートサンドイッチ、エクストラクリームフィリング入り
+  aliases:
+    - ダブルクリームサンドクッキー
+    - チョコサンドクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキー売り場で販売されています。
+    - オレオのダブルスタッフが代表的ですが、他のメーカーからも類似品が出ています。
+zh-CN:
+  name: 饼干，巧克力夹心，加量奶油夹心
+  aliases:
+    - 双层奶油夹心巧克力饼干
+    - 加量夹心饼干
+    - 奥利奥双倍夹心饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在各大超市饼干零食区均可购买。
+    - 奥利奥双倍夹心是最常见的代表产品，也有多种其他品牌的类似产品。

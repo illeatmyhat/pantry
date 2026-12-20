@@ -1,0 +1,38 @@
+fdc_id: 167600
+slug: udi-s-gluten-free-whole-grain-dinner-rolls
+description: Udi's, Gluten Free, Whole Grain Dinner Rolls
+category: Baked Products
+brand: Udi's
+en-US:
+  aliases:
+    - gluten free dinner rolls
+    - whole grain rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Gluten-free breads are usually in a dedicated gluten-free or natural foods
+      aisle, or in the freezer section.
+    - Check the freezer case if not found on the bread shelf.
+ja-JP:
+  name: ウディーズ、グルテンフリー、全粒穀物ディナーロール
+  aliases:
+    - グルテンフリーロールパン
+    - 全粒粉ロールパン
+  errand:
+    store: online
+    section: bread
+  notes:
+    - グルテンフリーのパンは輸入食品店やオンラインでの取り扱いが中心です。
+    - 冷凍で販売されることが多いです。
+zh-CN:
+  name: Udi's 无麸质全谷物餐包
+  aliases:
+    - 无麸质小餐包
+    - 全谷物面包卷
+  errand:
+    store: online
+    section: bakery
+  notes:
+    - 无麸质面包多通过进口超市或跨境电商购买。
+    - 常以冷冻形式销售。

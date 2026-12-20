@@ -1,0 +1,29 @@
+fdc_id: 169838
+slug: restaurant-family-style-shrimp-breaded-and-fried
+description: Restaurant, family style, shrimp, breaded and fried
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - fried shrimp
+    - breaded shrimp
+  errand: null
+  notes:
+    - This is a restaurant menu item; a frozen breaded shrimp version is in the
+      supermarket freezer aisle.
+ja-JP:
+  name: レストラン、ファミリースタイル、エビ、衣付き・揚げ
+  aliases:
+    - エビフライ
+    - フライドシュリンプ
+  errand: null
+  notes:
+    - これはレストランのメニュー料理です。冷凍のエビフライならスーパーの冷凍食品売り場にあります。
+zh-CN:
+  name: 餐厅、家庭式、虾、裹粉油炸
+  aliases:
+    - 炸虾
+    - 面包虾
+  errand: null
+  notes:
+    - 这是餐厅菜品；超市冷冻区有可买的冷冻裹粉炸虾。

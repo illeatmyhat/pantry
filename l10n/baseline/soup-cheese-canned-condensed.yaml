@@ -1,0 +1,38 @@
+fdc_id: 171541
+slug: soup-cheese-canned-condensed
+description: Soup, cheese, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - canned cheese soup
+    - condensed cheese soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; dilute with one can of water or milk
+      before serving.
+    - Can substitute condensed cream of mushroom or cream of celery soup in
+      casserole recipes.
+ja-JP:
+  name: スープ、チーズ、缶詰、濃縮タイプ
+  aliases:
+    - チーズスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品が少ないため、オンラインショップでの購入も選択肢です。
+zh-CN:
+  name: 汤，奶酪，罐装，浓缩
+  aliases:
+    - 奶酪浓汤罐头
+    - 芝士汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等卖场的进口食品区找到。
+    - 国内较少见，也可通过跨境电商购买。

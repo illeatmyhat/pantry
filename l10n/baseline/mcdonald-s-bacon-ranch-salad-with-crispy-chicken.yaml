@@ -1,0 +1,23 @@
+fdc_id: 172072
+slug: mcdonald-s-bacon-ranch-salad-with-crispy-chicken
+description: McDONALD'S Bacon Ranch Salad with Crispy Chicken
+category: Fast Foods
+brand: McDONALD'S
+en-US:
+  aliases:
+    - McDonald's Bacon Ranch Salad with Crispy Chicken
+  errand: null
+  notes:
+    - This is a McDonald's menu item, ordered at the restaurant.
+ja-JP:
+  name: マクドナルド ベーコンランチサラダ、クリスピーチキン入り
+  aliases: []
+  errand: null
+  notes:
+    - マクドナルドの店舗で注文するメニュー商品です。
+zh-CN:
+  name: 麦当劳 培根牧场酱沙拉配香脆鸡肉
+  aliases: []
+  errand: null
+  notes:
+    - 这是麦当劳餐厅的菜单商品，需在门店点餐。

@@ -1,0 +1,35 @@
+fdc_id: 172192
+slug: egg-turkey-whole-fresh-raw
+description: Egg, turkey, whole, fresh, raw
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - turkey egg
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Turkey eggs are rarely sold at mainstream supermarkets; look at farm
+      stands, farmers' markets, or specialty poultry farms.
+    - Chicken eggs are the common substitute for cooking purposes.
+ja-JP:
+  name: 卵、七面鳥、全卵、未加工、生
+  aliases:
+    - 七面鳥の卵
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 一般のスーパーではほぼ流通しておらず、農家の直売所や輸入食材店で稀に入手できます。
+    - 料理での代替品は鶏卵が一般的です。
+zh-CN:
+  name: 蛋，火鸡，全蛋，新鲜，生
+  aliases:
+    - 火鸡蛋
+  errand:
+    store: specialty
+    section: eggs
+  notes:
+    - 普通超市几乎没有销售，可在农场直销或进口食品店偶尔找到。
+    - 烹饪中可用鸡蛋代替。

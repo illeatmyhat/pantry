@@ -1,0 +1,36 @@
+fdc_id: 168926
+slug: noodles-egg-unenriched-cooked-without-added-salt
+description: Noodles, egg, unenriched, cooked, without added salt
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - egg noodles
+    - cooked egg noodles
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the pasta aisle; cook at home without added salt.
+    - Look for unenriched versions if avoiding fortified grains — check the
+      ingredient list.
+ja-JP:
+  name: 卵麺、未強化、塩なしで調理済み
+  aliases:
+    - 卵麺
+    - エッグヌードル
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾麺タイプがスーパーの麺類コーナーで購入できます。未強化（栄養強化なし）のものは輸入食品店でも見つかることがあります。
+zh-CN:
+  name: 鸡蛋面条，未强化，煮熟，未加盐
+  aliases:
+    - 鸡蛋面
+    - 蛋面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干面条在超市粮油区或面食区均可购买，选购时注意包装上是否标注

@@ -1,0 +1,38 @@
+fdc_id: 175012
+slug: pie-apple-prepared-from-recipe
+description: Pie, apple, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - apple pie
+    - homemade apple pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made versions in the bakery section or frozen aisle of most
+      supermarkets.
+    - To make from scratch, gather apples from produce, pie crust from baking or
+      dairy, and spices from the spice aisle.
+ja-JP:
+  name: パイ、アップル、レシピから調製
+  aliases:
+    - アップルパイ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツ・洋菓子コーナーや冷凍食品コーナーで市販品が見つかります。
+    - 手作りする場合は青果コーナーのりんごとベーキングコーナーのパイシートを用意してください。
+zh-CN:
+  name: 苹果派，按食谱制作
+  aliases:
+    - 苹果派
+    - 苹果馅饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或冷冻区通常有现成的苹果派出售。
+    - 自制时需从蔬果区选购苹果，并在烘焙原料区购买派皮材料和香料。

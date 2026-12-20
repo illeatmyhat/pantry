@@ -1,0 +1,29 @@
+fdc_id: 170365
+slug: fast-food-pizza-chain-14-pizza-sausage-topping-thick-crust
+description: Fast Food, Pizza Chain, 14" pizza, sausage topping, thick crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sausage pizza
+    - thick crust sausage pizza
+  errand: null
+  notes:
+    - This is a restaurant pizza-chain menu item, not a retail product. Frozen
+      sausage pizzas are sold in supermarket freezers as a substitute.
+ja-JP:
+  name: ファストフード、ピザチェーン、14インチピザ、ソーセージトッピング、厚いクラスト
+  aliases:
+    - ソーセージピザ
+    - 厚生地ピザ
+  errand: null
+  notes:
+    - ピザチェーンの店舗メニュー商品で、小売販売はされていません。代わりに冷凍ピザがスーパーの冷凍コーナーで入手できます。
+zh-CN:
+  name: 快餐、比萨连锁店、14英寸比萨、香肠配料、厚饼底
+  aliases:
+    - 香肠比萨
+    - 厚底比萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的堂食/外卖菜品，并非零售商品。超市冷冻区有冷冻比萨可作替代。

@@ -1,0 +1,40 @@
+fdc_id: 172005
+slug: fish-tuna-skipjack-fresh-cooked-dry-heat
+description: Fish, tuna, skipjack, fresh, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - skipjack tuna
+    - bonito
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh skipjack is uncommon at ordinary supermarkets; check a fish market
+      or Asian/Japanese grocer.
+    - Substitute fresh albacore or yellowfin tuna if unavailable.
+ja-JP:
+  name: 魚、マグロ、カツオ、生（未加工）、加熱調理（乾式加熱）
+  aliases:
+    - かつお
+    - カツオ
+    - 鰹
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚コーナーで季節に刺身用や柵で売られています。
+    - 入手できない場合はマグロで代用できます。
+zh-CN:
+  name: 鱼，金枪鱼，鲣鱼，鲜，熟，干热法烹制
+  aliases:
+    - 鲣鱼
+    - 炸弹鱼
+    - 烟仔鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 普通超市少见鲜鲣鱼，可到海鲜市场或日料食材店购买。
+    - 买不到时可用金枪鱼替代。

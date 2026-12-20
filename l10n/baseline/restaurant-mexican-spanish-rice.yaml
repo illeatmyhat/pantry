@@ -1,0 +1,30 @@
+fdc_id: 167665
+slug: restaurant-mexican-spanish-rice
+description: Restaurant, Mexican, spanish rice
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - Spanish rice
+    - Mexican rice
+    - arroz rojo
+  errand: null
+  notes:
+    - This is a restaurant menu item; make it at home with rice, tomato, and
+      broth, or buy a Mexican rice mix in the rice/pasta aisle.
+ja-JP:
+  name: レストラン、メキシコ料理、スパニッシュライス
+  aliases:
+    - メキシカンライス
+    - スパニッシュライス
+  errand: null
+  notes:
+    - レストランのメニュー品です。米・トマト・スープで自作するか、メキシカンライスの素を利用してください。
+zh-CN:
+  name: 餐厅、墨西哥菜、西班牙红米饭
+  aliases:
+    - 墨西哥红米饭
+    - 西班牙饭
+  errand: null
+  notes:
+    - 这是餐厅菜品；可用大米、番茄和高汤在家自制。

@@ -1,0 +1,29 @@
+fdc_id: 170753
+slug: fast-foods-crispy-chicken-bacon-and-tomato-club-sandwich-with-cheese-lettuce-and-mayonnaise
+description: Fast foods, crispy chicken, bacon, and tomato club sandwich, with
+  cheese, lettuce, and mayonnaise
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - crispy chicken club sandwich
+    - chicken BLT club
+  errand: null
+  notes:
+    - This is a fast-food menu item; order it from the restaurant.
+ja-JP:
+  name: ファストフード、クリスピーチキン・ベーコン・トマトのクラブサンドイッチ、チーズ・レタス・マヨネーズ入り
+  aliases:
+    - チキンクラブサンド
+    - クリスピーチキンサンド
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品です。
+zh-CN:
+  name: 快餐、香脆鸡肉、培根和番茄总汇三明治，加奶酪、生菜和蛋黄酱
+  aliases:
+    - 香脆鸡肉总汇三明治
+    - 鸡肉培根三明治
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，需到餐厅购买。

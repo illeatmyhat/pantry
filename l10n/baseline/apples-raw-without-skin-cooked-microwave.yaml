@@ -1,0 +1,40 @@
+fdc_id: 173929
+slug: apples-raw-without-skin-cooked-microwave
+description: Apples, raw, without skin, cooked, microwave
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - cooked apples
+    - microwaved apples
+    - stewed apples
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh apples and microwave at home; no packaged version is commonly
+      sold in this form.
+    - Look for firm apple varieties like Granny Smith or Honeycrisp in the
+      produce section.
+ja-JP:
+  name: りんご、生、皮なし、加熱調理済み、電子レンジ使用
+  aliases:
+    - 加熱りんご
+    - 煮りんご
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 市販の生のりんごを購入し、家庭で電子レンジ調理する形が一般的です。
+    - 青果コーナーで好みの品種を選んでください。
+zh-CN:
+  name: 苹果，生，去皮，熟制，微波炉加热
+  aliases:
+    - 熟苹果
+    - 微波炉苹果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 通常需购买新鲜苹果后自行用微波炉加热，市面上无现成成品销售。
+    - 在水果区选购适合烹饪的苹果品种，如富士苹果。

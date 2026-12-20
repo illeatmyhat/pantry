@@ -1,0 +1,38 @@
+fdc_id: 174964
+slug: cookies-peanut-butter-prepared-from-recipe
+description: Cookies, peanut butter, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter cookies
+    - homemade peanut butter cookies
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section of most supermarkets, or easily made at home
+      from standard pantry ingredients.
+    - Packaged versions are available in the cookie/snack aisle if fresh-baked
+      is unavailable.
+ja-JP:
+  name: クッキー、ピーナッツバター、レシピから調製
+  aliases:
+    - ピーナッツバタークッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーの焼き菓子・スイーツコーナーで販売されていることがあります。
+    - 市販品はピーナッツバタークッキーとして輸入菓子コーナーに置かれている場合もあります。
+zh-CN:
+  name: 饼干，花生酱，按食谱制作
+  aliases:
+    - 花生酱饼干
+    - 花生饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干区可找到类似的花生酱饼干产品。
+    - 也可在烘焙区购买花生酱等原料自行制作。

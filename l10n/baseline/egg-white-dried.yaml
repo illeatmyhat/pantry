@@ -1,0 +1,42 @@
+fdc_id: 172204
+slug: egg-white-dried
+description: Egg, white, dried
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried egg whites
+    - powdered egg whites
+    - egg white powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near other dried egg products and meringue
+      powder.
+    - Can substitute fresh egg whites (about 2 tbsp water + 2 tsp powder per
+      white) in most recipes.
+ja-JP:
+  name: 卵白、乾燥
+  aliases:
+    - 乾燥卵白
+    - 粉末卵白
+    - 卵白パウダー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーや乾物売り場で見つかることが多いです。
+    - メレンゲパウダーと同様に使えます。
+zh-CN:
+  name: 蛋清，干燥
+  aliases:
+    - 干蛋清
+    - 蛋清粉
+    - 蛋白粉（食用）
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区或冲调品区可以找到。
+    - 可用新鲜蛋清按比例加水还原后代替。

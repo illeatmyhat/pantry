@@ -1,0 +1,41 @@
+fdc_id: 170574
+slug: nuts-chestnuts-european-raw-unpeeled
+description: Nuts, chestnuts, european, raw, unpeeled
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - chestnuts
+    - fresh chestnuts
+    - European chestnuts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for them in the produce section, typically seasonal in fall and
+      winter.
+    - Italian or Asian markets may carry them outside peak season.
+ja-JP:
+  name: ナッツ類、クリ、ヨーロッパ産、生、皮付き
+  aliases:
+    - 栗
+    - 生栗
+    - マロン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋から冬にかけてスーパーの青果コーナーで販売されます。
+    - 時期外れはデパ地下や輸入食材店で見つかることがあります。
+zh-CN:
+  name: 坚果，板栗，欧洲种，生，带皮
+  aliases:
+    - 板栗
+    - 生栗子
+    - 欧洲栗
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 秋冬季节在超市果蔬区或干货区均可购得。
+    - 欧洲品种风味偏甜，可用国产板栗替代。

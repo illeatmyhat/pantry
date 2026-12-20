@@ -1,0 +1,39 @@
+fdc_id: 173599
+slug: margarine-like-shortening-industrial-soy-partially-hydrogenated-cottonseed-and-soy-principal-use-flaky-pastries
+description: Margarine-like shortening, industrial, soy (partially
+  hydrogenated), cottonseed, and soy, principal use flaky pastries
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - pastry shortening
+    - flaky pastry shortening
+    - industrial shortening
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - This is a food-service/industrial product sold in bulk to commercial
+      bakeries; it is not typically stocked in retail stores.
+    - Professional restaurant supply stores or online bakery wholesalers are the
+      most likely sources.
+ja-JP:
+  name: マーガリン様ショートニング、業務用、大豆（部分水素添加）・綿実・大豆油、主用途：サクサクしたパイ生地類
+  aliases:
+    - パイ用ショートニング
+    - 業務用ショートニング
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用の大容量製品であり、一般のスーパーでは販売されていません。製菓・製パン材料の専門業者やオンライン卸売サイトで入手可能です。
+zh-CN:
+  name: 人造黄油型起酥油，工业用，大豆（部分氢化）、棉籽与大豆混合，主要用途：酥层糕点
+  aliases:
+    - 起酥油
+    - 酥皮专用起酥油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为食品工业/餐饮业用大包装产品，普通超市不售；可通过餐饮食材批发渠道或跨境电商购买。

@@ -1,0 +1,40 @@
+fdc_id: 172764
+slug: muffins-plain-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: Muffins, plain, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - plain muffins
+    - homemade muffins
+    - scratch muffins
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section if buying ready-made, or make at home using
+      pantry staples and 2% milk.
+    - Boxed muffin mixes are a convenient alternative in the baking aisle.
+ja-JP:
+  name: マフィン、プレーン、レシピから手作り、低脂肪（2%）牛乳使用
+  aliases:
+    - プレーンマフィン
+    - 手作りマフィン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 市販のプレーンマフィンはパン売り場やベーカリーコーナーで購入できます。
+    - 手作りする場合は製菓材料と低脂肪牛乳があれば再現可能です。
+zh-CN:
+  name: 松饼，原味，按食谱自制，使用低脂（2%）牛奶
+  aliases:
+    - 原味松饼
+    - 自制马芬
+    - 普通松饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区通常有现成的原味松饼出售。
+    - 也可购买松饼预拌粉在家自制，烘焙材料区可找到。

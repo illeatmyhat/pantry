@@ -1,0 +1,37 @@
+fdc_id: 169952
+slug: plums-canned-purple-light-syrup-pack-solids-and-liquids
+description: Plums, canned, purple, light syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned plums
+    - purple plums in syrup
+    - plums in light syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle near peaches and pears. Purple plums in
+      light syrup are less common than other canned fruits; check a well-stocked
+      supermarket or try online if unavailable locally.
+ja-JP:
+  name: プラム、缶詰、パープル（紫色）、薄糖液漬け、固形分と液汁を含む
+  aliases:
+    - 缶詰プラム
+    - プラムの缶詰（シロップ漬け）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで取り扱いがある場合もありますが、品揃えが少ない店舗では輸入食品コーナーや通販をご利用ください。
+zh-CN:
+  name: 李子，罐装，紫色，淡糖浆，固形物和液汁
+  aliases:
+    - 糖水李子罐头
+    - 紫李子罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，部分超市可能库存较少，也可在进口商品区或网购平台选购。

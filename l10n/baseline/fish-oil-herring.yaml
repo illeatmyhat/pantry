@@ -1,0 +1,39 @@
+fdc_id: 172340
+slug: fish-oil-herring
+description: Fish oil, herring
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - herring fish oil
+    - herring oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the cooking oils or health supplements aisle; often sold as a
+      liquid supplement or culinary oil.
+    - Cod liver oil or other fish oils can substitute in cooking, though flavor
+      will differ.
+ja-JP:
+  name: 魚油、ニシン
+  aliases:
+    - ニシン油
+    - 鰊油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 健康食品店や輸入食品店で取り扱いがあることが多いです。
+    - オメガ3補給が目的であれば、国産の魚油サプリメントで代用できます。
+zh-CN:
+  name: 鱼油，鲱鱼
+  aliases:
+    - 鲱鱼油
+    - 青鱼油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或健康食品店可以找到。
+    - 如用于补充omega-3，可用普通鱼油或深海鱼油替代。

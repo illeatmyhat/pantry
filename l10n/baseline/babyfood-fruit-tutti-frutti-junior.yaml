@@ -1,0 +1,37 @@
+fdc_id: 169874
+slug: babyfood-fruit-tutti-frutti-junior
+description: Babyfood, fruit, tutti frutti, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - tutti frutti baby food
+    - junior fruit baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch fruit purees.
+    - Junior denotes a stage for older babies with slightly thicker texture.
+ja-JP:
+  name: ベビーフード、果物、トゥッティフルッティ、ジュニア
+  aliases:
+    - ベビーフード フルーツ
+    - 幼児用フルーツ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場の瓶詰・パウチの果物ピューレと一緒に並んでいます。
+    - ジュニアは月齢の進んだ赤ちゃん向けのやや粗めの段階を指します。
+zh-CN:
+  name: 婴儿食品，水果，什锦水果，较大婴儿段
+  aliases:
+    - 婴儿水果泥
+    - 什锦水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装或袋装果泥处可以找到。
+    - 较大婴儿段质地略粗，适合月龄稍大的宝宝。

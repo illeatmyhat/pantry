@@ -1,0 +1,41 @@
+fdc_id: 175047
+slug: pancakes-buttermilk-prepared-from-recipe
+description: Pancakes, buttermilk, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - buttermilk pancakes
+    - hotcakes
+    - flapjacks
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Look for fresh buttermilk pancakes at the bakery or deli counter, or buy a
+      dry mix from the baking aisle and make them at home.
+    - Buttermilk can be substituted with regular milk plus a splash of lemon
+      juice or vinegar.
+ja-JP:
+  name: パンケーキ、バターミルク使用、レシピから手作り
+  aliases:
+    - ホットケーキ
+    - パンケーキ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで販売されていることがあります。
+    - バターミルクは国内では入手しにくいため、牛乳にレモン汁や酢を加えたもので代用できます。
+zh-CN:
+  name: 松饼，白脱牛奶（酪乳）口味，按食谱自制
+  aliases:
+    - 酪乳松饼
+    - 美式煎饼
+    - 热香饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 部分超市烘焙区有现成松饼出售，也可在烘焙原料区购买松饼预拌粉自行制作。
+    - 酪乳（白脱牛奶）可用普通牛奶加少量白醋或柠檬汁代替。

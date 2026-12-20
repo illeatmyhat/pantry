@@ -1,0 +1,37 @@
+fdc_id: 171028
+slug: oil-grapeseed
+description: Oil, grapeseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - grape seed oil
+    - grapeseed oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside olive and vegetable oils.
+    - A neutral high-smoke-point oil; canola or sunflower oil can substitute in
+      most recipes.
+ja-JP:
+  name: 油、グレープシード
+  aliases:
+    - グレープシードオイル
+    - ぶどう油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場でオリーブオイルの近くに置かれていることが多いです。
+    - クセのない高温調理向けの油で、なたね油やひまわり油で代用できます。
+zh-CN:
+  name: 油，葡萄籽油
+  aliases:
+    - 葡萄籽油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市食用油区与橄榄油、菜籽油等摆放在一起。
+    - 风味清淡、烟点高，可用菜籽油或葵花籽油代替。

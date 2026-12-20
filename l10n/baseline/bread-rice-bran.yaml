@@ -1,0 +1,37 @@
+fdc_id: 174923
+slug: bread-rice-bran
+description: Bread, rice bran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rice bran bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for it in the health-food or specialty bread section of larger
+      supermarkets.
+    - Whole-grain or multigrain loaves often list rice bran as an ingredient if
+      a dedicated loaf is unavailable.
+ja-JP:
+  name: パン、ライスブラン（米ぬか）
+  aliases:
+    - 米ぬかパン
+    - ライスブランブレッド
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 健康食品店やオーガニック系スーパーのパンコーナーで取り扱いがある場合があります。
+    - 一般スーパーでは見つけにくいため、オンライン購入も検討してください。
+zh-CN:
+  name: 面包，米糠
+  aliases:
+    - 米糠面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般大型超市较少见，可在健康食品店或进口超市的烘焙区寻找。
+    - 也可在电商平台上搜索米糠面包或含米糠的全谷物面包。

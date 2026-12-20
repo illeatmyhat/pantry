@@ -1,0 +1,42 @@
+fdc_id: 173604
+slug: oil-industrial-soy-partially-hydrogenated-palm-principal-uses-icings-and-fillings
+description: Oil, industrial, soy (partially hydrogenated ), palm, principal
+  uses icings and fillings
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - shortening
+    - icing shortening
+    - partially hydrogenated soybean and palm oil
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - This is a food-service/industrial blend used by commercial bakeries for
+      icings and fillings; retail versions for home use are harder to find and
+      may require a specialty baking supply shop or online order.
+    - Consumer shortening at supermarkets differs in formulation; look for
+      high-ratio or emulsified shortening as the closest substitute.
+ja-JP:
+  name: 油脂、工業用、大豆油（部分水素添加）・パーム油、主な用途：アイシング・フィリング
+  aliases:
+    - ショートニング
+    - アイシング用ショートニング
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用・工業用の配合油脂で、一般のスーパーでの取り扱いはほぼなく、製菓材料の専門店やオンラインショップでの購入が現実的です。
+    - 家庭用代替品としては製菓用ショートニングが近いですが、乳化剤の有無など配合が異なる場合があります。
+zh-CN:
+  name: 油脂，工业用，大豆油（部分氢化）与棕榈油混合，主要用途：糖霜与馅料
+  aliases:
+    - 起酥油
+    - 工业起酥油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业/食品加工用油脂，零售渠道极少销售，通常需通过烘焙原料专业渠道或电商平台购买。
+    - 家庭烘焙可用市售植物起酥油替代，但配方与乳化性能可能有所不同。

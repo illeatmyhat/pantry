@@ -1,0 +1,35 @@
+fdc_id: 169643
+slug: candies-mars-snackfood-us-pop-ables-snickers-brand-bite-size-candies
+description: Candies, MARS SNACKFOOD US, POP'ABLES SNICKERS Brand Bite Size Candies
+category: Sweets
+brand: SNICKERS
+en-US:
+  aliases:
+    - Snickers bite size candies
+    - Snickers Pop'ables
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle; bite-size Snickers pieces are sold in sharing
+      bags.
+ja-JP:
+  name: キャンディー、マース・スナックフード US、POP'ABLES スニッカーズ ブランド ひと口サイズキャンディー
+  aliases:
+    - スニッカーズ ひと口サイズ
+    - スニッカーズ ビットサイズ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入菓子コーナーや大型スーパーで見つかることが多いです。
+zh-CN:
+  name: 糖果，玛氏零食美国，POP'ABLES 士力架品牌一口装糖果
+  aliases:
+    - 士力架一口装
+    - 士力架迷你装
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在零食或进口糖果区可找到，常以分享袋包装出售。

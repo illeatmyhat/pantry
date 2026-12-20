@@ -1,0 +1,36 @@
+fdc_id: 170087
+slug: beans-pinto-mature-seeds-sprouted-cooked-boiled-drained-without-salt
+description: Beans, pinto, mature seeds, sprouted, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sprouted pinto beans
+    - pinto bean sprouts
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Pinto bean sprouts are uncommon in mainstream supermarkets; check natural
+      food stores or Latin markets. You can easily sprout dried pinto beans at
+      home.
+ja-JP:
+  name: ピント豆、成熟種子、発芽、調理済み、茹で、水切り、塩なし
+  aliases:
+    - ピント豆もやし
+    - 発芽ピント豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - ピント豆の発芽豆は一般のスーパーではほとんど見かけません。自然食品店や輸入食材店をご確認ください。乾燥ピント豆を自宅で発芽させる方法もあります。
+zh-CN:
+  name: 斑豆，成熟种子，发芽，已烹饪，水煮，沥水，不加盐
+  aliases:
+    - 发芽斑豆
+    - 斑豆芽
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 发芽斑豆在普通超市较难买到，可前往进口超市或有机食品店寻找，也可在家用干斑豆自行发芽。

@@ -1,0 +1,32 @@
+fdc_id: 169833
+slug: t-g-i-friday-s-french-fries
+description: T.G.I. FRIDAY'S, french fries
+category: Restaurant Foods
+brand: T.G.I. FRIDAY'S
+en-US:
+  aliases:
+    - french fries
+    - fries
+  errand: null
+  notes:
+    - This is a restaurant menu item served at T.G.I. Friday's, not sold in
+      stores.
+    - For store-bought, look for frozen french fries in the supermarket freezer.
+ja-JP:
+  name: T.G.I.フライデーズ、フライドポテト
+  aliases:
+    - フライドポテト
+    - フレンチフライ
+  errand: null
+  notes:
+    - これはT.G.I.フライデーズのレストランメニューで、店頭販売されていません。
+    - 市販品なら冷凍フライドポテトが冷凍食品売り場にあります。
+zh-CN:
+  name: 星期五餐厅，炸薯条
+  aliases:
+    - 炸薯条
+    - 薯条
+  errand: null
+  notes:
+    - 这是星期五餐厅的餐厅菜品，商店不出售。
+    - 如需自购，可在超市冷冻区找到冷冻薯条。

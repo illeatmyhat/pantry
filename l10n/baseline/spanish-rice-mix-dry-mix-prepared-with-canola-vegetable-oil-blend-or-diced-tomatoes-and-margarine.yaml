@@ -1,0 +1,35 @@
+fdc_id: 169777
+slug: spanish-rice-mix-dry-mix-prepared-with-canola-vegetable-oil-blend-or-diced-tomatoes-and-margarine
+description: Spanish rice mix, dry mix, prepared (with canola/vegetable oil
+  blend or diced tomatoes and margarine)
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - Spanish rice mix
+    - Mexican rice mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for boxed rice mixes near the rice and pasta aisle.
+ja-JP:
+  name: スパニッシュライスミックス、乾燥ミックス、調理済み（キャノーラ・植物油ブレンドまたはダイストマトとマーガリン使用）
+  aliases:
+    - スパニッシュライスの素
+    - メキシカンライスミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やカルディなどの輸入食品コーナーで見つかることがあります。
+zh-CN:
+  name: 西班牙风味米饭调料包，干混合料，调制后（含菜籽油/植物油混合或番茄丁和人造黄油）
+  aliases:
+    - 西班牙米饭调料包
+    - 墨西哥风味米饭料
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内一般超市少见，多通过进口食品电商购买。

@@ -1,0 +1,35 @@
+fdc_id: 171118
+slug: chicken-broiler-rotisserie-bbq-thigh-meat-only
+description: Chicken, broiler, rotisserie, BBQ, thigh, meat only
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken thigh
+    - BBQ rotisserie chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Whole rotisserie chickens are sold hot in the deli or prepared-foods area
+      of most supermarkets.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー味、もも、肉のみ
+  aliases:
+    - ロティサリーチキン
+    - ローストチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで丸ごとのロティサリーチキンが買えます。
+zh-CN:
+  name: 鸡肉，肉鸡，电烤（旋转烤），烧烤味，鸡腿，仅瘦肉
+  aliases:
+    - 烤鸡腿
+    - 电烤鸡
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 大型超市熟食区常有整只电烤鸡出售。

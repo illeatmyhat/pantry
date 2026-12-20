@@ -1,0 +1,39 @@
+fdc_id: 169905
+slug: dove-cooked-includes-squab
+description: Dove, cooked (includes squab)
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - squab
+    - dove
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Squab is sold at specialty butchers, game-meat suppliers, or some Asian
+      markets.
+    - Often available frozen or by special order rather than on the regular
+      shelf.
+ja-JP:
+  name: ハト（鳩肉）、調理済み（スクワブを含む）
+  aliases:
+    - 鳩肉
+    - ハト
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱わず、ジビエ専門店や通販で入手する。
+    - 冷凍での取り扱いが多い。
+zh-CN:
+  name: 鸽肉，熟制（包括乳鸽）
+  aliases:
+    - 鸽子肉
+    - 乳鸽
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 农贸市场或活禽专卖处可买到鸽子，部分超市售冷冻乳鸽。
+    - 粤菜常用乳鸽，可在相关食材店或网购获取。

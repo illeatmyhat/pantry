@@ -1,0 +1,39 @@
+fdc_id: 171748
+slug: beef-loin-tenderloin-roast-boneless-separable-lean-and-fat-trimmed-to-0-fat-choice-raw
+description: Beef, loin, tenderloin roast, boneless, separable lean and fat,
+  trimmed to 0" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef tenderloin roast
+    - whole filet
+    - tenderloin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher for a whole trimmed
+      tenderloin if not on display.
+ja-JP:
+  name: 牛肉、ロイン、テンダーロインロースト、骨なし、赤身と脂身、脂肪0インチに整形、チョイス等級、生
+  aliases:
+    - 牛ヒレ肉
+    - フィレ
+    - テンダーロイン
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場のヒレ肉。大きな塊は精肉店や食肉専門店に頼むと確実。
+zh-CN:
+  name: 牛肉、里脊、嫩里脊烤肉块、去骨、瘦肉与肥肉、修整至0英寸脂肪、Choice等级、生
+  aliases:
+    - 牛里脊
+    - 牛柳
+    - 菲力
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区找牛里脊（菲力），整条可向肉档或进口超市订购。

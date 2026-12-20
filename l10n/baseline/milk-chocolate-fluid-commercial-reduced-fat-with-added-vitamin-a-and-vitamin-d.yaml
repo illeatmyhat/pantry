@@ -1,0 +1,38 @@
+fdc_id: 170880
+slug: milk-chocolate-fluid-commercial-reduced-fat-with-added-vitamin-a-and-vitamin-d
+description: Milk, chocolate, fluid, commercial, reduced fat, with added vitamin
+  A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - 2% chocolate milk
+    - reduced fat chocolate milk
+    - low-fat chocolate milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy aisle alongside regular milk. Look for
+      cartons labeled '2% reduced fat' or 'lowfat' chocolate milk.
+ja-JP:
+  name: 牛乳、チョコレート風味、液体、市販品、低脂肪、ビタミンA・ビタミンD添加
+  aliases:
+    - チョコレートミルク
+    - ローファットチョコレートミルク
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで冷蔵販売されています。低脂肪タイプのチョコレートドリンクとして子ども向け商品が多く並んでいます。
+zh-CN:
+  name: 牛奶、巧克力口味、液态、商业制品、低脂、添加维生素A和维生素D
+  aliases:
+    - 巧克力牛奶
+    - 低脂巧克力奶
+    - 巧克力调味乳
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品冷藏区可以找到，通常与鲜奶、调味乳放在同一区域。

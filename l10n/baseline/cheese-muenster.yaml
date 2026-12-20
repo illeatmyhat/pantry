@@ -1,0 +1,37 @@
+fdc_id: 171245
+slug: cheese-muenster
+description: Cheese, muenster
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - muenster cheese
+    - munster cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near other sliced or block cheeses.
+    - American muenster is mild and melty; European Munster (Alsatian) has a
+      stronger flavor and is harder to find.
+ja-JP:
+  name: チーズ、ミュンスター
+  aliases:
+    - ミュンスターチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下のチーズ売り場で取り扱いがあります。
+    - 国内では入手しにくい場合、ゴーダやエダムチーズで代用できます。
+zh-CN:
+  name: 奶酪，明斯特
+  aliases:
+    - 明斯特奶酪
+    - 芒斯特奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或会员制超市的奶酪区找到。
+    - 如不易购得，可用较温和的高达奶酪代替。

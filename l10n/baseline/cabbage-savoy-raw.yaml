@@ -1,0 +1,39 @@
+fdc_id: 170388
+slug: cabbage-savoy-raw
+description: Cabbage, savoy, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - savoy cabbage
+    - curly cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for it in the produce section near other cabbages and leafy greens.
+    - It can substitute for regular green cabbage in most recipes, with a
+      milder, more tender texture.
+ja-JP:
+  name: キャベツ、サボイ種、生
+  aliases:
+    - サボイキャベツ
+    - ちりめんキャベツ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 国内のスーパーではあまり見かけないため、輸入食材店や大型デパ地下で探すとよいでしょう。
+    - 通常の緑キャベツや白菜で代用できます。
+zh-CN:
+  name: 卷心菜，皱叶甘蓝，生
+  aliases:
+    - 皱叶甘蓝
+    - 萨瓦卷心菜
+    - 米兰卷心菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或大型生鲜超市寻找。
+    - 可用普通圆白菜代替，口感略有不同。

@@ -1,0 +1,40 @@
+fdc_id: 174867
+slug: beverages-malted-drink-mix-chocolate-powder-prepared-with-whole-milk
+description: Beverages, Malted drink mix, chocolate, powder, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate malt drink
+    - malted hot chocolate
+    - chocolate malted milk
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for malted drink mix powder in the beverage or hot cocoa aisle; mix
+      with whole milk as directed.
+    - Ovaltine is the most widely available chocolate malted drink mix in US
+      supermarkets.
+ja-JP:
+  name: 飲料、モルト飲料ミックス、チョコレート、粉末、全乳で調製済み
+  aliases:
+    - チョコレートモルトドリンク
+    - 麦芽チョコレートドリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで購入可能です。
+    - ココアパウダーに麦芽エキスを加えることで代用できる場合があります。
+zh-CN:
+  name: 饮料，麦芽饮料混合粉，巧克力，粉末，用全脂牛奶调制
+  aliases:
+    - 巧克力麦芽饮料
+    - 麦乳精饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市冲调饮料区找到巧克力麦芽粉，按说明用全脂牛奶冲调即可。
+    - 国内常见的麦乳精产品与此类似，可作为参考替代品。

@@ -1,0 +1,37 @@
+fdc_id: 169214
+slug: corn-sweet-yellow-canned-whole-kernel-drained-solids
+description: Corn, sweet, yellow, canned, whole kernel, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned corn
+    - whole kernel corn
+    - yellow corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle. Look for "whole kernel" on the label
+      to distinguish from cream-style corn.
+ja-JP:
+  name: スイートコーン（黄色）、缶詰、ホールカーネル、固形分のみ
+  aliases:
+    - コーン缶
+    - ホールコーン缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで入手できます。「ホールカーネル」タイプを選んでください。
+zh-CN:
+  name: 甜玉米（黄色），罐装，整粒，固形物
+  aliases:
+    - 罐装玉米粒
+    - 甜玉米罐头
+    - 整粒玉米罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到。注意选择

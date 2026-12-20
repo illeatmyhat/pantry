@@ -1,0 +1,40 @@
+fdc_id: 174262
+slug: peanuts-all-types-dry-roasted-with-salt
+description: Peanuts, all types, dry-roasted, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - dry-roasted peanuts
+    - salted peanuts
+    - roasted peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside nuts and trail mixes.
+    - Also available in bulk bins at many grocery stores.
+ja-JP:
+  name: ピーナッツ、全種類、乾燥ロースト、塩味
+  aliases:
+    - 乾燥ローストピーナッツ
+    - 塩味ピーナッツ
+    - ピーナッツ（塩付き）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - お菓子・スナックコーナーのナッツ売り場で購入できます。
+    - 小袋から大袋まで幅広いサイズが揃っています。
+zh-CN:
+  name: 花生，所有品种，干烤，加盐
+  aliases:
+    - 咸味干烤花生
+    - 盐焗花生
+    - 烤花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区的坚果货架上即可找到。
+    - 也常见于散装干货区，可按需购买。

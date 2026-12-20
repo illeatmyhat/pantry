@@ -1,0 +1,33 @@
+fdc_id: 170971
+slug: babyfood-cereal-with-egg-yolks-strained
+description: Babyfood, cereal, with egg yolks, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby cereal with egg yolk
+    - strained egg yolk baby cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、シリアル、卵黄入り、裏ごし
+  aliases:
+    - 離乳食 卵黄入りシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、谷物、含蛋黄、过滤
+  aliases:
+    - 蛋黄米粉
+    - 婴儿蛋黄谷物泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴专区的婴儿辅食货架查找。

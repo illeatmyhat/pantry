@@ -1,0 +1,39 @@
+fdc_id: 171812
+slug: beef-tenderloin-steak-separable-lean-only-trimmed-to-1-8-fat-all-grades-raw
+description: Beef, tenderloin, steak, separable lean only, trimmed to 1/8" fat,
+  all grades, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - filet mignon
+    - beef tenderloin steak
+    - tenderloin steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher to trim a thick-cut filet if
+      not pre-portioned.
+ja-JP:
+  name: 牛肉、ヒレ、ステーキ、赤身のみ、脂身を1/8インチに整形、全等級、生
+  aliases:
+    - 牛ヒレ肉
+    - フィレ
+    - ヒレステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで販売。厚切りが無い場合は精肉店で切り分けてもらえる。
+zh-CN:
+  name: 牛肉、里脊（牛柳）、牛排、仅瘦肉、脂肪修剪至1/8英寸、所有等级、生
+  aliases:
+    - 菲力牛排
+    - 牛里脊
+    - 牛柳
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜冷藏牛肉区可买到，整条牛里脊也常见，可自行切块。

@@ -1,0 +1,39 @@
+fdc_id: 174907
+slug: bread-boston-brown-canned
+description: Bread, boston brown, canned
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - Boston brown bread
+    - brown bread
+    - canned brown bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for it on the bread or canned goods aisle — it comes in a can and is
+      shelf-stable.
+    - Often served with baked beans; slice and heat before serving.
+ja-JP:
+  name: パン、ボストンブラウン、缶詰
+  aliases:
+    - ボストンブラウンブレッド
+    - 缶入りブラウンブレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - アメリカの郷土料理に使われる蒸しパンの缶詰です。
+zh-CN:
+  name: 面包，波士顿棕色面包，罐装
+  aliases:
+    - 波士顿棕面包
+    - 罐装黑麦面包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 这是一种美式蒸制棕色面包，罐装保存，较为少见。

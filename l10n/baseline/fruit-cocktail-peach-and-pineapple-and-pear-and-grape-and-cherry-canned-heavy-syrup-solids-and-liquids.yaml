@@ -1,0 +1,43 @@
+fdc_id: 173028
+slug: fruit-cocktail-peach-and-pineapple-and-pear-and-grape-and-cherry-canned-heavy-syrup-solids-and-liquids
+description: Fruit cocktail, (peach and pineapple and pear and grape and
+  cherry), canned, heavy syrup, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in heavy syrup
+    - mixed canned fruit
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside peaches, pears, and other canned
+      fruits.
+    - Heavy syrup varieties are widely available; look for light syrup or
+      juice-packed versions if you prefer less sugar.
+ja-JP:
+  name: フルーツカクテル（桃・パイナップル・洋梨・ぶどう・チェリー）、缶詰、ヘビーシロップ漬け、固形分および液汁含む
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+    - フルーツミックス缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで「フルーツカクテル」または「ミックスフルーツ」として販売されています。
+    - ヘビーシロップ（濃厚糖液）漬けのため甘みが強く、ライトシロップや果汁漬けの商品も選択肢にあります。
+zh-CN:
+  name: 水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃），罐装，浓糖浆，固液混合
+  aliases:
+    - 什锦水果罐头
+    - 混合水果罐头
+    - 水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，通常与黄桃罐头、梨罐头等摆放在一起。
+    - 浓糖浆版含糖量较高，介意的话可选择轻糖浆或果汁浸泡款。

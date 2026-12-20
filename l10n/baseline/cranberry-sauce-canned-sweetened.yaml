@@ -1,0 +1,39 @@
+fdc_id: 173961
+slug: cranberry-sauce-canned-sweetened
+description: Cranberry sauce, canned, sweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned cranberry sauce
+    - jellied cranberry sauce
+    - whole berry cranberry sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruits or holiday foods aisle; both jellied and
+      whole-berry styles are widely available.
+    - Most major supermarkets stock this year-round, with expanded selection
+      near Thanksgiving.
+ja-JP:
+  name: クランベリーソース、缶詰、加糖
+  aliases:
+    - クランベリーソース缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋食材コーナーで見つかることがあります。
+    - 国内では入手しにくいため、オンラインショップも選択肢の一つです。
+zh-CN:
+  name: 蔓越莓酱，罐装，加糖
+  aliases:
+    - 罐装蔓越莓酱
+    - 蔓越莓果酱罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型商超的进口食品区可以找到。
+    - 电商平台（如京东、天猫国际）也有售，选择更多。

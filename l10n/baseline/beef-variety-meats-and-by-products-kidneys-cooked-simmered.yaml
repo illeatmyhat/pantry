@@ -1,0 +1,39 @@
+fdc_id: 169450
+slug: beef-variety-meats-and-by-products-kidneys-cooked-simmered
+description: Beef, variety meats and by-products, kidneys, cooked, simmered
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef kidney
+    - beef kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at full-service butcher shops or ethnic markets; rarely stocked in
+      ordinary supermarket meat cases.
+    - Call ahead or ask the butcher to order it.
+ja-JP:
+  name: 牛肉、内臓類および副生物、腎臓、調理済み、煮込み
+  aliases:
+    - 牛の腎臓
+    - ビーフキドニー
+    - マメ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店やホルモンを扱う店で入手しやすい。
+    - 一般のスーパーではほとんど扱っていないため取り寄せが必要なことも。
+zh-CN:
+  name: 牛肉、杂碎及副产品、肾、煮熟、炖
+  aliases:
+    - 牛腰子
+    - 牛肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 菜市场或卖牛杂的摊位较常见，普通超市少有。
+    - 可在生鲜市场的牛羊肉摊询问。

@@ -1,0 +1,29 @@
+fdc_id: 170698
+slug: fast-foods-potato-french-fried-in-vegetable-oil
+description: Fast foods, potato, french fried in vegetable oil
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - french fries
+    - fries
+  errand: null
+  notes:
+    - This is a fast-food menu item; for home, buy frozen french fries in the
+      freezer aisle.
+ja-JP:
+  name: ファストフード、ポテト、植物油で揚げたフライドポテト
+  aliases:
+    - フライドポテト
+    - ポテトフライ
+  errand: null
+  notes:
+    - ファストフード店のメニュー品です。家庭用には冷凍のフライドポテトが代用になります。
+zh-CN:
+  name: 快餐、马铃薯、植物油炸薯条
+  aliases:
+    - 薯条
+    - 炸薯条
+  errand: null
+  notes:
+    - 这是快餐店的菜品；家庭食用可购买冷冻薯条。

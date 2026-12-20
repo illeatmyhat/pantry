@@ -1,0 +1,41 @@
+fdc_id: 171739
+slug: beef-australian-imported-grass-fed-loin-top-sirloin-cap-off-steak-roast-boneless-separable-lean-and-fat-raw
+description: Beef, Australian, imported, grass-fed, loin, top sirloin cap-off
+  steak/roast, boneless, separable lean and fat, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin steak
+    - grass-fed sirloin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the beef case; grass-fed and imported labels appear on select
+      cuts.
+    - Domestic top sirloin is a fine substitute if Australian grass-fed isn't
+      stocked.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、牧草飼育、ロイン、トップサーロイン（キャップ除去）ステーキ／ロースト、骨なし、赤身と脂身、生
+  aliases:
+    - サーロインステーキ
+    - オージービーフ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場のステーキ用牛肉コーナーで購入できます。
+    - オーストラリア産牛肉は多くのスーパーで取り扱いがあります。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，草饲，腰部，上后腰脊肉（去盖）牛排/烤肉块，去骨，瘦肉与肥肉，生
+  aliases:
+    - 西冷牛排
+    - 上脑后腰牛排
+    - 澳洲牛肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区的牛排或进口牛肉柜台可以找到。
+    - 进口草饲牛肉在大型超市或进口超市更常见。

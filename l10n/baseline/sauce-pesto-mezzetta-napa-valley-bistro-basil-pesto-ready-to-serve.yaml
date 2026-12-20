@@ -1,0 +1,35 @@
+fdc_id: 171185
+slug: sauce-pesto-mezzetta-napa-valley-bistro-basil-pesto-ready-to-serve
+description: Sauce, pesto, MEZZETTA, NAPA VALLEY BISTRO, basil pesto, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: Mezzetta
+en-US:
+  aliases:
+    - basil pesto
+    - pesto sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the pasta sauce or condiment aisle; refrigerated versions may be
+      near fresh pasta.
+ja-JP:
+  name: ソース、ペスト、MEZZETTA、NAPA VALLEY BISTRO、バジルペスト、そのまま使用可
+  aliases:
+    - バジルペースト
+    - ジェノベーゼソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - パスタソースの棚にあります。輸入品は国際食品コーナーで見つかることもあります。
+zh-CN:
+  name: 酱、香蒜酱、MEZZETTA、NAPA VALLEY BISTRO、罗勒青酱、即食
+  aliases:
+    - 青酱
+    - 罗勒香蒜酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的意面酱区，普通超市可能没有。

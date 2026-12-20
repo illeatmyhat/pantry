@@ -1,0 +1,41 @@
+fdc_id: 167786
+slug: tamarind-nectar-canned
+description: Tamarind nectar, canned
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - tamarind juice
+    - tamarind drink
+    - tamarind nectar
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Often found in the international or Latin foods aisle of major
+      supermarkets, and reliably stocked at Latin American and Asian grocery
+      stores.
+    - May also be found in the canned juice or tropical beverage section.
+ja-JP:
+  name: タマリンドネクター、缶詰
+  aliases:
+    - タマリンドジュース
+    - タマリンドドリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やアジア系・ラテン系食材店で取り扱いがあります。
+    - 大型スーパーの輸入食品コーナーで見つかる場合もあります。
+zh-CN:
+  name: 罗望子花蜜饮料，罐装
+  aliases:
+    - 罗望子汁
+    - 酸角饮料
+    - tamarind nectar
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 大型超市的进口饮料区或东南亚食品区通常有售。
+    - 也可在东南亚食材专卖店或网上购买。

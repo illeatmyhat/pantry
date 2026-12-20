@@ -1,0 +1,39 @@
+fdc_id: 170212
+slug: beef-brisket-point-half-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-braised
+description: Beef, brisket, point half, separable lean only, trimmed to 0" fat,
+  all grades, cooked, braised
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brisket
+    - brisket point
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter; the point (deckle) is the fattier end of the
+      brisket.
+    - Ask the butcher for the point half if only whole briskets are displayed.
+ja-JP:
+  name: 牛肉、ブリスケット（肩バラ）、ポイント側、赤身のみ、脂肪0インチにトリミング、全等級、加熱、蒸し煮
+  aliases:
+    - 牛バラ肉
+    - ブリスケット
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - ブリスケットは精肉売り場の牛バラ肉で代用できます。
+    - 厚切りの塊肉は精肉店に頼むと入手しやすいです。
+zh-CN:
+  name: 牛肉、牛胸肉（前胸）、厚端、仅瘦肉、修去全部脂肪、所有等级、熟、焖
+  aliases:
+    - 牛胸肉
+    - 牛腩
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买生的牛胸肉，厚端是较肥的一端。
+    - 大块整肉可请肉档或在网上购买。

@@ -1,0 +1,28 @@
+fdc_id: 172038
+slug: fast-foods-burrito-with-beans
+description: Fast foods, burrito, with beans
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - bean burrito
+  errand: null
+  notes:
+    - This is a fast-food menu item; buy frozen bean burritos in the freezer
+      aisle or make one with tortillas and canned refried beans for the home
+      equivalent.
+ja-JP:
+  name: ファストフード、ブリトー、豆入り
+  aliases:
+    - ビーンブリトー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品です。家庭で作るならトルティーヤと豆の缶詰を、冷凍ブリトーは輸入食品店で探してください。
+zh-CN:
+  name: 快餐，墨西哥卷饼，含豆
+  aliases:
+    - 豆泥卷饼
+    - 墨西哥卷
+  errand: null
+  notes:
+    - 这是快餐店菜品。可买玉米饼和罐装豆泥在家自制，或在进口超市找冷冻卷饼。

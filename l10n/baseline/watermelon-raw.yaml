@@ -1,0 +1,33 @@
+fdc_id: 167765
+slug: watermelon-raw
+description: Watermelon, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - watermelon
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available whole or pre-cut in the produce section; pre-cut chunks are also
+      found in the refrigerated produce area.
+ja-JP:
+  name: スイカ、生
+  aliases:
+    - すいか
+    - 西瓜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏季は青果コーナーで丸ごとまたはカット済みで販売される。時期によってはカットフルーツコーナーにも並ぶ。
+zh-CN:
+  name: 西瓜，新鲜
+  aliases:
+    - 西瓜
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 超市水果区常见，夏季有整个或切块销售；切块西瓜通常放在冷藏水果区。

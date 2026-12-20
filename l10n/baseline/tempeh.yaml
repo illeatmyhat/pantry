@@ -1,0 +1,37 @@
+fdc_id: 174272
+slug: tempeh
+description: Tempeh
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - tempeh
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Often found in the refrigerated produce or natural foods section near tofu.
+    - A fermented soy product; firm varieties can substitute for meat in many
+      dishes.
+ja-JP:
+  name: テンペ
+  aliases:
+    - テンペ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。
+    - 豆腐や納豆で代用することもできます。
+zh-CN:
+  name: 天贝
+  aliases:
+    - 天贝
+    - 丹贝
+    - 印尼豆豉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 大型进口超市或健康食品店可能有售，也可通过跨境电商购买。
+    - 可用北豆腐或普通豆豉在部分菜肴中代替。

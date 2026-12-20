@@ -1,0 +1,39 @@
+fdc_id: 171906
+slug: alcoholic-beverages-beer-higher-alcohol
+description: Alcoholic beverages, beer, higher alcohol
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - high-alcohol beer
+    - strong beer
+    - high-ABV beer
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer aisle or refrigerated beer section; look for labels
+      indicating ABV above ~6–7%.
+    - Includes styles like barleywine, imperial stout, and double IPA.
+ja-JP:
+  name: アルコール飲料、ビール、高アルコール
+  aliases:
+    - ストロングビール
+    - 高アルコールビール
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーや酒屋のビールコーナーで購入可能。アルコール度数が高めのクラフトビールは酒専門店でも取り扱いが豊富です。
+zh-CN:
+  name: 含酒精饮料，啤酒，高酒精度
+  aliases:
+    - 高度啤酒
+    - 强啤
+    - 高ABV啤酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市或便利店的啤酒货架上可找到，留意酒精度（ABV）标注较高的产品。
+    - 烈性啤酒（如帝国世涛、大麦酒等）在精酿专卖店品类更丰富。

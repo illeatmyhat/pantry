@@ -1,0 +1,40 @@
+fdc_id: 175063
+slug: english-muffins-plain-enriched-without-calcium-propionate-includes-sourdough
+description: English muffins, plain, enriched, without calcium
+  propionate(includes sourdough)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - English muffin
+    - sourdough English muffin
+    - plain English muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or sometimes the bakery section of any
+      supermarket.
+    - Sold pre-sliced in multi-packs; look for the label 'enriched' if that
+      matters to you.
+ja-JP:
+  name: イングリッシュマフィン、プレーン、強化小麦粉使用、プロピオン酸カルシウム不使用（サワードウを含む）
+  aliases:
+    - イングリッシュマフィン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大手スーパーのパン売り場で購入できます。
+    - 輸入食材店やコストコでも取り扱いがあることが多いです。
+zh-CN:
+  name: 英式松饼，原味，强化营养，不含丙酸钙（含酸面团类型）
+  aliases:
+    - 英式马芬
+    - 英式玛芬
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般大型进口超市或会员制超市（如山姆会员店）的烘焙区可以找到。
+    - 普通超市较少见，也可通过跨境电商购买。

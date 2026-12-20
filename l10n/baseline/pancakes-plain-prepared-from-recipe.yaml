@@ -1,0 +1,40 @@
+fdc_id: 175009
+slug: pancakes-plain-prepared-from-recipe
+description: Pancakes, plain, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pancakes
+    - flapjacks
+    - hotcakes
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made pancakes in the bakery or frozen section; dry pancake mix
+      is in the baking aisle if you prefer to make your own.
+    - Leftover pancakes freeze well and reheat easily in a toaster.
+ja-JP:
+  name: パンケーキ、プレーン、レシピから調理済み
+  aliases:
+    - パンケーキ
+    - ホットケーキ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やホットケーキミックスのコーナーで購入できます。
+    - 市販のホットケーキミックスを使えば自宅でも簡単に作れます。
+zh-CN:
+  name: 松饼，原味，按食谱制作
+  aliases:
+    - 松饼
+    - 热香饼
+    - 薄煎饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或冷冻区可找到成品松饼，烘焙原料区有松饼预拌粉。
+    - 也可购买预拌粉在家自制。

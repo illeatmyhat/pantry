@@ -1,0 +1,38 @@
+fdc_id: 167595
+slug: pepperidge-farm-goldfish-baked-snack-crackers-parmesan
+description: Pepperidge Farm, Goldfish, Baked Snack Crackers, Parmesan
+category: Baked Products
+brand: Pepperidge Farm
+en-US:
+  aliases:
+    - Goldfish crackers
+    - Parmesan Goldfish
+    - Goldfish Parmesan
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack cracker aisle of most supermarkets.
+    - Available in individual snack packs or larger bags.
+ja-JP:
+  name: ペパリッジファーム、ゴールドフィッシュ、焼きスナッククラッカー、パルメザン
+  aliases:
+    - ゴールドフィッシュクラッカー
+    - パルメザンゴールドフィッシュ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあることが多いです。
+    - オンラインでも購入可能です。
+zh-CN:
+  name: 胡椒农场，金鱼，烘焙零食饼干，帕尔马干酪味
+  aliases:
+    - 金鱼饼干
+    - 帕玛森金鱼饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 171010
+slug: salad-dressing-mayonnaise-soybean-and-safflower-oil-with-salt
+description: Salad dressing, mayonnaise, soybean and safflower oil, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - mayonnaise
+    - mayo
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near other salad dressings and spreads.
+    - Most standard mayonnaises use soybean or canola oil; check the label if
+      the specific oil blend matters.
+ja-JP:
+  name: サラダドレッシング、マヨネーズ、大豆油およびサフラワー油使用、食塩入り
+  aliases:
+    - マヨネーズ
+    - マヨ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング・調味料コーナーに置かれています。
+    - 国産マヨネーズは大豆油主体が一般的ですが、サフラワー油配合品は輸入品コーナーにある場合もあります。
+zh-CN:
+  name: 沙拉酱，蛋黄酱，大豆油和红花油，含盐
+  aliases:
+    - 蛋黄酱
+    - 沙拉酱
+    - 美乃滋
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般超市的调味品区即可购买到。
+    - 大多数国产蛋黄酱以大豆油为主，红花油配方产品可在进口食品区找到。

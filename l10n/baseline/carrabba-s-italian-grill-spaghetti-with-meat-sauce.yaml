@@ -1,0 +1,25 @@
+fdc_id: 168086
+slug: carrabba-s-italian-grill-spaghetti-with-meat-sauce
+description: CARRABBA'S ITALIAN GRILL, spaghetti with meat sauce
+category: Restaurant Foods
+brand: CARRABBA'S ITALIAN GRILL
+en-US:
+  aliases:
+    - spaghetti with meat sauce
+  errand: null
+  notes:
+    - This is a restaurant menu item, not a retail product.
+ja-JP:
+  name: カラバズ・イタリアン・グリル、ミートソース・スパゲッティ
+  aliases:
+    - ミートソーススパゲッティ
+  errand: null
+  notes:
+    - レストランのメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 卡拉巴意大利烤肉餐厅，肉酱意大利面
+  aliases:
+    - 肉酱意面
+  errand: null
+  notes:
+    - 这是餐厅菜品，非零售商品。

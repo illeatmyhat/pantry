@@ -1,0 +1,40 @@
+fdc_id: 170890
+slug: milk-dessert-bar-frozen-made-from-lowfat-milk
+description: Milk dessert bar, frozen, made from lowfat milk
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - frozen milk bar
+    - low-fat ice cream bar
+    - frozen dairy bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside ice cream bars and
+      popsicles.
+    - Made with lowfat milk, so it has less fat than traditional ice cream bars.
+ja-JP:
+  name: ミルクデザートバー、冷凍、低脂肪乳使用
+  aliases:
+    - アイスミルクバー
+    - 冷凍ミルクバー
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - アイスクリーム売り場のアイスバーコーナーで見つかります。
+    - 低脂肪乳使用のため、通常のアイスバーより脂質が少ないです。
+zh-CN:
+  name: 牛奶甜点棒，冷冻，低脂牛奶制
+  aliases:
+    - 冰奶棒
+    - 低脂牛奶冰棒
+    - 冷冻牛奶甜点棒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区可以找到，通常与冰淇淋棒和雪糕摆放在一起。
+    - 使用低脂牛奶制成，脂肪含量低于普通冰淇淋棒。

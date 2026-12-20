@@ -1,0 +1,40 @@
+fdc_id: 167527
+slug: bread-pound-cake-type-pan-de-torta-salvadoran
+description: Bread, pound cake type, pan de torta salvadoran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pan de torta
+    - Salvadoran pound cake bread
+    - torta bread
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - Look for this at Latin American bakeries or Mexican/Salvadoran grocery
+      stores. It is a soft, slightly sweet bread roll used for sandwiches
+      (tortas).
+    - If unavailable, a soft bolillo or telera roll is the closest substitute.
+ja-JP:
+  name: パン、パウンドケーキタイプ、パン・デ・トルタ（エルサルバドル風）
+  aliases:
+    - パン・デ・トルタ
+    - トルタ用パン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の輸入食材店やラテン系食料品店で見つかることがあります。
+    - 見つからない場合は、メキシコ風ボリージョや柔らかいロールパンで代用できます。
+zh-CN:
+  name: 面包，磅蛋糕型，萨尔瓦多托尔塔面包
+  aliases:
+    - 萨尔瓦多托尔塔面包
+    - pan de torta
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在拉丁美洲食品专卖店或进口超市的面包区找到。
+    - 如买不到，可用墨西哥bolillo面包或软餐包代替。

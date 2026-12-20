@@ -1,0 +1,36 @@
+fdc_id: 171310
+slug: yogurt-greek-nonfat-lemon-blend-chobani
+description: Yogurt, Greek, nonfat, lemon blend, CHOBANI
+category: Dairy and Egg Products
+brand: CHOBANI
+en-US:
+  aliases:
+    - Greek yogurt
+    - nonfat lemon Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated yogurt section.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、無脂肪、レモン風味、CHOBANI
+  aliases:
+    - ギリシャヨーグルト
+    - 無脂肪ギリシャヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 冷蔵のヨーグルト売り場にあります。
+    - この銘柄が無い場合は他のギリシャヨーグルトで代用できます。
+zh-CN:
+  name: 酸奶，希腊式，脱脂，柠檬味，CHOBANI
+  aliases:
+    - 希腊酸奶
+    - 脱脂希腊酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在冷藏酸奶区可以找到。
+    - 若无此品牌可用其他希腊酸奶替代。

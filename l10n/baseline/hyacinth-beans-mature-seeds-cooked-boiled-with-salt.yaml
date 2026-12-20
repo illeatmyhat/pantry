@@ -1,0 +1,39 @@
+fdc_id: 175253
+slug: hyacinth-beans-mature-seeds-cooked-boiled-with-salt
+description: Hyacinth beans, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - lablab beans
+    - field beans
+    - Egyptian kidney beans
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look in South Asian, African, or Caribbean grocery stores, usually in the
+      dry beans or international aisle. Dried lablab beans require soaking and
+      boiling before eating; canned versions are rare in the US market.
+ja-JP:
+  name: ヒヤシンスビーン（鳳眉豆）、完熟種子、調理済み、塩を加えて茹でたもの
+  aliases:
+    - 鳳眉豆
+    - 藤豆
+    - ハクヘンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド食材店やアジア系食材店の乾物コーナーで乾燥豆として入手できることがあります。国内での流通は限られているため、見つからない場合はオンライン購入も検討してください。
+zh-CN:
+  name: 扁豆（鹊豆），成熟种子，煮熟，加盐水煮
+  aliases:
+    - 扁豆
+    - 鹊豆
+    - 藤豆
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或杂粮区可购买干燥扁豆，需提前浸泡后煮熟食用。部分地区也可在农贸市场购买到新鲜或晒干的扁豆。

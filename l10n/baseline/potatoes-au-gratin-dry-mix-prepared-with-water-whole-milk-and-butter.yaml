@@ -1,0 +1,40 @@
+fdc_id: 170448
+slug: potatoes-au-gratin-dry-mix-prepared-with-water-whole-milk-and-butter
+description: Potatoes, au gratin, dry mix, prepared with water, whole milk and butter
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - au gratin potatoes
+    - scalloped potatoes mix
+    - cheesy potato mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dry potato mix aisle alongside boxed side dishes. Usually
+      shelved near macaroni and cheese and other packaged side dish mixes.
+    - Substitute with a from-scratch au gratin recipe or frozen au gratin
+      potatoes if you can't find the dry mix.
+ja-JP:
+  name: ポテト、オーグラタン、ドライミックス、水・全乳・バターで調理したもの
+  aliases:
+    - グラタンポテトミックス
+    - ポテトグラタンの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。
+    - 国内では冷凍グラタンや手作りで代用できます。
+zh-CN:
+  name: 土豆，奶油焗烤风味，干混合粉，用水、全脂牛奶和黄油调制
+  aliases:
+    - 奥格拉丹土豆粉
+    - 芝士焗土豆预混粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类西式土豆预混粉在进口超市或跨境电商平台较易找到。
+    - 可用冷冻焗烤土豆成品或自制奶油焗土豆代替。

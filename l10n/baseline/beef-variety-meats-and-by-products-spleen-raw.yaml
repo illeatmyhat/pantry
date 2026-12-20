@@ -1,0 +1,37 @@
+fdc_id: 169454
+slug: beef-variety-meats-and-by-products-spleen-raw
+description: Beef, variety meats and by-products, spleen, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef spleen
+    - ox spleen
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Beef spleen is an offal cut rarely stocked at ordinary supermarkets; ask a
+      butcher or look at an ethnic/halal meat market.
+    - Often used in dishes like milza; may need to be special-ordered.
+ja-JP:
+  name: 牛肉、内臓類および副生物、脾臓、生
+  aliases:
+    - 牛の脾臓
+    - 牛のひもの内臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛の脾臓はホルモンの一種で、一般スーパーではほとんど扱いがなく、焼肉用ホルモンを扱う精肉店や専門店で探すとよい。
+zh-CN:
+  name: 牛肉、杂碎及副产品、脾、生
+  aliases:
+    - 牛脾
+    - 牛连贴
+    - 牛沙肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛脾属于内脏类，普通超市少见，建议到农贸市场或专门卖牛杂的肉摊购买。

@@ -1,0 +1,37 @@
+fdc_id: 174496
+slug: chicken-skin-drumsticks-and-thighs-cooked-roasted
+description: Chicken, skin (drumsticks and thighs), cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken skin
+    - roasted chicken skin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Chicken skin is rarely sold separately; ask a butcher or save it from
+      skin-on drumsticks and thighs.
+ja-JP:
+  name: 鶏肉、皮（ドラムスティックおよびもも）、加熱調理済み、ロースト
+  aliases:
+    - 鶏皮
+    - とり皮
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 鶏皮は精肉店や鶏肉専門店で扱うことが多いです。
+    - スーパーでは骨付きもも肉の皮を利用するのが一般的です。
+zh-CN:
+  name: 鸡，鸡皮（琵琶腿和鸡腿），熟，烤
+  aliases:
+    - 鸡皮
+    - 烤鸡皮
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 鸡皮通常需在肉档或菜市场单独购买。
+    - 也可购买带皮鸡腿后自行剥取鸡皮。

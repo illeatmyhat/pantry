@@ -1,0 +1,41 @@
+fdc_id: 173145
+slug: snacks-granola-bar-chewy-reduced-sugar-all-flavors
+description: Snacks, granola bar, chewy, reduced sugar, all flavors
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - chewy granola bar
+    - reduced sugar granola bar
+    - soft granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack bar or health food aisle alongside regular granola
+      bars.
+    - Look for labels marked 'reduced sugar' or 'lower sugar' near standard
+      chewy granola bar varieties.
+ja-JP:
+  name: スナック、グラノーラバー、チューイー（噛み応えのある）、砂糖控えめ、全フレーバー
+  aliases:
+    - チューイーグラノーラバー
+    - 低糖質グラノーラバー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることが多いです。
+    - 国内のグラノーラバーで代用できますが、砂糖控えめタイプは限られています。
+zh-CN:
+  name: 零食，格兰诺拉棒，耐嚼型，低糖，所有口味
+  aliases:
+    - 低糖格兰诺拉棒
+    - 软格兰诺拉棒
+    - 耐嚼燕麦棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或进口食品区可以找到低糖款格兰诺拉棒。
+    - 部分大型超市或山姆会员店有售，也可在网上购买。

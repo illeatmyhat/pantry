@@ -1,0 +1,28 @@
+fdc_id: 170718
+slug: fast-foods-chicken-breaded-and-fried-boneless-pieces-plain
+description: Fast foods, chicken, breaded and fried, boneless pieces, plain
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - chicken nuggets
+    - fast food chicken nuggets
+  errand: null
+  notes:
+    - This is a fast-food menu item; the supermarket equivalent is frozen
+      breaded chicken nuggets in the frozen section.
+ja-JP:
+  name: ファストフード、鶏肉、パン粉付け揚げ、骨なしピース、プレーン
+  aliases:
+    - チキンナゲット
+  errand: null
+  notes:
+    - ファストフードのメニュー品。市販品なら冷凍のチキンナゲットが代用になる。
+zh-CN:
+  name: 快餐，鸡肉，裹面包屑油炸，去骨块，原味
+  aliases:
+    - 鸡块
+    - 炸鸡块
+  errand: null
+  notes:
+    - 这是快餐店出品；超市可买冷冻鸡块作替代，在冷冻区。

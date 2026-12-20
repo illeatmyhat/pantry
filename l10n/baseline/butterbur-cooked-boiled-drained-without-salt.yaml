@@ -1,0 +1,39 @@
+fdc_id: 170386
+slug: butterbur-cooked-boiled-drained-without-salt
+description: Butterbur, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fuki
+    - Japanese butterbur
+    - coltsfoot
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or parboiled fuki at Japanese or Asian grocery stores,
+      typically in the produce or refrigerated section.
+    - Celery can substitute in cooked dishes if butterbur is unavailable.
+ja-JP:
+  name: フキ、調理済み、茹で、水切り、塩なし
+  aliases:
+    - ふき
+    - 蕗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のふき、または水煮・瓶詰めの水煮ふきとして販売されています。
+    - 旬は春で、水煮加工品なら通年入手可能です。
+zh-CN:
+  name: 款冬（蜂斗菜），熟制，水煮，沥干，不加盐
+  aliases:
+    - 蜂斗菜
+    - 富贵菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜蜂斗菜在中国大陆较难找到，可在部分日式食材店或进口超市购得。
+    - 也可在网上购买干制或腌制品作为替代。

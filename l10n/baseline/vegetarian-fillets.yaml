@@ -1,0 +1,41 @@
+fdc_id: 169068
+slug: vegetarian-fillets
+description: Vegetarian fillets
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie fillets
+    - meatless fillets
+    - plant-based fillets
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Usually found in the frozen vegetarian/plant-based section alongside other
+      meat alternatives.
+    - Refrigerated versions may appear in the produce or natural foods aisle.
+ja-JP:
+  name: ベジタリアン・フィレ（豆類加工品）
+  aliases:
+    - 大豆ミートフィレ
+    - ベジフィレ
+    - 植物性フィレ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍の大豆ミートコーナーや自然食品売り場で見つかることが多いです。
+    - 輸入食品店や自然食品専門店でも取り扱いがあります。
+zh-CN:
+  name: 素食鱼柳/素食鸡排（豆类及豆制品）
+  aliases:
+    - 素鱼排
+    - 素肉排
+    - 植物蛋白排
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 通常在大型超市的冷冻素食或冷冻豆制品区可以找到。
+    - 部分品类也可在素食专卖店或网上购买。

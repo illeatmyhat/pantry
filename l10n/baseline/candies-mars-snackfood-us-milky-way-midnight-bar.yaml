@@ -1,0 +1,33 @@
+fdc_id: 167701
+slug: candies-mars-snackfood-us-milky-way-midnight-bar
+description: Candies, MARS SNACKFOOD US, MILKY WAY Midnight Bar
+category: Sweets
+brand: MILKY WAY
+en-US:
+  aliases:
+    - Milky Way Midnight
+    - Milky Way Midnight bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+ja-JP:
+  name: キャンディー、マーズ・スナックフード US、ミルキーウェイ ミッドナイト バー
+  aliases:
+    - ミルキーウェイ ミッドナイト
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本の一般的なミルキーウェイ（森永）とは別物の米国製品で、輸入食品店か通販で探す必要がある。
+zh-CN:
+  name: 糖果、玛氏休闲食品（美国）、银河午夜巧克力棒
+  aliases:
+    - 银河午夜巧克力棒
+    - Milky Way Midnight
+  errand:
+    store: online
+    section: international
+  notes:
+    - 此为美国版产品，需通过进口超市或跨境电商购买。

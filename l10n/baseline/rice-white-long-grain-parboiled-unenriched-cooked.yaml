@@ -1,0 +1,41 @@
+fdc_id: 169759
+slug: rice-white-long-grain-parboiled-unenriched-cooked
+description: Rice, white, long-grain, parboiled, unenriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - parboiled white rice
+    - converted rice
+    - long-grain white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the rice and grains aisle; the cooked form is simply prepared
+      at home.
+    - Look for 'parboiled' or 'converted' on the label — it has a firmer, less
+      sticky texture than regular white rice.
+ja-JP:
+  name: 米、白米、長粒種、パーボイルド、無強化、調理済み
+  aliases:
+    - パーボイルドライス
+    - 長粒米
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本のスーパーではあまり見かけないため、輸入食材店や国際食品コーナーを探してください。
+    - 通常の長粒白米（ジャスミンライスなど）で代用可能です。
+zh-CN:
+  name: 大米、白米、长粒、预煮处理、未强化、熟制
+  aliases:
+    - 免泡米
+    - 转化米
+    - 长粒白米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在粮油区或大米货架可找到预煮处理（parboiled）长粒大米。
+    - 口感比普通长粒白米更有嚼劲、不易粘连，可直接替代普通长粒米使用。

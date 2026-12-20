@@ -1,0 +1,36 @@
+fdc_id: 174308
+slug: lamb-composite-of-trimmed-retail-cuts-separable-lean-only-trimmed-to-1-4-fat-choice-cooked
+description: Lamb, composite of trimmed retail cuts, separable lean only,
+  trimmed to 1/4" fat, choice, cooked
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb
+    - lamb meat
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold fresh in the meat case; some supermarkets stock limited lamb cuts, so
+      a butcher may offer more variety.
+ja-JP:
+  name: ラム肉、小売用整形カットの混合、赤身のみ、脂肪を1/4インチに整形、チョイス等級、加熱調理済み
+  aliases:
+    - ラム肉
+    - 羊肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場にありますが、取り扱いの少ない店もあります。輸入食材店や肉専門店だと種類が豊富です。
+zh-CN:
+  name: 羊肉，零售分割部位综合，仅瘦肉，修剪至1/4英寸脂肪，特选级，已烹制
+  aliases:
+    - 羊肉
+    - 绵羊肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区可购买，部分超市羊肉品类较少，可去专门肉铺或进口超市选购。

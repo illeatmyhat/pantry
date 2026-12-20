@@ -1,0 +1,41 @@
+fdc_id: 171598
+slug: gravy-meat-or-poultry-low-sodium-prepared
+description: Gravy, meat or poultry, low sodium, prepared
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - low sodium gravy
+    - low-salt gravy
+    - reduced sodium meat gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for low-sodium canned or jarred gravy in the condiments or canned
+      goods aisle alongside regular gravies and stocks.
+    - Dry low-sodium gravy mixes are also available in the same aisle and offer
+      a longer shelf life.
+ja-JP:
+  name: グレービー、肉または家禽用、低ナトリウム、調理済み
+  aliases:
+    - ローソジウムグレービーソース
+    - 減塩グレービー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで缶入り・瓶入りのローナトリウムグレービーが見つかることがあります。
+    - 一般のスーパーではほとんど取り扱いがないため、オンライン購入も選択肢です。
+zh-CN:
+  name: 肉汁酱（肉类或禽类），低钠，即食
+  aliases:
+    - 低钠肉汁
+    - 低盐肉汁酱
+    - 低钠卤汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型超市较少专门备有低钠肉汁酱，可在进口食品超市或跨境电商平台上购买。
+    - 普通肉汁酱（罐装或袋装）在大型超市调味品区可找到，但低钠款需留意标签。

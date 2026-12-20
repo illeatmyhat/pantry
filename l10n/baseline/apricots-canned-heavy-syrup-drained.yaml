@@ -1,0 +1,35 @@
+fdc_id: 167768
+slug: apricots-canned-heavy-syrup-drained
+description: Apricots, canned, heavy syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned apricots in heavy syrup
+    - apricots in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle. Drain the syrup before using; the drained
+      solids are what this entry describes.
+ja-JP:
+  name: アプリコット、缶詰、ヘビーシロップ漬け、固形分のみ
+  aliases:
+    - アプリコット缶詰
+    - あんず缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。シロップを切った固形分のみの状態です。
+zh-CN:
+  name: 杏，罐装，浓糖浆，沥干固形物
+  aliases:
+    - 糖水杏罐头
+    - 杏子罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到。此条目指沥去糖浆后的固形果肉部分。

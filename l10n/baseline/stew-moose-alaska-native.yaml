@@ -1,0 +1,25 @@
+fdc_id: 168991
+slug: stew-moose-alaska-native
+description: Stew, moose (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - moose stew
+  errand: null
+  notes:
+    - Moose meat is not sold at retail; it comes from subsistence hunting.
+ja-JP:
+  name: シチュー、ムース肉（アラスカ先住民）
+  aliases:
+    - ヘラジカのシチュー
+  errand: null
+  notes:
+    - ヘラジカ肉は市販されておらず、狩猟による自給食材です。
+zh-CN:
+  name: 炖菜，驼鹿肉（阿拉斯加原住民）
+  aliases:
+    - 驼鹿炖肉
+  errand: null
+  notes:
+    - 驼鹿肉不在零售市场销售，属于狩猎自给食材。

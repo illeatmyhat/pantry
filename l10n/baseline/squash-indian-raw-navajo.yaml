@@ -1,0 +1,30 @@
+fdc_id: 168040
+slug: squash-indian-raw-navajo
+description: Squash, Indian, raw (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - Indian squash
+    - Navajo squash
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - This traditional Navajo squash is rarely sold in mainstream stores; look
+      for it at farmers markets or Native food sources.
+    - Common winter squash like butternut or acorn squash can substitute.
+ja-JP:
+  name: カボチャ、インディアン、生（ナバホ）
+  aliases:
+    - インディアンスカッシュ
+  errand: null
+  notes:
+    - 日本では入手困難で、一般的なカボチャで代用するのが現実的です。
+zh-CN:
+  name: 南瓜，印第安，生（纳瓦霍）
+  aliases:
+    - 印第安南瓜
+  errand: null
+  notes:
+    - 这种纳瓦霍传统南瓜在中国市场基本买不到，可用普通南瓜代替。

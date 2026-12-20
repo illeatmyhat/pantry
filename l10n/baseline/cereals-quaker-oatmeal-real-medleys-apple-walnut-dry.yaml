@@ -1,0 +1,36 @@
+fdc_id: 171684
+slug: cereals-quaker-oatmeal-real-medleys-apple-walnut-dry
+description: Cereals, QUAKER, oatmeal, REAL MEDLEYS, apple walnut, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - apple walnut oatmeal cup
+    - instant oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle near other Quaker products.
+ja-JP:
+  name: シリアル、クエーカー、オートミール、リアル・メドレーズ、アップルウォルナット、乾燥
+  aliases:
+    - オートミール
+    - インスタントオートミール
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店や大型スーパーのシリアル売り場で見つかることがある。
+    - 入手しにくい場合は通常のオートミールにリンゴとくるみを加えて代用できる。
+zh-CN:
+  name: 麦片，桂格，燕麦片，真味什锦系列，苹果核桃味，干
+  aliases:
+    - 即食燕麦
+    - 桂格燕麦杯
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这是进口口味产品，多在跨境电商或进口超市购买。
+    - 可用普通燕麦片加苹果干和核桃替代。

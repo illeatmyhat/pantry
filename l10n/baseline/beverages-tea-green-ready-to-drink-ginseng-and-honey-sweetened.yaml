@@ -1,0 +1,39 @@
+fdc_id: 171883
+slug: beverages-tea-green-ready-to-drink-ginseng-and-honey-sweetened
+description: Beverages, tea, green, ready to drink, ginseng and honey, sweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - green tea with ginseng and honey
+    - ready-to-drink green tea
+    - bottled green tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the bottled tea or RTD beverage aisle, often near other
+      iced teas and flavored waters.
+    - Many supermarkets carry several brands; also widely available at
+      convenience stores.
+ja-JP:
+  name: 飲料、緑茶、レディ・トゥ・ドリンク、高麗人参とはちみつ入り、加糖
+  aliases:
+    - ペットボトル緑茶（人参・はちみつ入り）
+    - ジンセン緑茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 輸入飲料コーナーや国際食品売り場で見つかることが多いです。国産のはちみつ緑茶ペットボトルが代替品として使えます。
+zh-CN:
+  name: 饮料、绿茶、即饮、人参蜂蜜味、加糖
+  aliases:
+    - 即饮绿茶
+    - 人参蜂蜜绿茶饮料
+    - 瓶装绿茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的瓶装茶货架上可找到，便利店也常有售。

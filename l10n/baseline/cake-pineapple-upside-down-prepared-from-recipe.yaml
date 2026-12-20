@@ -1,0 +1,36 @@
+fdc_id: 172703
+slug: cake-pineapple-upside-down-prepared-from-recipe
+description: Cake, pineapple upside-down, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pineapple upside-down cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it in the bakery section or make it from scratch using canned
+      pineapple rings, maraschino cherries, and a basic yellow cake mix.
+    - If not available pre-made, boxed pineapple upside-down cake mixes are
+      sometimes stocked in the baking aisle.
+ja-JP:
+  name: ケーキ、パイナップル・アップサイドダウンケーキ、レシピから手作り
+  aliases:
+    - パイナップルアップサイドダウンケーキ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 日本の一般的なスーパーではあまり見かけないため、輸入食材店や外資系製菓店で探すか、缶詰パイナップルを使って手作りするのが一般的です。
+zh-CN:
+  name: 蛋糕，菠萝翻转蛋糕，按食谱自制
+  aliases:
+    - 菠萝翻转蛋糕
+    - 菠萝倒扣蛋糕
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内烘焙店或西式甜品店偶有出售，也可用罐装菠萝片在家自制。
+    - 大型超市烘焙区有时备有相关材料，可自行烤制。

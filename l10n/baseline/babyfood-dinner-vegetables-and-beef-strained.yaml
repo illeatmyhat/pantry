@@ -1,0 +1,36 @@
+fdc_id: 173494
+slug: babyfood-dinner-vegetables-and-beef-strained
+description: Babyfood, dinner, vegetables and beef, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food vegetables and beef
+    - strained vegetables and beef
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other jarred or pouch dinners.
+ja-JP:
+  name: ベビーフード、ディナー、野菜と牛肉、裏ごし
+  aliases:
+    - ベビーフード 野菜と牛肉
+    - 離乳食 野菜と牛肉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 和風の野菜入り肉ペーストの離乳食が代用になります。
+zh-CN:
+  name: 婴儿食品，正餐，蔬菜牛肉，过滤泥状
+  aliases:
+    - 蔬菜牛肉婴儿泥
+    - 蔬菜牛肉辅食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架可以找到。
+    - 进口品牌较多，可在大型超市或母婴店选购。

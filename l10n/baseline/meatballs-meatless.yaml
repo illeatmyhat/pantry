@@ -1,0 +1,40 @@
+fdc_id: 169067
+slug: meatballs-meatless
+description: Meatballs, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie meatballs
+    - plant-based meatballs
+    - vegetarian meatballs
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Usually found in the frozen foods aisle; some refrigerated varieties exist
+      near plant-based proteins.
+    - Fresh or shelf-stable versions may also appear in the natural/health food
+      section.
+ja-JP:
+  name: ミートボール、肉不使用
+  aliases:
+    - ベジミートボール
+    - 植物性ミートボール
+    - 大豆ミートボール
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーで取り扱いがあります。輸入食材店や自然食品店でも見つかることがあります。
+zh-CN:
+  name: 肉丸，无肉（素肉丸）
+  aliases:
+    - 素丸子
+    - 素肉丸
+    - 植物蛋白丸子
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 通常在超市冷冻食品区可以找到，部分门店也在素食专区或植物蛋白食品货架有售。

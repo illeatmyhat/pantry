@@ -1,0 +1,41 @@
+fdc_id: 168434
+slug: mushrooms-brown-italian-or-crimini-raw
+description: Mushrooms, brown, italian, or crimini, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cremini mushrooms
+    - baby bella mushrooms
+    - brown mushrooms
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found loose or in pre-packaged trays in the produce section, often near
+      white button mushrooms.
+    - A close relative of portobello mushrooms; portobellos can substitute in
+      most recipes.
+ja-JP:
+  name: マッシュルーム、ブラウン・イタリアン（クリミニ）、生
+  aliases:
+    - クリミニマッシュルーム
+    - ブラウンマッシュルーム
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでパック売りされていることが多い。
+    - 国内ではホワイトマッシュルームの代替として使われることもある。
+zh-CN:
+  name: 蘑菇，棕色、意大利式或克里米尼，生
+  aliases:
+    - 克里米尼蘑菇
+    - 棕蘑菇
+    - 口蘑（棕色）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区通常有预包装出售，也可在部分进口超市找到。
+    - 可用普通白蘑菇或波托贝洛菇代替。

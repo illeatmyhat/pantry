@@ -1,0 +1,38 @@
+fdc_id: 167777
+slug: pears-raw-red-anjou
+description: Pears, raw, red anjou
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Red Anjou pear
+    - red pear
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for Red Anjou pears in the fresh fruit section; they are available
+      mainly from fall through spring.
+    - Green Anjou pears are a common substitute with nearly identical flavor.
+ja-JP:
+  name: 洋梨、生、レッドアンジュー
+  aliases:
+    - レッドアンジュー梨
+    - 赤洋梨
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やデパ地下のフルーツ売り場で取り扱われることがあります。
+    - グリーンアンジュー梨やラ・フランスで代用できます。
+zh-CN:
+  name: 梨，生，红安久梨
+  aliases:
+    - 红安久梨
+    - 红梨
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 红安久梨属于进口品种，可在进口超市或精品水果店的新鲜水果区找到。
+    - 普通国产梨或绿安久梨可作为替代。

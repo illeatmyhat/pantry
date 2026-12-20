@@ -1,0 +1,40 @@
+fdc_id: 168237
+slug: pork-fresh-loin-blade-roasts-bone-in-separable-lean-only-cooked-roasted
+description: Pork, fresh, loin, blade (roasts), bone-in, separable lean only,
+  cooked, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork blade roast
+    - pork loin blade roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the fresh pork case; ask the butcher for a bone-in blade-end
+      loin roast.
+    - If unavailable, a bone-in pork shoulder or rib-end loin roast is a close
+      substitute.
+ja-JP:
+  name: 豚肉、生（非塩漬け）、ロース、肩ロース（ロースト用）、骨付き、赤身のみ、調理済み、ロースト
+  aliases:
+    - 豚肩ロース
+    - 骨付き肩ロース
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生の豚肩ロースブロックとして販売されています。
+    - 骨付きが見つからない場合は骨なしの肩ロースブロックで代用できます。
+zh-CN:
+  name: 猪肉，鲜（非腌制），里脊，上肩里脊（烤用），带骨，仅瘦肉部分，已烹调，烤
+  aliases:
+    - 猪上肩肉
+    - 带骨猪里脊
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜猪肉区购买生的带骨上肩里脊肉块。
+    - 若无带骨的，可用猪前肩肉块代替。

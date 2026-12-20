@@ -1,0 +1,40 @@
+fdc_id: 169109
+slug: passion-fruit-juice-purple-raw
+description: Passion-fruit juice, purple, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - passion fruit juice
+    - purple passion fruit juice
+    - maracuya juice
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Look for it at Latin American or Asian grocery stores, either
+      fresh-pressed or bottled in the refrigerated section.
+    - Frozen passion fruit pulp or concentrate from a Latin market is a common
+      substitute.
+ja-JP:
+  name: パッションフルーツジュース、紫、生
+  aliases:
+    - パッションフルーツジュース
+    - パープルパッションフルーツジュース
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食材店やデパ地下のフルーツ売り場で取り扱いがある場合があります。
+    - 冷凍パッションフルーツピューレやパックジュースで代用できることもあります。
+zh-CN:
+  name: 百香果汁，紫色，生鲜
+  aliases:
+    - 百香果汁
+    - 鸡蛋果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在大型超市的饮料区或鲜榨果汁区可找到瓶装或冷藏百香果汁。
+    - 也可在水果区购买新鲜百香果自行榨汁。

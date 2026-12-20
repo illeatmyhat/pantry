@@ -1,0 +1,38 @@
+fdc_id: 167922
+slug: heinz-weight-watcher-chocolate-eclair-frozen
+description: Heinz, Weight Watcher, Chocolate Eclair, frozen
+category: Baked Products
+brand: Heinz Weight Watchers
+en-US:
+  aliases:
+    - chocolate eclair
+    - frozen eclair
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen desserts case.
+    - Many Weight Watchers frozen lines are discontinued; substitute another
+      frozen eclair or cream puff.
+ja-JP:
+  name: ハインツ、ウェイトウォッチャー、チョコレートエクレア、冷凍
+  aliases:
+    - チョコエクレア
+    - 冷凍エクレア
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本ではこの輸入品は入手困難で、通販が現実的。
+    - 代わりに国産の冷凍エクレアやシュークリームで代用できる。
+zh-CN:
+  name: 亨氏、慧俪轻体、巧克力闪电泡芙、冷冻
+  aliases:
+    - 巧克力闪电泡芙
+    - 冷冻泡芙
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 该进口品在国内难以买到，需海淘或代购。
+    - 可用国产冷冻泡芙或奶油闪电泡芙替代。

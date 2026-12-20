@@ -1,0 +1,40 @@
+fdc_id: 175215
+slug: soymilk-all-flavors-unsweetened-with-added-calcium-vitamins-a-and-d
+description: Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy milk
+    - unsweetened soymilk
+    - soy beverage
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or plant-based milk section; shelf-stable
+      versions may also be in the non-refrigerated beverage aisle.
+    - Oat milk, almond milk, or other unsweetened plant-based milks can
+      substitute in most recipes.
+ja-JP:
+  name: 豆乳（全フレーバー）、無糖、カルシウム・ビタミンA・D添加
+  aliases:
+    - 無調整豆乳
+    - 無糖豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳・大豆製品コーナーまたは乳製品売り場付近に置かれていることが多いです。
+    - 無糖タイプはパックに「無調整」または「無糖」と表示されています。
+zh-CN:
+  name: 豆浆（所有口味），无糖，添加钙、维生素A和D
+  aliases:
+    - 无糖豆浆
+    - 豆奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市的植物奶/豆奶冷藏区或常温饮品区均可找到。
+    - 可用其他无糖植物奶（如燕麦奶、杏仁奶）替代。

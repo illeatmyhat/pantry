@@ -1,0 +1,31 @@
+fdc_id: 175151
+slug: fish-sunfish-pumpkin-seed-raw
+description: Fish, sunfish, pumpkin seed, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - pumpkinseed sunfish
+    - pumpkinseed
+  errand: null
+  notes:
+    - This is a small panfish caught by anglers; it is not sold at retail.
+    - If you want a similar mild freshwater fish, look for tilapia or perch at
+      the seafood counter.
+ja-JP:
+  name: 魚、サンフィッシュ、パンプキンシード、生
+  aliases:
+    - パンプキンシード(サンフィッシュ)
+  errand: null
+  notes:
+    - 北米の淡水魚で釣りで獲る小魚であり、日本では小売販売されていません。
+    - 近い味わいなら白身の淡水魚やティラピアで代用できます。
+zh-CN:
+  name: 鱼、太阳鱼、南瓜籽太阳鱼、生
+  aliases:
+    - 太阳鱼
+    - 南瓜籽鱼
+  errand: null
+  notes:
+    - 这是北美淡水钓获的小型鱼，市面零售基本买不到。
+    - 若想要类似的淡水白肉鱼，可用罗非鱼或鲈鱼替代。

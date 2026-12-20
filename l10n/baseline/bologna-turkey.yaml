@@ -1,0 +1,33 @@
+fdc_id: 173857
+slug: bologna-turkey
+description: Bologna, turkey
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - turkey bologna
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the lunch meat case or sliced at the deli counter.
+ja-JP:
+  name: ボロニアソーセージ、七面鳥肉
+  aliases:
+    - ターキーボロニア
+    - 七面鳥ボロニア
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 七面鳥のボロニアは輸入食材店で扱うことが多い。一般的な豚のボロニアやスライスハムで代用できる。
+zh-CN:
+  name: 博洛尼亚香肠，火鸡肉
+  aliases:
+    - 火鸡大红肠
+    - 火鸡博洛尼亚肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 火鸡博洛尼亚肠多见于进口超市冷藏区，普通超市少见。可用普通午餐肠代替。

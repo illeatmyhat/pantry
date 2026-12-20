@@ -1,0 +1,39 @@
+fdc_id: 169077
+slug: cereals-ready-to-eat-wheat-and-bran-presweetened-with-nuts-and-fruits
+description: Cereals ready-to-eat, wheat and bran, presweetened with nuts and fruits
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - bran flakes with nuts and fruit
+    - sweetened wheat bran cereal
+    - presweetened wheat bran cereal with nuts and fruit
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal aisle alongside other bran and wheat cereals.
+    - Common examples include raisin bran-style cereals with added nuts.
+ja-JP:
+  name: 即席シリアル、小麦とブラン、ナッツとフルーツ入り加糖タイプ
+  aliases:
+    - ブランシリアル
+    - フルーツ＆ナッツシリアル
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - 輸入食品コーナーまたはシリアルコーナーで販売されていることが多いです。
+    - ケロッグやポストなどのブランシリアルが代替品として使えます。
+zh-CN:
+  name: 即食麦片，小麦麸皮，预加糖并含坚果和水果
+  aliases:
+    - 麸皮麦片
+    - 坚果水果麦片
+    - 即食谷物早餐
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的早餐麦片区可以找到。
+    - 也可在进口食品区或线上购买到品种更丰富的此类产品。

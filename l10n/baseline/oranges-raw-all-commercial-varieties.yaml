@@ -1,0 +1,38 @@
+fdc_id: 169097
+slug: oranges-raw-all-commercial-varieties
+description: Oranges, raw, all commercial varieties
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - orange
+    - navel orange
+    - Valencia orange
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section year-round; navel oranges peak in winter,
+      Valencia in summer.
+ja-JP:
+  name: オレンジ、生、全商業品種
+  aliases:
+    - オレンジ
+    - ネーブルオレンジ
+    - バレンシアオレンジ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。国産みかんの代替としても使えます。
+zh-CN:
+  name: 橙子，生，所有商业品种
+  aliases:
+    - 橙子
+    - 脐橙
+    - 甜橙
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 超市水果区常年有售，脐橙冬季最为常见。

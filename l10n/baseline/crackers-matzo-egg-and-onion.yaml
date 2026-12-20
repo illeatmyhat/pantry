@@ -1,0 +1,40 @@
+fdc_id: 172812
+slug: crackers-matzo-egg-and-onion
+description: Crackers, matzo, egg and onion
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - egg and onion matzo
+    - egg onion matzah
+    - egg onion matzo crackers
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found in the Jewish/kosher foods aisle at most supermarkets, especially
+      around Passover season.
+    - Egg matzo varieties are widely available; onion-flavored versions may
+      require a larger store or kosher market.
+ja-JP:
+  name: クラッカー、マッツォ、エッグ＆オニオン
+  aliases:
+    - エッグオニオンマッツォ
+    - ユダヤ教の種なしクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - コーシャ食品を扱う輸入食品店やインターナショナルスーパーで取り扱いがあります。
+    - 見つからない場合はオンライン購入が確実です。
+zh-CN:
+  name: 薄脆饼干，无酵饼（马扎），鸡蛋葱味
+  aliases:
+    - 葱香鸡蛋马扎饼
+    - 犹太无酵薄饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或专门的犹太食品店找到，逾越节前后供应量较多。
+    - 也可通过跨境电商购买。

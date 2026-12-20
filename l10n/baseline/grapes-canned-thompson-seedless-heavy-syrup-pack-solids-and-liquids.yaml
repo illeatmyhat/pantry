@@ -1,0 +1,40 @@
+fdc_id: 174685
+slug: grapes-canned-thompson-seedless-heavy-syrup-pack-solids-and-liquids
+description: Grapes, canned, thompson seedless, heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned grapes
+    - Thompson seedless grapes in syrup
+    - grapes in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle alongside peaches, pears, and fruit
+      cocktail.
+    - Less common than other canned fruits; if your store doesn't carry it,
+      check online retailers.
+ja-JP:
+  name: ぶどう、缶詰、トンプソン・シードレス、ヘビーシロップ漬け、固形分および液汁込み
+  aliases:
+    - 缶詰ぶどう
+    - シロップ漬けぶどう
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 国内のスーパーでは缶詰ぶどうの取り扱いは少なく、輸入食品店やネット通販での購入が現実的です。
+    - フルーツカクテル缶で代用できる場合があります。
+zh-CN:
+  name: 葡萄，罐装，汤普森无籽葡萄，浓糖浆，固体和液体
+  aliases:
+    - 罐装葡萄
+    - 糖水葡萄罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区找到，常与糖水桃、糖水梨等水果罐头放在一起。
+    - 国内糖水葡萄罐头品种较少，如买不到可用糖水樱桃或什锦水果罐头代替。

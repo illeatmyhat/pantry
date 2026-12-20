@@ -1,0 +1,34 @@
+fdc_id: 171282
+slug: whey-sweet-fluid
+description: Whey, sweet, fluid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - liquid whey
+    - sweet whey
+    - fresh whey
+  errand: null
+  notes:
+    - Fluid sweet whey is a byproduct of cheese-making and is not sold at
+      retail; it is an industrial/food-service ingredient only.
+    - Powdered sweet whey is available at specialty or online retailers if you
+      need a consumer substitute.
+ja-JP:
+  name: ホエイ（乳清）、スイート、液状
+  aliases:
+    - 液状ホエイ
+    - スイートホエイ（液体）
+  errand: null
+  notes:
+    - 液状のスイートホエイはチーズ製造の副産物であり、一般小売では販売されていません。
+    - 粉末タイプのホエイパウダーであれば業務用食材店やオンラインで入手可能です。
+zh-CN:
+  name: 乳清、甜性、液态
+  aliases:
+    - 液态甜乳清
+    - 鲜乳清
+  errand: null
+  notes:
+    - 液态甜乳清是奶酪生产的副产品，不在零售渠道销售，属于工业/食品加工原料。
+    - 如需替代，可在网上或进口食品店购买乳清粉（甜性）。

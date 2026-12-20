@@ -1,0 +1,39 @@
+fdc_id: 171954
+slug: fish-cisco-smoked
+description: Fish, cisco, smoked
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - smoked cisco
+    - smoked lake herring
+    - smoked chub
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the smoked-fish counter of well-stocked or Great Lakes-area
+      markets; otherwise order online.
+    - Smoked whitefish or smoked trout are common substitutes.
+ja-JP:
+  name: 魚、シスコ（コレゴヌス）、燻製
+  aliases:
+    - シスコの燻製
+    - スモークシスコ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食材店や通販で探す必要があります。
+    - スモークしたニシンやマス類で代用できます。
+zh-CN:
+  name: 鱼、北鲑（白鲑/湖鲱）、烟熏
+  aliases:
+    - 烟熏白鲑
+    - 熏湖鲱
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内基本无售，需通过进口食品渠道或跨境电商购买。
+    - 可用烟熏鲱鱼或烟熏鳟鱼替代。

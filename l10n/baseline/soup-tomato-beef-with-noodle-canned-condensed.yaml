@@ -1,0 +1,38 @@
+fdc_id: 171160
+slug: soup-tomato-beef-with-noodle-canned-condensed
+description: Soup, tomato beef with noodle, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato beef noodle soup
+    - canned tomato beef soup
+    - condensed beef noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with one can of water before
+      serving.
+    - Less common than plain tomato or chicken noodle varieties; check a
+      well-stocked supermarket.
+ja-JP:
+  name: スープ、トマトビーフ入りヌードル、缶詰、濃縮タイプ
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることがあります。
+    - 国内では同種の缶詰スープの流通は少ないため、オンライン購入が確実です。
+zh-CN:
+  name: 汤，番茄牛肉面条汤，罐装，浓缩型
+  aliases:
+    - 番茄牛肉面汤罐头
+    - 浓缩番茄牛肉汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类美式浓缩罐头汤在国内普通超市较难找到，可前往进口商品超市或通过跨境电商购买。
+    - 食用前需加等量清水稀释。

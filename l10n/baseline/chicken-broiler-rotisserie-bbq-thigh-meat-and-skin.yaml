@@ -1,0 +1,35 @@
+fdc_id: 171127
+slug: chicken-broiler-rotisserie-bbq-thigh-meat-and-skin
+description: Chicken, broiler, rotisserie, BBQ, thigh, meat and skin
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken thigh
+    - BBQ rotisserie chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold hot/ready-to-eat in the deli or prepared foods area of most
+      supermarkets.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー、もも肉、肉と皮
+  aliases:
+    - ロティサリーチキン
+    - ローストチキン もも
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで温かい状態で売られていることが多いです。
+zh-CN:
+  name: 鸡肉，肉用仔鸡，旋转烤，烧烤味，鸡腿，带肉带皮
+  aliases:
+    - 烤鸡腿
+    - 旋转烤鸡
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 多在超市熟食区现做现卖，温热即食。

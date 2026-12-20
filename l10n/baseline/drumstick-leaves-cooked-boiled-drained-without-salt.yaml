@@ -1,0 +1,37 @@
+fdc_id: 168417
+slug: drumstick-leaves-cooked-boiled-drained-without-salt
+description: Drumstick leaves, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - moringa leaves
+    - horseradish tree leaves
+    - ben tree leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen moringa leaves at Indian, African, or Filipino
+      grocery stores. Dried moringa leaf powder is more widely available online.
+ja-JP:
+  name: ドラムスティックの葉、調理済み、茹で、水切り、塩なし
+  aliases:
+    - モリンガの葉
+    - ワサビノキの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - インド食材店やアジア系食材店で生の葉や冷凍品が見つかることがあります。乾燥パウダーはオンラインで入手しやすいです。
+zh-CN:
+  name: 辣木叶，熟，煮沸，沥水，不加盐
+  aliases:
+    - 辣木叶
+    - 鼓槌树叶
+    - 莫林加叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜辣木叶在东南亚或南亚食材店较易找到，大型进口超市偶尔有售。干燥辣木粉在网上更容易购买。

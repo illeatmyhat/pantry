@@ -1,0 +1,41 @@
+fdc_id: 169691
+slug: gelatin-desserts-dry-mix-with-added-ascorbic-acid-sodium-citrate-and-salt
+description: Gelatin desserts, dry mix, with added ascorbic acid, sodium-citrate and salt
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - Jell-O mix
+    - gelatin mix
+    - flavored gelatin
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or dessert aisle near pudding mixes and Jell-O
+      products.
+    - Plain or flavored versions are widely available; check the baking aisle
+      for both regular and sugar-free options.
+ja-JP:
+  name: ゼラチンデザート、粉末ミックス、アスコルビン酸・クエン酸ナトリウム・塩添加
+  aliases:
+    - ゼリーの素
+    - ゼラチンミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーやデザートミックスの棚に置かれていることが多いです。
+    - 寒天やアガーの粉末ミックスで代用できる場合もあります。
+zh-CN:
+  name: 明胶甜点，干粉混合物，添加抗坏血酸、柠檬酸钠和盐
+  aliases:
+    - 果冻粉
+    - 啫喱粉
+    - 明胶粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区或甜点冲调区可以找到。
+    - 也可在网上购买进口品牌果冻粉，口味和品种更丰富。

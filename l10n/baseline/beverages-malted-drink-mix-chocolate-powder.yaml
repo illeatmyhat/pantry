@@ -1,0 +1,39 @@
+fdc_id: 174866
+slug: beverages-malted-drink-mix-chocolate-powder
+description: Beverages, malted drink mix, chocolate, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate malt powder
+    - malted chocolate drink mix
+    - chocolate Ovaltine-style mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Usually found near hot cocoa mixes or powdered drink mixes in the beverage
+      aisle.
+    - Common brands include Ovaltine; can also be found near baking supplies in
+      some stores.
+ja-JP:
+  name: 飲料、麦芽飲料ミックス、チョコレート、粉末
+  aliases:
+    - チョコレートモルトドリンク
+    - 麦芽チョコレートパウダー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。国内ではオバルティン類似品はあまり流通していません。
+zh-CN:
+  name: 饮料，麦芽饮料混合粉，巧克力，粉末
+  aliases:
+    - 巧克力麦芽粉
+    - 巧克力麦乳精
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市饮料冲调区或固体饮料区可以找到。
+    - 麦乳精在国内有一定市场，部分超市有售。

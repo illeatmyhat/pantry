@@ -1,0 +1,39 @@
+fdc_id: 172448
+slug: tofu-firm-prepared-with-calcium-sulfate-and-magnesium-chloride-nigari
+description: Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - firm tofu
+    - extra-firm tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Sold refrigerated in the produce or natural foods section, packed in water.
+    - Silken tofu is a softer substitute; extra-firm works well for frying or
+      grilling.
+ja-JP:
+  name: 豆腐、木綿、硫酸カルシウムと塩化マグネシウム（にがり）で凝固
+  aliases:
+    - 木綿豆腐
+    - もめん豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーに常備されています。
+    - 絹ごし豆腐より水分が少なく、炒め物や揚げ出し豆腐に向いています。
+zh-CN:
+  name: 豆腐，老豆腐，以硫酸钙和氯化镁（盐卤）凝固制成
+  aliases:
+    - 北豆腐
+    - 老豆腐
+    - 硬豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区冷藏柜可购得，通常散装或袋装出售。
+    - 适合煎、炖、红烧等烹饪方式，嫩豆腐可作为较软的替代品。

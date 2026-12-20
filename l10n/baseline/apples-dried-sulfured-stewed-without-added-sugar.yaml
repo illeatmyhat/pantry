@@ -1,0 +1,35 @@
+fdc_id: 171692
+slug: apples-dried-sulfured-stewed-without-added-sugar
+description: Apples, dried, sulfured, stewed, without added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried apples
+    - sulfured dried apples, stewed
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for sulfured dried apples in the dried fruit aisle; stew them at home
+      with water. Fresh or unsulfured dried apples can substitute if sulfured
+      variety is unavailable.
+ja-JP:
+  name: リンゴ、乾燥、亜硫酸処理、煮たもの、砂糖不使用
+  aliases:
+    - ドライアップル（亜硫酸処理）
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 亜硫酸処理のドライアップルはスーパーのドライフルーツ売り場で見つかります。自宅で水で煮て仕上げてください。
+zh-CN:
+  name: 苹果，干燥，亚硫酸盐处理，炖煮，不加糖
+  aliases:
+    - 炖干苹果
+    - 硫磺熏制干苹果
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 亚硫酸盐处理的苹果干可在超市干货区或干果区找到，买回后加水炖煮即可。如无亚硫酸盐处理款，可用普通苹果干代替。

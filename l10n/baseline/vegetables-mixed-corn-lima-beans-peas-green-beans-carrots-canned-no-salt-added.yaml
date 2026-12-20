@@ -1,0 +1,40 @@
+fdc_id: 169085
+slug: vegetables-mixed-corn-lima-beans-peas-green-beans-carrots-canned-no-salt-added
+description: Vegetables, mixed (corn, lima beans, peas, green beans, carrots)
+  canned, no salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - mixed vegetables
+    - canned mixed veggies
+    - no-salt-added mixed vegetables
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle; look for labels marked 'no salt
+      added' or 'low sodium'.
+    - Frozen mixed vegetables are a common substitute with similar convenience.
+ja-JP:
+  name: 野菜ミックス（コーン、ライマビーン、グリーンピース、インゲン、にんじん）缶詰、食塩無添加
+  aliases:
+    - ミックスベジタブル缶詰
+    - 野菜ミックス缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで販売されていますが、食塩無添加タイプは取り扱いが限られる場合があります。
+    - 冷凍ミックスベジタブルで代用できます。
+zh-CN:
+  name: 混合蔬菜（玉米、利马豆、豌豆、四季豆、胡萝卜）罐头，不加盐
+  aliases:
+    - 什锦蔬菜罐头
+    - 混合蔬菜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，注意选择标注'无盐添加'的产品。
+    - 冷冻什锦蔬菜是常见的替代品，口感相近。

@@ -1,0 +1,40 @@
+fdc_id: 174271
+slug: soybeans-mature-cooked-boiled-without-salt
+description: Soybeans, mature cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - cooked soybeans
+    - boiled soybeans
+    - edamame (mature)
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or dried soybeans in the bean/legume aisle; dried must be
+      soaked and boiled before use.
+    - Canned soybeans are less common than other canned beans — check a natural
+      foods or international section if not in the main bean aisle.
+ja-JP:
+  name: 大豆、成熟、調理済み、ゆで、塩なし
+  aliases:
+    - ゆで大豆
+    - 煮大豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 水煮大豆の缶詰やパウチ品がスーパーの缶詰コーナーや豆製品コーナーで入手できます。
+    - 乾燥大豆を購入して自宅でゆでることも一般的です。
+zh-CN:
+  name: 大豆，成熟，煮熟，水煮，不加盐
+  aliases:
+    - 煮黄豆
+    - 水煮大豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 超市罐头区可找到水煮大豆罐头，也可在粮油干货区购买干黄豆自行煮制。
+    - 干黄豆需提前浸泡8小时以上再煮，可作为罐装大豆的替代。

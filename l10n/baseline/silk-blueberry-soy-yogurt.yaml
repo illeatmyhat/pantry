@@ -1,0 +1,35 @@
+fdc_id: 173781
+slug: silk-blueberry-soy-yogurt
+description: SILK Blueberry soy yogurt
+category: Legumes and Legume Products
+brand: SILK
+en-US:
+  aliases:
+    - blueberry soy yogurt
+    - Silk soy yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or plant-based yogurt section near regular
+      yogurts.
+ja-JP:
+  name: SILK ブルーベリー大豆ヨーグルト
+  aliases:
+    - 豆乳ヨーグルト
+    - ソイヨーグルト
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 豆乳ヨーグルトは一般のスーパーの冷蔵ヨーグルト売り場にあることもあるが、このブランドは輸入食品店やオンラインで探すのが確実。
+zh-CN:
+  name: SILK 蓝莓豆酸奶
+  aliases:
+    - 豆酸奶
+    - 植物酸奶
+  errand:
+    store: online
+    section: dairy
+  notes:
+    - 国产豆酸奶较少，进口品牌多通过进口超市或电商购买，存放在冷藏酸奶区。

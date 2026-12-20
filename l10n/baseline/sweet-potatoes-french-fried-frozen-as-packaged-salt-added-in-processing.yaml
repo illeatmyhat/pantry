@@ -1,0 +1,38 @@
+fdc_id: 167606
+slug: sweet-potatoes-french-fried-frozen-as-packaged-salt-added-in-processing
+description: Sweet Potatoes, french fried, frozen as packaged, salt added in processing
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet potato fries
+    - frozen sweet potato fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato/vegetable section alongside regular french
+      fries.
+    - Check the frozen fries aisle; some stores stock them year-round.
+ja-JP:
+  name: サツマイモ、フレンチフライ、冷凍（パッケージのまま）、製造過程で食塩添加
+  aliases:
+    - 冷凍スイートポテトフライ
+    - さつまいもフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのフライドポテト売り場付近に置かれていることが多いです。
+    - 輸入食品を扱うスーパーでも取り扱いがある場合があります。
+zh-CN:
+  name: 红薯，法式薯条，冷冻（原包装），加工中加盐
+  aliases:
+    - 冷冻红薯条
+    - 冷冻地瓜条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市冷冻食品区的薯条/冷冻蔬菜货架上可以找到。
+    - 部分超市可能不常备，可在进口超市或网购平台购买。

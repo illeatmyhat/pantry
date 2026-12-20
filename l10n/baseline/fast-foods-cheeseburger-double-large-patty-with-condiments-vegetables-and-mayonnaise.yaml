@@ -1,0 +1,23 @@
+fdc_id: 172083
+slug: fast-foods-cheeseburger-double-large-patty-with-condiments-vegetables-and-mayonnaise
+description: Fast Foods, cheeseburger; double, large patty; with condiments,
+  vegetables and mayonnaise
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - double cheeseburger
+  errand: null
+  notes: []
+ja-JP:
+  name: ファストフード、チーズバーガー、ダブル、大型パティ、調味料・野菜・マヨネーズ入り
+  aliases:
+    - ダブルチーズバーガー
+  errand: null
+  notes: []
+zh-CN:
+  name: 快餐、芝士汉堡、双层、大肉饼、含调味料、蔬菜及蛋黄酱
+  aliases:
+    - 双层芝士汉堡
+  errand: null
+  notes: []

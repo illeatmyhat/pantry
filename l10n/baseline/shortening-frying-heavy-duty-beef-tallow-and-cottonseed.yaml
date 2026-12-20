@@ -1,0 +1,40 @@
+fdc_id: 173567
+slug: shortening-frying-heavy-duty-beef-tallow-and-cottonseed
+description: Shortening frying (heavy duty), beef tallow and cottonseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - beef tallow frying shortening
+    - heavy duty frying fat
+    - tallow-cottonseed shortening
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - This commercial-grade frying shortening is rarely sold at retail; look for
+      it at restaurant supply stores or specialty food distributors.
+    - Lard or all-vegetable shortening can substitute for home frying
+      applications.
+ja-JP:
+  name: ショートニング・フライ用（業務用）、牛脂とコットンシード油
+  aliases:
+    - 業務用フライ用ショートニング
+    - 牛脂ショートニング
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用の配合ショートニングで、一般のスーパーでの取り扱いはほぼなく、業務用食材通販での購入が現実的です。
+    - 家庭での代替品としてはラードや植物性ショートニングが使えます。
+zh-CN:
+  name: 起酥油·油炸用（重型商用），牛脂与棉籽油
+  aliases:
+    - 商用炸油起酥油
+    - 牛油棉籽油炸用起酥油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为商用重型炸用起酥油，零售超市基本无售，建议通过餐饮食材电商渠道购买。
+    - 家庭烹饪可用猪油或普通植物起酥油代替。

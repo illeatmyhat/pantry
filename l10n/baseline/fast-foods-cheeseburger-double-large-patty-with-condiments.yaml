@@ -1,0 +1,26 @@
+fdc_id: 173320
+slug: fast-foods-cheeseburger-double-large-patty-with-condiments
+description: Fast foods, cheeseburger; double, large patty; with condiments
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - double cheeseburger
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、チーズバーガー、ダブル・大きいパティ、調味料付き
+  aliases:
+    - ダブルチーズバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 快餐、芝士汉堡、双层大肉饼、加调味料
+  aliases:
+    - 双层芝士汉堡
+    - 双层吉士汉堡
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，零售商店不出售。

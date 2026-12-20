@@ -1,0 +1,40 @@
+fdc_id: 173192
+slug: alcoholic-beverage-wine-table-red-zinfandel
+description: Alcoholic Beverage, wine, table, red, Zinfandel
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Zinfandel
+    - red Zinfandel
+    - Zin
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets, wine shops, and liquor
+      stores.
+    - Look for bottles labeled 'Zinfandel' — not to be confused with White
+      Zinfandel, which is a rosé.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、ジンファンデル
+  aliases:
+    - ジンファンデル
+    - 赤ワイン（ジンファンデル）
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入ワインを扱う酒屋やデパ地下のワインコーナーで見つかります。
+    - カリフォルニア産が主流で、一部の大型スーパーでも取り扱いがあります。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、红葡萄酒、仙粉黛
+  aliases:
+    - 仙粉黛红葡萄酒
+    - 金粉黛红酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 可在进口超市、大型商超的进口红酒区或电商平台购买。
+    - 仙粉黛在国内较为小众，线上渠道选择更丰富。

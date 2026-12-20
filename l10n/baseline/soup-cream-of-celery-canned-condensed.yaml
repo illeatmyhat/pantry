@@ -1,0 +1,35 @@
+fdc_id: 171540
+slug: soup-cream-of-celery-canned-condensed
+description: Soup, cream of celery, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of celery soup
+    - condensed celery soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle alongside other condensed soups. Dilute
+      with one can of water or milk before serving.
+ja-JP:
+  name: スープ、セロリのクリームスープ、缶詰、濃縮タイプ
+  aliases:
+    - クリームオブセロリスープ
+    - セロリクリームスープ（缶詰）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや缶詰コーナーで見つかることがあります。国内スーパーでは取り扱いが少ないため、輸入食品店やオンラインでの購入が確実です。
+zh-CN:
+  name: 汤，奶油芹菜汤，罐装，浓缩型
+  aliases:
+    - 奶油芹菜汤罐头
+    - 浓缩芹菜奶油汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见，可在进口超市或跨境电商平台购买。使用前需加等量水或牛奶稀释。

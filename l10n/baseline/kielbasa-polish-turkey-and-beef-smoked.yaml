@@ -1,0 +1,37 @@
+fdc_id: 174607
+slug: kielbasa-polish-turkey-and-beef-smoked
+description: Kielbasa, Polish, turkey and beef, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - turkey kielbasa
+    - Polish sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found with packaged smoked sausages near the hot dogs and lunch meats.
+    - All-beef or pork kielbasa makes an easy substitute.
+ja-JP:
+  name: キルバサ、ポーランド風、七面鳥肉と牛肉、燻製
+  aliases:
+    - ポーリッシュソーセージ
+    - スモークソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのソーセージ売り場で扱われることがある。
+    - 入手しにくい場合は普通のスモークソーセージで代用できる。
+zh-CN:
+  name: 波兰熏肠，火鸡肉与牛肉，烟熏
+  aliases:
+    - 波兰香肠
+    - 熏肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或大型超市的冷藏香肠区。
+    - 买不到时可用普通烟熏香肠替代。

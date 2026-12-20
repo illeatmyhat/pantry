@@ -1,0 +1,39 @@
+fdc_id: 174979
+slug: crackers-melba-toast-wheat
+description: Crackers, melba toast, wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat melba toast
+    - melba crackers
+    - wheat melba rounds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the cracker or snack aisle near other melba toasts and
+      rice cakes.
+    - Plain melba toast or wheat crackers can substitute in most recipes.
+ja-JP:
+  name: クラッカー、メルバトースト、小麦
+  aliases:
+    - メルバトースト
+    - 薄焼きクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋菓子・クラッカーコーナーで見つかることがあります。
+    - 見つからない場合は薄型の小麦クラッカーで代用できます。
+zh-CN:
+  name: 饼干，梅尔巴吐司，小麦
+  aliases:
+    - 梅尔巴烤片
+    - 小麦薄脆饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型商超的进口食品区可以找到。
+    - 普通小麦薄脆饼干可作为替代品。

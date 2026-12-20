@@ -1,0 +1,30 @@
+fdc_id: 167636
+slug: tamales-navajo
+description: Tamales (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - Navajo tamales
+  errand: null
+  notes:
+    - This is a traditional homemade preparation; it is not sold at retail.
+    - Standard Mexican-style tamales can be found refrigerated or frozen, or at
+      Mexican markets and delis.
+ja-JP:
+  name: タマレス（ナバホ族）
+  aliases:
+    - タマレ
+  errand: null
+  notes:
+    - 伝統的な手作り料理で、市販はされていません。
+    - 一般的なメキシコ風タマレは冷凍品や輸入食材店で見つかることがあります。
+zh-CN:
+  name: 塔玛利（纳瓦霍族）
+  aliases:
+    - 玉米粽
+    - 塔玛利
+  errand: null
+  notes:
+    - 这是传统手工食品，零售商店一般不出售。
+    - 常见的墨西哥式塔玛利可在进口超市或冷冻区偶尔找到。

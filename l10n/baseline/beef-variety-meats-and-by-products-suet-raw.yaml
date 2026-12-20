@@ -1,0 +1,40 @@
+fdc_id: 170193
+slug: beef-variety-meats-and-by-products-suet-raw
+description: Beef, variety meats and by-products, suet, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef suet
+    - raw beef fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask at the butcher counter; markets that grind their own beef often have
+      suet or trimmings.
+    - If unavailable, rendered tallow or beef fat trimmings can substitute.
+ja-JP:
+  name: 牛肉、内臓および副生物、ケンネ脂（腎臓周りの脂肪）、生
+  aliases:
+    - 牛脂
+    - ケンネ脂
+    - ヘット
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店で頼むと無料か安価で分けてもらえることが多い。
+    - スーパーでは小さな牛脂の塊が精肉売り場に置かれていることもある。
+zh-CN:
+  name: 牛肉，杂碎及副产品，板油（肾周脂肪），生
+  aliases:
+    - 牛板油
+    - 牛油（生）
+    - 牛脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可到肉摊或菜市场向卖牛肉的摊主索要或购买。
+    - 如买不到可用牛肉肥膘或熬好的牛油替代。

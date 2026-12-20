@@ -1,0 +1,41 @@
+fdc_id: 167766
+slug: maraschino-cherries-canned-drained
+description: Maraschino cherries, canned, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - maraschino cherries
+    - cocktail cherries
+    - jar cherries
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Usually found in the canned fruit or baking aisle; also sold in jars near
+      cocktail mixers.
+    - No real substitute, but fresh cherries with a little sugar work for
+      garnishing.
+ja-JP:
+  name: マラスキーノチェリー、缶詰、固形分のみ
+  aliases:
+    - マラスキーノチェリー
+    - カクテルチェリー
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや製菓材料売り場で見つかることが多いです。
+    - カクテルやケーキのトッピング用として販売されています。
+zh-CN:
+  name: 马拉斯奇诺樱桃，罐装，沥干固形物
+  aliases:
+    - 糖渍樱桃
+    - 鸡尾酒樱桃
+    - 马拉斯金诺樱桃
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 通常在超市进口食品区或烘焙材料区可以找到。
+    - 也可在大型商超的鸡尾酒调酒材料区找到。

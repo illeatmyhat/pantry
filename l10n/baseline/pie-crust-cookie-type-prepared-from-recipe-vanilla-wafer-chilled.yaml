@@ -1,0 +1,40 @@
+fdc_id: 172813
+slug: pie-crust-cookie-type-prepared-from-recipe-vanilla-wafer-chilled
+description: Pie crust, cookie-type, prepared from recipe, vanilla wafer, chilled
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - vanilla wafer pie crust
+    - cookie crust
+    - vanilla wafer crust
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Pre-made cookie-type crusts are sold in the baking aisle; you can also
+      make one at home by crushing vanilla wafers and mixing with butter.
+    - Look near the graham cracker crusts in the baking aisle.
+ja-JP:
+  name: パイクラスト、クッキータイプ、レシピから手作り、バニラウエハース、冷蔵
+  aliases:
+    - バニラウエハースのパイ生地
+    - クッキークラスト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではバニラウエハースを使ったパイクラストはあまり一般的でなく、製菓材料店や輸入食品店で材料を揃えて手作りするのが現実的です。
+    - グラハムクラッカークラストで代用できる場合もあります。
+zh-CN:
+  name: 派皮，饼干型，按食谱自制，香草威化饼干，冷藏
+  aliases:
+    - 香草威化饼干派皮
+    - 饼干底
+    - 威化饼干饼底
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 大型超市烘焙区通常有售香草威化饼干，可自行压碎加黄油制作饼底。
+    - 预制饼干派皮在部分进口超市或网购平台也可找到。

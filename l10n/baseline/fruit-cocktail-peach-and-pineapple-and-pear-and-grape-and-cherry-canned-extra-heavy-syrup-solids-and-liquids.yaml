@@ -1,0 +1,43 @@
+fdc_id: 173029
+slug: fruit-cocktail-peach-and-pineapple-and-pear-and-grape-and-cherry-canned-extra-heavy-syrup-solids-and-liquids
+description: Fruit cocktail, (peach and pineapple and pear and grape and
+  cherry), canned, extra heavy syrup, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in heavy syrup
+    - mixed fruit in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned peaches, pears, and
+      mixed fruits.
+    - Extra heavy syrup has more sugar than standard heavy syrup; light syrup or
+      juice-packed versions are common substitutes.
+ja-JP:
+  name: フルーツカクテル（桃・パイナップル・洋梨・ぶどう・さくらんぼ）、缶詰、超濃厚シロップ漬け、固形分と液汁込み
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+    - フルーツポンチ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで「フルーツカクテル」として販売されています。
+    - シロップの濃さが異なる製品も多いため、購入時に「エクストラヘビーシロップ」表記を確認してください。
+zh-CN:
+  name: 什锦水果鸡尾酒（桃子、菠萝、梨、葡萄和樱桃），罐装，超浓糖浆，固体与液体
+  aliases:
+    - 罐头什锦水果
+    - 水果罐头
+    - 什锦水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，通常与其他水果罐头摆放在一起。
+    - 超浓糖浆含糖量较高，可用普通糖浆或果汁浸泡的什锦水果罐头代替。

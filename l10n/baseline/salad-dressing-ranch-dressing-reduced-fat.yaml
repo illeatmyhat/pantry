@@ -1,0 +1,39 @@
+fdc_id: 173593
+slug: salad-dressing-ranch-dressing-reduced-fat
+description: Salad dressing, ranch dressing, reduced fat
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light ranch dressing
+    - reduced fat ranch
+    - low-fat ranch
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside regular ranch and other salad
+      dressings.
+    - Refrigerated versions also exist near the produce section.
+ja-JP:
+  name: サラダドレッシング、ランチドレッシング、低脂肪
+  aliases:
+    - ランチドレッシング（低脂肪）
+    - ライトランチ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内ではシーザーや和風ドレッシングが一般的な代替品です。
+zh-CN:
+  name: 沙拉酱，牧场口味沙拉酱，低脂
+  aliases:
+    - 低脂牧场沙拉酱
+    - 减脂田园沙拉酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的调味品区找到。
+    - 国内超市一般不售此类产品，可用千岛酱或凯撒酱替代。

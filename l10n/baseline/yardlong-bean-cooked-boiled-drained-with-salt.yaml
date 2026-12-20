@@ -1,0 +1,41 @@
+fdc_id: 169359
+slug: yardlong-bean-cooked-boiled-drained-with-salt
+description: Yardlong bean, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - long bean
+    - asparagus bean
+    - Chinese long bean
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find these at Asian grocery stores, usually sold in bundles in the produce
+      section.
+    - Green beans can substitute in most recipes.
+ja-JP:
+  name: ササゲ（じゅうろくささげ）、調理済み、茹で、水切り、塩味
+  aliases:
+    - ジュウロクササゲ
+    - ロングビーン
+    - ささげ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - アジア系スーパーや一般スーパーの野菜売り場で購入できます。
+    - 代替品としてインゲンが使えます。
+zh-CN:
+  name: 豇豆，熟制，水煮，沥水，加盐
+  aliases:
+    - 长豇豆
+    - 豆角
+    - 长豆角
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 普通超市的蔬菜区即可购买，通常按捆销售。
+    - 可用普通四季豆代替。

@@ -1,0 +1,38 @@
+fdc_id: 175185
+slug: beans-baked-canned-with-pork
+description: Beans, baked, canned, with pork
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - pork and beans
+    - baked beans with pork
+    - canned baked beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other canned beans and soups.
+    - Plain canned baked beans without pork can substitute if avoiding meat.
+ja-JP:
+  name: インゲン豆、ベイクドビーンズ、缶詰、豚肉入り
+  aliases:
+    - ポーク＆ビーンズ
+    - ベイクドビーンズ（豚肉入り）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内のスーパーでは見つけにくいため、オンラインショップも活用できます。
+zh-CN:
+  name: 豆子，烤豆，罐装，含猪肉
+  aliases:
+    - 猪肉烤豆罐头
+    - 茄汁猪肉豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商平台购买。
+    - 国内常见的茄汁黄豆罐头可作为替代品。

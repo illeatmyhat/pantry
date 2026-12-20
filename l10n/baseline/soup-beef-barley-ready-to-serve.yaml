@@ -1,0 +1,38 @@
+fdc_id: 174073
+slug: soup-beef-barley-ready-to-serve
+description: Soup, beef barley, ready to serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef barley soup
+    - beef and barley soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned/jarred soup aisle; also available in shelf-stable
+      cartons or microwaveable cups.
+    - Homestyle versions may be in the refrigerated deli soup section.
+ja-JP:
+  name: スープ、ビーフバーリー（牛肉と大麦）、即食タイプ
+  aliases:
+    - ビーフ大麦スープ
+    - 牛肉と大麦のスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで缶詰または紙パック入りが入手できます。
+    - 国内では類似品が少ないため、オンラインショッピングも選択肢の一つです。
+zh-CN:
+  name: 汤，牛肉大麦汤，即食型
+  aliases:
+    - 牛肉大麦汤
+    - 即食牛肉麦仁汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市罐头食品区可以找到进口品牌的即食牛肉大麦汤。
+    - 也可通过跨境电商购买更多品牌选择。

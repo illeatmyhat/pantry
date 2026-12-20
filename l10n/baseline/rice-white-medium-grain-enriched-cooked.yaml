@@ -1,0 +1,42 @@
+fdc_id: 168880
+slug: rice-white-medium-grain-enriched-cooked
+description: Rice, white, medium-grain, enriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cooked white rice
+    - medium-grain white rice
+    - steamed white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find uncooked medium-grain white rice in the rice aisle; also sold
+      pre-cooked in pouches or frozen.
+    - Short-grain sushi rice is the closest substitute if medium-grain is
+      unavailable.
+ja-JP:
+  name: 白米・中粒種・強化米・炊飯済み
+  aliases:
+    - ご飯
+    - 白ご飯
+    - うるち米（炊いたもの）
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 精米売り場で中粒種（うるち米）として販売されています。
+    - チルドや冷凍のパックご飯でも手軽に購入できます。
+zh-CN:
+  name: 白米、中粒、强化米、熟制
+  aliases:
+    - 白米饭
+    - 中粒白米
+    - 蒸米饭
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区可购买中粒白米，也可在速食区找到即食袋装米饭。
+    - 若无中粒米，可用普通圆粒粳米代替。

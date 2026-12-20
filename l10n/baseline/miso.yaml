@@ -1,0 +1,39 @@
+fdc_id: 172442
+slug: miso
+description: Miso
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - miso paste
+    - miso
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Find it in the international or Asian foods aisle; refrigerated versions
+      are also stocked near tofu in the produce or refrigerated section.
+    - White (shiro), red (aka), and mixed (awase) are the most common varieties.
+ja-JP:
+  name: 味噌
+  aliases:
+    - みそ
+    - お味噌
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーまたは冷蔵の漬物・味噌コーナーに置かれています。
+    - 白味噌・赤味噌・合わせ味噌など多種類が市販されています。
+zh-CN:
+  name: 味噌
+  aliases:
+    - 日本豆酱
+    - 味增
+    - みそ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般超市的调味品区或进口食品区可找到，日系超市更为齐全。
+    - 可用国产黄豆酱或豆瓣酱作为替代，但风味有所不同。

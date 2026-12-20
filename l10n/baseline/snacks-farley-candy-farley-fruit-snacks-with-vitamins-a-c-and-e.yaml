@@ -1,0 +1,37 @@
+fdc_id: 168811
+slug: snacks-farley-candy-farley-fruit-snacks-with-vitamins-a-c-and-e
+description: Snacks, FARLEY CANDY, FARLEY Fruit Snacks, with vitamins A, C, and E
+category: Snacks
+brand: Farley's
+en-US:
+  aliases:
+    - fruit snacks
+    - gummy fruit snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or candy aisle, often near granola bars and kids'
+      snacks.
+ja-JP:
+  name: スナック菓子、FARLEY CANDY、FARLEY フルーツスナック、ビタミンA・C・E入り
+  aliases:
+    - フルーツグミ
+    - フルーツスナック
+  errand:
+    store: online
+    section: international
+  notes:
+    - アメリカ系の輸入グミで、輸入食品店や通販で見つかることがあります。
+    - 国産のフルーツグミで代用できます。
+zh-CN:
+  name: 零食、FARLEY CANDY、FARLEY 水果软糖、含维生素A、C、E
+  aliases:
+    - 水果软糖
+    - 水果橡皮糖
+  errand:
+    store: online
+    section: international
+  notes:
+    - 美国进口软糖，多见于进口食品店或跨境电商。
+    - 可用国产水果软糖替代。

@@ -1,0 +1,40 @@
+fdc_id: 169711
+slug: rice-white-glutinous-unenriched-cooked
+description: Rice, white, glutinous, unenriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - sticky rice
+    - sweet rice
+    - glutinous rice
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Find dry glutinous rice in the international or Asian foods aisle; cook it
+      yourself at home.
+    - Also available at Asian grocery stores if your supermarket doesn't carry
+      it.
+ja-JP:
+  name: 米、白米、もち米、栄養強化なし、調理済み
+  aliases:
+    - もち米
+    - 糯米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - もち米はスーパーの米売り場で購入できます。
+    - うるち米と間違えないよう「もち米」と表示されたものを選んでください。
+zh-CN:
+  name: 大米，白米，糯米，未强化，熟制
+  aliases:
+    - 糯米
+    - 江米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 糯米在超市粮油区可购买，需自行蒸煮。
+    - 也可在粮油专卖店找到散装糯米。

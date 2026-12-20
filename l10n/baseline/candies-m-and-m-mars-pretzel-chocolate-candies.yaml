@@ -1,0 +1,35 @@
+fdc_id: 170678
+slug: candies-m-and-m-mars-pretzel-chocolate-candies
+description: Candies, M&M MARS Pretzel Chocolate Candies
+category: Sweets
+brand: M&M's
+en-US:
+  aliases:
+    - M&M's Pretzel
+    - pretzel M&M's
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other M&M's varieties.
+ja-JP:
+  name: キャンディー、M&M マース プレッツェル入りチョコレートキャンディー
+  aliases:
+    - プレッツェルM&M's
+    - M&M'sプレッツェル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や大型スーパーの輸入菓子コーナーで見かけることがあります。
+    - 入手しにくい場合はオンラインで購入できます。
+zh-CN:
+  name: 糖果，M&M玛氏 脆芯（椒盐脆饼）巧克力豆
+  aliases:
+    - 脆心M&M豆
+    - 椒盐脆饼M&M巧克力豆
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这种特定口味在普通超市少见，可在进口超市或跨境电商购买。

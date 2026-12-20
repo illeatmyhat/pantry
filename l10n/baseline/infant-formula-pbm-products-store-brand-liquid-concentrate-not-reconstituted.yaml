@@ -1,0 +1,38 @@
+fdc_id: 172320
+slug: infant-formula-pbm-products-store-brand-liquid-concentrate-not-reconstituted
+description: Infant formula, PBM PRODUCTS, store brand, liquid concentrate, not
+  reconstituted
+category: Baby Foods
+brand: PBM Products
+en-US:
+  aliases:
+    - store brand baby formula
+    - liquid concentrate infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside powdered and ready-to-feed formulas.
+    - Store-brand versions are typically sold under the retailer's own label.
+ja-JP:
+  name: 乳児用調製乳、PBM PRODUCTS、ストアブランド、液体濃縮タイプ、希釈前
+  aliases:
+    - 乳児用ミルク
+    - 液体ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 日本では液体濃縮タイプの乳児用ミルクはほとんど流通しておらず、輸入品を通販で入手することになります。
+    - 国内では粉ミルクや調乳済みの液体ミルクが一般的です。
+zh-CN:
+  name: 婴儿配方奶，PBM PRODUCTS，自有品牌，液体浓缩型，未稀释
+  aliases:
+    - 婴儿配方奶
+    - 浓缩液态配方奶
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内市场以配方奶粉为主，液体浓缩型多需通过跨境电商购买。
+    - 可用同阶段配方奶粉冲调替代。

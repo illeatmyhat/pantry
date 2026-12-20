@@ -1,0 +1,38 @@
+fdc_id: 170065
+slug: vegetables-mixed-canned-drained-solids
+description: Vegetables, mixed, canned, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned mixed vegetables
+    - mixed veggies
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle alongside other canned goods.
+    - Common mix includes carrots, peas, corn, and green beans; a frozen mixed
+      vegetable bag is an easy substitute.
+ja-JP:
+  name: 野菜ミックス、缶詰、固形分のみ
+  aliases:
+    - ミックスベジタブル缶詰
+    - 野菜ミックス缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - 冷凍ミックスベジタブルで代用することも可能です。
+zh-CN:
+  name: 混合蔬菜，罐头，固形物
+  aliases:
+    - 什锦蔬菜罐头
+    - 混合蔬菜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到。
+    - 冷冻什锦蔬菜可作为替代品。

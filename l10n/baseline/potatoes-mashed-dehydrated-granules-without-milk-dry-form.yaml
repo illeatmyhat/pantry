@@ -1,0 +1,37 @@
+fdc_id: 170039
+slug: potatoes-mashed-dehydrated-granules-without-milk-dry-form
+description: Potatoes, mashed, dehydrated, granules without milk, dry form
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - instant mashed potato granules
+    - dehydrated mashed potatoes
+    - potato granules
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dry goods or pasta/rice aisle near boxed potato mixes. Just
+      add water and butter — no milk needed with this variety.
+ja-JP:
+  name: ジャガイモ、マッシュ、脱水、顆粒（ミルクなし）、乾燥状態
+  aliases:
+    - インスタントマッシュポテト顆粒
+    - 乾燥マッシュポテト
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタント食品コーナーや乾物コーナーで見つかります。輸入食品店にも取り扱いがある場合があります。
+zh-CN:
+  name: 土豆，马铃薯泥，脱水，颗粒（不含牛奶），干燥状态
+  aliases:
+    - 速溶土豆泥颗粒
+    - 脱水马铃薯颗粒
+    - 土豆粉
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 通常在速食食品区或干货区可以找到。加水和黄油即可还原成马铃薯泥。

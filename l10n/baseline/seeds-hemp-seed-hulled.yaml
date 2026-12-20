@@ -1,0 +1,42 @@
+fdc_id: 170148
+slug: seeds-hemp-seed-hulled
+description: Seeds, hemp seed, hulled
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - hemp hearts
+    - hulled hemp seeds
+    - shelled hemp seeds
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the natural/health foods aisle or near nuts and seeds;
+      also stocked at health food stores.
+    - Good substitute for sunflower seeds or sesame seeds in salads, smoothies,
+      or granola.
+ja-JP:
+  name: 種子、ヘンプシード（麻の実）、殻なし
+  aliases:
+    - ヘンプハーツ
+    - 麻の実（殻むき）
+    - むき麻の実
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では健康食品専門店や輸入食品店、またはオンラインショップで取り扱いがあります。
+    - チアシードやごまの代替品として使用できます。
+zh-CN:
+  name: 种子，大麻籽，去壳
+  aliases:
+    - 火麻仁
+    - 麻籽仁
+    - 去壳大麻籽
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在大型超市的健康食品区或五谷杂粮区可以找到，部分地区也可在网上购买。
+    - 可用于代替芝麻或葵花籽，适合加入沙拉、酸奶或燕麦片中。

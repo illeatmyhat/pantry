@@ -1,0 +1,41 @@
+fdc_id: 174090
+slug: rolls-hamburger-or-hot-dog-whole-wheat
+description: Rolls, hamburger or hot dog, whole wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat hamburger buns
+    - whole wheat hot dog buns
+    - whole grain buns
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside standard white buns; look for '100%
+      whole wheat' on the label for the most nutritious option.
+    - Whole wheat buns may be smaller in variety than white; if unavailable,
+      whole grain sandwich rolls are a close substitute.
+ja-JP:
+  name: ロールパン、ハンバーガー用またはホットドッグ用、全粒粉
+  aliases:
+    - 全粒粉バンズ
+    - ホールウィートバンズ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 全粒粉タイプのハンバーガー・ホットドッグ用バンズは一般スーパーでは見つけにくく、輸入食品店や大型スーパーのベーカリーコーナーで探すとよいでしょう。
+    - 代替品として、全粒粉食パンや全粒粉ロールパンを使うこともできます。
+zh-CN:
+  name: 面包卷，汉堡或热狗用，全麦
+  aliases:
+    - 全麦汉堡包
+    - 全麦热狗面包
+    - 全麦小圆面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 全麦汉堡/热狗面包在一般超市较少见，可在进口超市或大型烘焙专区寻找。
+    - 如购买困难，可用全麦吐司或全麦餐包替代。

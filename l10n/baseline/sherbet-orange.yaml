@@ -1,0 +1,36 @@
+fdc_id: 167577
+slug: sherbet-orange
+description: Sherbet, orange
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - orange sherbet
+    - orange sherbert
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside ice cream and sorbet.
+    - Sherbet differs from sorbet in that it contains a small amount of dairy.
+ja-JP:
+  name: シャーベット、オレンジ
+  aliases:
+    - オレンジシャーベット
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで見つかります。
+    - シャーベットは乳成分が少量含まれており、ソルベとは異なります。
+zh-CN:
+  name: 雪芭，橙味
+  aliases:
+    - 橙味雪葩
+    - 橙味果冻冰淇淋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区可找到，与冰淇淋和果汁冰棒相邻。
+    - 雪芭含少量乳制品，与纯果汁冰沙（雪葩）略有不同。

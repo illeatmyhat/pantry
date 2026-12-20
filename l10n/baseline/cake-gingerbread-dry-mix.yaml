@@ -1,0 +1,39 @@
+fdc_id: 172701
+slug: cake-gingerbread-dry-mix
+description: Cake, gingerbread, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gingerbread mix
+    - gingerbread cake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near other cake and quick-bread mixes,
+      especially stocked in fall and winter.
+    - If not available year-round, check online or specialty baking stores in
+      off-season months.
+ja-JP:
+  name: ケーキ、ジンジャーブレッド、ドライミックス
+  aliases:
+    - ジンジャーブレッドミックス
+    - ジンジャーブレッドケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - 国内の製菓材料店でも取り扱いがある場合があります。
+zh-CN:
+  name: 蛋糕，姜饼，干混合粉
+  aliases:
+    - 姜饼蛋糕预拌粉
+    - 姜饼粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 通常在进口超市或烘焙专卖店可以找到。
+    - 也可以通过跨境电商平台购买。

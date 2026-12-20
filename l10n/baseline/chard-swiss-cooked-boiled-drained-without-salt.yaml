@@ -1,0 +1,41 @@
+fdc_id: 170401
+slug: chard-swiss-cooked-boiled-drained-without-salt
+description: Chard, swiss, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Swiss chard
+    - rainbow chard
+    - silverbeet
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh Swiss chard in the produce section and boil or sauté at home; it
+      cooks down significantly in volume.
+    - Spinach or beet greens are close substitutes if Swiss chard is unavailable.
+ja-JP:
+  name: スイスチャード（フダンソウ）、加熱調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - スイスチャード
+    - フダンソウ
+    - カラフルチャード
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - スイスチャードは一般的なスーパーではあまり見かけないため、自然食品店や輸入食材店で探すとよいでしょう。
+    - ほうれん草やビートの葉で代用できます。
+zh-CN:
+  name: 瑞士甜菜，已烹饪，水煮，沥干，不加盐
+  aliases:
+    - 瑞士甜菜
+    - 彩虹甜菜
+    - 莙荙菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或大型会员店的蔬菜区寻找。
+    - 可用菠菜或普通甜菜叶代替。

@@ -1,0 +1,41 @@
+fdc_id: 175240
+slug: beans-cranberry-roman-mature-seeds-cooked-boiled-with-salt
+description: Beans, cranberry (roman), mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - cranberry beans
+    - roman beans
+    - borlotti beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned cranberry beans in the canned goods aisle; dried versions are
+      in the dried beans/legumes section.
+    - Cannellini or pinto beans are common substitutes if cranberry beans are
+      unavailable.
+ja-JP:
+  name: クランベリービーンズ（ローマン）、完熟種子、調理済み、塩ゆで
+  aliases:
+    - ボルロッティビーンズ
+    - クランベリービーン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥豆または缶詰として入手可能です。
+    - 代替品としてはカリオカビーンズや花豆が近い風味です。
+zh-CN:
+  name: 蔓越莓豆（罗马豆），成熟种子，熟制，加盐水煮
+  aliases:
+    - 波罗蒂豆
+    - 蔓越莓豆
+    - 罗曼豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买干豆或罐装产品。
+    - 可用花芸豆或斑豆代替。

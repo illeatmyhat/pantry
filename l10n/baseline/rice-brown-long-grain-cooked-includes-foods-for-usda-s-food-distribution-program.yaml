@@ -1,0 +1,41 @@
+fdc_id: 169704
+slug: rice-brown-long-grain-cooked-includes-foods-for-usda-s-food-distribution-program
+description: Rice, brown, long-grain, cooked (Includes foods for USDA's Food
+  Distribution Program)
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - brown rice
+    - long-grain brown rice
+    - cooked brown rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the rice and grains aisle; also available as microwavable
+      ready-to-heat pouches in the same aisle or frozen section.
+    - Whole-grain white rice or wild rice can substitute in most recipes.
+ja-JP:
+  name: 玄米、長粒種、炊いたもの
+  aliases:
+    - 玄米
+    - 長粒玄米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 精米コーナーや雑穀・健康食品コーナーで乾燥玄米として販売されています。
+    - パックご飯（玄米タイプ）はご飯もの売り場でも見つかります。
+zh-CN:
+  name: 糙米、长粒、熟制
+  aliases:
+    - 糙米
+    - 长粒糙米
+    - 煮熟糙米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可购买干燥长粒糙米，部分超市也有即食糙米饭包装产品。
+    - 可用普通长粒白米或胚芽米代替。

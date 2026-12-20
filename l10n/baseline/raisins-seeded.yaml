@@ -1,0 +1,39 @@
+fdc_id: 168166
+slug: raisins-seeded
+description: Raisins, seeded
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - seeded raisins
+    - muscat raisins
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for seeded raisins in the dried fruit or snack aisle; they are less
+      common than seedless raisins and may require a specialty or natural foods
+      store.
+    - Seedless raisins are a straightforward substitute in most recipes.
+ja-JP:
+  name: レーズン（種あり）
+  aliases:
+    - 種入りレーズン
+    - マスカットレーズン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 種ありレーズンは輸入食材店や製菓材料店で見つかることがあります。
+    - 一般的なスーパーでは種なしレーズンが主流です。
+zh-CN:
+  name: 葡萄干（含籽）
+  aliases:
+    - 有籽葡萄干
+    - 含籽葡萄干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 含籽葡萄干在大型超市的坚果干果区或进口食品区可以找到。
+    - 无籽葡萄干更为常见，可作为替代品。

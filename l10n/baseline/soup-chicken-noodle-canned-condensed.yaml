@@ -1,0 +1,38 @@
+fdc_id: 171543
+slug: soup-chicken-noodle-canned-condensed
+description: Soup, chicken noodle, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken noodle soup
+    - canned chicken noodle soup
+    - condensed chicken noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle; dilute with one can of water before
+      serving.
+    - Available in reduced-sodium and organic varieties at most supermarkets.
+ja-JP:
+  name: スープ、チキンヌードル、缶詰、濃縮タイプ
+  aliases:
+    - チキンヌードルスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。国内では一般的なスーパーでの入手は難しい場合があります。
+    - インターネット通販でも購入可能です。
+zh-CN:
+  name: 汤，鸡肉面条，罐装，浓缩
+  aliases:
+    - 鸡肉面条汤罐头
+    - 浓缩鸡汤面罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员店（如山姆会员店）的进口商品区找到。
+    - 国内普通超市较少见，可通过跨境电商购买。

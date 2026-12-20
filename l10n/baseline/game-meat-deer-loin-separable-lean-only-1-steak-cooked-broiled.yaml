@@ -1,0 +1,37 @@
+fdc_id: 172604
+slug: game-meat-deer-loin-separable-lean-only-1-steak-cooked-broiled
+description: Game meat, deer, loin, separable lean only, 1" steak, cooked, broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - venison loin
+    - venison steak
+    - deer loin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Venison is rarely in ordinary supermarkets; try a butcher, game dealer, or
+      order frozen online.
+ja-JP:
+  name: ジビエ肉、鹿、ロース、赤身のみ、1インチステーキ、加熱、ブロイル
+  aliases:
+    - 鹿肉
+    - 鹿ロース
+    - ベニソン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 鹿肉は一般のスーパーでは扱いが少なく、ジビエ専門店や精肉店、通販の冷凍品が確実です。
+zh-CN:
+  name: 野味肉、鹿肉、里脊、仅瘦肉、1英寸厚牛排状切块、烹制、炙烤
+  aliases:
+    - 鹿肉
+    - 鹿里脊
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市很少有鹿肉，多通过电商或专营野味的商家购买冷冻品。

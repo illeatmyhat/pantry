@@ -1,0 +1,35 @@
+fdc_id: 168766
+slug: candies-nestle-after-eight-mints
+description: Candies, NESTLE, AFTER EIGHT Mints
+category: Sweets
+brand: NESTLE
+en-US:
+  aliases:
+    - After Eight mints
+    - After Eight
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the chocolate candy aisle, often near boxed chocolates around the
+      holidays.
+ja-JP:
+  name: キャンディー、ネスレ、アフターエイト ミント
+  aliases:
+    - アフターエイト
+    - アフターエイト ミント
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や成城石井などの輸入食品売り場で見かけることが多い。
+zh-CN:
+  name: 糖果，雀巢，After Eight 薄荷夹心巧克力
+  aliases:
+    - After Eight薄荷巧克力
+    - 薄荷夹心巧克力
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品超市的进口零食区，也可在跨境电商购买。

@@ -1,0 +1,38 @@
+fdc_id: 172730
+slug: cookies-peanut-butter-refrigerated-dough-baked
+description: Cookies, peanut butter, refrigerated dough, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter cookies
+    - slice-and-bake peanut butter cookies
+    - refrigerated peanut butter cookie dough
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the refrigerated dough section (near biscuits and crescent rolls)
+      before baking; finished cookies are in the bakery aisle.
+    - Standard peanut butter drop cookies are an easy scratch substitute.
+ja-JP:
+  name: クッキー、ピーナッツバター、冷蔵生地、焼成済み
+  aliases:
+    - ピーナッツバタークッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 冷蔵の既製クッキー生地は日本の一般的なスーパーではほとんど見かけないため、輸入食品店やオンラインでの購入が現実的です。
+    - 焼き上がったクッキーとして購入する場合は、輸入菓子を扱う店舗を探してください。
+zh-CN:
+  name: 饼干，花生酱，冷藏面团，已烘焙
+  aliases:
+    - 花生酱曲奇
+    - 花生酱饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 冷藏曲奇面团在中国大陆普通超市较难找到，可在山姆会员店、进口超市或跨境电商平台购买。
+    - 成品花生酱饼干在进口食品专区或烘焙店偶有销售。

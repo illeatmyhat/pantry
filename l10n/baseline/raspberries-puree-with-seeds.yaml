@@ -1,0 +1,38 @@
+fdc_id: 167809
+slug: raspberries-puree-with-seeds
+description: Raspberries, puree, with seeds
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - raspberry puree
+    - raspberry pulp
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look for unsweetened raspberry puree in the frozen fruit section; some
+      stores carry it refrigerated near the juices.
+    - Fresh raspberries can be blended and strained as a substitute, or use
+      seedless raspberry jam as an approximation.
+ja-JP:
+  name: ラズベリー、ピューレ、種あり
+  aliases:
+    - ラズベリーピューレ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やネット通販で冷凍ラズベリーピューレとして入手できます。
+    - 国内スーパーでは冷凍ラズベリーを購入してピューレ状にする方法もあります。
+zh-CN:
+  name: 覆盆子果泥，含籽
+  aliases:
+    - 树莓果泥
+    - 覆盆子泥
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或跨境电商平台的冷冻区找到覆盆子果泥。
+    - 也可购买新鲜或冷冻覆盆子自行打泥代替。

@@ -1,0 +1,40 @@
+fdc_id: 169396
+slug: peppers-ancho-dried
+description: Peppers, ancho, dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - ancho chile
+    - dried ancho pepper
+    - ancho chili pepper
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find dried ancho chiles in the produce section near other dried chiles, or
+      in the international/Latin foods aisle.
+    - Dried mulato or pasilla chiles are close substitutes if ancho is
+      unavailable.
+ja-JP:
+  name: ペッパー、アンチョ、乾燥
+  aliases:
+    - アンチョチリ
+    - 乾燥アンチョペッパー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - メキシコ食材を扱う輸入食品店やオンラインショップで入手できます。
+    - 代替品としてパシージャチリや他の乾燥赤唐辛子が使えます。
+zh-CN:
+  name: 辣椒，安乔，干燥
+  aliases:
+    - 安乔辣椒干
+    - 安乔干辣椒
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，部分大型超市的进口食品区也可能有售。
+    - 如买不到，可用其他干制红辣椒代替，但风味有所不同。

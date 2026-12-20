@@ -1,0 +1,29 @@
+fdc_id: 172873
+slug: turkey-skin-from-retail-parts-from-dark-meat-raw
+description: Turkey, skin, from retail parts, from dark meat, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey skin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Turkey skin is rarely sold on its own; ask a butcher or save the skin
+      trimmed from whole turkey parts.
+ja-JP:
+  name: 七面鳥、皮、小売り部位由来、赤身肉由来、生
+  aliases:
+    - ターキーの皮
+    - 七面鳥の皮
+  errand: null
+  notes:
+    - 七面鳥の皮単体での販売はほぼなく、輸入肉店でも入手は困難です。
+zh-CN:
+  name: 火鸡，皮，取自零售分割部位，取自红肉部位，生
+  aliases:
+    - 火鸡皮
+  errand: null
+  notes:
+    - 火鸡皮一般不单独出售，国内零售渠道极难买到，通常随整只或分割火鸡附带。

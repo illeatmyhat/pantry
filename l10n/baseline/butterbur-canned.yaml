@@ -1,0 +1,38 @@
+fdc_id: 170387
+slug: butterbur-canned
+description: Butterbur, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned butterbur
+    - fuki
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for canned butterbur (fuki) in Japanese or Asian grocery stores,
+      typically in the canned or international aisle.
+    - Fresh or dried substitutes may be found at well-stocked Asian markets.
+ja-JP:
+  name: フキ、缶詰
+  aliases:
+    - ふき缶詰
+    - 缶入りふき
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで取り扱いがあります。
+    - 水煮缶や味付け缶など種類があります。
+zh-CN:
+  name: 款冬（蜂斗菜），罐装
+  aliases:
+    - 罐装蜂斗菜
+    - 罐头蜂斗菜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 蜂斗菜在中国大陆较为少见，可在日系超市或进口食品店的罐头区找到。
+    - 也可通过跨境电商购买日本产罐装蜂斗菜。

@@ -1,0 +1,39 @@
+fdc_id: 170541
+slug: sweet-potato-cooked-boiled-without-skin-with-salt
+description: Sweet potato, cooked, boiled, without skin, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet potato
+    - boiled sweet potato
+    - yam
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh sweet potatoes are sold in the produce section year-round; boil and
+      peel at home.
+    - Often mislabeled as yams in US supermarkets — true yams are a different
+      vegetable.
+ja-JP:
+  name: さつまいも、加熱調理済み、茹で、皮なし、塩あり
+  aliases:
+    - さつまいも
+    - 甘藷
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のさつまいもは野菜売り場で通年購入できます。茹でて皮をむいて使用してください。
+zh-CN:
+  name: 红薯，熟制，水煮，去皮，加盐
+  aliases:
+    - 红薯
+    - 地瓜
+    - 番薯
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜红薯在超市蔬菜区全年有售，购回后自行水煮去皮即可。

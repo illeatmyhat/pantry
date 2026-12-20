@@ -1,0 +1,29 @@
+fdc_id: 168076
+slug: denny-s-mozzarella-cheese-sticks
+description: DENNY'S, mozzarella cheese sticks
+category: Restaurant Foods
+brand: DENNY'S
+en-US:
+  aliases:
+    - mozzarella sticks
+    - fried mozzarella
+  errand: null
+  notes:
+    - This is a Denny's restaurant menu item; frozen mozzarella sticks for home
+      are sold in supermarket freezer aisles instead.
+ja-JP:
+  name: デニーズ、モッツァレラチーズスティック
+  aliases:
+    - モッツァレラスティック
+    - チーズスティック
+  errand: null
+  notes:
+    - デニーズのレストランメニュー品です。家庭向けには冷凍のチーズスティックがスーパーの冷凍コーナーで買えます。
+zh-CN:
+  name: 丹尼斯（DENNY'S），马苏里拉奶酪条
+  aliases:
+    - 芝士条
+    - 炸奶酪条
+  errand: null
+  notes:
+    - 这是丹尼斯餐厅的菜单食品；家庭食用的冷冻芝士条可在超市冷冻区购买。

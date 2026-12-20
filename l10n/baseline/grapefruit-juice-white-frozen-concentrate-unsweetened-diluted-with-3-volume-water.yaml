@@ -1,0 +1,40 @@
+fdc_id: 174681
+slug: grapefruit-juice-white-frozen-concentrate-unsweetened-diluted-with-3-volume-water
+description: Grapefruit juice, white, frozen concentrate, unsweetened, diluted
+  with 3 volume water
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - grapefruit juice
+    - white grapefruit juice
+    - frozen grapefruit juice
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find the frozen concentrate in the frozen juice aisle; mix with 3 parts
+      water per instructions.
+    - Fresh-squeezed or refrigerated grapefruit juice is a convenient
+      ready-to-drink substitute.
+ja-JP:
+  name: グレープフルーツジュース、ホワイト、冷凍濃縮、無糖、水3倍希釈済み
+  aliases:
+    - グレープフルーツジュース
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 冷凍グレープフルーツ濃縮ジュースは輸入食品店やコストコなどで取り扱いがある場合があります。
+    - チルドや常温のグレープフルーツ100%ジュースで代用できます。
+zh-CN:
+  name: 葡萄柚汁，白色，冷冻浓缩，无糖，加3倍水稀释
+  aliases:
+    - 西柚汁
+    - 葡萄柚果汁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 冷冻浓缩葡萄柚汁在大型进口超市或会员制超市（如山姆会员店）的冷冻区偶有销售。
+    - 可用市售鲜榨或瓶装西柚汁代替。

@@ -1,0 +1,42 @@
+fdc_id: 172019
+slug: wheat-flour-white-industrial-10-percent-protein-bleached-unenriched
+description: Wheat flour, white (industrial), 10% protein, bleached, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bleached white flour
+    - all-purpose flour
+    - white wheat flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle; look for bleached, unenriched varieties if your
+      recipe specifies them.
+    - Standard bleached all-purpose flour is the closest retail equivalent,
+      though most supermarket flours are enriched.
+ja-JP:
+  name: 小麦粉、白（業務用）、タンパク質10%、漂白、無強化
+  aliases:
+    - 薄力粉
+    - 中力粉
+    - 白小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーで販売されている薄力粉または中力粉が近い代替品です。
+    - 業務用の無強化・漂白タイプは一般スーパーでは入手しにくく、製菓専門店やオンラインが確実です。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量10%，漂白，未强化
+  aliases:
+    - 漂白白面粉
+    - 低筋面粉
+    - 精制小麦粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可购买到漂白白面粉，但大多数零售产品为强化面粉。
+    - 若需未强化产品，可在大型进口超市或网上商城查找。

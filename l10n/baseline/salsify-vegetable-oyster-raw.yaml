@@ -1,0 +1,41 @@
+fdc_id: 169277
+slug: salsify-vegetable-oyster-raw
+description: Salsify, (vegetable oyster), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - oyster plant
+    - vegetable oyster
+    - salsify root
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely stocked at regular supermarkets; look at farmers markets, specialty
+      produce shops, or natural food stores in autumn and winter.
+    - Black salsify (scorzonera) is a close substitute and slightly easier to
+      find.
+ja-JP:
+  name: サルシファイ（ベジタブルオイスター）、生
+  aliases:
+    - 西洋牛蒡
+    - サルシファイ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般のスーパーではほぼ流通しておらず、輸入食材店や一部のデパ地下で見つかることがあります。
+    - 黒サルシファイ（スコルゾネラ）が代替品として利用できます。
+zh-CN:
+  name: 婆罗门参（蔬菜牡蛎），生
+  aliases:
+    - 婆罗门参
+    - 蔬菜牡蛎
+    - 西洋牛蒡
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内普通超市极少见，可在进口食品超市或网购平台寻找。
+    - 黑婆罗门参（鸦葱）风味相近，可作替代。

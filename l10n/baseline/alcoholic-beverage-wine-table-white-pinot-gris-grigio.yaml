@@ -1,0 +1,41 @@
+fdc_id: 174841
+slug: alcoholic-beverage-wine-table-white-pinot-gris-grigio
+description: Alcoholic beverage, wine, table, white, Pinot Gris (Grigio)
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Pinot Grigio
+    - Pinot Gris
+    - white wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets or at a dedicated wine/liquor
+      store.
+    - Pinot Gris and Pinot Grigio are the same grape — French-style tends to be
+      richer, Italian-style crisper.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、白、ピノ・グリ（グリージョ）
+  aliases:
+    - ピノグリージョ
+    - ピノグリ
+    - 白ワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワイン売り場やリカーショップで購入できます。
+    - イタリア産はピノ・グリージョ、フランス（アルザス）産はピノ・グリと表記されることが多いです。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、白葡萄酒、灰皮诺（Pinot Gris/Grigio）
+  aliases:
+    - 灰皮诺
+    - 白葡萄酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市或进口商超的葡萄酒区可以找到。
+    - 意大利风格（Pinot Grigio）口感清爽，法国阿尔萨斯风格（Pinot Gris）酒体更丰满。

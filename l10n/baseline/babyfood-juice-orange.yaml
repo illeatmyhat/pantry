@@ -1,0 +1,33 @@
+fdc_id: 171354
+slug: babyfood-juice-orange
+description: Babyfood, juice, orange
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby orange juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside infant juices and purees.
+ja-JP:
+  name: ベビーフード、ジュース、オレンジ
+  aliases:
+    - 赤ちゃん用オレンジジュース
+    - ベビー用果汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場の飲料・果汁コーナーにあります。
+zh-CN:
+  name: 婴儿食品，果汁，橙汁
+  aliases:
+    - 婴儿橙汁
+    - 宝宝果汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿果汁货架可找到。

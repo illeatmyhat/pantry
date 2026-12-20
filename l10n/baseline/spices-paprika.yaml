@@ -1,0 +1,39 @@
+fdc_id: 171329
+slug: spices-paprika
+description: Spices, paprika
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - paprika
+    - ground paprika
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle; available in sweet, smoked, and hot varieties.
+    - Smoked paprika (pimentón) adds a deeper flavor and is worth seeking out if
+      the recipe calls for it.
+ja-JP:
+  name: スパイス、パプリカ（粉末）
+  aliases:
+    - パプリカパウダー
+    - パプリカ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで購入できます。
+    - スイート、スモーク、ホットなど種類があります。
+zh-CN:
+  name: 香辛料，甜椒粉
+  aliases:
+    - 红椒粉
+    - 辣椒粉（甜）
+    - 彩椒粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 超市调味品区通常有售，分甜味和烟熏等口味。
+    - 注意与辣椒粉区分，甜椒粉辣度极低。

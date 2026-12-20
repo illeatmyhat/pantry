@@ -1,0 +1,40 @@
+fdc_id: 169420
+slug: nuts-almonds-oil-roasted-with-salt-added-smoke-flavor
+description: Nuts, almonds, oil roasted, with salt added, smoke flavor
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - smoked almonds
+    - smoky roasted almonds
+    - smoke-flavored almonds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snack nuts aisle alongside other roasted and flavored
+      nuts.
+    - If unavailable, plain salted roasted almonds or smoked mixed nuts are
+      reasonable substitutes.
+ja-JP:
+  name: ナッツ、アーモンド、油で炒り、塩添加、スモークフレーバー
+  aliases:
+    - スモークアーモンド
+    - 燻製風味アーモンド
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナックコーナーや輸入食品売り場で見つかることが多いです。
+    - 見つからない場合は、塩味の炒りアーモンドで代用できます。
+zh-CN:
+  name: 坚果，杏仁，油炸，加盐，烟熏风味
+  aliases:
+    - 烟熏杏仁
+    - 烟熏味炒杏仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区的坚果货架上可以找到。
+    - 若找不到，可用普通盐焗杏仁代替。

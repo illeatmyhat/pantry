@@ -1,0 +1,41 @@
+fdc_id: 173146
+slug: snacks-granola-bites-mixed-flavors
+description: Snacks, granola bites, mixed flavors
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - granola bites
+    - granola snacks
+    - granola nuggets
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or granola bar aisle alongside other bite-sized
+      granola and cereal snacks.
+    - Individual snack packs are common; also available in resealable bags for
+      sharing sizes.
+ja-JP:
+  name: スナック、グラノーラバイツ、ミックスフレーバー
+  aliases:
+    - グラノーラバイツ
+    - グラノーラスナック
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかることが多いです。
+    - グラノーラバー（グラノーラバー）で代用できます。
+zh-CN:
+  name: 零食，格兰诺拉麦片球，混合口味
+  aliases:
+    - 格兰诺拉小球
+    - 麦片球
+    - 燕麦球零食
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或麦片/燕麦棒货架附近可以找到。
+    - 若购买困难，可用普通格兰诺拉燕麦棒代替。

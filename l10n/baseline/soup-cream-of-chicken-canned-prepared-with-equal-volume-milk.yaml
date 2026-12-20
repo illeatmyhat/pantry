@@ -1,0 +1,39 @@
+fdc_id: 174537
+slug: soup-cream-of-chicken-canned-prepared-with-equal-volume-milk
+description: Soup, cream of chicken, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of chicken soup
+    - creamy chicken soup
+    - condensed cream of chicken soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find condensed cream of chicken soup in the canned soup aisle; prepare by
+      mixing with an equal volume of milk as directed on the can.
+    - A common substitute is cream of mushroom or cream of celery soup.
+ja-JP:
+  name: スープ、クリームオブチキン、缶詰、同量の牛乳で調製済み
+  aliases:
+    - クリームオブチキンスープ
+    - チキンクリームスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 濃縮タイプの缶詰スープとして輸入食材店や大型スーパーの缶詰コーナーで見つかることがあります。
+    - 牛乳と同量を混ぜて加熱して使用します。クリームオブマッシュルームスープで代用可能です。
+zh-CN:
+  name: 汤，奶油鸡汤，罐装，以等量牛奶调制
+  aliases:
+    - 奶油鸡汤罐头
+    - 忌廉鸡汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到浓缩奶油鸡汤罐头，按说明加入等量牛奶调制即可。
+    - 可用奶油蘑菇汤罐头代替。

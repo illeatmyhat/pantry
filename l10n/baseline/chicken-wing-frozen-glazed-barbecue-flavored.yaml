@@ -1,0 +1,37 @@
+fdc_id: 171111
+slug: chicken-wing-frozen-glazed-barbecue-flavored
+description: Chicken, wing, frozen, glazed, barbecue flavored
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - frozen barbecue chicken wings
+    - BBQ wings
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen meat or frozen appetizer section.
+    - Plain frozen wings plus a bottle of barbecue sauce work as a substitute.
+ja-JP:
+  name: 鶏肉、手羽、冷凍、グレーズ加工、バーベキュー風味
+  aliases:
+    - 冷凍バーベキューチキンウィング
+    - 冷凍手羽
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのチキン・おつまみ売り場にあります。
+    - 味付けなしの冷凍手羽とバーベキューソースで代用できます。
+zh-CN:
+  name: 鸡肉、鸡翅、冷冻、上釉、烧烤味
+  aliases:
+    - 冷冻烧烤鸡翅
+    - 冷冻鸡翅
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区的鸡肉或小食货架查找。
+    - 可用普通冷冻鸡翅加烧烤酱替代。

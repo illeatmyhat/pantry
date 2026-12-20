@@ -1,0 +1,38 @@
+fdc_id: 173408
+slug: beef-loin-top-sirloin-petite-roast-filet-boneless-separable-lean-only-trimmed-to-0-fat-choice-raw
+description: Beef, loin, top sirloin petite roast/filet, boneless, separable
+  lean only, trimmed to 0" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin roast
+    - sirloin petite roast
+    - sirloin filet
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look in the fresh beef case; ask the butcher for top sirloin if not
+      pre-cut.
+ja-JP:
+  name: 牛肉、ロイン、トップサーロイン・プティロースト/フィレ、骨なし、赤身のみ、脂肪を0インチにトリミング、チョイス等級、生
+  aliases:
+    - 牛サーロイン
+    - サーロインブロック
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーで購入できます。ブロック肉は大型スーパーや精肉店が確実です。
+zh-CN:
+  name: 牛肉、里脊（腰部）、上后腰脊小烤肉/菲力、去骨、仅瘦肉、脂肪修整至0英寸、特选级、生
+  aliases:
+    - 牛后腰脊肉
+    - 西冷牛肉块
+    - 牛里脊块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜牛肉区可购买，整块肉在大型超市或肉摊更易找到。

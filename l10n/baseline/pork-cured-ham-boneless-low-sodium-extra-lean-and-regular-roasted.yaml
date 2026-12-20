@@ -1,0 +1,35 @@
+fdc_id: 169906
+slug: pork-cured-ham-boneless-low-sodium-extra-lean-and-regular-roasted
+description: Pork, cured, ham, boneless, low sodium, extra lean and regular, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - low sodium ham
+    - boneless ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look for low-sodium boneless ham at the deli counter or pre-packaged
+      refrigerated section.
+ja-JP:
+  name: 豚肉、塩漬け、ハム、骨なし、減塩、エクストラリーン及びレギュラー、ロースト
+  aliases:
+    - 減塩ハム
+    - ボンレスハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場で探す。減塩タイプは品揃えが限られる場合がある。
+zh-CN:
+  name: 猪肉，腌制，火腿，去骨，低钠，特瘦及普通，烤制
+  aliases:
+    - 低钠火腿
+    - 去骨火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏熟食或火腿肠区查找；低钠款式可能需到进口超市购买。

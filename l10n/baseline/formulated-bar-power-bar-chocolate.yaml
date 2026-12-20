@@ -1,0 +1,35 @@
+fdc_id: 173137
+slug: formulated-bar-power-bar-chocolate
+description: Formulated bar, POWER BAR, chocolate
+category: Snacks
+brand: PowerBar
+en-US:
+  aliases:
+    - PowerBar
+    - chocolate energy bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or sports-nutrition aisle; also sold at pharmacies and
+      gyms.
+ja-JP:
+  name: 調製バー、パワーバー、チョコレート
+  aliases:
+    - パワーバー
+    - エナジーバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - スポーツ用品店やオンラインで入手しやすい。一般的なエナジーバーで代用可。
+zh-CN:
+  name: 配制能量棒，POWER BAR能量棒，巧克力味
+  aliases:
+    - 能量棒
+    - 巧克力能量棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 多在跨境电商或运动营养专卖渠道购买；可用其他品牌能量棒替代。

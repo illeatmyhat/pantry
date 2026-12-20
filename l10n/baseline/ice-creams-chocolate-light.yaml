@@ -1,0 +1,39 @@
+fdc_id: 167585
+slug: ice-creams-chocolate-light
+description: Ice creams, chocolate, light
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - light chocolate ice cream
+    - reduced-fat chocolate ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside regular ice cream; labeled
+      'light' meaning reduced fat or calories.
+    - Regular chocolate ice cream can substitute if the lighter version isn't
+      available.
+ja-JP:
+  name: アイスクリーム、チョコレート、ライト（低脂肪）
+  aliases:
+    - ライトチョコアイス
+    - 低脂肪チョコレートアイスクリーム
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで「ライト」または「低カロリー」表示のものを探してください。
+    - 日本では低脂肪アイスの種類が少ない場合があり、ラクトアイスが代替になることもあります。
+zh-CN:
+  name: 冰淇淋，巧克力，低脂
+  aliases:
+    - 低脂巧克力冰淇淋
+    - 轻怡巧克力冰激凌
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区可找到低脂或减卡路里巧克力冰淇淋。
+    - 若找不到低脂款，可用普通巧克力冰淇淋代替。

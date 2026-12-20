@@ -1,0 +1,37 @@
+fdc_id: 174117
+slug: beverages-chocolate-syrup
+description: Beverages, chocolate syrup
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate syrup
+    - chocolate sauce
+    - cocoa syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the baking or condiment aisle, often near ice cream toppings.
+    - Also used as a beverage mixer; sometimes stocked near drink mixes.
+ja-JP:
+  name: 飲料、チョコレートシロップ
+  aliases:
+    - チョコレートシロップ
+    - チョコシロップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのジャム・シロップ売り場またはお菓子コーナーで見つかります。
+zh-CN:
+  name: 饮料，巧克力糖浆
+  aliases:
+    - 巧克力酱
+    - 巧克力糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或烘焙原料区可以找到。
+    - 也可在冷饮配料货架附近寻找。

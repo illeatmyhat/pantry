@@ -1,0 +1,26 @@
+fdc_id: 170739
+slug: kfc-fried-chicken-original-recipe-breast-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Breast, meat only, skin and
+  breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Original Recipe chicken breast
+  errand: null
+  notes:
+    - This is a fast-food menu item sold only at KFC restaurants.
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、胸肉、肉のみ、皮と衣を除く
+  aliases:
+    - ケンタッキーのオリジナルチキン（胸）
+  errand: null
+  notes:
+    - ケンタッキーフライドチキンの店舗でのみ購入できるファストフード商品です。
+zh-CN:
+  name: 肯德基，炸鸡，原味配方，鸡胸，仅肉，去皮去裹粉
+  aliases:
+    - 肯德基原味鸡（鸡胸）
+  errand: null
+  notes:
+    - 这是仅在肯德基门店出售的快餐食品。

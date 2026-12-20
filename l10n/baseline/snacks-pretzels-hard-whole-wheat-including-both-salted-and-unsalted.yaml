@@ -1,0 +1,39 @@
+fdc_id: 167965
+slug: snacks-pretzels-hard-whole-wheat-including-both-salted-and-unsalted
+description: Snacks, pretzels, hard, whole-wheat including both salted and unsalted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - whole wheat pretzels
+    - whole grain pretzels
+    - wheat pretzels
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snacks aisle alongside other pretzels and crackers.
+    - Both salted and unsalted varieties are commonly available at most
+      supermarkets.
+ja-JP:
+  name: スナック、プレッツェル、ハード、全粒小麦（加塩・無塩を含む）
+  aliases:
+    - 全粒粉プレッツェル
+    - ホールウィートプレッツェル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーのインポートコーナーで見つかることがあります。
+    - オンライン通販でも購入可能です。
+zh-CN:
+  name: 零食，椒盐卷饼，硬质，全麦（含加盐和无盐）
+  aliases:
+    - 全麦椒盐脆饼
+    - 全麦脆饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或大型商超的进口零食区可以找到。
+    - 也可通过跨境电商平台购买。

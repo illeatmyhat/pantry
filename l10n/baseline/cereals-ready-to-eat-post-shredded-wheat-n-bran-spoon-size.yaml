@@ -1,0 +1,36 @@
+fdc_id: 167715
+slug: cereals-ready-to-eat-post-shredded-wheat-n-bran-spoon-size
+description: Cereals ready-to-eat, POST, Shredded Wheat n' Bran, spoon-size
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - shredded wheat
+    - bran cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: そのまま食べられるシリアル、POST、シュレッデッドウィート・アンド・ブラン、スプーンサイズ
+  aliases:
+    - シリアル
+    - ブランシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 輸入食品店や通販で見つかることが多いです。
+    - 国内のグラノーラやブランシリアルで代用できます。
+zh-CN:
+  name: 即食谷物早餐，POST，碎麦麸圈，勺子大小
+  aliases:
+    - 麦片
+    - 麦麸早餐麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内进口超市或跨境电商可购，普通超市少见。
+    - 可用国产麦片或燕麦片替代。

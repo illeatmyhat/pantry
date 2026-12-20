@@ -1,0 +1,39 @@
+fdc_id: 174983
+slug: crackers-standard-snack-type-sandwich-with-cheese-filling
+description: Crackers, standard snack-type, sandwich, with cheese filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cheese sandwich crackers
+    - peanut butter crackers (cheese version)
+    - sandwich crackers with cheese
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and cookies, typically in
+      single-serve packs or multi-packs.
+    - Common brands include both name-brand and store-brand options.
+ja-JP:
+  name: クラッカー、標準スナック型、サンドイッチ、チーズフィリング入り
+  aliases:
+    - チーズサンドクラッカー
+    - サンドクラッカー（チーズ）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることが多いです。
+    - 国内では類似のチーズビスケットが代替品として使えます。
+zh-CN:
+  name: 饼干，标准零食型，三明治夹心，奶酪馅
+  aliases:
+    - 奶酪夹心饼干
+    - 芝士夹心饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常有独立小包装或多连包装。
+    - 进口超市或大型商超的零食区选择更多。

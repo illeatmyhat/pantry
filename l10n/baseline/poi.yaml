@@ -1,0 +1,37 @@
+fdc_id: 170431
+slug: poi
+description: Poi
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro poi
+    - Hawaiian poi
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for poi in Hawaiian grocery stores, Asian markets, or health food
+      stores — it is not commonly stocked in mainstream supermarkets.
+    - Shelf-stable pouches and frozen poi may also be ordered online.
+ja-JP:
+  name: ポイ（タロイモのペースト）
+  aliases:
+    - ポイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ハワイアン食材を扱う輸入食品店やオンラインショップで入手可能です。
+    - 日本の一般的なスーパーではほとんど取り扱いがありません。
+zh-CN:
+  name: 波伊（芋泥糊，夏威夷传统食品）
+  aliases:
+    - 夏威夷芋泥
+    - 波伊
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可在进口食品超市或跨境电商平台购买。
+    - 也可用国产芋头泥制品作为替代。

@@ -1,0 +1,28 @@
+fdc_id: 172084
+slug: fast-foods-cheeseburger-double-regular-patty-double-decker-bun-with-condiments-and-special-sauce
+description: Fast foods, cheeseburger; double, regular patty; double decker bun
+  with condiments and special sauce
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - Big Mac-style double cheeseburger
+    - double decker cheeseburger
+  errand: null
+  notes:
+    - This is a fast-food menu item, ordered at the restaurant counter.
+ja-JP:
+  name: ファストフード、チーズバーガー、ダブル、レギュラーパティ、ダブルデッカーバンズ、薬味とスペシャルソース付き
+  aliases:
+    - ビッグマック風ダブルチーズバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、店頭で注文します。
+zh-CN:
+  name: 快餐，芝士汉堡，双层，普通肉饼，三层面包配调味料和特制酱
+  aliases:
+    - 巨无霸式双层芝士汉堡
+    - 双层牛肉芝士堡
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，需在餐厅柜台点餐。

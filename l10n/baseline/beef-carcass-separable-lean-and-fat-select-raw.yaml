@@ -1,0 +1,24 @@
+fdc_id: 169431
+slug: beef-carcass-separable-lean-and-fat-select-raw
+description: Beef, carcass, separable lean and fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases: []
+  errand: null
+  notes:
+    - A whole-carcass composite value used for nutrition analysis, not a retail
+      cut. Buy individual cuts (steaks, roasts, ground beef) in the meat section
+      instead.
+ja-JP:
+  name: 牛肉、枝肉、赤身と脂身、セレクト等級、生
+  aliases: []
+  errand: null
+  notes:
+    - これは栄養分析用の枝肉全体の値で、小売り単位ではありません。実際にはステーキや切り落としなど個別の部位を精肉売り場で購入します。
+zh-CN:
+  name: 牛肉，胴体，可分割瘦肉与肥肉，特选级，生
+  aliases: []
+  errand: null
+  notes:
+    - 这是用于营养分析的整胴体合成数据，并非零售商品。实际购买请在肉类区选购牛排、牛腩等具体部位。

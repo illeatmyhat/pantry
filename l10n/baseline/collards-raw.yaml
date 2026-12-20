@@ -1,0 +1,37 @@
+fdc_id: 170406
+slug: collards-raw
+description: Collards, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - collard greens
+    - collards
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for bunches of large, flat dark-green leaves in the produce section,
+      often near kale and mustard greens.
+    - If unavailable, kale or turnip greens are common substitutes.
+ja-JP:
+  name: コラードグリーン、生
+  aliases:
+    - コラード
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで見つかることがあります。
+    - ケールや小松菜で代用できる場合があります。
+zh-CN:
+  name: 羽衣甘蓝，生
+  aliases:
+    - 无头甘蓝
+    - 叶用甘蓝
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或大型农贸市场寻找。
+    - 可用普通甘蓝或羽衣甘蓝（卷叶型）代替。

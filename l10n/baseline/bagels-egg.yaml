@@ -1,0 +1,37 @@
+fdc_id: 174901
+slug: bagels-egg
+description: Bagels, egg
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - egg bagel
+    - egg bagels
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find these in the bread aisle or bakery section of most supermarkets.
+    - They are slightly richer and more golden than plain bagels due to the
+      added egg.
+ja-JP:
+  name: ベーグル、エッグ（卵入り）
+  aliases:
+    - エッグベーグル
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 一般的なスーパーではプレーンベーグルが代替品になります。
+zh-CN:
+  name: 百吉饼，鸡蛋味
+  aliases:
+    - 鸡蛋百吉饼
+    - 蛋味贝果
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般超市较少见，可在进口超市或山姆会员店等找到。
+    - 普通百吉饼可作为替代品。

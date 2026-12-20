@@ -1,0 +1,41 @@
+fdc_id: 168210
+slug: guava-nectar-with-sucralose-canned
+description: Guava nectar, with sucralose, canned
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - guava nectar
+    - guava juice drink
+    - guava nectar sugar-free
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice or international aisle; Latin grocery stores
+      carry a wider selection.
+    - Sugar-free versions may be harder to find — check the diet beverages
+      section or Latin markets.
+ja-JP:
+  name: グアバネクター、スクラロース入り、缶詰
+  aliases:
+    - グアバジュース
+    - グアバネクター缶
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食品店やカルディなどの輸入食料品店で見つかることがあります。
+    - スクラロース入りの製品は国内では入手困難なため、オンラインショップも検討してください。
+zh-CN:
+  name: 番石榴花蜜（果汁饮料），含蔗糖素，罐装
+  aliases:
+    - 番石榴汁
+    - 芭乐汁
+    - 番石榴饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在大型超市的饮料区或进口食品区找到。
+    - 无糖版本可能需要前往进口超市或网购。

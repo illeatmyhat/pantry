@@ -1,0 +1,42 @@
+fdc_id: 171597
+slug: sauce-pasta-spaghetti-marinara-ready-to-serve-low-sodium
+description: Sauce, pasta, spaghetti/marinara, ready-to-serve, low sodium
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - marinara sauce
+    - spaghetti sauce
+    - pasta sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the pasta aisle alongside regular pasta sauces; look for 'low
+      sodium' labeling on the jar.
+    - Regular marinara sauce is an easy substitute if sodium intake is not a
+      concern.
+ja-JP:
+  name: ソース、パスタ用、スパゲッティ／マリナーラ、そのまま使用可、低ナトリウム
+  aliases:
+    - マリナーラソース
+    - パスタソース
+    - スパゲッティソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 減塩タイプは国内では流通が限られるため、通常のパスタソースで代用できます。
+zh-CN:
+  name: 酱料，意大利面用，意大利细面/茄汁马力诺，即食，低钠
+  aliases:
+    - 意面酱
+    - 茄汁意面酱
+    - 马力诺酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低钠款式在进口超市或会员制超市（如山姆会员店）更容易找到。
+    - 普通意大利面酱可作为替代品，若在意低钠需求可自制调整用盐量。

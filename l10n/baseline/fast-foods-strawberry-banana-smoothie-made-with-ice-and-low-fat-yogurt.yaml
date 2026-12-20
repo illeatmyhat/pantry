@@ -1,0 +1,28 @@
+fdc_id: 170775
+slug: fast-foods-strawberry-banana-smoothie-made-with-ice-and-low-fat-yogurt
+description: Fast foods, strawberry banana smoothie made with ice and low-fat yogurt
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - strawberry banana smoothie
+  errand: null
+  notes:
+    - This is a fast-food/cafe menu item; for a homemade version blend frozen
+      strawberries, banana, and low-fat yogurt with ice.
+ja-JP:
+  name: ファストフード、氷と低脂肪ヨーグルトで作ったストロベリーバナナスムージー
+  aliases:
+    - ストロベリーバナナスムージー
+    - いちごバナナスムージー
+  errand: null
+  notes:
+    - ファストフード店やカフェのメニュー商品です。冷凍いちご、バナナ、低脂肪ヨーグルト、氷をミキサーにかければ自作できます。
+zh-CN:
+  name: 快餐，用冰块和低脂酸奶制作的草莓香蕉冰沙
+  aliases:
+    - 草莓香蕉冰沙
+    - 草莓香蕉思慕雪
+  errand: null
+  notes:
+    - 这是快餐店或咖啡店的现制饮品；在家可用冷冻草莓、香蕉、低脂酸奶加冰块用搅拌机自制。

@@ -1,0 +1,40 @@
+fdc_id: 171836
+slug: cookie-with-peanut-butter-filling-chocolate-coated
+description: Cookie, with peanut butter filling, chocolate-coated
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter chocolate cookie
+    - chocolate-covered peanut butter sandwich cookie
+    - chocolate peanut butter filled cookie
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the cookie and snack aisle alongside other specialty or
+      seasonal cookies.
+    - Often available in limited runs; check the seasonal or premium cookie
+      section if not in the main aisle.
+ja-JP:
+  name: クッキー、ピーナッツバターフィリング入り、チョコレートコーティング
+  aliases:
+    - チョコがけピーナッツバタークッキー
+    - チョコレートコーティングピーナッツバタークッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキーコーナーで見つかることが多いです。
+    - 見当たらない場合は輸入菓子コーナーや製菓材料店も確認してみてください。
+zh-CN:
+  name: 饼干，花生酱夹心，巧克力涂层
+  aliases:
+    - 巧克力花生酱夹心饼干
+    - 花生酱巧克力饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市饼干零食区可以找到此类产品。
+    - 部分品种可能在进口食品区或会员制超市有售。

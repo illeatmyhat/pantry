@@ -1,0 +1,37 @@
+fdc_id: 169701
+slug: hominy-canned-white
+description: Hominy, canned, white
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - canned white hominy
+    - white hominy
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Usually found in the canned vegetable or canned goods aisle alongside corn
+      products.
+    - White and golden hominy are interchangeable in most recipes.
+ja-JP:
+  name: ホミニー（缶詰、白）
+  aliases:
+    - ホミニー缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - ポサダやメキシコ料理のレシピに使われます。
+zh-CN:
+  name: 玉米粒（罐装，白色，碱处理）
+  aliases:
+    - 碱玉米罐头
+    - 白玉米粒罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可购得。
+    - 可用普通罐装玉米粒替代，但风味和口感有所不同。

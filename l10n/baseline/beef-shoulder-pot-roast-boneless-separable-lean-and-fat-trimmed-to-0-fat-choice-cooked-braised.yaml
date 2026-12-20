@@ -1,0 +1,39 @@
+fdc_id: 171225
+slug: beef-shoulder-pot-roast-boneless-separable-lean-and-fat-trimmed-to-0-fat-choice-cooked-braised
+description: Beef, shoulder pot roast, boneless, separable lean and fat, trimmed
+  to 0" fat, choice, cooked, braised
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - chuck roast
+    - pot roast
+    - beef shoulder roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for boneless beef chuck or shoulder roast in the fresh beef case.
+    - Any boneless chuck roast works for braising or pot roast.
+ja-JP:
+  name: 牛肉、肩のポットロースト、骨なし、赤身と脂身、脂肪0インチにトリミング、チョイス等級、調理済み、蒸し煮
+  aliases:
+    - 牛肩肉ブロック
+    - 牛肩ロースブロック
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーの牛肩肉ブロックを選ぶとよい。
+    - 煮込み用の塊肉なら代用できる。
+zh-CN:
+  name: 牛肉，肩部炖用烤肉，去骨，可分离的瘦肉和肥肉，修去全部肥膘（0英寸），choice等级，烹饪后，焖炖
+  aliases:
+    - 牛肩肉块
+    - 炖牛肉块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区找去骨牛肩肉块即可。
+    - 任何适合炖煮的牛肉块都可替代。

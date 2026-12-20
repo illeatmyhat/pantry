@@ -1,0 +1,37 @@
+fdc_id: 171339
+slug: babyfood-fruit-prunes-with-tapioca-without-ascorbic-acid-junior
+description: Babyfood, fruit, prunes with tapioca, without ascorbic acid, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food prunes with tapioca
+    - prune tapioca baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch purees.
+    - Junior-stage texture is slightly thicker than infant stage.
+ja-JP:
+  name: ベビーフード、果物、プルーンとタピオカ入り、アスコルビン酸無添加、ジュニア向け
+  aliases:
+    - ベビーフード プルーン
+    - プルーンの離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - この種の海外製ジャー入り品は輸入食品店や通販の方が見つけやすい場合があります。
+zh-CN:
+  name: 婴儿食品，水果，西梅配木薯，未添加抗坏血酸，较大婴儿（junior）阶段
+  aliases:
+    - 西梅木薯泥婴儿辅食
+    - 西梅辅食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的婴儿辅食区可找到果泥类产品。
+    - 进口瓶装西梅辅食多在母婴店或电商平台购买。

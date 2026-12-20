@@ -1,0 +1,40 @@
+fdc_id: 173460
+slug: protein-supplement-milk-based-muscle-milk-light-powder
+description: Protein supplement, milk based, Muscle Milk Light, powder
+category: Dairy and Egg Products
+brand: Muscle Milk
+en-US:
+  aliases:
+    - protein powder
+    - meal replacement shake
+    - whey protein powder
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - Found in the vitamins and supplements or sports nutrition aisle at most
+      supermarkets and big-box stores.
+    - Also widely available at pharmacies, gym pro shops, and online retailers.
+ja-JP:
+  name: プロテインサプリメント、ミルクベース、マッスルミルクライト、パウダー
+  aliases:
+    - プロテインパウダー
+    - ホエイプロテイン
+  errand:
+    store: specialty
+    section: supplements
+  notes:
+    - スポーツ用品店やサプリメント専門店で取り扱いがあります。ドン・キホーテや輸入食品店でも見つかることがあります。
+    - 国内メーカーのミルクプロテインパウダーで代用可能です。
+zh-CN:
+  name: 蛋白质补充剂，牛奶基底，Muscle Milk Light，粉末
+  aliases:
+    - 蛋白粉
+    - 健肌奶昔粉
+    - 代餐蛋白粉
+  errand:
+    store: specialty
+    section: supplements
+  notes:
+    - 该品牌在中国大陆较难买到，可在进口超市或跨境电商平台上搜索。
+    - 可用国产乳清蛋白粉代替。

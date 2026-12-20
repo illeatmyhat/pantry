@@ -1,0 +1,40 @@
+fdc_id: 174450
+slug: lamb-new-zealand-imported-square-cut-shoulder-chops-separable-lean-only-raw
+description: Lamb, New Zealand, imported, square-cut shoulder chops, separable
+  lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shoulder chops
+    - lamb shoulder steaks
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - New Zealand lamb shoulder chops are sold at full-service butcher counters
+      or specialty grocers; many ordinary supermarkets carry only lamb leg or
+      rib chops.
+    - Ask the butcher for square-cut shoulder chops if not displayed.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入品、角切りショルダーチョップ、赤身のみ、生
+  aliases:
+    - ラムショルダーチョップ
+    - 仔羊肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ニュージーランド産ラムは輸入食材店や精肉専門店、大型スーパーの精肉コーナーで扱われることが多いです。
+    - 見当たらない場合は冷凍のラム肉売り場も確認してください。
+zh-CN:
+  name: 羊肉，新西兰，进口，方切肩部排，仅瘦肉部分，生
+  aliases:
+    - 羊肩排
+    - 羔羊肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 新西兰进口羊肉多见于进口超市、会员制超市或大型超市的冷冻/冷鲜肉区。
+    - 普通菜市场较少见方切羊肩排，可在进口生鲜电商购买。

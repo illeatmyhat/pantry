@@ -1,0 +1,39 @@
+fdc_id: 172342
+slug: fish-oil-menhaden-fully-hydrogenated
+description: Fish oil, menhaden, fully hydrogenated
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hydrogenated menhaden oil
+    - fully hydrogenated fish oil
+  errand:
+    store: online
+    section: baking
+  notes:
+    - Fully hydrogenated menhaden oil is an industrial shortening ingredient
+      rarely sold at retail; look for it from specialty fat suppliers or online.
+    - It is used primarily as a food-grade hard fat in commercial baking and
+      confectionery applications.
+ja-JP:
+  name: 魚油、メンハーデン、完全水素添加
+  aliases:
+    - 完全硬化魚油
+    - 硬化メンハーデン油
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 完全水素添加のメンハーデン油は業務用硬化油脂であり、一般小売店での取り扱いはほぼなく、専門の食品素材業者やオンラインでの入手となります。
+    - 製菓・製パンの工業原料として使用されるため、家庭用途での代替品としてはパーム核油や植物性ショートニングが考えられます。
+zh-CN:
+  name: 鱼油，油鲱，完全氢化
+  aliases:
+    - 完全氢化鱼油
+    - 硬化鱼油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 完全氢化油鲱鱼油属于工业级硬化油脂，普通超市及零售渠道基本无售，需通过食品原料专业供应商或线上渠道采购。
+    - 主要用于商业烘焙和糖果加工，家庭用途可考虑以植物性氢化油或棕榈仁油替代。

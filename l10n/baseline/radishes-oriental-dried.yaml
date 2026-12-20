@@ -1,0 +1,40 @@
+fdc_id: 168453
+slug: radishes-oriental-dried
+description: Radishes, oriental, dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried daikon
+    - dried radish
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for dried daikon or dried oriental radish at Asian grocery stores,
+      usually in the dry goods or international aisle.
+    - Rehydrate before use; fresh daikon can substitute in many cooked dishes
+      but the flavor and texture will differ.
+ja-JP:
+  name: 大根、東洋系、乾燥
+  aliases:
+    - 切り干し大根
+    - 干し大根
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーに「切り干し大根」として広く販売されています。
+    - 水で戻してから煮物や和え物などに使用します。
+zh-CN:
+  name: 萝卜，东方品种，干制
+  aliases:
+    - 萝卜干
+    - 干萝卜
+    - 腌萝卜干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 一般超市的干货区或腌制食品区可找到萝卜干。
+    - 食用前需提前泡发，可用新鲜白萝卜代替，但风味和口感有所不同。

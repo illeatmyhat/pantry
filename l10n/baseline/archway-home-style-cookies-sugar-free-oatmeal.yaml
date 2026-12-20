@@ -1,0 +1,37 @@
+fdc_id: 175070
+slug: archway-home-style-cookies-sugar-free-oatmeal
+description: Archway Home Style Cookies, Sugar Free Oatmeal
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - sugar free oatmeal cookies
+    - Archway sugar free cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the cookie aisle, often near other sugar-free or diet snack
+      options.
+    - Availability has declined as Archway's product line has contracted; check
+      online if not found locally.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、シュガーフリー オートミール
+  aliases:
+    - シュガーフリーオートミールクッキー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本の一般的なスーパーではほぼ取り扱いがなく、輸入食品通販での入手が現実的です。
+    - シュガーフリーのクッキーが必要な場合は、国内メーカーの糖質オフクッキーで代用できます。
+zh-CN:
+  name: Archway 家常饼干，无糖燕麦口味
+  aliases:
+    - 无糖燕麦饼干
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 该品牌在中国大陆不常见，可通过跨境电商平台购买。
+    - 可用国内品牌的无糖燕麦饼干替代。

@@ -1,0 +1,41 @@
+fdc_id: 168794
+slug: desserts-rennin-tablets-unsweetened
+description: Desserts, rennin, tablets, unsweetened
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - rennet tablets
+    - junket tablets
+    - rennin tablets
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Rennet tablets for making desserts are rarely stocked in ordinary
+      supermarkets; look in specialty cooking or cheesemaking shops and online
+      retailers.
+    - Liquid rennet or cheesemaking rennet kits are common substitutes available
+      online.
+ja-JP:
+  name: デザート用レンニン、錠剤、無糖
+  aliases:
+    - レンネット錠剤
+    - ジャンケット錠剤
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本の一般的なスーパーではほぼ取り扱いがなく、製菓・チーズ製造用品の専門店やオンラインショップでの購入が現実的です。
+    - 液体レンネットや凝乳酵素製品で代用できる場合があります。
+zh-CN:
+  name: 甜品用凝乳酶片，无糖
+  aliases:
+    - 凝乳酶片
+    - 皱胃酶片
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内普通超市极少销售此类产品，建议通过跨境电商或烘焙专业供应商购买。
+    - 液体凝乳酶或奶酪制作套装可作为替代品。

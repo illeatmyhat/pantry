@@ -1,0 +1,36 @@
+fdc_id: 170222
+slug: beef-round-bottom-round-roast-separable-lean-and-fat-trimmed-to-0-fat-all-grades-cooked-roasted
+description: Beef, round, bottom round, roast, separable lean and fat, trimmed
+  to 0" fat, all grades, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - bottom round roast
+    - rump roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as a roast in the beef case; a tougher, lean cut good for pot
+      roast or slow roasting.
+ja-JP:
+  name: 牛肉、もも、外もも、ロースト用、赤身と脂身、脂身0インチにトリミング、全等級、調理済み、ロースト
+  aliases:
+    - 牛もも肉
+    - 牛うちもも・そともも
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生の塊肉として精肉コーナーで販売。ローストビーフや煮込みに向く赤身の多い部位です。
+zh-CN:
+  name: 牛肉，后腿，后腿底部，烤肉用，瘦肉带肥肉，修整至0英寸脂肪，所有等级，烹制，烤制
+  aliases:
+    - 牛后腿肉
+    - 烤牛肉块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 以生肉块形式在生鲜肉区出售，瘦肉多，适合烤制或炖煮。

@@ -1,0 +1,41 @@
+fdc_id: 170495
+slug: seaweed-spirulina-dried
+description: Seaweed, spirulina, dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried spirulina
+    - spirulina powder
+    - spirulina flakes
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the natural foods or supplement aisle; also sold as a powder in
+      the health/vitamin section.
+    - Can substitute other dried algae powders like chlorella in most recipes.
+ja-JP:
+  name: 海藻、スピルリナ、乾燥
+  aliases:
+    - スピルリナパウダー
+    - 乾燥スピルリナ
+    - スピルリナ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 自然食品コーナーや健康食品売り場で粉末・錠剤・フレーク状のものが見つかります。
+    - クロレラなど他の藻類パウダーで代用できる場合があります。
+zh-CN:
+  name: 海藻，螺旋藻，干燥
+  aliases:
+    - 螺旋藻粉
+    - 干螺旋藻
+    - 螺旋藻片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的健康食品区或保健品区可以找到螺旋藻粉。
+    - 也可在线上健康食品平台购买，品类更齐全。

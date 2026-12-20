@@ -1,0 +1,41 @@
+fdc_id: 168586
+slug: nuts-coconut-meat-dried-desiccated-sweetened-shredded
+description: Nuts, coconut meat, dried (desiccated), sweetened, shredded
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sweetened shredded coconut
+    - shredded coconut
+    - coconut flakes
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside chocolate chips and other baking
+      mix-ins.
+    - Unsweetened desiccated coconut can substitute if you reduce other sugar in
+      the recipe.
+ja-JP:
+  name: ナッツ類、ココナッツの実、乾燥（デシケート）、加糖、細切り
+  aliases:
+    - ドライシュレッドココナッツ
+    - スイートシュレッドコナッツ
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで見つかることが多いです。
+    - 国内スーパーでは取り扱いが少ないため、オンラインショップも便利です。
+zh-CN:
+  name: 坚果，椰子果肉，干燥（脱水），加糖，细丝状
+  aliases:
+    - 甜椰丝
+    - 椰蓉
+    - 甜椰蓉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在大型超市的烘焙原料区可以找到，也常见于进口食品货架。
+    - 无糖椰蓉可作为替代品，使用时适当增加配方中的糖量。

@@ -1,0 +1,42 @@
+fdc_id: 173583
+slug: margarine-like-vegetable-oil-spread-60-percent-fat-stick-tub-bottle-with-salt
+description: Margarine-like, vegetable oil spread, 60% fat, stick/tub/bottle, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable oil spread
+    - margarine spread
+    - 60% fat spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter and margarine, typically sold in
+      stick or tub form.
+    - Lower in fat than full margarine (80%); look for labels indicating 60%
+      vegetable oil spread.
+ja-JP:
+  name: マーガリン様食品・植物油スプレッド、脂肪分60%、スティック／チューブ／ボトル、加塩
+  aliases:
+    - 植物油スプレッド
+    - ソフトマーガリン
+    - ファットスプレッド
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - バターやマーガリン売り場の冷蔵コーナーに置かれていることが多いです。
+    - 脂肪分80%のマーガリンより低脂肪タイプで、「ファットスプレッド」と表記されている商品が該当します。
+zh-CN:
+  name: 人造黄油类植物油涂抹酱，脂肪含量60%，条状／桶装／瓶装，含盐
+  aliases:
+    - 植物油涂抹酱
+    - 人造黄油
+    - 低脂麦淇淋
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市冷藏区黄油/人造黄油货架上可找到。
+    - 脂肪含量低于普通人造黄油（80%），购买时注意查看标签上的脂肪含量。

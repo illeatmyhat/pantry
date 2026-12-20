@@ -1,0 +1,40 @@
+fdc_id: 171166
+slug: soup-cream-of-vegetable-dry-powder
+description: Soup, cream of vegetable, dry, powder
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of vegetable soup mix
+    - vegetable soup powder
+    - dry vegetable soup mix
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the soup aisle alongside other dry soup mixes and packets.
+    - Can substitute with cream of mushroom or cream of celery condensed soup in
+      most recipes.
+ja-JP:
+  name: スープ、クリームオブベジタブル、乾燥、粉末
+  aliases:
+    - 野菜クリームスープの素
+    - ベジタブルクリームスープミックス
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタントスープコーナーで粉末タイプのスープの素として販売されています。
+    - クリームオブマッシュルームスープの素などで代用できます。
+zh-CN:
+  name: 汤，奶油蔬菜汤，干燥，粉末
+  aliases:
+    - 奶油蔬菜汤粉
+    - 蔬菜浓汤料
+    - 速溶蔬菜奶油汤
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 在超市速食/冲调食品区可找到袋装或罐装汤粉。
+    - 可用奶油蘑菇浓汤粉或蔬菜高汤粉代替。

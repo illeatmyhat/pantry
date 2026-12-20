@@ -1,0 +1,35 @@
+fdc_id: 167981
+slug: ice-creams-french-vanilla-soft-serve
+description: Ice creams, french vanilla, soft-serve
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - French vanilla soft serve
+    - soft serve ice cream
+    - vanilla soft serve
+  errand: null
+  notes:
+    - Soft-serve is dispensed from machines at ice cream shops, fast food
+      restaurants, and some fairs — it is not sold in retail stores.
+    - Hard-pack French vanilla ice cream is the closest supermarket substitute,
+      found in the frozen section.
+ja-JP:
+  name: アイスクリーム、フレンチバニラ、ソフトサーブ
+  aliases:
+    - ソフトクリーム
+    - バニラソフト
+  errand: null
+  notes:
+    - ソフトサーブはコンビニや専門店の機械から提供されるもので、小売店での販売はありません。
+    - 代替品としては、スーパーのアイスクリームコーナーにあるバニラアイスクリームが近いです。
+zh-CN:
+  name: 冰淇淋，法式香草，软质冰淇淋（软冰淇淋）
+  aliases:
+    - 软冰淇淋
+    - 软冰激凌
+    - 甜筒冰淇淋
+  errand: null
+  notes:
+    - 软质冰淇淋通过机器现场打发，仅在快餐店、甜品店等餐饮场所供应，零售门店不售卖成品。
+    - 如需在家享用，可在超市冷冻区购买法式香草硬质冰淇淋作为替代。

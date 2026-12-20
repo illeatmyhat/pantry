@@ -1,0 +1,26 @@
+fdc_id: 170778
+slug: mcdonald-s-ranch-snack-wrap-grilled
+description: McDONALD'S, RANCH SNACK WRAP, Grilled
+category: Fast Foods
+brand: McDonald's
+en-US:
+  aliases:
+    - Ranch Snack Wrap
+    - grilled chicken snack wrap
+  errand: null
+  notes:
+    - This is a McDonald's menu item, available only at the restaurant.
+ja-JP:
+  name: マクドナルド、ランチ・スナックラップ、グリル
+  aliases:
+    - スナックラップ
+  errand: null
+  notes:
+    - マクドナルドのメニュー商品で、店舗でのみ入手可能です。
+zh-CN:
+  name: 麦当劳，牧场酱鸡肉卷（烤制）
+  aliases:
+    - 麦当劳鸡肉卷
+  errand: null
+  notes:
+    - 这是麦当劳的菜单餐品，只能在餐厅购买。

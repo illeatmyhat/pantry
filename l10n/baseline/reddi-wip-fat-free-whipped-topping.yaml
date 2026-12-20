@@ -1,0 +1,38 @@
+fdc_id: 172213
+slug: reddi-wip-fat-free-whipped-topping
+description: Reddi Wip Fat Free Whipped Topping
+category: Dairy and Egg Products
+brand: Reddi Wip
+en-US:
+  aliases:
+    - Reddi Whip fat free
+    - fat free whipped cream in a can
+    - fat free aerosol whipped topping
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near refrigerated whipped toppings and creamers.
+    - Shake well before use; best consumed immediately after dispensing.
+ja-JP:
+  name: レディウィップ 無脂肪ホイップクリーム（缶入り）
+  aliases:
+    - 缶入りホイップクリーム
+    - ノンファットホイップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では植物性ホイップクリームや生クリームで代用可能です。
+zh-CN:
+  name: Reddi Wip 无脂肪奶油发泡顶料（罐装）
+  aliases:
+    - 罐装淡奶油
+    - 无脂肪喷射奶油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的冷藏区找到。
+    - 国内可用植物性淡奶油或稀奶油替代。

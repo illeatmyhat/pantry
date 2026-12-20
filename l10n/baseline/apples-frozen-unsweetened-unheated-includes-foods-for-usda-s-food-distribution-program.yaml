@@ -1,0 +1,39 @@
+fdc_id: 171694
+slug: apples-frozen-unsweetened-unheated-includes-foods-for-usda-s-food-distribution-program
+description: Apples, frozen, unsweetened, unheated (Includes foods for USDA's
+  Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen apples
+    - unsweetened frozen apple slices
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen fruit aisle, often alongside other unsweetened frozen
+      fruits.
+    - Fresh apples or unsweetened applesauce can substitute in most recipes.
+ja-JP:
+  name: リンゴ、冷凍、無糖、加熱なし
+  aliases:
+    - 冷凍りんご
+    - 冷凍リンゴ（無糖）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やネット通販で取り扱いがあることが多いです。
+    - 国産の冷凍りんごは少ないため、生のりんごや市販のアップルソースで代用できます。
+zh-CN:
+  name: 苹果，冷冻，无糖，未加热
+  aliases:
+    - 冷冻苹果
+    - 冷冻苹果片（无糖）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 大型超市冷冻水果区通常有售，也可在网上购买。
+    - 可用新鲜苹果或无糖苹果酱代替。

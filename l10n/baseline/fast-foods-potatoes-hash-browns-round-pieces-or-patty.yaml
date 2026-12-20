@@ -1,0 +1,29 @@
+fdc_id: 173273
+slug: fast-foods-potatoes-hash-browns-round-pieces-or-patty
+description: Fast foods, potatoes, hash browns, round pieces or patty
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - hash brown patty
+    - fast food hash browns
+  errand: null
+  notes:
+    - This is a fast-food menu item; the closest store-bought form is frozen
+      hash brown patties in the freezer aisle.
+ja-JP:
+  name: ファストフード、ポテト、ハッシュブラウン、丸型またはパティ状
+  aliases:
+    - ハッシュブラウン
+    - ハッシュドポテト
+  errand: null
+  notes:
+    - ファストフードのメニュー品です。市販品では冷凍のハッシュブラウン（ハッシュドポテト）が冷凍食品売り場にあります。
+zh-CN:
+  name: 快餐，土豆，薯饼，圆形或饼状
+  aliases:
+    - 薯饼
+    - 土豆饼
+  errand: null
+  notes:
+    - 这是快餐店产品；超市可买到冷冻薯饼，位于冷冻食品区。

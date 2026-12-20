@@ -1,0 +1,25 @@
+fdc_id: 170339
+slug: kfc-biscuit
+description: KFC, biscuit
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC biscuit
+  errand: null
+  notes:
+    - This is a KFC menu item, available only at KFC restaurants.
+ja-JP:
+  name: KFC、ビスケット
+  aliases:
+    - ケンタッキーのビスケット
+  errand: null
+  notes:
+    - ケンタッキーフライドチキンの店舗で販売されるメニュー商品です。
+zh-CN:
+  name: 肯德基，比司吉（餐厅小面包）
+  aliases:
+    - 肯德基比司吉
+  errand: null
+  notes:
+    - 这是肯德基餐厅的菜单商品，只能在肯德基门店购买。

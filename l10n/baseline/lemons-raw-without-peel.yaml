@@ -1,0 +1,36 @@
+fdc_id: 167746
+slug: lemons-raw-without-peel
+description: Lemons, raw, without peel
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - lemons
+    - fresh lemons
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section year-round.
+    - Limes can substitute in many recipes where acidity is the main goal.
+ja-JP:
+  name: レモン、生、皮なし
+  aliases:
+    - レモン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。
+    - 国産レモンは秋〜冬が旬で、輸入レモンは年中出回っています。
+zh-CN:
+  name: 柠檬，生，去皮
+  aliases:
+    - 柠檬
+    - 新鲜柠檬
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 超市果蔬区常年有售。
+    - 青柠可在需要酸味时作为替代品使用。

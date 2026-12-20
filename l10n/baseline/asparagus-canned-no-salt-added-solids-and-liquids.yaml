@@ -1,0 +1,38 @@
+fdc_id: 169314
+slug: asparagus-canned-no-salt-added-solids-and-liquids
+description: Asparagus, canned, no salt added, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned asparagus
+    - asparagus in water
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it in the canned vegetable aisle alongside other canned
+      vegetables.
+    - A good low-sodium option; drained solids can substitute for fresh
+      asparagus in cooked dishes.
+ja-JP:
+  name: アスパラガス、缶詰、食塩無添加、固形分と液汁
+  aliases:
+    - 缶詰アスパラガス
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰野菜コーナーで見つかります。
+    - 食塩無添加タイプは減塩食にも対応しており、加熱料理の代用として使えます。
+zh-CN:
+  name: 芦笋，罐装，无盐添加，固形物和液汁
+  aliases:
+    - 罐装芦笋
+    - 芦笋罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到。
+    - 无盐款适合低钠饮食，固形物可代替新鲜芦笋用于烹饪。

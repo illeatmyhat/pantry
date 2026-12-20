@@ -1,0 +1,40 @@
+fdc_id: 167703
+slug: cheese-cottage-lowfat-1-percent-milkfat-lactose-reduced
+description: Cheese, cottage, lowfat, 1% milkfat, lactose reduced
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low-fat cottage cheese
+    - 1% cottage cheese
+    - lactose-free cottage cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near other cottage cheeses and yogurt.
+    - Check the label carefully — lactose-reduced varieties are less common; if
+      unavailable, standard 1% cottage cheese is the closest substitute.
+ja-JP:
+  name: カッテージチーズ、低脂肪、乳脂肪分1%、乳糖低減
+  aliases:
+    - カッテージチーズ
+    - 低脂肪カッテージチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やコストコなどの大型店で取り扱いがある場合があります。
+    - 乳糖低減タイプは国内では非常に入手困難なため、通常の低脂肪カッテージチーズで代用することが多いです。
+zh-CN:
+  name: 奶酪，农家干酪，低脂，脂肪含量1%，低乳糖
+  aliases:
+    - 低脂农家奶酪
+    - 低脂干酪
+    - 低乳糖农家干酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 低乳糖版本在国内较难买到，可前往进口超市或山姆会员店寻找。
+    - 普通低脂农家干酪可作为替代品。

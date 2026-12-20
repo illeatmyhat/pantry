@@ -1,0 +1,41 @@
+fdc_id: 170497
+slug: peppers-hot-chili-green-raw
+description: Peppers, hot chili, green, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green chili pepper
+    - hot green pepper
+    - fresh green chili
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section, often near jalapeños and serranos — check
+      the label for specific variety.
+    - Common varieties include jalapeño, serrano, and Anaheim; substitute based
+      on your desired heat level.
+ja-JP:
+  name: ピーマン類、辛味唐辛子、緑、生
+  aliases:
+    - 青唐辛子
+    - グリーンチリ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで青唐辛子として販売されています。
+    - 辛さの強さは品種によって異なるため、購入時に品種を確認するとよいでしょう。
+zh-CN:
+  name: 辣椒，辣青椒，生
+  aliases:
+    - 青辣椒
+    - 生青椒
+    - 小米椒（绿）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可直接购买，品种较多，辣度各异，请按需选择。
+    - 常见品种有螺丝椒、二荆条等，可根据菜肴所需辣度互相替换。

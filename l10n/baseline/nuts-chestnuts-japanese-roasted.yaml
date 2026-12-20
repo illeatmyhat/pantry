@@ -1,0 +1,37 @@
+fdc_id: 168590
+slug: nuts-chestnuts-japanese-roasted
+description: Nuts, chestnuts, japanese, roasted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - roasted chestnuts
+    - Japanese chestnuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Often sold vacuum-packed or in pouches near other packaged nuts and
+      snacks; also available at Asian grocery stores.
+    - Fresh Japanese chestnuts are seasonal (fall); roasted packaged versions
+      are available year-round.
+ja-JP:
+  name: ナッツ類、クリ、日本グリ、焼き
+  aliases:
+    - 焼き栗
+    - 和栗（焼き）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 秋には生の和栗も販売されますが、焼き栗は袋入りのパッケージでスーパーのお菓子・スナックコーナーでほぼ通年購入できます。
+zh-CN:
+  name: 坚果，板栗，日本栗，烤制
+  aliases:
+    - 烤栗子
+    - 日本栗
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区通常有真空包装的即食烤栗子出售，秋季也可在街头摊贩购买现炒糖炒栗子。

@@ -1,0 +1,38 @@
+fdc_id: 173720
+slug: mollusks-conch-baked-or-broiled
+description: Mollusks, conch, baked or broiled
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - conch
+    - cooked conch
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh or frozen conch at Caribbean or Latin seafood markets;
+      rarely stocked at ordinary supermarkets.
+    - Frozen conch meat may be available online or at well-stocked fishmongers.
+ja-JP:
+  name: 軟体動物、コンク貝（ピンク貝）、焼き
+  aliases:
+    - コンク貝
+    - ピンク貝
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本では入手困難で、輸入食材店や通販で冷凍のものを探すのが現実的です。
+    - 代替としてサザエやアワビなど大型の巻貝が使えます。
+zh-CN:
+  name: 软体动物，凤螺（海螺），烤制
+  aliases:
+    - 海螺
+    - 凤螺
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 大型海鲜市场或进口超市可能有冷冻凤螺肉，普通超市少见。
+    - 可用海螺、响螺等大型螺类替代。

@@ -1,0 +1,47 @@
+fdc_id: 173204
+slug: beverages-carbonated-low-calorie-other-than-cola-or-pepper-without-caffeine
+description: Beverages, carbonated, low calorie, other than cola or
+  pepper,  without caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet soda
+    - sugar-free sparkling drink
+    - caffeine-free diet soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside regular carbonated drinks; look for
+      labels marked 'diet,' 'zero sugar,' and 'caffeine free.'
+    - Common examples include lemon-lime, grapefruit, and orange diet sodas
+      without caffeine.
+ja-JP:
+  name: 飲料、炭酸、低カロリー、コーラ・ペッパー以外、カフェインなし
+  aliases:
+    - カロリーオフ炭酸飲料
+    - ノンカフェインダイエットソーダ
+    - 低カロリースパークリングドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで「カロリーオフ」「ノンカフェイン」と表示された炭酸飲料として販売されています。
+    - レモン・ライム系やグレープフルーツ系のフレーバーが多く見られます。
+zh-CN:
+  name: 饮料，碳酸，低卡路里，非可乐或胡椒味，不含咖啡因
+  aliases:
+    - 无糖气泡饮料
+    - 低卡无咖啡因碳酸饮料
+    - 健怡苏打水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常标注
+    - " 无糖"
+    - " 或"
+    - " 低卡"
+    - " 字样，选择不含咖啡因的版本即可。"
+    - 常见口味包括柠檬青柠、葡萄柚等非可乐类碳酸饮料。

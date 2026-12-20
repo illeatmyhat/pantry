@@ -1,0 +1,39 @@
+fdc_id: 172201
+slug: cheese-mexican-queso-anejo
+description: Cheese, mexican, queso anejo
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - queso añejo
+    - aged Mexican cheese
+    - cotija (aged)
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look in the Latin dairy or specialty cheese section; often sold
+      pre-crumbled or in a block.
+    - If unavailable, aged cotija or dry ricotta salata are close substitutes.
+ja-JP:
+  name: チーズ、メキシカン、ケソ・アネホ
+  aliases:
+    - ケソアネホ
+    - メキシコ産熟成チーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やラテン系食材店のチーズコーナーで見つかることがあります。
+    - 代替品としてはリコッタサラータや硬質の塩味チーズが近い風味です。
+zh-CN:
+  name: 奶酪，墨西哥式，陈年白干酪（queso añejo）
+  aliases:
+    - 墨西哥陈年奶酪
+    - queso añejo
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员制商店的进口奶酪区找到。
+    - 如买不到，可用菲达奶酪或硬质盐渍白干酪代替。

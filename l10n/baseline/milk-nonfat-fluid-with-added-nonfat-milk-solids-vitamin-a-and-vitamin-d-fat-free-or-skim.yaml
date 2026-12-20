@@ -1,0 +1,42 @@
+fdc_id: 171270
+slug: milk-nonfat-fluid-with-added-nonfat-milk-solids-vitamin-a-and-vitamin-d-fat-free-or-skim
+description: Milk, nonfat, fluid, with added nonfat milk solids, vitamin A and
+  vitamin D (fat free or skim)
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - skim milk
+    - fat-free milk
+    - nonfat milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle alongside whole and low-fat milk varieties.
+    - Look for labels reading 'fat free' or 'skim' — both indicate 0% milkfat.
+ja-JP:
+  name: 牛乳、無脂肪、液状、無脂肪乳固形分・ビタミンA・ビタミンD添加（無脂肪またはスキム）
+  aliases:
+    - 無脂肪牛乳
+    - スキムミルク
+    - 脱脂乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで「無脂肪牛乳」として販売されています。
+    - 低脂肪牛乳（1.5%）よりもさらに脂肪分が少ないものです。
+zh-CN:
+  name: 牛奶，脱脂，液态，添加脱脂乳固体、维生素A和维生素D（无脂或脱脂）
+  aliases:
+    - 脱脂牛奶
+    - 无脂牛奶
+    - 脱脂鲜奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区可找到，通常标注
+    - " 脱脂'或'无脂'字样。"
+    - 国内各大超市均有销售，是普通全脂牛奶的低脂替代品。

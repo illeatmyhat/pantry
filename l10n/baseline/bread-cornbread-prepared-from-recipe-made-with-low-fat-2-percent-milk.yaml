@@ -1,0 +1,39 @@
+fdc_id: 174910
+slug: bread-cornbread-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: Bread, cornbread, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cornbread
+    - corn bread
+    - homemade cornbread
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section as a pre-made item, or make it at home from a
+      mix found in the baking aisle.
+    - Cornmeal, flour, eggs, and 2% milk are the key ingredients if baking from
+      scratch.
+ja-JP:
+  name: コーンブレッド、レシピから調製、低脂肪乳（2%）使用
+  aliases:
+    - コーンブレッド
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店や大型スーパーのパン売り場で見つかることがあります。
+    - 自家製する場合はコーンミール、薄力粉、卵、低脂肪乳が必要です。
+zh-CN:
+  name: 玉米面包，按食谱制作，使用低脂（2%）牛奶
+  aliases:
+    - 玉米面包
+    - 玉米饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 大型进口超市或烘焙专卖店偶有售卖，也可自行在家烘焙。
+    - 自制时需用玉米粉、面粉、鸡蛋和低脂牛奶。

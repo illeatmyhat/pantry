@@ -1,0 +1,37 @@
+fdc_id: 173551
+slug: infant-formula-nestle-good-start-essentials-soy-with-iron-powder
+description: Infant formula, NESTLE, GOOD START ESSENTIALS SOY, with iron, powder
+category: Baby Foods
+brand: NESTLE
+en-US:
+  aliases:
+    - soy baby formula
+    - soy infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other infant formulas.
+    - Soy-based formula is an alternative for milk-based formula intolerance.
+ja-JP:
+  name: 乳児用調製粉乳、ネスレ、グッドスタート・エッセンシャルズ・ソイ、鉄分添加、粉末
+  aliases:
+    - 大豆乳児用ミルク
+    - ソイ粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆由来の乳児用ミルクは日本では一般的でなく、輸入品として通販で入手することが多いです。
+    - アレルギー対応ミルクは薬局やベビー用品専門店で扱う場合もあります。
+zh-CN:
+  name: 婴儿配方奶粉，雀巢，超级能恩大豆配方，含铁，粉状
+  aliases:
+    - 大豆婴儿配方奶粉
+    - 豆基婴儿奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆配方奶粉多通过母婴店或跨境电商购买。
+    - 适合对牛奶蛋白过敏的婴儿，可咨询医生后选用。

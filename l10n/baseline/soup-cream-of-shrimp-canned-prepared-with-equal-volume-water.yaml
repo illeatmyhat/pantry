@@ -1,0 +1,38 @@
+fdc_id: 172918
+slug: soup-cream-of-shrimp-canned-prepared-with-equal-volume-water
+description: Soup, cream of shrimp, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of shrimp soup
+    - shrimp bisque soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; look for condensed varieties that you mix
+      with equal parts water or milk.
+    - Less common than other cream soups — check a larger supermarket if not
+      available at smaller stores.
+ja-JP:
+  name: スープ、クリームオブシュリンプ、缶詰、同量の水で調製済み
+  aliases:
+    - クリームシュリンプスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - クリームオブマッシュルームスープの代替として使われることもあります。
+zh-CN:
+  name: 汤，奶油虾汤，罐装，加等量水调制
+  aliases:
+    - 奶油虾汤
+    - 虾奶油浓汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，可在进口食品超市或跨境电商平台购买。
+    - 可用国产浓缩虾汤罐头或自制奶油虾汤代替。

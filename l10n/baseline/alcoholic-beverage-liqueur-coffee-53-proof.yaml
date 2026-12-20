@@ -1,0 +1,38 @@
+fdc_id: 175097
+slug: alcoholic-beverage-liqueur-coffee-53-proof
+description: Alcoholic beverage, liqueur, coffee, 53 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - coffee liqueur
+    - coffee-flavored liqueur
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Look for it in the liqueur aisle alongside other cordials and flavored
+      spirits.
+    - Common examples include Kahlúa and similar coffee-flavored liqueurs.
+ja-JP:
+  name: アルコール飲料、リキュール、コーヒー、53プルーフ
+  aliases:
+    - コーヒーリキュール
+    - コーヒーリキュール酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 酒類売場のリキュールコーナーで見つけられます。
+    - カルーアなどのコーヒーリキュールが代表的な例です。
+zh-CN:
+  name: 酒精饮料，利口酒，咖啡味，53度（美制标准度数）
+  aliases:
+    - 咖啡利口酒
+    - 咖啡味力娇酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市酒水区的利口酒货架上可以找到。
+    - 常见产品如卡鲁哇（Kahlúa）等咖啡利口酒均属此类。

@@ -1,0 +1,38 @@
+fdc_id: 173755
+slug: carob-flour
+description: Carob flour
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - carob powder
+    - carob flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or natural foods aisle; health food stores reliably
+      stock it.
+    - Often used as a caffeine-free substitute for cocoa powder in equal measure.
+ja-JP:
+  name: イナゴマメ粉（キャロブフラワー）
+  aliases:
+    - キャロブパウダー
+    - キャロブ粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 自然食品店や輸入食材店のベーキングコーナーで見つかることがあります。
+    - カカオパウダーのカフェインフリー代替品として同量で使用できます。
+zh-CN:
+  name: 角豆粉（卡罗布粉）
+  aliases:
+    - 卡罗布粉
+    - 长角豆粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 通常在进口超市或健康食品店的烘焙区有售。
+    - 可作为可可粉的无咖啡因替代品，用量相同。

@@ -1,0 +1,40 @@
+fdc_id: 174280
+slug: tofu-salted-and-fermented-fuyu
+description: Tofu, salted and fermented (fuyu)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - fermented tofu
+    - preserved tofu
+    - tofu cheese
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find it in jars at Asian grocery stores, typically in the condiments or
+      international aisle.
+    - Red or white varieties are common; white fuyu is milder and closer to a
+      spreadable cheese.
+ja-JP:
+  name: 豆腐、塩漬け・発酵（腐乳）
+  aliases:
+    - 腐乳
+    - 豆腐乳
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中華系食材店や輸入食品店で瓶詰めとして販売されています。
+    - 白腐乳と紅腐乳（赤色タイプ）があり、用途によって使い分けます。
+zh-CN:
+  name: 豆腐，盐渍发酵（腐乳）
+  aliases:
+    - 腐乳
+    - 豆腐乳
+    - 白腐乳
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 各大超市调味品区均有瓶装腐乳销售，分白腐乳、红腐乳等多种口味。

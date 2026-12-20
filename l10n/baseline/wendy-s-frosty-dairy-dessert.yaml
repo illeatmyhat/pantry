@@ -1,0 +1,27 @@
+fdc_id: 170326
+slug: wendy-s-frosty-dairy-dessert
+description: WENDY'S, Frosty Dairy Dessert
+category: Fast Foods
+brand: WENDY'S
+en-US:
+  aliases:
+    - Frosty
+    - Wendy's Frosty
+  errand: null
+  notes:
+    - Available only at Wendy's restaurants.
+ja-JP:
+  name: ウェンディーズ、フロスティ（乳製品デザート）
+  aliases:
+    - フロスティ
+  errand: null
+  notes:
+    - ウェンディーズの店舗でのみ購入可能。
+zh-CN:
+  name: 温迪，Frosty 乳制品甜点
+  aliases:
+    - 温迪冰淇淋
+    - Frosty
+  errand: null
+  notes:
+    - 仅在温迪餐厅供应。

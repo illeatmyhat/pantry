@@ -1,0 +1,37 @@
+fdc_id: 169727
+slug: pasta-fresh-refrigerated-plain-as-purchased
+description: Pasta, fresh-refrigerated, plain, as purchased
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - fresh pasta
+    - refrigerated pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find it in the refrigerated pasta section, usually near deli or dairy.
+    - "Common substitute: dried pasta, though texture and cook time differ."
+ja-JP:
+  name: パスタ、生・冷蔵、プレーン、購入時状態
+  aliases:
+    - 生パスタ
+    - フレッシュパスタ
+  errand:
+    store: primary
+    section: chilled_noodles
+  notes:
+    - スーパーの冷蔵麺コーナーに置かれていることが多いです。
+    - 乾燥パスタで代用可能ですが、食感や茹で時間が異なります。
+zh-CN:
+  name: 意大利面，新鲜冷藏，原味，购买时状态
+  aliases:
+    - 新鲜意面
+    - 冷藏意大利面
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷藏或冷冻面食区可以找到，部分大型超市有售。
+    - 也可用干意大利面代替，但口感和烹饪时间有所不同。

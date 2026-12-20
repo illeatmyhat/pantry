@@ -1,0 +1,28 @@
+fdc_id: 173293
+slug: fast-food-pizza-chain-14-pizza-cheese-topping-thick-crust
+description: Fast Food, Pizza Chain, 14" pizza, cheese topping, thick crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - thick crust cheese pizza
+    - deep dish cheese pizza
+  errand: null
+  notes:
+    - This is a restaurant/pizza-chain menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ピザチェーン、14インチピザ、チーズトッピング、厚い生地
+  aliases:
+    - チーズピザ
+    - 厚生地ピザ
+  errand: null
+  notes:
+    - ピザチェーン店のメニュー品であり、小売店では販売されていません。
+zh-CN:
+  name: 快餐、比萨连锁店、14英寸比萨、奶酪馅料、厚饼底
+  aliases:
+    - 芝士比萨
+    - 厚底披萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的堂食/外卖菜品，超市不出售。

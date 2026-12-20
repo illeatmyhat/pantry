@@ -1,0 +1,38 @@
+fdc_id: 170897
+slug: cheese-swiss-nonfat-or-fat-free
+description: Cheese, Swiss, nonfat or fat free
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free Swiss cheese
+    - nonfat Swiss cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look in the specialty cheese or diet/reduced-fat section of the dairy
+      aisle; availability varies by store.
+    - Regular low-fat Swiss is a common substitute if nonfat is not stocked.
+ja-JP:
+  name: チーズ、スイス、無脂肪またはファットフリー
+  aliases:
+    - 無脂肪スイスチーズ
+    - ノンファットスイスチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の輸入チーズコーナーで取り扱いがある場合があります。
+    - 日本ではノンファットタイプはほとんど流通しておらず、通常のスイスチーズで代用するのが現実的です。
+zh-CN:
+  name: 奶酪，瑞士式，无脂或脱脂
+  aliases:
+    - 无脂瑞士奶酪
+    - 脱脂瑞士干酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 国内大型进口超市或会员制仓储超市偶有销售，普通超市较难找到。
+    - 如无脱脂款，可用普通低脂瑞士奶酪代替。

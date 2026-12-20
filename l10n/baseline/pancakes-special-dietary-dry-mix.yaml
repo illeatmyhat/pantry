@@ -1,0 +1,39 @@
+fdc_id: 172775
+slug: pancakes-special-dietary-dry-mix
+description: Pancakes, special dietary, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free pancake mix
+    - special diet pancake mix
+    - dietary pancake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or health-food aisle for gluten-free or
+      allergen-friendly pancake mixes.
+    - Common varieties include gluten-free, grain-free, or low-carb formulations.
+ja-JP:
+  name: パンケーキ、特別食用、ドライミックス
+  aliases:
+    - グルテンフリーパンケーキミックス
+    - 特別食パンケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - グルテンフリーや低糖質タイプはカルディやコストコ、輸入食品店などで見つかることがあります。
+    - 国内のスーパーには置いていない場合が多く、オンラインショップも活用できます。
+zh-CN:
+  name: 煎饼，特殊膳食，干混合粉
+  aliases:
+    - 无麸质煎饼粉
+    - 特膳松饼预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商平台上购买。
+    - 常见品种包括无麸质、低碳水化合物等特殊饮食配方。

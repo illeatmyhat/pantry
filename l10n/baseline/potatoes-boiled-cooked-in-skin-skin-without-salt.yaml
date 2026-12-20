@@ -1,0 +1,36 @@
+fdc_id: 170439
+slug: potatoes-boiled-cooked-in-skin-skin-without-salt
+description: Potatoes, boiled, cooked in skin, skin, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled potato skin
+    - potato skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole potatoes and boil them in their skins; the skin is eaten after
+      cooking.
+    - Any variety works — russet, Yukon Gold, or red potatoes are common choices.
+ja-JP:
+  name: じゃがいも、ゆで、皮つきで調理、皮のみ、塩なし
+  aliases:
+    - じゃがいもの皮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - じゃがいもを皮つきのままゆでて、皮の部分を食べる料理です。スーパーの青果コーナーでじゃがいもを購入してください。
+zh-CN:
+  name: 马铃薯，水煮，带皮烹饪，仅皮，不加盐
+  aliases:
+    - 土豆皮
+    - 带皮煮土豆的皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买普通土豆，带皮水煮后食用外皮部分。
+    - 黄皮土豆或红皮土豆均可使用。

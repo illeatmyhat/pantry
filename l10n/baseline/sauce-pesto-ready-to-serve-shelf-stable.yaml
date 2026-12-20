@@ -1,0 +1,42 @@
+fdc_id: 171580
+slug: sauce-pesto-ready-to-serve-shelf-stable
+description: Sauce, pesto, ready-to-serve, shelf stable
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - pesto sauce
+    - jarred pesto
+    - shelf-stable pesto
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the pasta sauce or condiments aisle alongside jarred tomato
+      sauces.
+    - Refrigerated fresh pesto is available in the deli or dairy section as an
+      alternative.
+ja-JP:
+  name: ソース、ペスト、すぐに使えるタイプ、常温保存可能
+  aliases:
+    - ペストソース
+    - バジルソース
+    - ジェノベーゼソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - パスタソースコーナーや輸入食品売り場で瓶詰めのペストが見つかります。
+    - 冷蔵タイプのフレッシュペストはデパ地下や輸入食品店で扱われることもあります。
+zh-CN:
+  name: 酱料、青酱（罗勒酱）、即食型、常温保存
+  aliases:
+    - 罗勒青酱
+    - 香蒜酱
+    - 意式青酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 常温罗勒青酱在进口超市或大型会员店的意大利食品区可找到。
+    - 线上跨境电商也是购买瓶装青酱的常见渠道。

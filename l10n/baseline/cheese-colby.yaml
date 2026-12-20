@@ -1,0 +1,36 @@
+fdc_id: 173416
+slug: cheese-colby
+description: Cheese, colby
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Colby cheese
+    - Colby
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near other block or sliced cheeses.
+    - A mild substitute for Cheddar or Monterey Jack.
+ja-JP:
+  name: チーズ、コルビー
+  aliases:
+    - コルビーチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下のチーズ売り場で取り扱いがあります。
+    - マイルドなチェダーやモントレージャックで代用できます。
+zh-CN:
+  name: 奶酪，科尔比
+  aliases:
+    - 科尔比奶酪
+    - 科比奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型商超的进口奶酪区找到。
+    - 风味温和，可用切达奶酪或蒙特利杰克奶酪代替。

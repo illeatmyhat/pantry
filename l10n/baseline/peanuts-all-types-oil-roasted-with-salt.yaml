@@ -1,0 +1,40 @@
+fdc_id: 174261
+slug: peanuts-all-types-oil-roasted-with-salt
+description: Peanuts, all types, oil-roasted, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - salted peanuts
+    - oil-roasted peanuts
+    - roasted peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other nuts and trail mixes.
+    - Also available in bulk bins at many stores.
+ja-JP:
+  name: ピーナッツ、全種類、油で煎った、塩味
+  aliases:
+    - 塩ピーナッツ
+    - 揚げピーナッツ
+    - 柿の種ミックスのピーナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子コーナーやおつまみコーナーで販売されています。
+    - 製菓材料売り場にも無塩タイプが置かれていることがあります。
+zh-CN:
+  name: 花生，所有品种，油炸，加盐
+  aliases:
+    - 咸花生
+    - 油炸花生
+    - 炒花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果区均有销售。
+    - 也可在散装干货区找到。

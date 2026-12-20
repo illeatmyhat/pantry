@@ -1,0 +1,33 @@
+fdc_id: 175145
+slug: fish-sheepshead-cooked-dry-heat
+description: Fish, sheepshead, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - sheepshead fish
+    - sheepshead fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A mild white fish found mainly along the Atlantic and Gulf coasts; check
+      coastal seafood markets.
+    - Snapper, drum, or porgy make good substitutes.
+ja-JP:
+  name: 魚、シープスヘッド（タイ科）、調理済み、乾熱
+  aliases:
+    - シープスヘッド
+  errand: null
+  notes:
+    - 日本ではほとんど流通しておらず、入手は困難です。
+    - 白身魚として鯛やイサキで代用できます。
+zh-CN:
+  name: 鱼，羊头鲷，煮熟，干热法
+  aliases:
+    - 羊头鲷
+    - 美洲鲷
+  errand: null
+  notes:
+    - 此鱼主要产于美洲沿海，中国市场基本买不到。
+    - 可用鲷鱼、黑鲷等白肉鱼代替。

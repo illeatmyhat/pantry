@@ -1,0 +1,40 @@
+fdc_id: 168445
+slug: potatoes-french-fried-steak-fries-salt-added-in-processing-frozen-oven-heated
+description: Potatoes, french fried, steak fries, salt added in processing,
+  frozen, oven-heated
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - steak fries
+    - frozen steak fries
+    - thick-cut french fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other french fry varieties.
+    - Look for bags labeled 'steak fries' or 'thick-cut fries' for this style.
+ja-JP:
+  name: ポテト、フレンチフライ、ステーキフライ、加工時に食塩添加、冷凍、オーブン加熱済み
+  aliases:
+    - 冷凍ステーキフライ
+    - 厚切りフライドポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのポテト・フライ類の棚に置かれています。
+    - 「ステーキフライ」や「厚切りフライドポテト」の名称で販売されています。
+zh-CN:
+  name: 土豆，炸薯条，牛排薯条，加工时加盐，冷冻，烤箱加热
+  aliases:
+    - 冷冻牛排薯条
+    - 粗切薯条
+    - 厚切薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的薯条/冷冻蔬菜货架上可以找到。
+    - 也可用普通冷冻薯条代替，口感略细。

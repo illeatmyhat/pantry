@@ -1,0 +1,40 @@
+fdc_id: 168497
+slug: bamboo-shoots-cooked-boiled-drained-with-salt
+description: Bamboo shoots, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bamboo shoots
+    - cooked bamboo shoots
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or jarred bamboo shoots in the Asian foods aisle or canned
+      vegetables section of most supermarkets.
+    - Fresh cooked bamboo shoots are available at Asian grocery stores if canned
+      won't do.
+ja-JP:
+  name: たけのこ、調理済み、茹で、水切り、塩使用
+  aliases:
+    - たけのこ
+    - ゆでたけのこ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果売り場で水煮たけのこ（パック入り）が通年購入できます。
+    - 旬の時期（春）には生たけのこも青果売り場に並びます。
+zh-CN:
+  name: 竹笋，熟制，水煮，沥干，加盐
+  aliases:
+    - 竹笋
+    - 煮竹笋
+    - 笋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区通常有袋装或罐装水煮竹笋，也可在农贸市场购买新鲜竹笋自行烹煮。
+    - 春季时鲜笋大量上市，其余季节可选用罐头或真空包装水煮笋代替。

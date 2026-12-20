@@ -1,0 +1,39 @@
+fdc_id: 168289
+slug: pork-cured-shoulder-blade-roll-separable-lean-and-fat-roasted
+description: Pork, cured, shoulder, blade roll, separable lean and fat, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork shoulder roll
+    - cured shoulder roll
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the butcher counter or a deli that carries cured pork; not always
+      stocked at ordinary supermarkets.
+    - If unavailable, a smoked picnic shoulder or cured ham roll is a close
+      substitute.
+ja-JP:
+  name: 豚肉、塩漬け、肩肉、ブレードロール、赤身と脂身、ロースト
+  aliases:
+    - 豚肩ロールハム
+    - 塩漬け肩肉
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や精肉専門店のハム・ソーセージ売り場で探すとよい。
+    - 入手できない場合はロースハムやショルダーベーコンで代用できる。
+zh-CN:
+  name: 猪肉、腌制、前肩、夹心卷、瘦肉与肥肉、烤制
+  aliases:
+    - 腌猪肩肉卷
+    - 猪肩火腿
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市或熟食/火腿专柜寻找，普通超市不一定有售。
+    - 买不到时可用熏猪肩肉或火腿卷替代。

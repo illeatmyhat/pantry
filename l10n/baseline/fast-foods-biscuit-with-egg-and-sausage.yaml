@@ -1,0 +1,28 @@
+fdc_id: 172028
+slug: fast-foods-biscuit-with-egg-and-sausage
+description: Fast Foods, biscuit, with egg and sausage
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sausage and egg biscuit
+    - breakfast biscuit sandwich
+  errand: null
+  notes:
+    - This is a fast-food breakfast item, ordered from a counter rather than
+      bought at a store.
+ja-JP:
+  name: ファストフード、ビスケット、卵とソーセージ入り
+  aliases:
+    - ソーセージエッグビスケット
+  errand: null
+  notes:
+    - ファストフード店の朝食メニューで、店頭で注文する商品です。
+zh-CN:
+  name: 快餐，比斯吉（饼），加蛋和香肠
+  aliases:
+    - 香肠蛋比斯吉
+    - 早餐饼三明治
+  errand: null
+  notes:
+    - 这是快餐店的早餐食品，需到店点餐，超市不出售。

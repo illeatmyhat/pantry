@@ -1,0 +1,42 @@
+fdc_id: 168914
+slug: rice-noodles-cooked
+description: Rice noodles, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - rice noodles
+    - rice vermicelli
+    - rice pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find dry rice noodles in the Asian foods or pasta aisle; simply cook
+      before using.
+    - Common in Thai, Vietnamese, and Chinese dishes; rice vermicelli and flat
+      rice noodles are widely available.
+ja-JP:
+  name: ライスヌードル、調理済み
+  aliases:
+    - ビーフン
+    - フォー
+    - 米麺
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥タイプはスーパーの乾物コーナーや国際食品コーナーで購入できます。
+    - ビーフン（春雨との違いに注意）やフォー用の平麺など種類が豊富です。
+zh-CN:
+  name: 米粉（米线），熟制
+  aliases:
+    - 米粉
+    - 米线
+    - 河粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干米粉在超市粮油区或方便食品区均可购买，煮熟即食。
+    - 新鲜湿米粉可在部分超市冷藏区或菜市场找到。

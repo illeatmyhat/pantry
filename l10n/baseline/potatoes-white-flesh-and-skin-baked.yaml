@@ -1,0 +1,39 @@
+fdc_id: 170434
+slug: potatoes-white-flesh-and-skin-baked
+description: Potatoes, white, flesh and skin, baked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato
+    - white potato
+    - russet potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for white or russet potatoes in the produce section; bake at home.
+    - Any all-purpose white potato variety works well for baking.
+ja-JP:
+  name: ジャガイモ、白肉種、果肉と皮、焼き
+  aliases:
+    - ベイクドポテト
+    - じゃがいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを購入し、自宅でオーブン焼きにします。
+    - 男爵やメークインなど一般的な品種で代用できます。
+zh-CN:
+  name: 土豆，白皮，带皮果肉，烤制
+  aliases:
+    - 烤土豆
+    - 白土豆
+    - 烤马铃薯
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买白皮土豆，回家自行烤制即可。
+    - 普通黄心土豆或红皮土豆均可替代使用。

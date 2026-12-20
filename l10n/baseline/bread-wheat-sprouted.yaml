@@ -1,0 +1,39 @@
+fdc_id: 171850
+slug: bread-wheat-sprouted
+description: Bread, wheat, sprouted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - sprouted wheat bread
+    - sprouted grain bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle or near organic/natural breads; some stores
+      stock it in the refrigerated section since it lacks preservatives.
+    - Whole wheat bread or whole grain bread can substitute if sprouted
+      varieties aren't available.
+ja-JP:
+  name: パン、小麦、発芽小麦使用
+  aliases:
+    - 発芽小麦パン
+    - スプラウトブレッド
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 自然食品店や輸入食品を扱うスーパーで取り扱いがあることがあります。
+    - 全粒粉パンで代用できます。
+zh-CN:
+  name: 面包，小麦，发芽小麦
+  aliases:
+    - 发芽小麦面包
+    - 发芽谷物面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内普通超市较少见，可在进口超市或有机食品店找到。
+    - 可用全麦面包代替。

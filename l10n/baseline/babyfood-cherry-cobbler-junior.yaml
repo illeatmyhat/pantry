@@ -1,0 +1,36 @@
+fdc_id: 170978
+slug: babyfood-cherry-cobbler-junior
+description: Babyfood, cherry cobbler, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food cherry cobbler
+    - junior cherry cobbler
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle among jarred or pouched fruit desserts.
+ja-JP:
+  name: ベビーフード、チェリーコブラー、ジュニア向け
+  aliases:
+    - ベビーフード チェリー
+    - 離乳食 チェリーコブラー
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - この特定品は入手しにくく、果物系の瓶詰め離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品、樱桃馅饼、较大婴儿（junior）
+  aliases:
+    - 婴儿樱桃泥
+    - 樱桃馅饼婴儿食品
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架查找。
+    - 此特定口味较难买到，可用瓶装水果泥辅食替代。

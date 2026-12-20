@@ -1,0 +1,37 @@
+fdc_id: 170266
+slug: frozen-novelties-no-sugar-added-creamsicle-pops
+description: Frozen novelties, No Sugar Added CREAMSICLE Pops
+category: Sweets
+brand: Creamsicle
+en-US:
+  aliases:
+    - sugar-free creamsicle pops
+    - no sugar added orange cream pops
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen novelties/ice cream aisle.
+    - The no-sugar-added versions sit alongside regular Creamsicle bars.
+ja-JP:
+  name: 冷凍菓子、砂糖無添加クリームシクル・アイスバー
+  aliases:
+    - オレンジクリームバー
+    - アイスバー
+  errand:
+    store: online
+    section: ice_cream
+  notes:
+    - クリームシクルブランドは日本では一般的でなく、輸入品として通販で入手することが多いです。
+    - 似たオレンジ風味のアイスバーは普通のスーパーの冷凍菓子コーナーにあります。
+zh-CN:
+  name: 冷冻甜食、无添加糖橙香奶油冰棍
+  aliases:
+    - 无糖奶油冰棍
+    - 橙味奶油雪糕
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 该品牌在国内不常见，多通过进口或跨境电商购买。
+    - 普通超市冷柜可找到类似的橙味奶油冰棍替代。

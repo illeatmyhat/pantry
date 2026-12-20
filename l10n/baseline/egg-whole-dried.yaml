@@ -1,0 +1,38 @@
+fdc_id: 172188
+slug: egg-whole-dried
+description: Egg, whole, dried
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried whole eggs
+    - powdered eggs
+    - egg powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near other powdered dairy products. Also
+      common in outdoor/camping sections or online in bulk.
+ja-JP:
+  name: 卵、全卵、乾燥
+  aliases:
+    - 乾燥全卵
+    - 粉末卵
+    - ドライエッグ
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや乾物コーナーで見つかることが多いです。業務用スーパーでも取り扱いがあります。
+zh-CN:
+  name: 鸡蛋，全蛋，干燥（粉）
+  aliases:
+    - 全蛋粉
+    - 鸡蛋粉
+    - 干燥全蛋
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市烘焙原料区或粮油区可以找到，也可在电商平台购买散装全蛋粉。

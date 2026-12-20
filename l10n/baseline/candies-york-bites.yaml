@@ -1,0 +1,32 @@
+fdc_id: 168776
+slug: candies-york-bites
+description: Candies, YORK BITES
+category: Sweets
+brand: YORK
+en-US:
+  aliases:
+    - York Peppermint Pattie Bites
+    - York Bites
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle near other chocolate mints.
+ja-JP:
+  name: キャンディ、ヨーク・バイツ（ペパーミント入りチョコレート）
+  aliases:
+    - ヨーク ペパーミントチョコ
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本ではほぼ流通しておらず、輸入食品店か通販で探す必要があります。
+zh-CN:
+  name: 糖果，约克一口装（薄荷夹心巧克力）
+  aliases:
+    - 约克薄荷巧克力
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 国内商超基本无售，需通过进口商品店或跨境电商购买。

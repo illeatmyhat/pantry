@@ -1,0 +1,40 @@
+fdc_id: 169203
+slug: arrowhead-raw
+description: Arrowhead, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - arrowhead
+    - swamp potato
+    - duck potato
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for arrowhead corms at Asian grocery stores, particularly Chinese
+      markets, especially in late fall and winter.
+    - Water chestnuts or taro can substitute in some recipes.
+ja-JP:
+  name: オモダカ、生
+  aliases:
+    - クワイ
+    - 慈姑
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 年末年始の季節に青果売り場で見かけることが多い。
+    - おせち料理の食材として利用される。
+zh-CN:
+  name: 慈姑，生
+  aliases:
+    - 慈姑
+    - 茨菇
+    - 白地栗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 多在秋冬季节于蔬菜区或农贸市场有售。
+    - 可用荸荠或芋头部分替代。

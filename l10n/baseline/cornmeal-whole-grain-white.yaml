@@ -1,0 +1,39 @@
+fdc_id: 169750
+slug: cornmeal-whole-grain-white
+description: Cornmeal, whole-grain, white
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white cornmeal
+    - whole grain white cornmeal
+    - stone-ground white cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near flour and other dry grains.
+    - Yellow cornmeal is more common; white cornmeal may require a larger
+      supermarket or specialty store.
+ja-JP:
+  name: コーンミール、全粒、白
+  aliases:
+    - 白コーンミール
+    - ホワイトコーンミール
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や製菓材料専門店で取り扱いがあることが多いです。
+    - 黄色のコーンミールより流通量が少ないため、オンラインでの購入も検討してください。
+zh-CN:
+  name: 玉米粉，全谷物，白色
+  aliases:
+    - 白玉米粉
+    - 白玉米面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 可在超市粮油区找到，部分超市也会放在烘焙原料区。
+    - 白玉米粉比黄玉米粉少见，如本地超市无货可考虑网购。

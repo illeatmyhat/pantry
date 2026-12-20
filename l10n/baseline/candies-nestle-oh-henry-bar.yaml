@@ -1,0 +1,35 @@
+fdc_id: 167997
+slug: candies-nestle-oh-henry-bar
+description: Candies, NESTLE, OH HENRY! Bar
+category: Sweets
+brand: NESTLE
+en-US:
+  aliases:
+    - Oh Henry! bar
+    - Oh Henry candy bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+    - Now made by Ferrero in the US; availability has become limited.
+ja-JP:
+  name: キャンディー、ネスレ、オー・ヘンリー！バー
+  aliases:
+    - オーヘンリー
+    - チョコレートバー
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本では一般に流通しておらず、輸入食品店か通販で探すことになる。
+zh-CN:
+  name: 糖果，雀巢，OH HENRY!（亨利）巧克力棒
+  aliases:
+    - 亨利巧克力棒
+    - 花生焦糖巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内商超基本不售，多通过进口超市或跨境电商购买。

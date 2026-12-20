@@ -1,0 +1,39 @@
+fdc_id: 167961
+slug: snacks-pork-skins-plain
+description: Snacks, pork skins, plain
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - pork rinds
+    - chicharrones
+    - pork cracklings
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle alongside potato chips.
+    - Also available at gas stations and convenience stores.
+ja-JP:
+  name: スナック、ポークスキン、プレーン
+  aliases:
+    - ポークリンド
+    - 豚皮スナック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - チチャロンとも呼ばれ、ラテン系食材店でも取り扱いがある場合があります。
+zh-CN:
+  name: 零食，猪皮，原味
+  aliases:
+    - 猪皮零食
+    - 炸猪皮
+    - 猪皮脆
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的零食区可找到，部分门店也有售。
+    - 也可在进口超市或网购平台购买到多种口味。

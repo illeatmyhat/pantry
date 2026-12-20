@@ -1,0 +1,39 @@
+fdc_id: 169237
+slug: jew-s-ear-pepeao-raw
+description: Jew's ear, (pepeao), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - wood ear mushroom
+    - cloud ear mushroom
+    - black fungus
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh wood ear mushrooms at Asian grocery stores in the produce or
+      specialty mushroom section. Dried versions are more widely available and
+      can be rehydrated before use.
+ja-JP:
+  name: キクラゲ（ペペアオ）、生
+  aliases:
+    - きくらげ
+    - 木耳
+    - 黒きくらげ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場や乾物コーナーで入手できます。生のものが手に入りにくい場合は、乾燥きくらげを水で戻して代用できます。
+zh-CN:
+  name: 木耳（pepeao），新鲜生
+  aliases:
+    - 木耳
+    - 黑木耳
+    - 云耳
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区或干货区均可找到，鲜木耳和干木耳都较易购得。干木耳泡发后可代替鲜木耳使用。

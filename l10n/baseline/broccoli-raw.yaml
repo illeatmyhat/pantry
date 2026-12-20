@@ -1,0 +1,40 @@
+fdc_id: 170379
+slug: broccoli-raw
+description: Broccoli, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - broccoli
+    - fresh broccoli
+    - broccoli crown
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in the produce section; sold as whole heads, crowns,
+      or pre-cut florets.
+    - Frozen broccoli is a convenient substitute and found in the freezer aisle.
+ja-JP:
+  name: ブロッコリー、生
+  aliases:
+    - ブロッコリー
+    - ブロッコリーの花蕾
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で年間を通じて入手できます。
+    - 冷凍ブロッコリーも冷凍食品コーナーで手軽に購入できます。
+zh-CN:
+  name: 西兰花，生
+  aliases:
+    - 西兰花
+    - 绿花椰菜
+    - 花椰菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区全年均可购买，有整棵和切好的花冠两种规格。
+    - 冷冻西兰花可作为替代品，在冷冻食品区有售。

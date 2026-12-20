@@ -1,0 +1,37 @@
+fdc_id: 168411
+slug: edamame-frozen-prepared
+description: Edamame, frozen, prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - edamame
+    - frozen edamame
+    - soybeans in pods
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen vegetable aisle, often sold both in-pod and shelled.
+    - Fresh edamame can sometimes be found in the produce section at Asian
+      grocery stores.
+ja-JP:
+  name: 枝豆、冷凍、調理済み
+  aliases:
+    - 冷凍枝豆
+    - 枝豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで広く販売されています。さや付きとむき身の両方があります。
+zh-CN:
+  name: 毛豆，冷冻，熟制
+  aliases:
+    - 冷冻毛豆
+    - 毛豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区即可购买，带壳和剥壳款均有售。

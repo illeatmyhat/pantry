@@ -1,0 +1,41 @@
+fdc_id: 174699
+slug: beef-ribeye-cap-steak-boneless-separable-lean-only-trimmed-to-0-fat-choice-raw
+description: Beef, ribeye cap steak, boneless, separable lean only, trimmed to
+  0" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - ribeye cap
+    - spinalis steak
+    - ribeye cap steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This premium cut is rarely in the regular case; ask the butcher counter or
+      order from a specialty meat market.
+    - If unavailable, a whole ribeye contains the cap.
+ja-JP:
+  name: 牛肉、リブアイキャップステーキ、骨なし、赤身のみ、脂肪0インチにトリミング、チョイス等級、生
+  aliases:
+    - リブキャップ
+    - リブアイキャップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店や輸入肉を扱う店で取り寄せが現実的です。
+    - 通常はリブロース（リブアイ）の一部として販売されます。
+zh-CN:
+  name: 牛肉、肋眼盖牛排、去骨、仅瘦肉、修去脂肪至0英寸、精选级、生
+  aliases:
+    - 肋眼盖
+    - 眼肉盖
+    - 上脑盖肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是高端切块，普通超市少见，建议在进口肉专卖店或线上专业肉商购买。
+    - 通常作为整块肋眼的一部分出售。

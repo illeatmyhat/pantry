@@ -1,0 +1,32 @@
+fdc_id: 168752
+slug: alcoholic-beverage-pina-colada-prepared-from-recipe
+description: Alcoholic beverage, pina colada, prepared-from-recipe
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - piña colada
+    - pina colada cocktail
+  errand: null
+  notes:
+    - A homemade piña colada blends rum, coconut cream, and pineapple juice —
+      all available at a standard supermarket.
+    - No retail product matches this prepared-from-recipe form exactly; make it
+      yourself or order at a bar.
+ja-JP:
+  name: アルコール飲料、ピニャコラーダ、レシピから調製
+  aliases:
+    - ピニャコラーダ
+  errand: null
+  notes:
+    - ラム酒、ココナッツクリーム、パイナップルジュースを混ぜて自家製できます。
+    - 既製品としての販売はほとんどなく、バーで注文するか自分で作るのが一般的です。
+zh-CN:
+  name: 含酒精饮料，椰林飘香（冰沙鸡尾酒），自制配方
+  aliases:
+    - 椰林飘香
+    - 菠萝椰子朗姆鸡尾酒
+  errand: null
+  notes:
+    - 此为自制配方鸡尾酒，由朗姆酒、椰浆和菠萝汁调制而成，无直接对应零售成品。
+    - 可在酒吧点单，或自行购买原料调制。

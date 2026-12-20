@@ -1,0 +1,39 @@
+fdc_id: 169091
+slug: mango-dried-sweetened
+description: Mango, dried, sweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried mango
+    - sweetened dried mango
+    - mango chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find it in the dried fruit and snack aisle, often near raisins and other
+      dried fruits.
+    - Look for unsweetened versions if you want less added sugar.
+ja-JP:
+  name: マンゴー、乾燥、加糖
+  aliases:
+    - ドライマンゴー
+    - 甘味マンゴー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのドライフルーツコーナーやお菓子売り場で販売されています。
+    - 無糖タイプも市販されています。
+zh-CN:
+  name: 芒果，干制，加糖
+  aliases:
+    - 芒果干
+    - 甜芒果干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或干果区通常有售。
+    - 注意区分加糖与无糖版本，部分产品含糖量较高。

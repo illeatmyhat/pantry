@@ -1,0 +1,42 @@
+fdc_id: 168398
+slug: corn-sweet-yellow-frozen-kernels-cut-off-cob-unprepared-includes-foods-for-usda-s-food-distribution-program
+description: Corn, sweet, yellow, frozen, kernels cut off cob, unprepared
+  (Includes foods for USDA's Food Distribution Program)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen corn
+    - frozen corn kernels
+    - frozen sweet corn
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, often sold in bags or steamable
+      pouches.
+    - A direct substitute for fresh corn kernels cut off the cob.
+ja-JP:
+  name: スイートコーン（黄色）、冷凍、穂軸から外した粒、未調理（USDAの食品配給プログラム対象食品を含む）
+  aliases:
+    - 冷凍コーン
+    - 冷凍スイートコーン
+    - コーン（冷凍）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで袋入りのものが手軽に手に入ります。
+    - 生のとうもろこしの粒の代わりとして使えます。
+zh-CN:
+  name: 玉米，甜，黄色，冷冻，从穗轴上切下的粒，未加工（包括美国农业部食品分发计划食品）
+  aliases:
+    - 冷冻玉米粒
+    - 速冻甜玉米粒
+    - 冷冻甜玉米
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可直接购买，通常以袋装销售。
+    - 可替代新鲜玉米粒使用，方便快捷。

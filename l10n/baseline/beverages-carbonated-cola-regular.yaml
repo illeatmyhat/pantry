@@ -1,0 +1,39 @@
+fdc_id: 174852
+slug: beverages-carbonated-cola-regular
+description: Beverages, carbonated, cola, regular
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cola
+    - regular cola
+    - soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverages aisle alongside other sodas and soft drinks.
+    - Diet and zero-sugar variants are stocked nearby if you need a
+      lower-calorie substitute.
+ja-JP:
+  name: 飲料、炭酸、コーラ、レギュラー
+  aliases:
+    - コーラ
+    - 炭酸飲料
+    - ソーダ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで缶・ペットボトル入りが購入できます。
+zh-CN:
+  name: 饮料，碳酸，可乐，普通
+  aliases:
+    - 可乐
+    - 碳酸饮料
+    - 汽水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可轻松购得，瓶装或罐装均有售。

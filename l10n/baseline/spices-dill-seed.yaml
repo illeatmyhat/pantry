@@ -1,0 +1,38 @@
+fdc_id: 170925
+slug: spices-dill-seed
+description: Spices, dill seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dill seed
+    - dill seeds
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, usually sold dried and whole.
+    - Can substitute dill weed in a pinch, though the flavor is stronger and
+      more caraway-like.
+ja-JP:
+  name: スパイス、ディルシード
+  aliases:
+    - ディルの種
+    - ディルシード
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで瓶入りのものが見つかります。
+    - ない場合は輸入食品店やオンラインでも入手可能です。
+zh-CN:
+  name: 香料，莳萝籽
+  aliases:
+    - 莳萝籽
+    - 刁草籽
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或香料货架上可以找到瓶装莳萝籽。
+    - 也可在进口食品超市或网购平台购买。

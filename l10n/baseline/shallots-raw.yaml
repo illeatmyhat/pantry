@@ -1,0 +1,41 @@
+fdc_id: 170499
+slug: shallots-raw
+description: Shallots, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - shallots
+    - French shallots
+    - eschalots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find them loose or in small mesh bags in the produce section, near onions
+      and garlic.
+    - Mild onion or garlic can substitute in a pinch, though flavor will differ.
+ja-JP:
+  name: エシャロット、生
+  aliases:
+    - シャロット
+    - エシャロット
+    - わけぎ玉ねぎ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でにんにく・玉ねぎの近くに置かれていることが多いです。
+    - 見つからない場合は、輸入食材店やデパ地下で扱っていることがあります。
+zh-CN:
+  name: 葱头（珍珠洋葱），生
+  aliases:
+    - 火葱
+    - 小洋葱
+    - 分葱头
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区大蒜、洋葱附近可以找到，部分超市也会在进口食材区销售。
+    - 如买不到，可用普通洋葱或大葱代替，但风味略有差异。

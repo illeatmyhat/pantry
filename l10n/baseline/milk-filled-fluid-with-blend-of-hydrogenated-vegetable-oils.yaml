@@ -1,0 +1,31 @@
+fdc_id: 170861
+slug: milk-filled-fluid-with-blend-of-hydrogenated-vegetable-oils
+description: Milk, filled, fluid, with blend of hydrogenated vegetable oils
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - filled milk
+    - imitation milk
+  errand: null
+  notes:
+    - Filled milk (dairy fluid replaced with vegetable fat) is banned for
+      interstate sale in the US under the Filled Milk Act of 1923 and is not
+      commercially available in mainstream retail.
+    - No common retail substitute exists; whole milk or plant-based milks are
+      the nearest functional alternatives.
+ja-JP:
+  name: フィルドミルク（液状）、水素添加植物油ブレンド使用
+  aliases: []
+  errand: null
+  notes:
+    - フィルドミルクは日本国内では一般的に流通しておらず、スーパーでの入手は困難です。
+    - 牛乳やコーヒーフレッシュ（植物性クリーム）が代替品として使われることがあります。
+zh-CN:
+  name: 填充乳（液态），使用氢化植物油混合物
+  aliases:
+    - 植脂乳
+    - 调制乳
+  errand: null
+  notes:
+    - 填充乳在中国大陆零售市场几乎不以此形态单独销售，相关产品多以

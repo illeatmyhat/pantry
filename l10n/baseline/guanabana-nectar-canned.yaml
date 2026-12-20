@@ -1,0 +1,40 @@
+fdc_id: 168196
+slug: guanabana-nectar-canned
+description: Guanabana nectar, canned
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - soursop nectar
+    - guanabana juice
+    - soursop juice
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Look for canned guanabana or soursop nectar at Latin American grocery
+      stores or well-stocked international aisles.
+    - It is also widely available online if no local Latin market is nearby.
+ja-JP:
+  name: グアナバナネクター、缶詰
+  aliases:
+    - サワーソップジュース
+    - グアナバナジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やラテン系食材を扱うアジア系スーパーで見つかることがあります。
+    - オンラインショッピングでも購入可能です。
+zh-CN:
+  name: 刺果番荔枝果汁饮料（花蜜型），罐装
+  aliases:
+    - 红毛榴莲汁
+    - 番荔枝汁
+    - 刺番荔枝果汁
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 一般大型超市较少见，可在进口超市或东南亚食品店寻找。
+    - 也可通过跨境电商购买。

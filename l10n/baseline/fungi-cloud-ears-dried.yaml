@@ -1,0 +1,41 @@
+fdc_id: 168581
+slug: fungi-cloud-ears-dried
+description: Fungi, Cloud ears, dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried cloud ear mushrooms
+    - black fungus
+    - wood ear mushrooms
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find these dried in Asian grocery stores, usually near other dried
+      mushrooms or in the dry goods aisle.
+    - Dried shiitake or wood ear mushrooms can substitute in most recipes.
+ja-JP:
+  name: キノコ類、雲耳（クラゲキノコ）、乾燥
+  aliases:
+    - 雲耳
+    - キクラゲ（乾燥）
+    - 乾燥木耳
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥きくらげはスーパーの乾物コーナーや中華食材コーナーで購入できます。
+    - 水で戻してから使用します。普通のきくらげ（黒木耳）で代用可能です。
+zh-CN:
+  name: 菌类，云耳，干制
+  aliases:
+    - 干云耳
+    - 干木耳
+    - 黑木耳干货
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或调料区均可找到，通常与其他干菌类摆放在一起。
+    - 使用前需提前泡发，可用普通黑木耳代替。

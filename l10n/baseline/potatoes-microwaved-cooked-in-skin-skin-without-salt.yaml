@@ -1,0 +1,39 @@
+fdc_id: 170035
+slug: potatoes-microwaved-cooked-in-skin-skin-without-salt
+description: Potatoes, microwaved, cooked in skin, skin, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - microwaved potato skin
+    - baked potato skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole russet or baking potatoes in the produce section and microwave
+      them yourself — the skin is eaten after cooking.
+    - Sweet potato or Yukon Gold skins can substitute if you prefer a different
+      variety.
+ja-JP:
+  name: じゃがいも、電子レンジ加熱・皮ごと調理、皮の部分、塩なし
+  aliases:
+    - じゃがいもの皮
+    - ポテトスキン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを購入し、電子レンジで皮ごと加熱して皮を食べます。
+    - メークインや男爵など好みの品種を選んでください。
+zh-CN:
+  name: 土豆，微波炉加热、带皮烹饪，皮，不加盐
+  aliases:
+    - 微波土豆皮
+    - 烤土豆皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买整个土豆，用微波炉带皮加热后食用土豆皮。
+    - 可选用褚皮土豆或黄心土豆，口感各有不同。

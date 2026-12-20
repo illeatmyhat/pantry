@@ -1,0 +1,26 @@
+fdc_id: 167674
+slug: restaurant-chinese-lemon-chicken
+description: Restaurant, Chinese, lemon chicken
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - lemon chicken
+  errand: null
+  notes:
+    - This is a restaurant menu item from Chinese-American restaurants; order it
+      out or make it at home.
+ja-JP:
+  name: レストラン、中華料理、レモンチキン
+  aliases:
+    - レモンチキン
+  errand: null
+  notes:
+    - これはアメリカの中華料理店のメニュー品で、店で注文するか自宅で作るものです。
+zh-CN:
+  name: 餐厅、中餐、柠檬鸡
+  aliases:
+    - 柠檬鸡
+  errand: null
+  notes:
+    - 这是美式中餐馆的菜品，需到餐厅点餐或自己烹饪。

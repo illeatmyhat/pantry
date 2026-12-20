@@ -1,0 +1,41 @@
+fdc_id: 169962
+slug: beans-snap-green-frozen-all-styles-unprepared-includes-foods-for-usda-s-food-distribution-program
+description: Beans, snap, green, frozen, all styles, unprepared (Includes foods
+  for USDA's Food Distribution Program)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen green beans
+    - frozen snap beans
+    - frozen string beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; available as whole, cut, or
+      French-style.
+    - Fresh or canned green beans can substitute if frozen is unavailable.
+ja-JP:
+  name: インゲン豆、さやいんげん、グリーン、冷凍、全スタイル、未調理
+  aliases:
+    - 冷凍いんげん
+    - 冷凍さやいんげん
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで取り扱いがあります。
+    - 生のさやいんげんや缶詰でも代用できます。
+zh-CN:
+  name: 豆角，嫩荚，绿色，冷冻，各种形式，未经烹制
+  aliases:
+    - 冷冻四季豆
+    - 冷冻刀豆
+    - 冷冻青豆角
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 新鲜四季豆或罐装四季豆均可替代。

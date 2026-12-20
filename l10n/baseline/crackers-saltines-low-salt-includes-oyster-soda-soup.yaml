@@ -1,0 +1,40 @@
+fdc_id: 175056
+slug: crackers-saltines-low-salt-includes-oyster-soda-soup
+description: Crackers, saltines, low salt (includes oyster, soda, soup)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - saltine crackers
+    - soda crackers
+    - low sodium saltines
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cracker/snack aisle; look for 'low sodium' or 'unsalted tops'
+      labeling.
+    - Oyster crackers and soup crackers are close variants often shelved nearby.
+ja-JP:
+  name: クラッカー、ソルティン、低塩（オイスタークラッカー、ソーダクラッカー、スープクラッカーを含む）
+  aliases:
+    - ソルティンクラッカー
+    - ソーダクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内のクラッカーで代用可能ですが、ソルティン特有の薄さと塩味は異なります。
+zh-CN:
+  name: 苏打饼干，低盐（包括牡蛎饼干、苏打饼干、汤用饼干）
+  aliases:
+    - 苏打饼干
+    - 低钠苏打饼干
+    - 梳打饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 普通超市饼干零食区一般有售，低盐款可在进口超市或大型商超找到。
+    - 可用普通苏打饼干代替，注意钠含量会偏高。

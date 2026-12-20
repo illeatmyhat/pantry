@@ -1,0 +1,38 @@
+fdc_id: 171427
+slug: oil-hazelnut
+description: Oil, hazelnut
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hazelnut oil
+    - filbert oil
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - Find it at gourmet grocery stores or specialty food shops, usually near
+      finishing oils and vinegars.
+    - Walnut oil or almond oil can substitute in most recipes.
+ja-JP:
+  name: 油、ヘーゼルナッツ
+  aliases:
+    - ヘーゼルナッツオイル
+    - ヘーゼルナッツ油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や製菓材料専門店で取り扱われることが多いです。
+    - くるみ油やアーモンドオイルで代用できます。
+zh-CN:
+  name: 油，榛子油
+  aliases:
+    - 榛子油
+    - 榛果油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或高端食品店的食用油区域可以找到。
+    - 可用核桃油或杏仁油替代。

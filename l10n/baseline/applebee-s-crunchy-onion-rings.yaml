@@ -1,0 +1,26 @@
+fdc_id: 169840
+slug: applebee-s-crunchy-onion-rings
+description: APPLEBEE'S, crunchy onion rings
+category: Restaurant Foods
+brand: APPLEBEE'S
+en-US:
+  aliases:
+    - onion rings
+  errand: null
+  notes:
+    - This is a restaurant menu item from Applebee's; frozen onion rings from
+      the supermarket freezer are the closest store substitute.
+ja-JP:
+  name: アップルビーズ、クランチーオニオンリング
+  aliases:
+    - オニオンリング
+  errand: null
+  notes:
+    - アップルビーズの店舗メニューです。スーパーの冷凍食品売り場の冷凍オニオンリングが最も近い代用品です。
+zh-CN:
+  name: Applebee's（餐厅），香脆洋葱圈
+  aliases:
+    - 洋葱圈
+  errand: null
+  notes:
+    - 这是Applebee's餐厅的菜品；超市冷冻区的冷冻洋葱圈是最接近的替代品。

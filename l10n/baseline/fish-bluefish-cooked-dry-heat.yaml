@@ -1,0 +1,36 @@
+fdc_id: 174229
+slug: fish-bluefish-cooked-dry-heat
+description: Fish, bluefish, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - bluefish
+    - bluefish fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Bluefish is a regional Atlantic fish best found at fish markets or coastal
+      seafood counters.
+    - Substitute mackerel or other oily fish if unavailable.
+ja-JP:
+  name: 魚、ブルーフィッシュ、調理済み、乾熱
+  aliases:
+    - ブルーフィッシュ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本ではほとんど流通しておらず、入手は困難です。
+    - 代わりにサバなどの青魚が使えます。
+zh-CN:
+  name: 鱼，蓝鱼，烹制，干热法
+  aliases:
+    - 蓝鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 蓝鱼在中国市场极少见，一般需网购。
+    - 可用鲐鱼等青皮鱼替代。

@@ -1,0 +1,36 @@
+fdc_id: 172960
+slug: yachtwurst-with-pistachio-nuts-cooked
+description: Yachtwurst, with pistachio nuts, cooked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - yachtwurst
+    - pistachio sausage
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - A German-style cooked sausage with pistachios, found at German delis or
+      butcher shops.
+    - Mortadella with pistachios is a more widely available substitute.
+ja-JP:
+  name: ヨットヴルスト、ピスタチオ入り、加熱済み
+  aliases:
+    - ピスタチオ入りソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ系の精肉店で扱うことがあります。
+    - ピスタチオ入りモルタデッラが代用として手に入りやすいです。
+zh-CN:
+  name: 游艇香肠（开心果味，熟制）
+  aliases:
+    - 开心果香肠
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这种德式香肠在国内较少见，可通过进口食品电商购买。
+    - 可用含开心果的意大利摩泰台拉香肠替代。

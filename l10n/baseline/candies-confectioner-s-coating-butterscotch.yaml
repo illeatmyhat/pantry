@@ -1,0 +1,39 @@
+fdc_id: 167980
+slug: candies-confectioner-s-coating-butterscotch
+description: Candies, confectioner's coating, butterscotch
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - butterscotch coating
+    - butterscotch melting wafers
+    - butterscotch candy coating
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near chocolate chips and other melting wafers.
+    - Can substitute white chocolate chips or regular butterscotch chips in most
+      recipes, though texture may differ.
+ja-JP:
+  name: キャンディ、製菓用コーティングチョコレート、バタースコッチ
+  aliases:
+    - バタースコッチコーティング
+    - 製菓用バタースコッチチョコ
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食品店で取り扱いがある場合があります。
+    - 国内では入手しにくいため、オンラインショップでの購入が確実です。
+zh-CN:
+  name: 糖果、糖果师涂层、奶油糖味
+  aliases:
+    - 奶油糖味涂层
+    - 黄油糖涂层巧克力
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般大型烘焙材料店或进口超市烘焙区可找到。
+    - 国内较难买到，可在跨境电商平台购买，或用白巧克力代替。

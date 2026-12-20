@@ -1,0 +1,38 @@
+fdc_id: 170144
+slug: seeds-breadfruit-seeds-raw
+description: Seeds, breadfruit seeds, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - breadfruit seeds
+    - raw breadfruit seeds
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find these at Caribbean, Pacific Islander, or Asian specialty markets,
+      typically in the produce or international section.
+    - No widely available substitute; roasted chestnuts have a loosely similar
+      starchy texture.
+ja-JP:
+  name: 種実類、パンノキの種、生
+  aliases:
+    - パンノキの種子
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - カリブ系や東南アジア系の輸入食材店で入手できる場合があります。
+    - 国内では流通が非常に限られており、オンライン購入が現実的な場合もあります。
+zh-CN:
+  name: 种子，面包果种子，生
+  aliases:
+    - 面包树种子
+    - 面包果籽
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或热带食材专卖店找到，国内流通量较少。
+    - 口感类似板栗，淀粉质丰富，可用板栗或芋头替代。

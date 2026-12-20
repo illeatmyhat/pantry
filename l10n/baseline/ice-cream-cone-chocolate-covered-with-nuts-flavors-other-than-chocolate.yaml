@@ -1,0 +1,39 @@
+fdc_id: 172228
+slug: ice-cream-cone-chocolate-covered-with-nuts-flavors-other-than-chocolate
+description: Ice cream cone, chocolate covered, with nuts, flavors other than chocolate
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - chocolate-dipped ice cream cone
+    - nutty chocolate ice cream cone
+    - coated ice cream cone
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside other ice cream bars and
+      treats.
+    - Often sold in multipack boxes; check the frozen desserts aisle.
+ja-JP:
+  name: アイスクリームコーン、チョコレートコーティング、ナッツ入り、チョコレート以外のフレーバー
+  aliases:
+    - チョコがけアイスコーン
+    - ナッツコーティングコーン
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで販売されています。
+    - チョコナッツコーティングのコーンアイスとして各社から販売されています。
+zh-CN:
+  name: 冰淇淋蛋筒，巧克力外壳，含坚果，非巧克力口味
+  aliases:
+    - 脆皮甜筒
+    - 坚果巧克力脆皮冰淇淋筒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区雪糕/冰淇淋货架上可找到。
+    - 通常以多支装盒装销售。

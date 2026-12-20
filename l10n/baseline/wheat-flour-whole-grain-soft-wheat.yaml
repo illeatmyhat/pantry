@@ -1,0 +1,40 @@
+fdc_id: 168944
+slug: wheat-flour-whole-grain-soft-wheat
+description: Wheat flour, whole-grain, soft wheat
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole wheat flour
+    - whole grain soft wheat flour
+    - soft whole wheat flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle alongside other specialty flours; it may
+      be labeled 'soft whole wheat' or 'whole wheat pastry flour'.
+    - Whole wheat pastry flour is the closest common substitute if this exact
+      variety is unavailable.
+ja-JP:
+  name: 小麦粉、全粒、軟質小麦
+  aliases:
+    - 全粒薄力粉
+    - 全粒小麦粉（軟質）
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般的なスーパーでは見つけにくく、製菓材料専門店や輸入食品店で取り扱いがあることが多いです。
+    - 全粒薄力粉または国産全粒粉で代用できます。
+zh-CN:
+  name: 小麦粉，全谷物，软质小麦
+  aliases:
+    - 全麦低筋面粉
+    - 软质全麦粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 普通超市较少见，可在烘焙专卖店或进口超市购买。
+    - 可用普通全麦粉（全粒粉）代替，但筋度略有不同。

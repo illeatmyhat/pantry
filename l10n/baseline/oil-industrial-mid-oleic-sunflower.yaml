@@ -1,0 +1,38 @@
+fdc_id: 172357
+slug: oil-industrial-mid-oleic-sunflower
+description: Oil, industrial, mid-oleic, sunflower
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - mid-oleic sunflower oil
+    - NuSun sunflower oil
+    - high-stability sunflower oil
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Mid-oleic sunflower oil is an industrial/food-service grade not commonly
+      found on retail shelves; look at restaurant supply or specialty cooking
+      oil retailers. Standard sunflower oil or high-oleic sunflower oil from a
+      supermarket are the closest retail substitutes.
+ja-JP:
+  name: 油脂、業務用、中オレイン酸型、ひまわり油
+  aliases:
+    - 中オレイン酸ひまわり油
+    - ミドルオレイックサンフラワーオイル
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用の中オレイン酸ひまわり油は一般のスーパーではほぼ取り扱いがなく、業務用食材店やオンラインでの購入が現実的です。代替品としてハイオレイックひまわり油が近い特性を持ちます。
+zh-CN:
+  name: 油脂，工业用，中油酸型，葵花籽油
+  aliases:
+    - 中油酸葵花油
+    - 工业葵花籽油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 中油酸葵花籽油主要为工业及餐饮业用途，普通超市较难购得，建议通过食品原料电商平台或进口食品店购买。普通高油酸葵花籽油可作为家用替代品。

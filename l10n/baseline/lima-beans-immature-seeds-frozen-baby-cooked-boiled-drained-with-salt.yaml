@@ -1,0 +1,36 @@
+fdc_id: 169318
+slug: lima-beans-immature-seeds-frozen-baby-cooked-boiled-drained-with-salt
+description: Lima beans, immature seeds, frozen, baby, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baby lima beans
+    - butter beans
+    - frozen lima beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen vegetable aisle, usually sold in bags. The 'baby'
+      variety is smaller and more tender than the large Fordhook type.
+ja-JP:
+  name: ライマ豆、未熟種子、冷凍、ベビー、調理済み、ゆで、水切り、塩味
+  aliases:
+    - ライマ豆
+    - バタービーン
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍野菜コーナーで見つかることがあります。入手困難な場合は、そら豆やえだまめで代用できます。
+zh-CN:
+  name: 利马豆，未成熟种子，冷冻，小粒，熟制，水煮，沥干，加盐
+  aliases:
+    - 冷冻小粒利马豆
+    - 嫩利马豆
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 利马豆在国内普通超市较少见，可在进口超市或大型会员店的冷冻蔬菜区找到。如难以购得，可用毛豆或蚕豆代替。

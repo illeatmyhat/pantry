@@ -1,0 +1,38 @@
+fdc_id: 168483
+slug: sweet-potato-cooked-baked-in-skin-flesh-without-salt
+description: Sweet potato, cooked, baked in skin, flesh, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked sweet potato
+    - sweet potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy raw sweet potatoes in the produce section and bake at home; no special
+      preparation needed.
+    - Garnet and Jewel varieties are the most common in US supermarkets.
+ja-JP:
+  name: さつまいも、加熱調理済み、皮付きのままオーブン焼き、果肉のみ、食塩不使用
+  aliases:
+    - さつまいも
+    - 焼き芋
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のさつまいもを購入し、自宅でオーブン焼きにできます。
+    - 秋冬には焼き芋として惣菜コーナーや移動販売でも購入できます。
+zh-CN:
+  name: 红薯，烹饪熟，带皮烤制，果肉，不加盐
+  aliases:
+    - 烤红薯
+    - 地瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区可购买新鲜红薯，自行烤制即可。
+    - 街边烤红薯摊也是常见的购买渠道。

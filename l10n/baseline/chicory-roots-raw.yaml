@@ -1,0 +1,38 @@
+fdc_id: 169993
+slug: chicory-roots-raw
+description: Chicory roots, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - chicory root
+    - raw chicory root
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh chicory root is rarely stocked in conventional supermarkets; look in
+      farmers markets, natural food stores, or specialty grocers.
+    - Dried and ground chicory root is more widely available in the coffee aisle
+      as a coffee substitute or additive.
+ja-JP:
+  name: チコリの根、生
+  aliases:
+    - チコリルート
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生のチコリの根は一般的なスーパーではほとんど見かけず、輸入食材店や自然食品店での取り扱いが中心です。
+    - 乾燥・粉末のチコリルートはコーヒー代替品としてオンラインで入手しやすいです。
+zh-CN:
+  name: 菊苣根，生
+  aliases:
+    - 菊苣根
+    - 苦苣根
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜菊苣根在普通超市较难买到，可前往进口超市或农贸市场寻找。
+    - 干燥研磨的菊苣根粉可在网上购买，常用作咖啡替代品。

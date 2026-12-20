@@ -1,0 +1,41 @@
+fdc_id: 169320
+slug: beans-snap-yellow-raw
+description: Beans, snap, yellow, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow wax beans
+    - wax beans
+    - yellow snap beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for firm, bright pods in the fresh vegetable section; also available
+      canned or frozen year-round.
+    - Green snap beans are a close substitute if yellow wax beans are out of
+      season.
+ja-JP:
+  name: いんげん豆、さやいんげん、黄色（ワックスビーン）、生
+  aliases:
+    - ワックスビーン
+    - 黄色いんげん
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの野菜売り場で見かけることがありますが、流通は限られています。
+    - 一般的な緑のさやいんげんで代用できます。
+zh-CN:
+  name: 豆角，荚用豆，黄色，生
+  aliases:
+    - 黄豆角
+    - 蜡豆
+    - 黄色四季豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或大型农贸市场寻找。
+    - 绿色四季豆（菜豆）可作为替代品。

@@ -1,0 +1,41 @@
+fdc_id: 167761
+slug: soursop-raw
+description: Soursop, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - soursop
+    - guanabana
+    - graviola
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh soursop at Latin American or Caribbean markets; Asian
+      grocery stores sometimes carry it as well.
+    - Frozen pulp is more widely available online or at international grocery
+      stores if fresh is unavailable.
+ja-JP:
+  name: サワーソップ、生
+  aliases:
+    - サワーソップ
+    - グアナバナ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生の果実はアジア系・中南米系の輸入食材店や大型デパ地下の輸入フルーツコーナーで見つかることがあります。
+    - 冷凍果肉やピューレはオンラインショップで入手しやすいです。
+zh-CN:
+  name: 刺果番荔枝（红毛榴莲），新鲜
+  aliases:
+    - 红毛榴莲
+    - 刺番荔枝
+    - soursop
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 新鲜刺果番荔枝在国内较少见，可在进口超市或东南亚食品专卖店寻找。
+    - 冷冻果浆在部分进口超市或跨境电商平台上较易购得。

@@ -1,0 +1,38 @@
+fdc_id: 167802
+slug: lemon-juice-from-concentrate-bottled-real-lemon
+description: Lemon juice from concentrate, bottled, REAL LEMON
+category: Fruits and Fruit Juices
+brand: ReaLemon
+en-US:
+  aliases:
+    - bottled lemon juice
+    - lemon juice
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the juice or condiments aisle, often near vinegar and salad
+      dressings.
+    - Fresh lemons are a common substitute.
+ja-JP:
+  name: レモン果汁、濃縮還元、ボトル入り
+  aliases:
+    - レモン果汁
+    - ポッカレモン
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料売り場でビン入りのレモン果汁として売られています。
+    - 生のレモンで代用できます。
+zh-CN:
+  name: 柠檬汁，浓缩还原，瓶装
+  aliases:
+    - 柠檬汁
+    - 瓶装柠檬汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在调味品区或饮料区可找到瓶装柠檬汁。
+    - 也可用新鲜柠檬现榨代替。

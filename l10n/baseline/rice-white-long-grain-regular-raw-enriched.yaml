@@ -1,0 +1,41 @@
+fdc_id: 168877
+slug: rice-white-long-grain-regular-raw-enriched
+description: Rice, white, long-grain, regular, raw, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white rice
+    - long-grain white rice
+    - enriched white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle of any supermarket.
+    - Look for bags labeled 'enriched long-grain white rice' or simply
+      'long-grain white rice'.
+ja-JP:
+  name: 米、白米、長粒種、レギュラー、生、強化米
+  aliases:
+    - 長粒米
+    - インディカ米
+    - タイ米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの米売り場で購入できますが、長粒種はタイ米などとして輸入食品コーナーや国際食品店で見つかることもあります。
+    - 日本の一般的な短粒種（うるち米）とは食感が異なります。
+zh-CN:
+  name: 大米、白米、长粒、普通、生、强化米
+  aliases:
+    - 长粒大米
+    - 长粒白米
+    - 泰国香米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区均有销售，常见品种包括长粒香米等。
+    - 长粒白米口感较干散，适合做炒饭或东南亚风味料理。

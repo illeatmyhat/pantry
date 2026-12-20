@@ -1,0 +1,39 @@
+fdc_id: 174778
+slug: snacks-popcorn-microwave-low-fat
+description: Snacks, popcorn, microwave, low fat
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - microwave popcorn
+    - low fat microwave popcorn
+    - light microwave popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle alongside other popcorn and chips.
+    - Look for labels marked 'low fat' or 'light' for this variety.
+ja-JP:
+  name: スナック、ポップコーン、電子レンジ用、低脂肪
+  aliases:
+    - 電子レンジポップコーン
+    - レンジポップコーン（低脂肪）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - 「低脂肪」や「ライト」と表記されたものを選んでください。
+zh-CN:
+  name: 零食，爆米花，微波炉用，低脂
+  aliases:
+    - 微波爆米花
+    - 低脂微波爆米花
+    - 微波炉爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与各类膨化食品摆放在一起。
+    - 选购时注意包装上标注

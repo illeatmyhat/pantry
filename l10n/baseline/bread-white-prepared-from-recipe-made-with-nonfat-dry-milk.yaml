@@ -1,0 +1,40 @@
+fdc_id: 174926
+slug: bread-white-prepared-from-recipe-made-with-nonfat-dry-milk
+description: Bread, white, prepared from recipe, made with nonfat dry milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - homemade white bread
+    - white bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; this is a recipe-made loaf, so buy a commercial
+      equivalent or the ingredients (flour, nonfat dry milk) to bake it
+      yourself.
+    - Nonfat dry milk powder is in the baking aisle if you're making it from
+      scratch.
+ja-JP:
+  name: パン、白パン、レシピから手作り、無脂肪粉乳使用
+  aliases:
+    - 手作り白パン
+    - ミルク入り白食パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 市販の食パンで代用可能。無脂肪粉乳はスーパーの製菓・製パン材料コーナーで入手できます。
+    - 自家製レシピのパンのため、市販品を購入するか、材料を揃えて手作りしてください。
+zh-CN:
+  name: 面包，白面包，按食谱自制，使用脱脂奶粉
+  aliases:
+    - 自制白面包
+    - 牛奶白面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区可购买类似白面包成品；若自制，脱脂奶粉可在超市冲调饮品或烘焙原料区找到。
+    - 市售切片白吐司可作为替代品。

@@ -1,0 +1,40 @@
+fdc_id: 170030
+slug: potatoes-russet-flesh-and-skin-baked
+description: Potatoes, Russet, flesh and skin, baked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato
+    - russet potato
+    - Idaho potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Sold raw in the produce section; bake at home. Look for firm, unblemished
+      russets.
+    - Pre-baked versions are also available in the deli or frozen section.
+ja-JP:
+  name: ジャガイモ、ラセット種、果肉と皮、焼き調理済み
+  aliases:
+    - ベイクドポテト
+    - ラセットポテト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のラセット種じゃがいもは野菜売り場で購入できます。自宅でオーブン焼きにしてください。
+    - 男爵いもやメークインでは食感が異なるため、ラセット種に近い粉質系のじゃがいもを選ぶとよいでしょう。
+zh-CN:
+  name: 土豆，赤褐色品种，果肉和皮，烤制
+  aliases:
+    - 烤土豆
+    - 赤褐马铃薯
+    - 土豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区可购买到生的赤褐色土豆，回家自行烤制即可。
+    - 国内常见的黄心土豆或红皮土豆可作为替代品，口感略有不同。

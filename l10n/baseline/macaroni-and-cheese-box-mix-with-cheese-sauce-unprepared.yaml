@@ -1,0 +1,37 @@
+fdc_id: 169769
+slug: macaroni-and-cheese-box-mix-with-cheese-sauce-unprepared
+description: Macaroni and cheese, box mix with cheese sauce, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - boxed mac and cheese
+    - macaroni and cheese mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta aisle as a shelf-stable boxed kit with dry macaroni and
+      a cheese sauce packet.
+ja-JP:
+  name: マカロニ・アンド・チーズ、チーズソース付き箱入りミックス、調理前
+  aliases:
+    - マカロニチーズの素
+    - ボックスマカロニチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やカルディなどの輸入食品コーナーで見つかることが多い。
+    - 一般的なスーパーでは扱いが少ない。
+zh-CN:
+  name: 通心粉芝士，盒装混合料含芝士酱，未调制
+  aliases:
+    - 盒装芝士通心粉
+    - 芝士通心粉调料包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市或精品超市的进口食品区出售。
+    - 普通超市较少见，可在跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 170394
+slug: carrots-cooked-boiled-drained-without-salt
+description: Carrots, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled carrots
+    - cooked carrots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh carrots in the produce section; baby carrots or whole carrots
+      both work well for boiling.
+    - Frozen sliced carrots are a convenient alternative found in the freezer
+      aisle.
+ja-JP:
+  name: にんじん、加熱調理済み、ゆで、水切り、食塩不使用
+  aliases:
+    - ゆでにんじん
+    - にんじんの水煮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のにんじんは青果コーナーで通年入手できます。
+    - 冷凍にんじんを使っても同様に調理できます。
+zh-CN:
+  name: 胡萝卜，熟制，水煮，沥干，不加盐
+  aliases:
+    - 煮胡萝卜
+    - 水煮胡萝卜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜胡萝卜在蔬菜区常年有售，购买后自行水煮即可。
+    - 冷冻胡萝卜可作为便捷替代品，在冷冻区可找到。

@@ -1,0 +1,22 @@
+fdc_id: 170732
+slug: taco-bell-soft-taco-with-chicken-cheese-and-lettuce
+description: TACO BELL, Soft Taco with chicken, cheese and lettuce
+category: Fast Foods
+brand: TACO BELL
+en-US:
+  aliases:
+    - chicken soft taco
+  errand: null
+  notes: []
+ja-JP:
+  name: タコベル、チキン・チーズ・レタス入りソフトタコス
+  aliases:
+    - チキンソフトタコス
+  errand: null
+  notes: []
+zh-CN:
+  name: 塔可贝尔，含鸡肉、奶酪和生菜的软玉米饼
+  aliases:
+    - 鸡肉软塔可
+  errand: null
+  notes: []

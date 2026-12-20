@@ -1,0 +1,40 @@
+fdc_id: 167579
+slug: candies-fudge-vanilla-prepared-from-recipe
+description: Candies, fudge, vanilla, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - vanilla fudge
+    - homemade fudge
+    - white fudge
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Find pre-made fudge in the candy aisle or bakery section; specialty fudge
+      shops are common at tourist destinations.
+    - To make from scratch, all ingredients (sugar, butter, cream, vanilla) are
+      available at any supermarket.
+ja-JP:
+  name: キャンディ、ファッジ、バニラ、手作りレシピ仕立て
+  aliases:
+    - バニラファッジ
+    - 手作りファッジ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本ではファッジは一般的ではなく、輸入菓子店やオンラインショップで見つかることがあります。
+    - 材料（砂糖、バター、生クリーム、バニラ）はスーパーで揃えて手作りすることも可能です。
+zh-CN:
+  name: 糖果、软糖（乳脂软糖），香草味，自制配方
+  aliases:
+    - 香草乳脂软糖
+    - 香草奶油软糖
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 乳脂软糖（Fudge）在国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 自制时所需材料（白糖、黄油、淡奶油、香草精）在大型超市均可购得。

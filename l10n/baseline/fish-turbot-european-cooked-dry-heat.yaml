@@ -1,0 +1,38 @@
+fdc_id: 174245
+slug: fish-turbot-european-cooked-dry-heat
+description: Fish, turbot, european, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - turbot
+    - turbot fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - European turbot is uncommon in ordinary US supermarkets; look at a
+      fishmonger or specialty seafood counter.
+    - Halibut or flounder are workable substitutes.
+ja-JP:
+  name: 魚、ターボット（ヨーロッパヒラメ）、調理済み、乾式加熱
+  aliases:
+    - ターボット
+    - イシビラメ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 輸入物の白身魚で、一般のスーパーでは扱いが少なく、鮮魚専門店や百貨店の鮮魚売り場が確実です。
+    - ヒラメやカレイで代用できます。
+zh-CN:
+  name: 鱼，欧洲大菱鲆，烹制，干热法
+  aliases:
+    - 多宝鱼
+    - 大菱鲆
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 大菱鲆即多宝鱼，在生鲜超市或水产市场常见。
+    - 可用比目鱼或鲆鲽类替代。

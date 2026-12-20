@@ -1,0 +1,39 @@
+fdc_id: 171544
+slug: soup-chicken-rice-canned-chunky-ready-to-serve
+description: Soup, chicken rice, canned, chunky, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken and rice soup
+    - canned chicken rice soup
+    - chunky chicken rice soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups.
+    - Chunky style means it contains larger pieces of chicken and rice and needs
+      no added water.
+ja-JP:
+  name: スープ、チキンライス、缶詰、チャンキー、そのまま食べられるタイプ
+  aliases:
+    - チキンライススープ缶
+    - 具だくさんチキンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内スーパーでは類似品として鶏肉入りスープ缶が代替になります。
+zh-CN:
+  name: 汤，鸡肉米饭，罐装，浓厚型，即食
+  aliases:
+    - 鸡肉米饭汤罐头
+    - 即食鸡汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型进口超市或山姆会员店可能有售。
+    - 国内超市中可用鸡肉蔬菜罐头汤作为替代品。

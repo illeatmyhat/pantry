@@ -1,0 +1,41 @@
+fdc_id: 172740
+slug: crackers-matzo-plain
+description: Crackers, matzo, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - matzo
+    - matzah
+    - plain matzo crackers
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found near specialty breads or in the Jewish/international foods aisle at
+      most supermarkets, especially around Passover.
+    - Plain matzo can substitute for crackers or flatbreads in many recipes.
+ja-JP:
+  name: クラッカー、マッツォ、プレーン
+  aliases:
+    - マッツォ
+    - マッツァ
+    - 種なしパン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコーシャ食品を扱う専門店で購入できます。
+    - ユダヤ系食材店やオンラインでも入手可能です。
+zh-CN:
+  name: 饼干，无酵饼，原味
+  aliases:
+    - 无酵饼
+    - 马扎饼
+    - 逾越节薄饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或犹太食品专卖店可以找到。
+    - 逾越节前后供应量较多，平时可考虑网购。

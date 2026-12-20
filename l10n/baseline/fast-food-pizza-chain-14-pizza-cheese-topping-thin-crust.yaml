@@ -1,0 +1,28 @@
+fdc_id: 173294
+slug: fast-food-pizza-chain-14-pizza-cheese-topping-thin-crust
+description: Fast Food, Pizza Chain, 14" pizza, cheese topping, thin crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - thin crust cheese pizza
+    - cheese pizza
+  errand: null
+  notes:
+    - This is a restaurant pizza-chain menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ピザチェーン店、14インチピザ、チーズトッピング、薄焼きクラスト
+  aliases:
+    - チーズピザ
+    - 薄焼きピザ
+  errand: null
+  notes:
+    - ピザチェーン店のメニュー商品であり、小売では購入できません。
+zh-CN:
+  name: 快餐、比萨连锁店、14英寸比萨、芝士口味、薄底
+  aliases:
+    - 芝士比萨
+    - 薄底比萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的菜单餐品，零售商店不出售。

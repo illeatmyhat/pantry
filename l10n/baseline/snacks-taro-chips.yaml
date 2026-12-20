@@ -1,0 +1,41 @@
+fdc_id: 168865
+slug: snacks-taro-chips
+description: Snacks, taro chips
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - taro chips
+    - taro crisps
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle, often near other root vegetable chips like beet
+      or sweet potato chips.
+    - Also available at Asian grocery stores if not stocked at your local
+      supermarket.
+ja-JP:
+  name: スナック菓子、タロイモチップス
+  aliases:
+    - タロチップス
+    - 里芋チップス
+    - タロイモスナック
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかることがあります。
+    - 取り扱いがない場合はアジア系食材店やオンラインショップをご利用ください。
+zh-CN:
+  name: 零食，芋头薯片
+  aliases:
+    - 芋头片
+    - 香芋薯片
+    - 芋片
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与其他蔬菜薯片放在一起。
+    - 部分超市可能无货，可在进口超市或电商平台购买。

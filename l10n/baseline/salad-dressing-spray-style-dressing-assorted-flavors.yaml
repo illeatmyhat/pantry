@@ -1,0 +1,39 @@
+fdc_id: 171036
+slug: salad-dressing-spray-style-dressing-assorted-flavors
+description: Salad dressing, spray-style dressing, assorted flavors
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - spray salad dressing
+    - spritz dressing
+    - salad dressing spray
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for aerosol or pump-spray salad dressings in the condiments aisle
+      near bottled dressings.
+    - Often marketed as a low-calorie option; varieties include Italian, ranch,
+      and balsamic.
+ja-JP:
+  name: サラダドレッシング、スプレー式ドレッシング、各種フレーバー
+  aliases:
+    - スプレードレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - スプレー式ドレッシングは日本の一般的なスーパーでは見かけにくく、輸入食品店やオンラインショップで入手可能です。
+    - 通常のボトル入りドレッシングで代用できます。
+zh-CN:
+  name: 沙拉酱，喷雾式沙拉酱，多种口味
+  aliases:
+    - 喷雾沙拉酱
+    - 喷雾调味汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 喷雾式沙拉酱在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 普通瓶装沙拉酱可作为替代品。

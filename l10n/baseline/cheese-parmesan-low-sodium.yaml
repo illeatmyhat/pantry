@@ -1,0 +1,38 @@
+fdc_id: 167705
+slug: cheese-parmesan-low-sodium
+description: Cheese, parmesan, low sodium
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low sodium parmesan
+    - low-salt parmesan cheese
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Low-sodium parmesan is uncommon in standard supermarkets; check specialty
+      cheese shops or health-focused grocery stores.
+    - Regular parmesan is very low in sodium per typical serving and may serve
+      as a practical substitute.
+ja-JP:
+  name: チーズ、パルメザン、低ナトリウム
+  aliases:
+    - 低塩パルメザンチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低ナトリウムタイプのパルメザンチーズは輸入食料品店やデパ地下のチーズコーナーで探すとよいでしょう。
+    - 通常のパルメザンチーズで代用可能な場合もあります。
+zh-CN:
+  name: 奶酪，帕尔马干酪，低钠
+  aliases:
+    - 低钠帕马森奶酪
+    - 低盐帕尔玛干酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 低钠帕尔马干酪在普通超市较难找到，建议前往进口超市或会员制商店的奶酪区选购。
+    - 普通帕尔马干酪每份含钠量相对有限，必要时可考虑替代使用。

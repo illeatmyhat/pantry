@@ -1,0 +1,41 @@
+fdc_id: 174260
+slug: peanuts-all-types-cooked-boiled-with-salt
+description: Peanuts, all types, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - boiled peanuts
+    - hot boiled peanuts
+    - salted boiled peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Canned boiled peanuts are sold in the snack or canned goods aisle; fresh
+      boiled peanuts are a regional specialty more common in the American South.
+    - Raw green or raw peanuts are sold seasonally in produce or farm stands if
+      you prefer to boil your own.
+ja-JP:
+  name: ピーナッツ、全種類、調理済み、茹で、食塩添加
+  aliases:
+    - ゆでピーナッツ
+    - 塩茹でピーナッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーではあまり見かけないため、輸入食品店やオンラインでの購入が現実的です。
+    - 缶詰の塩茹でピーナッツはアジア系食品店で見つかる場合があります。
+zh-CN:
+  name: 花生，所有类型，熟制，水煮，加盐
+  aliases:
+    - 盐水煮花生
+    - 水煮花生
+    - 盐焗水煮花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或熟食区通常有真空包装的盐水煮花生出售。
+    - 也可在农贸市场购买新鲜生花生自行水煮。

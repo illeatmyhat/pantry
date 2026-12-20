@@ -1,0 +1,42 @@
+fdc_id: 174917
+slug: bread-protein-includes-gluten
+description: Bread, protein (includes gluten)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - protein bread
+    - high-protein bread
+    - gluten bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for high-protein or gluten-enriched loaves in the bread aisle or
+      health food section of most supermarkets.
+    - Gluten bread specifically may be found at specialty health or natural food
+      stores.
+ja-JP:
+  name: パン、プロテイン（グルテンを含む）
+  aliases:
+    - プロテインブレッド
+    - 高タンパクパン
+    - グルテンパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやヘルスフード売り場で高タンパクパンが見つかります。
+    - グルテンパンは自然食品店や輸入食品店でも取り扱いがあります。
+zh-CN:
+  name: 面包，蛋白质（含面筋）
+  aliases:
+    - 高蛋白面包
+    - 蛋白面包
+    - 麸质面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在大型超市的面包区或健康食品区找到高蛋白面包。
+    - 麸质面包在进口食品超市或健康食品店也有售。

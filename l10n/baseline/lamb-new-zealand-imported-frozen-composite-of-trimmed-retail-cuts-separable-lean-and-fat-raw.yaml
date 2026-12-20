@@ -1,0 +1,40 @@
+fdc_id: 174336
+slug: lamb-new-zealand-imported-frozen-composite-of-trimmed-retail-cuts-separable-lean-and-fat-raw
+description: Lamb, New Zealand, imported, frozen, composite of trimmed retail
+  cuts, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - frozen lamb
+    - New Zealand lamb
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Imported New Zealand lamb is often sold frozen at supermarkets; fresh lamb
+      may be at the meat counter.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、冷凍、小売用カット各種の組み合わせ、赤身と脂肪、生
+  aliases:
+    - ラム肉
+    - 冷凍ラム
+    - ニュージーランド産ラム
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 輸入ラム肉は冷凍コーナーで見つかることが多いです。
+    - 生鮮の場合は精肉コーナーにあります。
+zh-CN:
+  name: 羊肉，新西兰，进口，冷冻，零售分割部位综合，瘦肉与脂肪，生
+  aliases:
+    - 羊肉
+    - 冷冻羊肉
+    - 进口羊肉
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 进口新西兰羊肉常以冷冻形式销售，多在冷冻区。
+    - 也可在肉类区找到鲜羊肉。

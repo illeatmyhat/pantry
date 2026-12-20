@@ -1,0 +1,40 @@
+fdc_id: 169089
+slug: longans-raw
+description: Longans, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - longan
+    - dragon eye fruit
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh longans are most reliably found at Asian grocery stores, typically
+      in season during summer.
+    - Lychees or rambutan are close substitutes if longans are unavailable.
+ja-JP:
+  name: 竜眼（ロンガン）、生
+  aliases:
+    - 龍眼
+    - ロンガン
+    - リュウガン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系スーパーや中華食材店の青果コーナーで見つかることがあります。旬は夏頃です。
+    - 入手困難な場合はライチで代用できます。
+zh-CN:
+  name: 龙眼，新鲜
+  aliases:
+    - 龙眼
+    - 桂圆（新鲜）
+    - 龙眼肉
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 新鲜龙眼在夏季大量上市，各大超市水果区均有销售。
+    - 干制桂圆（桂圆干）在干货区全年有售，可作为替代品。

@@ -1,0 +1,40 @@
+fdc_id: 172427
+slug: mungo-beans-mature-seeds-cooked-boiled-without-salt
+description: Mungo beans, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - mung beans
+    - green mung beans
+    - moong beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or dried mung beans in the international or natural foods
+      aisle; dried beans require soaking and boiling before use.
+    - Cooked adzuki beans or lentils can substitute in most recipes.
+ja-JP:
+  name: 緑豆、完熟種子、調理済み、茹で、塩なし
+  aliases:
+    - 緑豆
+    - むき緑豆
+    - モング豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーや中華・アジア食材売り場で乾燥緑豆が購入できます。水煮缶や冷凍品も一部店舗で取り扱いがあります。
+    - 小豆やレンズ豆で代用可能です。
+zh-CN:
+  name: 绿豆，成熟种子，熟制，煮制，不加盐
+  aliases:
+    - 绿豆
+    - 煮绿豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 各大超市粮油区均有干绿豆销售，煮熟的即食绿豆也可在部分超市的熟食或罐头区找到。
+    - 可用红豆或芸豆代替。

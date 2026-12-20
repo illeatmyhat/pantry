@@ -1,0 +1,38 @@
+fdc_id: 169111
+slug: peaches-canned-light-syrup-pack-solids-and-liquids
+description: Peaches, canned, light syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned peaches in light syrup
+    - peaches in light syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle alongside other canned peaches.
+    - Light syrup has less sugar than heavy syrup; drain if you prefer less
+      sweetness.
+ja-JP:
+  name: モモ、缶詰、ライトシロップ漬け、固形分および液汁込み
+  aliases:
+    - 缶詰の桃（ライトシロップ）
+    - 桃の缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで果物缶詰として販売されています。
+    - ヘビーシロップより糖分が少なく、さっぱりした甘さです。
+zh-CN:
+  name: 桃子，罐头，淡糖水装，固体和液体
+  aliases:
+    - 淡糖水黄桃罐头
+    - 黄桃罐头（淡糖水）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可直接购买，通常与其他水果罐头放在一起。
+    - 淡糖水含糖量低于浓糖水，口感清甜，开罐即食。

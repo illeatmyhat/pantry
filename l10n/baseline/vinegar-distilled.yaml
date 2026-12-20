@@ -1,0 +1,40 @@
+fdc_id: 172237
+slug: vinegar-distilled
+description: Vinegar, distilled
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - white vinegar
+    - distilled white vinegar
+    - distilled vinegar
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or baking aisle near other vinegars.
+    - Also used as a household cleaning agent, so sometimes stocked in larger
+      sizes near cleaning supplies.
+ja-JP:
+  name: 酢、蒸留酢
+  aliases:
+    - 穀物酢
+    - ホワイトビネガー
+    - 蒸留酢
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。
+    - 穀物酢や米酢で代用可能ですが、風味が若干異なります。
+zh-CN:
+  name: 醋，蒸馏醋
+  aliases:
+    - 白醋
+    - 蒸馏白醋
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 超市调味品区均有销售，通常与其他醋类摆放在一起。
+    - 常见于凉拌菜、腌制食品及家庭清洁用途。

@@ -1,0 +1,40 @@
+fdc_id: 174082
+slug: cake-snack-cakes-creme-filled-chocolate-with-frosting-low-fat-with-added-fiber
+description: Cake, snack cakes, creme-filled, chocolate with frosting, low-fat,
+  with added fiber
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low-fat chocolate snack cake
+    - cream-filled chocolate cake
+    - fiber-added snack cake
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack cake aisle alongside other individually wrapped baked
+      goods.
+    - These are typically sold in multipack boxes near cookies and chips.
+ja-JP:
+  name: ケーキ、スナックケーキ、クリーム入り、チョコレート・フロスティングがけ、低脂肪、食物繊維添加
+  aliases:
+    - クリーム入りチョコスナックケーキ
+    - 低脂肪チョコケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系の輸入食品店やコストコなどで見つかることがあります。
+    - 日本国内ではチョコクリーム入りのスナックケーキ類は一般スーパーではあまり見かけません。
+zh-CN:
+  name: 蛋糕，零食蛋糕，奶油夹心，巧克力配糖霜，低脂肪，添加膳食纤维
+  aliases:
+    - 低脂夹心巧克力蛋糕
+    - 奶油夹心巧克力小蛋糕
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或烘焙糕点区可找到类似产品。
+    - 国内市场有多种奶油夹心巧克力蛋糕可作替代。

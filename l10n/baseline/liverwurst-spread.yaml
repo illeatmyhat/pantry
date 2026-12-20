@@ -1,0 +1,38 @@
+fdc_id: 174596
+slug: liverwurst-spread
+description: Liverwurst spread
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - liverwurst spread
+    - braunschweiger spread
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the refrigerated deli or lunchmeat section near other spreadable
+      sausages.
+    - Plain liverwurst or braunschweiger can substitute.
+ja-JP:
+  name: レバーヴルスト（レバーソーセージ）スプレッド
+  aliases:
+    - レバーペースト
+    - レバーヴルスト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や成城石井などの洋風食材売り場で探すとよい。
+    - レバーペースト（パテ）で代用できる。
+zh-CN:
+  name: 利物肠（肝肠）肉酱
+  aliases:
+    - 肝肠酱
+    - 猪肝香肠酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市的西式火腿肠区域寻找。
+    - 可用鹅肝酱或猪肝酱替代。

@@ -1,0 +1,40 @@
+fdc_id: 174958
+slug: cookies-graham-crackers-chocolate-coated
+description: Cookies, graham crackers, chocolate-coated
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate-covered graham crackers
+    - chocolate dipped grahams
+    - chocolate graham cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle near other packaged cookies and
+      crackers.
+    - Standard graham crackers can be dipped in melted chocolate at home as a
+      substitute.
+ja-JP:
+  name: クッキー、グラハムクラッカー、チョコレートコーティング
+  aliases:
+    - チョコがけグラハムクラッカー
+    - チョコレートグラハムクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内のチョコがけビスケットで代用できる場合があります。
+zh-CN:
+  name: 饼干，全麦饼干，巧克力涂层
+  aliases:
+    - 巧克力全麦饼干
+    - 巧克力涂层格雷厄姆饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到。
+    - 可用国内常见的巧克力涂层饼干代替。

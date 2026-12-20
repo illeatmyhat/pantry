@@ -1,0 +1,40 @@
+fdc_id: 167774
+slug: grapefruit-juice-pink-raw
+description: Grapefruit juice, pink, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pink grapefruit juice
+    - fresh-squeezed grapefruit juice
+    - fresh grapefruit juice
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section as whole pink grapefruits for juicing, or in
+      the refrigerated juice section as fresh-squeezed juice.
+    - Bottled or carton versions are also available in the beverages aisle.
+ja-JP:
+  name: グレープフルーツジュース、ピンク、生搾り
+  aliases:
+    - ピンクグレープフルーツジュース
+    - フレッシュグレープフルーツジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 生搾りタイプは果実売り場のグレープフルーツを購入して自宅で搾るか、冷蔵ジュースコーナーで販売されているものを利用できます。
+    - ピンクグレープフルーツ果汁100%ジュースはスーパーの飲料コーナーでも入手可能です。
+zh-CN:
+  name: 葡萄柚汁，粉红色，生榨
+  aliases:
+    - 粉红葡萄柚汁
+    - 西柚汁
+    - 鲜榨葡萄柚汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 新鲜粉红葡萄柚在水果区有售，可自行榨汁；瓶装或纸盒装葡萄柚汁可在饮料区找到。
+    - 也可在进口超市或电商平台购买进口品牌的粉红葡萄柚汁。

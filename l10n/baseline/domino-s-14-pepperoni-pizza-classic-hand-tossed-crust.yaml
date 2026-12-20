@@ -1,0 +1,28 @@
+fdc_id: 172044
+slug: domino-s-14-pepperoni-pizza-classic-hand-tossed-crust
+description: DOMINO'S 14" Pepperoni Pizza, Classic Hand-Tossed Crust
+category: Fast Foods
+brand: Domino's
+en-US:
+  aliases:
+    - pepperoni pizza
+    - Domino's pepperoni pizza
+  errand: null
+  notes:
+    - Restaurant/delivery menu item; order from Domino's directly.
+ja-JP:
+  name: ドミノ・ピザ 14インチ ペパロニピザ、クラシック・ハンドトス生地
+  aliases:
+    - ペパロニピザ
+    - ドミノピザ
+  errand: null
+  notes:
+    - 店舗・デリバリーのメニュー品で、小売店では購入できません。
+zh-CN:
+  name: 达美乐 14英寸 意大利香肠披萨，经典手抛饼底
+  aliases:
+    - 意大利香肠披萨
+    - 达美乐披萨
+  errand: null
+  notes:
+    - 属于餐厅外卖菜单食品，需直接向达美乐订购。

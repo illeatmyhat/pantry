@@ -1,0 +1,38 @@
+fdc_id: 171539
+slug: soup-beef-noodle-canned-condensed
+description: Soup, beef noodle, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef noodle soup
+    - canned beef noodle soup
+    - condensed beef noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with one can of water before
+      serving.
+    - Most major supermarkets carry several brands in the condensed soup section.
+ja-JP:
+  name: スープ、ビーフヌードル、缶詰、濃縮
+  aliases:
+    - ビーフヌードルスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - コンソメスープに麺を加えることで代用できます。
+zh-CN:
+  name: 汤，牛肉面，罐装，浓缩
+  aliases:
+    - 牛肉面汤罐头
+    - 浓缩牛肉面汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般进口超市或跨境电商平台可购买。
+    - 可用国产牛肉汤罐头加面条代替。

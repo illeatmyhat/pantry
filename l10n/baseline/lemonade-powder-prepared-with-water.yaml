@@ -1,0 +1,40 @@
+fdc_id: 174859
+slug: lemonade-powder-prepared-with-water
+description: Lemonade, powder, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - powdered lemonade
+    - lemonade mix
+    - instant lemonade
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for powdered lemonade mixes in the beverages or drink mixes aisle,
+      often near powdered iced tea and Kool-Aid.
+    - Can substitute with liquid lemonade concentrate mixed with water.
+ja-JP:
+  name: レモネード、粉末、水で溶いたもの
+  aliases:
+    - 粉末レモネード
+    - レモネードの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で見つかることが多いです。
+    - 国産のレモン飲料の粉末タイプで代用できる場合があります。
+zh-CN:
+  name: 柠檬水，粉末冲调，加水制备
+  aliases:
+    - 柠檬粉冲饮
+    - 速溶柠檬水
+    - 柠檬粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在超市冲调饮料区或固体饮料货架上可找到此类产品。
+    - 也可用鲜榨柠檬汁加糖水代替。

@@ -1,0 +1,42 @@
+fdc_id: 174863
+slug: malt-beverage-includes-non-alcoholic-beer
+description: Malt beverage, includes non-alcoholic beer
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - non-alcoholic beer
+    - NA beer
+    - malt beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find non-alcoholic beer in the beer/beverage aisle or near the regular
+      beer section of most supermarkets.
+    - Regular low-alcohol malt beverages are widely available; alcohol-free
+      versions have expanded greatly in recent years.
+ja-JP:
+  name: モルト飲料（ノンアルコールビール含む）
+  aliases:
+    - ノンアルコールビール
+    - ノンアル
+    - 麦芽飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーやビール売り場付近でノンアルコールビールを見つけられます。
+    - 「アサヒドライゼロ」など国産品が豊富で、選択肢も多いです。
+zh-CN:
+  name: 麦芽饮料（含无醇啤酒）
+  aliases:
+    - 无醇啤酒
+    - 无酒精啤酒
+    - 麦芽饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在大型超市的饮料区或啤酒货架附近可找到无醇啤酒。
+    - 近年来国内无醇啤酒品类逐渐丰富，部分进口品牌也可在进口食品区购得。

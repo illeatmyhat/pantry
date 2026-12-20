@@ -1,0 +1,38 @@
+fdc_id: 172782
+slug: pie-coconut-custard-commercially-prepared
+description: Pie, coconut custard, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - coconut custard pie
+    - coconut pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it in the bakery section or dessert aisle of most supermarkets, often
+      sold by the slice or whole pie.
+    - Can also be found in the frozen desserts section as a frozen pie option.
+ja-JP:
+  name: パイ、ココナッツカスタード、市販品
+  aliases:
+    - ココナッツカスタードパイ
+    - ココナッツパイ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 日本のスーパーではあまり見かけないため、輸入食品店や大型デパ地下のベーカリーで探すと良いでしょう。
+    - 自家製する場合は、ココナッツミルクとカスタードを使ったレシピが一般的です。
+zh-CN:
+  name: 派，椰子蛋奶冻，市售成品
+  aliases:
+    - 椰子奶冻派
+    - 椰香蛋奶派
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内大型超市烘焙区偶有售卖，进口超市或西式烘焙店更容易找到。
+    - 可用椰汁蛋挞作为替代品，风味相近。

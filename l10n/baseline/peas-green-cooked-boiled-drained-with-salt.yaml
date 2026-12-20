@@ -1,0 +1,40 @@
+fdc_id: 170102
+slug: peas-green-cooked-boiled-drained-with-salt
+description: Peas, green, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green peas
+    - boiled peas
+    - cooked peas
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh green peas in the produce section seasonally, or year-round in
+      the frozen or canned aisles.
+    - Frozen peas are a convenient substitute and retain most of their flavor
+      and nutrition.
+ja-JP:
+  name: グリーンピース、茹でて水を切ったもの、塩使用
+  aliases:
+    - グリーンピース
+    - えんどう豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のグリーンピースは春先の青果コーナーで、冷凍品は冷凍食品コーナーで年中購入できます。
+    - 冷凍グリーンピースは代用として手軽で風味もよく保たれています。
+zh-CN:
+  name: 青豌豆，熟制，煮沸，沥干，加盐
+  aliases:
+    - 青豌豆
+    - 豌豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜青豌豆在蔬菜区可季节性购买，冷冻豌豆在冷冻区全年有售。
+    - 冷冻豌豆是方便的替代选择，营养和风味保留较好。

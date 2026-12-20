@@ -1,0 +1,37 @@
+fdc_id: 175085
+slug: game-meat-deer-cooked-roasted
+description: Game meat, deer, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - venison
+    - deer meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold by butcher shops, game suppliers, or some gourcery grocers; often
+      available frozen or online.
+    - Beef or bison can substitute in most recipes.
+ja-JP:
+  name: ジビエ肉、鹿肉、調理済み、ロースト
+  aliases:
+    - 鹿肉
+    - ベニソン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店やジビエ専門店、通販で入手しやすく、冷凍が一般的です。
+    - 代用には牛肉などが使えます。
+zh-CN:
+  name: 野味肉、鹿肉、熟、烤制
+  aliases:
+    - 鹿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市少见，多通过电商或专门的野味/进口肉店购买，常为冷冻品。
+    - 可用牛肉替代。

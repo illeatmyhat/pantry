@@ -1,0 +1,40 @@
+fdc_id: 167807
+slug: cherry-juice-tart
+description: Cherry juice, tart
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - tart cherry juice
+    - sour cherry juice
+    - Montmorency cherry juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice aisle or near health/wellness beverages; also
+      sold as a concentrate.
+    - Tart cherry juice is distinct from sweet cherry juice — check labels
+      carefully.
+ja-JP:
+  name: チェリージュース、タルト（酸味種）
+  aliases:
+    - サワーチェリージュース
+    - タルトチェリージュース
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食品店や自然食品店で取り扱われることが多いです。
+    - 甘いチェリージュースとは異なる酸味の強い品種を使用しています。
+zh-CN:
+  name: 樱桃汁，酸樱桃
+  aliases:
+    - 酸樱桃汁
+    - 塔特樱桃汁
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 一般超市较少见，可在进口超市或网购平台购买。
+    - 注意区分酸樱桃汁与普通甜樱桃汁，两者风味差异明显。

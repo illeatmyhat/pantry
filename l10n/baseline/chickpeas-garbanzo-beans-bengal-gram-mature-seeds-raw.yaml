@@ -1,0 +1,41 @@
+fdc_id: 173756
+slug: chickpeas-garbanzo-beans-bengal-gram-mature-seeds-raw
+description: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - chickpeas
+    - garbanzo beans
+    - dried chickpeas
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Find dried chickpeas in the bulk bins or bagged legumes aisle alongside
+      other dried beans and lentils.
+    - Canned chickpeas are a quick substitute if you don't want to soak and cook
+      dried ones.
+ja-JP:
+  name: ひよこ豆（ガルバンゾー、ベンガルグラム）、成熟した種子、生（乾燥）
+  aliases:
+    - ひよこ豆
+    - ガルバンゾー
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーや豆類売り場で購入できます。
+    - 水煮缶詰タイプも同コーナーや缶詰売り場で手に入り、手軽な代替品になります。
+zh-CN:
+  name: 鹰嘴豆（加尔班佐豆、孟加拉豆），成熟种子，生（干燥）
+  aliases:
+    - 鹰嘴豆
+    - 雪莲子
+    - 埃及豆
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或杂粮豆类货架可以找到干鹰嘴豆。
+    - 若不想提前浸泡，可用罐装熟鹰嘴豆代替，在进口超市或大型商超的罐头区有售。

@@ -1,0 +1,43 @@
+fdc_id: 173425
+slug: egg-whole-dried-stabilized-glucose-reduced
+description: Egg, whole, dried, stabilized, glucose reduced
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried whole eggs
+    - powdered whole eggs
+    - whole egg powder
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Find glucose-reduced dried whole eggs at specialty baking supply shops or
+      online; standard dried whole egg powder is more common at natural food
+      stores.
+    - Used in commercial baking for shelf stability; standard whole egg powder
+      can substitute in most home recipes.
+ja-JP:
+  name: 卵、全卵、乾燥、安定化処理済み、グルコース除去
+  aliases:
+    - 乾燥全卵
+    - 全卵粉末
+    - 粉末卵
+  errand:
+    store: online
+    section: baking
+  notes:
+    - グルコース除去処理済みの乾燥全卵は国内流通が少なく、製菓材料の通販サイトや業務用食材店での購入が現実的です。
+    - 一般的な乾燥全卵（粉末卵）であればスーパーの製菓材料コーナーや輸入食品店で見つかる場合があります。
+zh-CN:
+  name: 鸡蛋、全蛋、干燥、稳定化处理、脱葡萄糖
+  aliases:
+    - 全蛋粉
+    - 干燥全蛋粉
+    - 脱糖全蛋粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 脱葡萄糖稳定化全蛋粉主要用于工业烘焙，国内零售渠道较少，建议通过电商平台或烘焙原料专营店购买。
+    - 普通全蛋粉可在大型超市烘焙原料区或进口食品店找到，可作为替代品用于家庭烘焙。

@@ -1,0 +1,39 @@
+fdc_id: 171589
+slug: gravy-instant-beef-dry
+description: Gravy, instant beef, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - instant beef gravy mix
+    - beef gravy powder
+    - dry beef gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or baking aisle near other dry sauce and gravy
+      mixes.
+    - A packet of dry mix that you reconstitute with water on the stovetop.
+ja-JP:
+  name: グレービー、インスタントビーフ、乾燥
+  aliases:
+    - ビーフグレービーミックス
+    - インスタントグレービー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 市販のデミグラスソースの素で代用できる場合があります。
+zh-CN:
+  name: 肉汁，速溶牛肉味，干粉
+  aliases:
+    - 速溶牛肉汁粉
+    - 牛肉肉汁调料包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或跨境电商平台上可以购买到。
+    - 可用国产牛肉酱汁调料包或卤汁料包代替。

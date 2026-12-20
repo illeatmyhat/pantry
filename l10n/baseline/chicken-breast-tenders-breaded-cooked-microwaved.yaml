@@ -1,0 +1,37 @@
+fdc_id: 171514
+slug: chicken-breast-tenders-breaded-cooked-microwaved
+description: Chicken breast tenders, breaded, cooked, microwaved
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken tenders
+    - breaded chicken strips
+    - chicken fingers
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Sold frozen in bags; heat in oven or microwave.
+ja-JP:
+  name: 鶏むね肉テンダー、パン粉付き、加熱済み、電子レンジ調理
+  aliases:
+    - チキンテンダー
+    - チキンフィンガー
+    - 鶏ささみフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場で袋入りで売られている。
+zh-CN:
+  name: 鸡胸柳条，裹面包屑，熟制，微波加热
+  aliases:
+    - 鸡柳
+    - 裹粉鸡条
+    - 鸡米花
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区袋装销售，可微波或烤箱加热。

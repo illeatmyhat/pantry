@@ -1,0 +1,40 @@
+fdc_id: 169403
+slug: mushrooms-maitake-raw
+description: Mushrooms, maitake, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - maitake mushrooms
+    - hen of the woods
+    - dancing mushrooms
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the specialty or organic produce section; some stores stock them
+      near other fresh exotic mushrooms.
+    - Oyster or shiitake mushrooms can substitute in most recipes.
+ja-JP:
+  name: キノコ、舞茸、生
+  aliases:
+    - 舞茸
+    - マイタケ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場またはきのこコーナーで通年入手できます。
+    - えのきやしめじで代用可能です。
+zh-CN:
+  name: 蘑菇，舞茸，生
+  aliases:
+    - 舞茸
+    - 灰树花
+    - 贝叶多孔菌
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市的蔬菜区或菌菇专区可找到，部分门店有包装鲜品。
+    - 可用香菇或平菇代替。

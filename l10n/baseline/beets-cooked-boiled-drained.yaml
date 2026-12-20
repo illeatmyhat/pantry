@@ -1,0 +1,39 @@
+fdc_id: 169146
+slug: beets-cooked-boiled-drained
+description: Beets, cooked, boiled, drained
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked beets
+    - boiled beets
+    - beets
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find pre-cooked beets vacuum-sealed in the produce section, or buy raw
+      beets and boil them yourself.
+    - Canned beets in the canned aisle are a convenient substitute.
+ja-JP:
+  name: ビーツ、調理済み、ゆで、水切り
+  aliases:
+    - ビーツ
+    - 赤カブ（ビーツ）
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や一部の大型スーパーの野菜売り場で取り扱いがあります。見つからない場合はオンラインでの購入も可能です。
+    - 缶詰のビーツで代用できる場合があります。
+zh-CN:
+  name: 甜菜根，熟制，水煮，沥干
+  aliases:
+    - 甜菜根
+    - 红菜头
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可前往进口超市或大型连锁超市的蔬菜区查找。
+    - 也可购买新鲜甜菜根自行水煮，或以罐装甜菜根代替。

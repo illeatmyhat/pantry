@@ -1,0 +1,40 @@
+fdc_id: 174561
+slug: soup-pea-green-canned-prepared-with-equal-volume-water
+description: Soup, pea, green, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - green pea soup
+    - split pea soup
+    - canned pea soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with an equal volume of water
+      before serving.
+    - Condensed split pea soup is the most common form; look for it alongside
+      other condensed canned soups.
+ja-JP:
+  name: スープ、グリーンピース、缶詰、同量の水で調製したもの
+  aliases:
+    - グリーンピーススープ
+    - えんどう豆のスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 国内では乾燥グリーンピースを使った手作りスープが一般的です。
+zh-CN:
+  name: 汤，青豌豆，罐装，用等量水调制
+  aliases:
+    - 青豌豆汤
+    - 豌豆浓汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到此类罐装浓缩汤。
+    - 国内超市通常有即食豌豆汤或豌豆罐头，可作为替代选择。

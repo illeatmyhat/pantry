@@ -1,0 +1,36 @@
+fdc_id: 172241
+slug: vinegar-balsamic
+description: Vinegar, balsamic
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - balsamic vinegar
+    - balsamic
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or salad dressing aisle. Aged or premium varieties
+      are available at specialty or gourmet stores.
+ja-JP:
+  name: 酢、バルサミコ
+  aliases:
+    - バルサミコ酢
+    - バルサミコビネガー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。熟成ものや高級品はデパ地下や輸入食品店で扱われることがあります。
+zh-CN:
+  name: 醋，香醋（巴萨米克醋）
+  aliases:
+    - 巴萨米克醋
+    - 意大利香醋
+    - 黑醋
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般大型超市的调味品区可找到。高品质陈年款可在进口超市或网购获得。

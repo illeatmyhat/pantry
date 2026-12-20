@@ -1,0 +1,42 @@
+fdc_id: 174102
+slug: bread-gluten-free-whole-grain-made-with-tapioca-starch-and-brown-rice-flour
+description: Bread, gluten-free, whole grain, made with tapioca starch and brown rice flour
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free whole grain bread
+    - GF whole grain bread
+    - gluten-free brown rice bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or a dedicated gluten-free section at most
+      supermarkets; also common in the natural/health foods aisle.
+    - Made with tapioca starch and brown rice flour, so it has a denser texture
+      than wheat-based whole grain bread.
+ja-JP:
+  name: パン、グルテンフリー、全粒穀物、タピオカデンプンと玄米粉使用
+  aliases:
+    - グルテンフリーパン
+    - 玄米粉パン
+    - グルテンフリー全粒パン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 自然食品店や輸入食品店のパンコーナーで取り扱いがあることが多いです。
+    - 国内でも需要が増えており、一部の大型スーパーや健康食品専門店でも見かけるようになっています。
+zh-CN:
+  name: 面包，无麸质，全谷物，木薯淀粉和糙米粉制成
+  aliases:
+    - 无麸质全谷物面包
+    - 糙米粉面包
+    - 无谷蛋白面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 通常在进口超市或健康食品专卖店的面包/烘焙区可以找到，也可通过跨境电商购买。
+    - 适合麸质不耐受或乳糜泻人群，口感较普通全麦面包偏密实。

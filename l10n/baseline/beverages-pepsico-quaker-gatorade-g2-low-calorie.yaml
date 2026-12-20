@@ -1,0 +1,34 @@
+fdc_id: 174178
+slug: beverages-pepsico-quaker-gatorade-g2-low-calorie
+description: Beverages, PEPSICO QUAKER, Gatorade G2, low calorie
+category: Beverages
+brand: Gatorade
+en-US:
+  aliases:
+    - Gatorade G2
+    - low calorie sports drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the sports drink section alongside regular Gatorade and Powerade.
+ja-JP:
+  name: 飲料、ペプシコ・クエーカー、ゲータレード G2、低カロリー
+  aliases:
+    - ゲータレード
+    - スポーツドリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内のスーパーでは入手しにくく、輸入食品店やオンラインで扱われることが多い。ポカリスエットやアクエリアスが代替になる。
+zh-CN:
+  name: 饮料，百事可乐桂格，佳得乐 G2，低卡路里
+  aliases:
+    - 佳得乐
+    - 运动饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内超市常见的是普通佳得乐，低卡G2版本多需海淘或进口超市购买。可用脉动、宝矿力水特替代。

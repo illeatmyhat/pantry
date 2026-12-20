@@ -1,0 +1,36 @@
+fdc_id: 168790
+slug: rennin-vanilla-dry-mix-prepared-with-2-percent-milk
+description: Rennin, vanilla, dry mix, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - rennet custard mix
+    - junket mix
+    - vanilla pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or pudding aisle for rennet-based custard mixes (often
+      sold as Junket). Prepare by dissolving the dry mix in 2% milk as directed.
+ja-JP:
+  name: レンニン（凝乳酵素）、バニラ風味、粉末ミックス、2%牛乳で調製したもの
+  aliases:
+    - ジャンケットミックス
+    - カスタードミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではレンニン系カスタードミックスの流通は少なく、製菓材料専門店や輸入食品店での取り扱いが中心です。牛乳プリンの素などで代用できる場合があります。
+zh-CN:
+  name: 凝乳酶香草味干粉混合料，用2%牛奶调制
+  aliases:
+    - 果冻布丁粉
+    - 香草奶冻粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 凝乳酶类布丁混合粉在国内超市较少见，可在进口食品店或跨境电商购买。也可用普通香草布丁粉或吉利丁粉代替。

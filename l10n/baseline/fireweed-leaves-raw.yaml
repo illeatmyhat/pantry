@@ -1,0 +1,31 @@
+fdc_id: 169399
+slug: fireweed-leaves-raw
+description: Fireweed, leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fireweed leaves
+    - willow herb leaves
+  errand: null
+  notes:
+    - Fireweed is a wild foraged plant not sold in retail stores; it must be
+      harvested fresh from the wild in season.
+    - Young leaves can sometimes be found at farmers markets in regions where
+      fireweed grows abundantly.
+ja-JP:
+  name: ファイアウィード（柳蘭）、葉、生
+  aliases:
+    - ヤナギラン
+    - ファイアウィード
+  errand: null
+  notes:
+    - 市販されておらず、野生採取が一般的です。ヤナギランは山野に自生しており、春先の若葉が食用になります。
+zh-CN:
+  name: 柳兰，叶，生
+  aliases:
+    - 柳兰叶
+    - 火草叶
+  errand: null
+  notes:
+    - 柳兰叶为野生采集植物，国内零售市场基本无售，需自行采摘或通过野菜专门渠道获取。

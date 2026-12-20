@@ -1,0 +1,25 @@
+fdc_id: 170719
+slug: mcdonald-s-quarter-pounder-with-cheese
+description: McDONALD'S, QUARTER POUNDER with Cheese
+category: Fast Foods
+brand: McDonald's
+en-US:
+  aliases:
+    - Quarter Pounder with Cheese
+  errand: null
+  notes:
+    - This is a McDonald's menu item, available only at the restaurant.
+ja-JP:
+  name: マクドナルド、クォーターパウンダー チーズ
+  aliases:
+    - クォーターパウンダー・チーズ
+  errand: null
+  notes:
+    - マクドナルドのメニュー商品で、店舗でのみ入手可能です。
+zh-CN:
+  name: 麦当劳，四盎司双层牛肉芝士堡
+  aliases:
+    - 麦当劳芝士牛肉堡
+  errand: null
+  notes:
+    - 这是麦当劳的菜单餐品，只能在门店购买。

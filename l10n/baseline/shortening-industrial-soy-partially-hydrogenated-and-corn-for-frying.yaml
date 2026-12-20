@@ -1,0 +1,36 @@
+fdc_id: 173606
+slug: shortening-industrial-soy-partially-hydrogenated-and-corn-for-frying
+description: Shortening, industrial, soy (partially hydrogenated ) and corn for frying
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - industrial shortening
+    - frying shortening
+    - partially hydrogenated shortening
+  errand: null
+  notes:
+    - This is an industrial/food-service product sold in bulk; not typically
+      available in retail supermarkets.
+    - Restaurant supply stores or food-service distributors are the most likely
+      source; retail alternatives include standard vegetable shortening.
+ja-JP:
+  name: ショートニング、業務用、大豆（部分水素添加）およびコーン油、フライ用
+  aliases:
+    - 業務用ショートニング
+    - フライ用ショートニング
+  errand: null
+  notes:
+    - 業務用の大容量製品であり、一般のスーパーでは販売されていません。業務用食材の通販サイトや食材卸業者からの購入が現実的です。
+    - 家庭向け代替品としては、市販のショートニングや植物油が使われます。
+zh-CN:
+  name: 起酥油，工业用，大豆（部分氢化）和玉米油，用于油炸
+  aliases:
+    - 工业起酥油
+    - 油炸专用起酥油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业/餐饮业大包装产品，普通超市不售卖，需通过餐饮食材批发商或电商平台购买。
+    - 家用替代品可选普通植物起酥油或精炼植物油。

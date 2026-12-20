@@ -1,0 +1,38 @@
+fdc_id: 173797
+slug: beans-pinto-mature-seeds-canned-drained-solids-rinsed-in-tap-water
+description: Beans, pinto, mature seeds, canned, drained solids, rinsed in tap water
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned pinto beans
+    - pinto beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans aisle; look for low-sodium varieties if
+      preferred.
+    - Dried pinto beans are a common substitute and can be soaked and cooked at
+      home.
+ja-JP:
+  name: インゲン豆（ピント豆）、成熟種子、缶詰、固形分のみ・水洗いしたもの
+  aliases:
+    - ピント豆缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで入手可能です。
+    - 国内では花豆や金時豆で代用できる場合があります。
+zh-CN:
+  name: 斑豆（花豆），成熟种子，罐装，固形物沥干，自来水冲洗
+  aliases:
+    - 罐装斑豆
+    - 花豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 大型进口超市或跨境电商平台可购买到斑豆罐头。
+    - 可用国内常见的红腰豆罐头或红豆替代。

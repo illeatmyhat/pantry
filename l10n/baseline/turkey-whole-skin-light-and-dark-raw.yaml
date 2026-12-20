@@ -1,0 +1,33 @@
+fdc_id: 171482
+slug: turkey-whole-skin-light-and-dark-raw
+description: Turkey, whole, skin (light and dark), raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey skin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Turkey skin on its own is rarely sold separately; ask a butcher or buy a
+      whole turkey and remove the skin.
+ja-JP:
+  name: 七面鳥、丸ごと、皮（ささみと黒身肉部分）、生
+  aliases:
+    - ターキーの皮
+    - 七面鳥の皮
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥自体が一般のスーパーでは扱いが少なく、皮のみの販売はほぼない。輸入食材店や精肉店で丸ごと購入して皮を取る。
+zh-CN:
+  name: 火鸡，整只，鸡皮（白肉与红肉部位），生
+  aliases:
+    - 火鸡皮
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 火鸡本身在普通超市少见，单独的火鸡皮基本买不到；可在进口超市或线上购买整只火鸡后自行剥皮。

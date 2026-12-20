@@ -1,0 +1,41 @@
+fdc_id: 174267
+slug: peanut-flour-defatted
+description: Peanut flour, defatted
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - defatted peanut flour
+    - peanut powder
+    - peanut flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle or natural foods section; sometimes labeled as
+      powdered peanut butter but the defatted flour version has less added
+      sugar.
+    - Can substitute for a portion of all-purpose flour in recipes or use as a
+      protein boost in smoothies.
+ja-JP:
+  name: ピーナッツフラワー（脱脂）
+  aliases:
+    - ピーナッツパウダー
+    - 落花生粉末
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食品店のベーキングコーナーで取り扱いがあります。
+    - 見つからない場合はオンラインショップでの購入が確実です。
+zh-CN:
+  name: 花生粉，脱脂
+  aliases:
+    - 脱脂花生粉
+    - 花生蛋白粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的粮油区或烘焙材料区可以找到，也可在网上购买。
+    - 可部分替代面粉用于烘焙，也常用于增加蛋白质摄入。

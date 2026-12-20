@@ -1,0 +1,40 @@
+fdc_id: 169081
+slug: cheese-spread-cream-cheese-base
+description: Cheese spread, cream cheese base
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - cream cheese spread
+    - spreadable cream cheese
+    - whipped cream cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near regular cream cheese and other soft
+      cheeses.
+    - "Common substitute: regular block cream cheese softened to room
+      temperature."
+ja-JP:
+  name: チーズスプレッド、クリームチーズベース
+  aliases:
+    - クリームチーズスプレッド
+    - スプレッドチーズ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでクリームチーズの近くに置かれていることが多いです。
+    - 代替品としてプレーンのクリームチーズを柔らかくして使用できます。
+zh-CN:
+  name: 奶酪酱，奶油奶酪基底
+  aliases:
+    - 奶油奶酪酱
+    - 涂抹奶酪
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳制品区与奶油奶酪摆放在一起。
+    - 可用软化的普通奶油奶酪代替。

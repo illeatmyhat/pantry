@@ -1,0 +1,37 @@
+fdc_id: 173178
+slug: beverages-orange-juice-light-no-pulp
+description: Beverages, Orange juice, light, No pulp
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light orange juice
+    - reduced calorie OJ
+    - no pulp light OJ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the refrigerated juice section or shelf-stable juice aisle. Look
+      for cartons or bottles labeled 'light' with reduced sugar or calories.
+ja-JP:
+  name: 飲料、オレンジジュース、ライト、果肉なし
+  aliases:
+    - ライトオレンジジュース
+    - 低カロリーオレンジジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーまたは冷蔵ジュース売り場で見つかります。「ライト」や「低カロリー」と表示された商品を探してください。
+zh-CN:
+  name: 饮料，橙汁，清淡型，无果肉
+  aliases:
+    - 轻怡橙汁
+    - 低卡橙汁
+    - 无果肉淡橙汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冷藏果汁区可以找到，标注

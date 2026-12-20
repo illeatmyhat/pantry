@@ -1,0 +1,37 @@
+fdc_id: 174476
+slug: emu-fan-fillet-raw
+description: Emu, fan fillet, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - emu fillet
+    - emu meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold by specialty game-meat butchers or ordered online; rarely in ordinary
+      supermarkets.
+    - Ostrich or lean beef can substitute in most recipes.
+ja-JP:
+  name: エミュー、ファンフィレ（腿肉）、生
+  aliases:
+    - エミュー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わず、ジビエ専門店や通販で入手する。
+    - ダチョウ肉や赤身の牛肉で代用できる。
+zh-CN:
+  name: 鸸鹋肉，扇形里脊，生
+  aliases:
+    - 鸸鹋肉
+    - 食火鸡肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本没有，需通过专营野味的店或网购获取。
+    - 可用鸵鸟肉或瘦牛肉替代。

@@ -1,0 +1,41 @@
+fdc_id: 171675
+slug: cereals-oats-regular-and-quick-and-instant-unenriched-cooked-with-water-includes-boiling-and-microwaving-with-salt
+description: Cereals, oats, regular and quick and instant, unenriched, cooked
+  with water (includes boiling and microwaving), with salt
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - oatmeal
+    - cooked oats
+    - porridge
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Buy rolled oats or quick oats in the cereal aisle and prepare at home with
+      water and salt.
+    - Instant oat packets are a close substitute if convenience is the priority.
+ja-JP:
+  name: オートミール（シリアル）、オーツ麦、レギュラー・クイック・インスタント、栄養強化なし、塩入り水で調理済み（煮沸またはレンジ加熱）
+  aliases:
+    - オートミール
+    - ポリッジ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - 乾燥オートミールをシリアル・健康食品コーナーで購入し、塩を加えた水で調理してください。
+    - レギュラータイプとクイックタイプはスーパーで入手しやすいです。
+zh-CN:
+  name: 谷物，燕麦，普通及速食及即食，未强化，加盐水煮熟（含沸煮和微波加热）
+  aliases:
+    - 燕麦粥
+    - 熟燕麦
+    - 麦片粥
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或早餐谷物区购买燕麦片，加盐和水自行煮制即可。
+    - 速食燕麦片冲泡更方便，可作为替代选择。

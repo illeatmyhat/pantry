@@ -1,0 +1,40 @@
+fdc_id: 169953
+slug: lima-beans-immature-seeds-frozen-fordhook-unprepared
+description: Lima beans, immature seeds, frozen, fordhook, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen lima beans
+    - Fordhook lima beans
+    - butter beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle; Fordhook are the large-seeded
+      variety, distinct from baby lima beans.
+    - No preparation needed before cooking — use straight from the bag.
+ja-JP:
+  name: ライマビーン、未熟種子、冷凍、フォードフック種、未調理
+  aliases:
+    - 冷凍ライマビーン
+    - バタービーン
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店や大型スーパーの冷凍野菜コーナーで見つかることがあります。
+    - 見つからない場合は冷凍そら豆やえだまめで代用できます。
+zh-CN:
+  name: 利马豆，未成熟种子，冷冻，福德胡克品种，未烹制
+  aliases:
+    - 冷冻利马豆
+    - 黄油豆
+    - 棉豆
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般大型进口超市或会员制超市的冷冻蔬菜区可能有售。
+    - 不易购得时可用冷冻蚕豆代替。

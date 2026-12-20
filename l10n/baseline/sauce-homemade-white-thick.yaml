@@ -1,0 +1,41 @@
+fdc_id: 174526
+slug: sauce-homemade-white-thick
+description: Sauce, homemade, white, thick
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - béchamel sauce
+    - white sauce
+    - cream sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Homemade thick white sauce (béchamel) is not sold as-is at retail;
+      purchase milk, butter, and flour to make it at home.
+    - A jarred béchamel or Alfredo sauce from the pasta aisle is the closest
+      ready-made substitute.
+ja-JP:
+  name: ソース、手作り、ホワイト、濃厚
+  aliases:
+    - ベシャメルソース
+    - ホワイトソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 手作りのホワイトソースは市販品としては流通していないため、牛乳・バター・小麦粉を購入して自作します。
+    - 市販のベシャメルソース缶やレトルトパウチが代替品として調味料売り場で入手できます。
+zh-CN:
+  name: 酱汁、自制、白色、浓稠
+  aliases:
+    - 白汁
+    - 白酱
+    - 贝夏美酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 自制浓白酱不作为成品出售，需购买黄油、面粉和牛奶在家自制。
+    - 超市调味品区有瓶装白酱或奶油酱可作为替代品。

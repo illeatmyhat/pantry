@@ -1,0 +1,35 @@
+fdc_id: 172907
+slug: soup-cream-of-celery-canned-prepared-with-equal-volume-water
+description: Soup, cream of celery, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of celery soup
+    - celery cream soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; just add an equal volume of water before
+      serving.
+    - Cream of mushroom or cream of chicken can substitute in most casserole
+      recipes.
+ja-JP:
+  name: スープ、クリームオブセロリ、缶詰、同量の水で調製済み
+  aliases:
+    - セロリのクリームスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰スープのコーナーで見つかります。同量の水を加えて温めるだけで完成します。
+zh-CN:
+  name: 汤，奶油芹菜汤，罐装，加等量水调制
+  aliases:
+    - 奶油芹菜汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头汤区可以找到，加入等量清水加热即可食用。

@@ -1,0 +1,37 @@
+fdc_id: 172869
+slug: turkey-whole-meat-only-with-added-solution-roasted
+description: Turkey, whole, meat only, with added solution, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - roast turkey meat
+    - turkey meat
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Buy a whole turkey (often pre-basted/enhanced with a solution) in the meat
+      or frozen section and roast it.
+ja-JP:
+  name: 七面鳥、丸ごと、肉のみ、加水処理(溶液添加)、ロースト
+  aliases:
+    - ターキー
+    - 七面鳥肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 丸ごとの七面鳥は通常店頭にないため、輸入食材店やネット通販で冷凍品を取り寄せるのが一般的です。
+    - クリスマス時期には一部スーパーや業者で予約販売されます。
+zh-CN:
+  name: 火鸡，整只，仅肉，加注盐水溶液，烤制
+  aliases:
+    - 火鸡肉
+    - 烤火鸡
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 整只火鸡在普通超市少见，多通过电商或进口超市购买冷冻整鸡。
+    - 部分会员制商超在节日期间有售。

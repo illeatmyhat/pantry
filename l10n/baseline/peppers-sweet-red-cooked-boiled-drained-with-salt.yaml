@@ -1,0 +1,40 @@
+fdc_id: 170515
+slug: peppers-sweet-red-cooked-boiled-drained-with-salt
+description: Peppers, sweet, red, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled red bell pepper
+    - cooked red pepper
+    - red sweet pepper
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh red bell peppers in the produce section and boil at home; no
+      pre-boiled version is commonly sold.
+    - Roasted red peppers in jars (condiments aisle) are a convenient cooked
+      substitute.
+ja-JP:
+  name: ピーマン（赤・甘味種）、調理済み、ゆで、水切り、塩味
+  aliases:
+    - 赤パプリカ（ゆで）
+    - 赤ピーマン（加熱済み）
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の赤パプリカを野菜売り場で購入し、自宅でゆでて使用します。
+    - 瓶詰めのローストパプリカ（輸入食品コーナー）が代替品になります。
+zh-CN:
+  name: 甜椒（红色），熟，水煮，沥干，加盐
+  aliases:
+    - 红甜椒（熟）
+    - 红柿子椒（水煮）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区购买新鲜红甜椒，回家水煮即可，通常没有现成的水煮甜椒出售。
+    - 罐装烤红椒可作为方便替代品，在进口食品区或网购可找到。

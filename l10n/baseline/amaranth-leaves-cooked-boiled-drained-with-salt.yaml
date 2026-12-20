@@ -1,0 +1,40 @@
+fdc_id: 168492
+slug: amaranth-leaves-cooked-boiled-drained-with-salt
+description: Amaranth leaves, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - amaranth greens
+    - Chinese spinach
+    - callaloo
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for amaranth greens at Asian or Caribbean markets, sometimes labeled
+      Chinese spinach or callaloo.
+    - Regular spinach or beet greens can substitute in most recipes.
+ja-JP:
+  name: アマランサスの葉、調理済み、茹で、水切り、塩味
+  aliases:
+    - ヒユ菜
+    - アマランサスの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 中華系や東南アジア系のスーパーで「ヒユ菜」として見つかることがあります。
+    - ほうれん草や空心菜で代用できます。
+zh-CN:
+  name: 苋菜叶，熟，煮沸，沥水，加盐
+  aliases:
+    - 苋菜
+    - 红苋菜
+    - 绿苋菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 苋菜在国内各大超市及农贸市场均有售，夏季为上市旺季。
+    - 可用菠菜或空心菜代替。

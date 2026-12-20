@@ -1,0 +1,38 @@
+fdc_id: 172355
+slug: margarine-like-vegetable-oil-spread-20-percent-fat-without-salt
+description: Margarine-like, vegetable oil spread, 20% fat, without salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - low-fat vegetable spread
+    - diet margarine spread
+    - light vegetable oil spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or refrigerated spreads section near butter and
+      margarine. Very low fat content (20%) compared to standard margarine;
+      check labels as availability varies by brand.
+ja-JP:
+  name: マーガリン様食品・植物油スプレッド、脂肪分20%、無塩
+  aliases:
+    - 低脂肪スプレッド
+    - ベジタブルオイルスプレッド
+    - ライトマーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・バター売り場に置かれていることが多いです。脂肪分20%と非常に低く、一般的なマーガリンとは異なるため、商品ラベルをご確認ください。
+zh-CN:
+  name: 类人造黄油植物油涂抹酱，脂肪含量20%，无盐
+  aliases:
+    - 低脂植物涂抹酱
+    - 淡味植物油脂涂抹酱
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常陈列在超市乳品区的黄油和人造黄油货架附近。脂肪含量仅20%，属于低脂产品，购买时请注意查看包装标签。

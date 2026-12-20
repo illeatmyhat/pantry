@@ -1,0 +1,35 @@
+fdc_id: 170258
+slug: frozen-novelties-no-sugar-added-fudgsicle-pops
+description: Frozen novelties, No Sugar Added, FUDGSICLE pops
+category: Sweets
+brand: FUDGSICLE
+en-US:
+  aliases:
+    - fudge pops
+    - sugar free fudge bars
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the freezer aisle with other ice cream novelties and frozen treats.
+ja-JP:
+  name: 冷凍菓子、砂糖不使用、ファッジクル（チョコレートアイスバー）
+  aliases:
+    - チョコアイスバー
+  errand:
+    store: online
+    section: ice_cream
+  notes:
+    - この特定ブランドは日本ではほぼ流通しておらず、輸入食品店か通販でないと入手は難しい。
+    - 一般的なチョコアイスバーで代用できる。
+zh-CN:
+  name: 冷冻甜点，无添加糖，FUDGSICLE 巧克力冰棍
+  aliases:
+    - 巧克力冰棍
+    - 无糖巧克力雪糕
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 该品牌在国内商超基本买不到，需通过进口超市或跨境电商购买。
+    - 可用普通巧克力冰棍替代。

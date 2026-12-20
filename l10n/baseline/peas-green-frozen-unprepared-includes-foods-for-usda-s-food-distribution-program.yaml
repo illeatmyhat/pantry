@@ -1,0 +1,38 @@
+fdc_id: 170016
+slug: peas-green-frozen-unprepared-includes-foods-for-usda-s-food-distribution-program
+description: Peas, green, frozen, unprepared (Includes foods for USDA's Food
+  Distribution Program)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen peas
+    - green peas
+    - sweet peas
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle. No preparation needed before use —
+      thaw or cook directly from frozen.
+ja-JP:
+  name: グリーンピース、冷凍、未調理
+  aliases:
+    - 冷凍グリーンピース
+    - 冷凍えんどう豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで購入できます。解凍または冷凍のまま調理して使用できます。
+zh-CN:
+  name: 豌豆，青豆，冷冻，未经烹制
+  aliases:
+    - 冷冻豌豆
+    - 速冻青豆
+    - 冷冻青豌豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 超市冷冻蔬菜区均有售，可直接从冷冻状态烹调，无需提前解冻。

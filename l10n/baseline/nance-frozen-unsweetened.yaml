@@ -1,0 +1,35 @@
+fdc_id: 167789
+slug: nance-frozen-unsweetened
+description: Nance, frozen, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen nance
+    - nance berries
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - Nance is a small Central American fruit; look for it frozen at Latin
+      grocery stores or Caribbean markets.
+    - No close substitute exists, but golden berries or tart cherries can
+      approximate the flavor profile.
+ja-JP:
+  name: ナンス、冷凍、無糖
+  aliases:
+    - ナンスベリー
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本の一般スーパーではほぼ流通しておらず、中南米食材を扱うネット通販での入手が現実的です。
+zh-CN:
+  name: 南斯果，冷冻，无糖
+  aliases:
+    - 冷冻南斯果
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 南斯果为中美洲热带水果，国内超市罕见，可通过跨境电商购买冷冻品。

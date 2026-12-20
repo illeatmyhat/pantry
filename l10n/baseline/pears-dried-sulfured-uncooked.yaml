@@ -1,0 +1,39 @@
+fdc_id: 169121
+slug: pears-dried-sulfured-uncooked
+description: Pears, dried, sulfured, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried pears
+    - sulfured dried pears
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for dried pears in the dried fruit section, often near nuts and trail
+      mix in the produce or snack aisle.
+    - Sulfured varieties have a brighter color and longer shelf life than
+      unsulfured; either works as a substitute.
+ja-JP:
+  name: 洋梨、乾燥、亜硫酸塩処理、未調理
+  aliases:
+    - ドライペア
+    - 乾燥洋梨
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 輸入食材店や大型スーパーのドライフルーツコーナーで見つかることがあります。
+    - 国内ではドライいちじくやプルーンで代用できる場合があります。
+zh-CN:
+  name: 梨，干制，硫磺处理，未烹制
+  aliases:
+    - 梨干
+    - 硫磺梨干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 可在超市的果干零食区找到，通常与葡萄干、杏干等摆放在一起。
+    - 硫磺处理的梨干颜色较亮、保质期更长，与无硫梨干可互相替代。

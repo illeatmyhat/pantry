@@ -1,0 +1,41 @@
+fdc_id: 169736
+slug: pasta-dry-enriched
+description: Pasta, dry, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - dry pasta
+    - dried pasta
+    - pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta aisle alongside a wide variety of shapes and sizes.
+    - Enriched means B vitamins and iron have been added back after milling —
+      standard for most supermarket pasta.
+ja-JP:
+  name: パスタ、乾燥、強化小麦使用
+  aliases:
+    - 乾麺パスタ
+    - スパゲッティ（乾燥）
+    - パスタ（乾麺）
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - スーパーの乾麺・パスタコーナーで購入できます。
+    - 「強化小麦使用」はビタミンB群と鉄分を添加した一般的な製品です。
+zh-CN:
+  name: 意大利面，干燥，强化（添加营养素）
+  aliases:
+    - 干意面
+    - 意大利面条
+    - 通心粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的粮油或进口食品区可以找到各种形状的干意面。
+    - "'强化'指在加工后重新添加了B族维生素和铁等营养素，是市售意面的常见标准。"

@@ -1,0 +1,42 @@
+fdc_id: 170929
+slug: spices-mustard-seed-ground
+description: Spices, mustard seed, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground mustard
+    - dry mustard
+    - mustard powder
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, often labeled 'dry mustard' or 'ground
+      mustard'.
+    - It can substitute for prepared mustard in recipes — use about 1 tsp dry
+      per 1 tbsp prepared.
+ja-JP:
+  name: スパイス、マスタードシード、粉末
+  aliases:
+    - 粉末マスタード
+    - マスタードパウダー
+    - からし粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで入手できます。
+    - 和からし粉で代用可能ですが、風味が若干異なります。
+zh-CN:
+  name: 香料，芥末籽，磨碎
+  aliases:
+    - 芥末粉
+    - 黄芥末粉
+    - 芥子粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料货架上可找到。
+    - 可用来自制芥末酱，也可在需要芥末粉的西式菜肴中使用。

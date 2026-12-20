@@ -1,0 +1,42 @@
+fdc_id: 170010
+slug: peas-edible-podded-raw
+description: Peas, edible-podded, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - snap peas
+    - sugar snap peas
+    - snow peas
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for snap peas or snow peas in the fresh produce section; both are
+      edible-podded varieties.
+    - Frozen edible-podded peas are a convenient substitute if fresh are
+      unavailable.
+ja-JP:
+  name: さやえんどう（食用さや）、生
+  aliases:
+    - スナップエンドウ
+    - さやえんどう
+    - スノーピー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でスナップエンドウやさやえんどうとして販売されています。
+    - 旬は春から初夏で、冷凍品も通年手に入ります。
+zh-CN:
+  name: 豌豆荚（可食荚），生
+  aliases:
+    - 荷兰豆
+    - 甜豆
+    - 豌豆荚
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜豌豆荚在超市蔬菜区常年有售，荷兰豆和甜豆均属此类。
+    - 如买不到新鲜品，冷冻豌豆荚可作为替代。

@@ -1,0 +1,37 @@
+fdc_id: 172620
+slug: lamb-new-zealand-imported-tongue-swiss-cut-cooked-soaked-and-simmered
+description: Lamb, New Zealand, imported, tongue - swiss cut, cooked, soaked and simmered
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb tongue
+    - lamb tongues
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Offal like lamb tongue is rarely stocked at ordinary supermarkets; ask a
+      butcher or check ethnic/halal markets.
+    - May need to be ordered frozen online.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、舌（スイスカット）、加熱調理済み、水に浸して煮込んだもの
+  aliases:
+    - ラムタン
+    - 羊の舌
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊の舌は一般のスーパーでは扱いが少なく、輸入食材店や精肉専門店、通販で探すのが現実的です。
+zh-CN:
+  name: 羊肉，新西兰，进口，舌（瑞士切法），熟制，浸泡后炖煮
+  aliases:
+    - 羊舌
+    - 羊舌头
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊舌属于内脏类，普通超市少见，可在清真肉铺、专门肉档或电商购买。
+    - 常以冷冻形式出售。

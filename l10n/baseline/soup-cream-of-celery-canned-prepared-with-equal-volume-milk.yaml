@@ -1,0 +1,38 @@
+fdc_id: 172893
+slug: soup-cream-of-celery-canned-prepared-with-equal-volume-milk
+description: Soup, cream of celery, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of celery soup
+    - celery cream soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add milk or water per label
+      directions.
+    - Cream of mushroom or cream of chicken can substitute in most casserole
+      recipes.
+ja-JP:
+  name: スープ、クリームオブセロリ、缶詰、同量の牛乳で調製済み
+  aliases:
+    - クリームセロリスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで缶詰が見つかることがあります。
+    - クリームオブマッシュルームスープで代用できる場合があります。
+zh-CN:
+  name: 汤，奶油芹菜汤，罐装，以等量牛奶调制
+  aliases:
+    - 奶油芹菜汤
+    - 芹菜奶油浓汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买罐装浓缩汤底。
+    - 奶油蘑菇汤罐头可作为替代品。

@@ -1,0 +1,39 @@
+fdc_id: 168395
+slug: beans-kidney-mature-seeds-sprouted-cooked-boiled-drained-without-salt
+description: Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sprouted kidney beans
+    - kidney bean sprouts
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Sprouted kidney beans are uncommon in mainstream supermarkets; check
+      natural food stores or Asian markets.
+    - Canned or dried kidney beans are widely available if sprouts are
+      unavailable.
+ja-JP:
+  name: インゲン豆（レッドキドニー）、成熟種子、発芽、調理済み、茹で、水切り、塩なし
+  aliases:
+    - キドニービーンスプラウト
+    - 発芽レッドキドニー豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 発芽キドニービーンは一般のスーパーではほぼ見かけず、自然食品店や輸入食材店での取り扱いが中心です。
+    - 家庭での発芽キットを利用するか、通常のキドニービーン缶詰で代用できます。
+zh-CN:
+  name: 芸豆（红腰豆），成熟种子，发芽，熟制，水煮，沥干，不加盐
+  aliases:
+    - 发芽红腰豆
+    - 腰豆芽
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 发芽红腰豆在普通超市较难找到，可前往有机食品店或进口食品超市选购。
+    - 若买不到，可用普通红腰豆罐头或绿豆芽代替。

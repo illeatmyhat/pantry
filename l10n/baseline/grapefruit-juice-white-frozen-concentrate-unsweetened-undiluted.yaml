@@ -1,0 +1,36 @@
+fdc_id: 174680
+slug: grapefruit-juice-white-frozen-concentrate-unsweetened-undiluted
+description: Grapefruit juice, white, frozen concentrate, unsweetened, undiluted
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen grapefruit juice concentrate
+    - white grapefruit juice concentrate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen juice aisle alongside orange juice concentrates.
+    - White grapefruit varieties have a more tart flavor than pink or ruby red.
+ja-JP:
+  name: グレープフルーツジュース、ホワイト、冷凍濃縮、無糖、未希釈
+  aliases:
+    - グレープフルーツ濃縮ジュース（冷凍）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。見つからない場合はオンラインでの購入も検討してください。
+    - 希釈タイプのグレープフルーツジュース（紙パック）で代用できます。
+zh-CN:
+  name: 葡萄柚汁，白色，冷冻浓缩，无糖，未稀释
+  aliases:
+    - 冷冻葡萄柚汁浓缩液
+    - 西柚汁浓缩液（冷冻）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内超市较少见此类冷冻浓缩果汁，可在进口超市或线上跨境平台购买。
+    - 可用利乐包装的100%葡萄柚汁代替，需注意甜度差异。

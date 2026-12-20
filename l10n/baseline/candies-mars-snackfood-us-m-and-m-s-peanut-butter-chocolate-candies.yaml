@@ -1,0 +1,34 @@
+fdc_id: 167689
+slug: candies-mars-snackfood-us-m-and-m-s-peanut-butter-chocolate-candies
+description: Candies, MARS SNACKFOOD US, M&M's Peanut Butter Chocolate Candies
+category: Sweets
+brand: M&M's
+en-US:
+  aliases:
+    - M&M's Peanut Butter
+    - peanut butter M&M's
+  errand:
+    store: primary
+    section: candy
+  notes: []
+ja-JP:
+  name: キャンディー、マーススナックフード US、M&M'sピーナッツバターチョコレートキャンディー
+  aliases:
+    - M&M'sピーナッツバター
+    - M&M'sチョコ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や大型スーパーの輸入菓子コーナーで見つかることがある。
+    - 通常のM&M'sは一般のスーパーでも入手可能だが、ピーナッツバター味は入手しにくい。
+zh-CN:
+  name: 糖果，玛氏休闲食品（美国），M&M's花生酱巧克力豆
+  aliases:
+    - M&M花生酱巧克力豆
+    - 花生酱M&M豆
+  errand:
+    store: online
+    section: international
+  notes:
+    - 普通巧克力味M&M豆超市常见，花生酱口味多需进口超市或电商购买。

@@ -1,0 +1,38 @@
+fdc_id: 173217
+slug: lemonade-frozen-concentrate-white-prepared-with-water
+description: Lemonade, frozen concentrate, white, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - lemonade
+    - white lemonade
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find ready-to-drink lemonade in the refrigerated beverages section or on
+      the shelf; frozen concentrate is in the frozen aisle.
+    - Pink lemonade or fresh-squeezed lemonade can substitute in most recipes.
+ja-JP:
+  name: レモネード、冷凍濃縮、ホワイト、水で希釈済み
+  aliases:
+    - レモネード
+    - 白レモネード
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで冷凍濃縮タイプが見つかることがあります。
+    - 市販のレモネード飲料や自家製（レモン果汁＋砂糖＋水）で代用できます。
+zh-CN:
+  name: 柠檬水，冷冻浓缩，白柠檬，加水调配
+  aliases:
+    - 柠檬水
+    - 白柠檬水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 即饮柠檬水在大型超市饮料区较易找到，冷冻浓缩款可在进口超市或山姆会员店冷冻区寻找。
+    - 可用市售瓶装柠檬汁加糖和水自行调配替代。

@@ -1,0 +1,39 @@
+fdc_id: 174218
+slug: mollusks-octopus-common-raw
+description: Mollusks, octopus, common, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - raw octopus
+    - fresh octopus
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most often sold frozen or at a fishmonger or Asian/Mediterranean market.
+    - Some larger supermarkets carry it frozen or at the seafood counter.
+ja-JP:
+  name: 軟体動物、タコ、マダコ、生
+  aliases:
+    - タコ
+    - 生だこ
+    - 真ダコ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚売り場でゆでだこか生のものが手に入ります。
+    - 刺身用の場合はボイル済みが一般的です。
+zh-CN:
+  name: 软体动物，章鱼，普通章鱼，生
+  aliases:
+    - 章鱼
+    - 八爪鱼
+    - 真蛸
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在水产市场或大型超市的海鲜区可买到，多为冷冻品。
+    - 沿海城市更易买到新鲜章鱼。

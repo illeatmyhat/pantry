@@ -1,0 +1,39 @@
+fdc_id: 171332
+slug: spices-pumpkin-pie-spice
+description: Spices, pumpkin pie spice
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - pumpkin pie spice
+    - pumpkin spice
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, especially abundant in autumn; available
+      year-round at most supermarkets.
+    - A blend of cinnamon, ginger, nutmeg, and cloves — you can mix your own if
+      the blend is unavailable.
+ja-JP:
+  name: スパイス、パンプキンパイスパイス
+  aliases:
+    - パンプキンパイスパイス
+    - かぼちゃパイ用スパイスミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手できます。
+    - シナモン・ジンジャー・ナツメグ・クローブを混ぜて代用できます。
+zh-CN:
+  name: 香料，南瓜派香料
+  aliases:
+    - 南瓜派香料
+    - 南瓜饼香料粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或网购平台可以找到。
+    - 可用肉桂、姜粉、肉豆蔻、丁香自行混合代替。

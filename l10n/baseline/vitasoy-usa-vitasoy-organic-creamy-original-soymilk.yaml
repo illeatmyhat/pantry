@@ -1,0 +1,36 @@
+fdc_id: 175212
+slug: vitasoy-usa-vitasoy-organic-creamy-original-soymilk
+description: Vitasoy USA, Vitasoy Organic Creamy Original Soymilk
+category: Legumes and Legume Products
+brand: Vitasoy
+en-US:
+  aliases:
+    - organic soymilk
+    - organic soy milk
+    - creamy original soy milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the refrigerated dairy or dairy-alternative aisle. Also
+      available in shelf-stable cartons in the natural foods section.
+ja-JP:
+  name: Vitasoy USA、Vitasoy オーガニック・クリーミーオリジナル豆乳
+  aliases:
+    - 有機豆乳
+    - オーガニック豆乳
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内では輸入食品店やオーガニック専門店で取り扱いがあることがあります。国産の無調整豆乳や有機豆乳が代替品として利用できます。
+zh-CN:
+  name: Vitasoy USA，Vitasoy有机浓醇原味豆奶
+  aliases:
+    - 有机豆奶
+    - 有机豆浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆、盒马等会员店的进口饮品区找到。国产有机豆浆可作为替代品。

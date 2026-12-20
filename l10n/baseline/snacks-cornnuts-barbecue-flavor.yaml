@@ -1,0 +1,39 @@
+fdc_id: 169672
+slug: snacks-cornnuts-barbecue-flavor
+description: Snacks, cornnuts, barbecue-flavor
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - barbecue corn nuts
+    - BBQ corn nuts
+    - toasted corn snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and pretzels.
+    - Corn nuts are a shelf-stable snack made from roasted whole corn kernels.
+ja-JP:
+  name: スナック、コーンナッツ、バーベキュー味
+  aliases:
+    - コーンナッツ BBQ味
+    - 丸ごととうもろこしスナック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では類似品として「コーンスナック」が販売されています。
+zh-CN:
+  name: 零食，玉米坚果，烧烤味
+  aliases:
+    - 烤玉米粒
+    - BBQ玉米豆
+    - 玉米硬粒零食
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市零食区可以找到，进口超市更常见。
+    - 也可在网络平台购买进口品牌产品。

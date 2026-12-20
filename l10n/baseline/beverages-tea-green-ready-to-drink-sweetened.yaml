@@ -1,0 +1,40 @@
+fdc_id: 174128
+slug: beverages-tea-green-ready-to-drink-sweetened
+description: Beverages, tea, green, ready-to-drink, sweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sweetened green tea
+    - ready-to-drink green tea
+    - bottled green tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled beverages aisle alongside other ready-to-drink teas.
+    - Widely available in cans, bottles, and multi-packs at most supermarkets.
+ja-JP:
+  name: 飲料、緑茶、加糖、ペットボトル・缶入り（すぐに飲めるタイプ）
+  aliases:
+    - 加糖緑茶
+    - 甘い緑茶飲料
+    - ペットボトル緑茶（甘口）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーやコンビニの飲料コーナーで広く販売されています。
+    - 無糖タイプが主流ですが、加糖タイプも清涼飲料水売り場で見つかります。
+zh-CN:
+  name: 饮料、绿茶、即饮、加糖
+  aliases:
+    - 加糖绿茶饮料
+    - 瓶装甜绿茶
+    - 即饮绿茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可轻松找到，通常有瓶装和罐装两种规格。
+    - 市面上无糖绿茶更为常见，加糖款可在饮料货架上留意产品标签。

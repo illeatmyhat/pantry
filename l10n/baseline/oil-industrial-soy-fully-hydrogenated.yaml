@@ -1,0 +1,35 @@
+fdc_id: 171440
+slug: oil-industrial-soy-fully-hydrogenated
+description: Oil, industrial, soy, fully hydrogenated
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fully hydrogenated soybean oil
+    - hardened soy oil
+  errand: null
+  notes:
+    - This is a fully hydrogenated, solid industrial fat not sold in retail
+      consumer packaging; it is used by food manufacturers and commercial
+      bakeries.
+    - Home bakers may substitute vegetable shortening or coconut oil for similar
+      functionality.
+ja-JP:
+  name: 油脂、工業用、大豆、完全水素添加
+  aliases:
+    - 完全硬化大豆油
+  errand: null
+  notes:
+    - 業務用・食品製造向けの完全硬化油であり、一般の小売店では販売されていません。
+    - 家庭での代替品としてはショートニングやパーム油が近い性質を持ちます。
+zh-CN:
+  name: 油脂，工业用，大豆，全氢化
+  aliases:
+    - 全氢化大豆油
+    - 硬化大豆油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 这是工业级全氢化大豆油，主要供食品加工企业使用，普通零售渠道基本无售。
+    - 家庭烘焙可用起酥油或椰子油替代，功能相近。

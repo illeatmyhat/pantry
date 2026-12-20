@@ -1,0 +1,41 @@
+fdc_id: 168107
+slug: rice-cake-cracker-include-hain-mini-rice-cakes
+description: Rice cake, cracker (include hain mini rice cakes)
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice cake
+    - rice cracker
+    - mini rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle, often near popcorn and light snacks.
+    - Available in plain and flavored varieties; look for both full-size rounds
+      and mini sizes.
+ja-JP:
+  name: ライスケーキ・クラッカー（ハイン ミニライスケーキ含む）
+  aliases:
+    - ライスケーキ
+    - ポン菓子
+    - 米菓クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - 国産の米菓（せんべいなど）とは異なる食感で、輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 米饼、饼干（含海恩迷你米饼）
+  aliases:
+    - 米饼
+    - 米糕饼干
+    - 迷你米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区可以找到。
+    - 进口品牌款也可在进口超市或电商平台购买。

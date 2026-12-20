@@ -1,0 +1,35 @@
+fdc_id: 168582
+slug: mushrooms-straw-canned-drained-solids
+description: Mushrooms, straw, canned, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned straw mushrooms
+    - straw mushrooms
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Usually found in the canned vegetable or Asian foods aisle. Drain and
+      rinse before using.
+ja-JP:
+  name: マッシュルーム、ストロー（わら）、缶詰、固形分のみ
+  aliases:
+    - ストローマッシュルーム缶詰
+    - ワラビタケ缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーやアジア食材コーナーで入手できます。使用前に水洗いしてください。
+zh-CN:
+  name: 草菇，罐头，固形物
+  aliases:
+    - 草菇罐头
+    - 罐装草菇
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区或调味品区可找到。开罐后沥干水分再使用。

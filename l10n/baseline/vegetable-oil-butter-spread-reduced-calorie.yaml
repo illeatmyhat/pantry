@@ -1,0 +1,36 @@
+fdc_id: 167691
+slug: vegetable-oil-butter-spread-reduced-calorie
+description: Vegetable oil-butter spread, reduced calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light butter spread
+    - reduced calorie butter blend
+    - light vegetable oil spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter and margarine. Look for tubs labeled
+      'light' or 'reduced calorie' butter blend.
+ja-JP:
+  name: 植物油・バター混合スプレッド、カロリー控えめ
+  aliases:
+    - ライトバタースプレッド
+    - 減カロリーバタースプレッド
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでバターやマーガリンの近くに置かれています。「ライト」や「カロリーハーフ」と表示された商品が該当します。
+zh-CN:
+  name: 植物油黄油混合涂抹酱，减卡路里
+  aliases:
+    - 低脂黄油涂抹酱
+    - 减脂黄油混合酱
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区黄油和人造黄油附近可以找到，通常标注

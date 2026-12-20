@@ -1,0 +1,39 @@
+fdc_id: 169894
+slug: butter-replacement-without-fat-powder
+description: Butter replacement, without fat, powder
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free butter powder
+    - butter flavor powder
+    - no-fat butter substitute powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle near other powdered fats and flavor enhancers.
+    - Common in low-fat cooking as a seasoning; not a 1-to-1 baking fat
+      replacement.
+ja-JP:
+  name: バター代替品、脂肪なし、粉末
+  aliases:
+    - ノンファットバターパウダー
+    - バターフレーバーパウダー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 低脂肪料理の風味付けとして使用されますが、バターの代わりに油脂として使うことはできません。
+zh-CN:
+  name: 黄油替代品，无脂肪，粉末状
+  aliases:
+    - 无脂黄油粉
+    - 黄油风味粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般大型超市较难找到，建议在进口超市或网购平台搜索。
+    - 主要用于低脂烹饪调味，不能替代黄油作为烘焙中的油脂成分。

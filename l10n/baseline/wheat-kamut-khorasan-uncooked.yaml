@@ -1,0 +1,40 @@
+fdc_id: 169743
+slug: wheat-kamut-khorasan-uncooked
+description: Wheat, KAMUT khorasan, uncooked
+category: Cereal Grains and Pasta
+brand: KAMUT
+en-US:
+  aliases:
+    - Kamut
+    - khorasan wheat
+    - Kamut wheat berries
+  errand:
+    store: specialty
+    section: pasta_rice
+  notes:
+    - Look in the bulk bins or whole grains aisle at natural/health food stores
+      like Whole Foods.
+    - If unavailable, regular wheat berries or farro make a reasonable
+      substitute.
+ja-JP:
+  name: 小麦、カムット（ホラーサン小麦）、未調理
+  aliases:
+    - カムット小麦
+    - ホラーサン小麦
+  errand:
+    store: online
+    section: rice
+  notes:
+    - 国内の一般スーパーではほぼ扱いがなく、輸入食材店やネット通販での購入が現実的です。
+    - 代用として古代小麦のスペルトやファッロが使えます。
+zh-CN:
+  name: 小麦，卡姆特（呼罗珊小麦），未煮
+  aliases:
+    - 卡姆小麦
+    - 呼罗珊小麦
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 国内超市基本不售，多通过进口食品电商或跨境购买。
+    - 可用斯佩耳特小麦或法老小麦等古麦替代。

@@ -1,0 +1,40 @@
+fdc_id: 167930
+slug: pie-crust-refrigerated-regular-baked
+description: Pie crust, refrigerated, regular, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - refrigerated pie crust
+    - pie shell
+    - ready-made pie crust
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or refrigerated section near biscuits and crescent
+      rolls, not in the baking aisle.
+    - Pre-baked shells are also available in the bakery section if you need one
+      ready to fill.
+ja-JP:
+  name: パイクラスト、冷蔵、レギュラー、焼き済み
+  aliases:
+    - 冷蔵パイ生地
+    - パイシェル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 代替品として、国内スーパーの冷凍コーナーにある冷凍パイシートを使うことができます。
+zh-CN:
+  name: 派皮，冷藏，普通，已烤制
+  aliases:
+    - 冷藏派皮
+    - 酥皮壳
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 普通超市较少见，可在山姆会员店、盒马等进口食品区或烘焙专门店找到。
+    - 也可用冷冻千层酥皮自行烤制替代。

@@ -1,0 +1,40 @@
+fdc_id: 168565
+slug: squash-zucchini-baby-raw
+description: Squash, zucchini, baby, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baby zucchini
+    - mini zucchini
+    - baby squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the specialty or organic produce section; some stores carry them
+      seasonally.
+    - Regular zucchini can substitute if baby size is not available.
+ja-JP:
+  name: ズッキーニ、ベビー、生
+  aliases:
+    - ベビーズッキーニ
+    - ミニズッキーニ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やデパ地下の野菜売り場で見かけることがあります。
+    - 通常サイズのズッキーニで代用可能です。
+zh-CN:
+  name: 西葫芦，小型（嫩），生
+  aliases:
+    - 迷你西葫芦
+    - 小西葫芦
+    - 嫩西葫芦
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 大型进口超市或精品超市的蔬菜区偶有销售，供应不稳定。
+    - 普通西葫芦可作替代。

@@ -1,0 +1,39 @@
+fdc_id: 174925
+slug: bread-white-commercially-prepared-toasted
+description: Bread, white, commercially prepared, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white toast
+    - toasted white bread
+    - white bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; any standard sliced white bread can be toasted
+      at home.
+    - Look for sandwich loaves near whole wheat and multigrain options.
+ja-JP:
+  name: 食パン（白）、市販品、トースト済み
+  aliases:
+    - 食パン
+    - 白食パン
+    - トースト
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで市販の白い食パンを購入し、自宅でトーストできます。
+zh-CN:
+  name: 面包，白面包，商业制备，烤制
+  aliases:
+    - 白吐司
+    - 白面包片
+    - 烤白面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区或面包货架均有售，购买后在家用烤面包机烤制即可。

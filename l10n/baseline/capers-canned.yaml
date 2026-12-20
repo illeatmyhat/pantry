@@ -1,0 +1,41 @@
+fdc_id: 172238
+slug: capers-canned
+description: Capers, canned
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - capers
+    - pickled capers
+    - brined capers
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find them in the condiments or pickle aisle, often near olives and jarred
+      peppers.
+    - Salt-packed capers are sold at specialty stores and have a more intense
+      flavor; rinse before use.
+ja-JP:
+  name: ケッパー、缶詰
+  aliases:
+    - ケイパー
+    - ケッパー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋食材コーナーで瓶詰めが見つかることが多いです。
+    - 塩漬けタイプはイタリア食材専門店などで入手できます。
+zh-CN:
+  name: 刺山柑（续随子），罐装
+  aliases:
+    - 酸豆
+    - 水瓜柳
+    - 开心果花蕾
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或会员制超市的西式调味品区可找到瓶装产品。
+    - 也可通过跨境电商购买，常见为盐水浸泡的瓶装形式。

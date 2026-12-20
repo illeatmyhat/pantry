@@ -1,0 +1,40 @@
+fdc_id: 173705
+slug: fish-tilefish-raw
+description: Fish, tilefish, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - tilefish
+    - golden tilefish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at well-stocked fish counters or seafood markets; not common in
+      ordinary supermarkets.
+    - Substitute with halibut, grouper, or snapper if unavailable.
+ja-JP:
+  name: 魚、アマダイ、生
+  aliases:
+    - アマダイ
+    - 甘鯛
+    - ぐじ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚店やデパ地下の魚売り場で扱われることが多い。
+    - 手に入らない場合はタイやヒラメで代用できる。
+zh-CN:
+  name: 鱼、方头鱼、生
+  aliases:
+    - 方头鱼
+    - 马头鱼
+    - 甘鲷
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 多在水产市场或大型超市的鲜鱼柜台出售，普通超市较少见。
+    - 可用鲷鱼、石斑鱼等替代。

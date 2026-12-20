@@ -1,0 +1,42 @@
+fdc_id: 173194
+slug: alcoholic-beverage-wine-table-red-claret
+description: Alcoholic Beverage, wine, table, red, Claret
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Claret
+    - red wine
+    - Bordeaux-style red wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle; look for Bordeaux or Bordeaux-style blends
+      labeled 'Claret.'
+    - In the US, 'Claret' on the label typically indicates a dry,
+      Bordeaux-inspired red blend.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、クラレット
+  aliases:
+    - クラレット
+    - 赤ワイン
+    - ボルドースタイル赤ワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワインコーナーやリカーショップで購入できます。
+    - ボルドー産またはボルドースタイルの赤ワインが近い代替品です。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、红葡萄酒、克拉雷特红葡萄酒
+  aliases:
+    - 克拉雷特
+    - 红葡萄酒
+    - 波尔多风格红葡萄酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 可在大型超市或专业酒类门店的葡萄酒区找到，也可在进口超市或线上购买。
+    - 波尔多风格红葡萄酒可作为替代选择。

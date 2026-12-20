@@ -1,0 +1,40 @@
+fdc_id: 169246
+slug: leeks-bulb-and-lower-leaf-portion-raw
+description: Leeks, (bulb and lower leaf-portion), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - leeks
+    - fresh leeks
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section near other alliums like onions and green
+      onions.
+    - If unavailable, green onions or shallots can substitute in a pinch.
+ja-JP:
+  name: リーキ（球根部および下部葉の部分）、生
+  aliases:
+    - リーキ
+    - 西洋ネギ
+    - ポワロー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で取り扱いがある店舗もありますが、見つからない場合は輸入食品店やデパ地下をご確認ください。
+    - 代替として長ネギが使えます。
+zh-CN:
+  name: 韭葱（鳞茎及下部叶片部分），生
+  aliases:
+    - 韭葱
+    - 扁葱
+    - 洋葱苗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区通常有售，部分城市的普通超市也可找到。
+    - 若购买不到，可用大葱或洋葱代替。

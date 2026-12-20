@@ -1,0 +1,26 @@
+fdc_id: 169034
+slug: on-the-border-cheese-quesadilla
+description: ON THE BORDER, cheese quesadilla
+category: Restaurant Foods
+brand: On The Border
+en-US:
+  aliases:
+    - cheese quesadilla
+  errand: null
+  notes:
+    - This is a restaurant menu item from On The Border, not sold at retail.
+ja-JP:
+  name: オン・ザ・ボーダー、チーズケサディーヤ
+  aliases:
+    - チーズケサディーヤ
+  errand: null
+  notes:
+    - オン・ザ・ボーダーのレストランメニューであり、小売販売はされていません。
+zh-CN:
+  name: On The Border 餐厅，奶酪墨西哥薄饼
+  aliases:
+    - 芝士法士达
+    - 奶酪薄饼
+  errand: null
+  notes:
+    - 这是 On The Border 餐厅的菜品，零售渠道无法购买。

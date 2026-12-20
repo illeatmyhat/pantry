@@ -1,0 +1,39 @@
+fdc_id: 173665
+slug: alcoholic-beverage-liqueur-coffee-63-proof
+description: Alcoholic beverage, liqueur, coffee, 63 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - coffee liqueur
+    - coffee-flavored liqueur
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or liquor store; common brands include Kahlúa
+      and Tia Maria.
+    - Can substitute with a mix of strong espresso, sugar, and a neutral spirit
+      for cooking.
+ja-JP:
+  name: アルコール飲料、リキュール、コーヒー、63プルーフ
+  aliases:
+    - コーヒーリキュール
+    - カルーア
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 酒類売り場で購入できます。カルーアなどのコーヒーリキュールが一般的です。
+    - アルコール度数は約31.5%です。
+zh-CN:
+  name: 酒精饮料，利口酒，咖啡味，63度（美制）
+  aliases:
+    - 咖啡利口酒
+    - 咖啡甜酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市的洋酒区或进口商品区可以找到，常见品牌如卡鲁哇（Kahlúa）。
+    - 63 proof约合酒精度31.5%vol。

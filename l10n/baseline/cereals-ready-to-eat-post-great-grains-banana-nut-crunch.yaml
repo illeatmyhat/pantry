@@ -1,0 +1,34 @@
+fdc_id: 169870
+slug: cereals-ready-to-eat-post-great-grains-banana-nut-crunch
+description: Cereals ready-to-eat, POST GREAT GRAINS Banana Nut Crunch
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - Banana Nut Crunch cereal
+    - Great Grains cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられる）、POST グレートグレインズ バナナナッツクランチ
+  aliases:
+    - シリアル
+    - グラノーラ
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - アメリカ系の輸入食品で、輸入食品店やネット通販で探すのが確実です。
+zh-CN:
+  name: 即食谷物早餐、POST 缤纷谷物 香蕉坚果脆
+  aliases:
+    - 麦片
+    - 早餐谷物
+  errand:
+    store: online
+    section: international
+  notes:
+    - 美国进口品牌，多在进口超市或跨境电商购买。

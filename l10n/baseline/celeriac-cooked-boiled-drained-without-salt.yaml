@@ -1,0 +1,40 @@
+fdc_id: 169987
+slug: celeriac-cooked-boiled-drained-without-salt
+description: Celeriac, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - celery root
+    - turnip-rooted celery
+    - knob celery
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for celeriac in the produce section of well-stocked grocery stores or
+      specialty/farmers markets, especially in fall and winter.
+    - Kohlrabi or parsnip can substitute in a pinch, though the flavor differs.
+ja-JP:
+  name: セレリアック、加熱済み、ゆで、水切り、塩なし
+  aliases:
+    - 根セロリ
+    - セルリアック
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや高級スーパーの青果コーナーで取り扱いがある場合があります。
+    - 見つからない場合はカブや大根で代用できます。
+zh-CN:
+  name: 根芹菜，熟制，水煮，沥水，不加盐
+  aliases:
+    - 根芹
+    - 球茎芹菜
+    - 欧洲块根芹
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 根芹菜在普通超市较难找到，可前往进口超市或高端生鲜超市的蔬菜区选购。
+    - 口感和风味近似时，可用芜菁或欧防风作为替代。

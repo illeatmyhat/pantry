@@ -1,0 +1,38 @@
+fdc_id: 173710
+slug: fish-turbot-european-raw
+description: Fish, turbot, european, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - turbot
+    - turbot fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - European turbot is a premium flatfish rarely stocked in ordinary US
+      supermarkets; check a dedicated fishmonger or order online.
+    - Halibut, flounder, or sole make reasonable substitutes.
+ja-JP:
+  name: 魚、ターボット（ヨーロッパ産イシビラメ）、生
+  aliases:
+    - ターボット
+    - イシビラメ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 高級なヒラメ類で一般的なスーパーには少なく、鮮魚専門店や輸入食材店、通販で探すとよい。
+    - ヒラメやカレイで代用できる。
+zh-CN:
+  name: 鱼，欧洲多宝鱼（大菱鲆），生
+  aliases:
+    - 多宝鱼
+    - 大菱鲆
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 多宝鱼在大型超市的水产区或活鲜柜常有售。
+    - 可用比目鱼或鲆鲽类替代。

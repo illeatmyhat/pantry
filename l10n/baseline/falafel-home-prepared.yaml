@@ -1,0 +1,41 @@
+fdc_id: 172455
+slug: falafel-home-prepared
+description: Falafel, home-prepared
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - falafel
+    - chickpea fritters
+    - falafel patties
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Look for boxed falafel mix in the international or Middle Eastern aisle if
+      making from scratch; pre-made frozen falafel is also widely available.
+    - Dried chickpeas or canned chickpeas are the key ingredient if preparing
+      fully from scratch.
+ja-JP:
+  name: ファラフェル、自家製
+  aliases:
+    - ファラフェル
+    - ひよこ豆のコロッケ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やハラールショップでファラフェルミックスや材料を入手できます。
+    - 冷凍ファラフェルは一部の大型スーパーや輸入食品店でも見つかることがあります。
+zh-CN:
+  name: 法拉费尔（炸鹰嘴豆饼），自制
+  aliases:
+    - 法拉费尔
+    - 炸鹰嘴豆丸子
+    - 鹰嘴豆饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或中东食品专卖店购买法拉费尔预拌粉或所需食材。
+    - 主要原料鹰嘴豆在大型超市的干货区通常有售。

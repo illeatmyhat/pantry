@@ -1,0 +1,40 @@
+fdc_id: 172335
+slug: oil-nutmeg-butter
+description: Oil, nutmeg butter
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - nutmeg butter
+    - nutmeg oil
+    - nutmeg butter oil
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - Find nutmeg butter at specialty food stores, natural health shops, or
+      online retailers that carry exotic oils and butters.
+    - It is sometimes used as a substitute for cocoa butter in cosmetic or
+      culinary applications.
+ja-JP:
+  name: 油脂、ナツメグバター
+  aliases:
+    - ナツメグバター
+    - ナツメグオイル
+  errand:
+    store: online
+    section: condiments
+  notes:
+    - 国内では流通が限られており、製菓・製薬材料を扱うオンラインショップでの購入が現実的です。
+    - カカオバターや他の植物性バターで代用されることもあります。
+zh-CN:
+  name: 油脂，肉豆蔻脂
+  aliases:
+    - 肉豆蔻油
+    - 肉豆蔻黄油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 肉豆蔻脂在国内超市较难找到，建议通过跨境电商或进口食品专营店购买。
+    - 在某些配方中可用可可脂替代。

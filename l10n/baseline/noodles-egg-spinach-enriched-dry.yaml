@@ -1,0 +1,40 @@
+fdc_id: 169733
+slug: noodles-egg-spinach-enriched-dry
+description: Noodles, egg, spinach, enriched, dry
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - spinach egg noodles
+    - green egg noodles
+    - spinach pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find these in the pasta aisle alongside regular egg noodles, often sold in
+      bag or box form.
+    - If unavailable, plain egg noodles or spinach fettuccine are reasonable
+      substitutes.
+ja-JP:
+  name: 麺類、卵・ほうれん草入り、強化、乾燥
+  aliases:
+    - ほうれん草入り卵麺
+    - グリーンエッグヌードル
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾麺コーナーで販売されていることがありますが、取り扱いが少ない場合は輸入食品店やオンラインをご利用ください。
+    - 代替品として通常の卵麺やほうれん草入りのパスタが使えます。
+zh-CN:
+  name: 面条，鸡蛋·菠菜，强化，干制
+  aliases:
+    - 菠菜鸡蛋面
+    - 菠菜蛋面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或干货区的挂面/面条货架上可找到菠菜蛋面。
+    - 若购买困难，可用普通鸡蛋面或菠菜面代替。

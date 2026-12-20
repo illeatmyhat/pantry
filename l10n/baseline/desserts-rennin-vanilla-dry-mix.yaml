@@ -1,0 +1,41 @@
+fdc_id: 168792
+slug: desserts-rennin-vanilla-dry-mix
+description: Desserts, rennin, vanilla, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - rennet dessert mix
+    - junket mix
+    - vanilla rennet pudding mix
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Rennin-based dessert mixes (sometimes sold as Junket) have largely
+      disappeared from mainstream supermarkets; check specialty grocers or order
+      online.
+    - Unflavored gelatin or pudding mix can serve as a rough substitute for
+      texture.
+ja-JP:
+  name: デザート、レンニン、バニラ、ドライミックス
+  aliases:
+    - レンネットデザートミックス
+    - ジャンケットミックス
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本ではレンニン系デザートミックスの流通はほぼなく、輸入食材の通販での入手が現実的です。
+    - 代替品としてゼラチンや市販のプリンミックスが使えます。
+zh-CN:
+  name: 甜点，凝乳酶，香草，干混合粉
+  aliases:
+    - 凝乳酶甜点粉
+    - 果冻布丁粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内超市几乎不销售凝乳酶甜点粉，建议通过跨境电商购买。
+    - 可用普通果冻粉或布丁粉作为替代。

@@ -1,0 +1,40 @@
+fdc_id: 169536
+slug: beef-shoulder-top-blade-steak-boneless-separable-lean-and-fat-trimmed-to-0-fat-select-raw
+description: Beef, shoulder top blade steak, boneless, separable lean and fat,
+  trimmed to 0" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top blade steak
+    - flat iron steak
+    - blade steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; often sold as flat iron steak.
+    - Ask the butcher counter if you want it cut to a specific thickness.
+ja-JP:
+  name: 牛肉、肩トップブレードステーキ、骨なし、赤身と脂身、脂肪0インチにトリミング、セレクト、生
+  aliases:
+    - ミスジ
+    - 肩ロースステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーで購入できます。
+    - ミスジに近い部位で、入手しにくい場合は肩ロースで代用できます。
+zh-CN:
+  name: 牛肉、肩部上嫩肩肉排、去骨、瘦肉与肥肉、修去全部脂肪、select级、生
+  aliases:
+    - 嫩肩肉
+    - 板腱肉
+    - 牡蛎肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜牛肉区可找到，常以板腱或嫩肩肉名义出售。
+    - 若买不到此部位，可用肩胛肉代替。

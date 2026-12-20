@@ -1,0 +1,38 @@
+fdc_id: 173247
+slug: archway-home-style-cookies-dutch-cocoa
+description: Archway Home Style Cookies, Dutch Cocoa
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - Dutch cocoa cookies
+    - chocolate cookies
+    - Archway Dutch Cocoa cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of most supermarkets.
+    - If unavailable locally, check the brand's website or online retailers.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、ダッチココア
+  aliases:
+    - ダッチコアクッキー
+    - チョコレートクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では類似のチョコレートクッキーで代用できます。
+zh-CN:
+  name: Archway 家常曲奇，荷兰可可口味
+  aliases:
+    - 荷兰可可曲奇
+    - 巧克力饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内同类巧克力饼干可作为替代品。

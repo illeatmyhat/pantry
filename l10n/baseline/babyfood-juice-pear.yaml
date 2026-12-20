@@ -1,0 +1,36 @@
+fdc_id: 167718
+slug: babyfood-juice-pear
+description: Babyfood, juice, pear
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby pear juice
+    - pear juice for babies
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside other infant juices and purees.
+ja-JP:
+  name: ベビーフード、ジュース、洋なし
+  aliases:
+    - ベビー用洋なしジュース
+    - 赤ちゃん用ジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場にあります。
+    - 品揃えが少ない場合はドラッグストアやネット通販も便利です。
+zh-CN:
+  name: 婴儿食品、果汁、梨
+  aliases:
+    - 婴儿梨汁
+    - 宝宝梨汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市母婴用品区或母婴店可以找到。
+    - 品种较少时可在网店购买。

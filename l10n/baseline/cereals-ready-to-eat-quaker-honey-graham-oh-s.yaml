@@ -1,0 +1,33 @@
+fdc_id: 174621
+slug: cereals-ready-to-eat-quaker-honey-graham-oh-s
+description: Cereals ready-to-eat, QUAKER, HONEY GRAHAM OH!S
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Honey Graham Oh!s cereal
+    - Quaker Oh!s
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+    - This is a discontinued or hard-to-find variety; similar honey graham
+      cereals can substitute.
+ja-JP:
+  name: シリアル(そのまま食べられる)、クエーカー、ハニーグラハム・オーズ
+  aliases: []
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食品店か通販でしか入手できません。
+zh-CN:
+  name: 即食谷物麦片、桂格、蜂蜜全麦圈
+  aliases:
+    - 桂格麦圈
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内商超基本不售，需通过进口食品渠道或跨境电商购买。

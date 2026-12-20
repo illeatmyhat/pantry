@@ -1,0 +1,40 @@
+fdc_id: 169092
+slug: melons-cantaloupe-raw
+description: Melons, cantaloupe, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - cantaloupe
+    - muskmelon
+    - rockmelon
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets, with peak season in summer.
+    - Look for a creamy beige netting on the rind and a sweet aroma at the stem
+      end for best ripeness.
+ja-JP:
+  name: メロン、カンタロープ、生
+  aliases:
+    - カンタロープ
+    - マスクメロン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - カンタロープは日本のスーパーでは珍しく、輸入食材店やデパ地下で見つかることがあります。
+    - 国産のネットメロンやアールスメロンが代替品として利用できます。
+zh-CN:
+  name: 瓜，哈密瓜（坎塔罗普甜瓜），生
+  aliases:
+    - 哈密瓜
+    - 香瓜
+    - 甜瓜
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 各大超市水果区均有销售，夏季为盛产季节，品质最佳。
+    - 挑选时注意表皮网纹清晰、带有香甜气味的为佳。

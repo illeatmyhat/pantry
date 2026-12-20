@@ -1,0 +1,33 @@
+fdc_id: 174435
+slug: lamb-new-zealand-imported-subcutaneous-fat-raw
+description: Lamb, New Zealand, imported, subcutaneous fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Trimmed lamb fat is rarely sold on its own; ask a butcher to save the fat
+      trim, or buy a fatty cut and trim it yourself.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、皮下脂肪、生
+  aliases:
+    - ラムの脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 脂身単体での販売はまれで、精肉店で取り置きを頼むか脂の多い部位から切り取る。
+zh-CN:
+  name: 羊肉，新西兰，进口，皮下脂肪，生
+  aliases:
+    - 羊脂肪
+    - 羊肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 单独售卖的羊脂肪很少见，可向肉档索要修整下来的肥膘，或买带脂部位自行切取。

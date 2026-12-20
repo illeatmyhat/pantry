@@ -1,0 +1,38 @@
+fdc_id: 168241
+slug: pork-fresh-loin-center-loin-roasts-bone-in-separable-lean-only-cooked-roasted
+description: Pork, fresh, loin, center loin (roasts), bone-in, separable lean
+  only, cooked, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork loin roast
+    - bone-in center loin roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter; buy bone-in center-cut loin roast.
+    - Boneless loin roast or pork chops are easy substitutes.
+ja-JP:
+  name: 豚肉、生(非加工)、ロース、センターロース(ロースト用)、骨付き、赤身のみ、加熱調理済み、ロースト
+  aliases:
+    - 豚ロース肉
+    - 骨付きロース
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生の豚ロースブロックとして販売されています。
+    - 骨なしロースや厚切りロースで代用できます。
+zh-CN:
+  name: 猪肉、鲜(未腌制)、里脊、中段里脊(烤用)、带骨、仅瘦肉部分、熟、烤
+  aliases:
+    - 猪外脊
+    - 带骨猪里脊
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区买生的猪外脊整块即可。
+    - 可用去骨里脊或大排代替。

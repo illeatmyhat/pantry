@@ -1,0 +1,41 @@
+fdc_id: 171192
+slug: sauce-pasta-spaghetti-marinara-ready-to-serve
+description: Sauce, pasta, spaghetti/marinara, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - marinara sauce
+    - spaghetti sauce
+    - pasta sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the pasta aisle alongside pasta and canned tomatoes.
+    - Can substitute with canned crushed tomatoes seasoned with garlic, olive
+      oil, and herbs.
+ja-JP:
+  name: ソース、パスタ用、スパゲッティ/マリナーラ、調理済み
+  aliases:
+    - マリナーラソース
+    - パスタソース
+    - スパゲッティソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 輸入食品コーナーやパスタ売り場付近に瓶入りや缶入りで販売されていることが多いです。
+    - 国産のトマトソース缶で代用可能です。
+zh-CN:
+  name: 酱料，意大利面，意大利面条/茄汁马里纳拉，即食
+  aliases:
+    - 意面酱
+    - 茄汁意面酱
+    - 马里纳拉酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市的调味品或意大利面货架上可以找到瓶装产品。
+    - 可用番茄罐头加大蒜、橄榄油和香草自制替代。

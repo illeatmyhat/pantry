@@ -1,0 +1,41 @@
+fdc_id: 173896
+slug: cereals-ready-to-eat-wheat-germ-toasted-plain
+description: Cereals ready-to-eat, wheat germ, toasted, plain
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - toasted wheat germ
+    - plain wheat germ
+    - wheat germ cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal or natural foods aisle; also commonly stocked near
+      oats and granola.
+    - Can be used as a topping on yogurt, oatmeal, or baked goods.
+ja-JP:
+  name: シリアル（即席食品）、小麦胚芽、トースト、プレーン
+  aliases:
+    - 小麦胚芽
+    - トースト小麦胚芽
+    - ウィートジャーム
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店で取り扱いがある場合があります。
+    - ヨーグルトやグラノーラのトッピングとして使えます。
+zh-CN:
+  name: 即食麦片，小麦胚芽，烤制，原味
+  aliases:
+    - 烤麦芽
+    - 小麦胚芽
+    - 烤小麦胚芽
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的杂粮或谷物区可以找到。
+    - 也可在网上购买，品种更为丰富。

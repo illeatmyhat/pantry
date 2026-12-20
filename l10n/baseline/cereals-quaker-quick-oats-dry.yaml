@@ -1,0 +1,38 @@
+fdc_id: 172989
+slug: cereals-quaker-quick-oats-dry
+description: Cereals, QUAKER, Quick Oats, Dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - quick oats
+    - quick-cooking oatmeal
+    - quick oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal or hot cereal aisle, often near old-fashioned rolled
+      oats and instant oatmeal packets.
+ja-JP:
+  name: シリアル、QUAKER、クイックオーツ、乾燥
+  aliases:
+    - クイックオーツ
+    - オートミール
+    - オーツ麦
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - シリアルやオートミールの棚にあります。輸入品はカルディや成城石井でも見つかります。
+zh-CN:
+  name: 麦片，桂格，速食燕麦片，干
+  aliases:
+    - 速食燕麦片
+    - 即食燕麦
+    - 桂格燕麦
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在燕麦片或冲调谷物货架可找到，与传统燕麦和即食燕麦包放在一起。

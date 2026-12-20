@@ -1,0 +1,41 @@
+fdc_id: 167722
+slug: tofu-yogurt
+description: Tofu yogurt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy yogurt
+    - tofu yogurt
+    - dairy-free yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it in the dairy or dairy-alternative section alongside other
+      non-dairy yogurts.
+    - Can substitute regular yogurt or other plant-based yogurts such as almond
+      or coconut yogurt.
+ja-JP:
+  name: 豆腐ヨーグルト
+  aliases:
+    - 大豆ヨーグルト
+    - ソイヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 乳製品・代替乳製品コーナーで豆乳ヨーグルトとして販売されていることが多いです。
+    - 通常の豆乳ヨーグルトや植物性ヨーグルトで代用できます。
+zh-CN:
+  name: 豆腐酸奶
+  aliases:
+    - 大豆酸奶
+    - 豆浆酸奶
+    - 植物基酸奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 普通超市较少见，可在进口超市或健康食品店的乳制品替代品区寻找。
+    - 可用普通植物基酸奶（如椰奶酸奶、杏仁奶酸奶）代替。

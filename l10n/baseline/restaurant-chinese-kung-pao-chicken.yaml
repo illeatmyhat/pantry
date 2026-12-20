@@ -1,0 +1,28 @@
+fdc_id: 167676
+slug: restaurant-chinese-kung-pao-chicken
+description: Restaurant, Chinese, kung pao chicken
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - kung pao chicken
+  errand: null
+  notes:
+    - This is a restaurant menu item; order it at a Chinese restaurant or make
+      it at home from chicken, peanuts, and chili.
+ja-JP:
+  name: レストラン、中華料理、宮保鶏丁（カンパオチキン）
+  aliases:
+    - カンパオチキン
+    - 宮保鶏丁
+    - 鶏肉のカシューナッツ炒め
+  errand: null
+  notes:
+    - 中華料理店のメニュー料理です。家庭で作る場合は鶏肉、ピーナッツ、唐辛子を用意します。
+zh-CN:
+  name: 餐厅，中餐，宫保鸡丁
+  aliases:
+    - 宫保鸡丁
+  errand: null
+  notes:
+    - 这是中餐馆的菜品，可在饭店点餐或在家用鸡肉、花生、干辣椒自制。

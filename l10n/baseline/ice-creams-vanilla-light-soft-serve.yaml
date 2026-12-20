@@ -1,0 +1,37 @@
+fdc_id: 167576
+slug: ice-creams-vanilla-light-soft-serve
+description: Ice creams, vanilla, light, soft-serve
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - soft serve vanilla ice cream
+    - light vanilla soft serve
+    - soft serve frozen yogurt-style vanilla
+  errand: null
+  notes:
+    - Soft-serve is dispensed from machines at ice cream shops, fast food
+      restaurants, and some grocery store deli counters — it is not sold in
+      packaged retail form.
+    - At-home soft-serve machines and mix packets can be found online or at
+      specialty kitchen stores.
+ja-JP:
+  name: アイスクリーム、バニラ、ライト、ソフトクリーム
+  aliases:
+    - ソフトクリーム
+    - バニラソフト
+    - ライトソフトクリーム
+  errand: null
+  notes:
+    - ソフトクリームはアイスクリームスタンドやファストフード店の機械から提供されるもので、パッケージ商品としての販売はありません。
+    - ソフトクリームミックスはオンラインや製菓材料店で購入できる場合があります。
+zh-CN:
+  name: 冰淇淋，香草味，低脂，软式冰淇淋（软冰淇淋）
+  aliases:
+    - 软冰淇淋
+    - 香草软冰淇淋
+    - 低脂软冰淇淋
+  errand: null
+  notes:
+    - 软冰淇淋由专用机器现场制作，通常在快餐店、甜品店等场所供应，不以零售包装形式出售。
+    - 如需在家制作，可在网上购买软冰淇淋预拌粉。

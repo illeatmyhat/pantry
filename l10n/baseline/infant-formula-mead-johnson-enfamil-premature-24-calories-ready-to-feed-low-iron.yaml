@@ -1,0 +1,36 @@
+fdc_id: 169789
+slug: infant-formula-mead-johnson-enfamil-premature-24-calories-ready-to-feed-low-iron
+description: Infant formula, MEAD JOHNSON, ENFAMIL, Premature, 24 calories
+  ready-to-feed Low iron
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - premature infant formula
+    - preemie formula
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - Specialized preemie formulas are usually stocked at pharmacies or ordered
+      online rather than on standard grocery shelves.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル、未熟児用、24カロリー、調乳済み（そのまま飲める）、低鉄分
+  aliases:
+    - 未熟児用ミルク
+    - 液体ミルク（早産児用）
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 未熟児用の特殊ミルクは一般の店頭にはなく、通販や薬局・病院経由での入手が中心です。
+zh-CN:
+  name: 婴儿配方奶，美赞臣，安婴儿，早产儿用，24卡路里即喂型，低铁
+  aliases:
+    - 早产儿配方奶
+    - 早产儿即食奶液
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 早产儿专用配方奶通常通过跨境电商或药店购买，普通超市一般不售。

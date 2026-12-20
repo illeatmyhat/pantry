@@ -1,0 +1,38 @@
+fdc_id: 173790
+slug: beans-great-northern-mature-seeds-cooked-boiled-with-salt
+description: Beans, great northern, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - great northern beans
+    - white beans
+    - cooked great northerns
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned (ready-to-use) or dried great northern beans in the canned
+      goods or dry beans aisle. Canned cannellini or navy beans are close
+      substitutes.
+ja-JP:
+  name: インゲン豆、グレートノーザン、完熟種、調理済み、茹で、塩加え
+  aliases:
+    - グレートノーザンビーンズ
+    - 白インゲン豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインで乾燥豆または缶詰が手に入ります。国内で手に入る白いんげん豆（手亡豆など）で代用できます。
+zh-CN:
+  name: 菜豆，大北方豆，成熟种子，熟制，水煮，加盐
+  aliases:
+    - 大北豆
+    - 白腰豆
+    - 白芸豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 超市罐头区可找到白芸豆罐头，干货区也有干豆出售。可用白腰豆或白扁豆代替。

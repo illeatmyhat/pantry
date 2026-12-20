@@ -1,0 +1,39 @@
+fdc_id: 168173
+slug: strawberries-frozen-unsweetened-includes-foods-for-usda-s-food-distribution-program
+description: Strawberries, frozen, unsweetened (Includes foods for USDA's Food
+  Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen strawberries
+    - unsweetened frozen strawberries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit aisle, often sold in large resealable bags.
+    - Check that the label says 'unsweetened' — some bags include added sugar or
+      syrup.
+ja-JP:
+  name: イチゴ、冷凍、無糖（USDAの食料配布プログラム対象食品を含む）
+  aliases:
+    - 冷凍いちご
+    - 冷凍ストロベリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍フルーツコーナーで購入できます。
+    - 無糖タイプを選ぶ場合は、パッケージの原材料欄でイチゴのみであることを確認してください。
+zh-CN:
+  name: 草莓，冷冻，无糖（含美国农业部食品分发计划食品）
+  aliases:
+    - 冷冻草莓
+    - 速冻草莓
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻水果区可购买到，通常为大包装袋装。
+    - 购买时注意查看配料表，确认为无糖款，部分产品含糖浆或添加糖。

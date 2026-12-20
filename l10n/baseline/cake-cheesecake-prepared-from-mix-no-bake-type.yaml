@@ -1,0 +1,39 @@
+fdc_id: 172712
+slug: cake-cheesecake-prepared-from-mix-no-bake-type
+description: Cake, cheesecake, prepared from mix, no-bake type
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - no-bake cheesecake
+    - cheesecake from mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for no-bake cheesecake mix boxes in the baking aisle near pudding and
+      gelatin mixes.
+    - Just add cream cheese or whipped topping per package directions — no oven
+      required.
+ja-JP:
+  name: ケーキ、チーズケーキ、ミックス粉から調製、焼き不要タイプ
+  aliases:
+    - ノーベイクチーズケーキ
+    - 冷やし固めるチーズケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ノーベイクチーズケーキの素は輸入食品店や大型スーパーの輸入菓子コーナーで見つかることがあります。
+    - 国内ではゼラチンとクリームチーズを使ったレシピで代用するのが一般的です。
+zh-CN:
+  name: 蛋糕、芝士蛋糕、用预拌粉制作、免烤型
+  aliases:
+    - 免烤芝士蛋糕
+    - 冻芝士蛋糕预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 免烤芝士蛋糕预拌粉在进口超市或跨境电商平台上较易找到。
+    - 也可用奶油奶酪加吉利丁片自制，效果相近。

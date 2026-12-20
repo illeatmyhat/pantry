@@ -1,0 +1,38 @@
+fdc_id: 168550
+slug: peppers-sweet-red-sauteed
+description: Peppers, sweet, red, sauteed
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sautéed red bell peppers
+    - cooked red bell peppers
+    - red peppers
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh red bell peppers in the produce section and sauté at home.
+      Jarred roasted red peppers in the condiments aisle are a convenient
+      substitute.
+ja-JP:
+  name: ピーマン（赤・甘味種）、ソテー
+  aliases:
+    - 赤パプリカ（炒め）
+    - ソテーした赤ピーマン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の赤パプリカを青果コーナーで購入し、家庭でソテーできます。瓶詰めのロースト赤パプリカは調味料・瓶詰めコーナーで代用品として入手可能です。
+zh-CN:
+  name: 甜椒（红色），炒制
+  aliases:
+    - 炒红甜椒
+    - 炒红彩椒
+    - 炒红灯笼椒
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜红甜椒，回家自行翻炒即可。也可用罐装烤红椒代替，通常在调味品或罐头区可找到。

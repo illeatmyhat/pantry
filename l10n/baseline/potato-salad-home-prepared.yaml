@@ -1,0 +1,38 @@
+fdc_id: 169269
+slug: potato-salad-home-prepared
+description: Potato salad, home-prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - potato salad
+    - homemade potato salad
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Find ready-made versions in the deli section; or make at home from
+      potatoes, mayo, and seasonings.
+    - A staple at grocery store deli counters, especially in summer.
+ja-JP:
+  name: ポテトサラダ、手作り
+  aliases:
+    - ポテサラ
+    - ポテトサラダ
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーでも市販品が購入できます。
+    - 自家製の場合はじゃがいも・マヨネーズ・野菜を使って手軽に作れます。
+zh-CN:
+  name: 土豆沙拉，家庭自制
+  aliases:
+    - 土豆沙拉
+    - 薯仔沙律
+    - 马铃薯沙拉
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 大型超市的熟食/凉菜区通常有售，也可在家用土豆、沙拉酱自制。

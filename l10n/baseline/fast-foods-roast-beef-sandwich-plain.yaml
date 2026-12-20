@@ -1,0 +1,25 @@
+fdc_id: 170695
+slug: fast-foods-roast-beef-sandwich-plain
+description: Fast foods, roast beef sandwich, plain
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - roast beef sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ローストビーフサンドイッチ、プレーン
+  aliases:
+    - ローストビーフサンド
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，烤牛肉三明治，原味
+  aliases:
+    - 烤牛肉三明治
+  errand: null
+  notes:
+    - 这是快餐店的菜品，不在零售渠道销售。

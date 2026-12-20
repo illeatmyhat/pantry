@@ -1,0 +1,37 @@
+fdc_id: 171042
+slug: oil-industrial-canola-high-oleic
+description: Oil, industrial, canola, high oleic
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - high oleic canola oil
+    - HOCO
+    - industrial canola oil
+  errand: null
+  notes:
+    - High oleic canola oil is an industrial/food-service grade product not
+      typically sold in consumer retail; it can be found through restaurant
+      supply or specialty online retailers.
+    - Standard canola oil or regular high-oleic sunflower oil are common
+      consumer substitutes.
+ja-JP:
+  name: 油、業務用、キャノーラ、高オレイン酸
+  aliases:
+    - 高オレインキャノーラ油
+    - 業務用キャノーラ油
+  errand: null
+  notes:
+    - 業務用・食品加工向けの製品であり、一般のスーパーでは販売されていません。業務用食材の通販サイトで入手可能です。
+    - 家庭用代替品としては通常のキャノーラ油や高オレイン酸ひまわり油が使われます。
+zh-CN:
+  name: 油脂，工业用，菜籽油，高油酸
+  aliases:
+    - 高油酸菜籽油
+    - 工业菜籽油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业/食品加工级别产品，普通超市不售卖，可通过食品原料批发平台或跨境电商购买。
+    - 家庭烹饪可用普通菜籽油或高油酸葵花籽油替代。

@@ -1,0 +1,41 @@
+fdc_id: 167957
+slug: syrup-fruit-flavored
+description: Syrup, fruit flavored
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fruit syrup
+    - flavored syrup
+    - fruit-flavored syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it near pancake syrups, ice cream toppings, or in the baking
+      aisle.
+    - Can also be used as a cocktail mixer or snow cone syrup.
+ja-JP:
+  name: シロップ、フルーツ風味
+  aliases:
+    - フルーツシロップ
+    - かき氷シロップ
+    - フレーバーシロップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 製菓材料コーナーやかき氷シロップ売り場で見つかります。
+    - パンケーキシロップや製菓用フルーツソースで代用できます。
+zh-CN:
+  name: 糖浆，水果风味
+  aliases:
+    - 果味糖浆
+    - 水果糖浆
+    - 刨冰糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或烘焙材料区可以找到。
+    - 也可在饮品区寻找，常用于调制饮料或刨冰。

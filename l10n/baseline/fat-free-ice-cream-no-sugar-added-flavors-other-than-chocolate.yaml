@@ -1,0 +1,40 @@
+fdc_id: 173467
+slug: fat-free-ice-cream-no-sugar-added-flavors-other-than-chocolate
+description: Fat free ice cream, no sugar added, flavors other than chocolate
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free no-sugar-added ice cream
+    - sugar-free nonfat ice cream
+    - light ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside regular ice cream, often
+      labeled 'no sugar added' and 'fat free'.
+    - Common substitute sweeteners include sorbitol or sucralose; check the
+      label if you have dietary restrictions.
+ja-JP:
+  name: 無脂肪アイスクリーム、砂糖不使用、チョコレート以外のフレーバー
+  aliases:
+    - シュガーフリーアイスクリーム
+    - ノンファットアイスクリーム
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 日本のスーパーでは糖質ゼロ・無脂肪のアイスクリームは見つけにくく、輸入食品店や大型スーパーの冷凍コーナーで探すのが確実です。
+    - 国内では低カロリーアイスや氷菓で代用できる場合があります。
+zh-CN:
+  name: 无脂肪冰淇淋，无糖添加，巧克力以外口味
+  aliases:
+    - 无糖无脂冰淇淋
+    - 脱脂无糖冰激凌
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 大型超市冷冻甜品区通常可以找到无糖低脂冰淇淋，部分产品以'代糖'或'零卡糖'标注。
+    - 可用无糖雪糕或低卡冷冻甜品代替。

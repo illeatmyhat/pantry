@@ -1,0 +1,42 @@
+fdc_id: 168136
+slug: ice-creams-chocolate-rich
+description: Ice creams, chocolate, rich
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate ice cream
+    - rich chocolate ice cream
+    - premium chocolate ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle; look for labels like 'rich' or
+      'premium' indicating higher butterfat content.
+    - Regular chocolate ice cream can substitute, though it will have a less
+      creamy texture.
+ja-JP:
+  name: アイスクリーム、チョコレート、リッチ
+  aliases:
+    - チョコレートアイスクリーム
+    - 濃厚チョコアイス
+    - プレミアムチョコレートアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで「濃厚」「リッチ」と表示されたものを選ぶと近い風味が得られます。
+    - 乳脂肪分の高いアイスクリーム（アイスクリーム種別）を選ぶのがポイントです。
+zh-CN:
+  name: 冰淇淋，巧克力，浓郁型
+  aliases:
+    - 巧克力冰淇淋
+    - 浓郁巧克力冰激凌
+    - 醇厚巧克力冰淇淋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区可找到，选择标注'浓郁'或乳脂含量较高的产品更接近原味。
+    - 普通巧克力冰淇淋可作替代，但口感和浓郁度略有不足。

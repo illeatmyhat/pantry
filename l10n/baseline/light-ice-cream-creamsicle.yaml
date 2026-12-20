@@ -1,0 +1,39 @@
+fdc_id: 171307
+slug: light-ice-cream-creamsicle
+description: Light ice cream, Creamsicle
+category: Dairy and Egg Products
+brand: CREAMSICLE
+en-US:
+  aliases:
+    - orange creamsicle ice cream
+    - light ice cream bar
+    - orange and vanilla ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen novelties or ice cream aisle.
+    - Creamsicle is a brand name; similar orange-and-vanilla frozen bars are
+      widely available under various labels.
+ja-JP:
+  name: ライトアイスクリーム、クリームシクル
+  aliases:
+    - オレンジバニラアイス
+    - クリームシクルアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで類似のオレンジ＆バニラ風味のアイスバーが見つかります。
+    - 「クリームシクル」ブランドそのものは日本では一般的ではないため、類似品を探すとよいでしょう。
+zh-CN:
+  name: 低脂冰淇淋，奶油冰棒（Creamsicle）
+  aliases:
+    - 橙味奶油冰棒
+    - 香橙牛奶冰淇淋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区冰淇淋货架上可找到类似的橙味奶油冰棒。
+    - Creamsicle为美国品牌，国内可寻找橙味与香草混合口味的冰棒替代。

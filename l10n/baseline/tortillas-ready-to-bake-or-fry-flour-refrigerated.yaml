@@ -1,0 +1,40 @@
+fdc_id: 175037
+slug: tortillas-ready-to-bake-or-fry-flour-refrigerated
+description: Tortillas, ready-to-bake or -fry, flour, refrigerated
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - flour tortillas
+    - refrigerated tortillas
+    - tortillas
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or deli section near biscuits and crescent
+      rolls.
+    - Uncooked raw flour tortillas; cook on a dry skillet before serving.
+ja-JP:
+  name: トルティーヤ、焼くまたは揚げる前の状態・小麦粉製・冷蔵
+  aliases:
+    - フラワートルティーヤ
+    - 冷蔵トルティーヤ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあります。
+    - 焼き上げ前の生地タイプで、フライパンで焼いて使います。
+zh-CN:
+  name: 玉米饼，待烤或待炸型・面粉制・冷藏
+  aliases:
+    - 面粉薄饼
+    - 墨西哥面饼
+    - 冷藏tortilla
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的冷藏区找到。
+    - 这是未经烘烤的生面饼，使用前需在干锅上加热。

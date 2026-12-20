@@ -1,0 +1,37 @@
+fdc_id: 173344
+slug: pulled-pork-in-barbecue-sauce
+description: Pulled pork in barbecue sauce
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - pulled pork
+    - BBQ pulled pork
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Often sold refrigerated in tubs in the deli or prepared-foods case; also
+      found heat-and-serve in the meat section.
+ja-JP:
+  name: プルドポーク、バーベキューソース入り
+  aliases:
+    - プルドポーク
+    - BBQプルドポーク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内のスーパーではほとんど扱いがなく、輸入食品店や通販で探すのが現実的。
+    - 代用として豚肩肉を煮込んでほぐし、市販のバーベキューソースで和える方法がある。
+zh-CN:
+  name: 手撕猪肉，配烧烤酱
+  aliases:
+    - 手撕猪肉
+    - 烧烤手撕猪肉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本没有现成品，多通过进口超市或电商购买。
+    - 可用猪肩肉炖烂撕碎后拌烧烤酱自制。

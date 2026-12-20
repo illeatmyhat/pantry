@@ -1,0 +1,38 @@
+fdc_id: 173869
+slug: liver-cheese-pork
+description: Liver cheese, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - liver cheese
+    - liver loaf
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - A sliced liver-based luncheon meat sometimes found at the deli counter;
+      German-style delis are the most reliable source.
+    - Liverwurst (braunschweiger) is a common substitute.
+ja-JP:
+  name: レバーチーズ、豚肉
+  aliases:
+    - レバーチーズ
+    - レバーケーゼ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ系の精肉店・デリで扱われることが多い。
+    - レバーペーストやレバーソーセージで代用できる。
+zh-CN:
+  name: 肝酪（猪肉）
+  aliases:
+    - 猪肝肠
+    - 肝泥肠
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市少见，多需在进口食品店或跨境电商购买。
+    - 可用猪肝酱或德式肝肠替代。

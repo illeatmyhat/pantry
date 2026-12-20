@@ -1,0 +1,38 @@
+fdc_id: 173532
+slug: babyfood-cereal-mixed-with-honey-prepared-with-whole-milk
+description: Babyfood, cereal, mixed, with honey, prepared with whole milk
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby cereal with honey
+    - mixed baby cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Buy the dry mixed baby cereal in the baby food aisle and mix with milk at
+      home.
+    - "Note: honey is not recommended for infants under one year."
+ja-JP:
+  name: ベビーフード、シリアル、ミックス、はちみつ入り、全乳で調理
+  aliases:
+    - 赤ちゃん用シリアル
+    - ベビーシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で乾燥タイプのシリアルを購入し、牛乳で溶いて与えます。
+    - 1歳未満にはちみつは与えないよう注意してください。
+zh-CN:
+  name: 婴儿食品、米粉/麦片、混合、含蜂蜜、用全脂牛奶冲调
+  aliases:
+    - 婴儿米粉
+    - 宝宝米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区购买干的混合米粉，用牛奶冲调后食用。
+    - 注意：一岁以下婴儿不宜食用含蜂蜜的产品。

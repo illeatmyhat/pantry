@@ -1,0 +1,36 @@
+fdc_id: 170424
+slug: peas-and-carrots-canned-regular-pack-solids-and-liquids
+description: Peas and carrots, canned, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned peas and carrots
+    - peas and carrots in can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle of most supermarkets.
+    - A convenient pantry staple; fresh or frozen peas and carrots are easy
+      substitutes.
+ja-JP:
+  name: グリーンピースとにんじん、缶詰、通常品、固形分と液汁を含む
+  aliases:
+    - グリーンピースとにんじんの缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで取り扱っています。
+    - 冷凍のグリーンピースとにんじんで代用することもできます。
+zh-CN:
+  name: 豌豆和胡萝卜，罐装，普通装，固形物和液体
+  aliases:
+    - 豌豆胡萝卜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到。
+    - 也可用新鲜或冷冻豌豆和胡萝卜代替。

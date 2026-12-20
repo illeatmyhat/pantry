@@ -1,0 +1,34 @@
+fdc_id: 174605
+slug: sausage-chicken-beef-pork-skinless-smoked
+description: Sausage, chicken, beef, pork, skinless, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - smoked chicken sausage
+    - smoked sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the refrigerated case near hot dogs and other smoked sausages.
+ja-JP:
+  name: ソーセージ、鶏肉・牛肉・豚肉、皮なし、スモーク
+  aliases:
+    - スモークソーセージ
+    - チキンソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ウインナーやスモークソーセージの並ぶ冷蔵コーナーで探してください。
+zh-CN:
+  name: 香肠，鸡肉、牛肉、猪肉，去皮，烟熏
+  aliases:
+    - 烟熏香肠
+    - 鸡肉香肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏区的火腿肠、烟熏肠货架可以找到。

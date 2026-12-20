@@ -1,0 +1,36 @@
+fdc_id: 171363
+slug: babyfood-cereal-oatmeal-with-applesauce-and-bananas-junior-fortified
+description: Babyfood, cereal, oatmeal, with applesauce and bananas, junior, fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby oatmeal cereal with apple and banana
+    - junior oatmeal banana baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside jarred and pouch baby foods.
+ja-JP:
+  name: ベビーフード、シリアル、オートミール、アップルソース・バナナ入り、ジュニア用、栄養強化
+  aliases:
+    - 離乳食オートミール（りんご・バナナ入り）
+    - ベビーシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品・離乳食コーナーで販売されています。
+    - フルーツ入りの瓶詰めやパウチの離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品、谷物、燕麦片、加苹果泥和香蕉、较大婴儿用、强化营养
+  aliases:
+    - 婴儿燕麦米粉（苹果香蕉味）
+    - 宝宝燕麦糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品或婴儿辅食货架可找到。
+    - 进口品牌可在跨境电商或母婴店购买。

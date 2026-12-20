@@ -1,0 +1,39 @@
+fdc_id: 173036
+slug: grapefruit-sections-canned-juice-pack-solids-and-liquids
+description: Grapefruit, sections, canned, juice pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned grapefruit
+    - grapefruit in juice
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle, typically packed in 100% grapefruit juice
+      rather than syrup.
+    - A fresh grapefruit or canned mandarin oranges can substitute in most
+      recipes.
+ja-JP:
+  name: グレープフルーツ、房（セクション）、缶詰、果汁漬け、固形分および液汁含む
+  aliases:
+    - グレープフルーツ缶詰
+    - 缶入りグレープフルーツ
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあります。
+    - 国内スーパーでは見かけにくいため、なければ生のグレープフルーツや缶詰のみかんで代用できます。
+zh-CN:
+  name: 葡萄柚，瓣状，罐装，果汁浸泡，固液混合
+  aliases:
+    - 罐装柚子
+    - 柚子罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，通常与其他进口水果罐头放在一起。
+    - 可用新鲜葡萄柚或橘子罐头替代。

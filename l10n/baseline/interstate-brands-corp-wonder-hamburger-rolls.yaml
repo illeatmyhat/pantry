@@ -1,0 +1,36 @@
+fdc_id: 167923
+slug: interstate-brands-corp-wonder-hamburger-rolls
+description: Interstate Brands Corp, Wonder Hamburger Rolls
+category: Baked Products
+brand: Wonder
+en-US:
+  aliases:
+    - hamburger buns
+    - hamburger rolls
+    - burger buns
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle near other packaged buns and rolls.
+ja-JP:
+  name: インターステート・ブランズ社、ワンダー ハンバーガーロールズ
+  aliases:
+    - ハンバーガーバンズ
+    - バーガーバンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。国内メーカーのハンバーガーバンズで代用可能です。
+zh-CN:
+  name: 洲际品牌公司，奇妙汉堡面包卷
+  aliases:
+    - 汉堡包
+    - 汉堡面包
+    - 汉堡胚
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙或面包区通常有售。进口品牌可在山姆会员店或进口超市找到。

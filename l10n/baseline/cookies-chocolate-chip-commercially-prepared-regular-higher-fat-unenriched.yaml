@@ -1,0 +1,38 @@
+fdc_id: 172820
+slug: cookies-chocolate-chip-commercially-prepared-regular-higher-fat-unenriched
+description: Cookies, chocolate chip, commercially prepared, regular, higher fat, unenriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate chip cookies
+    - store-bought chocolate chip cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cookie aisle of any supermarket.
+    - Look for varieties made without enriched flour if that distinction matters
+      to you.
+ja-JP:
+  name: クッキー、チョコレートチップ、市販品、レギュラータイプ、高脂肪、非強化小麦粉使用
+  aliases:
+    - チョコチップクッキー
+    - チョコレートチップクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・焼き菓子売り場で購入できます。
+    - 非強化（無添加）小麦粉使用品は輸入菓子コーナーや通販で見つかることがあります。
+zh-CN:
+  name: 曲奇饼干，巧克力豆，商业生产，普通型，高脂肪，未强化
+  aliases:
+    - 巧克力豆曲奇
+    - 朱古力豆饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可直接购买。
+    - 未强化面粉版本在普通超市较少见，可在进口食品区或网购平台寻找。

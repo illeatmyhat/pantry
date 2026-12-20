@@ -1,0 +1,40 @@
+fdc_id: 167747
+slug: lemon-juice-raw
+description: Lemon juice, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - fresh lemon juice
+    - squeezed lemon juice
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section as whole lemons; squeeze fresh or buy bottled
+      in the juice/condiments aisle.
+    - Bottled lemon juice is a convenient substitute but fresh-squeezed is
+      notably brighter in flavor.
+ja-JP:
+  name: レモン果汁、生
+  aliases:
+    - レモン汁
+    - フレッシュレモン汁
+    - 搾りたてレモン果汁
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 青果コーナーでレモンを購入して搾るか、果汁売り場で瓶入りレモン果汁が手に入ります。
+    - 瓶入り果汁でも代用できますが、風味は生搾りの方が豊かです。
+zh-CN:
+  name: 柠檬汁，生鲜
+  aliases:
+    - 鲜榨柠檬汁
+    - 柠檬原汁
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 可在水果区购买新鲜柠檬自行榨汁，也可在饮料或调味品区购买瓶装柠檬汁。
+    - 瓶装柠檬汁可作为替代品，但风味不及鲜榨。

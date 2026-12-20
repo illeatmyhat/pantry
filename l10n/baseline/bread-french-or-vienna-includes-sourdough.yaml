@@ -1,0 +1,41 @@
+fdc_id: 172675
+slug: bread-french-or-vienna-includes-sourdough
+description: Bread, french or vienna (includes sourdough)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - French bread
+    - Vienna bread
+    - sourdough bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or bakery section of most supermarkets.
+    - Sourdough loaves are widely available; Vienna-style may be less common but
+      still found at many grocers.
+ja-JP:
+  name: パン、フランスパンまたはウィーンパン（サワードウを含む）
+  aliases:
+    - フランスパン
+    - バゲット
+    - サワードウブレッド
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやベーカリーで購入できます。
+    - バゲットはコンビニでも扱われることがあります。
+zh-CN:
+  name: 面包，法式或维也纳式（含酸面包）
+  aliases:
+    - 法棍面包
+    - 法式长棍
+    - 酸面团面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包专柜通常有售。
+    - 法棍面包较常见，维也纳式面包可在进口超市或西式烘焙店找到。

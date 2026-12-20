@@ -1,0 +1,39 @@
+fdc_id: 171607
+slug: soup-cream-of-mushroom-low-sodium-ready-to-serve-canned
+description: Soup, cream of mushroom, low sodium, ready-to-serve, canned
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of mushroom soup
+    - low sodium cream of mushroom soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soups aisle; look for 'low sodium' or 'reduced
+      sodium' on the label.
+    - Can substitute regular cream of mushroom soup if you reduce or omit added
+      salt in the dish.
+ja-JP:
+  name: スープ、マッシュルームクリームスープ、低ナトリウム、そのまま食べられる、缶詰
+  aliases:
+    - クリームオブマッシュルームスープ（減塩）
+    - マッシュルームクリームスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで入手できることがあります。
+    - 国内では減塩タイプの缶詰スープはあまり流通していないため、オンラインでの購入も選択肢です。
+zh-CN:
+  name: 汤，奶油蘑菇汤，低钠，即食，罐装
+  aliases:
+    - 低钠奶油蘑菇汤
+    - 低盐蘑菇奶油汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 普通奶油蘑菇汤罐头可作替代，使用时减少其他含盐调料的用量。

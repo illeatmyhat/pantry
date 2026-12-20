@@ -1,0 +1,42 @@
+fdc_id: 168947
+slug: potatoes-french-fried-steak-cut-salt-not-added-in-processing-frozen-unprepared
+description: Potatoes, french fried, steak cut, salt not added in processing,
+  frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - steak fries
+    - thick-cut frozen fries
+    - wedge fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other frozen fries and hash
+      browns.
+    - No salt is added during processing, making these a lower-sodium option
+      than most frozen fries.
+ja-JP:
+  name: ポテト、フライドポテト・ステーキカット、加工時に食塩不使用、冷凍、未調理
+  aliases:
+    - ステーキフライ
+    - 太切り冷凍フライドポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのフライドポテト売り場で見つかります。
+    - 加工時に食塩不使用のため、塩分を控えたい方に適しています。
+zh-CN:
+  name: 土豆，炸薯条·厚切牛排条形，加工时未加盐，冷冻，未烹制
+  aliases:
+    - 冷冻粗条薯条
+    - 厚切冷冻薯条
+    - 无盐冷冻薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的冷冻薯条货架上可以找到。
+    - 加工过程中未添加食盐，适合需要控制钠摄入的消费者。

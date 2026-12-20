@@ -1,0 +1,37 @@
+fdc_id: 169791
+slug: infant-formula-mead-johnson-enfamil-premium-infant-powder
+description: Infant Formula, MEAD JOHNSON, ENFAMIL, Premium, Infant, powder
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - baby formula
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside diapers and baby food.
+    - Also widely available at drugstores and big-box retailers.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル、プレミアム、乳児用、粉末
+  aliases:
+    - 粉ミルク
+    - 乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - このアメリカ向けブランドは日本の店頭ではほとんど扱いがなく、輸入品として通販で購入するのが現実的です。
+    - 国内向けの粉ミルクはドラッグストアやスーパーのベビー用品売り場で入手できます。
+zh-CN:
+  name: 婴儿配方奶粉，美赞臣，安婴儿，优质，婴儿，粉状
+  aliases:
+    - 婴儿奶粉
+    - 配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这是美版美赞臣，常通过跨境电商或母婴海淘渠道购买。
+    - 国行版婴儿奶粉可在超市母婴专区或母婴店买到。

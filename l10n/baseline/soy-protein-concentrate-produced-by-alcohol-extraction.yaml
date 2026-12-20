@@ -1,0 +1,40 @@
+fdc_id: 172447
+slug: soy-protein-concentrate-produced-by-alcohol-extraction
+description: Soy protein concentrate, produced by alcohol extraction
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy protein concentrate
+    - textured soy protein concentrate
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Find it at natural foods stores or online; it is sold as a powdered
+      supplement or food ingredient, not commonly stocked in mainstream
+      supermarkets.
+    - Often used as a protein additive in baked goods, meat analogues, and
+      protein shakes.
+ja-JP:
+  name: 大豆たんぱく濃縮物、アルコール抽出製造
+  aliases:
+    - 大豆プロテインコンセントレート
+    - 濃縮大豆たんぱく
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 自然食品店や輸入食材店、またはオンラインで入手可能です。一般的なスーパーではあまり取り扱いがありません。
+    - 製菓材料や大豆ミートの原料として使われることが多いです。
+zh-CN:
+  name: 大豆蛋白浓缩物，醇法提取
+  aliases:
+    - 大豆浓缩蛋白
+    - 浓缩大豆蛋白粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 普通超市较少销售，建议在健康食品店、进口超市或网上购买。
+    - 常用于蛋白质补充剂、素肉制品及烘焙食品加工。

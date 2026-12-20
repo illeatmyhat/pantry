@@ -1,0 +1,38 @@
+fdc_id: 175147
+slug: fish-smelt-rainbow-cooked-dry-heat
+description: Fish, smelt, rainbow, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - rainbow smelt
+    - smelt
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh or frozen smelt at the seafood counter; smelt are seasonal
+      and not always stocked at ordinary supermarkets.
+    - Fish markets or Asian grocers are more reliable sources.
+ja-JP:
+  name: 魚、ワカサギ（レインボースメルト）、調理済み、乾熱
+  aliases:
+    - ワカサギ
+    - キュウリウオ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚コーナーや冷凍で扱われることがあるが、季節物で常時はない。
+    - ワカサギは天ぷらや唐揚げ用として売られることが多い。
+zh-CN:
+  name: 鱼、胡瓜鱼（虹鳟胡瓜鱼）、熟、干热烹制
+  aliases:
+    - 多春鱼
+    - 胡瓜鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 可在水产摊位或冷冻区找到，多以多春鱼名义出售。
+    - 普通超市未必常备，进口或日料食材店更易购得。

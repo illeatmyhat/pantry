@@ -1,0 +1,40 @@
+fdc_id: 169417
+slug: seeds-sunflower-seed-kernels-from-shell-dry-roasted-with-salt-added
+description: Seeds, sunflower seed kernels from shell, dry roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted sunflower seeds
+    - salted sunflower kernels
+    - roasted sunflower seeds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside nuts and seeds, often sold in
+      resealable bags or canisters.
+    - Also available in the bulk foods section at some stores.
+ja-JP:
+  name: ひまわりの種、殻なし、乾燥ロースト、塩味
+  aliases:
+    - ひまわりの種（塩味）
+    - サンフラワーシード（ロースト）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーやナッツ売り場で見つかることが多いです。
+    - 輸入食材店や大型スーパーでも取り扱いがあります。
+zh-CN:
+  name: 葵花籽仁（去壳、干焙、加盐）
+  aliases:
+    - 烤葵花籽仁
+    - 盐焗葵花籽
+    - 熟葵花子仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果炒货区可以找到，通常以袋装或罐装出售。
+    - 也可在大型商超的散装干果区购买。

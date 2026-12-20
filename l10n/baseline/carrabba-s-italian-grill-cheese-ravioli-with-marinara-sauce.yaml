@@ -1,0 +1,26 @@
+fdc_id: 169036
+slug: carrabba-s-italian-grill-cheese-ravioli-with-marinara-sauce
+description: CARRABBA'S ITALIAN GRILL, cheese ravioli with marinara sauce
+category: Restaurant Foods
+brand: CARRABBA'S ITALIAN GRILL
+en-US:
+  aliases:
+    - cheese ravioli with marinara
+  errand: null
+  notes:
+    - This is a restaurant menu item served at Carrabba's Italian Grill, not a
+      retail product.
+ja-JP:
+  name: カラバズ・イタリアン・グリル、チーズ入りラビオリ、マリナーラソース添え
+  aliases:
+    - チーズラビオリ
+  errand: null
+  notes:
+    - カラバズ・イタリアン・グリルのレストランメニューであり、小売では販売されていません。
+zh-CN:
+  name: 卡拉巴意大利餐厅，奶酪意式方饺配马里纳拉番茄酱
+  aliases:
+    - 奶酪方饺
+  errand: null
+  notes:
+    - 这是卡拉巴意大利餐厅的餐厅菜品，并非零售商品。

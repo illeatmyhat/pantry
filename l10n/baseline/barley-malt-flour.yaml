@@ -1,0 +1,40 @@
+fdc_id: 169740
+slug: barley-malt-flour
+description: Barley malt flour
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - malted barley flour
+    - diastatic malt flour
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Find it at natural food stores, homebrew supply shops, or online; most
+      standard supermarkets do not stock it.
+    - Often used in small amounts to improve bread rise and crust color;
+      non-diastatic malt powder is a common alternative for flavor without
+      enzyme activity.
+ja-JP:
+  name: 大麦麦芽粉
+  aliases:
+    - モルトフラワー
+    - 麦芽粉末
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製パン材料専門店や輸入食材店、またはオンラインショップでの購入が現実的です。
+    - ジアスターゼ活性のある製品とない製品があるため、用途に合わせて選んでください。
+zh-CN:
+  name: 大麦麦芽粉
+  aliases:
+    - 麦芽粉
+    - 焦糖麦芽粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 普通超市较少见，建议在烘焙专业店、进口食品店或网上购买。
+    - 常用于改善面包发酵和外皮色泽，用量较少；无酶活性的麦芽粉可作为风味替代品。

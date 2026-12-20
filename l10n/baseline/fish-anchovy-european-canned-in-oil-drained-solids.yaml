@@ -1,0 +1,37 @@
+fdc_id: 174183
+slug: fish-anchovy-european-canned-in-oil-drained-solids
+description: Fish, anchovy, european, canned in oil, drained solids
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned anchovies
+    - anchovy fillets
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near tuna and sardines.
+    - Anchovy paste in a tube is a common substitute.
+ja-JP:
+  name: 魚、アンチョビ、ヨーロッパ産、油漬け缶詰、固形分のみ
+  aliases:
+    - アンチョビ
+    - アンチョビフィレ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰・瓶詰コーナーのツナやオイルサーディンの近くにあります。
+    - チューブ入りのアンチョビペーストでも代用できます。
+zh-CN:
+  name: 鱼、鳀鱼、欧洲鳀、油浸罐头、沥干固形物
+  aliases:
+    - 凤尾鱼罐头
+    - 油浸鳀鱼
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区金枪鱼、沙丁鱼罐头附近可以找到。
+    - 大型超市或进口商品区更易买到。

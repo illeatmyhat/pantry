@@ -1,0 +1,40 @@
+fdc_id: 174302
+slug: soy-protein-isolate-potassium-type
+description: Soy protein isolate, potassium type
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy protein isolate
+    - isolated soy protein
+    - soy protein powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking or health/supplement aisle; also sold in bulk
+      at health food stores.
+    - Whey protein isolate or pea protein isolate can substitute in most recipes.
+ja-JP:
+  name: 大豆タンパク質分離物、カリウム型
+  aliases:
+    - 分離大豆タンパク
+    - ソイプロテインアイソレート
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・健康食品コーナーまたはプロテインサプリのコーナーで見つかることが多いです。
+    - ホエイプロテインアイソレートやエンドウ豆タンパクで代用できます。
+zh-CN:
+  name: 大豆分离蛋白，钾型
+  aliases:
+    - 大豆分离蛋白
+    - 分离大豆蛋白
+    - 植物蛋白粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市烘焙原料区或营养补充品区可以找到。
+    - 也可在各大电商平台购买，品类较为丰富。

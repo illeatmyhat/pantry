@@ -1,0 +1,41 @@
+fdc_id: 171946
+slug: beverages-tea-hibiscus-brewed
+description: Beverages, tea, hibiscus, brewed
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - hibiscus tea
+    - agua de jamaica
+    - sorrel tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find loose-dried hibiscus flowers in the international or tea aisle, or
+      look for ready-to-drink hibiscus tea in the refrigerated beverages
+      section.
+    - Dried hibiscus can also be found at Latin or Caribbean markets under the
+      name jamaica.
+ja-JP:
+  name: 飲料、お茶、ハイビスカス、淹れたもの
+  aliases:
+    - ハイビスカスティー
+    - ローゼルティー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - ハイビスカスの乾燥花びらはスーパーの茶葉コーナーや輸入食品コーナーで見つかることがあります。
+    - ティーバッグタイプはカルディなどの輸入食品店でも販売されています。
+zh-CN:
+  name: 饮料、茶、洛神花、冲泡
+  aliases:
+    - 洛神花茶
+    - 玫瑰茄茶
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 超市茶叶区通常有洛神花茶包或散装干洛神花出售。
+    - 也可在网上购买散装干洛神花自行冲泡。

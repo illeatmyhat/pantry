@@ -1,0 +1,38 @@
+fdc_id: 170078
+slug: eppaw-raw
+description: Eppaw, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winged bean leaves
+    - eppaw leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Found in Southeast Asian grocery stores, usually fresh or occasionally
+      frozen.
+    - No widely available substitute; young sweet potato leaves or water spinach
+      are sometimes used similarly.
+ja-JP:
+  name: エッポウ（ウィングドビーンの葉）、生
+  aliases:
+    - ウィングドビーンの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 東南アジア系食材店で入手できる場合があります。
+    - 代替品として、サツマイモの葉やエンサイ（空心菜）が使われることがあります。
+zh-CN:
+  name: 四棱豆叶，生
+  aliases:
+    - 翼豆叶
+    - 四角豆叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较难找到，可前往东南亚食材店或农贸市场寻找。
+    - 可用红薯叶或空心菜作为替代。

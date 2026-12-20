@@ -1,0 +1,40 @@
+fdc_id: 174560
+slug: soup-oyster-stew-canned-prepared-with-equal-volume-water
+description: Soup, oyster stew, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - oyster stew
+    - canned oyster stew
+    - oyster soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; prepare by mixing with an equal volume of
+      water and heating.
+    - Less common than other canned soups — check larger supermarkets or order
+      online if your store doesn't stock it.
+ja-JP:
+  name: スープ、オイスターシチュー、缶詰、同量の水で調製したもの
+  aliases:
+    - カキのスープ
+    - オイスタースチュー
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 国産の缶詰カキスープで代用することも可能です。
+zh-CN:
+  name: 汤，牡蛎浓汤，罐装，加等量水调制
+  aliases:
+    - 牡蛎汤
+    - 蚝肉浓汤
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 在进口超市或跨境电商平台上较易找到。
+    - 国内罐装海鲜汤可作为替代品。

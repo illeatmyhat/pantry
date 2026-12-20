@@ -1,0 +1,38 @@
+fdc_id: 169994
+slug: chives-raw
+description: Chives, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - chives
+    - fresh chives
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually sold in small bunches near fresh herbs in the produce section.
+    - Scallion greens are a common substitute if chives are unavailable.
+ja-JP:
+  name: チャイブ、生
+  aliases:
+    - チャイブ
+    - エゾネギ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーのハーブコーナーで見かけることがあるが、取り扱いが少ない場合は輸入食材店を探すとよい。
+    - 万能ねぎの青い部分で代用できる。
+zh-CN:
+  name: 细香葱，生
+  aliases:
+    - 细香葱
+    - 香葱
+    - 小葱
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区或香草区可以找到，通常成把出售。
+    - 如果买不到，可用小葱的葱绿部分代替。

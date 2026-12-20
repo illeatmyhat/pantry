@@ -1,0 +1,28 @@
+fdc_id: 170779
+slug: school-lunch-pizza-cheese-topping-thick-crust-whole-grain-frozen-cooked
+description: School Lunch, pizza, cheese topping, thick crust, whole grain, frozen, cooked
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - school cheese pizza
+    - whole grain cheese pizza
+  errand: null
+  notes:
+    - This is a USDA school-lunch program item not sold at retail. The closest
+      retail equivalent is a frozen whole-grain cheese pizza in the frozen
+      aisle.
+ja-JP:
+  name: 学校給食、ピザ、チーズトッピング、厚焼きクラスト、全粒粉、冷凍、加熱済み
+  aliases:
+    - チーズピザ
+  errand: null
+  notes:
+    - 米国の学校給食向け製品で小売販売はされていません。冷凍チーズピザが最も近い代替品です。
+zh-CN:
+  name: 学校午餐、披萨、奶酪馅料、厚饼底、全谷物、冷冻、已烹制
+  aliases:
+    - 奶酪披萨
+  errand: null
+  notes:
+    - 这是美国学校午餐项目专供产品，零售渠道不出售。最接近的替代品是冷冻区的奶酪披萨。

@@ -1,0 +1,36 @@
+fdc_id: 174167
+slug: beverages-v8-splash-juice-drinks-orchard-blend
+description: Beverages, V8 SPLASH Juice Drinks, Orchard Blend
+category: Beverages
+brand: V8
+en-US:
+  aliases:
+    - V8 Splash Orchard Blend
+    - fruit juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled juice drinks.
+ja-JP:
+  name: 飲料、V8 SPLASH ジュースドリンク、オーチャードブレンド
+  aliases:
+    - ジュースドリンク
+    - フルーツジュース飲料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本では一般的に流通しておらず、輸入品として取り寄せが必要。
+    - 代用品として市販のミックスフルーツジュースが利用できる。
+zh-CN:
+  name: 饮料、V8 SPLASH 果汁饮料、果园混合口味
+  aliases:
+    - 果汁饮料
+    - 混合果汁
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内商超不常见，多通过进口或跨境电商购买。
+    - 可用普通混合果汁饮料替代。

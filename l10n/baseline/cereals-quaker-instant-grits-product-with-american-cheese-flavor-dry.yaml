@@ -1,0 +1,37 @@
+fdc_id: 172993
+slug: cereals-quaker-instant-grits-product-with-american-cheese-flavor-dry
+description: Cereals, QUAKER, Instant Grits Product with American Cheese Flavor, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - instant grits
+    - cheese grits packets
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle near instant oatmeal.
+    - Sold in boxes of single-serve packets.
+ja-JP:
+  name: シリアル、クエーカー、インスタントグリッツ（アメリカンチーズ風味）、乾燥
+  aliases:
+    - インスタントグリッツ
+    - グリッツ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本ではほぼ流通しておらず、輸入食品店か通販で探す必要があります。
+    - コーングリッツやポレンタで代用できます。
+zh-CN:
+  name: 麦片，桂格，速食玉米糊（美式奶酪味），干
+  aliases:
+    - 速食玉米糊
+    - 玉米渣粥
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内超市基本没有，需通过进口食品店或跨境电商购买。
+    - 可用玉米糁（粗玉米粉）自制替代。

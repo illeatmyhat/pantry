@@ -1,0 +1,26 @@
+fdc_id: 172520
+slug: game-meat-opossum-cooked-roasted
+description: Game meat, opossum, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - opossum meat
+    - possum
+  errand: null
+  notes:
+    - Opossum is a foraged/hunted game meat not sold in US retail.
+ja-JP:
+  name: ジビエ肉、オポッサム、調理済み、ロースト
+  aliases:
+    - オポッサム肉
+  errand: null
+  notes:
+    - オポッサムは狩猟肉で日本の小売では流通していません。
+zh-CN:
+  name: 野味肉，负鼠，烹制，烤
+  aliases:
+    - 负鼠肉
+  errand: null
+  notes:
+    - 负鼠为狩猎野味，中国市场无零售供应。

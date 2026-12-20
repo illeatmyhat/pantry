@@ -1,0 +1,41 @@
+fdc_id: 168514
+slug: cabbage-common-cooked-boiled-drained-with-salt
+description: Cabbage, common, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled cabbage
+    - cooked cabbage
+    - salted cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy a fresh green cabbage head from the produce section and boil it at
+      home; no specialty store needed.
+    - Green cabbage is the standard variety; savoy or napa cabbage can
+      substitute in most recipes.
+ja-JP:
+  name: キャベツ、普通種、調理済み、茹で、水切り、塩あり
+  aliases:
+    - 茹でキャベツ
+    - ボイルキャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のキャベツを野菜売り場で購入し、塩を加えて自宅で茹でてください。
+    - 一般的な丸キャベツで作れます。
+zh-CN:
+  name: 卷心菜，普通品种，烹饪，水煮，沥水，加盐
+  aliases:
+    - 煮卷心菜
+    - 圆白菜
+    - 包菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜圆白菜，加盐水煮后沥干即可。
+    - 普通绿色圆白菜在各大超市均有销售，也可用大白菜代替。

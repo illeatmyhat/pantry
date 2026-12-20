@@ -1,0 +1,41 @@
+fdc_id: 170893
+slug: egg-whole-raw-frozen-salted-pasteurized
+description: Egg, whole, raw, frozen, salted, pasteurized
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - frozen salted whole eggs
+    - salted pasteurized liquid eggs
+    - frozen whole eggs
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - Salted pasteurized frozen whole eggs are a food-service/industrial
+      product; retail availability in standard supermarkets is very limited —
+      check restaurant supply or specialty food distributors.
+    - Liquid whole eggs (unsalted, pasteurized) are a common retail substitute
+      found in the dairy section of most supermarkets.
+ja-JP:
+  name: 鶏卵、全卵、生、冷凍、加塩、殺菌済み
+  aliases:
+    - 加塩冷凍全卵
+    - 冷凍液卵（加塩）
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 加塩冷凍全卵は主に業務用製品であり、一般のスーパーでの取り扱いはほぼありません。業務用食材の通販サイトや食材卸業者での購入が現実的です。
+    - 家庭用の代替品としては、殺菌済み液全卵（無塩）が輸入食材店などで入手できる場合があります。
+zh-CN:
+  name: 鸡蛋，全蛋，生，冷冻，加盐，经巴氏杀菌
+  aliases:
+    - 冷冻全蛋液（加盐）
+    - 加盐冷冻蛋液
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 加盐冷冻全蛋液主要为餐饮及食品工业用途，普通超市基本无售，建议通过餐饮食材批发渠道或电商平台购买。
+    - 普通超市可购买到鲜鸡蛋或未加盐的巴氏杀菌液蛋作为替代品。

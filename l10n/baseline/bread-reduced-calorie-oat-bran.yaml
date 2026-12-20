@@ -1,0 +1,40 @@
+fdc_id: 172682
+slug: bread-reduced-calorie-oat-bran
+description: Bread, reduced-calorie, oat bran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - light oat bran bread
+    - low-calorie oat bran bread
+    - diet oat bran bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other light or reduced-calorie bread
+      varieties.
+    - If unavailable, regular oat bran bread or other reduced-calorie whole
+      grain breads are common substitutes.
+ja-JP:
+  name: パン、カロリー控えめ、オートブランタイプ
+  aliases:
+    - オートブランパン（低カロリー）
+    - ライトオートブランパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 日本では低カロリーのオートブランパンは輸入食品店や健康食品店で取り扱われることが多いです。
+    - 代替品として、国内で入手しやすい全粒粉の低カロリーパンが利用できます。
+zh-CN:
+  name: 面包，减卡路里，燕麦麸皮
+  aliases:
+    - 低卡燕麦麸面包
+    - 减热量燕麦麸面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 此类减卡燕麦麸面包在国内普通超市较少见，可在进口超市或健康食品专卖店寻找。
+    - 可用普通全麦面包或其他低卡面包作为替代品。

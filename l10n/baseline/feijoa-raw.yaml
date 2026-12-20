@@ -1,0 +1,40 @@
+fdc_id: 168176
+slug: feijoa-raw
+description: Feijoa, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - feijoa
+    - pineapple guava
+    - guavasteen
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for feijoas at Latin American or specialty grocery stores, often in
+      season in fall and early winter.
+    - Cherimoya or guava can serve as a partial flavor substitute.
+ja-JP:
+  name: フェイジョア、生
+  aliases:
+    - フェイジョア
+    - パイナップルグアバ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や一部の百貨店の青果売り場で取り扱いがあることがあります。
+    - 見つからない場合はグアバやバンレイシで代用できることがあります。
+zh-CN:
+  name: 费约果，生
+  aliases:
+    - 费约果
+    - 菠萝番石榴
+    - 斐济果
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 进口超市或高端生鲜超市的水果区偶有销售，多为进口产品。
+    - 不易购得时可用番石榴或释迦果部分替代其风味。

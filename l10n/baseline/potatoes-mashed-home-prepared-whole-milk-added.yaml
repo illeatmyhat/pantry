@@ -1,0 +1,38 @@
+fdc_id: 170493
+slug: potatoes-mashed-home-prepared-whole-milk-added
+description: Potatoes, mashed, home-prepared, whole milk added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - mashed potatoes
+    - homemade mashed potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Yukon Gold potatoes in the produce section; whole milk and
+      butter are in the dairy aisle.
+    - This describes a home-prepared dish — purchase the raw potatoes and make
+      it yourself.
+ja-JP:
+  name: ジャガイモ、マッシュポテト、家庭調理、全乳添加
+  aliases:
+    - マッシュポテト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - じゃがいも（男爵やメークインなど）は青果コーナーで購入できます。
+    - 自家製の料理のため、じゃがいもと牛乳を別々に購入して調理してください。
+zh-CN:
+  name: 土豆，土豆泥，家庭自制，加入全脂牛奶
+  aliases:
+    - 土豆泥
+    - 马铃薯泥
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买土豆（黄心土豆或普通土豆均可），全脂牛奶在乳制品区。
+    - 此为家庭自制菜肴，需自行购买原料烹制。

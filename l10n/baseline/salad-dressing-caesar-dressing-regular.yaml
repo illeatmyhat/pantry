@@ -1,0 +1,38 @@
+fdc_id: 169055
+slug: salad-dressing-caesar-dressing-regular
+description: Salad dressing, caesar dressing, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - Caesar dressing
+    - Caesar salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings;
+      refrigerated versions are in the dairy section.
+    - Creamy Italian or anchovy vinaigrette can work as substitutes in a pinch.
+ja-JP:
+  name: サラダドレッシング、シーザードレッシング、レギュラー
+  aliases:
+    - シーザードレッシング
+    - シーザーサラダドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で瓶詰め商品が購入できます。
+    - アンチョビ風味のクリーミーなドレッシングで代用可能です。
+zh-CN:
+  name: 沙拉酱，凯撒沙拉酱，普通型
+  aliases:
+    - 凯撒沙拉酱
+    - 凯撒酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或沙拉酱货架可找到瓶装产品。
+    - 如买不到，可用含凤尾鱼的奶油意式沙拉酱代替。

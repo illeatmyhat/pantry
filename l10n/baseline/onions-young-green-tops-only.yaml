@@ -1,0 +1,42 @@
+fdc_id: 170006
+slug: onions-young-green-tops-only
+description: Onions, young green, tops only
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green onion tops
+    - scallion tops
+    - spring onion greens
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually sold as whole scallions; the green tops are the leafy part above
+      the white bulb.
+    - If you only need the tops, buy a bunch of scallions and use just the green
+      portions.
+ja-JP:
+  name: 玉ねぎ、若い青ねぎ、葉の部分のみ
+  aliases:
+    - ねぎの青い部分
+    - 万能ねぎの葉先
+    - 小ねぎの葉
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーでは小ねぎや万能ねぎとして束で販売されており、葉の部分だけを使用します。
+    - 九条ねぎや小ねぎが代替として利用できます。
+zh-CN:
+  name: 洋葱，嫩青葱，仅葱叶部分
+  aliases:
+    - 葱叶
+    - 小葱叶
+    - 葱绿
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市通常整把出售小葱，葱叶即葱白以上的绿色部分。
+    - 如只需葱叶，购买一把小葱后取绿色部分使用即可。

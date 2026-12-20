@@ -1,0 +1,35 @@
+fdc_id: 175123
+slug: fish-mullet-striped-raw
+description: Fish, mullet, striped, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - striped mullet
+    - gray mullet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole or filleted mullet at fish markets or coastal seafood
+      counters; not common in inland supermarkets.
+ja-JP:
+  name: 魚、ボラ、生
+  aliases:
+    - ボラ
+    - 鯔
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚店や規模の大きいスーパーの鮮魚コーナーで扱うことがある。
+zh-CN:
+  name: 鱼，鲻鱼，生
+  aliases:
+    - 鲻鱼
+    - 乌鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 多见于沿海水产市场或菜市场的鲜鱼摊，内陆超市不常见。

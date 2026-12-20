@@ -1,0 +1,40 @@
+fdc_id: 174947
+slug: cake-yellow-enriched-dry-mix
+description: Cake, yellow, enriched, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - yellow cake mix
+    - butter cake mix
+    - vanilla cake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other boxed cake mixes.
+    - Makes a standard moist yellow layer cake; white cake mix can substitute if
+      you add an extra egg yolk for color.
+ja-JP:
+  name: ケーキ、イエローケーキ、強化小麦粉使用、粉末ミックス
+  aliases:
+    - イエローケーキミックス
+    - バターケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 国内のホットケーキミックスやバニラケーキミックスで代用できる場合があります。
+zh-CN:
+  name: 蛋糕，黄色，营养强化，干粉混合料
+  aliases:
+    - 黄油蛋糕预拌粉
+    - 黄蛋糕粉
+    - 蛋糕混合粉
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市烘焙区可找到类似的蛋糕预拌粉产品。
+    - 也可在进口商品超市或线上平台购买到原装进口款式。

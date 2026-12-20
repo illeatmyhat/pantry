@@ -1,0 +1,41 @@
+fdc_id: 170846
+slug: cheese-mozzarella-whole-milk-low-moisture
+description: Cheese, mozzarella, whole milk, low moisture
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole milk mozzarella
+    - low-moisture mozzarella
+    - pizza mozzarella
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near other packaged cheeses, often sold
+      shredded or in blocks.
+    - This is the standard mozzarella used for pizza; it melts better than fresh
+      mozzarella.
+ja-JP:
+  name: チーズ、モッツァレラ、全乳、低水分
+  aliases:
+    - モッツァレラチーズ
+    - ピザ用モッツァレラ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでシュレッドまたはブロック状で販売されています。
+    - 生モッツァレラより水分が少なく、ピザやグラタンに適しています。
+zh-CN:
+  name: 奶酪，马苏里拉，全脂，低水分
+  aliases:
+    - 马苏里拉奶酪
+    - 披萨奶酪
+    - 低水分马苏里拉
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳制品区的包装奶酪货架上出售，有碎丝装和块状两种。
+    - 比新鲜马苏里拉水分少，更适合制作披萨和焗烤菜肴。

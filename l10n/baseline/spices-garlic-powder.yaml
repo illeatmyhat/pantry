@@ -1,0 +1,38 @@
+fdc_id: 171325
+slug: spices-garlic-powder
+description: Spices, garlic powder
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - garlic powder
+    - powdered garlic
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle of any supermarket, often in both small jars and
+      bulk sizes.
+    - Granulated garlic is a coarser alternative with a similar flavor profile.
+ja-JP:
+  name: スパイス、ガーリックパウダー
+  aliases:
+    - ガーリックパウダー
+    - にんにくパウダー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スパイスコーナーで手軽に購入できます。
+    - 顆粒状のガーリックグラニュールも同様に使用できます。
+zh-CN:
+  name: 香辛料，大蒜粉
+  aliases:
+    - 蒜粉
+    - 大蒜粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 各大超市调味品区均有销售，常见于瓶装香辛料货架。
+    - 也可用蒜末或蒜泥代替，但用量需适当调整。

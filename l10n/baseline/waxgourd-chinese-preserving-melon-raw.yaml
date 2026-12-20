@@ -1,0 +1,39 @@
+fdc_id: 170069
+slug: waxgourd-chinese-preserving-melon-raw
+description: Waxgourd, (chinese preserving melon), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winter melon
+    - ash gourd
+    - white gourd
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for whole or cut winter melon at Chinese or Southeast Asian grocery
+      stores.
+    - Wax gourd is rarely found in mainstream supermarkets; an Asian market is
+      your best bet.
+ja-JP:
+  name: トウガン（冬瓜）、生
+  aliases:
+    - 冬瓜
+    - とうがん
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏から秋にかけてスーパーの青果売り場で取り扱われることが多い。
+    - 丸ごとまたはカット済みのものが販売されている。
+zh-CN:
+  name: 冬瓜（中国腌制用瓜），生
+  aliases:
+    - 冬瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市及菜市场青菜区均有售，夏秋季节供应充足。
+    - 常见整只或切块销售。

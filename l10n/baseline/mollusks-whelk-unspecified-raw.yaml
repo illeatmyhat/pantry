@@ -1,0 +1,38 @@
+fdc_id: 171983
+slug: mollusks-whelk-unspecified-raw
+description: Mollusks, whelk, unspecified, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - whelk
+    - sea snail
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh whelk at Asian or Italian fish markets; rarely stocked at
+      ordinary supermarkets.
+    - Sometimes sold frozen or canned (scungilli) at specialty grocers.
+ja-JP:
+  name: 軟体動物、つぶ貝（種類不明）、生
+  aliases:
+    - つぶ貝
+    - ばい貝
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場の充実したスーパーや鮮魚専門店で扱われることが多いです。
+    - 刺身用やボイル済みのものが手に入る場合もあります。
+zh-CN:
+  name: 软体动物，蛾螺（峨螺），未指定品种，生
+  aliases:
+    - 海螺
+    - 峨螺
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 可在海鲜市场或大型超市的活鲜水产区购买。
+    - 有时以冷冻或罐装形式出售。

@@ -1,0 +1,41 @@
+fdc_id: 174151
+slug: beverages-fruit-punch-drink-with-added-nutrients-canned
+description: Beverages, Fruit punch drink, with added nutrients, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit punch
+    - canned fruit punch
+    - fruit drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the canned or bottled beverage aisle alongside juice drinks and
+      fruit punches.
+    - Look for varieties labeled 'with vitamins' or 'fortified' if the added
+      nutrients are important.
+ja-JP:
+  name: 飲料、フルーツパンチドリンク、栄養素添加、缶入り
+  aliases:
+    - フルーツパンチ
+    - 缶入りフルーツドリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 類似品として国産の果汁飲料や缶入りミックスジュースが代替になります。
+zh-CN:
+  name: 饮料、果味冲调饮料（含添加营养素）、罐装
+  aliases:
+    - 果汁饮料
+    - 果味饮料
+    - 罐装果冲饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在大型超市饮料区可找到类似的罐装果味饮料。
+    - 部分进口品牌可在会员制超市或跨境电商平台购买。

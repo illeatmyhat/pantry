@@ -1,0 +1,39 @@
+fdc_id: 174938
+slug: cake-coffeecake-cinnamon-with-crumb-topping-dry-mix-prepared
+description: Cake, coffeecake, cinnamon with crumb topping, dry mix, prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon crumb coffeecake
+    - crumb-top cinnamon coffee cake
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for boxed coffeecake mixes in the baking aisle; just add eggs, oil,
+      and water per package directions.
+    - Streusel-topped muffin mixes or pre-made crumb coffeecakes from the bakery
+      section are close substitutes.
+ja-JP:
+  name: ケーキ・コーヒーケーキ・シナモン クラムトッピング付き・ドライミックス・調製済み
+  aliases:
+    - シナモンコーヒーケーキ
+    - クランブルトッピングケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで探してください。
+    - 国内では類似品として、シナモンのクランブルマフィンミックスが代用になる場合があります。
+zh-CN:
+  name: 蛋糕・咖啡蛋糕・肉桂酥粒顶料・干混合粉・已制备
+  aliases:
+    - 肉桂酥粒咖啡蛋糕
+    - 肉桂碎粒蛋糕
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类西式蛋糕预拌粉在进口超市或山姆会员店的烘焙区较易找到。
+    - 也可在国内烘焙材料店购买肉桂风味的马芬预拌粉作为替代。

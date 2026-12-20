@@ -1,0 +1,40 @@
+fdc_id: 171860
+slug: cookies-gluten-free-vanilla-sandwich-with-creme-filling
+description: Cookies, gluten-free, vanilla sandwich, with creme filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free vanilla sandwich cookies
+    - gluten-free Oreo-style cookies
+    - gluten-free cream-filled cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the gluten-free or natural foods aisle; many mainstream
+      supermarkets stock these alongside regular sandwich cookies.
+    - Common brands include dedicated gluten-free lines; check ingredient labels
+      carefully if cross-contamination is a concern.
+ja-JP:
+  name: クッキー、グルテンフリー、バニラサンドイッチ、クリームフィリング入り
+  aliases:
+    - グルテンフリーバニラサンドクッキー
+    - グルテンフリークリームサンド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーのグルテンフリーコーナーで見つかることがあります。
+    - 国内ではオンライン購入が確実な場合もあります。
+zh-CN:
+  name: 饼干，无麸质，香草夹心，含奶油馅
+  aliases:
+    - 无麸质香草夹心饼干
+    - 无麸质奥利奥风格饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型连锁超市的无麸质专区找到。
+    - 也可通过跨境电商平台购买，品种更为丰富。

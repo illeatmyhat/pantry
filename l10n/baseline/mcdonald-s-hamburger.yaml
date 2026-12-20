@@ -1,0 +1,28 @@
+fdc_id: 170717
+slug: mcdonald-s-hamburger
+description: McDONALD'S, Hamburger
+category: Fast Foods
+brand: McDONALD'S
+en-US:
+  aliases:
+    - McDonald's hamburger
+    - plain hamburger
+  errand: null
+  notes:
+    - Sold at McDonald's restaurants, not at retail stores.
+ja-JP:
+  name: マクドナルド、ハンバーガー
+  aliases:
+    - マクドナルドのハンバーガー
+    - マック ハンバーガー
+  errand: null
+  notes:
+    - マクドナルドの店舗で販売される商品で、小売店では購入できません。
+zh-CN:
+  name: 麦当劳、汉堡包
+  aliases:
+    - 麦当劳汉堡
+    - 麦当劳汉堡包
+  errand: null
+  notes:
+    - 这是麦当劳餐厅出售的商品，零售商店不出售。

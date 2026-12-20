@@ -1,0 +1,40 @@
+fdc_id: 169405
+slug: fiddlehead-ferns-raw
+description: Fiddlehead ferns, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fiddleheads
+    - fiddlehead ferns
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Available seasonally in spring at farmers markets, specialty grocers, and
+      some co-ops; occasionally found at well-stocked supermarkets in spring.
+    - Blanch before eating; ostrich fern fiddleheads are the most common edible
+      variety.
+ja-JP:
+  name: コゴミ（ゼンマイの新芽）、生
+  aliases:
+    - コゴミ
+    - 山菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 春の山菜として道の駅や自然食品店、一部のスーパーの産直コーナーで季節限定販売されます。
+    - 必ず下茹でしてからお召し上がりください。
+zh-CN:
+  name: 蕨菜嫩芽（卷曲状），生
+  aliases:
+    - 蕨菜
+    - 蕨芽
+    - 猫爪菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 春季可在农贸市场或山货店购买到新鲜蕨菜嫩芽，部分大型超市生鲜区也有季节性供应。
+    - 食用前需焯水处理，去除毒素后方可烹调。

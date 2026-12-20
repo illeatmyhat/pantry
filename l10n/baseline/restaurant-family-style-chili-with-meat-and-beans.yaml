@@ -1,0 +1,29 @@
+fdc_id: 169028
+slug: restaurant-family-style-chili-with-meat-and-beans
+description: Restaurant, family style, chili with meat and beans
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - chili con carne
+    - bowl of chili
+  errand: null
+  notes:
+    - This is a restaurant menu item. For a similar grocery product, canned
+      chili with beans is in the canned aisle.
+ja-JP:
+  name: レストラン、ファミリースタイル、肉と豆のチリ
+  aliases:
+    - チリコンカン
+    - チリビーンズ
+  errand: null
+  notes:
+    - これはレストランのメニュー料理です。市販品としては缶詰のチリビーンズが入手可能です。
+zh-CN:
+  name: 餐厅，家庭式，肉和豆辣酱（辣肉酱配豆）
+  aliases:
+    - 辣肉酱
+    - 辣豆酱
+  errand: null
+  notes:
+    - 这是餐厅菜品。零售可购买的类似产品为罐装辣豆酱，进口超市可见。

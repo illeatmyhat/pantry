@@ -1,0 +1,38 @@
+fdc_id: 168416
+slug: drumstick-leaves-raw
+description: Drumstick leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - moringa leaves
+    - horseradish tree leaves
+    - ben tree leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh moringa leaves at Indian, Filipino, or African grocery
+      stores. Dried or powdered moringa is more widely available online or at
+      health food stores.
+ja-JP:
+  name: ドラムスティックの葉、生
+  aliases:
+    - モリンガの葉
+    - ワサビノキの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - インド・東南アジア系食料品店や一部の自然食品店で入手できることがあります。乾燥粉末（モリンガパウダー）はオンラインで購入しやすいです。
+zh-CN:
+  name: 辣木叶，生
+  aliases:
+    - 辣木叶
+    - 鼓槌树叶
+    - 莫林加叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜辣木叶在东南亚或印度食材店偶有售卖，辣木粉在网上或进口超市更容易找到。

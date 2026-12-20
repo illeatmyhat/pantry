@@ -1,0 +1,35 @@
+fdc_id: 174846
+slug: beverages-carbonated-ginger-ale
+description: Beverages, carbonated, ginger ale
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - ginger ale
+    - ginger soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside other carbonated soft drinks.
+    - Also available in smaller cans or bottles in the refrigerated beverage
+      section.
+ja-JP:
+  name: 飲料、炭酸、ジンジャーエール
+  aliases:
+    - ジンジャーエール
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 炭酸飲料コーナーで取り扱っています。
+zh-CN:
+  name: 饮料，碳酸，姜汁汽水
+  aliases:
+    - 姜汁汽水
+    - 姜味苏打水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市碳酸饮料区可以找到。

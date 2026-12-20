@@ -1,0 +1,37 @@
+fdc_id: 168925
+slug: cornmeal-white-self-rising-degermed-enriched
+description: Cornmeal, white, self-rising, degermed, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white self-rising cornmeal
+    - self-rising white cornmeal mix
+    - degermed white cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle near other cornmeal and flour products.
+    - White self-rising cornmeal is more common in Southern US markets; Northern
+      stores may stock yellow varieties instead.
+ja-JP:
+  name: コーンミール、白、ベーキングパウダー入り、胚芽除去、栄養強化
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで購入できます。
+    - ベーキングパウダー入りでないコーンミールなら製菓材料店で見つかることがあります。
+zh-CN:
+  name: 玉米粉，白色，自发粉，去胚芽，强化营养
+  aliases:
+    - 白玉米自发粉
+    - 白色自发玉米面
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可前往进口食品超市或会员制商店选购。
+    - 可用普通白玉米粉加泡打粉和盐自制替代品。

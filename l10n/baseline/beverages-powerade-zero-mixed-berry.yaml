@@ -1,0 +1,36 @@
+fdc_id: 174113
+slug: beverages-powerade-zero-mixed-berry
+description: Beverages, POWERADE, Zero, Mixed Berry
+category: Beverages
+brand: POWERADE
+en-US:
+  aliases:
+    - Powerade Zero Mixed Berry
+    - sports drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found with sports drinks and bottled water.
+ja-JP:
+  name: 飲料、POWERADE（パワーエイド）、ゼロ、ミックスベリー
+  aliases:
+    - スポーツドリンク
+    - パワーエイド
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本での販売は限定的で、輸入品店やネット通販で探すのが確実。
+    - ポカリスエットやアクエリアスのゼロタイプで代用できる。
+zh-CN:
+  name: 饮料、POWERADE（动乐）、无糖、混合莓味
+  aliases:
+    - 运动饮料
+    - 动乐零度
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内较少见，可在进口超市或跨境电商购买。
+    - 可用脉动、佳得乐无糖型替代。

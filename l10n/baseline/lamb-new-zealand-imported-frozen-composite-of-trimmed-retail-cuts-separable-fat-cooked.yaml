@@ -1,0 +1,35 @@
+fdc_id: 172512
+slug: lamb-new-zealand-imported-frozen-composite-of-trimmed-retail-cuts-separable-fat-cooked
+description: Lamb, New Zealand, imported, frozen, composite of trimmed retail
+  cuts, separable fat, cooked
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - The separable fat trimmed from imported New Zealand lamb cuts is not sold
+      on its own; ask a butcher for lamb fat trimmings or buy frozen lamb cuts
+      and trim the fat yourself.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、冷凍、小売用カットの整形済み総合、分離脂肪、加熱調理済み
+  aliases:
+    - ラムの脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムの脂身だけを単独で売っていることはまれです。精肉店で脂身を分けてもらうか、冷凍ラム肉を買って脂を取り分けてください。
+zh-CN:
+  name: 羊肉，新西兰，进口，冷冻，零售切块综合，可分离脂肪，熟
+  aliases:
+    - 羊脂
+    - 羊油
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 单独的羊脂肪一般不零售，可向肉铺索要羊肉肥膘，或购买冷冻羊肉自行剔取脂肪。

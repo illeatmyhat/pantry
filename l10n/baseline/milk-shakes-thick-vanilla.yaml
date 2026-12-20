@@ -1,0 +1,40 @@
+fdc_id: 170884
+slug: milk-shakes-thick-vanilla
+description: Milk shakes, thick vanilla
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - vanilla milkshake
+    - thick vanilla shake
+    - vanilla shake
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find pre-made bottled milkshakes in the dairy or refrigerated beverages
+      section; frozen versions may be in the frozen aisle.
+    - You can also make one at home with vanilla ice cream, whole milk, and
+      vanilla extract.
+ja-JP:
+  name: ミルクシェイク、濃厚バニラ
+  aliases:
+    - バニラミルクシェイク
+    - バニラシェイク
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 市販のボトル入りミルクシェイクは乳製品コーナーや冷蔵飲料コーナーで見つかります。
+    - ファストフード店でも提供されていますが、スーパーでは冷凍コーナーにある場合もあります。
+zh-CN:
+  name: 奶昔，浓厚香草味
+  aliases:
+    - 香草奶昔
+    - 香草厚奶昔
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 超市乳品区或冷藏饮料区可找到瓶装奶昔产品。
+    - 也可在家用香草冰淇淋和牛奶自制。

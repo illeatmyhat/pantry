@@ -1,0 +1,26 @@
+fdc_id: 170713
+slug: subway-roast-beef-sub-on-white-bread-with-lettuce-and-tomato
+description: SUBWAY, roast beef sub on white bread with lettuce and tomato
+category: Fast Foods
+brand: SUBWAY
+en-US:
+  aliases:
+    - roast beef sub
+    - roast beef sandwich
+  errand: null
+  notes:
+    - This is a Subway menu item, not a retail product.
+ja-JP:
+  name: サブウェイ、ローストビーフサブ、白パン、レタス・トマト入り
+  aliases:
+    - ローストビーフサンド
+  errand: null
+  notes:
+    - サブウェイ店舗のメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 赛百味，烤牛肉潜艇堡，白面包配生菜和番茄
+  aliases:
+    - 烤牛肉三明治
+  errand: null
+  notes:
+    - 这是赛百味的餐厅菜单产品，零售店不出售。

@@ -1,0 +1,38 @@
+fdc_id: 173699
+slug: fish-snapper-mixed-species-cooked-dry-heat
+description: Fish, snapper, mixed species, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - red snapper
+    - snapper fillet
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look at the fresh fish counter; whole or filleted snapper is sold in
+      better-stocked supermarkets and fish markets.
+    - Other firm white fish like grouper or sea bass can substitute.
+ja-JP:
+  name: 魚、フエダイ、混合種、調理済み、乾熱調理
+  aliases:
+    - フエダイ
+    - 鯛（フエダイ類）
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで切り身または一尾で売られています。
+    - 入手しにくい場合はタイやスズキなどの白身魚で代用できます。
+zh-CN:
+  name: 鱼，笛鲷，混合品种，熟，干热法烹制
+  aliases:
+    - 笛鲷
+    - 红鲷鱼
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区可买到整条或切片的笛鲷。
+    - 买不到时可用鲈鱼、石斑等白肉鱼代替。

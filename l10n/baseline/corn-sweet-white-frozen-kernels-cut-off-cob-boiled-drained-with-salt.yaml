@@ -1,0 +1,38 @@
+fdc_id: 169364
+slug: corn-sweet-white-frozen-kernels-cut-off-cob-boiled-drained-with-salt
+description: Corn, sweet, white, frozen, kernels cut off cob, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen white corn
+    - white sweet corn kernels
+    - frozen corn kernels
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle; look for white sweet corn or shoepeg
+      corn varieties.
+    - Yellow sweet corn is a common substitute if white is unavailable.
+ja-JP:
+  name: スイートコーン（白）、冷凍、穂軸から切り取ったカーネル、塩を加えて茹でて水切り
+  aliases:
+    - ホワイトコーン（冷凍）
+    - 白とうもろこし（冷凍）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで取り扱っていることが多いですが、白いスイートコーンは黄色いものより見つけにくい場合があります。
+    - 見つからない場合は通常の黄色い冷凍コーンで代用できます。
+zh-CN:
+  name: 甜玉米（白色），冷冻，从穗轴切下的玉米粒，加盐煮熟沥干
+  aliases:
+    - 冷冻白玉米粒
+    - 白甜玉米（冷冻）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到冷冻白玉米粒，也可用普通黄色甜玉米粒代替。

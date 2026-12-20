@@ -1,0 +1,39 @@
+fdc_id: 169211
+slug: bamboo-shoots-cooked-boiled-drained-without-salt
+description: Bamboo shoots, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bamboo shoots
+    - cooked bamboo shoots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh cooked bamboo shoots are sometimes found in the produce or
+      international aisle; canned bamboo shoots are widely available in the
+      canned goods aisle.
+    - If fresh are unavailable, canned bamboo shoots are a convenient substitute.
+ja-JP:
+  name: タケノコ、調理済み、茹で、水切り、塩なし
+  aliases:
+    - たけのこ
+    - 筍
+    - 水煮たけのこ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のたけのこは春が旬で青果コーナーに並びます。水煮パックや缶詰は通年、缶詰・総菜コーナーで手に入ります。
+zh-CN:
+  name: 竹笋，熟制，水煮，沥水，不加盐
+  aliases:
+    - 竹笋
+    - 熟笋
+    - 水煮笋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜竹笋在春季蔬菜区有售，真空包装水煮笋或罐头笋在超市全年均可购得。

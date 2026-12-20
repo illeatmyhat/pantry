@@ -1,0 +1,39 @@
+fdc_id: 169007
+slug: tamales-masa-and-pork-filling-hopi
+description: Tamales, masa and pork filling (Hopi)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - tamales
+    - pork tamales
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - Fresh or frozen tamales are easiest to find at Mexican markets; mainstream
+      stores may stock frozen ones in the freezer aisle.
+    - Hopi-style versions are largely homemade; standard pork tamales are the
+      closest retail substitute.
+ja-JP:
+  name: タマレ、マサ生地と豚肉のフィリング入り（ホピ族）
+  aliases:
+    - タマレス
+    - タマレ
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本ではメキシコ食材店や輸入食品店、通販で冷凍品を探すのが現実的です。
+    - 一般スーパーではほとんど扱いがありません。
+zh-CN:
+  name: 塔玛利，玉米面团配猪肉馅（霍皮族）
+  aliases:
+    - 墨西哥粽
+    - 塔玛利
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内主要靠进口食品店或跨境电商购买冷冻成品。
+    - 普通超市基本没有售卖。

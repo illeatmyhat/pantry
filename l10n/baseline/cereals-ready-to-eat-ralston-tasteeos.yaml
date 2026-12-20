@@ -1,0 +1,37 @@
+fdc_id: 173893
+slug: cereals-ready-to-eat-ralston-tasteeos
+description: Cereals ready-to-eat, RALSTON TASTEEOS
+category: Breakfast Cereals
+brand: RALSTON
+en-US:
+  aliases:
+    - Tasteeos
+    - oat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - A toasted oat ring cereal similar to Cheerios.
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル、そのまま食べられる、RALSTON TASTEEOS
+  aliases:
+    - オーツシリアル
+    - オートミールリングシリアル
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - この特定ブランドは入手困難で、輸入食品店やオンラインが現実的。
+    - チェリオスに似たオーツ麦のリング状シリアル。
+zh-CN:
+  name: 即食谷物早餐、RALSTON TASTEEOS
+  aliases:
+    - 燕麦圈
+    - 即食麦圈
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌在国内零售少见，多通过进口商超或跨境电商购买。
+    - 类似脆谷乐的燕麦圈早餐。

@@ -1,0 +1,37 @@
+fdc_id: 171516
+slug: chicken-broiler-rotisserie-bbq-wing-meat-only
+description: Chicken, broiler, rotisserie, BBQ, wing, meat only
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken wings
+    - BBQ chicken wings
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the prepared/deli section near the rotisserie chickens.
+    - Plain raw wings for cooking are in the meat case.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー、手羽、肉のみ
+  aliases:
+    - ローストチキンの手羽
+    - ロティサリーチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーのローストチキン付近にあることが多い。
+    - 調理済みでない手羽は精肉コーナーで購入できる。
+zh-CN:
+  name: 鸡肉，肉用仔鸡，电烤，烧烤味，鸡翅，仅瘦肉
+  aliases:
+    - 烤鸡翅
+    - 电烤鸡翅
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区的烤鸡附近可以找到。
+    - 生鸡翅则在生鲜肉类区购买。

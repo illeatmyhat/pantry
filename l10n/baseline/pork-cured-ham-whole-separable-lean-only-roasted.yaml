@@ -1,0 +1,36 @@
+fdc_id: 168284
+slug: pork-cured-ham-whole-separable-lean-only-roasted
+description: Pork, cured, ham, whole, separable lean only, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - ham
+    - baked ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Whole cured hams are sold in the meat or deli case; the lean-only portion
+      just means fat trimmed off.
+ja-JP:
+  name: 豚肉、塩漬け、ハム、骨付き丸ごと、赤身のみ分離、ロースト
+  aliases:
+    - ハム
+    - ロースハム
+    - 骨付きハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハムは精肉・ハムソーセージ売り場にあります。
+zh-CN:
+  name: 猪肉，腌制，火腿，整只，仅瘦肉部分，烤制
+  aliases:
+    - 火腿
+    - 熟火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 整只腌制火腿在熟食或肉类冷柜可购；瘦肉部分指去除肥肉后的部分。

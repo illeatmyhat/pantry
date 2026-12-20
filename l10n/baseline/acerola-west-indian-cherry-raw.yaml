@@ -1,0 +1,40 @@
+fdc_id: 171686
+slug: acerola-west-indian-cherry-raw
+description: Acerola, (west indian cherry), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - acerola
+    - West Indian cherry
+    - Barbados cherry
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh acerola is rarely found outside of specialty tropical fruit markets
+      or Caribbean grocery stores in the US.
+    - Frozen pulp or juice concentrate is more commonly available online or at
+      Latin grocery stores.
+ja-JP:
+  name: アセロラ（西インド諸島チェリー）、生
+  aliases:
+    - アセロラ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生のアセロラは輸入食材店や一部のデパ地下で取り扱われることがあります。
+    - ジュースやドリンクの形では一般のスーパーでも見かけることがあります。
+zh-CN:
+  name: 针叶樱桃（西印度樱桃），新鲜生食
+  aliases:
+    - 针叶樱桃
+    - 西印度樱桃
+    - 巴巴多斯樱桃
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 新鲜针叶樱桃在国内较难买到，可在进口超市或跨境电商平台上寻找果汁或冷冻果泥产品。
+    - 部分大型进口超市偶有销售，建议提前确认库存。

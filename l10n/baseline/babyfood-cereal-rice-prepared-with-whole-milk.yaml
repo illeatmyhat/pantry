@@ -1,0 +1,35 @@
+fdc_id: 172299
+slug: babyfood-cereal-rice-prepared-with-whole-milk
+description: Babyfood, cereal, rice, prepared with whole milk
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby rice cereal
+    - infant rice cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Sold as a dry flake cereal in the baby food aisle; mix with milk or
+      formula at home.
+ja-JP:
+  name: ベビーフード、シリアル、米、全乳で調理
+  aliases:
+    - 米がゆ（ベビー用）
+    - ベビーライスシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 乾燥タイプは育児用品売り場にあります。日本では米がゆの瓶詰めやレトルトが一般的です。
+zh-CN:
+  name: 婴儿食品、米粉、用全脂牛奶冲调
+  aliases:
+    - 婴儿米粉
+    - 米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区购买干米粉，用牛奶或配方奶冲调即可。

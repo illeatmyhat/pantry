@@ -1,0 +1,39 @@
+fdc_id: 172332
+slug: shortening-household-soybean-hydrogenated-and-palm
+description: Shortening household soybean (hydrogenated) and palm
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable shortening
+    - soybean shortening
+    - shortening
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside oils and butter substitutes.
+    - A solid white fat used for pie crusts, biscuits, and frying.
+ja-JP:
+  name: ショートニング 家庭用 大豆（水素添加）およびパーム
+  aliases:
+    - ショートニング
+    - 植物性ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで取り扱いがあります。
+    - バターやラードで代替可能です。
+zh-CN:
+  name: 起酥油 家用 大豆（氢化）和棕榈油
+  aliases:
+    - 起酥油
+    - 植物起酥油
+    - 固体植物油脂
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市粮油区或烘焙专区可以找到。
+    - 常用于西式糕点和油酥饼皮的制作。

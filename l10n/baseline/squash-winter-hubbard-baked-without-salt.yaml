@@ -1,0 +1,39 @@
+fdc_id: 168476
+slug: squash-winter-hubbard-baked-without-salt
+description: Squash, winter, hubbard, baked, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - hubbard squash
+    - blue hubbard squash
+    - winter squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for whole hubbard squash in the produce section in fall and winter;
+      it is sold raw and baked at home.
+    - Butternut or acorn squash can substitute if hubbard is unavailable.
+ja-JP:
+  name: カボチャ（冬カボチャ）、ハバード種、塩なしで焼いたもの
+  aliases:
+    - ハバードスクワッシュ
+    - 冬かぼちゃ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - ハバード種のカボチャは日本では珍しく、輸入食材店や大型スーパーの輸入野菜コーナーで見つかることがあります。
+    - 一般的なかぼちゃ（西洋かぼちゃ）で代用可能です。
+zh-CN:
+  name: 冬南瓜，哈伯德种，烤制，不加盐
+  aliases:
+    - 哈伯德南瓜
+    - 冬南瓜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 哈伯德南瓜在国内较为少见，可在进口超市或大型农贸市场寻找。
+    - 可用普通贝贝南瓜或板栗南瓜代替。

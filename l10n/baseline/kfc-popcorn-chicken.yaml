@@ -1,0 +1,27 @@
+fdc_id: 170737
+slug: kfc-popcorn-chicken
+description: KFC, Popcorn Chicken
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - popcorn chicken
+    - KFC popcorn chicken
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at KFC restaurants.
+ja-JP:
+  name: KFC、ポップコーンチキン
+  aliases:
+    - ポップコーンチキン
+  errand: null
+  notes:
+    - ケンタッキーフライドチキンの店舗で販売されるメニュー商品です。
+zh-CN:
+  name: 肯德基、香辣鸡米花
+  aliases:
+    - 鸡米花
+    - 香辣鸡米花
+  errand: null
+  notes:
+    - 这是肯德基餐厅的菜单食品，仅在门店出售。

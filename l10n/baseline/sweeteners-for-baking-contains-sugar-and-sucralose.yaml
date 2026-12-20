@@ -1,0 +1,39 @@
+fdc_id: 170673
+slug: sweeteners-for-baking-contains-sugar-and-sucralose
+description: Sweeteners, for baking, contains sugar and sucralose
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - baking sweetener
+    - sugar and sucralose blend
+    - Splenda Sugar Blend
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside regular sugar and sugar substitutes.
+    - Can substitute 1:1 for sugar in most recipes, though check package
+      instructions as ratios vary by brand.
+ja-JP:
+  name: 甘味料、製菓用、砂糖とスクラロース含有
+  aliases:
+    - 製菓用甘味料
+    - 砂糖・スクラロースブレンド
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 通常の砂糖で代替可能ですが、甘味の強さが異なるため分量の調整が必要です。
+zh-CN:
+  name: 烘焙用甜味剂，含糖和三氯蔗糖
+  aliases:
+    - 烘焙甜味剂
+    - 代糖烘焙混合物
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 通常在进口超市或网购平台可以找到此类产品。
+    - 可用普通白糖代替，但需根据配方调整用量。

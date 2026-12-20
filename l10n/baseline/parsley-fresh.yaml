@@ -1,0 +1,39 @@
+fdc_id: 170416
+slug: parsley-fresh
+description: Parsley, fresh
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fresh parsley
+    - parsley
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets; both flat-leaf (Italian) and
+      curly varieties are commonly stocked.
+    - Cilantro or chervil can substitute in some recipes, though the flavor
+      differs.
+ja-JP:
+  name: パセリ、生
+  aliases:
+    - パセリ
+    - 生パセリ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年入手可能です。カーリーパセリが多く、イタリアンパセリは取り扱いが少ない店舗もあります。
+zh-CN:
+  name: 欧芹，新鲜
+  aliases:
+    - 香芹
+    - 欧芹
+    - 洋香菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市的蔬菜区通常有售，部分小超市可能仅在进口食材区找到。
+    - 香菜风味与之不同，不适合直接替代，但有时可用芹菜叶代替。

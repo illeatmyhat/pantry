@@ -1,0 +1,35 @@
+fdc_id: 168371
+slug: pork-leg-sirloin-tip-roast-boneless-separable-lean-and-fat-raw
+description: Pork, Leg sirloin tip roast, boneless, separable lean and fat, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork sirloin tip roast
+    - boneless pork sirloin roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh pork case; ask the butcher if you don't see a boneless
+      sirloin tip roast pre-cut.
+ja-JP:
+  name: 豚肉、もも先(サーロインチップ)ロースト用、骨なし、赤身と脂身、生
+  aliases:
+    - 豚もも肉ブロック
+    - 豚もも塊肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の豚もも肉ブロックで代用できます。
+zh-CN:
+  name: 猪肉,后腿臀尖烤肉块,去骨,瘦肉带肥肉,生
+  aliases:
+    - 猪后腿肉块
+    - 猪腿肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜猪肉区购买后腿整块肉即可,可请店员切成大块。

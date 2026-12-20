@@ -1,0 +1,41 @@
+fdc_id: 175101
+slug: beverages-orange-drink-breakfast-type-with-juice-and-pulp-frozen-concentrate-prepared-with-water
+description: Beverages, Orange drink, breakfast type, with juice and pulp,
+  frozen concentrate, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - orange breakfast drink
+    - frozen orange drink
+    - orange drink with pulp
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen juice and beverages aisle; thaw and mix with water per
+      package directions.
+    - Not the same as pure orange juice — it contains juice plus added
+      ingredients.
+ja-JP:
+  name: 飲料、オレンジドリンク、朝食用、果汁・果肉入り、冷凍濃縮、水で希釈したもの
+  aliases:
+    - オレンジドリンク（果肉入り）
+    - 冷凍オレンジ飲料
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やコストコなどで冷凍濃縮ジュース類として取り扱われることがあります。
+    - 純粋なオレンジジュースではなく、果汁に添加物を加えた朝食用飲料です。
+zh-CN:
+  name: 饮料，橙味饮料，早餐型，含果汁和果肉，冷冻浓缩，加水冲调
+  aliases:
+    - 冷冻橙汁饮料
+    - 橙味早餐饮料
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 此类冷冻浓缩橙味饮料在国内普通超市较少见，可在进口超市或山姆会员店冷冻区寻找。
+    - 与纯橙汁不同，该产品为含果肉的调配型饮料。

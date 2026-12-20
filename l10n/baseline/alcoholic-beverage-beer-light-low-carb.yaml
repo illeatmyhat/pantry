@@ -1,0 +1,45 @@
+fdc_id: 169575
+slug: alcoholic-beverage-beer-light-low-carb
+description: Alcoholic beverage, beer, light, low carb
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light beer
+    - low-carb beer
+    - low carb light beer
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer aisle or refrigerated section of most supermarkets,
+      liquor stores, and convenience stores.
+    - Many major light lager brands offer a low-carb variety; check the label
+      for carb count.
+ja-JP:
+  name: アルコール飲料、ビール、ライト、低糖質
+  aliases:
+    - ライトビール
+    - 低糖質ビール
+    - 糖質オフビール
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニのビール売り場で販売されています。「糖質オフ」や「糖質ゼロ」と表示された商品が該当します。
+zh-CN:
+  name: 酒精饮料、啤酒、淡啤、低碳水化合物
+  aliases:
+    - 淡啤酒
+    - 低碳水啤酒
+    - 低糖啤酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在各大超市的酒水区均可购买，部分便利店也有售。
+    - 可关注标注
+    - 低糖
+    - 或
+    - 低卡
+    - 的啤酒产品。

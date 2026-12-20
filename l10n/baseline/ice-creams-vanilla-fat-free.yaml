@@ -1,0 +1,38 @@
+fdc_id: 170659
+slug: ice-creams-vanilla-fat-free
+description: Ice creams, vanilla, fat free
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fat-free vanilla ice cream
+    - nonfat vanilla ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen desserts aisle alongside regular ice cream.
+    - Fat-free versions are widely available but selection may be limited
+      compared to low-fat options.
+ja-JP:
+  name: アイスクリーム、バニラ、無脂肪
+  aliases:
+    - 無脂肪バニラアイスクリーム
+    - ノンファットバニラアイス
+  errand:
+    store: specialty
+    section: ice_cream
+  notes:
+    - 日本では無脂肪（ノンファット）アイスクリームの取り扱いは少なく、輸入食品店や大型スーパーで探すと見つかる場合があります。
+    - ラクトアイスや低脂肪アイスが代替品として一般的です。
+zh-CN:
+  name: 冰淇淋，香草味，无脂
+  aliases:
+    - 无脂香草冰淇淋
+    - 脱脂香草冰激凌
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市冷冻甜品区可找到低脂或无脂冰淇淋。
+    - 国内无脂冰淇淋品种相对有限，可以低脂冰淇淋替代。

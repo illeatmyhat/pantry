@@ -1,0 +1,25 @@
+fdc_id: 170329
+slug: burger-king-cheeseburger
+description: BURGER KING, Cheeseburger
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Burger King cheeseburger
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at Burger King restaurants.
+ja-JP:
+  name: バーガーキング、チーズバーガー
+  aliases:
+    - バーガーキングのチーズバーガー
+  errand: null
+  notes:
+    - バーガーキングの店舗で販売されるファストフードメニューです。
+zh-CN:
+  name: 汉堡王，芝士汉堡
+  aliases:
+    - 汉堡王芝士汉堡
+  errand: null
+  notes:
+    - 这是快餐店菜单商品，仅在汉堡王门店供应。

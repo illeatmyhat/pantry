@@ -1,0 +1,39 @@
+fdc_id: 167942
+slug: crackers-saltines-whole-wheat-includes-multi-grain
+description: Crackers, saltines, whole wheat (includes multi-grain)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat saltines
+    - whole grain saltines
+    - multigrain saltine crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the crackers and snack aisle alongside regular saltines.
+    - Multi-grain varieties are often shelved near other whole-grain crackers.
+ja-JP:
+  name: クラッカー、ソルティン、全粒粉（マルチグレインを含む）
+  aliases:
+    - 全粒粉ソルティンクラッカー
+    - マルチグレインクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内スーパーでは一般的なクラッカー売り場に類似品が並ぶことがあります。
+zh-CN:
+  name: 饼干，苏打饼干，全麦（含多谷物）
+  aliases:
+    - 全麦苏打饼干
+    - 全谷物苏打饼干
+    - 多谷物苏打饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的饼干零食区可以找到全麦苏打饼干。
+    - 部分品牌也可在进口超市或网购平台购买。

@@ -1,0 +1,40 @@
+fdc_id: 168161
+slug: prunes-dehydrated-low-moisture-stewed
+description: Prunes, dehydrated (low-moisture), stewed
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried prunes
+    - stewed prunes
+    - cooked prunes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Dried prunes are sold in the produce or dried-fruit aisle; stew them at
+      home by simmering in water.
+    - Canned stewed prunes are occasionally found in the canned fruit aisle if
+      you prefer a ready-made option.
+ja-JP:
+  name: プルーン、乾燥（低水分）、煮込み
+  aliases:
+    - 煮プルーン
+    - ドライプルーン煮
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥プルーンはスーパーのドライフルーツ売り場で購入できます。自宅で水で煮て調理します。
+    - 市販の煮プルーンが見つからない場合は、乾燥プルーンを代用してください。
+zh-CN:
+  name: 梅干，脱水（低水分），炖煮
+  aliases:
+    - 炖西梅干
+    - 煮西梅
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市干货区或进口食品区可找到脱水西梅干，购买后在家加水炖煮即可。
+    - 若找不到炖煮成品，可自行将干西梅加水煮软代替。

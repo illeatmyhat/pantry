@@ -1,0 +1,36 @@
+fdc_id: 174066
+slug: sauce-sweet-and-sour-ready-to-serve
+description: Sauce, sweet and sour, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - sweet and sour sauce
+    - duck sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or Asian foods aisle of most supermarkets.
+    - Also sold in the international foods section near other Asian sauces.
+ja-JP:
+  name: ソース、スイートアンドサワー、そのまま使用可能
+  aliases:
+    - スイートアンドサワーソース
+    - 甘酢ソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや輸入食品コーナーで見つかります。
+zh-CN:
+  name: 酱汁，糖醋，即食
+  aliases:
+    - 糖醋汁
+    - 糖醋酱
+    - 甜酸酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可以找到，部分店铺也陈列在进口食品区。

@@ -1,0 +1,39 @@
+fdc_id: 174192
+slug: fish-croaker-atlantic-raw
+description: Fish, croaker, Atlantic, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Atlantic croaker
+    - croaker
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the fresh fish counter; availability is regional, mainly along the
+      East and Gulf coasts.
+    - If unavailable, substitute another mild white fish like drum or whiting.
+ja-JP:
+  name: 魚、ニベ（イシモチ）、大西洋産、生
+  aliases:
+    - イシモチ
+    - ニベ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 大西洋産は日本ではほぼ流通しないため、近縁のイシモチ類で代用するとよい。
+    - 鮮魚店や品揃えの良い鮮魚コーナーで探す。
+zh-CN:
+  name: 鱼、大西洋黄姑鱼（鮸鱼），生
+  aliases:
+    - 黄姑鱼
+    - 鮸鱼
+    - 白姑鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 大西洋品种国内少见，可用本地黄姑鱼或白姑鱼替代。
+    - 在水产市场或大型超市的鲜鱼区购买。

@@ -1,0 +1,42 @@
+fdc_id: 175113
+slug: carbonated-beverage-low-calorie-other-than-cola-or-pepper-with-sodium-saccharin-without-caffeine
+description: Carbonated beverage, low calorie, other than cola or pepper, with
+  sodium saccharin, without caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet soda
+    - sugar-free sparkling drink
+    - diet sparkling beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside regular sodas; look for diet or
+      sugar-free labeling.
+    - Common examples include diet lemon-lime, diet ginger ale, or diet root
+      beer — any non-cola, caffeine-free diet soda fits.
+ja-JP:
+  name: 炭酸飲料、低カロリー、コーラまたはペッパー以外、サッカリンナトリウム使用、カフェインなし
+  aliases:
+    - ダイエット炭酸飲料
+    - カロリーオフサイダー
+    - 糖類ゼロスパークリング
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの清涼飲料水売り場でダイエット・カロリーオフの炭酸飲料コーナーをご確認ください。
+    - サッカリンナトリウム使用品は国内では珍しく、アスパルテームやスクラロース使用品が代替品として一般的です。
+zh-CN:
+  name: 碳酸饮料，低热量，非可乐或胡椒口味，含糖精钠，不含咖啡因
+  aliases:
+    - 低卡汽水
+    - 无糖苏打水
+    - 代糖碳酸饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到低卡或无糖碳酸饮料，通常标注

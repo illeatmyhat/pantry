@@ -1,0 +1,29 @@
+fdc_id: 170769
+slug: pizza-hut-14-sausage-pizza-hand-tossed-crust
+description: PIZZA HUT 14" Sausage Pizza, Hand-Tossed Crust
+category: Fast Foods
+brand: Pizza Hut
+en-US:
+  aliases:
+    - sausage pizza
+    - hand-tossed sausage pizza
+  errand: null
+  notes:
+    - This is a restaurant menu item ordered directly from Pizza Hut, not sold
+      in stores.
+ja-JP:
+  name: ピザハット 14インチ ソーセージピザ、ハンドトス生地
+  aliases:
+    - ソーセージピザ
+    - ピザ
+  errand: null
+  notes:
+    - ピザハットの店舗やデリバリーで注文するメニュー品で、店頭販売はされていません。
+zh-CN:
+  name: 必胜客 14英寸 香肠披萨，手抛饼底
+  aliases:
+    - 香肠披萨
+    - 披萨
+  errand: null
+  notes:
+    - 这是必胜客的餐厅菜单产品，需到店或外卖订购，超市不出售。

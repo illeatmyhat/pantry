@@ -1,0 +1,38 @@
+fdc_id: 175302
+slug: game-meat-elk-cooked-roasted
+description: Game meat, elk, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - elk meat
+    - elk roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at game/specialty butchers or ordered online; rarely in ordinary
+      supermarkets.
+    - Venison or lean grass-fed beef are common substitutes.
+ja-JP:
+  name: ジビエ肉、エルク（ワピチ）、加熱調理、ロースト
+  aliases:
+    - エルク肉
+    - ヘラジカ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱いがなく、ジビエ専門店や通販で入手します。
+    - 鹿肉（ベニソン）で代用できます。
+zh-CN:
+  name: 野味肉，麋鹿（马鹿），熟，烤
+  aliases:
+    - 麋鹿肉
+    - 马鹿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本没有，多通过专营野味的商家或电商购买。
+    - 可用鹿肉或瘦牛肉替代。

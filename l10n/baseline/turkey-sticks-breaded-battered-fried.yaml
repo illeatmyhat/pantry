@@ -1,0 +1,36 @@
+fdc_id: 171103
+slug: turkey-sticks-breaded-battered-fried
+description: Turkey sticks, breaded, battered, fried
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey sticks
+    - breaded turkey sticks
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen breaded poultry section near chicken nuggets and
+      tenders.
+ja-JP:
+  name: 七面鳥スティック、パン粉付き、衣付き、揚げ
+  aliases:
+    - ターキースティック
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本ではあまり流通しておらず、輸入食品店や通販で探すことになります。
+    - 代用としてチキンナゲットやチキンスティックが入手しやすいです。
+zh-CN:
+  name: 火鸡条，裹面包屑，挂糊，油炸
+  aliases:
+    - 火鸡条
+    - 炸火鸡条
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内不常见，多需在进口超市或电商购买。
+    - 可用冷冻鸡米花或鸡柳条替代。

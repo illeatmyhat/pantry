@@ -1,0 +1,40 @@
+fdc_id: 173935
+slug: apple-juice-frozen-concentrate-unsweetened-diluted-with-3-volume-water-without-added-ascorbic-acid
+description: Apple juice, frozen concentrate, unsweetened, diluted with 3 volume
+  water without added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apple juice
+    - apple juice from concentrate
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find frozen concentrate in the frozen juice aisle; this entry refers to
+      the concentrate already diluted and ready to drink.
+    - Shelf-stable and refrigerated apple juice are easier alternatives if you
+      don't want to mix from concentrate.
+ja-JP:
+  name: アップルジュース、冷凍濃縮、無糖、水3倍希釈、アスコルビン酸無添加
+  aliases:
+    - りんごジュース
+    - アップルジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 冷凍濃縮タイプはスーパーの冷凍食品コーナーで見つかることがありますが、紙パック入りのストレートやから濃縮還元りんごジュースの方が一般的です。
+    - 希釈済みの状態で販売されている濃縮還元ジュースで代用できます。
+zh-CN:
+  name: 苹果汁，冷冻浓缩，不加糖，加3倍水稀释，不添加抗坏血酸
+  aliases:
+    - 苹果汁
+    - 苹果果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 冷冻浓缩果汁在国内超市较少见，直接购买利乐包或瓶装苹果汁更为方便。
+    - 可用市售100%苹果汁代替。

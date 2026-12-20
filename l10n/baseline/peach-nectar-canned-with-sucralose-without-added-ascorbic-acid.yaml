@@ -1,0 +1,41 @@
+fdc_id: 169117
+slug: peach-nectar-canned-with-sucralose-without-added-ascorbic-acid
+description: Peach nectar, canned, with sucralose, without added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - peach nectar
+    - canned peach nectar
+    - peach juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look in the juice or canned beverage aisle; the sucralose-sweetened
+      version may be harder to find than regular peach nectar.
+    - If unavailable, regular peach nectar or apricot nectar is a common
+      substitute.
+ja-JP:
+  name: ピーチネクター、缶詰、スクラロース使用、アスコルビン酸無添加
+  aliases:
+    - 桃ネクター
+    - ピーチジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - スクラロース入りの缶詰ピーチネクターは輸入食品店やオンラインで探すと見つかりやすいです。
+    - 通常の桃ネクターや国産の桃ジュースで代用できます。
+zh-CN:
+  name: 桃子花蜜，罐装，含三氯蔗糖，未添加抗坏血酸
+  aliases:
+    - 桃汁
+    - 桃子果汁饮料
+    - 罐装桃汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区找到罐装桃汁，但含三氯蔗糖的无糖版本较少见，可在进口超市或网上购买。
+    - 普通桃汁或杏汁可作为替代品。

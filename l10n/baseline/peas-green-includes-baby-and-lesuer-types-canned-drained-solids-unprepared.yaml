@@ -1,0 +1,40 @@
+fdc_id: 170013
+slug: peas-green-includes-baby-and-lesuer-types-canned-drained-solids-unprepared
+description: Peas, green (includes baby and lesuer types), canned, drained
+  solids, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned peas
+    - canned green peas
+    - tinned peas
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle alongside corn and green beans.
+    - No preparation needed; drain and rinse before use.
+ja-JP:
+  name: グリーンピース（ベビー・ルジェタイプを含む）、缶詰、固形分のみ、未調理
+  aliases:
+    - 缶詰グリーンピース
+    - グリーンピース缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰野菜コーナーで販売されています。
+    - 水煮グリーンピース缶として流通していることが多いです。
+zh-CN:
+  name: 青豌豆（含小豌豆及勒舒尔型），罐装，固形物，未经烹制
+  aliases:
+    - 罐装青豆
+    - 罐头豌豆
+    - 青豌豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，通常与玉米罐头、青豆罐头摆放在一起。
+    - 开罐后沥干水分即可使用，无需额外烹饪。

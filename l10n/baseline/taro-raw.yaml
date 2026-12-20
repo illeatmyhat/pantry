@@ -1,0 +1,41 @@
+fdc_id: 169308
+slug: taro-raw
+description: Taro, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro root
+    - taro
+    - dasheen
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for taro in the produce section, often near other root vegetables or
+      in the international foods area.
+    - If unavailable, large Asian or Latin American grocery stores almost always
+      carry it.
+ja-JP:
+  name: タロイモ、生
+  aliases:
+    - 里芋（タロイモ）
+    - タロ芋
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで見かけることがありますが、取り扱いがない場合はアジア系食材店をご利用ください。
+    - 国産の里芋とは品種が異なりますが、代替として使えることがあります。
+zh-CN:
+  name: 芋头，生
+  aliases:
+    - 芋头
+    - 毛芋
+    - 槟榔芋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区通常有售，尤其是在南方城市更为常见。
+    - 购买时选择表皮干燥、质地坚实的芋头为佳。

@@ -1,0 +1,38 @@
+fdc_id: 167524
+slug: waffles-chocolate-chip-frozen-ready-to-heat
+description: Waffles, chocolate chip, frozen, ready-to-heat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate chip frozen waffles
+    - frozen chocolate chip waffles
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast aisle alongside other frozen waffles and
+      pancakes.
+    - Most major supermarkets carry at least one variety.
+ja-JP:
+  name: ワッフル、チョコレートチップ入り、冷凍、加熱調理済み
+  aliases:
+    - 冷凍チョコチップワッフル
+    - 冷凍ワッフル（チョコレートチップ）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内スーパーでは冷凍ワッフル自体の取り扱いが限られるため、オンラインでも探せます。
+zh-CN:
+  name: 华夫饼，巧克力豆，冷冻，即热型
+  aliases:
+    - 冷冻巧克力豆华夫饼
+    - 冷冻华夫饼（巧克力豆）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或山姆会员店的冷冻早餐区找到。
+    - 普通超市较少见，建议前往大型进口超市或线上购买。

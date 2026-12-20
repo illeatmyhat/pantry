@@ -1,0 +1,38 @@
+fdc_id: 173831
+slug: veal-shoulder-whole-arm-and-blade-separable-lean-only-cooked-braised
+description: Veal, shoulder, whole (arm and blade), separable lean only, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal shoulder
+    - veal shoulder roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in ordinary US supermarkets; ask a butcher or check a
+      higher-end grocer.
+    - Buy a raw veal shoulder roast (arm/blade) and braise it yourself.
+ja-JP:
+  name: 子牛肉、肩肉、全体（腕肉・肩バラ）、赤身のみ、調理済み、蒸し煮
+  aliases:
+    - 仔牛肉 肩
+    - ヴィール 肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 子牛肉は一般のスーパーではほとんど扱わず、輸入食材店や高級精肉店、通販が確実です。
+    - 生の肩肉ブロックを購入して煮込み調理します。
+zh-CN:
+  name: 小牛肉，肩部，整块（前腿和肩胛），仅瘦肉，烹制，焖
+  aliases:
+    - 小牛肩肉
+    - 犊牛肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市少见，多见于进口超市或高端肉铺，也可网购。
+    - 买生的小牛肩肉自行焖煮即可。

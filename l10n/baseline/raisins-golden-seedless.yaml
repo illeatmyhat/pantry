@@ -1,0 +1,41 @@
+fdc_id: 168164
+slug: raisins-golden-seedless
+description: Raisins, golden, seedless
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - golden raisins
+    - sultanas
+    - yellow raisins
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the dried fruit section near the produce area or in the
+      baking aisle.
+    - Regular dark raisins or sultanas can substitute in most recipes.
+ja-JP:
+  name: レーズン、ゴールデン、種なし
+  aliases:
+    - ゴールデンレーズン
+    - サルタナレーズン
+    - 黄色いレーズン
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥果物コーナーやお菓子・製菓材料コーナーで見つかることが多いです。
+    - 通常の茶色いレーズンで代用できます。
+zh-CN:
+  name: 葡萄干，金黄色，无籽
+  aliases:
+    - 金葡萄干
+    - 黄金葡萄干
+    - 无核金葡萄干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 通常在超市的干果零食区或烘焙原料区可以找到。
+    - 普通深色葡萄干可作为替代品。

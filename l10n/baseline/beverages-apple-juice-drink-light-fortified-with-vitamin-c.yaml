@@ -1,0 +1,40 @@
+fdc_id: 174112
+slug: beverages-apple-juice-drink-light-fortified-with-vitamin-c
+description: Beverages, Apple juice drink, light, fortified with vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light apple juice drink
+    - apple juice blend
+    - apple drink with vitamin C
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle; look for bottles or cartons labeled
+      'light' or 'reduced calorie.'
+    - Contains added vitamin C but is not 100% juice — check the label if juice
+      content matters.
+ja-JP:
+  name: 飲料、アップルジュースドリンク、ライト、ビタミンC強化
+  aliases:
+    - りんごドリンク
+    - アップルドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ジュース飲料コーナーに「ライト」や「低カロリー」と表示された製品として並んでいることが多いです。
+    - 100%果汁ではなく果汁飲料のため、果汁含有率を確認してください。
+zh-CN:
+  name: 饮料、苹果汁饮料、清淡型、强化维生素C
+  aliases:
+    - 苹果味饮料
+    - 低糖苹果饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常标注'低糖'或'轻怡'字样。
+    - 注意此类产品并非100%纯果汁，购买前请查看果汁含量标注。

@@ -1,0 +1,37 @@
+fdc_id: 169773
+slug: potsticker-or-wonton-pork-and-vegetable-frozen-unprepared
+description: Potsticker or wonton, pork and vegetable, frozen, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen potstickers
+    - frozen pork dumplings
+    - frozen wontons
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen Asian-foods section of most supermarkets.
+    - Larger selection at Asian grocery stores.
+ja-JP:
+  name: ポットステッカーまたはワンタン、豚肉と野菜入り、冷凍、未調理
+  aliases:
+    - 冷凍餃子
+    - 冷凍ワンタン
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで購入できます。
+zh-CN:
+  name: 锅贴或馄饨，猪肉蔬菜馅，冷冻，未烹制
+  aliases:
+    - 速冻锅贴
+    - 速冻饺子
+    - 速冻馄饨
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区即可买到。

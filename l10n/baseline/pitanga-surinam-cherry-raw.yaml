@@ -1,0 +1,41 @@
+fdc_id: 169129
+slug: pitanga-surinam-cherry-raw
+description: Pitanga, (surinam-cherry), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Surinam cherry
+    - Brazilian cherry
+    - pitanga
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely found in mainstream supermarkets; look at Caribbean, Latin
+      American, or specialty tropical fruit shops.
+    - Sometimes available at farmers markets in Florida where the tree grows
+      widely.
+ja-JP:
+  name: ピタンガ（スリナムチェリー）、生
+  aliases:
+    - スリナムチェリー
+    - ピタンガ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食材店や一部のデパ地下で稀に見かける程度です。
+    - 見つからない場合はアセロラが風味の近い代替品として使えます。
+zh-CN:
+  name: 皮当果（苏里南樱桃），生
+  aliases:
+    - 苏里南樱桃
+    - 巴西樱桃
+    - 南洋樱桃
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 国内普通超市罕见，可在进口超市或热带水果专卖店寻找。
+    - 南方部分城市偶有种植，可在本地农贸市场碰运气。

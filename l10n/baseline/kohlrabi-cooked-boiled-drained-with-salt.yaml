@@ -1,0 +1,37 @@
+fdc_id: 169357
+slug: kohlrabi-cooked-boiled-drained-with-salt
+description: Kohlrabi, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - kohlrabi
+    - turnip cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh kohlrabi is found in the produce section, often near turnips or
+      other root vegetables.
+    - It can also be found at farmers markets in spring and fall.
+ja-JP:
+  name: コールラビ、調理済み、茹で、水切り、塩味
+  aliases:
+    - コールラビ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではあまり見かけないため、輸入食材店や大型スーパーの野菜売り場をお探しください。
+    - カブやブロッコリーの茎で代用できる場合があります。
+zh-CN:
+  name: 苤蓝，熟，煮熟，沥干，加盐
+  aliases:
+    - 苤蓝
+    - 球茎甘蓝
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 苤蓝在大型超市的蔬菜区或农贸市场均可购得。
+    - 可用大头菜或萝卜代替。

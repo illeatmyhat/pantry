@@ -1,0 +1,29 @@
+fdc_id: 175096
+slug: beverages-water-tap-well
+description: Beverages, water, tap, well
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - well water
+    - tap water
+  errand: null
+  notes:
+    - Well water comes directly from a private well and is not a retail product;
+      no store purchase is needed.
+ja-JP:
+  name: 飲料、水、水道水、井戸水
+  aliases:
+    - 井戸水
+    - 水道水
+  errand: null
+  notes:
+    - 井戸水は自家井戸から直接得られるものであり、店舗での購入は不要です。
+zh-CN:
+  name: 饮料，水，自来水，井水
+  aliases:
+    - 井水
+    - 自来水
+  errand: null
+  notes:
+    - 井水来自私人水井，非零售商品，无需购买。

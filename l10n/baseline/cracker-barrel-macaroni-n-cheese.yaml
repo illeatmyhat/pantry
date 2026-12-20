@@ -1,0 +1,25 @@
+fdc_id: 169849
+slug: cracker-barrel-macaroni-n-cheese
+description: CRACKER BARREL, macaroni n' cheese
+category: Restaurant Foods
+brand: CRACKER BARREL
+en-US:
+  aliases:
+    - mac and cheese
+  errand: null
+  notes:
+    - This is a restaurant menu item served at Cracker Barrel.
+ja-JP:
+  name: クラッカーバレル、マカロニ・アンド・チーズ
+  aliases:
+    - マカロニチーズ
+  errand: null
+  notes:
+    - これはクラッカーバレルのレストランのメニュー品です。
+zh-CN:
+  name: 克拉克巴瑞（Cracker Barrel）餐厅，芝士通心粉
+  aliases:
+    - 芝士通心粉
+  errand: null
+  notes:
+    - 这是Cracker Barrel餐厅的菜品。

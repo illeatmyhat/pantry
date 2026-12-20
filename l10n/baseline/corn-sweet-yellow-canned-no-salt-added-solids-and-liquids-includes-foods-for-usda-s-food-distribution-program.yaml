@@ -1,0 +1,40 @@
+fdc_id: 169345
+slug: corn-sweet-yellow-canned-no-salt-added-solids-and-liquids-includes-foods-for-usda-s-food-distribution-program
+description: Corn, sweet, yellow, canned, no salt added, solids and liquids
+  (Includes foods for USDA's Food Distribution Program)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned corn
+    - canned sweet corn
+    - no-salt-added canned corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle; look for labels marked 'no salt
+      added' or 'unsalted'.
+    - A good substitute for frozen or fresh corn kernels in cooked dishes.
+ja-JP:
+  name: スイートコーン（黄）、缶詰、食塩無添加、固形物と液汁込み
+  aliases:
+    - コーン缶
+    - スイートコーン缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで「食塩無添加」と表示されたものを探してください。
+    - 冷凍コーンや生のとうもろこしの代替品としても利用できます。
+zh-CN:
+  name: 甜玉米（黄色），罐装，未加盐，固液全部（含美国农业部食品分配项目食品）
+  aliases:
+    - 罐头玉米
+    - 甜玉米罐头
+    - 无盐玉米罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，注意选择标注

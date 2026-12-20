@@ -1,0 +1,38 @@
+fdc_id: 170934
+slug: spices-saffron
+description: Spices, saffron
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - saffron
+    - saffron threads
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Usually found in the spice aisle, often sold in small glass vials or
+      envelopes due to its high cost.
+    - A tiny amount goes a long way; look for deep red threads with orange tips
+      for best quality.
+ja-JP:
+  name: スパイス、サフラン
+  aliases:
+    - サフラン
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイスコーナーや製菓材料コーナーで小瓶入りが見つかることが多いです。
+    - 少量でも色と香りが出るので、使いすぎに注意しましょう。
+zh-CN:
+  name: 香料，藏红花
+  aliases:
+    - 藏红花
+    - 番红花
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市较少见，建议前往进口超市或网购，常以小瓶或小袋装出售。
+    - 价格昂贵，使用时用量极少，温水浸泡后使用风味更佳。

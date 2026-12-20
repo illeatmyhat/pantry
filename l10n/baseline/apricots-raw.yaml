@@ -1,0 +1,38 @@
+fdc_id: 171697
+slug: apricots-raw
+description: Apricots, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apricots
+    - fresh apricots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in late spring through summer; look for firm, orange fruit in
+      the produce section.
+    - Dried or canned apricots are available year-round as a substitute.
+ja-JP:
+  name: アプリコット（杏）、生
+  aliases:
+    - アプリコット
+    - 杏（あんず）
+    - アンズ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 初夏から夏にかけて青果コーナーに並ぶ。旬以外は乾燥あんずや缶詰で代用できる。
+zh-CN:
+  name: 杏，鲜
+  aliases:
+    - 杏
+    - 鲜杏
+    - 新鲜杏子
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 夏季在超市水果区有售，非应季时可用杏干或罐头杏替代。

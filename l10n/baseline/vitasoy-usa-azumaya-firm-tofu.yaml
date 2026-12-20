@@ -1,0 +1,39 @@
+fdc_id: 175236
+slug: vitasoy-usa-azumaya-firm-tofu
+description: Vitasoy USA Azumaya, Firm Tofu
+category: Legumes and Legume Products
+brand: Vitasoy
+en-US:
+  aliases:
+    - firm tofu
+    - bean curd
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Refrigerated firm tofu is commonly found in the produce section near other
+      fresh soy products.
+    - Extra-firm tofu can substitute if firm is unavailable.
+ja-JP:
+  name: Vitasoy USA Azumaya、木綿豆腐
+  aliases:
+    - 木綿豆腐
+    - 豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーで購入できます。
+    - 木綿豆腐であれば国内メーカーのものでも代用可能です。
+zh-CN:
+  name: Vitasoy USA Azumaya，老豆腐（硬豆腐）
+  aliases:
+    - 老豆腐
+    - 硬豆腐
+    - 北豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区可以找到类似的老豆腐或北豆腐。
+    - 该品牌为美国本土产品，国内可用国产老豆腐代替。

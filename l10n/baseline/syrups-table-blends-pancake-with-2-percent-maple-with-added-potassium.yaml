@@ -1,0 +1,39 @@
+fdc_id: 170646
+slug: syrups-table-blends-pancake-with-2-percent-maple-with-added-potassium
+description: Syrups, table blends, pancake, with 2% maple, with added potassium
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - pancake syrup
+    - maple-blend syrup
+    - table syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near maple syrup and honey in the condiments or breakfast aisle.
+    - Contains only 2% maple syrup; not a substitute for pure maple syrup in
+      recipes.
+ja-JP:
+  name: シロップ、テーブルブレンド、パンケーキ用、メープル2%含有、カリウム添加
+  aliases:
+    - パンケーキシロップ
+    - テーブルシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 純粋なメープルシロップとは異なり、メープル含有量は2%のみです。
+zh-CN:
+  name: 糖浆，餐桌混合型，煎饼用，含2%枫糖浆，添加钾
+  aliases:
+    - 煎饼糖浆
+    - 餐桌糖浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 枫糖浆含量仅为2%，不可替代纯枫糖浆使用。

@@ -1,0 +1,37 @@
+fdc_id: 171845
+slug: bread-naan-plain-commercially-prepared-refrigerated
+description: Bread, naan, plain, commercially prepared, refrigerated
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - naan bread
+    - plain naan
+    - refrigerated naan
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for it in the bread aisle or near refrigerated doughs and flatbreads.
+    - Also available shelf-stable in the international aisle at many stores.
+ja-JP:
+  name: パン、ナン、プレーン、市販品、冷蔵
+  aliases:
+    - ナン
+    - プレーンナン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やインド料理専門店で取り扱いがあります。冷凍タイプはオンラインでも購入可能です。
+zh-CN:
+  name: 面包，印度烤饼（馕），原味，商业制备，冷藏
+  aliases:
+    - 馕
+    - 印度烤饼
+    - 印度馕饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或大型会员制超市的面包/西式食品区偶有销售，也可通过跨境电商购买。

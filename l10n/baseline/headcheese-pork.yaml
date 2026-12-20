@@ -1,0 +1,36 @@
+fdc_id: 171630
+slug: headcheese-pork
+description: Headcheese, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - head cheese
+    - souse
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Look at the deli counter or in packaged cold cuts; well-stocked
+      supermarkets and German/Polish delis carry it.
+ja-JP:
+  name: ヘッドチーズ、豚肉
+  aliases:
+    - ヘッドチーズ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ・東欧系の専門店で扱われることが多い。
+    - 煮こごり風のため、似た日本の食品では豚の煮こごりが代用になる。
+zh-CN:
+  name: 头肉冻，猪肉
+  aliases:
+    - 猪头肉冻
+    - 头乳酪
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 进口超市或西式熟食柜可能有售。
+    - 风味类似中式猪头肉或皮冻，可作替代。

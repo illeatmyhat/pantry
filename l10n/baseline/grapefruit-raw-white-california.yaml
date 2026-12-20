@@ -1,0 +1,39 @@
+fdc_id: 174677
+slug: grapefruit-raw-white-california
+description: Grapefruit, raw, white, California
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - white grapefruit
+    - grapefruit
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for California-grown white grapefruit in the citrus section,
+      typically available winter through spring.
+    - White (pale yellow flesh) varieties are less common than pink or ruby; if
+      unavailable, pink grapefruit is the closest substitute.
+ja-JP:
+  name: グレープフルーツ、生、ホワイト、カリフォルニア産
+  aliases:
+    - グレープフルーツ
+    - 白グレープフルーツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの果物売り場で販売されています。白肉種は黄色みが強く、ピンク種より苦みがやや強いです。
+    - 見つからない場合はピンクグレープフルーツで代用できます。
+zh-CN:
+  name: 葡萄柚，生，白肉，加利福尼亚州
+  aliases:
+    - 西柚
+    - 白肉西柚
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 超市水果区通常有售，冬春季节较为常见。
+    - 白肉葡萄柚比粉肉品种少见，如买不到可用普通粉肉西柚代替。

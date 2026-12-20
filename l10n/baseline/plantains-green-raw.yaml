@@ -1,0 +1,40 @@
+fdc_id: 168215
+slug: plantains-green-raw
+description: Plantains, green, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - green plantains
+    - unripe plantains
+    - cooking plantains
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the produce section near bananas or in the international/Latino
+      produce area.
+    - Green plantains are firm and starchy — ideal for tostones or patacones.
+ja-JP:
+  name: プランテン（バナナ）、青（未熟）、生
+  aliases:
+    - 青プランテン
+    - 調理用バナナ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系・ラテン系食材店で取り扱いがあります。
+    - 熟していない緑色のうちに揚げ物や煮物に使います。
+zh-CN:
+  name: 大蕉，青（未熟），生
+  aliases:
+    - 青芭蕉
+    - 绿大蕉
+    - 烹饪蕉
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在大型超市的进口水果区或东南亚食品店可以找到。
+    - 青大蕉淀粉含量高，适合油炸或炖煮，不可直接当水果食用。

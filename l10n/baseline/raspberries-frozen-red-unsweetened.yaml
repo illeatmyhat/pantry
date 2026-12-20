@@ -1,0 +1,37 @@
+fdc_id: 168209
+slug: raspberries-frozen-red-unsweetened
+description: Raspberries, frozen, red, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen raspberries
+    - frozen red raspberries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit section of most supermarkets.
+    - Fresh raspberries can substitute when in season.
+ja-JP:
+  name: ラズベリー、冷凍、赤、無糖
+  aliases:
+    - 冷凍ラズベリー
+    - フローズンラズベリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍フルーツコーナーで販売されています。
+    - 旬の時期には生ラズベリーで代用できます。
+zh-CN:
+  name: 树莓，冷冻，红色，无糖
+  aliases:
+    - 冷冻树莓
+    - 冷冻覆盆子
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在超市冷冻水果区找到。
+    - 新鲜树莓当季时可作为替代品。

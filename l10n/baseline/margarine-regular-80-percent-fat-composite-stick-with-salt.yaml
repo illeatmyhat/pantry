@@ -1,0 +1,39 @@
+fdc_id: 172346
+slug: margarine-regular-80-percent-fat-composite-stick-with-salt
+description: Margarine, regular, 80% fat, composite, stick, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - margarine stick
+    - stick margarine
+    - butter substitute
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or refrigerated section near butter.
+    - Look for sticks sold in 4-packs similar to butter packaging.
+ja-JP:
+  name: マーガリン、レギュラー、脂肪分80%、複合、スティック状、有塩
+  aliases:
+    - スティックマーガリン
+    - 有塩マーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・卵コーナーでバターの近くに置かれていることが多い。
+    - スティックタイプは製菓・製パン用途に向いている。
+zh-CN:
+  name: 人造黄油，普通型，脂肪含量80%，复合型，条状，含盐
+  aliases:
+    - 有盐人造黄油
+    - 植物黄油条
+    - 麦淇淋
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区靠近黄油的货架上可以找到。
+    - 条状人造黄油适合烘焙使用，可用普通软质人造黄油代替。

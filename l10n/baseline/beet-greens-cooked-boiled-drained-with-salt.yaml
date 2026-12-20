@@ -1,0 +1,38 @@
+fdc_id: 168508
+slug: beet-greens-cooked-boiled-drained-with-salt
+description: Beet greens, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - beet greens
+    - boiled beet greens
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh beet greens in the produce section, often sold still
+      attached to beets or bundled separately.
+    - Swiss chard or spinach can substitute if beet greens are unavailable.
+ja-JP:
+  name: ビートの葉、調理済み、茹で、水切り、塩味
+  aliases:
+    - ビートグリーン
+    - ビートの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 自然食品店や輸入食材店で生のビートの葉として入手できます。
+    - スイスチャードやほうれん草で代用できます。
+zh-CN:
+  name: 甜菜叶，熟，水煮，沥干，加盐
+  aliases:
+    - 甜菜叶
+    - 菾菜叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜甜菜叶在普通超市较少见，可前往进口超市或农贸市场寻找。
+    - 可用菠菜或莙荙菜（牛皮菜）代替。

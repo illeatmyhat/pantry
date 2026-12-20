@@ -1,0 +1,25 @@
+fdc_id: 170723
+slug: wendy-s-homestyle-chicken-fillet-sandwich
+description: WENDY'S, Homestyle Chicken Fillet Sandwich
+category: Fast Foods
+brand: WENDY'S
+en-US:
+  aliases:
+    - Wendy's chicken sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at Wendy's restaurants.
+ja-JP:
+  name: ウェンディーズ、ホームスタイル・チキンフィレ・サンドイッチ
+  aliases:
+    - ウェンディーズのチキンサンド
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、ウェンディーズの店舗でのみ購入できます。
+zh-CN:
+  name: 温迪汉堡（WENDY'S），家常炸鸡柳三明治
+  aliases:
+    - 温迪鸡肉堡
+  errand: null
+  notes:
+    - 这是快餐店的菜单商品，仅在温迪餐厅有售。

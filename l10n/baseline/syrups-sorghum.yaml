@@ -1,0 +1,38 @@
+fdc_id: 169662
+slug: syrups-sorghum
+description: Syrups, sorghum
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sorghum syrup
+    - sorghum molasses
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it near molasses and pancake syrups; common in Southern US
+      supermarkets but may require a specialty or natural foods store elsewhere.
+    - Can substitute molasses in most recipes.
+ja-JP:
+  name: シロップ、ソルガム
+  aliases:
+    - ソルガムシロップ
+    - モロコシ糖蜜
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本では一般的なスーパーではほとんど取り扱いがなく、輸入食品店やオンラインショップでの購入が現実的です。
+    - モラセス（糖蜜）で代用可能です。
+zh-CN:
+  name: 糖浆，高粱
+  aliases:
+    - 高粱糖浆
+    - 高粱饴
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市较少见，可在进口食品店或大型会员超市找到，也可网购。
+    - 可用普通糖浆或麦芽糖代替。

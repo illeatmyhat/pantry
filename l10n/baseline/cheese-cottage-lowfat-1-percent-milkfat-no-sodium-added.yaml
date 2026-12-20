@@ -1,0 +1,37 @@
+fdc_id: 168114
+slug: cheese-cottage-lowfat-1-percent-milkfat-no-sodium-added
+description: Cheese, cottage, lowfat, 1% milkfat, no sodium added
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low-fat cottage cheese
+    - 1% cottage cheese
+    - no-salt cottage cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near other cottage cheeses and yogurt. Look for
+      labels marked 'no salt added' or 'low sodium' on the packaging.
+ja-JP:
+  name: カッテージチーズ、低脂肪、乳脂肪分1%、食塩無添加
+  aliases:
+    - カッテージチーズ
+    - 低脂肪カッテージチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店やデパ地下のチーズコーナーで見つかることがあります。一般的なスーパーでは取り扱いが少ないため、オンラインショップも検討してください。
+zh-CN:
+  name: 奶酪，农家干酪，低脂，乳脂含量1%，未添加钠
+  aliases:
+    - 低脂农家干酪
+    - 低脂茅屋奶酪
+    - 1%脂肪农家奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 国内大型超市偶有进口低脂农家干酪，建议在进口超市或跨境电商平台查找。无盐版本较为少见，可用普通低脂农家干酪代替。

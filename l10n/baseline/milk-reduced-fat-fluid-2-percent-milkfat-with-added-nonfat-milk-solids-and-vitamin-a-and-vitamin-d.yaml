@@ -1,0 +1,40 @@
+fdc_id: 170870
+slug: milk-reduced-fat-fluid-2-percent-milkfat-with-added-nonfat-milk-solids-and-vitamin-a-and-vitamin-d
+description: Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids
+  and vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - 2% milk
+    - reduced fat milk
+    - 2% reduced fat milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy section alongside whole and skim milk.
+    - A very common staple; available at virtually every supermarket and
+      convenience store.
+ja-JP:
+  name: 牛乳、低脂肪、液体、乳脂肪2%、無脂乳固形分・ビタミンA・ビタミンD添加
+  aliases:
+    - 低脂肪牛乳
+    - 2%牛乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・卵コーナーで販売されています。日本では「低脂肪牛乳」として広く流通しています。
+zh-CN:
+  name: 牛奶，低脂，液态，脂肪含量2%，添加脱脂乳固体及维生素A和维生素D
+  aliases:
+    - 低脂牛奶
+    - 2%脂肪牛奶
+    - 减脂牛奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在各大超市冷藏乳制品区均有销售。
+    - 国内低脂牛奶产品较为普遍，通常标注脂肪含量1.0%–1.5%，与美国2%产品略有差异。

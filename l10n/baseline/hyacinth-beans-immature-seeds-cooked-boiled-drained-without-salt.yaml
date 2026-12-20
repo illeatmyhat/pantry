@@ -1,0 +1,40 @@
+fdc_id: 169235
+slug: hyacinth-beans-immature-seeds-cooked-boiled-drained-without-salt
+description: Hyacinth-beans, immature seeds, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lablab beans
+    - Indian beans
+    - dolichos beans
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh hyacinth beans are rarely found outside South Asian or African
+      specialty markets; look in the produce or frozen section.
+    - Edamame or lima beans can substitute in most recipes.
+ja-JP:
+  name: フジマメ（ハシカキマメ）、未熟種子、調理済み、ゆで、水切り、無塩
+  aliases:
+    - フジマメ
+    - 藤豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - インド・東南アジア系の食材店や輸入食材店の青果コーナーで見つかることがあります。
+    - 冷凍品として取り扱う店舗もあります。
+zh-CN:
+  name: 扁豆（鲜嫩种子），煮熟、水煮、沥水、不加盐
+  aliases:
+    - 扁豆
+    - 鹊豆
+    - 肉豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜嫩扁豆在中国各地菜市场和超市蔬菜区较为常见，夏秋季节尤易购得。
+    - 也可在冷冻蔬菜区找到速冻扁豆。

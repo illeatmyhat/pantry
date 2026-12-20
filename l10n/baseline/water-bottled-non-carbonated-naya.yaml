@@ -1,0 +1,35 @@
+fdc_id: 173657
+slug: water-bottled-non-carbonated-naya
+description: Water, bottled, non-carbonated, NAYA
+category: Beverages
+brand: NAYA
+en-US:
+  aliases:
+    - bottled water
+    - spring water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the water/beverage aisle; any bottled spring water works as a
+      substitute.
+ja-JP:
+  name: 水、ボトル入り、非炭酸、NAYA
+  aliases:
+    - ミネラルウォーター
+    - ボトルウォーター
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料売り場のミネラルウォーターのコーナーにあります。
+zh-CN:
+  name: 水、瓶装、非碳酸、NAYA
+  aliases:
+    - 瓶装水
+    - 矿泉水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在饮料区的瓶装水货架可找到，任何瓶装矿泉水均可替代。

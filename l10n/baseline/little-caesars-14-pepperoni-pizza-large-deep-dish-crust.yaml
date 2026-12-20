@@ -1,0 +1,28 @@
+fdc_id: 173288
+slug: little-caesars-14-pepperoni-pizza-large-deep-dish-crust
+description: LITTLE CAESARS 14" Pepperoni Pizza, Large Deep Dish Crust
+category: Fast Foods
+brand: Little Caesars
+en-US:
+  aliases:
+    - pepperoni deep dish pizza
+    - large deep dish pepperoni pizza
+  errand: null
+  notes:
+    - Menu item ordered directly from Little Caesars locations.
+ja-JP:
+  name: リトルシーザーズ 14インチ ペパロニピザ、ラージ ディープディッシュクラスト
+  aliases:
+    - ペパロニピザ
+    - ディープディッシュピザ
+  errand: null
+  notes:
+    - リトルシーザーズの店舗で注文するメニュー商品です。
+zh-CN:
+  name: 小凯撒 14英寸 意大利香肠比萨，大号深盘饼底
+  aliases:
+    - 意大利香肠比萨
+    - 厚底比萨
+  errand: null
+  notes:
+    - 这是小凯撒餐厅的菜单产品，需到店或外卖点单。

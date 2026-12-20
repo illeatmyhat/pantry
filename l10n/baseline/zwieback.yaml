@@ -1,0 +1,37 @@
+fdc_id: 171372
+slug: zwieback
+description: Zwieback
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - zwieback toast
+    - zwieback teething toast
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near teething biscuits.
+    - Plain rusk crackers or teething crackers are common substitutes.
+ja-JP:
+  name: ツヴィーバック（乾パン状のラスク）
+  aliases:
+    - ラスク
+    - 乾パン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店で見つかることがあります。
+    - 赤ちゃん用のラスクやおせんべいで代用できます。
+zh-CN:
+  name: 双烤面包（婴儿磨牙面包干）
+  aliases:
+    - 磨牙饼干
+    - 面包干
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - 可在进口超市或母婴用品区寻找。
+    - 可用婴儿磨牙饼干或烤馒头片代替。

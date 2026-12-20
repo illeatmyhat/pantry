@@ -1,0 +1,28 @@
+fdc_id: 170348
+slug: kfc-fried-chicken-extra-crispy-breast-meat-and-skin-with-breading
+description: KFC, Fried Chicken, EXTRA CRISPY, Breast, meat and skin with breading
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Extra Crispy chicken breast
+    - fried chicken breast
+  errand: null
+  notes:
+    - This is a KFC menu item; order it at a KFC restaurant.
+ja-JP:
+  name: KFC、フライドチキン、エクストラクリスピー、胸肉、衣付きの肉と皮
+  aliases:
+    - ケンタッキー
+    - フライドチキン
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）の店舗で注文する商品です。
+zh-CN:
+  name: 肯德基，炸鸡，特脆，鸡胸，带裹粉的肉和皮
+  aliases:
+    - 肯德基炸鸡
+    - 炸鸡胸
+  errand: null
+  notes:
+    - 这是肯德基餐厅的菜品，需到门店购买。

@@ -1,0 +1,39 @@
+fdc_id: 173572
+slug: fat-goose
+description: Fat, goose
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - goose fat
+    - rendered goose fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Find rendered goose fat at butcher shops, specialty food stores, or in the
+      canned/jarred goods section of European-style markets.
+    - Duck fat is the most common substitute and is similarly available at
+      specialty stores.
+ja-JP:
+  name: 脂肪、ガチョウ
+  aliases:
+    - ガチョウの脂
+    - グースファット
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の洋食材コーナーで瓶詰め品が見つかることがあります。
+    - 代替品としてはアヒルの脂（ダックファット）が比較的入手しやすいです。
+zh-CN:
+  name: 脂肪，鹅
+  aliases:
+    - 鹅油
+    - 鹅脂肪
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可在进口食品超市或跨境电商平台购买瓶装或罐装鹅油。
+    - 鸭油是常见的替代品，在部分超市或熟食店更易购得。

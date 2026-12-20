@@ -1,0 +1,30 @@
+fdc_id: 170706
+slug: fast-foods-submarine-sandwich-turkey-breast-on-white-bread-with-lettuce-and-tomato
+description: Fast foods, submarine sandwich, turkey breast on white bread with
+  lettuce and tomato
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - turkey sub
+    - turkey breast sandwich
+  errand: null
+  notes:
+    - This is a prepared fast-food sandwich; assemble at home from sliced turkey
+      breast, white bread, lettuce and tomato.
+ja-JP:
+  name: ファストフード、サブマリンサンドイッチ、ターキー（七面鳥）胸肉、白パン、レタス・トマト入り
+  aliases:
+    - ターキーサブ
+    - ターキーサンド
+  errand: null
+  notes:
+    - ファストフードの調理済みサンドイッチのため、スライスターキー・食パン・レタス・トマトを購入して自作するのが現実的です。
+zh-CN:
+  name: 快餐、潜艇三明治、火鸡胸肉配白面包及生菜西红柿
+  aliases:
+    - 火鸡三明治
+    - 火鸡潜艇堡
+  errand: null
+  notes:
+    - 这是快餐成品三明治，可购买火鸡胸肉切片、白面包、生菜和西红柿在家自制。

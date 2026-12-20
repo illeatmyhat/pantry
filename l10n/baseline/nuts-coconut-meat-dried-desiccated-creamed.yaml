@@ -1,0 +1,42 @@
+fdc_id: 168585
+slug: nuts-coconut-meat-dried-desiccated-creamed
+description: Nuts, coconut meat, dried (desiccated), creamed
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - coconut cream concentrate
+    - creamed coconut
+    - coconut butter
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle near shredded coconut and coconut flour,
+      or sometimes in the international foods section.
+    - Not the same as canned coconut cream — this is a solid, shelf-stable block
+      or jar made from dried coconut flesh.
+ja-JP:
+  name: ナッツ類、ココナッツ果肉、乾燥（デシケート）、クリーム状
+  aliases:
+    - クリームドココナッツ
+    - ココナッツバター
+    - ココナッツクリームブロック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。缶入りのコconut creamとは異なり、乾燥ココナッツを固形状にしたものです。
+    - 代替品として、すりおろしたドライココナッツをフードプロセッサーにかけると近い質感が得られます。
+zh-CN:
+  name: 坚果，椰子果肉，干燥（脱水），奶油状
+  aliases:
+    - 椰蓉酱
+    - 椰子酱
+    - 椰奶固体
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或跨境电商平台可购买，通常以固体块状或瓶装形式出售。
+    - 与罐装椰浆不同，这是由干燥椰肉研磨制成的固态产品，常用于烘焙或东南亚料理。

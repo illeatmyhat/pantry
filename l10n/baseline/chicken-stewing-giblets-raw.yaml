@@ -1,0 +1,38 @@
+fdc_id: 173641
+slug: chicken-stewing-giblets-raw
+description: Chicken, stewing, giblets, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken giblets
+    - stewing hen giblets
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look in the poultry case or ask the butcher; giblets are often sold
+      separately or tucked inside whole stewing hens.
+    - Some supermarkets carry packaged giblets near the whole chickens.
+ja-JP:
+  name: 鶏肉、シチュー用（成鶏）、内臓（ジブレット）、生
+  aliases:
+    - 鶏内臓
+    - 鶏もつ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や鶏肉専門店で扱われることが多いです。
+    - スーパーでは砂肝・レバー・ハツなど部位ごとに売られている場合があります。
+zh-CN:
+  name: 鸡肉，炖用（老母鸡），内脏（杂碎），生
+  aliases:
+    - 鸡杂
+    - 鸡内脏
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在菜市场禽肉摊或肉档购买，常按鸡心、鸡肝、鸡胗分开出售。
+    - 大型超市的禽肉区有时也有盒装鸡杂。

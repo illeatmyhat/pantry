@@ -1,0 +1,35 @@
+fdc_id: 170123
+slug: spinach-canned-no-salt-added-solids-and-liquids
+description: Spinach, canned, no salt added, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned spinach
+    - tinned spinach
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle. Look for 'no salt added' on the
+      label if you need to control sodium.
+ja-JP:
+  name: ほうれん草、缶詰、食塩無添加、固形分および液汁
+  aliases:
+    - ほうれん草缶詰
+    - 缶入りほうれん草
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やネット通販で入手可能です。国内では冷凍ほうれん草が一般的な代替品です。
+zh-CN:
+  name: 菠菜，罐装，无盐添加，固形物及液体
+  aliases:
+    - 罐装菠菜
+    - 菠菜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到。新鲜或冷冻菠菜在中国更为常见，可作为替代品。

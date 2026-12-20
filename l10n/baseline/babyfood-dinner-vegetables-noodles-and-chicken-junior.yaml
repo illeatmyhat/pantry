@@ -1,0 +1,37 @@
+fdc_id: 172265
+slug: babyfood-dinner-vegetables-noodles-and-chicken-junior
+description: Babyfood, dinner, vegetables, noodles and chicken, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food chicken noodle dinner
+    - junior chicken and vegetables
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch dinners.
+    - '"Junior" indicates a coarser texture for older babies.'
+ja-JP:
+  name: ベビーフード、ディナー、野菜・ヌードル・チキン、ジュニア向け
+  aliases:
+    - ベビーフード
+    - 離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 「ジュニア」は月齢の進んだ赤ちゃん向けの粗めの食感です。
+zh-CN:
+  name: 婴儿食品，正餐，蔬菜、面条与鸡肉，较大婴儿装
+  aliases:
+    - 婴儿辅食
+    - 宝宝鸡肉面
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到。
+    - '"较大婴儿装"指质地较粗，适合月龄稍大的宝宝。'

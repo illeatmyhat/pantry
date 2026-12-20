@@ -1,0 +1,39 @@
+fdc_id: 169104
+slug: orange-grapefruit-juice-canned-or-bottled-unsweetened
+description: Orange-grapefruit juice, canned or bottled, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - orange-grapefruit juice
+    - citrus blend juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice aisle alongside other canned or bottled citrus
+      juices.
+    - If unavailable, mixing fresh orange and grapefruit juice is an easy
+      substitute.
+ja-JP:
+  name: オレンジ・グレープフルーツジュース、缶入りまたはびん入り、無糖
+  aliases:
+    - 柑橘ミックスジュース
+    - オレンジグレープフルーツジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やこだわりスーパーの飲料コーナーで見つかることがあります。
+    - 代替として、オレンジジュースとグレープフルーツジュースを混ぜて使うことができます。
+zh-CN:
+  name: 橙子-葡萄柚混合果汁，罐装或瓶装，无糖
+  aliases:
+    - 橙柚汁
+    - 柑橘混合果汁
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 在进口超市或大型商超的进口饮料区较易找到。
+    - 如买不到，可将鲜榨橙汁和葡萄柚汁按比例混合代替。

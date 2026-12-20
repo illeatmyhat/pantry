@@ -1,0 +1,31 @@
+fdc_id: 171351
+slug: babyfood-apple-banana-juice
+description: Babyfood, apple-banana juice
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby apple banana juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside other infant juices and purees.
+ja-JP:
+  name: ベビーフード、りんご・バナナジュース
+  aliases:
+    - ベビー用りんごバナナジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場にあります。
+zh-CN:
+  name: 婴儿食品，苹果香蕉汁
+  aliases:
+    - 婴儿苹果香蕉果汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到。

@@ -1,0 +1,42 @@
+fdc_id: 174986
+slug: cream-puff-shell-prepared-from-recipe
+description: Cream puff shell, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cream puff shell
+    - choux pastry shell
+    - pâte à choux shell
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Look in the bakery section for pre-made cream puff shells, or make them
+      from scratch with butter, flour, eggs, and water.
+    - Unfilled shells can also be found in the frozen section of some
+      supermarkets.
+ja-JP:
+  name: クリームパフシェル、レシピから調製
+  aliases:
+    - シュー皮
+    - シュークリームの皮
+    - シュー生地シェル
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 製菓材料店やデパ地下のベーカリーコーナーで市販のシュー皮が購入できます。
+    - 冷凍シュー皮として販売されていることもあります。
+zh-CN:
+  name: 泡芙壳，按食谱制作
+  aliases:
+    - 泡芙壳
+    - 奶油泡芙壳
+    - 泡芙皮
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区或烘焙材料店可购买到现成的泡芙壳。
+    - 也可在冷冻食品区找到速冻泡芙壳产品。

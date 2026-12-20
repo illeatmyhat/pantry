@@ -1,0 +1,36 @@
+fdc_id: 173922
+slug: cereals-quaker-weight-control-instant-oatmeal-maple-and-brown-sugar
+description: Cereals, QUAKER, Weight Control Instant Oatmeal, maple and brown sugar
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - maple brown sugar instant oatmeal
+    - weight control oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast/oatmeal aisle near other instant oatmeal packets.
+ja-JP:
+  name: シリアル、QUAKER、ウェイトコントロール インスタントオートミール、メープル＆ブラウンシュガー
+  aliases:
+    - インスタントオートミール
+    - オートミール
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - このQUAKERの味付きインスタントオートミールは輸入品扱いで、ネット通販や輸入食材店が確実。
+    - プレーンのオートミールは一般のスーパーのシリアル売り場でも見つかる。
+zh-CN:
+  name: 麦片，QUAKER（桂格），体重控制即食燕麦片，枫糖与红糖味
+  aliases:
+    - 即食燕麦片
+    - 桂格燕麦
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 这种调味即食燕麦多为进口产品，网购或进口超市更易买到。
+    - 普通燕麦片在超市谷物货架即可购得。

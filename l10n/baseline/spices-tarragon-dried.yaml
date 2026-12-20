@@ -1,0 +1,38 @@
+fdc_id: 170937
+slug: spices-tarragon-dried
+description: Spices, tarragon, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried tarragon
+    - tarragon
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle; often sold in small glass or plastic jars.
+    - Fresh tarragon can substitute at roughly 3× the volume if available in the
+      produce section.
+ja-JP:
+  name: スパイス、タラゴン、乾燥
+  aliases:
+    - ドライタラゴン
+    - タラゴン（乾燥）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで取り扱いがある場合が多いですが、輸入食材店の方が入手しやすいこともあります。
+    - フレッシュタラゴンが手に入れば、量を約3倍にして代用できます。
+zh-CN:
+  name: 香料，龙蒿，干燥
+  aliases:
+    - 干龙蒿
+    - 龙蒿草
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市较少见，建议在进口超市或网购平台购买。
+    - 新鲜龙蒿可按约3倍用量代替干燥龙蒿。

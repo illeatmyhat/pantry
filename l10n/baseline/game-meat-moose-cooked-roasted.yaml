@@ -1,0 +1,38 @@
+fdc_id: 174345
+slug: game-meat-moose-cooked-roasted
+description: Game meat, moose, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - moose meat
+    - moose roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Moose is wild game and not stocked in regular supermarkets; look to
+      specialty game butchers or online game suppliers.
+    - Venison or other lean game makes a reasonable substitute.
+ja-JP:
+  name: ジビエ肉、ヘラジカ（ムース）、調理済み、ロースト
+  aliases:
+    - ヘラジカ肉
+    - ムース肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - ヘラジカ肉は日本の一般スーパーでは扱っておらず、ジビエ専門の通販で取り寄せるのが現実的です。
+    - 代用には鹿肉などの赤身ジビエが使えます。
+zh-CN:
+  name: 野味肉、驼鹿、烹制、烤
+  aliases:
+    - 驼鹿肉
+    - 驼鹿烤肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 驼鹿肉属于野味，普通超市不售，需通过专营进口野味的电商渠道购买。
+    - 可用鹿肉等瘦野味替代。

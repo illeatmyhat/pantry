@@ -1,0 +1,41 @@
+fdc_id: 169232
+slug: gourd-white-flowered-calabash-raw
+description: Gourd, white-flowered (calabash), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - calabash
+    - bottle gourd
+    - opo squash
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at Asian or Indian grocery stores, where it is sold fresh and
+      whole.
+    - Zucchini can substitute in cooked dishes if calabash is unavailable.
+ja-JP:
+  name: ヒョウタン（白花カラバシュ）、生
+  aliases:
+    - ふくべ
+    - 夕顔
+    - ひょうたん
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで「夕顔」や「ひょうたん」として販売されていることがあります。
+    - 夏場に旬を迎えるため、季節限定で取り扱う店舗が多いです。
+zh-CN:
+  name: 葫芦（白花葫芦/瓢瓜），生
+  aliases:
+    - 葫芦
+    - 瓢葫芦
+    - 蒲瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在普通超市或农贸市场的蔬菜区均可找到，夏季较为常见。
+    - 可用冬瓜或丝瓜代替烹饪。

@@ -1,0 +1,40 @@
+fdc_id: 170463
+slug: tomato-products-canned-sauce-with-tomato-tidbits
+description: Tomato products, canned, sauce, with tomato tidbits
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato sauce with tomato pieces
+    - chunky tomato sauce
+    - tomato sauce with tomato tidbits
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned tomatoes aisle alongside pasta sauces and plain
+      tomato sauce.
+    - Plain canned tomato sauce or crushed tomatoes can substitute if tomato
+      pieces aren't essential.
+ja-JP:
+  name: トマト加工品、缶詰、ソース、トマトの果肉入り
+  aliases:
+    - トマトソース缶（果肉入り）
+    - チャンキートマトソース
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト缶売り場で見つかります。
+    - 果肉入りホールトマト缶を潰して代用することもできます。
+zh-CN:
+  name: 番茄制品，罐装，酱汁，含番茄果肉块
+  aliases:
+    - 番茄果肉酱罐头
+    - 含番茄块的番茄酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄制品货架上可以找到。
+    - 可用去皮整番茄罐头压碎后代替。

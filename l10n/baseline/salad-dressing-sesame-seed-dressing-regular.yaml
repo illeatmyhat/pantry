@@ -1,0 +1,36 @@
+fdc_id: 171006
+slug: salad-dressing-sesame-seed-dressing-regular
+description: Salad dressing, sesame seed dressing, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sesame dressing
+    - sesame seed salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the salad dressing aisle alongside other bottled dressings.
+    - Asian-style sesame dressings are also common in the international foods
+      section.
+ja-JP:
+  name: サラダドレッシング、ごまドレッシング、レギュラー
+  aliases:
+    - ごまドレッシング
+    - 胡麻ドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で広く販売されています。
+zh-CN:
+  name: 沙拉酱，芝麻沙拉酱，普通型
+  aliases:
+    - 芝麻沙拉酱
+    - 芝麻口味沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或沙拉酱货架上可以找到。

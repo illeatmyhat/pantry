@@ -1,0 +1,26 @@
+fdc_id: 172076
+slug: burger-king-croissan-wich-with-egg-and-cheese
+description: BURGER KING, CROISSAN'WICH with Egg and Cheese
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Croissan'wich with Egg and Cheese
+  errand: null
+  notes:
+    - This is a fast-food breakfast sandwich available only at Burger King
+      restaurants.
+ja-JP:
+  name: バーガーキング、クロワッサンウィッチ、卵とチーズ入り
+  aliases:
+    - クロワッサンウィッチ
+  errand: null
+  notes:
+    - バーガーキングの店舗でのみ販売されている朝食サンドイッチです。
+zh-CN:
+  name: 汉堡王，牛角包三明治，含鸡蛋和奶酪
+  aliases:
+    - 牛角包早餐三明治
+  errand: null
+  notes:
+    - 这是汉堡王餐厅供应的早餐三明治，无法在零售店购买。

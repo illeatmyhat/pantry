@@ -1,0 +1,41 @@
+fdc_id: 167518
+slug: waffle-buttermilk-frozen-ready-to-heat-microwaved
+description: Waffle, buttermilk, frozen, ready-to-heat, microwaved
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen waffle
+    - buttermilk waffle
+    - toaster waffle
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast aisle alongside pancakes and French toast
+      sticks.
+    - Can be toasted in a toaster or toaster oven for a crispier result than
+      microwaving.
+ja-JP:
+  name: ワッフル、バターミルク、冷凍、加熱調理済み、電子レンジ調理後
+  aliases:
+    - 冷凍ワッフル
+    - バターミルクワッフル
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで販売されています。
+    - 電子レンジよりもトースターで焼くとよりカリッとした食感になります。
+zh-CN:
+  name: 华夫饼，白脱牛奶口味，冷冻，即热型，微波炉加热后
+  aliases:
+    - 冷冻华夫饼
+    - 白脱牛奶华夫饼
+    - 速热华夫饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的早餐食品货架上可找到。
+    - 用烤面包机加热比微波炉口感更酥脆。

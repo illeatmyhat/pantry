@@ -1,0 +1,28 @@
+fdc_id: 167657
+slug: on-the-border-soft-taco-with-ground-beef-cheese-and-lettuce
+description: ON THE BORDER, soft taco with ground beef, cheese and lettuce
+category: Restaurant Foods
+brand: On the Border
+en-US:
+  aliases:
+    - soft taco
+    - beef soft taco
+  errand: null
+  notes:
+    - This is a restaurant menu item served at On the Border.
+ja-JP:
+  name: ON THE BORDER、ソフトタコス、牛挽き肉・チーズ・レタス入り
+  aliases:
+    - ソフトタコス
+    - ビーフタコス
+  errand: null
+  notes:
+    - On the Borderのレストランメニュー商品です。
+zh-CN:
+  name: ON THE BORDER，软玉米饼，配牛肉末、奶酪和生菜
+  aliases:
+    - 软塔可
+    - 牛肉软玉米卷
+  errand: null
+  notes:
+    - 这是On the Border餐厅的菜单食品。

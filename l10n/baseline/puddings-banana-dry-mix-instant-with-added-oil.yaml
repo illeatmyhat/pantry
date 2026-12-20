@@ -1,0 +1,38 @@
+fdc_id: 168866
+slug: puddings-banana-dry-mix-instant-with-added-oil
+description: Puddings, banana, dry mix, instant, with added oil
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - banana instant pudding mix
+    - banana pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or dessert aisle near other pudding and gelatin mixes.
+    - This variety contains added oil in the mix, which is less common; check
+      the ingredients label if substituting.
+ja-JP:
+  name: プディング、バナナ、乾燥ミックス、インスタント、油脂添加
+  aliases:
+    - バナナプリンの素
+    - バナナプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 国内では市販のバナナプリンの素は少なく、代替品として通常のカスタードプリンミックスにバナナエッセンスを加える方法もあります。
+zh-CN:
+  name: 布丁，香蕉味，干粉速溶混合料，含添加油脂
+  aliases:
+    - 香蕉布丁粉
+    - 速溶香蕉布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类速溶香蕉布丁粉在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用国内常见的牛奶布丁粉搭配香蕉香精代替。

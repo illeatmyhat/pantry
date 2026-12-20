@@ -1,0 +1,36 @@
+fdc_id: 171572
+slug: soup-beef-mushroom-canned-prepared-with-equal-volume-water
+description: Soup, beef mushroom, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef mushroom soup
+    - canned beef mushroom soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with one can of water before
+      serving.
+    - A condensed soup — look for it alongside other condensed varieties.
+ja-JP:
+  name: スープ、ビーフマッシュルーム、缶詰、同量の水で調製済み
+  aliases:
+    - ビーフマッシュルームスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で見つかることが多いです。
+    - 国内では類似の缶詰スープで代用可能です。
+zh-CN:
+  name: 汤，牛肉蘑菇汤，罐装，按等量水调制
+  aliases:
+    - 牛肉蘑菇汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可购买到。
+    - 国内罐装浓汤品类中较少见此口味，可在网上寻找进口罐装汤替代。

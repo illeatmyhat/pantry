@@ -1,0 +1,40 @@
+fdc_id: 169350
+slug: cress-garden-cooked-boiled-drained-with-salt
+description: Cress, garden, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - garden cress
+    - peppergrass
+    - curly cress
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Garden cress is rarely stocked at mainstream supermarkets; look for it at
+      Middle Eastern or South Asian grocery stores.
+    - Watercress is a widely available substitute found in the produce section
+      of most supermarkets.
+ja-JP:
+  name: クレス（ガーデンクレス）、加熱調理済み、茹で、水切り、塩あり
+  aliases:
+    - ガーデンクレス
+    - コショウソウ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではほとんど見かけないため、輸入食材店や業務用食材店で探すとよいでしょう。
+    - クレソンで代用可能で、こちらはスーパーの野菜売り場で入手しやすいです。
+zh-CN:
+  name: 独行菜（园艺水田芥），煮熟，水煮，沥水，加盐
+  aliases:
+    - 家独行菜
+    - 胡椒草
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较难找到园艺独行菜，可前往进口食品超市或菜市场询问。
+    - 可用豆瓣菜（西洋菜）代替，在大型超市蔬菜区较易购得。

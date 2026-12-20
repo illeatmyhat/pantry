@@ -1,0 +1,41 @@
+fdc_id: 171314
+slug: butter-clarified-butter-ghee
+description: Butter, Clarified butter (ghee)
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - ghee
+    - clarified butter
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find ghee near the butter or in the international/Indian foods aisle
+      depending on the store.
+    - It has a much higher smoke point than regular butter and a long shelf life
+      once opened.
+ja-JP:
+  name: バター、澄ましバター（ギー）
+  aliases:
+    - ギー
+    - 澄ましバター
+    - クラリファイドバター
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのバター売り場かインポート食品コーナーで見つかります。
+    - インド食材店やコストコでも取り扱いがあることが多いです。
+zh-CN:
+  name: 黄油、澄清黄油（酥油/印度酥油）
+  aliases:
+    - 酥油
+    - 印度酥油
+    - 澄清黄油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，建议在进口超市或跨境电商购买。
+    - 可用普通黄油加热撇去泡沫自制澄清黄油作为替代。

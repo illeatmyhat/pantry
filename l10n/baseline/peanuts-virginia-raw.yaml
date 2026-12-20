@@ -1,0 +1,42 @@
+fdc_id: 172434
+slug: peanuts-virginia-raw
+description: Peanuts, virginia, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - Virginia peanuts
+    - raw peanuts
+    - in-shell peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for raw Virginia peanuts in the snack or bulk foods aisle; they may
+      also appear near the produce section seasonally.
+    - Virginia peanuts are larger than runner peanuts and are the variety
+      commonly sold in-shell for roasting at home.
+ja-JP:
+  name: ピーナッツ、バージニア種、生
+  aliases:
+    - バージニアピーナッツ
+    - 落花生（生）
+    - 生ピーナッツ
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 生のバージニア種ピーナッツは輸入食材店や自然食品店で取り扱われることが多いです。
+    - 国産の生落花生（千葉産など）はスーパーの乾物コーナーや産直売場で秋季に入手できます。
+zh-CN:
+  name: 花生，弗吉尼亚种，生
+  aliases:
+    - 生花生
+    - 大花生
+    - 原味生花生
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 弗吉尼亚种花生粒大饱满，在超市干货区或坚果零食区均可购买到生花生。
+    - 也可在农贸市场或网购平台选购带壳生花生，适合自行炒制或煮制。

@@ -1,0 +1,37 @@
+fdc_id: 170149
+slug: seeds-lotus-seeds-dried
+description: Seeds, lotus seeds, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dried lotus seeds
+    - lotus nuts
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find dried lotus seeds at Asian grocery stores, often in the bulk dry
+      goods or international aisle.
+    - They can also be ordered online if no Asian market is nearby.
+ja-JP:
+  name: 種子、蓮の実、乾燥
+  aliases:
+    - 蓮の実
+    - はすの実
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - アジア系食材店や中華食材店の乾物コーナーで見つかります。
+    - オンラインでも購入可能です。
+zh-CN:
+  name: 莲子，干燥
+  aliases:
+    - 干莲子
+    - 莲子
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市干货区或南北货区通常有售，也可在网上购买。

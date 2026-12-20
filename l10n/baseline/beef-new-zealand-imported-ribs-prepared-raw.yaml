@@ -1,0 +1,37 @@
+fdc_id: 174731
+slug: beef-new-zealand-imported-ribs-prepared-raw
+description: Beef, New Zealand, imported, ribs prepared, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - New Zealand beef ribs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported New Zealand beef ribs are most reliably found at a butcher or
+      specialty grocer.
+    - Domestic beef ribs are a common substitute at any supermarket meat counter.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、リブ調製、生
+  aliases:
+    - ニュージーランド産牛バラ
+    - 輸入牛リブ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入牛のリブは輸入食材店や精肉専門店で見つかりやすいです。
+    - 国産や他の輸入牛のリブで代用できます。
+zh-CN:
+  name: 牛肉，新西兰，进口，肋排，生
+  aliases:
+    - 新西兰牛肋排
+    - 进口牛肋排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰牛肋排多见于进口超市或大型卖场的冷鲜肉区。
+    - 可用普通牛肋排替代。

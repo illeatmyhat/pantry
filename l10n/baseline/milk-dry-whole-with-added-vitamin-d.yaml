@@ -1,0 +1,38 @@
+fdc_id: 170876
+slug: milk-dry-whole-with-added-vitamin-d
+description: Milk, dry, whole, with added vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole dry milk
+    - powdered whole milk
+    - dried whole milk
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle alongside other dry milk products.
+    - A viable substitute for fresh whole milk when reconstituted with water.
+ja-JP:
+  name: 粉乳、全脂肪、ビタミンD添加
+  aliases:
+    - 全脂粉乳
+    - ドライホールミルク
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや輸入食品コーナーで見つかることがあります。
+    - 水で溶かして牛乳の代わりとして使用できます。
+zh-CN:
+  name: 全脂奶粉，添加维生素D
+  aliases:
+    - 全脂奶粉
+    - 全脂速溶奶粉
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳制品区或冲调饮品区出售。
+    - 可用水冲调后代替鲜牛奶使用。

@@ -1,0 +1,37 @@
+fdc_id: 170604
+slug: beef-cured-dried
+description: Beef, cured, dried
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - dried beef
+    - chipped beef
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Often sold in small jars near canned meats or in the deli/lunchmeat case.
+    - Look for it as sliced 'dried beef' or 'chipped beef'.
+ja-JP:
+  name: 牛肉、塩漬け、乾燥
+  aliases:
+    - ドライビーフ
+    - ビーフジャーキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や精肉専門店で扱うことが多い。
+    - ビーフジャーキーで代用できる場合がある。
+zh-CN:
+  name: 牛肉，腌制，风干
+  aliases:
+    - 风干牛肉
+    - 牛肉干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或牛肉干零食区较易找到。
+    - 可用牛肉干代替。

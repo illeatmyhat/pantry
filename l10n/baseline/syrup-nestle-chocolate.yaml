@@ -1,0 +1,36 @@
+fdc_id: 170681
+slug: syrup-nestle-chocolate
+description: Syrup, NESTLE, chocolate
+category: Sweets
+brand: NESTLE
+en-US:
+  aliases:
+    - chocolate syrup
+    - Nesquik chocolate syrup
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually shelved near ice cream toppings or with baking/dessert syrups.
+    - Often near the chocolate milk mix or pancake syrup as well.
+ja-JP:
+  name: シロップ、ネスレ、チョコレート
+  aliases:
+    - チョコレートシロップ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - 製菓材料やデザートソースの棚にあります。
+    - 輸入食品店の方が見つけやすい場合があります。
+zh-CN:
+  name: 糖浆，雀巢，巧克力
+  aliases:
+    - 巧克力糖浆
+    - 巧克力酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在烘焙原料或甜品酱料货架附近。
+    - 进口超市更容易找到。

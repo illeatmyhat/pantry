@@ -1,0 +1,39 @@
+fdc_id: 171483
+slug: turkey-all-classes-gizzard-cooked-simmered
+description: Turkey, all classes, gizzard, cooked, simmered
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey gizzards
+    - turkey giblets
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Turkey gizzards are usually found near the poultry case, often inside the
+      cavity of whole turkeys; standalone packs may require a butcher or ethnic
+      market.
+    - Chicken gizzards are a more widely available substitute.
+ja-JP:
+  name: 七面鳥、全等級、砂肝、調理済み、煮込み
+  aliases:
+    - 七面鳥の砂肝
+    - ターキーの砂肝
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 七面鳥の砂肝は日本ではほとんど流通しておらず、通販や専門店が必要です。
+    - 入手しやすい鶏の砂肝が代用になります。
+zh-CN:
+  name: 火鸡，所有类别，胗，已烹饪，炖
+  aliases:
+    - 火鸡胗
+    - 火鸡肫
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 火鸡胗在国内超市少见，通常需网购或进口食品店。
+    - 可用更常见的鸡胗替代。

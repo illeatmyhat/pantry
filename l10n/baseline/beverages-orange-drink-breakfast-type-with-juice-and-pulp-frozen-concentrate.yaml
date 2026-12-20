@@ -1,0 +1,40 @@
+fdc_id: 175100
+slug: beverages-orange-drink-breakfast-type-with-juice-and-pulp-frozen-concentrate
+description: Beverages, Orange drink, breakfast type, with juice and pulp,
+  frozen concentrate
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - frozen orange drink concentrate
+    - orange breakfast drink concentrate
+    - frozen OJ-style drink mix
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen juice and concentrate aisle alongside orange juice
+      concentrate.
+    - Not the same as 100% OJ concentrate — this is a juice drink with added
+      sweeteners and pulp.
+ja-JP:
+  name: 飲料、オレンジドリンク、朝食タイプ、果汁・果肉入り、冷凍濃縮
+  aliases:
+    - 冷凍オレンジドリンク濃縮液
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 100%オレンジジュース濃縮液とは異なり、甘味料が加えられた果汁入りドリンクです。
+zh-CN:
+  name: 饮料，橙味饮料，早餐型，含果汁和果肉，冷冻浓缩
+  aliases:
+    - 冷冻橙汁饮料浓缩液
+    - 冷冻橙味早餐饮料
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 此类产品在国内普通超市较少见，可在进口超市或山姆会员店等处寻找。
+    - 注意与100%纯橙汁浓缩液区分，该产品为含甜味剂的橙味饮料。

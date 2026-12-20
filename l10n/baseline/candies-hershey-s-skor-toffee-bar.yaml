@@ -1,0 +1,36 @@
+fdc_id: 168757
+slug: candies-hershey-s-skor-toffee-bar
+description: Candies, HERSHEY'S SKOR Toffee Bar
+category: Sweets
+brand: HERSHEY'S SKOR
+en-US:
+  aliases:
+    - Skor bar
+    - toffee bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+ja-JP:
+  name: キャンディー、ハーシー SKOR トフィーバー
+  aliases:
+    - スコアバー
+    - トフィーチョコ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入菓子店やオンラインの海外輸入食品で入手できる。
+    - ヘーズの代わりにバタートフィー入りチョコで代用可能。
+zh-CN:
+  name: 糖果，好时 SKOR 太妃糖巧克力棒
+  aliases:
+    - 太妃糖巧克力棒
+    - SKOR巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 可通过进口超市或跨境电商购买。
+    - 可用其他太妃糖夹心巧克力替代。

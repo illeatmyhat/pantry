@@ -1,0 +1,37 @@
+fdc_id: 167514
+slug: kraft-foods-shake-n-bake-original-recipe-coating-for-pork-dry
+description: Kraft Foods, Shake N Bake Original Recipe, Coating for Pork, dry
+category: Baked Products
+brand: Kraft
+en-US:
+  aliases:
+    - Shake N Bake for Pork
+    - pork coating mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near breadcrumbs and seasoned coatings.
+    - Plain seasoned breadcrumbs or panko work as substitutes.
+ja-JP:
+  name: クラフトフーズ、シェイク・アンド・ベイク オリジナルレシピ、豚肉用衣、乾燥
+  aliases:
+    - シェイク・アンド・ベイク
+    - 豚肉用衣ミックス
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内のスーパーではほとんど扱いがなく、輸入食品店か通販で探すのが現実的です。
+    - パン粉に調味料を加えたもので代用できます。
+zh-CN:
+  name: 卡夫食品、Shake N Bake 原味配方、猪肉裹粉、干
+  aliases:
+    - 猪肉裹粉
+    - 调味裹粉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本没有，多在进口超市或跨境电商购买。
+    - 可用调味面包糠或面包糠加香料代替。

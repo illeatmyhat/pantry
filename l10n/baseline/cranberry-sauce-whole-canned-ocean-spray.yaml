@@ -1,0 +1,33 @@
+fdc_id: 167803
+slug: cranberry-sauce-whole-canned-ocean-spray
+description: Cranberry sauce, whole, canned, OCEAN SPRAY
+category: Fruits and Fruit Juices
+brand: OCEAN SPRAY
+en-US:
+  aliases:
+    - whole berry cranberry sauce
+    - canned cranberry sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle, especially around Thanksgiving.
+ja-JP:
+  name: クランベリーソース、ホール（果実入り）、缶詰、オーシャンスプレー
+  aliases:
+    - クランベリーソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や製菓材料コーナーで扱われることが多い。
+zh-CN:
+  name: 蔓越莓酱，整颗果，罐装，优鲜沛
+  aliases:
+    - 蔓越莓酱
+    - 小红莓酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市或电商平台的进口食品区销售。

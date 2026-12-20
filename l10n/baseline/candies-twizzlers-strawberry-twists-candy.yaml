@@ -1,0 +1,35 @@
+fdc_id: 167583
+slug: candies-twizzlers-strawberry-twists-candy
+description: Candies, TWIZZLERS Strawberry Twists Candy
+category: Sweets
+brand: TWIZZLERS
+en-US:
+  aliases:
+    - Twizzlers
+    - strawberry licorice twists
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle of any supermarket or drugstore.
+ja-JP:
+  name: キャンディー、TWIZZLERS ストロベリーツイスト キャンディー
+  aliases:
+    - ツイズラー
+    - リコリスキャンディー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子を扱う店やカルディなどの輸入食品店で見つかることがある。
+    - 入手しにくい場合はオンライン通販が確実。
+zh-CN:
+  name: 糖果，TWIZZLERS 草莓味扭扭糖
+  aliases:
+    - 扭扭糖
+    - 草莓味甘草糖
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口零食电商或进口超市购买。

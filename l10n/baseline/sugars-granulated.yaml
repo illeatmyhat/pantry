@@ -1,0 +1,40 @@
+fdc_id: 169655
+slug: sugars-granulated
+description: Sugars, granulated
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - granulated sugar
+    - white sugar
+    - table sugar
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside flour and other sweeteners.
+    - Raw sugar or superfine sugar can substitute in most recipes with minor
+      adjustments.
+ja-JP:
+  name: 砂糖、グラニュー糖
+  aliases:
+    - グラニュー糖
+    - 砂糖
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや調味料コーナーで販売されています。
+    - 上白糖が日本では最も一般的な砂糖ですが、グラニュー糖はお菓子作りによく使われます。
+zh-CN:
+  name: 糖，细砂糖
+  aliases:
+    - 细砂糖
+    - 白砂糖
+    - 白糖
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的粮油调味区或烘焙专区均可找到。
+    - 细砂糖与普通白砂糖可互相替代使用。

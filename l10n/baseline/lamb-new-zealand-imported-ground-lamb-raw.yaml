@@ -1,0 +1,36 @@
+fdc_id: 172617
+slug: lamb-new-zealand-imported-ground-lamb-raw
+description: Lamb, New Zealand, imported, ground lamb, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - ground lamb
+    - minced lamb
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ordinary supermarkets sometimes stock it; otherwise ask a butcher or check
+      the freezer case for imported lamb.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入、ラムひき肉、生
+  aliases:
+    - ラムひき肉
+    - 羊ひき肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入肉を扱うスーパーや精肉店、冷凍コーナーで見つかることが多い。
+    - 入手しにくい場合はブロック肉を買って自分で挽く方法もある。
+zh-CN:
+  name: 羊肉，新西兰，进口，羊肉糜，生
+  aliases:
+    - 羊肉馅
+    - 羊肉末
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市的清真或进口肉柜台可能有售，否则可在大型超市冷冻区或线上购买。

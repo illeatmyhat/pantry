@@ -1,0 +1,41 @@
+fdc_id: 170561
+slug: seeds-sesame-meal-partially-defatted
+description: Seeds, sesame meal, partially defatted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sesame meal
+    - defatted sesame meal
+    - sesame seed meal
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Look for it at natural food stores, Middle Eastern markets, or online —
+      most supermarkets do not carry it.
+    - Tahini or ground sesame seeds can substitute in some recipes, though fat
+      content will differ.
+ja-JP:
+  name: ごまミール（部分脱脂）
+  aliases:
+    - 脱脂ごまミール
+    - ごま搾り粕
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内の一般スーパーではほぼ流通しておらず、製菓材料の専門店やオンラインショップでの購入が現実的です。
+    - 練りごまや白すりごまで代用できる場合もありますが、脂肪分が異なります。
+zh-CN:
+  name: 芝麻粕（部分脱脂）
+  aliases:
+    - 脱脂芝麻粉
+    - 芝麻饼粉
+    - 芝麻粕粉
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 普通超市较难找到，可在烘焙原料专卖店或电商平台购买。
+    - 芝麻酱或磨碎的芝麻可在部分食谱中替代，但脂肪含量有所不同。

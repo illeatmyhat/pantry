@@ -1,0 +1,35 @@
+fdc_id: 171988
+slug: fish-tuna-white-canned-in-water-without-salt-drained-solids
+description: Fish, tuna, white, canned in water, without salt, drained solids
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned albacore tuna in water
+    - no-salt-added white tuna
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for albacore (white) tuna in the canned fish aisle; choose the
+      no-salt-added variety packed in water.
+ja-JP:
+  name: 魚、マグロ、白身（びんちょうまぐろ）、水煮缶詰、食塩無添加、固形分のみ
+  aliases:
+    - ツナ缶（水煮）
+    - ビンナガマグロ水煮缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰の棚でツナ缶を探し、食塩無添加・水煮タイプを選ぶとよい。
+zh-CN:
+  name: 鱼、金枪鱼、白肉（长鳍金枪鱼）、水浸罐头、无盐、沥干固形物
+  aliases:
+    - 水浸金枪鱼罐头
+    - 吞拿鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区可找到金枪鱼罐头，选择水浸、无盐的白肉款。

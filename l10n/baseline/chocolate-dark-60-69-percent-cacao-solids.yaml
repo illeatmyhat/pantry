@@ -1,0 +1,41 @@
+fdc_id: 170272
+slug: chocolate-dark-60-69-percent-cacao-solids
+description: Chocolate, dark, 60-69% cacao solids
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - dark chocolate
+    - bittersweet chocolate
+    - extra dark chocolate
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Look for bars labeled 60–69% cacao or cocoa in the candy or baking aisle.
+    - Can substitute bittersweet chocolate chips (also typically 60–63%) in
+      baking recipes.
+ja-JP:
+  name: チョコレート、ダーク、カカオ分60〜69%
+  aliases:
+    - ダークチョコレート
+    - ビターチョコレート
+    - ハイカカオチョコレート
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーやコンビニのお菓子コーナーで「カカオ○○%」と表示されたハイカカオチョコレートとして販売されています。
+    - 製菓用としても同等品が製菓材料コーナーで入手できます。
+zh-CN:
+  name: 巧克力，黑巧克力，可可固形物含量60–69%
+  aliases:
+    - 黑巧克力
+    - 苦甜巧克力
+    - 高可可含量巧克力
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或烘焙原料区可找到标注可可含量60%–69%的黑巧克力。
+    - 烘焙使用时可选购同可可含量的烘焙专用黑巧克力块或巧克力豆。

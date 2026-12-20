@@ -1,0 +1,31 @@
+fdc_id: 169042
+slug: babyfood-juice-apple-sweet-potato
+description: Babyfood, juice, apple-sweet potato
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - apple sweet potato baby juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other infant juices and purees.
+ja-JP:
+  name: ベビーフード、ジュース、りんご・さつまいも
+  aliases:
+    - ベビー用りんご・さつまいもジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で他の乳児用ジュースと一緒に並んでいます。
+zh-CN:
+  name: 婴儿食品、果汁、苹果-红薯
+  aliases:
+    - 苹果红薯婴儿果汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区或婴儿食品货架可以找到。

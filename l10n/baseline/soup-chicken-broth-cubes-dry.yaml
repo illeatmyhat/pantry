@@ -1,0 +1,42 @@
+fdc_id: 171563
+slug: soup-chicken-broth-cubes-dry
+description: Soup, chicken broth cubes, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken bouillon cubes
+    - chicken broth cubes
+    - chicken stock cubes
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the soup aisle or condiments section near bouillon and broth
+      powders.
+    - Can substitute liquid chicken broth or chicken broth powder
+      measure-for-measure by following package equivalents.
+ja-JP:
+  name: スープ、チキンブロスキューブ（固形）、乾燥
+  aliases:
+    - チキンブイヨン
+    - 鶏がらスープの素（固形）
+    - コンソメキューブ（チキン）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・だしコーナーに置かれていることが多いです。
+    - 顆粒タイプの鶏がらスープの素で代用できます。
+zh-CN:
+  name: 汤，鸡肉高汤块，干燥型
+  aliases:
+    - 鸡肉浓汤宝
+    - 鸡味汤块
+    - 鸡高汤固体块
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或汤料区可以找到。
+    - 可用鸡粉或液体鸡高汤按包装换算比例替代。

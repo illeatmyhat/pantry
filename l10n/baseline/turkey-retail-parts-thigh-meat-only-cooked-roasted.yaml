@@ -1,0 +1,37 @@
+fdc_id: 172877
+slug: turkey-retail-parts-thigh-meat-only-cooked-roasted
+description: Turkey, retail parts, thigh, meat only, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey thigh
+    - boneless turkey thigh
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the poultry case; whole turkey thighs are most common around
+      the holidays.
+ja-JP:
+  name: 七面鳥、小売部位、もも肉、赤身肉のみ、加熱調理、ロースト
+  aliases:
+    - ターキーのもも肉
+    - 七面鳥もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥は日本の一般スーパーではほぼ扱いがなく、輸入食材店や精肉専門店、通販が現実的です。
+    - 入手しにくい場合は鶏もも肉で代用できます。
+zh-CN:
+  name: 火鸡，零售分割部位，大腿，仅瘦肉，熟制，烤
+  aliases:
+    - 火鸡腿
+    - 火鸡大腿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内普通超市很少有火鸡腿，多通过进口超市或电商购买。
+    - 可用鸡腿肉替代。

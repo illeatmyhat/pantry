@@ -1,0 +1,40 @@
+fdc_id: 171291
+slug: cheese-food-pasteurized-process-american-without-added-vitamin-d
+description: Cheese food, pasteurized process, American, without added vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - American cheese food
+    - processed American cheese
+    - pasteurized process cheese food
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near sliced cheeses and deli cheese products,
+      often sold in blocks or individually wrapped slices.
+    - Distinct from 'pasteurized process American cheese' — cheese food has a
+      lower cheese content and added dairy ingredients.
+ja-JP:
+  name: チーズフード、パストライズドプロセス、アメリカン、ビタミンD無添加
+  aliases:
+    - プロセスチーズフード
+    - アメリカンチーズ（チーズフード）
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品売り場でプロセスチーズの近くに置かれていることが多いです。
+    - 通常のプロセスチーズより乳固形分が少なく、風味が異なります。
+zh-CN:
+  name: 奶酪食品，巴氏杀菌加工，美式，未添加维生素D
+  aliases:
+    - 美式加工奶酪食品
+    - 片装奶酪食品
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的加工奶酪附近可以找到，常见块状或单片独立包装。
+    - 与'巴氏杀菌加工美式奶酪'不同，奶酪食品的干酪含量较低，添加了其他乳制品成分。

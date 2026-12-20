@@ -1,0 +1,37 @@
+fdc_id: 172695
+slug: cake-angelfood-dry-mix-prepared
+description: Cake, angelfood, dry mix, prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - angel food cake
+    - angel cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find angel food cake in the bakery section, either fresh-baked or as a
+      boxed dry mix in the baking aisle.
+    - Pre-made angel food cakes are typically sold whole near other bakery cakes.
+ja-JP:
+  name: ケーキ、エンジェルフード、ドライミックス、調理済み
+  aliases:
+    - エンジェルフードケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインでドライミックスが入手可能です。
+    - シフォンケーキが代替品として使えることがあります。
+zh-CN:
+  name: 蛋糕，天使蛋糕，干粉预拌粉，制备后
+  aliases:
+    - 天使蛋糕
+    - 戚风蛋糕（近似）
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 天使蛋糕在国内不常见，可在进口超市或烘焙专门店找到预拌粉。
+    - 戚风蛋糕口感接近，可作为替代品。

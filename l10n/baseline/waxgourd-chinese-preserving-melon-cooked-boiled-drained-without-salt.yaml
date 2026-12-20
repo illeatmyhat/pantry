@@ -1,0 +1,39 @@
+fdc_id: 170475
+slug: waxgourd-chinese-preserving-melon-cooked-boiled-drained-without-salt
+description: Waxgourd, (chinese preserving melon), cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winter melon
+    - ash gourd
+    - wax gourd
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for whole or cut winter melon in Asian grocery stores, usually in the
+      produce section.
+    - No close Western substitute; chayote or zucchini can fill in for texture
+      in soups.
+ja-JP:
+  name: トウガン（冬瓜）、茹でて水を切ったもの、塩なし
+  aliases:
+    - 冬瓜
+    - とうがん
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏から秋にかけてスーパーの青果売り場でカット品や丸ごと販売される。
+    - 代替品としてズッキーニや大根が使われることもある。
+zh-CN:
+  name: 冬瓜，煮熟、沥水、不加盐
+  aliases:
+    - 冬瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 普通超市蔬菜区常年有售，通常按块切开销售。
+    - 可用南瓜或节瓜代替，口感相近。

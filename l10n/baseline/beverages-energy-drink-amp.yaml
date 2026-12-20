@@ -1,0 +1,36 @@
+fdc_id: 174171
+slug: beverages-energy-drink-amp
+description: Beverages, Energy drink, AMP
+category: Beverages
+brand: AMP
+en-US:
+  aliases:
+    - AMP Energy
+    - AMP Energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle or refrigerated coolers near the checkout area.
+    - Widely available at convenience stores and supermarkets.
+ja-JP:
+  name: 飲料、エナジードリンク、AMP
+  aliases:
+    - AMPエナジー
+    - AMPエナジードリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコンビニの輸入飲料コーナーで見つかる場合があります。
+    - 国内ではモンスターやレッドブルの方が入手しやすいです。
+zh-CN:
+  name: 饮料，能量饮料，AMP
+  aliases:
+    - AMP能量饮料
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 在进口超市或跨境电商平台上可以找到。
+    - 国内市面上红牛、魔爪等能量饮料更为常见。

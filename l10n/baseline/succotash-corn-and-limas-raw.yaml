@@ -1,0 +1,37 @@
+fdc_id: 169300
+slug: succotash-corn-and-limas-raw
+description: Succotash, (corn and limas), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - succotash
+    - corn and lima bean mix
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for pre-mixed fresh succotash in the produce section or frozen food
+      aisle; frozen corn and lima beans can be combined at home.
+    - A bag of frozen succotash is a common and easy substitute.
+ja-JP:
+  name: サカタッシュ（コーンとライマビーンズ）、生
+  aliases:
+    - コーンとライマビーンズのミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーではほぼ見かけないため、輸入食材店や大型スーパーの冷凍コーナーを探すか、オンラインでの購入をおすすめします。
+    - 冷凍のコーンとエダマメを組み合わせると代替品になります。
+zh-CN:
+  name: 玉米豆混合蔬菜（玉米和利马豆），生
+  aliases:
+    - 杂锦豆蔬
+    - 玉米利马豆
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内超市较少见到利马豆，可前往进口超市或大型会员店的冷冻区寻找。
+    - 可用毛豆或蚕豆替代利马豆，搭配玉米粒自行混合。

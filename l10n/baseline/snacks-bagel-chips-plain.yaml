@@ -1,0 +1,37 @@
+fdc_id: 173150
+slug: snacks-bagel-chips-plain
+description: Snacks, bagel chips, plain
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - bagel chips
+    - bagel crisps
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or cracker aisle of most supermarkets.
+    - Commonly served with dips or cheese spreads.
+ja-JP:
+  name: スナック、ベーグルチップス、プレーン
+  aliases:
+    - ベーグルチップス
+    - ベーグルクリスプ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 見つからない場合はオンラインでも購入可能です。
+zh-CN:
+  name: 休闲零食、百吉饼脆片、原味
+  aliases:
+    - 百吉饼脆片
+    - 贝果脆片
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 一般超市较少见，可在进口超市或会员制超市（如山姆会员店）的零食区找到。
+    - 也可通过跨境电商购买。

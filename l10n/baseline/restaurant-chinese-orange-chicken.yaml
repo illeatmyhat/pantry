@@ -1,0 +1,28 @@
+fdc_id: 167679
+slug: restaurant-chinese-orange-chicken
+description: Restaurant, Chinese, orange chicken
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - orange chicken
+  errand: null
+  notes:
+    - This is a restaurant menu item from Chinese-American takeout, not a retail
+      product.
+    - Frozen versions exist in supermarket freezers as a substitute.
+ja-JP:
+  name: レストラン、中華料理、オレンジチキン
+  aliases:
+    - オレンジチキン
+  errand: null
+  notes:
+    - 米国式中華料理店のメニュー品で、小売では販売されていません。
+zh-CN:
+  name: 餐厅、中餐、陈皮鸡（橙汁鸡）
+  aliases:
+    - 陈皮鸡
+    - 橙汁鸡
+  errand: null
+  notes:
+    - 这是美式中餐馆的菜品，并非零售商品。

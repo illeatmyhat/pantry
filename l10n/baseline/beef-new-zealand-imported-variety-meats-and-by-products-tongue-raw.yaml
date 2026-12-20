@@ -1,0 +1,39 @@
+fdc_id: 174738
+slug: beef-new-zealand-imported-variety-meats-and-by-products-tongue-raw
+description: Beef, New Zealand, imported, variety meats and by-products, tongue, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef tongue
+    - ox tongue
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Beef tongue is an offal cut sold at butcher shops, Latin/Asian markets, or
+      by special order at a supermarket meat counter.
+    - New Zealand imported tongue is a specific sourcing detail; any raw beef
+      tongue is an equivalent substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、内臓およびその副生物、舌（タン）、生
+  aliases:
+    - 牛タン
+    - ビーフタン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や焼肉用食材を扱う店、輸入食材店で入手しやすい。
+    - スーパーでは厚切りスライス済みのタンが冷凍コーナーにあることも多い。
+zh-CN:
+  name: 牛肉，新西兰，进口，杂碎及副产品，舌，生
+  aliases:
+    - 牛舌
+    - 牛舌头
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛舌属于牛杂，多在大型市场肉摊、专营店或进口超市购买。
+    - 普通超市可能需到肉类柜台预订，或在冷冻区找到切片牛舌。

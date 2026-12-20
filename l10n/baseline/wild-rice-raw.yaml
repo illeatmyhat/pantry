@@ -1,0 +1,40 @@
+fdc_id: 169726
+slug: wild-rice-raw
+description: Wild rice, raw
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - wild rice
+    - uncooked wild rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find it in the rice or grains aisle of most supermarkets, sometimes in the
+      natural foods section.
+    - Brown rice or a wild rice blend can substitute if pure wild rice is
+      unavailable.
+ja-JP:
+  name: ワイルドライス、生
+  aliases:
+    - ワイルドライス
+    - マコモ米
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手できます。
+    - 国内の一般的なスーパーではほとんど取り扱いがないため、ネット通販が便利です。
+zh-CN:
+  name: 野生稻米，生
+  aliases:
+    - 野米
+    - 菰米
+    - 北美野米
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口食品超市或电商平台购买。
+    - 可用糙米或混合谷物米代替。

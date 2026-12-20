@@ -1,0 +1,41 @@
+fdc_id: 174248
+slug: fish-yellowtail-mixed-species-cooked-dry-heat
+description: Fish, yellowtail, mixed species, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - yellowtail
+    - hamachi
+    - amberjack
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh yellowtail (hamachi) fillets at Japanese or Asian markets
+      and well-stocked seafood counters.
+    - Sometimes sold frozen as sashimi-grade hamachi.
+ja-JP:
+  name: 魚、ブリ類、混合種、調理済み、乾式加熱
+  aliases:
+    - ブリ
+    - ハマチ
+    - カンパチ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚コーナーで切り身やサクが入手できます。
+    - 刺身用のサクや照り焼き用の切り身が一般的です。
+zh-CN:
+  name: 鱼，黄尾鰤（混合品种），煮熟，干热法
+  aliases:
+    - 黄尾鱼
+    - 鰤鱼
+    - 油甘鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 可在大型超市或进口/日料食材店的海鲜区购买，多为冷冻或刺身级鱼柳。
+    - 若买不到可用其他鰤鱼或三文鱼替代。

@@ -1,0 +1,42 @@
+fdc_id: 175115
+slug: beverages-fruit-punch-flavor-drink-powder-without-added-sodium-prepared-with-water
+description: Beverages, fruit punch-flavor drink, powder, without added sodium,
+  prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit punch drink mix
+    - powdered fruit punch
+    - fruit punch Kool-Aid style drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find powdered drink mixes in the beverages aisle, near other flavored
+      drink powders and single-serve packets.
+    - "Common substitute: any powdered fruit punch mix or liquid fruit punch
+      concentrate."
+ja-JP:
+  name: 飲料、フルーツパンチ風味ドリンク、粉末、ナトリウム無添加、水で溶かしたもの
+  aliases:
+    - 粉末フルーツパンチ
+    - ドリンクミックス（フルーツパンチ味）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内では粉末ジュースの代替品として市販のフルーツ味清涼飲料水パウダーが利用できます。
+zh-CN:
+  name: 饮料，果味宾治风味饮品，粉末，不添加钠，加水冲泡
+  aliases:
+    - 果汁粉
+    - 冲泡果味饮料粉
+    - 水果宾治粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冲泡饮品区可找到类似的粉末饮料产品。
+    - 如无法购得，可用市售果汁饮料粉或固体饮料替代。

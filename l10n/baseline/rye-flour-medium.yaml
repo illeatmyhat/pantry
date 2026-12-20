@@ -1,0 +1,39 @@
+fdc_id: 168886
+slug: rye-flour-medium
+description: Rye flour, medium
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - medium rye flour
+    - rye flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near other specialty flours; larger
+      supermarkets typically stock it.
+    - If unavailable locally, dark or light rye flour can be substituted with
+      some adjustment to texture and flavor.
+ja-JP:
+  name: ライ麦粉、中挽き
+  aliases:
+    - ライ麦粉
+    - ミディアムライ麦粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓・製パン材料を扱う輸入食材店や大型スーパーの製菓コーナーで見つかることがあります。
+    - ない場合はライ麦全粒粉や薄力ライ麦粉で代用できますが、風味や食感が異なります。
+zh-CN:
+  name: 黑麦粉，中筋
+  aliases:
+    - 裸麦粉
+    - 黑麦中粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般大型超市较少见，可在进口食品超市或烘焙材料专卖店购买。
+    - 也可通过跨境电商平台订购。

@@ -1,0 +1,36 @@
+fdc_id: 171035
+slug: margarine-like-spread-benecol-light-spread
+description: Margarine-like spread, BENECOL Light Spread
+category: Fats and Oils
+brand: BENECOL
+en-US:
+  aliases:
+    - Benecol Light spread
+    - margarine spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated case near butter and margarine.
+ja-JP:
+  name: マーガリン様スプレッド、BENECOL ライトスプレッド
+  aliases:
+    - ベネコル
+    - マーガリン
+  errand:
+    store: online
+    section: dairy_eggs
+  notes:
+    - コレステロール低減を謳うこの輸入ブランドは入手困難で、通常はネット通販で購入する。
+    - 代用には市販のマーガリンやファットスプレッドが使える。
+zh-CN:
+  name: 人造黄油类涂抹酱，BENECOL 轻怡涂抹酱
+  aliases:
+    - 人造黄油
+    - 植物黄油涂抹酱
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该进口品牌国内门店少见，通常通过跨境电商购买。
+    - 可用普通人造黄油（植物黄油）替代。

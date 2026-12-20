@@ -1,0 +1,36 @@
+fdc_id: 171013
+slug: oil-rice-bran
+description: Oil, rice bran
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - rice bran oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside vegetable and canola oils.
+    - A neutral, high-smoke-point oil; can substitute for vegetable or canola
+      oil.
+ja-JP:
+  name: 油、米ぬか
+  aliases:
+    - 米油
+    - こめ油
+    - 米ぬか油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場で広く取り扱われています。
+zh-CN:
+  name: 米糠油
+  aliases:
+    - 米糠油
+    - 稻米油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可购得，常见于食用调和油货架旁。

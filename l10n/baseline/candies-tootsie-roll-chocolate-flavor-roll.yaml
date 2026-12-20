@@ -1,0 +1,32 @@
+fdc_id: 167971
+slug: candies-tootsie-roll-chocolate-flavor-roll
+description: Candies, TOOTSIE ROLL, chocolate-flavor roll
+category: Sweets
+brand: Tootsie Roll
+en-US:
+  aliases:
+    - Tootsie Roll
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle, often near checkout displays.
+ja-JP:
+  name: キャンディ、トッツィーロール、チョコレート風味ロール
+  aliases:
+    - トッツィーロール
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入菓子店やオンラインの輸入食品で入手できる。
+zh-CN:
+  name: 糖果，TOOTSIE ROLL（绵软太妃糖），巧克力味卷
+  aliases:
+    - 绵软太妃糖
+    - 巧克力太妃糖
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口食品网店或进口超市购买。

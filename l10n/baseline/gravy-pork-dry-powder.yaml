@@ -1,0 +1,37 @@
+fdc_id: 171173
+slug: gravy-pork-dry-powder
+description: Gravy, pork, dry, powder
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - pork gravy mix
+    - pork gravy powder
+    - dry pork gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for dry gravy mixes near the soups and sauces aisle. Chicken or brown
+      gravy mixes can substitute in a pinch.
+ja-JP:
+  name: グレービーソース、ポーク、乾燥、粉末
+  aliases:
+    - ポークグレービーミックス
+    - ポークグレービーの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルスーパーで取り扱いがある場合があります。市販のポークソースの素や和風あんかけで代用することもできます。
+zh-CN:
+  name: 肉汁酱，猪肉味，干粉，粉末状
+  aliases:
+    - 猪肉肉汁粉
+    - 猪肉酱汁粉
+    - 猪肉卤汁粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可在进口超市或跨境电商购买。也可用自制猪肉浓汁或普通棕色肉汁粉代替。

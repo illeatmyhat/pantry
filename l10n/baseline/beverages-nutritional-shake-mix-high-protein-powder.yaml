@@ -1,0 +1,41 @@
+fdc_id: 174181
+slug: beverages-nutritional-shake-mix-high-protein-powder
+description: Beverages, nutritional shake mix, high protein, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - protein shake mix
+    - high protein meal replacement powder
+    - nutritional shake powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the health and nutrition aisle near protein powders and meal
+      replacement shakes.
+    - Can also be found in supplement stores or online in larger variety.
+ja-JP:
+  name: 飲料、栄養シェイクミックス、高タンパク質、粉末
+  aliases:
+    - プロテインシェイクミックス
+    - 高タンパク栄養ドリンクパウダー
+    - ミールリプレイスメントパウダー
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのプロテイン・健康食品コーナーや、スポーツ用品店で取り扱われることが多いです。
+    - ドラッグストアやオンラインでも購入可能です。
+zh-CN:
+  name: 饮料、营养奶昔混合粉、高蛋白、粉末
+  aliases:
+    - 高蛋白营养摇摇粉
+    - 蛋白粉奶昔
+    - 代餐蛋白粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 通常在超市的冲调饮品区或健康食品区可以找到。
+    - 健身房附近的专营营养品门店或网上购物平台选择更丰富。

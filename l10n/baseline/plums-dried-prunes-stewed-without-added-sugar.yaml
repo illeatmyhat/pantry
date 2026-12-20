@@ -1,0 +1,42 @@
+fdc_id: 167751
+slug: plums-dried-prunes-stewed-without-added-sugar
+description: Plums, dried (prunes), stewed, without added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed prunes
+    - cooked prunes
+    - prunes in juice
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned or jarred fruit aisle; also sold in shelf-stable
+      pouches near dried fruit.
+    - Dried prunes are widely available and easy to stew at home by simmering in
+      water.
+ja-JP:
+  name: プラム、ドライ（プルーン）、砂糖不使用・煮込み済み
+  aliases:
+    - プルーンの煮物
+    - ドライプルーン煮
+    - プルーンコンポート
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 乾燥プルーンはスーパーのドライフルーツ売り場で入手可能。水で煮るだけで再現できます。
+    - シロップ漬けのプルーン缶詰は缶詰コーナーでも見つかります。
+zh-CN:
+  name: 梅子，干（西梅），炖煮，不加糖
+  aliases:
+    - 炖西梅
+    - 煮西梅
+    - 无糖西梅
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 干西梅在超市的干货或蜜饯区均可找到，回家加水炖煮即可还原本品。
+    - 部分超市也有即食的罐装糖水西梅，可在罐头区查找。

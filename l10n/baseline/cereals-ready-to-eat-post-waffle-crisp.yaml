@@ -1,0 +1,33 @@
+fdc_id: 174628
+slug: cereals-ready-to-eat-post-waffle-crisp
+description: Cereals ready-to-eat, Post, Waffle Crisp
+category: Breakfast Cereals
+brand: Post
+en-US:
+  aliases:
+    - Waffle Crisp cereal
+    - Waffle Crisp
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal aisle of most supermarkets; availability may vary by
+      region as this product has had limited distribution periods.
+ja-JP:
+  name: シリアル（即席・食べるだけ）、ポスト、ワッフルクリスプ
+  aliases:
+    - ワッフルクリスプ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本国内では一般的なスーパーでの取り扱いは少なく、輸入食品専門店やオンラインショップで入手可能です。
+zh-CN:
+  name: 即食谷物麦片，Post，华夫脆（Waffle Crisp）
+  aliases:
+    - 华夫脆麦片
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较难找到，可在进口食品超市或跨境电商平台购买。

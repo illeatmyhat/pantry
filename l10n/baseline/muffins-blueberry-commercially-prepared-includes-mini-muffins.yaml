@@ -1,0 +1,37 @@
+fdc_id: 172765
+slug: muffins-blueberry-commercially-prepared-includes-mini-muffins
+description: Muffins, blueberry, commercially prepared (Includes mini-muffins)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - blueberry muffin
+    - mini blueberry muffin
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or on the bread aisle as packaged
+      muffins. Mini-muffins are often sold in resealable bags in the snack or
+      bread aisle.
+ja-JP:
+  name: マフィン、ブルーベリー、市販品（ミニマフィンを含む）
+  aliases:
+    - ブルーベリーマフィン
+    - ミニマフィン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで購入できます。ミニマフィンはスナック菓子コーナーに置かれる場合もあります。
+zh-CN:
+  name: 松饼，蓝莓，市售品（包括迷你松饼）
+  aliases:
+    - 蓝莓马芬
+    - 蓝莓松饼
+    - 迷你蓝莓马芬
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市的烘焙区或面包货架上可找到袋装或散装蓝莓松饼。迷你松饼通常以独立包装形式出售在零食区。

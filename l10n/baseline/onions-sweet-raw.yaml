@@ -1,0 +1,40 @@
+fdc_id: 170008
+slug: onions-sweet-raw
+description: Onions, sweet, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet onion
+    - Vidalia onion
+    - Walla Walla onion
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for labeled sweet onion varieties in the produce section, often
+      seasonal (spring–summer).
+    - Mild enough to eat raw; can substitute any large yellow onion in cooked
+      dishes.
+ja-JP:
+  name: 玉ねぎ、甘玉ねぎ、生
+  aliases:
+    - スイートオニオン
+    - 甘玉ねぎ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 輸入スーパーや大型スーパーの青果コーナーで取り扱いがある場合があります。
+    - 通常の玉ねぎで代用可能ですが、辛みが強くなります。
+zh-CN:
+  name: 洋葱，甜洋葱，生
+  aliases:
+    - 甜洋葱
+    - 甜味洋葱
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区通常有售，部分地区可能季节性供应。
+    - 普通黄洋葱可代替，但辣味较重，生食时口感略有不同。

@@ -1,0 +1,41 @@
+fdc_id: 171723
+slug: cranberries-dried-sweetened-includes-foods-for-usda-s-food-distribution-program
+description: Cranberries, dried, sweetened (Includes foods for USDA's Food
+  Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried cranberries
+    - sweetened dried cranberries
+    - craisins
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these near raisins and other dried fruit in the snacks or baking
+      aisle.
+    - They can also be found in the baking section alongside nuts and dried
+      fruits.
+ja-JP:
+  name: クランベリー、乾燥、加糖
+  aliases:
+    - ドライクランベリー
+    - 甘みをつけたドライクランベリー
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツコーナーやお菓子作りの材料売り場で見つかります。
+    - レーズンやドライブルーベリーの近くに置かれていることが多いです。
+zh-CN:
+  name: 蔓越莓，干燥，加糖
+  aliases:
+    - 蔓越莓干
+    - 甜蔓越莓干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市的干果区或烘焙原料区可以找到。
+    - 通常与葡萄干、蓝莓干等其他干果摆放在一起。

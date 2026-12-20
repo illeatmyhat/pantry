@@ -1,0 +1,41 @@
+fdc_id: 173905
+slug: cereals-oats-regular-and-quick-unenriched-cooked-with-water-includes-boiling-and-microwaving-without-salt
+description: Cereals, oats, regular and quick, unenriched, cooked with water
+  (includes boiling and microwaving), without salt
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - oatmeal
+    - cooked oats
+    - porridge
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold in the cereal aisle as rolled oats or quick oats; buy the dry oats
+      and cook at home.
+    - Steel-cut oats can substitute for a chewier texture.
+ja-JP:
+  name: オートミール（オーツ麦）、レギュラーおよびクイックタイプ、強化なし、水で調理済み（煮込みまたは電子レンジ調理）、無塩
+  aliases:
+    - オートミール
+    - ポリッジ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - 乾燥オートミールとして健康食品コーナーやシリアル売り場で購入し、自宅で調理します。
+    - 近年スーパーでも取り扱いが増えています。
+zh-CN:
+  name: 燕麦片，普通型及快熟型，未强化，加水煮熟（包括煮沸和微波加热），不加盐
+  aliases:
+    - 燕麦粥
+    - 熟燕麦片
+    - 麦片粥
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区或早餐食品区可购买干燕麦片，回家自行烹煮即可。
+    - 快熟燕麦片和普通燕麦片可互相替代，口感略有差异。

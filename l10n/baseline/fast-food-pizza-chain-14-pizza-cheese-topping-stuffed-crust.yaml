@@ -1,0 +1,28 @@
+fdc_id: 170773
+slug: fast-food-pizza-chain-14-pizza-cheese-topping-stuffed-crust
+description: Fast Food, Pizza Chain, 14" pizza, cheese topping, stuffed crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - stuffed crust cheese pizza
+    - cheese pizza
+  errand: null
+  notes:
+    - This is a restaurant pizza-chain menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ピザチェーン、14インチピザ、チーズトッピング、スタッフドクラスト
+  aliases:
+    - チーズピザ
+    - スタッフドクラストピザ
+  errand: null
+  notes:
+    - ピザチェーン店のメニュー商品であり、小売では購入できません。
+zh-CN:
+  name: 快餐、比萨连锁店、14英寸比萨、芝士配料、芝心边
+  aliases:
+    - 芝士比萨
+    - 芝心比萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的菜单食品，零售店不出售。

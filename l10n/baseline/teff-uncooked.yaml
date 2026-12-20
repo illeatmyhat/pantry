@@ -1,0 +1,37 @@
+fdc_id: 169747
+slug: teff-uncooked
+description: Teff, uncooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - teff grain
+    - teff
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Look for teff in the natural/health foods or bulk grains aisle; also sold
+      in Bob's Red Mill-style grain sections.
+    - Can substitute amaranth or millet in some recipes, though flavor differs.
+ja-JP:
+  name: テフ、未調理
+  aliases:
+    - テフ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品専門店で取り扱いがあります。
+    - 見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 苔麸，未烹饪
+  aliases:
+    - 苔麸
+    - 画眉草籽
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，可在进口超市或网购平台购买。
+    - 可用小米或藜麦在部分食谱中替代。

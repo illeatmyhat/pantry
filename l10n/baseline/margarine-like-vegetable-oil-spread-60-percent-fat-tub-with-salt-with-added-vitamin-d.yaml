@@ -1,0 +1,43 @@
+fdc_id: 171038
+slug: margarine-like-vegetable-oil-spread-60-percent-fat-tub-with-salt-with-added-vitamin-d
+description: Margarine-like, vegetable oil spread, 60% fat, tub, with salt, with
+  added vitamin D
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable oil spread
+    - butter spread
+    - margarine spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter and margarine, typically in plastic
+      tubs.
+    - Look for products labeled '60% vegetable oil spread' — lower fat than full
+      margarine at 80%.
+ja-JP:
+  name: マーガリン様食品・植物油スプレッド、脂肪分60%、タブ容器、食塩入り、ビタミンD添加
+  aliases:
+    - 植物油スプレッド
+    - ソフトマーガリン
+    - バタースプレッド
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・マーガリン売り場のソフトタイプマーガリンコーナーで見つかります。
+    - 脂肪分60%タイプは一般的なマーガリン（約80%）よりも低脂肪です。
+zh-CN:
+  name: 类人造黄油植物油涂抹酱，脂肪含量60%，桶装，加盐，添加维生素D
+  aliases:
+    - 植物油涂抹酱
+    - 软质人造黄油
+    - 植脂涂抹黄油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常陈列在超市乳品区的人造黄油/涂抹酱货架上，桶装软质产品。
+    - 脂肪含量60%，低于标准人造黄油（约80%），购买时注意区分。

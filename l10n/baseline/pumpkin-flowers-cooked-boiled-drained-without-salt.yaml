@@ -1,0 +1,37 @@
+fdc_id: 169271
+slug: pumpkin-flowers-cooked-boiled-drained-without-salt
+description: Pumpkin flowers, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pumpkin blossoms
+    - squash blossoms
+    - pumpkin flowers
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh squash or pumpkin blossoms at farmers markets, Latin
+      grocery stores, or specialty produce shops in season. Zucchini blossoms
+      are a widely available substitute.
+ja-JP:
+  name: カボチャの花、調理済み、茹で、水切り、塩なし
+  aliases:
+    - かぼちゃの花
+    - パンプキンフラワー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 日本の一般的なスーパーでの取り扱いは少なく、農産物直売所や専門店で季節限定で見つかることがあります。ズッキーニの花で代用できる場合があります。
+zh-CN:
+  name: 南瓜花，熟，水煮，沥水，不加盐
+  aliases:
+    - 南瓜花
+    - 嫩南瓜花
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 南瓜花在普通超市较难买到，可在农贸市场或部分有机蔬菜摊位上季节性购得。西葫芦花可作为替代品。

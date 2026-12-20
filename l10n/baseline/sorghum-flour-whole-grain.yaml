@@ -1,0 +1,36 @@
+fdc_id: 168943
+slug: sorghum-flour-whole-grain
+description: Sorghum flour, whole-grain
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole grain sorghum flour
+    - jowar flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the natural/gluten-free baking aisle alongside alternative
+      flours. It is gluten-free and can substitute for other whole-grain flours
+      in many recipes.
+ja-JP:
+  name: ソルガム粉、全粒
+  aliases:
+    - ソルガム粉
+    - たかきび粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 自然食品店や輸入食材店のグルテンフリー売り場で取り扱いがあります。国内ではオンラインでも購入可能です。
+zh-CN:
+  name: 高粱粉，全谷物
+  aliases:
+    - 全粒高粱粉
+    - 高粱面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或杂粮区可以找到，也可在网上购买。可替代部分小麦粉用于无麸质烘焙。

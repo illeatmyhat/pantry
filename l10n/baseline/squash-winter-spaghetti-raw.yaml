@@ -1,0 +1,41 @@
+fdc_id: 169298
+slug: squash-winter-spaghetti-raw
+description: Squash, winter, spaghetti, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - spaghetti squash
+    - vegetable spaghetti
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for firm, pale yellow whole squash in the produce section, typically
+      available fall through winter.
+    - Butternut squash can substitute in flavor, though the noodle-like texture
+      won't replicate.
+ja-JP:
+  name: カボチャ、冬カボチャ、スパゲッティスクワッシュ、生
+  aliases:
+    - スパゲッティスクワッシュ
+    - 金糸瓜
+    - そうめんかぼちゃ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで取り扱いがある場合があります。
+    - 国産では「金糸瓜（そうめんかぼちゃ）」が似た食感の代替品として入手しやすいです。
+zh-CN:
+  name: 南瓜，冬南瓜，意面南瓜，生
+  aliases:
+    - 意大利面南瓜
+    - 金丝瓜
+    - 搅瓜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 进口超市或大型商超的进口蔬菜区偶有销售，也可在跨境电商平台购买。
+    - 国内常见的搅瓜（金丝瓜）与其口感相似，可作为替代品，在普通菜市场即可购得。

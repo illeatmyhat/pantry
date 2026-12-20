@@ -1,0 +1,40 @@
+fdc_id: 170848
+slug: cheese-parmesan-hard
+description: Cheese, parmesan, hard
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Parmesan cheese
+    - Parmigiano-Reggiano
+    - hard Parmesan
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle as pre-grated, shredded, or wedge form; authentic
+      Parmigiano-Reggiano wheels are at specialty or deli counters.
+    - Pecorino Romano or Grana Padano are close substitutes.
+ja-JP:
+  name: チーズ、パルメザン、ハード（熟成）
+  aliases:
+    - パルメザンチーズ
+    - パルミジャーノ・レッジャーノ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 粉末タイプはスーパーの乳製品コーナーで購入できます。塊（ブロック）タイプは輸入食品店やデパ地下で見つかることが多いです。
+    - 代替品としてグラナ・パダーノも利用できます。
+zh-CN:
+  name: 奶酪，帕尔马干酪，硬质
+  aliases:
+    - 帕玛森奶酪
+    - 帕尔米贾诺-雷吉亚诺
+    - 帕马森芝士
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 大型超市乳品区通常有粉状或切块装销售，进口超市或山姆会员店可找到整块原装帕尔米贾诺-雷吉亚诺。
+    - 格拉纳·帕达诺奶酪风味相近，可作替代。

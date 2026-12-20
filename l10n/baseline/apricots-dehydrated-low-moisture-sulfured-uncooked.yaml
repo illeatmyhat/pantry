@@ -1,0 +1,39 @@
+fdc_id: 171702
+slug: apricots-dehydrated-low-moisture-sulfured-uncooked
+description: Apricots, dehydrated (low-moisture), sulfured, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried apricots
+    - dehydrated apricots
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the dried fruit and nut aisle or the snack section of most
+      supermarkets.
+    - Sulfured varieties have a brighter orange color and longer shelf life than
+      unsulfured.
+ja-JP:
+  name: アプリコット、乾燥（低水分）、硫黄処理、未調理
+  aliases:
+    - ドライアプリコット
+    - 干しあんず
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツコーナーで販売されています。
+    - 硫黄処理により色が鮮やかなオレンジ色に保たれています。
+zh-CN:
+  name: 杏，脱水（低水分），硫处理，未烹制
+  aliases:
+    - 杏干
+    - 脱水杏
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市的干果零食区可以找到。
+    - 硫处理的杏干颜色更鲜艳，保质期更长。

@@ -1,0 +1,42 @@
+fdc_id: 174075
+slug: bread-chapati-or-roti-whole-wheat-commercially-prepared-frozen
+description: Bread, chapati or roti, whole wheat, commercially prepared, frozen
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen roti
+    - frozen chapati
+    - whole wheat flatbread
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen bread or international foods section of most
+      supermarkets.
+    - Can substitute fresh-made chapati or store-bought whole wheat tortillas in
+      a pinch.
+ja-JP:
+  name: パン、チャパティまたはロティ、全粒粉、市販品、冷凍
+  aliases:
+    - 冷凍チャパティ
+    - 冷凍ロティ
+    - 全粒粉フラットブレッド
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - インド食材店やアジア系輸入食材店の冷凍コーナーで見つかることが多いです。
+    - 国内の一般スーパーでの取り扱いは限られているため、オンラインでも購入可能です。
+zh-CN:
+  name: 面包，恰巴提或罗提，全麦，商业制备，冷冻
+  aliases:
+    - 冷冻恰巴提
+    - 冷冻薄饼
+    - 全麦印度饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般在进口超市或印度食品专卖店的冷冻区可以找到。
+    - 也可通过跨境电商平台购买。

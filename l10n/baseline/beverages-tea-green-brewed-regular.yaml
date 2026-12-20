@@ -1,0 +1,42 @@
+fdc_id: 171917
+slug: beverages-tea-green-brewed-regular
+description: Beverages, tea, green, brewed, regular
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - green tea
+    - brewed green tea
+    - hot green tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find bottled brewed green tea in the refrigerated beverages section, or
+      brew your own from loose-leaf or bagged green tea in the tea aisle.
+    - Unsweetened varieties are widely available; check the international aisle
+      for Japanese-style options.
+ja-JP:
+  name: 飲料、緑茶、煎れたもの、レギュラー
+  aliases:
+    - 緑茶
+    - お茶
+    - 煎茶
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - ペットボトル入りの緑茶は飲料コーナー、茶葉やティーバッグはお茶・コーヒーコーナーで購入できます。
+    - 煎茶・ほうじ茶・玄米茶など多種類がスーパーで手軽に入手できます。
+zh-CN:
+  name: 饮料、茶、绿茶、冲泡、普通
+  aliases:
+    - 绿茶
+    - 泡好的绿茶
+    - 绿茶饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 瓶装即饮绿茶可在饮料区购买，茶叶或茶包则在茶叶区出售。
+    - 各大超市均有散装绿茶和袋泡绿茶，品种丰富，选购方便。

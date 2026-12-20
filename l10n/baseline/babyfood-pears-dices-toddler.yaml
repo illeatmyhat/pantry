@@ -1,0 +1,35 @@
+fdc_id: 171342
+slug: babyfood-pears-dices-toddler
+description: Babyfood, pears, dices, toddler
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - diced pears toddler food
+    - toddler diced pears
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby and toddler food aisle, often in cups or pouches.
+ja-JP:
+  name: ベビーフード、洋ナシ、角切り、幼児用
+  aliases:
+    - 洋ナシの角切り(幼児用)
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で探してください。
+    - 幼児向けの角切りタイプは入手しにくい場合があり、輸入食品店や通販が確実です。
+zh-CN:
+  name: 婴儿食品，梨，丁状，幼儿用
+  aliases:
+    - 幼儿梨丁
+    - 梨块辅食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品或婴幼儿辅食区可找到。
+    - 幼儿用梨丁可能不易购得，可在进口超市或电商平台选购。

@@ -1,0 +1,41 @@
+fdc_id: 169918
+slug: oranges-raw-florida
+description: Oranges, raw, Florida
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Florida orange
+    - navel orange
+    - Valencia orange
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for Florida-grown oranges in the produce section, especially in
+      winter and spring months.
+    - Florida oranges tend to be juicier and better for juicing than eating out
+      of hand compared to California navels.
+ja-JP:
+  name: オレンジ、生、フロリダ産
+  aliases:
+    - フロリダオレンジ
+    - オレンジ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 国産みかんとは異なり、輸入オレンジとして青果コーナーに並んでいます。
+    - 果汁が多くジュース用に適しています。
+zh-CN:
+  name: 橙子，生，佛罗里达州产
+  aliases:
+    - 佛罗里达橙
+    - 鲜橙
+    - 甜橙
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在大型超市的水果区可找到进口美国橙，也可在盒马、山姆等会员店选购。
+    - 佛罗里达橙汁水丰富，适合榨汁，也可直接食用。

@@ -1,0 +1,37 @@
+fdc_id: 174980
+slug: crackers-milk
+description: Crackers, milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - milk crackers
+    - cream crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack or cracker aisle; they are mild, slightly sweet
+      crackers made with milk.
+    - Common substitutes include butter crackers or saltines.
+ja-JP:
+  name: クラッカー、ミルク入り
+  aliases:
+    - ミルククラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クラッカー売り場で見つかります。
+    - バタークラッカーやソルトクラッカーで代用できます。
+zh-CN:
+  name: 饼干，牛奶味
+  aliases:
+    - 牛奶饼干
+    - 奶味苏打饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干区可以找到。
+    - 可用黄油饼干或苏打饼干代替。

@@ -1,0 +1,40 @@
+fdc_id: 169221
+slug: cowpeas-young-pods-with-seeds-cooked-boiled-drained-without-salt
+description: Cowpeas, young pods with seeds, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - black-eyed pea pods
+    - young cowpea pods
+    - field pea pods
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Young cowpea pods with seeds are rarely found in mainstream supermarkets;
+      try Asian or African grocery stores, or farmers markets in the Southern
+      US.
+    - Snap beans or green beans can substitute in many recipes.
+ja-JP:
+  name: ササゲ、若いさや（種子入り）、加熱調理済み、茹でて水切り、食塩不使用
+  aliases:
+    - ササゲのさや
+    - 三尺ささげ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店や一部の大型輸入スーパーで入手できることがありますが、流通は限られています。
+    - インゲンマメで代用可能です。
+zh-CN:
+  name: 豇豆，嫩豆荚（含豆粒），煮熟，沥水，不加盐
+  aliases:
+    - 嫩豇豆
+    - 豆角（带豆）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜嫩豇豆在各大超市蔬菜区及菜市场均可购买，夏秋季节较为常见。
+    - 可用四季豆或扁豆代替。

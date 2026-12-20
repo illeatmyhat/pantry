@@ -1,0 +1,42 @@
+fdc_id: 169371
+slug: dock-cooked-boiled-drained-with-salt
+description: Dock, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sorrel
+    - sour dock
+    - curly dock
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Dock (Rumex species) is rarely sold in mainstream supermarkets; look for
+      it at farmers markets, foraging specialty shops, or stores catering to
+      Eastern European or Middle Eastern communities.
+    - Sorrel is the closest widely available substitute and can be found in
+      well-stocked produce sections.
+ja-JP:
+  name: ギシギシ（スイバ類）、調理済み、茹でて水切り、塩あり
+  aliases:
+    - スイバ
+    - ギシギシ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 日本の一般的なスーパーではほとんど流通しておらず、自然食品店や一部の輸入食材店で入手できることがあります。
+    - 代替品としてはスイバ（ソレル）が近い風味で、一部の専門店や農産物直売所で見つかることがあります。
+zh-CN:
+  name: 酸模，烹熟，水煮沥水，加盐
+  aliases:
+    - 酸模
+    - 野菠菜
+    - 羊蹄
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 酸模在普通超市较难购买，可在部分农贸市场、野菜摊位或专营野生蔬菜的店铺找到。
+    - 菠菜可作为烹饪中的替代品，风味有所不同但用途相近。

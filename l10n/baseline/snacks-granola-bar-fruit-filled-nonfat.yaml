@@ -1,0 +1,41 @@
+fdc_id: 168861
+slug: snacks-granola-bar-fruit-filled-nonfat
+description: Snacks, granola bar, fruit-filled, nonfat
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - fruit-filled granola bar
+    - nonfat granola bar
+    - low-fat granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cereal bar aisle alongside other granola and cereal
+      bars.
+    - A good substitute for traditional granola bars if you're reducing fat
+      intake.
+ja-JP:
+  name: スナック、グラノーラバー、フルーツフィリング入り、ノンファット
+  aliases:
+    - グラノーラバー
+    - フルーツグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入食品コーナーや大型スーパーのお菓子売り場で見つかることがあります。
+    - 日本ではフルーツ入りシリアルバーが代替品として利用できます。
+zh-CN:
+  name: 零食，格兰诺拉棒，含水果馅，无脂
+  aliases:
+    - 格兰诺拉棒
+    - 水果燕麦棒
+    - 无脂麦片棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或进口食品区可以找到类似产品。
+    - 也可在大型连锁超市的麦片棒货架上寻找替代品。

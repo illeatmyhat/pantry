@@ -1,0 +1,38 @@
+fdc_id: 171714
+slug: breadfruit-raw
+description: Breadfruit, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - breadfruit
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at Caribbean, Pacific Islander, or Asian specialty grocery
+      stores, especially in tropical-food markets.
+    - Jackfruit is sometimes used as a substitute for a similar starchy texture,
+      though the flavor differs.
+ja-JP:
+  name: パンノキの実、生
+  aliases:
+    - パンフルーツ
+    - ブレッドフルーツ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うアジア系スーパーや国際色豊かな専門店で見つかることがあります。
+    - 代替品としてジャックフルーツが近い食感を持っています。
+zh-CN:
+  name: 面包果，生
+  aliases:
+    - 面包树果
+    - 面包果实
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 可在进口超市或东南亚食材专卖店的热带水果区找到。
+    - 口感与菠萝蜜（未熟）相似，必要时可作为替代食材。

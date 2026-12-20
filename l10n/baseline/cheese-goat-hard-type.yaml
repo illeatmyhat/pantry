@@ -1,0 +1,39 @@
+fdc_id: 172197
+slug: cheese-goat-hard-type
+description: Cheese, goat, hard type
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - hard goat cheese
+    - aged goat cheese
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Hard aged goat cheese is more commonly found at cheese shops, specialty
+      grocers, or well-stocked deli counters than at regular supermarkets.
+    - Fresh goat cheese (chèvre) is widely available, but the hard-aged variety
+      may require a trip to a cheese or specialty shop.
+ja-JP:
+  name: チーズ、ヤギ、ハードタイプ
+  aliases:
+    - ハードゴートチーズ
+    - 熟成ヤギチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店やデパ地下のチーズコーナーで取り扱いがあります。
+    - フレッシュタイプのゴートチーズより流通量が少ないため、専門店での購入が確実です。
+zh-CN:
+  name: 奶酪，山羊奶，硬质
+  aliases:
+    - 硬质山羊奶酪
+    - 陈年羊奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 硬质山羊奶酪在普通超市较难找到，建议前往进口超市或会员制商店的奶酪专区选购。
+    - 软质新鲜山羊奶酪相对易得，但硬质陈年款通常需要在进口食品店或线上渠道购买。

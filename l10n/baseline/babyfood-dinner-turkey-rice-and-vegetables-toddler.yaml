@@ -1,0 +1,36 @@
+fdc_id: 172286
+slug: babyfood-dinner-turkey-rice-and-vegetables-toddler
+description: Babyfood, dinner, turkey, rice, and vegetables, toddler
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - toddler turkey and rice dinner
+    - baby food turkey dinner
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby and toddler food aisle with jarred and pouch meals.
+ja-JP:
+  name: ベビーフード、ディナー、七面鳥・米・野菜、幼児用
+  aliases:
+    - ベビーフード
+    - 幼児用ディナー
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 七面鳥入りの製品は少なく、輸入品や通販で探すと見つかりやすいです。
+zh-CN:
+  name: 婴儿食品，正餐，火鸡、米饭和蔬菜，幼儿用
+  aliases:
+    - 幼儿辅食
+    - 婴儿火鸡米饭餐
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内超市的火鸡口味辅食很少见，多通过进口超市或跨境电商购买。
+    - 可用鸡肉米饭蔬菜口味的辅食替代。

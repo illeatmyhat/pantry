@@ -1,0 +1,38 @@
+fdc_id: 168501
+slug: beans-pinto-immature-seeds-frozen-cooked-boiled-drained-with-salt
+description: Beans, pinto, immature seeds, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen pinto beans
+    - pinto beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen vegetable aisle; sold as shelled immature pinto beans,
+      distinct from dried or canned pintos.
+    - Mature canned or dried pinto beans can substitute in most recipes, though
+      texture will differ.
+ja-JP:
+  name: インゲン豆（ピント豆）、未熟種子、冷凍、調理済み、茹で、水切り、塩味
+  aliases:
+    - ピント豆（冷凍）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 日本では未熟なピント豆の冷凍品はほとんど流通しておらず、輸入食材店やオンラインでの購入が現実的です。
+    - 代替品として、冷凍のえだまめや冷凍のいんげん豆が使えることがあります。
+zh-CN:
+  name: 斑豆（花豆），未成熟种子，冷冻，煮熟，沥干，加盐
+  aliases:
+    - 冷冻斑豆
+    - 花豆
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内超市较少见冷冻未成熟斑豆，可在进口超市或跨境电商平台购买。
+    - 可用冷冻毛豆或冷冻四季豆作为替代品。

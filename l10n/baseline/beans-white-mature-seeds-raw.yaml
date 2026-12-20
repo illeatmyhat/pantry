@@ -1,0 +1,38 @@
+fdc_id: 175202
+slug: beans-white-mature-seeds-raw
+description: Beans, white, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - white beans
+    - navy beans
+    - cannellini beans
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Find them in the dry beans aisle alongside other dried legumes; canned
+      versions are also widely available if you want a shortcut.
+    - Great White Northern beans or cannellini can substitute in most recipes.
+ja-JP:
+  name: インゲン豆、白色、成熟種子、乾燥
+  aliases:
+    - 白インゲン豆
+    - 白いんげん
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥豆コーナーや輸入食材コーナーで見つかります。国産の白花豆や手亡豆が代替品として使えます。
+zh-CN:
+  name: 菜豆，白色，成熟种子，生
+  aliases:
+    - 白芸豆
+    - 白腰豆
+    - 白豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市杂粮区或干货区有售，部分地区也可在农贸市场购买。

@@ -1,0 +1,37 @@
+fdc_id: 169902
+slug: quail-cooked-total-edible
+description: Quail, cooked, total edible
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - quail
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Whole quail is sold at butcher shops, gourmet grocers, and some
+      well-stocked supermarkets; often found frozen.
+    - Game bird specialty suppliers also sell it online.
+ja-JP:
+  name: ウズラ、加熱調理済み、可食部全体
+  aliases:
+    - うずら肉
+    - ウズラ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 丸ごとのウズラ肉は精肉専門店や高級スーパー、輸入食材店で扱われ、冷凍で売られることが多いです。
+    - 通販でジビエ・鳥肉専門店から入手できます。
+zh-CN:
+  name: 鹌鹑，熟制，全部可食部分
+  aliases:
+    - 鹌鹑肉
+    - 乳鹌鹑
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 整只鹌鹑常见于大型超市冻品区、菜市场禽类摊位或网上生鲜店。
+    - 若本地超市没有，可在生鲜电商搜索冷冻鹌鹑。

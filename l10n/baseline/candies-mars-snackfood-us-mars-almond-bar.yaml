@@ -1,0 +1,32 @@
+fdc_id: 167994
+slug: candies-mars-snackfood-us-mars-almond-bar
+description: Candies, MARS SNACKFOOD US, MARS Almond Bar
+category: Sweets
+brand: MARS
+en-US:
+  aliases:
+    - Mars Almond Bar
+    - Mars bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle with other chocolate bars.
+ja-JP:
+  name: キャンディ類、マーズ・スナックフード US、マーズ アーモンドバー
+  aliases:
+    - マーズ アーモンドバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本では一般的に流通していないため、輸入食品店や通販で探す必要がある。
+zh-CN:
+  name: 糖果，玛氏零食美国，玛氏杏仁巧克力棒
+  aliases:
+    - 玛氏杏仁巧克力棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 国内一般超市少见，多需通过进口商店或跨境电商购买。

@@ -1,0 +1,41 @@
+fdc_id: 174815
+slug: alcoholic-beverage-distilled-all-gin-rum-vodka-whiskey-80-proof
+description: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - 80-proof spirits
+    - liquor
+    - distilled spirits
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or a dedicated liquor store depending on your
+      state's laws.
+    - Covers gin, rum, vodka, and whiskey all at 80 proof (40% ABV).
+ja-JP:
+  name: アルコール飲料、蒸留酒、全種類（ジン、ラム、ウォッカ、ウイスキー）、80プルーフ
+  aliases:
+    - 蒸留酒
+    - スピリッツ
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーや酒屋のアルコール売り場で購入できます。
+    - ジン・ラム・ウォッカ・ウイスキーすべて80プルーフ（アルコール度数40%）が該当します。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，所有种类（金酒、朗姆酒、伏特加、威士忌），80普鲁夫
+  aliases:
+    - 蒸馏酒
+    - 烈酒
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市均设有酒水区，可购买各类蒸馏酒。
+    - 涵盖金酒、朗姆酒、伏特加及威士忌，酒精度数均为40%（80普鲁夫）。

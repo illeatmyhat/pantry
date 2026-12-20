@@ -1,0 +1,36 @@
+fdc_id: 173785
+slug: vitasoy-usa-organic-nasoya-tofu-plus-extra-firm
+description: Vitasoy USA Organic Nasoya, Tofu Plus Extra Firm
+category: Legumes and Legume Products
+brand: Vitasoy
+en-US:
+  aliases:
+    - extra firm tofu
+    - organic extra firm tofu
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found refrigerated in the produce or natural foods section of most
+      supermarkets.
+    - Nasoya Tofu Plus is enriched with calcium and vitamin D.
+ja-JP:
+  name: Vitasoy USA オーガニック Nasoya、豆腐プラス・超硬め
+  aliases:
+    - 木綿豆腐（超硬）
+    - エクストラファーム豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーの冷蔵コーナーで見つかる場合があります。国産の木綿豆腐で代用可能です。
+zh-CN:
+  name: Vitasoy美国有机Nasoya豆腐Plus特硬型
+  aliases:
+    - 特硬豆腐
+    - 有机特硬豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，国内市面上的老豆腐（北豆腐）可作为替代品。

@@ -1,0 +1,40 @@
+fdc_id: 172318
+slug: infant-formula-abbott-nutrition-similac-alimentum-advance-ready-to-feed-with-ara-and-dha
+description: Infant formula, ABBOTT NUTRITION, SIMILAC, ALIMENTUM, ADVANCE,
+  ready-to-feed, with ARA and DHA
+category: Baby Foods
+brand: Similac
+en-US:
+  aliases:
+    - Similac Alimentum ready-to-feed formula
+    - hypoallergenic baby formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with infant formulas; ready-to-feed comes in
+      bottles or cans.
+    - Specialty hypoallergenic formulas may be limited at smaller stores and
+      stocked at pharmacies.
+ja-JP:
+  name: 乳児用調製乳、ABBOTT NUTRITION、SIMILAC、ALIMENTUM、ADVANCE、そのまま飲用可、ARAおよびDHA配合
+  aliases:
+    - 液体ミルク
+    - 乳児用液体ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - このアレルギー対応の海外ブランド粉ミルク・液体ミルクは輸入品扱いで、通販での入手が現実的です。
+    - 国産の乳児用液体ミルクは一部のドラッグストアやスーパーのベビー用品売り場にあります。
+zh-CN:
+  name: 婴儿配方食品、雅培营养、SIMILAC（雅培）、ALIMENTUM、ADVANCE、即食型、添加ARA和DHA
+  aliases:
+    - 雅培液态奶
+    - 深度水解婴儿配方液态奶
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这种进口深度水解即饮型配方奶通常通过跨境电商或母婴专卖店购买。
+    - 普通超市的婴儿区一般只有罐装奶粉，液态即食型较少见。

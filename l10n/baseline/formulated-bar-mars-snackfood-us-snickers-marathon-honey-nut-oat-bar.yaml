@@ -1,0 +1,35 @@
+fdc_id: 173134
+slug: formulated-bar-mars-snackfood-us-snickers-marathon-honey-nut-oat-bar
+description: Formulated bar, MARS SNACKFOOD US, SNICKERS MARATHON Honey Nut Oat Bar
+category: Snacks
+brand: SNICKERS MARATHON
+en-US:
+  aliases:
+    - Snickers Marathon honey nut oat bar
+    - energy bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the snack or nutrition bar aisle; this line is discontinued, so
+      any granola or protein bar works as a substitute.
+ja-JP:
+  name: 成形バー、MARS SNACKFOOD US、SNICKERS MARATHON ハニーナッツ・オートバー
+  aliases:
+    - エナジーバー
+    - シリアルバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本では入手困難なため輸入食品店か通販で。代わりに国内のグラノーラバーやプロテインバーが使えます。
+zh-CN:
+  name: 配方能量棒、MARS SNACKFOOD US、SNICKERS MARATHON 蜂蜜坚果燕麦棒
+  aliases:
+    - 能量棒
+    - 燕麦棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 国内难以买到，可通过进口超市或跨境电商购买；可用国产麦片棒或蛋白棒替代。

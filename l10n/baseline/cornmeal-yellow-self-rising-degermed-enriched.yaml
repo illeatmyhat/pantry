@@ -1,0 +1,38 @@
+fdc_id: 168870
+slug: cornmeal-yellow-self-rising-degermed-enriched
+description: Cornmeal, yellow, self-rising, degermed, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - self-rising cornmeal
+    - yellow cornmeal mix
+    - degermed cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near flour and other cornmeal products.
+    - Degermed means the germ has been removed for longer shelf life; not the
+      same as whole-grain cornmeal.
+ja-JP:
+  name: コーンミール、黄色、ベーキングパウダー入り、胚芽除去、強化
+  aliases:
+    - セルフライジングコーンミール
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 代替品として、コーンミールにベーキングパウダーと塩を加えることで近い効果が得られます。
+zh-CN:
+  name: 玉米面，黄色，自发粉，去胚，强化
+  aliases:
+    - 自发玉米粉
+    - 黄玉米面粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市不常备，可在进口超市或跨境电商平台购买。
+    - 可用普通玉米粉加泡打粉和盐自制替代。

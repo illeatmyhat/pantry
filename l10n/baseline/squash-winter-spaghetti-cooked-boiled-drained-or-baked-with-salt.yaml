@@ -1,0 +1,40 @@
+fdc_id: 170539
+slug: squash-winter-spaghetti-cooked-boiled-drained-or-baked-with-salt
+description: Squash, winter, spaghetti, cooked, boiled, drained, or baked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - spaghetti squash
+    - vegetable spaghetti
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find whole spaghetti squash in the produce section year-round in most
+      supermarkets.
+    - Once cooked, the flesh pulls into noodle-like strands; no substitute truly
+      replicates the texture, but zucchini noodles are a common swap.
+ja-JP:
+  name: 冬カボチャ、スパゲッティスクワッシュ、加熱済み（茹でて水切り、または焼き）、塩あり
+  aliases:
+    - スパゲッティスクワッシュ
+    - そうめんかぼちゃ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や一部の大型スーパーの野菜売り場で取り扱いがある場合があります。
+    - 国産の「そうめんかぼちゃ（金糸瓜）」が類似した食感の代替品として使えます。
+zh-CN:
+  name: 冬南瓜、意大利面南瓜、熟制（水煮沥干或烤制）、加盐
+  aliases:
+    - 金丝瓜
+    - 搅丝瓜
+    - 面条南瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在大型超市蔬菜区或农贸市场可购买到金丝瓜（搅丝瓜），秋冬季节较为常见。
+    - 煮熟后用叉子刮出丝状果肉，可作为低碳主食替代品。

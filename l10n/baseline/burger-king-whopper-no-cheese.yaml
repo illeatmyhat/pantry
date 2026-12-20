@@ -1,0 +1,27 @@
+fdc_id: 170727
+slug: burger-king-whopper-no-cheese
+description: BURGER KING, WHOPPER, no cheese
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Whopper
+    - Whopper no cheese
+  errand: null
+  notes:
+    - This is a fast-food menu item, ordered at Burger King restaurants.
+ja-JP:
+  name: バーガーキング、ワッパー、チーズなし
+  aliases:
+    - ワッパー
+  errand: null
+  notes:
+    - バーガーキングの店舗で注文するファストフードメニューです。
+zh-CN:
+  name: 汉堡王、皇堡、不加奶酪
+  aliases:
+    - 皇堡
+    - 华堡
+  errand: null
+  notes:
+    - 这是汉堡王餐厅的快餐菜单产品，需在门店点餐。

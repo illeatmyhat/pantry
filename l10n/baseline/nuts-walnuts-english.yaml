@@ -1,0 +1,40 @@
+fdc_id: 170187
+slug: nuts-walnuts-english
+description: Nuts, walnuts, english
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - walnuts
+    - English walnuts
+    - California walnuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nut aisle or bulk bins; also stocked in the baking
+      section.
+    - Persian/English walnuts are the standard variety sold in US supermarkets.
+ja-JP:
+  name: ナッツ、クルミ、イングリッシュ（ペルシャ）クルミ
+  aliases:
+    - クルミ
+    - 胡桃
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのナッツ・乾物コーナーで販売されています。
+    - 製菓材料コーナーにも置かれていることがあります。
+zh-CN:
+  name: 坚果，核桃，英国核桃（普通核桃）
+  aliases:
+    - 核桃
+    - 胡桃
+    - 鲜核桃
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市干货区或零食区均有销售，也可在烘焙材料区找到。
+    - 市面上最常见的即为此品种，无需特别区分。

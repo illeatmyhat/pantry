@@ -1,0 +1,36 @@
+fdc_id: 172369
+slug: margarine-industrial-soy-and-partially-hydrogenated-soy-oil-use-for-baking-sauces-and-candy
+description: Margarine, industrial, soy and partially hydrogenated soy oil, use
+  for baking, sauces and candy
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - industrial margarine
+    - baking margarine
+    - commercial margarine
+  errand: null
+  notes:
+    - This is a foodservice/industrial product sold in bulk to commercial
+      bakeries and confectioners, not typically available at retail
+      supermarkets.
+    - Home bakers can substitute regular stick margarine or shortening found in
+      the baking aisle of any supermarket.
+ja-JP:
+  name: マーガリン、業務用、大豆油および部分水素添加大豆油使用、製パン・ソース・菓子製造向け
+  aliases:
+    - 業務用マーガリン
+    - 製菓用マーガリン
+  errand: null
+  notes:
+    - 主に食品製造業者や菓子・製パン業者向けの業務用製品であり、一般のスーパーでは販売されていません。
+    - 家庭での代用品としては、スーパーのバター・マーガリン売り場で購入できる一般的なマーガリンやショートニングが使えます。
+zh-CN:
+  name: 人造黄油，工业用，大豆油及部分氢化大豆油，用于烘焙、酱料及糖果制作
+  aliases:
+    - 工业用人造黄油
+    - 烘焙专用起酥油
+  errand: null
+  notes:
+    - 此为工业/餐饮业专用产品，通常以大包装形式供应给食品加工厂或烘焙商，普通超市不销售。
+    - 家庭烘焙可在超市烘焙区购买普通人造黄油或起酥油代替。

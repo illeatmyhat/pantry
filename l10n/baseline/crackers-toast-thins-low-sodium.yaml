@@ -1,0 +1,40 @@
+fdc_id: 171854
+slug: crackers-toast-thins-low-sodium
+description: Crackers, toast thins, low sodium
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toast thins
+    - thin crackers
+    - low sodium crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the crackers/snacks aisle alongside other low-sodium or specialty
+      cracker varieties.
+    - Regular toast thins can substitute if sodium content is not a concern.
+ja-JP:
+  name: クラッカー、トーストシン、低ナトリウム
+  aliases:
+    - トーストシン
+    - 薄焼きクラッカー
+    - 減塩クラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 減塩タイプの薄焼きクラッカーは国内スーパーでは入手が難しいことがあります。
+zh-CN:
+  name: 饼干，薄烤片，低钠
+  aliases:
+    - 低钠薄脆饼干
+    - 薄烤饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低钠版薄烤片在普通超市较难找到，可前往进口超市或会员店选购。
+    - 普通薄脆饼干可作为替代，但需注意钠含量较高。

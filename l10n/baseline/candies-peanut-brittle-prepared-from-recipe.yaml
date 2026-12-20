@@ -1,0 +1,40 @@
+fdc_id: 169586
+slug: candies-peanut-brittle-prepared-from-recipe
+description: Candies, peanut brittle, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - peanut brittle
+    - peanut candy
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Find it in the candy aisle, especially around holidays; some bakeries and
+      farmers markets also sell homemade versions.
+    - You can make it at home with sugar, corn syrup, butter, and roasted
+      peanuts.
+ja-JP:
+  name: キャンディ、ピーナッツブリトル、手作りレシピによる調製品
+  aliases:
+    - ピーナッツブリトル
+    - ピーナッツキャンディ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入菓子店やオンラインショップで見つかることがあります。
+    - 自家製する場合は、砂糖・水飴・バター・ローストピーナッツで作れます。
+zh-CN:
+  name: 糖果，花生糖，家庭食谱自制
+  aliases:
+    - 花生糖
+    - 花生脆糖
+    - 花生酥糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或糖果区通常有袋装花生糖出售，也可在糕点店购买。
+    - 各地叫法不同，也常见于年货礼盒中。

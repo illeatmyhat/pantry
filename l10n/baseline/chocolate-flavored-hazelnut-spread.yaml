@@ -1,0 +1,40 @@
+fdc_id: 168000
+slug: chocolate-flavored-hazelnut-spread
+description: Chocolate-flavored hazelnut spread
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate hazelnut spread
+    - hazelnut spread
+    - chocolate hazelnut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near peanut butter and jams in most supermarkets.
+    - Nutella is the dominant brand, but store-brand versions are widely
+      available.
+ja-JP:
+  name: チョコレート風味のヘーゼルナッツスプレッド
+  aliases:
+    - チョコレートヘーゼルナッツスプレッド
+    - ヘーゼルナッツチョコスプレッド
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - ジャムやピーナッツバターの近くに置かれていることが多い。
+    - 大型スーパーや輸入食品店でも入手できる。
+zh-CN:
+  name: 巧克力味榛子酱
+  aliases:
+    - 榛子巧克力酱
+    - 能多益
+    - 榛果可可酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常陈列在果酱或花生酱货架附近。
+    - 大型超市及进口食品超市均有售。

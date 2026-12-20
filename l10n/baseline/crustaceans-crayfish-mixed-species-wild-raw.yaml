@@ -1,0 +1,40 @@
+fdc_id: 174206
+slug: crustaceans-crayfish-mixed-species-wild-raw
+description: Crustaceans, crayfish, mixed species, wild, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - crayfish
+    - crawfish
+    - crawdads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most common at seafood counters, especially in the South during spring
+      crawfish season.
+    - Often sold live by the pound or as frozen tails.
+ja-JP:
+  name: 甲殻類、ザリガニ、混合種、天然、生
+  aliases:
+    - ザリガニ
+    - クレイフィッシュ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本の一般的なスーパーではほぼ扱いがなく、通販や専門業者での取り寄せが現実的です。
+    - 代替として小型のエビ類が使えます。
+zh-CN:
+  name: 甲壳类，小龙虾，混合品种，野生，生
+  aliases:
+    - 小龙虾
+    - 小龙虾
+    - 淡水龙虾
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 活体小龙虾多见于水产市场或大型超市的鲜活水产区，旺季在夏季。
+    - 也可在生鲜电商购买冷冻小龙虾或虾尾。

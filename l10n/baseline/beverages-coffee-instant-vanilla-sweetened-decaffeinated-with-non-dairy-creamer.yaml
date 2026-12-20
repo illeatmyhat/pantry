@@ -1,0 +1,42 @@
+fdc_id: 174154
+slug: beverages-coffee-instant-vanilla-sweetened-decaffeinated-with-non-dairy-creamer
+description: Beverages, coffee, instant, vanilla, sweetened, decaffeinated, with
+  non dairy creamer
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant vanilla coffee
+    - decaf vanilla instant coffee
+    - sweetened vanilla coffee mix
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the coffee aisle alongside other instant coffee mixes and
+      flavored packets.
+    - Look for single-serve packets or small jars labeled decaf vanilla or
+      vanilla latte mix.
+ja-JP:
+  name: 飲料、コーヒー、インスタント、バニラ、加糖、デカフェ、ノンデイリークリーマー入り
+  aliases:
+    - バニラインスタントコーヒー
+    - デカフェバニラコーヒーミックス
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのコーヒー・紅茶売り場でインスタントコーヒーコーナーをご確認ください。
+    - スティックタイプや瓶入りのフレーバーインスタントコーヒーとして販売されていることが多いです。
+zh-CN:
+  name: 饮料、咖啡、速溶、香草味、加糖、脱咖啡因、含植脂末
+  aliases:
+    - 速溶香草咖啡
+    - 脱因香草咖啡粉
+    - 香草咖啡伴侣
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市咖啡/冲调饮料区可找到，通常与其他速溶咖啡摆放在一起。
+    - 也可在电商平台搜索'脱因速溶香草咖啡'购买。

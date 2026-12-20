@@ -1,0 +1,35 @@
+fdc_id: 172954
+slug: sausage-polish-pork-and-beef-smoked
+description: Sausage, Polish, pork and beef, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - smoked kielbasa
+    - Polish sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found near other smoked sausages and hot dogs in the refrigerated meat
+      case.
+ja-JP:
+  name: ソーセージ、ポーランド風、豚肉と牛肉、スモーク
+  aliases:
+    - ポーリッシュソーセージ
+    - ケルバサ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食品店や大型スーパーの加工肉コーナーで見つかる場合がある。
+zh-CN:
+  name: 香肠，波兰式，猪肉和牛肉，烟熏
+  aliases:
+    - 波兰烟熏香肠
+    - 波兰香肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市的冷藏加工肉区可找到，普通超市少见。

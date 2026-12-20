@@ -1,0 +1,41 @@
+fdc_id: 171566
+slug: gravy-chicken-canned-or-bottled-ready-to-serve
+description: Gravy, chicken, canned or bottled, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - canned chicken gravy
+    - jarred chicken gravy
+    - ready-to-serve chicken gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments or canned goods aisle near other gravies and
+      sauces.
+    - Can substitute with homemade chicken gravy or chicken broth thickened with
+      cornstarch.
+ja-JP:
+  name: グレービーソース、チキン、缶または瓶入り、そのまま使用可能
+  aliases:
+    - チキングレービー
+    - チキングレービーソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどの大型店で見つかることがあります。
+    - 代替品として、市販のチキンブイヨンにコーンスターチを加えてとろみをつける方法があります。
+zh-CN:
+  name: 肉汁酱，鸡肉味，罐装或瓶装，即食
+  aliases:
+    - 鸡肉肉汁酱
+    - 即食鸡肉汁
+    - 鸡汁酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型会员店（如山姆会员店）的进口调味品区可以找到。
+    - 也可用鸡汤加玉米淀粉自制替代品。

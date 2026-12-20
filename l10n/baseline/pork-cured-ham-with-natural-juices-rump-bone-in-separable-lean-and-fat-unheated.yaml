@@ -1,0 +1,39 @@
+fdc_id: 168344
+slug: pork-cured-ham-with-natural-juices-rump-bone-in-separable-lean-and-fat-unheated
+description: Pork, cured, ham with natural juices, rump, bone-in, separable lean
+  and fat, unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - bone-in ham
+    - ham roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found refrigerated near other cured pork and hams.
+    - '"With natural juices" hams are common; ask the meat counter for a bone-in
+      rump (sirloin) portion.'
+ja-JP:
+  name: 豚肉、塩漬け、肉汁入りハム、ランプ、骨付き、赤身と脂身、加熱前
+  aliases:
+    - 骨付きハム
+    - ハムブロック
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉またはハム・ソーセージ売り場の冷蔵コーナーにあります。
+    - 骨付きの大きな塊は入手しにくい場合があり、輸入食品店や精肉店での取り寄せが確実です。
+zh-CN:
+  name: 猪肉，腌制，带天然肉汁火腿，臀部（后腿上段），带骨，瘦肉与肥肉，未加热
+  aliases:
+    - 带骨火腿
+    - 火腿块
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 普通超市多见切片火腿，整块带骨火腿常需在进口超市或会员店购买。
+    - 可向肉档或熟食柜台询问整块腌制火腿。

@@ -1,0 +1,39 @@
+fdc_id: 172908
+slug: soup-chicken-gumbo-canned-prepared-with-equal-volume-water
+description: Soup, chicken gumbo, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken gumbo soup
+    - canned chicken gumbo
+    - chicken gumbo
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal volume of water before
+      serving.
+    - Less common than other canned soups; check a well-stocked supermarket or
+      order online if unavailable locally.
+ja-JP:
+  name: スープ、チキンガンボ、缶詰、同量の水で希釈調理済み
+  aliases:
+    - チキンガンボスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内での流通は限られており、見つからない場合はネット通販をご利用ください。
+zh-CN:
+  name: 汤，鸡秋葵浓汤，罐装，加等量水调制
+  aliases:
+    - 鸡肉秋葵汤
+    - 罐装鸡肉秋葵汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类美式罐头汤在国内普通超市较难找到，可在进口超市或跨境电商平台购买。
+    - 秋葵鸡汤在国内流通有限，网购是较为便捷的选择。

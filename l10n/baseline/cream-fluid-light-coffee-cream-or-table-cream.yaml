@@ -1,0 +1,40 @@
+fdc_id: 170857
+slug: cream-fluid-light-coffee-cream-or-table-cream
+description: Cream, fluid, light (coffee cream or table cream)
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - light cream
+    - coffee cream
+    - table cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near milk and heavy cream.
+    - Half-and-half is a widely available substitute with slightly lower fat
+      content.
+ja-JP:
+  name: クリーム、液体、ライト（コーヒークリームまたはテーブルクリーム）
+  aliases:
+    - ライトクリーム
+    - コーヒークリーム
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 一般的なスーパーでは取り扱いが少なく、輸入食品店や大型スーパーの乳製品売り場で見つかることがあります。
+    - 代替品として生クリーム（乳脂肪分18〜30%）を水や牛乳で薄めて使う方法もあります。
+zh-CN:
+  name: 奶油，液态，淡奶油（咖啡奶油或餐桌奶油）
+  aliases:
+    - 淡奶油
+    - 咖啡奶油
+    - 稀奶油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市的乳制品区可找到，通常与牛奶、鲜奶油摆放在一起。
+    - 脂肪含量介于牛奶和动物性鲜奶油之间，不可与植脂奶油混淆。

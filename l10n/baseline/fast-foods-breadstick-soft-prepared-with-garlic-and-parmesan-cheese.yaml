@@ -1,0 +1,30 @@
+fdc_id: 170788
+slug: fast-foods-breadstick-soft-prepared-with-garlic-and-parmesan-cheese
+description: Fast foods, breadstick, soft, prepared with garlic and parmesan cheese
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - garlic breadstick
+    - garlic parmesan breadstick
+  errand: null
+  notes:
+    - This is a fast-food/restaurant menu item, not a retail product.
+    - For a store version, look for frozen or bakery garlic breadsticks instead.
+ja-JP:
+  name: ファストフード、ブレッドスティック、ソフト、ガーリックとパルメザンチーズ入り
+  aliases:
+    - ガーリックブレッドスティック
+  errand: null
+  notes:
+    - これはファストフード店のメニュー品で、小売販売されていません。
+    - 代用には冷凍やパン売り場のガーリックブレッドを探してください。
+zh-CN:
+  name: 快餐，面包棒，软质，加大蒜和帕尔马干酪制作
+  aliases:
+    - 蒜香面包棒
+    - 蒜香芝士面包棒
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，零售店不出售。
+    - 若想自购，可在面包房或冷冻区找蒜香面包替代。

@@ -1,0 +1,41 @@
+fdc_id: 173970
+slug: beef-australian-imported-grass-fed-loin-top-loin-steak-roast-boneless-separable-lean-only-raw
+description: Beef, Australian, imported, grass-fed, loin, top loin steak/roast,
+  boneless, separable lean only, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - grass-fed strip steak
+    - Australian top loin steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for grass-fed strip/New York strip in the beef case;
+      Australian-imported grass-fed labels are common at larger supermarkets.
+    - Trim off external fat to match the lean-only spec.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、牧草飼育、ロイン、トップロインステーキ／ロースト、骨なし、赤身のみ、生
+  aliases:
+    - オージービーフ
+    - サーロインステーキ用
+    - 牧草牛
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - スーパーの牛肉売り場でオージービーフのサーロイン・ロースとして入手できます。
+    - 赤身のみの規格に合わせて外側の脂を切り落としてください。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，草饲，腰部，西冷牛排／烤肉用，去骨，仅瘦肉，生
+  aliases:
+    - 草饲牛排
+    - 西冷牛排
+    - 澳洲牛肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 大型超市或进口超市的牛肉冷柜常见澳洲草饲西冷。
+    - 按仅瘦肉规格食用时去掉外层脂肪。

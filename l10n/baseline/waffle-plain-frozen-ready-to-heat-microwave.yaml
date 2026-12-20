@@ -1,0 +1,38 @@
+fdc_id: 167519
+slug: waffle-plain-frozen-ready-to-heat-microwave
+description: Waffle, plain, frozen, ready-to-heat, microwave
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen waffle
+    - toaster waffle
+    - microwave waffle
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast section alongside pancakes and French toast
+      sticks.
+    - Most brands are also suitable for toasting despite the microwave label.
+ja-JP:
+  name: ワッフル、プレーン、冷凍、加熱調理済み、電子レンジ対応
+  aliases:
+    - 冷凍ワッフル
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあることが多いです。
+    - 国内スーパーではあまり見かけないため、オンラインでも購入可能です。
+zh-CN:
+  name: 华夫饼，原味，冷冻，即热型，微波炉适用
+  aliases:
+    - 冷冻华夫饼
+    - 速热华夫饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市的冷冻早餐区可找到，通常与冷冻面包、松饼等放在一起。
+    - 也可用烤面包机加热，效果更脆。

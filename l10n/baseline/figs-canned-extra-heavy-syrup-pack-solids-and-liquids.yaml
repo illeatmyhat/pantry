@@ -1,0 +1,38 @@
+fdc_id: 173025
+slug: figs-canned-extra-heavy-syrup-pack-solids-and-liquids
+description: Figs, canned, extra heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned figs in heavy syrup
+    - figs in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle alongside peaches and pears.
+    - Fresh or dried figs can substitute in recipes if you adjust for sweetness
+      and liquid.
+ja-JP:
+  name: イチジク、缶詰、特別濃厚シロップ漬け、固形分および液汁込み
+  aliases:
+    - いちじく缶詰
+    - シロップ漬けいちじく
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食材店や大型スーパーの缶詰コーナーで見つかることがあります。
+    - 国内ではいちじくの缶詰は流通が少ないため、ドライいちじくや桃の缶詰で代用することも可能です。
+zh-CN:
+  name: 无花果，罐装，超重糖浆，固体和液体
+  aliases:
+    - 糖水无花果罐头
+    - 无花果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与其他糖水水果罐头摆放在一起。
+    - 若购买困难，可用新鲜无花果或干无花果替代，需相应调整食谱中的糖量。

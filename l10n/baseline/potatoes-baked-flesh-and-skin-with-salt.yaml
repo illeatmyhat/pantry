@@ -1,0 +1,39 @@
+fdc_id: 170111
+slug: potatoes-baked-flesh-and-skin-with-salt
+description: Potatoes, baked, flesh and skin, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato
+    - baked russet potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy raw potatoes in the produce section and bake at home; russet varieties
+      are the classic choice.
+    - Pre-baked potatoes are occasionally found in the deli or hot bar.
+ja-JP:
+  name: じゃがいも、焼き（オーブン焼き）、果肉と皮、塩あり
+  aliases:
+    - ベイクドポテト
+    - 焼きじゃがいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のじゃがいもを青果コーナーで購入し、自宅でオーブン焼きにします。
+    - 男爵やメークインなど一般的な品種で代用できます。
+zh-CN:
+  name: 土豆，烤制，含皮，加盐
+  aliases:
+    - 烤土豆
+    - 烤马铃薯
+    - 焗土豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买生土豆，在家烤制即可；常见品种如黄心土豆或普通土豆均可。
+    - 部分超市熟食区也有现成烤土豆出售。

@@ -1,0 +1,35 @@
+fdc_id: 169149
+slug: pork-cured-ham-water-added-whole-boneless-separable-lean-only-unheated
+description: Pork, cured, ham -- water added, whole, boneless, separable lean only, unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - boneless ham
+    - whole ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold near the deli or packaged lunch meats; ask the deli counter for a
+      whole boneless ham.
+ja-JP:
+  name: 豚肉、塩漬け、ハム（加水）、ホール、骨なし、赤身のみ、未加熱
+  aliases:
+    - ボンレスハム
+    - ハムブロック
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉・ハムソーセージ売り場のブロックハムが該当します。
+zh-CN:
+  name: 猪肉，腌制，火腿——加水，整块，去骨，仅瘦肉，未加热
+  aliases:
+    - 去骨火腿
+    - 西式火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或熟食区可买到整块去骨火腿。

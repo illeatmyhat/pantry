@@ -1,0 +1,35 @@
+fdc_id: 173020
+slug: cereals-ready-to-eat-post-honey-bunches-of-oats-with-cinnamon-bunches
+description: Cereals ready-to-eat, POST HONEY BUNCHES OF OATS with cinnamon bunches
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - Honey Bunches of Oats Cinnamon
+    - cinnamon Honey Bunches of Oats
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられるタイプ）、ポスト ハニーバンチズ オブ オーツ、シナモンバンチ入り
+  aliases:
+    - ハニーバンチズ オブ オーツ
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 米国系シリアルのため輸入食品店や通販で探すのが確実。
+    - 国産のグラノーラやコーンフレークで代用できる。
+zh-CN:
+  name: 即食谷物，POST 蜂蜜燕麦脆，含肉桂脆块
+  aliases:
+    - 蜂蜜燕麦脆
+    - 肉桂麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 美国进口麦片，多在进口超市或跨境电商购买。
+    - 可用国产燕麦片或玉米片替代。

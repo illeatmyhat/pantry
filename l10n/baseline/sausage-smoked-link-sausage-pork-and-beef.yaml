@@ -1,0 +1,35 @@
+fdc_id: 174585
+slug: sausage-smoked-link-sausage-pork-and-beef
+description: Sausage, smoked link sausage, pork and beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - smoked sausage
+    - smoked link sausage
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the refrigerated meat case near hot dogs and other smoked
+      sausages.
+ja-JP:
+  name: ソーセージ、スモークリンクソーセージ、豚肉と牛肉
+  aliases:
+    - スモークソーセージ
+    - ウインナー
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉・ハムソーセージのチルドコーナーにあります。
+zh-CN:
+  name: 香肠，烟熏小香肠，猪肉和牛肉
+  aliases:
+    - 烟熏香肠
+    - 烟熏肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市冷藏的火腿肠和西式香肠区可以找到。

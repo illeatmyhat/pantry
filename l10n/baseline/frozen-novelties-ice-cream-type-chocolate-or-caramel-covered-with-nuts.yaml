@@ -1,0 +1,41 @@
+fdc_id: 168130
+slug: frozen-novelties-ice-cream-type-chocolate-or-caramel-covered-with-nuts
+description: Frozen novelties, ice cream type, chocolate or caramel covered, with nuts
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate-covered ice cream bar
+    - nut-covered ice cream bar
+    - caramel nut ice cream bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen novelties/ice cream bars section of any
+      supermarket.
+    - Common examples include chocolate-almond coated bars on a stick.
+ja-JP:
+  name: 冷凍菓子、アイスクリーム類、チョコレートまたはキャラメルコーティング、ナッツ入り
+  aliases:
+    - チョコアイスバー
+    - ナッツコーティングアイス
+    - チョコがけアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで販売されています。
+    - アーモンドチョココーティングのアイスバーなどが代表的です。
+zh-CN:
+  name: 冷冻甜品，冰淇淋类，巧克力或焦糖涂层，含坚果
+  aliases:
+    - 巧克力脆皮雪糕
+    - 坚果巧克力冰淇淋棒
+    - 巧克力坚果冰棍
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在各大超市冷冻食品区的雪糕/冰淇淋货柜中均可找到。
+    - 常见的有杏仁巧克力脆皮雪糕棒等产品。

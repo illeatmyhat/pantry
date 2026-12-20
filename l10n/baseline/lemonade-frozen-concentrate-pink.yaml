@@ -1,0 +1,37 @@
+fdc_id: 173666
+slug: lemonade-frozen-concentrate-pink
+description: Lemonade, frozen concentrate, pink
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - frozen pink lemonade concentrate
+    - pink lemonade concentrate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen juice aisle alongside other concentrated juices.
+    - Mix with water according to package directions; shelf-stable lemonade in
+      the beverage aisle is a convenient non-frozen substitute.
+ja-JP:
+  name: レモネード、冷凍濃縮、ピンク
+  aliases:
+    - 冷凍ピンクレモネード濃縮
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国内では入手しにくいため、オンラインショップも選択肢の一つです。
+zh-CN:
+  name: 柠檬水，冷冻浓缩，粉色
+  aliases:
+    - 冷冻粉色柠檬汁浓缩
+    - 粉色柠檬水浓缩液
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般超市较少见，可在进口超市或山姆会员店的冷冻区找到。
+    - 也可通过跨境电商购买。

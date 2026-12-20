@@ -1,0 +1,40 @@
+fdc_id: 171158
+slug: soup-cream-of-potato-canned-condensed
+description: Soup, cream of potato, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of potato soup
+    - condensed potato soup
+    - canned potato soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other condensed soups; mix with
+      one can of water or milk before serving.
+    - Cream of mushroom or cream of celery can substitute in most casserole
+      recipes.
+ja-JP:
+  name: スープ、クリームオブポテト、缶詰、濃縮タイプ
+  aliases:
+    - ポテトクリームスープ缶
+    - 濃縮ポテトスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - クリームオブマッシュルームスープ缶で代用できる場合があります。
+zh-CN:
+  name: 汤，奶油土豆汤，罐装，浓缩型
+  aliases:
+    - 奶油土豆浓汤罐头
+    - 浓缩土豆奶油汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，部分大型商超的进口食品区也有售。
+    - 食用前需加等量水或牛奶稀释。

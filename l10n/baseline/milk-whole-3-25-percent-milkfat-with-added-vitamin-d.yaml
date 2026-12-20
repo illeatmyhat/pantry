@@ -1,0 +1,39 @@
+fdc_id: 171265
+slug: milk-whole-3-25-percent-milkfat-with-added-vitamin-d
+description: Milk, whole, 3.25% milkfat, with added vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole milk
+    - vitamin D milk
+    - full-fat milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the refrigerated dairy case, typically near other fluid milks.
+    - Vitamin D fortification is standard in the US; nearly all whole milk sold
+      includes it.
+ja-JP:
+  name: 牛乳、全乳、乳脂肪分3.25%、ビタミンD添加
+  aliases:
+    - 全脂牛乳
+    - ビタミンD強化牛乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されています。
+    - 日本の一般的な牛乳は乳脂肪分3.5%前後の成分無調整牛乳が近い代替品です。
+zh-CN:
+  name: 牛奶，全脂，乳脂肪含量3.25%，添加维生素D
+  aliases:
+    - 全脂牛奶
+    - 全脂鲜奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品冷藏区可购买到全脂牛奶。
+    - 国内市售全脂牛奶通常脂肪含量在3.1%左右，与此接近。

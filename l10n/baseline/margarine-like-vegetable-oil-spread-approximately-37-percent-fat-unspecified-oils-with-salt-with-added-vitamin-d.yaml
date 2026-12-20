@@ -1,0 +1,42 @@
+fdc_id: 171434
+slug: margarine-like-vegetable-oil-spread-approximately-37-percent-fat-unspecified-oils-with-salt-with-added-vitamin-d
+description: Margarine-like, vegetable oil spread, approximately 37% fat,
+  unspecified oils, with salt, with added vitamin D
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light margarine
+    - reduced-fat vegetable spread
+    - low-fat margarine spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near butter and regular margarine.
+    - Look for spreads labeled around 37% fat or 'light' — they are not suitable
+      as a 1:1 butter substitute in baking.
+ja-JP:
+  name: マーガリン様食品・植物油スプレッド、脂肪分約37%、油脂種類不明、加塩、ビタミンD添加
+  aliases:
+    - 低脂肪マーガリン
+    - ライトスプレッド
+    - 植物油スプレッド
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - バター・マーガリン売り場の冷蔵コーナーに置かれています。
+    - 脂肪分が低いため、加熱調理や製菓には通常のマーガリンより向きません。
+zh-CN:
+  name: 类人造黄油植物油涂抹酱，脂肪含量约37%，油脂种类未指定，含盐，添加维生素D
+  aliases:
+    - 低脂人造黄油
+    - 植物油涂抹酱
+    - 淡味麦淇淋
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常陈列在超市冷藏区的黄油/人造黄油货架上。
+    - 脂肪含量较低，不适合用作烘焙中黄油的等量替代品。

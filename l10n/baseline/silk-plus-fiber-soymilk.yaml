@@ -1,0 +1,37 @@
+fdc_id: 175222
+slug: silk-plus-fiber-soymilk
+description: SILK Plus Fiber, soymilk
+category: Legumes and Legume Products
+brand: SILK
+en-US:
+  aliases:
+    - soy milk
+    - soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near other plant-based milks;
+      shelf-stable versions may be in the cereal/beverage aisle.
+ja-JP:
+  name: SILK プラスファイバー、豆乳
+  aliases:
+    - 豆乳
+    - ソイミルク
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 国産の豆乳が一般的で、この輸入ブランドは入手しにくい。
+    - 通常の豆乳は紙パック飲料の棚にあります。
+zh-CN:
+  name: SILK 加纤维、豆奶
+  aliases:
+    - 豆奶
+    - 豆浆
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该进口品牌通常需网购或在进口超市购买。
+    - 国产豆奶/豆浆可在普通超市的常温饮品或冷藏区找到。

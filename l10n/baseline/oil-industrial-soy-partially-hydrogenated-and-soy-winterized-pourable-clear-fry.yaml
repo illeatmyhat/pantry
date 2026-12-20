@@ -1,0 +1,37 @@
+fdc_id: 172363
+slug: oil-industrial-soy-partially-hydrogenated-and-soy-winterized-pourable-clear-fry
+description: Oil, industrial, soy (partially hydrogenated ) and soy
+  (winterized), pourable clear fry
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - partially hydrogenated soybean oil
+    - industrial fry oil
+    - clear frying oil
+  errand: null
+  notes:
+    - This is a food-service/industrial product not sold in consumer retail;
+      source from restaurant supply or food-service distributors.
+    - Retail consumers can substitute standard soybean oil or vegetable oil from
+      any supermarket.
+ja-JP:
+  name: 油、業務用、大豆油（部分水素添加）と大豆油（ウィンタライズド）、注ぎやすいクリアフライ用
+  aliases:
+    - 業務用フライ油
+    - 大豆フライオイル
+  errand: null
+  notes:
+    - 業務用の食品サービス向け製品であり、一般のスーパーでは販売されていません。業務用食材の通販サイトや卸業者からの購入が必要です。
+    - 家庭での代替品として、スーパーの食用油売り場で大豆油やサラダ油が入手できます。
+zh-CN:
+  name: 油，工业用，大豆油（部分氢化）与大豆油（冬化处理），可倒式澄清煎炸油
+  aliases:
+    - 工业煎炸油
+    - 部分氢化大豆油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为食品工业/餐饮业专用产品，普通超市不售，需通过餐饮原料供应商或食品工业渠道采购。
+    - 家庭烹饪可用普通超市粮油区的大豆油或食用植物油代替。

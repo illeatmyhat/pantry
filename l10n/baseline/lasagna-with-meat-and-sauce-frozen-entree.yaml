@@ -1,0 +1,36 @@
+fdc_id: 173334
+slug: lasagna-with-meat-and-sauce-frozen-entree
+description: Lasagna with meat & sauce, frozen entree
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen lasagna
+    - meat lasagna
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen meals aisle alongside other frozen Italian entrees.
+ja-JP:
+  name: ラザニア、肉・ソース入り、冷凍調理済み
+  aliases:
+    - 冷凍ラザニア
+    - ミートラザニア
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーにある冷凍パスタ・洋食の棚で見つかります。
+    - 品揃えが少ない場合は輸入食品店で探すとよいでしょう。
+zh-CN:
+  name: 千层面、含肉和酱汁、冷冻预制主菜
+  aliases:
+    - 冷冻千层面
+    - 肉酱千层面
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的速冻西餐/意面货架可以找到。
+    - 普通超市选择有限时可在进口超市或电商平台购买。

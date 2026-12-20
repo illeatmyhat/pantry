@@ -1,0 +1,35 @@
+fdc_id: 173004
+slug: cereals-malt-o-meal-chocolate-prepared-with-water-without-salt
+description: Cereals, MALT-O-MEAL, chocolate, prepared with water, without salt
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - chocolate hot wheat cereal
+    - chocolate Malt-O-Meal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold as a dry hot-cereal mix in a box or canister in the cereal aisle; you
+      cook it with water or milk.
+ja-JP:
+  name: シリアル、MALT-O-MEAL、チョコレート味、水で調理、食塩無添加
+  aliases:
+    - ホットシリアル
+    - チョコレート味ホットシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 温めて食べるアメリカのウィート系ホットシリアルで、日本では輸入食品店か通販で入手するのが現実的。
+zh-CN:
+  name: 麦片，MALT-O-MEAL牌，巧克力味，加水冲调，未加盐
+  aliases:
+    - 巧克力味热麦片
+    - 热麦片粥
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这是需加水或牛奶煮制的美式热麦片，国内一般通过进口食品渠道或跨境电商购买。

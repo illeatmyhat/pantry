@@ -1,0 +1,37 @@
+fdc_id: 169207
+slug: asparagus-canned-drained-solids
+description: Asparagus, canned, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned asparagus
+    - asparagus spears
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned vegetable aisle alongside other canned greens.
+    - Fresh or frozen asparagus can substitute in most recipes.
+ja-JP:
+  name: アスパラガス、缶詰、固形分のみ
+  aliases:
+    - 缶詰アスパラガス
+    - アスパラガス缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰・瓶詰コーナーで見つかります。
+    - 生のアスパラガスや冷凍アスパラガスで代用可能です。
+zh-CN:
+  name: 芦笋，罐装，固形物（沥干）
+  aliases:
+    - 罐装芦笋
+    - 芦笋罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到。
+    - 可用新鲜或冷冻芦笋代替。

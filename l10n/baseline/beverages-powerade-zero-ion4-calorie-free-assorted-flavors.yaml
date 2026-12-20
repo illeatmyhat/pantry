@@ -1,0 +1,40 @@
+fdc_id: 171923
+slug: beverages-powerade-zero-ion4-calorie-free-assorted-flavors
+description: Beverages, Powerade Zero Ion4, calorie-free, assorted flavors
+category: Beverages
+brand: Powerade
+en-US:
+  aliases:
+    - Powerade Zero
+    - Powerade Zero Ion4
+    - calorie-free sports drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the sports drink or bottled beverage aisle of most supermarkets
+      and convenience stores.
+    - Available in multiple flavors; the powder mix form is less common than the
+      ready-to-drink bottle.
+ja-JP:
+  name: 飲料、パワーエイド・ゼロ・イオン4、カロリーゼロ、各種フレーバー
+  aliases:
+    - パワーエイドゼロ
+    - カロリーゼロスポーツドリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本国内での流通は限られており、輸入食品店やオンラインショップでの購入が現実的です。
+    - ポカリスエットやアクエリアスなど国産のカロリーゼロスポーツドリンクが代替品として入手しやすいです。
+zh-CN:
+  name: 饮料，Powerade Zero Ion4，无热量，多种口味
+  aliases:
+    - 宝矿力零度
+    - 无糖运动饮料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或电商平台购买。
+    - 国内可用无糖版脉动或宝矿力水特等类似运动饮料替代。

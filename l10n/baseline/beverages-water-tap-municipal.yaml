@@ -1,0 +1,30 @@
+fdc_id: 175103
+slug: beverages-water-tap-municipal
+description: Beverages, water, tap, municipal
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - tap water
+    - municipal water
+    - drinking water
+  errand: null
+  notes:
+    - Tap water comes directly from your home faucet and is not a retail
+      purchase.
+ja-JP:
+  name: 飲料、水、水道水、市営
+  aliases:
+    - 水道水
+    - 上水道
+  errand: null
+  notes:
+    - 水道水は家庭の蛇口から直接得られるものであり、店舗での購入品ではありません。
+zh-CN:
+  name: 饮料、水、自来水、市政供水
+  aliases:
+    - 自来水
+    - 市政自来水
+  errand: null
+  notes:
+    - 自来水直接从家庭水龙头获取，无需在商店购买。

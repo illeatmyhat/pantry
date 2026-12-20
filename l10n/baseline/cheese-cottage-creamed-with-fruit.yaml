@@ -1,0 +1,38 @@
+fdc_id: 172180
+slug: cheese-cottage-creamed-with-fruit
+description: Cheese, cottage, creamed, with fruit
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fruit cottage cheese
+    - cottage cheese with fruit
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle alongside plain cottage cheese; look for small or
+      large curd varieties with peach, pineapple, or mixed fruit.
+    - Use plain cottage cheese with fresh fruit as a substitute if the flavored
+      variety is unavailable.
+ja-JP:
+  name: カッテージチーズ、クリーム状、フルーツ入り
+  aliases:
+    - フルーツコテージチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - プレーンのカッテージチーズにフルーツを加えることで代用できます。
+zh-CN:
+  name: 奶酪，农家干酪，奶油状，含水果
+  aliases:
+    - 水果农家奶酪
+    - 水果干酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或会员制商店（如山姆会员店）的乳制品区找到。
+    - 可用原味农家干酪搭配新鲜水果自行混合代替。

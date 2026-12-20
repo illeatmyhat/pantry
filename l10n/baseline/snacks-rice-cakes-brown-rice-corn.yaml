@@ -1,0 +1,39 @@
+fdc_id: 169679
+slug: snacks-rice-cakes-brown-rice-corn
+description: Snacks, rice cakes, brown rice, corn
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice cakes
+    - brown rice and corn rice cakes
+    - corn rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snack or natural foods aisle alongside other rice
+      cakes.
+    - Look for varieties labeled 'brown rice and corn' if the plain brown rice
+      version is too common.
+ja-JP:
+  name: スナック、ライスケーキ、玄米・コーン
+  aliases:
+    - 玄米コーンケーキ
+    - ライスケーキ（玄米・コーン）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで玄米ケーキ類として販売されていることがあります。
+    - 輸入食品コーナーや自然食品店でも取り扱いが見られます。
+zh-CN:
+  name: 零食，米饼，糙米·玉米
+  aliases:
+    - 糙米玉米米饼
+    - 玉米糙米饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 一般超市的零食区可以找到米饼类产品，糙米玉米口味可在进口零食区或健康食品专区寻找。

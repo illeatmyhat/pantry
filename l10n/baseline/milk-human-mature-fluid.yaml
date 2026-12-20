@@ -1,0 +1,29 @@
+fdc_id: 171279
+slug: milk-human-mature-fluid
+description: Milk, human, mature, fluid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - breast milk
+    - human milk
+  errand: null
+  notes:
+    - Human breast milk is not sold at retail; donor milk is available only
+      through regulated milk banks by medical prescription.
+ja-JP:
+  name: 母乳、成熟乳、液状
+  aliases:
+    - 母乳
+    - 人乳
+  errand: null
+  notes:
+    - 母乳は市販されておらず、医療機関を通じた母乳バンクでのみ入手可能です。
+zh-CN:
+  name: 人乳、成熟乳、液态
+  aliases:
+    - 母乳
+    - 人奶
+  errand: null
+  notes:
+    - 母乳不在零售市场销售，仅可通过正规母乳库在医疗机构的指导下获取。

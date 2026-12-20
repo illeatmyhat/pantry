@@ -1,0 +1,37 @@
+fdc_id: 167713
+slug: turkey-light-or-dark-meat-smoked-cooked-skin-and-bone-removed
+description: Turkey, light or dark meat, smoked, cooked, skin and bone removed
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - smoked turkey
+    - smoked turkey meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look at the deli counter for sliced smoked turkey, or with packaged smoked
+      turkey parts in the meat section.
+ja-JP:
+  name: 七面鳥、ささみまたはもも肉、スモーク、調理済み、皮と骨を除いたもの
+  aliases:
+    - スモークターキー
+    - ターキースモーク
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - スモークターキーは輸入食材店やデパ地下で入手しやすいです。
+    - 一般のスーパーでは扱いが少なく、ハム・ソーセージ売場や通販で探すとよいです。
+zh-CN:
+  name: 火鸡，白肉或红肉，烟熏，熟制，去皮去骨
+  aliases:
+    - 烟熏火鸡肉
+    - 熏火鸡
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 普通超市少见，可在进口超市或线上购买。
+    - 常作为冷切肉或熟食出售。

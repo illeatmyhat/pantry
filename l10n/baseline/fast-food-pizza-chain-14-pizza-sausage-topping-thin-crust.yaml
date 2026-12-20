@@ -1,0 +1,32 @@
+fdc_id: 170366
+slug: fast-food-pizza-chain-14-pizza-sausage-topping-thin-crust
+description: Fast Food, Pizza Chain, 14" pizza, sausage topping, thin crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sausage thin crust pizza
+    - thin crust sausage pizza
+  errand: null
+  notes:
+    - This is a restaurant pizza-chain menu item, not a retail product.
+    - For a similar at-home version, look for frozen thin-crust sausage pizza in
+      the freezer aisle.
+ja-JP:
+  name: ファストフード、ピザチェーン店、14インチピザ、ソーセージトッピング、薄焼き生地
+  aliases:
+    - ソーセージピザ
+    - 薄焼きピザ
+  errand: null
+  notes:
+    - これはピザチェーン店のメニュー品で、小売販売されていません。
+    - 家庭で楽しむなら冷凍ピザ売り場の薄焼きソーセージピザが近い選択肢です。
+zh-CN:
+  name: 快餐、比萨连锁店、14英寸比萨、香肠配料、薄底
+  aliases:
+    - 香肠薄底比萨
+    - 薄底比萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的菜单产品，零售渠道不出售。
+    - 若想在家食用，可在冷冻区找类似的薄底香肠冷冻比萨。

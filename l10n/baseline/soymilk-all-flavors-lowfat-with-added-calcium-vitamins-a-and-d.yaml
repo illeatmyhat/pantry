@@ -1,0 +1,42 @@
+fdc_id: 173769
+slug: soymilk-all-flavors-lowfat-with-added-calcium-vitamins-a-and-d
+description: Soymilk (All flavors), lowfat, with added calcium, vitamins A and D
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy milk
+    - low-fat soy milk
+    - soy beverage
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy aisle or shelf-stable section alongside
+      other plant-based milks.
+    - Plain, vanilla, and chocolate are the most common flavors; check the
+      shelf-stable aisle if the refrigerated section is limited.
+ja-JP:
+  name: 豆乳（全フレーバー）、低脂肪、カルシウム・ビタミンA・D添加
+  aliases:
+    - 豆乳
+    - 低脂肪豆乳
+    - 調製豆乳
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや乳製品・豆製品コーナーで取り扱いがあります。
+    - カルシウム・ビタミン添加の低脂肪タイプは「調製豆乳」として販売されていることが多いです。
+zh-CN:
+  name: 豆浆（所有口味），低脂，添加钙、维生素A和D
+  aliases:
+    - 豆浆
+    - 低脂豆浆
+    - 豆奶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 常温豆浆一般陈列在饮料区，冷藏豆浆则在乳品或豆制品冷藏区。
+    - 添加钙和维生素的强化豆浆在大型超市较易找到。

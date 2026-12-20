@@ -1,0 +1,34 @@
+fdc_id: 168964
+slug: rice-mix-white-and-wild-flavored-unprepared
+description: Rice mix, white and wild, flavored, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - white and wild rice mix
+    - flavored rice mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle, near boxed rice side dishes.
+ja-JP:
+  name: 米ミックス、白米と野生米（ワイルドライス）、味付け、未調理
+  aliases:
+    - ワイルドライスミックス
+    - 味付けライスミックス
+  errand:
+    store: online
+    section: rice
+  notes:
+    - 日本では入手しにくく、輸入食品店やオンラインで探すのが確実。
+zh-CN:
+  name: 米饭混合料，白米与菰米（野米），调味，未制备
+  aliases:
+    - 白米菰米调味饭料
+    - 野米调味饭
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 国内普通超市少见，多通过进口超市或跨境电商购买。

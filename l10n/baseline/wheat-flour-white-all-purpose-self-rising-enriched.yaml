@@ -1,0 +1,38 @@
+fdc_id: 168895
+slug: wheat-flour-white-all-purpose-self-rising-enriched
+description: Wheat flour, white, all-purpose, self-rising, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - self-rising flour
+    - self-rising white flour
+    - all-purpose self-rising flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other flours. If you only have
+      all-purpose flour, substitute by adding 1½ tsp baking powder and ¼ tsp
+      salt per cup.
+ja-JP:
+  name: 小麦粉、白、中力粉、ベーキングパウダー入り自家製粉（セルフライジング）、強化（栄養強化）
+  aliases:
+    - 薄力自己膨張粉
+    - セルフライジングフラワー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 日本では一般的なスーパーにはほとんど流通していないため、製菓材料専門店や輸入食品店での購入が現実的です。薄力粉にベーキングパウダーと塩を加えて代用できます。
+zh-CN:
+  name: 小麦粉、白色、通用型、自发粉、强化营养
+  aliases:
+    - 自发粉
+    - 自发面粉
+    - 低筋自发粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙原料区可以找到。如无自发粉，可用普通中筋面粉加入适量泡打粉和盐代替。

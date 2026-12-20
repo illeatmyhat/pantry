@@ -1,0 +1,37 @@
+fdc_id: 173895
+slug: cereals-ready-to-eat-malt-o-meal-corn-bursts
+description: Cereals ready-to-eat, MALT-O-MEAL, CORN BURSTS
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - Corn Bursts cereal
+    - corn puff cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle; this is a bagged sugar-frosted corn
+      puff cereal similar to Corn Pops.
+ja-JP:
+  name: そのまま食べられるシリアル、MALT-O-MEAL、コーンバースト
+  aliases:
+    - コーンシリアル
+    - コーンパフシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - このブランドは日本では一般的でなく、輸入食品店や通販での取り扱いが中心。
+    - コーンフレークや砂糖がけのコーンパフ系シリアルで代用できる。
+zh-CN:
+  name: 即食谷物早餐，MALT-O-MEAL牌，玉米爆米花圈
+  aliases:
+    - 玉米谷物圈
+    - 玉米泡芙早餐
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌在国内不常见，多通过进口超市或跨境电商购买。
+    - 可用糖霜玉米脆球类早餐谷物替代。

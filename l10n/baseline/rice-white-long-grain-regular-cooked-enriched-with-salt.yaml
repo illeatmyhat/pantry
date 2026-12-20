@@ -1,0 +1,41 @@
+fdc_id: 169753
+slug: rice-white-long-grain-regular-cooked-enriched-with-salt
+description: Rice, white, long-grain, regular, cooked, enriched, with salt
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white rice
+    - long-grain white rice
+    - cooked white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the rice and grains aisle; cook at home with salted water.
+    - Instant and parboiled varieties are widely available if you need a faster
+      option.
+ja-JP:
+  name: 米、白米、長粒種、通常タイプ、炊飯済み、栄養強化、食塩添加
+  aliases:
+    - 白米
+    - 長粒米
+    - タイ米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 乾燥米として米・雑穀コーナーで販売されています。長粒種はタイ米とも呼ばれ、スーパーの輸入食品コーナーでも見つかることがあります。
+    - 国内産の短粒種とは食感が異なるため、エスニック料理店向けの輸入米コーナーをご確認ください。
+zh-CN:
+  name: 大米、白米、长粒米、普通型、煮熟、强化营养、加盐
+  aliases:
+    - 长粒白米
+    - 白米饭
+    - 长粒米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可购买到干燥长粒白米，按需在家加盐蒸煮即可。
+    - 长粒米口感较松散，适合做炒饭，与国内常见的粳米口感有所不同。

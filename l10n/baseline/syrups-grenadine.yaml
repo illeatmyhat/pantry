@@ -1,0 +1,39 @@
+fdc_id: 168088
+slug: syrups-grenadine
+description: Syrups, grenadine
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - grenadine syrup
+    - grenadine
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near cocktail mixers or in the syrup/condiments aisle at most
+      supermarkets.
+    - Pomegranate molasses can substitute in savory contexts, but lacks the
+      sweet, bright flavor for cocktails.
+ja-JP:
+  name: シロップ、グレナデン
+  aliases:
+    - グレナデンシロップ
+    - ザクロシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やカクテル用品を扱う酒販店で見つかることが多いです。
+    - 国内のスーパーでは入手しにくい場合があるため、オンライン購入も選択肢の一つです。
+zh-CN:
+  name: 糖浆，石榴糖浆（格林纳丁）
+  aliases:
+    - 石榴糖浆
+    - 红石榴糖浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可前往进口超市或大型会员店的调酒/进口饮品区寻找。
+    - 也可在跨境电商平台购买。

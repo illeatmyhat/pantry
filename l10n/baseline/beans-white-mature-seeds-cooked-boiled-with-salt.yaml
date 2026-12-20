@@ -1,0 +1,40 @@
+fdc_id: 175249
+slug: beans-white-mature-seeds-cooked-boiled-with-salt
+description: Beans, white, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - white beans
+    - navy beans
+    - cannellini beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned white beans (navy, Great Northern, or cannellini) in the
+      canned goods aisle; dried white beans are in the dry goods or pasta/rice
+      aisle and require soaking and boiling.
+    - Cannellini, Great Northern, and navy beans are all interchangeable in most
+      recipes.
+ja-JP:
+  name: 白インゲン豆、完熟種、調理済み、茹で、塩使用
+  aliases:
+    - 白いんげん豆
+    - 白豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで白いんげん豆の缶詰が見つかります。乾燥豆は乾物コーナーにあります。
+zh-CN:
+  name: 白豆，成熟种子，熟制，水煮，加盐
+  aliases:
+    - 白豆
+    - 白芸豆
+    - 白腰豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 罐装白豆可在超市罐头区找到，干白豆则在粮油或干货区出售，需提前浸泡后煮制。

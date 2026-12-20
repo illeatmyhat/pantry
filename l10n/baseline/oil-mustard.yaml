@@ -1,0 +1,37 @@
+fdc_id: 172337
+slug: oil-mustard
+description: Oil, mustard
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - mustard oil
+    - mustard seed oil
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find it at Indian or South Asian grocery stores, usually with cooking
+      oils. Not widely stocked in mainstream supermarkets in the US due to FDA
+      restrictions on its use as an edible oil.
+ja-JP:
+  name: 油、マスタード
+  aliases:
+    - マスタードオイル
+    - からし油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド・南アジア系の食材店や輸入食品店で入手できます。一般的なスーパーではほとんど取り扱いがありません。
+zh-CN:
+  name: 油，芥末籽油
+  aliases:
+    - 芥末油
+    - 芥子油
+    - 芥菜籽油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在印度食品店或进口超市的食用油区找到，普通超市较少见。

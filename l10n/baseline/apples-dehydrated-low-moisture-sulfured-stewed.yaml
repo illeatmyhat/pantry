@@ -1,0 +1,40 @@
+fdc_id: 171690
+slug: apples-dehydrated-low-moisture-sulfured-stewed
+description: Apples, dehydrated (low moisture), sulfured, stewed
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried apples
+    - sulfured dehydrated apples
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Low-moisture sulfured dried apples are a pantry staple in some traditions
+      but rarely stocked at mainstream supermarkets; look at natural food stores
+      or online bulk suppliers.
+    - Unsulfured dried apples from a regular grocery store can substitute if
+      sulfur-free is acceptable.
+ja-JP:
+  name: リンゴ、脱水（低水分）、硫黄処理、煮込み
+  aliases:
+    - 乾燥りんご（煮）
+    - ドライアップル（煮もの）
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 硫黄処理済みの低水分乾燥りんごは一般のスーパーではほとんど見かけないため、輸入食材店やオンラインショップをご利用ください。
+    - 硫黄処理なしのドライアップルで代用することも可能です。
+zh-CN:
+  name: 苹果，脱水（低水分），硫磺处理，炖煮
+  aliases:
+    - 脱水苹果（炖）
+    - 干苹果（炖煮）
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 硫磺处理的低水分脱水苹果在普通超市较难找到，建议前往进口食品店或通过跨境电商购买。
+    - 可用普通超市销售的无硫干苹果片代替。

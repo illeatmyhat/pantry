@@ -1,0 +1,39 @@
+fdc_id: 168828
+slug: puddings-coconut-cream-dry-mix-regular
+description: Puddings, coconut cream, dry mix, regular
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - coconut cream pudding mix
+    - coconut pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or dessert aisle near other dry pudding and gelatin
+      mixes.
+    - If your store doesn't carry it, it is also available online or in stores
+      with a larger international or baking section.
+ja-JP:
+  name: プリン、ココナッツクリーム、粉末ミックス、レギュラー
+  aliases:
+    - ココナッツクリームプリンの素
+    - ココナッツプリンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーの製菓材料コーナーで見つかることがあります。
+    - 国内での流通は少ないため、オンラインショップでの購入も検討してください。
+zh-CN:
+  name: 布丁，椰子奶油，干粉预拌粉，普通型
+  aliases:
+    - 椰子奶油布丁粉
+    - 椰奶布丁预拌粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较少见，可在进口超市或大型会员超市的烘焙材料区找到。
+    - 也可通过跨境电商平台购买。

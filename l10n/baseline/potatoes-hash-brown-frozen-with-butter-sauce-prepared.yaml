@@ -1,0 +1,38 @@
+fdc_id: 170046
+slug: potatoes-hash-brown-frozen-with-butter-sauce-prepared
+description: Potatoes, hash brown, frozen, with butter sauce, prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen hash browns with butter sauce
+    - buttered hash browns
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other hash brown and side
+      dish varieties.
+    - Most major supermarkets carry seasoned frozen hash brown pouches with
+      butter sauce included.
+ja-JP:
+  name: ポテト、ハッシュブラウン、冷凍、バターソース付き、調理済み
+  aliases:
+    - 冷凍ハッシュブラウン（バターソース入り）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのポテト・付け合わせ系の棚で見つかります。
+    - 国内では類似品が少ないため、輸入食品店やネットショッピングでも探せます。
+zh-CN:
+  name: 土豆，炸土豆饼，冷冻，含黄油酱，已制备
+  aliases:
+    - 冷冻薯饼（黄油酱）
+    - 冷冻哈希布朗
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的薯类/西式配菜货架上寻找。
+    - 此类带黄油酱的冷冻薯饼在国内较少见，大型进口超市或线上渠道更易购得。

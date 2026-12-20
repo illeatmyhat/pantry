@@ -1,0 +1,39 @@
+fdc_id: 170466
+slug: turnip-greens-cooked-boiled-drained-without-salt
+description: Turnip greens, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - turnip greens
+    - cooked turnip greens
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh bunches in the produce section or pre-washed bags; frozen
+      turnip greens are also widely available.
+    - A classic Southern side green; mustard greens or collard greens are close
+      substitutes.
+ja-JP:
+  name: カブの葉、調理済み、ゆでる、水切り、食塩不使用
+  aliases:
+    - かぶの葉
+    - カブ菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 日本のスーパーではかぶの葉付きのものを購入して自分で調理するのが一般的です。
+    - からし菜や小松菜が代替として使えます。
+zh-CN:
+  name: 芜菁叶，熟制，水煮，沥干，不加盐
+  aliases:
+    - 芜菁叶
+    - 大头菜叶
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区可购买新鲜芜菁，取其叶片烹饪即可。
+    - 可用小白菜或油菜叶代替。

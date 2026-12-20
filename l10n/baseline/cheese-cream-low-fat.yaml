@@ -1,0 +1,38 @@
+fdc_id: 169079
+slug: cheese-cream-low-fat
+description: Cheese, cream, low fat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low fat cream cheese
+    - light cream cheese
+    - reduced fat cream cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near regular cream cheese and other soft cheeses.
+    - Neufchâtel is a common natural lower-fat alternative.
+ja-JP:
+  name: チーズ、クリームチーズ、低脂肪
+  aliases:
+    - 低脂肪クリームチーズ
+    - ライトクリームチーズ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで通常のクリームチーズの近くに置かれています。
+    - 低脂肪タイプは取り扱いが限られる場合があるため、輸入食品店でも探せます。
+zh-CN:
+  name: 奶酪，奶油奶酪，低脂
+  aliases:
+    - 低脂奶油奶酪
+    - 低脂芝士
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区可找到，通常与普通奶油奶酪摆放在一起。
+    - 部分普通超市品类有限，大型超市或进口超市选择更多。

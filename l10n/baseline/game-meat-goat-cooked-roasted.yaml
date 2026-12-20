@@ -1,0 +1,37 @@
+fdc_id: 175304
+slug: game-meat-goat-cooked-roasted
+description: Game meat, goat, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - goat meat
+    - cabrito
+    - chevon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at halal butchers, Mexican carnicerias, or Caribbean/African markets.
+    - Some larger supermarkets in diverse areas carry frozen goat.
+ja-JP:
+  name: ジビエ肉、ヤギ、調理済み、ロースト
+  aliases:
+    - ヤギ肉
+    - 山羊肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱わず、沖縄の精肉店や通販で入手しやすい。
+    - 沖縄では「ヒージャー」として知られる。
+zh-CN:
+  name: 野味肉，山羊肉，熟制，烤
+  aliases:
+    - 山羊肉
+    - 羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在清真肉铺或专门的羊肉档口购买，部分大型超市有冷冻山羊肉。

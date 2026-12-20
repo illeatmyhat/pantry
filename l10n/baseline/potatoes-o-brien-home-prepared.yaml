@@ -1,0 +1,37 @@
+fdc_id: 170498
+slug: potatoes-o-brien-home-prepared
+description: Potatoes, o'brien, home-prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - O'Brien potatoes
+    - skillet potatoes
+    - potatoes O'Brien
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or red potatoes in the produce section and dice them with bell
+      peppers and onion to prepare this dish at home.
+    - Frozen O'Brien potato blends are also available in the frozen section as a
+      shortcut.
+ja-JP:
+  name: ポテト、オブライエン風、家庭調理
+  aliases: []
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - じゃがいも・ピーマン・玉ねぎを組み合わせて家庭で調理する料理です。じゃがいもは野菜売り場で購入できます。
+    - 冷凍コーナーに類似のミックス野菜が販売されている場合もあります。
+zh-CN:
+  name: 土豆，奥布莱恩风格，家庭自制
+  aliases:
+    - 奥布莱恩炒土豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 这是一道将土豆丁与彩椒、洋葱混炒的家常菜，主要食材在超市蔬菜区均可购得。
+    - 也可在冷冻区寻找类似的混合蔬菜丁作为方便替代品。

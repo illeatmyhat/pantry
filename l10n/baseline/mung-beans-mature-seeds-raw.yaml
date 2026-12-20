@@ -1,0 +1,40 @@
+fdc_id: 174256
+slug: mung-beans-mature-seeds-raw
+description: Mung beans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - mung beans
+    - green gram
+    - moong beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Usually sold dried in the bulk foods or dried beans aisle; also found in
+      the international foods section of most supermarkets.
+    - Split mung beans (moong dal) are a common substitute in Indian recipes.
+ja-JP:
+  name: 緑豆、成熟種子、生（乾燥）
+  aliases:
+    - 緑豆
+    - りょくとう
+    - モヤシ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や中華・アジア系食材店で乾燥緑豆として販売されています。
+    - もやしの原料としても知られており、製菓材料店でも入手できる場合があります。
+zh-CN:
+  name: 绿豆，成熟种子，生
+  aliases:
+    - 绿豆
+    - 干绿豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区或杂粮区通常有袋装干绿豆出售。
+    - 也可在散装杂粮专区购买。

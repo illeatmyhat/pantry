@@ -1,0 +1,38 @@
+fdc_id: 169936
+slug: pears-canned-juice-pack-solids-and-liquids
+description: Pears, canned, juice pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned pears in juice
+    - pears in fruit juice
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside peaches and mixed fruit.
+    - Look for 'juice pack' or 'in fruit juice' on the label — lighter than
+      syrup-packed varieties.
+ja-JP:
+  name: 洋ナシ、缶詰、果汁漬け、固形分および液汁込み
+  aliases:
+    - 洋ナシ缶詰
+    - 缶詰の洋ナシ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツのコーナーで見つかります。
+    - 果汁（ジュース）漬けタイプは砂糖シロップ漬けより甘さ控えめです。
+zh-CN:
+  name: 梨，罐装，果汁浸泡，固体和液体
+  aliases:
+    - 糖水梨罐头
+    - 果汁梨罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，通常与桃子罐头等水果罐头摆放在一起。
+    - 果汁浸泡型比糖浆型甜度更低，更清淡。

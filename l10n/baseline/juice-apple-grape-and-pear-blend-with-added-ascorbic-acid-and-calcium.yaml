@@ -1,0 +1,37 @@
+fdc_id: 168198
+slug: juice-apple-grape-and-pear-blend-with-added-ascorbic-acid-and-calcium
+description: Juice, apple, grape and pear blend, with added ascorbic acid and calcium
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apple grape pear juice
+    - fruit blend juice
+    - apple grape pear blend
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other blended fruit juices.
+    - Often shelved near 100% juice products; check for refrigerated versions in
+      the dairy section.
+ja-JP:
+  name: ジュース、りんご・ぶどう・なし ブレンド、アスコルビン酸およびカルシウム添加
+  aliases:
+    - フルーツブレンドジュース
+    - りんごぶどうなしジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュース売り場で見つかります。冷蔵タイプは乳製品・飲料の冷蔵コーナーにある場合もあります。
+zh-CN:
+  name: 果汁，苹果、葡萄和梨混合，添加抗坏血酸和钙
+  aliases:
+    - 苹果葡萄梨混合果汁
+    - 混合果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到此类混合果汁。部分产品需冷藏，可在冷藏饮料区查找。

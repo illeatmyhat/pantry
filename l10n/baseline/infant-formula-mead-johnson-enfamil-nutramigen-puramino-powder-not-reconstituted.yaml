@@ -1,0 +1,39 @@
+fdc_id: 168973
+slug: infant-formula-mead-johnson-enfamil-nutramigen-puramino-powder-not-reconstituted
+description: Infant formula, MEAD JOHNSON, ENFAMIL, NUTRAMIGEN, PurAmino,
+  powder, not reconstituted
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - PurAmino baby formula
+    - amino acid infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with other infant formulas.
+    - This is a specialized hypoallergenic amino-acid formula; smaller stores
+      may not stock it, so check a large supermarket or pharmacy.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル、ニュートラミゲン、ピュラミノ、粉末、調乳前
+  aliases:
+    - アミノ酸乳児用ミルク
+    - アレルギー用粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 特殊なアミノ酸ベースのアレルギー用ミルクで、国内の店頭ではほぼ取り扱いがないため輸入品をオンラインで購入する。
+    - 国産のアレルギー用ミルクが代替として薬局やベビー用品店で入手できる。
+zh-CN:
+  name: 婴儿配方奶粉、美赞臣、安婴儿（Enfamil）、纽太特（Nutramigen）、PurAmino、粉状、未冲调
+  aliases:
+    - 氨基酸婴儿奶粉
+    - 深度水解/无敏配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这种氨基酸特殊配方奶粉一般实体店难买，多通过跨境电商购买。
+    - 国产或其他品牌的氨基酸配方奶粉可作替代。

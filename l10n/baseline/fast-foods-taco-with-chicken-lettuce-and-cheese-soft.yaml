@@ -1,0 +1,28 @@
+fdc_id: 170764
+slug: fast-foods-taco-with-chicken-lettuce-and-cheese-soft
+description: Fast foods, taco with chicken, lettuce and cheese, soft
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - soft chicken taco
+    - chicken soft taco
+  errand: null
+  notes:
+    - This is a prepared fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、チキン・レタス・チーズ入りタコス、ソフト
+  aliases:
+    - ソフトタコス（チキン）
+    - チキンタコス
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売では販売されていません。
+zh-CN:
+  name: 快餐，鸡肉、生菜与奶酪夹馅墨西哥卷饼（软饼）
+  aliases:
+    - 鸡肉软塔可
+    - 软墨西哥卷
+  errand: null
+  notes:
+    - 这是快餐店的成品菜品，超市不出售。

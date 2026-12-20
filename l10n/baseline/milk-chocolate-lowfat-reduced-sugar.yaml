@@ -1,0 +1,41 @@
+fdc_id: 170910
+slug: milk-chocolate-lowfat-reduced-sugar
+description: Milk, chocolate, lowfat, reduced sugar
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - reduced sugar chocolate milk
+    - low sugar chocolate milk
+    - lowfat chocolate milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle alongside regular chocolate milk and other
+      flavored milks.
+    - A lower-sugar alternative to standard chocolate milk; check labels as
+      formulations vary by brand.
+ja-JP:
+  name: ミルク、チョコレート風味、低脂肪、砂糖控えめ
+  aliases:
+    - 低脂肪チョコレートミルク
+    - 砂糖控えめチョコレートミルク
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やコストコなどで見つかることがあります。
+    - 国内スーパーでは低脂肪チョコレートミルク自体の取り扱いが限られる場合があります。
+zh-CN:
+  name: 牛奶，巧克力味，低脂，减糖
+  aliases:
+    - 减糖巧克力牛奶
+    - 低脂巧克力奶
+    - 低糖巧克力牛奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳品区与其他调味乳一同陈列。
+    - 部分大型超市或进口超市有售，普通超市选择可能有限。

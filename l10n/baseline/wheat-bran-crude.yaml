@@ -1,0 +1,41 @@
+fdc_id: 169722
+slug: wheat-bran-crude
+description: Wheat bran, crude
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - wheat bran
+    - miller's bran
+    - unprocessed bran
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Look for it in the hot cereal or health food aisle, often sold in bulk or
+      boxed form.
+    - "Common substitute: oat bran, though flavor and fiber type differ."
+ja-JP:
+  name: 小麦ふすま、粗挽き
+  aliases:
+    - ふすま
+    - wheat bran
+    - 小麦ブラン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食品店で取り扱いがあることが多いです。
+    - オートブランで代用できる場合もあります。
+zh-CN:
+  name: 小麦麸皮，粗加工
+  aliases:
+    - 麦麸
+    - 小麦麸
+    - 麸皮
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在粮油区或健康食品区可以找到袋装麦麸。
+    - 也可在网上购买，品种更多。

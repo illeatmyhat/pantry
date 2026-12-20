@@ -1,0 +1,39 @@
+fdc_id: 170582
+slug: nuts-hazelnuts-or-filberts-blanched
+description: Nuts, hazelnuts or filberts, blanched
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - blanched hazelnuts
+    - blanched filberts
+    - skinless hazelnuts
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find them in the baking aisle alongside other nuts and dried fruits.
+    - If unavailable blanched, you can skin raw hazelnuts yourself by roasting
+      and rubbing off the papery shells.
+ja-JP:
+  name: ナッツ、ヘーゼルナッツまたはフィルバート、皮むき済み（ブランチ）
+  aliases:
+    - ヘーゼルナッツ（皮むき）
+    - フィルバート
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 製菓材料コーナーや乾物コーナーで見つかることが多いです。
+    - 皮付きのヘーゼルナッツを購入し、ローストして薄皮を取り除くことでも代用できます。
+zh-CN:
+  name: 坚果，榛子或费尔伯特榛，去皮（焯烫处理）
+  aliases:
+    - 去皮榛子
+    - 榛仁
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 通常在坚果零食区或烘焙原料区可以找到。
+    - 也可购买带皮榛子，烤后搓去薄皮自行处理。

@@ -1,0 +1,38 @@
+fdc_id: 171687
+slug: acerola-juice-raw
+description: Acerola juice, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - acerola juice
+    - Barbados cherry juice
+    - West Indian cherry juice
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Fresh acerola juice is rarely sold in US supermarkets; look at Latin
+      American or Caribbean specialty grocers. Bottled or frozen versions may be
+      found online or in well-stocked Latin markets.
+ja-JP:
+  name: アセロラジュース、生
+  aliases:
+    - アセロラジュース
+    - アセロラ果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 国産・輸入品ともにスーパーの飲料コーナーで見つかります。生の搾りたて果汁は輸入食材店やネット通販をご利用ください。
+zh-CN:
+  name: 针叶樱桃汁，生鲜
+  aliases:
+    - 针叶樱桃汁
+    - 西印度樱桃汁
+    - 维生素C果汁
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 新鲜针叶樱桃汁在国内较难买到，可在进口超市或跨境电商平台寻找瓶装或冷冻产品。

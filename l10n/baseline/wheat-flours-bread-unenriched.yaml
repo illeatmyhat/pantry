@@ -1,0 +1,37 @@
+fdc_id: 168913
+slug: wheat-flours-bread-unenriched
+description: Wheat flours, bread, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bread flour
+    - unenriched bread flour
+    - white bread flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside all-purpose and specialty flours.
+      Unenriched versions are less common than enriched; check natural or bulk
+      food stores if your supermarket only stocks enriched.
+ja-JP:
+  name: 小麦粉、強力粉、無添加（無強化）
+  aliases:
+    - 強力粉
+    - パン用小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - スーパーの製菓・製パン材料コーナーで購入できます。無強化タイプは一般的な強力粉と栄養成分が若干異なりますが、代替として使用可能です。
+zh-CN:
+  name: 小麦粉、面包粉、未强化
+  aliases:
+    - 面包粉
+    - 高筋面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙原料区可找到高筋面粉。未强化（未添加营养素）版本较少见，普通高筋面粉可作替代。

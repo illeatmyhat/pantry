@@ -1,0 +1,40 @@
+fdc_id: 167772
+slug: applesauce-canned-unsweetened-with-added-ascorbic-acid
+description: Applesauce, canned, unsweetened, with added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - unsweetened applesauce
+    - natural applesauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit or canned goods aisle; look for labels marked
+      'no sugar added' or 'unsweetened'.
+    - The ascorbic acid (vitamin C) is added as a preservative and is standard
+      in most shelf-stable applesauce.
+ja-JP:
+  name: アップルソース、缶詰、無糖、アスコルビン酸添加
+  aliases:
+    - アップルソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で入手可能です。
+    - 無糖タイプを選ぶ際はラベルの成分表示をご確認ください。
+zh-CN:
+  name: 苹果酱，罐装，无糖，添加抗坏血酸
+  aliases:
+    - 苹果泥
+    - 苹果果酱（无糖）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市的罐头食品区可找到，注意选择标注
+    - 无添加糖
+    - " 的产品。"
+    - 抗坏血酸（维生素C）作为防腐剂添加，属常规工艺。

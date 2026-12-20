@@ -1,0 +1,41 @@
+fdc_id: 170038
+slug: potatoes-scalloped-home-prepared-with-butter
+description: Potatoes, scalloped, home-prepared with butter
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - scalloped potatoes
+    - au gratin potatoes
+    - creamy baked potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Yukon Gold potatoes in the produce section; butter and cream
+      are in dairy.
+    - Boxed scalloped potato mixes are available in the dry goods aisle as a
+      shortcut.
+ja-JP:
+  name: ジャガイモ、スカラップドポテト、バター使用の家庭料理
+  aliases:
+    - スカラップドポテト
+    - クリームポテト焼き
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - じゃがいもは野菜売り場で購入できます。バターや生クリームは乳製品コーナーで入手可能です。
+    - グラタン用としてアレンジしてもよいでしょう。
+zh-CN:
+  name: 土豆，奶油焗土豆片，家庭自制（用黄油）
+  aliases:
+    - 焗土豆
+    - 奶油土豆片
+    - 土豆焗烤
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 土豆在蔬菜区即可购买，黄油和淡奶油在乳制品区。
+    - 超市也有袋装焗土豆预制粉可作简便替代。

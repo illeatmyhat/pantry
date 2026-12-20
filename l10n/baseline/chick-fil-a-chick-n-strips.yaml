@@ -1,0 +1,28 @@
+fdc_id: 170303
+slug: chick-fil-a-chick-n-strips
+description: CHICK-FIL-A, Chick-n-Strips
+category: Fast Foods
+brand: CHICK-FIL-A
+en-US:
+  aliases:
+    - chicken strips
+    - chicken tenders
+  errand: null
+  notes:
+    - Sold only at Chick-fil-A restaurants, not at retail.
+ja-JP:
+  name: チックフィレイ、チキンストリップス（鶏ささみフライ）
+  aliases:
+    - チキンストリップ
+    - チキンテンダー
+  errand: null
+  notes:
+    - チックフィレイの店舗でのみ提供されるメニュー商品で、日本では入手困難。
+zh-CN:
+  name: 福来鸡（Chick-fil-A），鸡柳条
+  aliases:
+    - 炸鸡柳
+    - 鸡柳
+  errand: null
+  notes:
+    - 这是福来鸡餐厅的菜单食品，零售渠道无法买到。

@@ -1,0 +1,35 @@
+fdc_id: 168236
+slug: pork-fresh-loin-blade-chops-bone-in-separable-lean-only-cooked-broiled
+description: Pork, fresh, loin, blade (chops), bone-in, separable lean only, cooked, broiled
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork blade chops
+    - bone-in pork chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as bone-in blade chops in the fresh pork case; buy the lean cut
+      and trim fat yourself.
+ja-JP:
+  name: 豚肉、生（非加工）、ロース、肩ロース（チョップ）、骨付き、赤身のみ、加熱調理（直火焼き）
+  aliases:
+    - 豚肩ロース
+    - 骨付き豚ロース
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で骨付きの肩ロース肉として販売。骨付きが少ない場合は厚切りロースで代用可。
+zh-CN:
+  name: 猪肉，鲜（未腌制），里脊，上肩（猪排），带骨，仅瘦肉部分，烹制，炙烤
+  aliases:
+    - 带骨猪排
+    - 猪肩排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜猪肉区购买带骨猪排，回家自行去除肥膘即为瘦肉部分。

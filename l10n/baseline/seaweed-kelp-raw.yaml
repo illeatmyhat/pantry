@@ -1,0 +1,41 @@
+fdc_id: 168457
+slug: seaweed-kelp-raw
+description: Seaweed, kelp, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - raw kelp
+    - fresh kelp
+    - kelp
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh raw kelp is rarely found in mainstream supermarkets; look for it at
+      Asian grocery stores or fishmongers near coastal areas.
+    - Dried kelp (kombu) is a widely available substitute found in the
+      international aisle of most supermarkets.
+ja-JP:
+  name: 海藻、昆布、生
+  aliases:
+    - 生昆布
+    - 新鮮昆布
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 生昆布は鮮魚コーナーや産直市場で見つかることがあります。
+    - 乾燥昆布（だし昆布）はスーパーの乾物コーナーで広く販売されています。
+zh-CN:
+  name: 海藻，海带，生
+  aliases:
+    - 生海带
+    - 鲜海带
+    - 海带
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 鲜海带在大型超市的蔬菜区或水产区通常有售，部分超市也提供盐渍海带。
+    - 干海带（海带丝/海带结）可在干货区找到，是常见的替代品。

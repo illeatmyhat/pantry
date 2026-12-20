@@ -1,0 +1,37 @@
+fdc_id: 172955
+slug: sausage-pork-and-beef-with-cheddar-cheese-smoked
+description: Sausage, pork and beef, with cheddar cheese, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - cheddar sausage
+    - cheese smokies
+    - smoked cheddar brats
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the refrigerated sausage and hot dog case near other smoked links.
+ja-JP:
+  name: ソーセージ、豚肉と牛肉、チェダーチーズ入り、スモーク
+  aliases:
+    - チーズ入りスモークソーセージ
+    - チーズスモークウインナー
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - チーズ入りのスモークソーセージは輸入食材店やコストコなどで見つかりやすい。
+    - 普通のスーパーではチーズ入りウインナーが代用になる。
+zh-CN:
+  name: 香肠，猪肉和牛肉混合，含切达奶酪，烟熏
+  aliases:
+    - 奶酪烟熏肠
+    - 芝士香肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这种含奶酪的烟熏香肠多见于进口超市或会员制商超的冷藏区。
+    - 普通超市可用台式或德式烟熏肠替代。

@@ -1,0 +1,36 @@
+fdc_id: 168603
+slug: nuts-almond-butter-plain-with-salt-added
+description: Nuts, almond butter, plain, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - almond butter
+    - salted almond butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near peanut butter in the nut butter aisle.
+    - Can substitute peanut butter or other nut butters in most recipes.
+ja-JP:
+  name: ナッツ類、アーモンドバター、プレーン、食塩添加
+  aliases:
+    - アーモンドバター
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 輸入食品コーナーやジャム・シリアル売り場付近に置かれていることが多い。
+    - ピーナッツバターで代用可能。
+zh-CN:
+  name: 坚果，杏仁酱，原味，加盐
+  aliases:
+    - 杏仁酱
+    - 杏仁黄油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，可在进口超市或大型会员店找到。
+    - 可用花生酱代替。

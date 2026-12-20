@@ -1,0 +1,41 @@
+fdc_id: 174865
+slug: beverages-malted-drink-mix-chocolate-with-added-nutrients-powder-prepared-with-whole-milk
+description: Beverages, Malted drink mix, chocolate, with added nutrients,
+  powder, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate malted milk mix
+    - chocolate malt drink
+    - malted cocoa mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the powdered drink mix or breakfast beverage aisle near products
+      like Ovaltine or Carnation Breakfast Essentials.
+    - Can be prepared with whole milk as directed; add ice cream for a classic
+      malt shake.
+ja-JP:
+  name: 飲料、麦芽飲料ミックス、チョコレート味、栄養素添加、粉末、全乳で調製済み
+  aliases:
+    - チョコレートモルトドリンク
+    - ココアモルトミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。
+    - 国内ではオバルティンなど類似品が一部輸入店で入手可能です。
+zh-CN:
+  name: 饮料，麦芽饮料混合粉，巧克力味，添加营养素，粉末，用全脂牛奶冲调
+  aliases:
+    - 巧克力麦芽饮料粉
+    - 营养麦芽可可粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 可在超市冲调饮料或营养品区找到类似产品。
+    - 用全脂牛奶冲调口感更佳，也可用温热牛奶溶解后饮用。

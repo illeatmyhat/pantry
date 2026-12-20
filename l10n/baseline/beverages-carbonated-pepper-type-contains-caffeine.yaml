@@ -1,0 +1,38 @@
+fdc_id: 173209
+slug: beverages-carbonated-pepper-type-contains-caffeine
+description: Beverages, carbonated, pepper-type, contains caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - pepper soda
+    - Dr Pepper-style soda
+    - carbonated soft drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soft drink aisle alongside other carbonated beverages.
+    - Common options include Dr Pepper and similar store-brand pepper-type sodas.
+ja-JP:
+  name: 飲料、炭酸、ペッパー系、カフェイン含有
+  aliases:
+    - ペッパー系炭酸飲料
+    - コーラ系ソーダ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの清涼飲料コーナーで購入できます。
+    - ドクターペッパーなどが代表的な商品です。
+zh-CN:
+  name: 饮料，碳酸，胡椒型，含咖啡因
+  aliases:
+    - 胡椒味碳酸饮料
+    - 辣椒味汽水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可以找到，常见于碳酸饮料货架。
+    - 代表产品为胡椒博士（Dr Pepper）等同类碳酸软饮。

@@ -1,0 +1,40 @@
+fdc_id: 170851
+slug: cheese-ricotta-whole-milk
+description: Cheese, ricotta, whole milk
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - ricotta
+    - whole milk ricotta
+    - ricotta cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy section near cottage cheese and cream cheese.
+    - Whole-milk ricotta is richer than part-skim; check the label if the fat
+      content matters for your recipe.
+ja-JP:
+  name: チーズ、リコッタ、全乳
+  aliases:
+    - リコッタチーズ
+    - リコッタ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下のチーズコーナーで見つかることがあります。
+    - 手に入らない場合はカッテージチーズで代用できますが、風味や食感は異なります。
+zh-CN:
+  name: 奶酪，瑞科塔，全脂牛奶
+  aliases:
+    - 乳清奶酪
+    - 里科塔奶酪
+    - 意式乳清干酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或会员制仓储超市的奶酪区找到。
+    - 不易购得时可用农家干酪（cottage cheese）近似替代。

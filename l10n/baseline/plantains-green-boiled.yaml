@@ -1,0 +1,41 @@
+fdc_id: 168216
+slug: plantains-green-boiled
+description: Plantains, green, boiled
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - green plantains
+    - boiled plantains
+    - tostones (pre-fried)
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for firm, fully green plantains in the produce section, often near
+      bananas or in the Latin foods area.
+    - Common in Latin American cooking; can be boiled then mashed (mangú) or
+      fried.
+ja-JP:
+  name: プランテン（青・ゆで）
+  aliases:
+    - 青バナナ
+    - 調理用バナナ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系・中南米系のスーパーで青いプランテンを入手できます。
+    - 一般的なスーパーでは取り扱いが少ないため、業務用食材店やネット通販も検討してください。
+zh-CN:
+  name: 大蕉（青，煮熟）
+  aliases:
+    - 青芭蕉
+    - 煮青大蕉
+    - 烹饪蕉
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 青大蕉在普通超市较少见，可前往进口超市或东南亚食材店购买。
+    - 可用普通未熟香蕉部分替代，但口感和淀粉含量有所不同。

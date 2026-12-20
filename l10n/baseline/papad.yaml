@@ -1,0 +1,40 @@
+fdc_id: 168106
+slug: papad
+description: Papad
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - papadum
+    - poppadom
+    - lentil cracker wafer
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find papad in Indian grocery stores, often in the snack or lentil cracker
+      section.
+    - Uncooked papad must be fried or roasted before eating; ready-to-eat
+      versions are also available.
+ja-JP:
+  name: パパド（豆類および豆製品）
+  aliases:
+    - パパダム
+    - パパドゥム
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド食材専門店やアジア系輸入食品店で取り扱いがあります。
+    - 揚げるか直火であぶって食べるタイプと、そのまま食べられるタイプがあります。
+zh-CN:
+  name: 木豆薄饼（豆类及豆制品）
+  aliases:
+    - 帕帕德
+    - 印度薄脆饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在印度食品专卖店或进口超市的国际食品区找到。
+    - 食用前通常需油炸或烘烤，部分产品为即食型。

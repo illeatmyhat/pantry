@@ -1,0 +1,41 @@
+fdc_id: 168137
+slug: snacks-tortilla-chips-light-baked-with-less-oil
+description: Snacks, tortilla chips, light (baked with less oil)
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - baked tortilla chips
+    - light tortilla chips
+    - low-fat tortilla chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle alongside regular tortilla chips,
+      often labeled 'baked' or 'light'.
+    - A good lower-calorie substitute for regular fried tortilla chips in dips
+      and snacking.
+ja-JP:
+  name: スナック、トルティーヤチップス、ライト（少量の油で焼いたもの）
+  aliases:
+    - ベイクドトルティーヤチップス
+    - ライトトルティーヤチップス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 通常のトルティーヤチップスの代替として、同様のコーナーで探してみてください。
+zh-CN:
+  name: 零食，玉米片，清淡型（少油烘焙）
+  aliases:
+    - 烘焙玉米片
+    - 低脂玉米片
+    - 烤薯片（玉米）
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的零食区通常可以找到烘焙或低脂版玉米片。
+    - 可作为普通油炸玉米片的低热量替代品。

@@ -1,0 +1,42 @@
+fdc_id: 172821
+slug: cookies-ladyfingers-without-lemon-juice-and-rind
+description: Cookies, ladyfingers, without lemon juice and rind
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - ladyfingers
+    - savoiardi
+    - sponge fingers
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Usually found in the bakery or international/Italian aisle; also sold in
+      boxes in the cookie aisle.
+    - Often used in tiramisù — if your store doesn't carry them, check Italian
+      specialty shops.
+ja-JP:
+  name: クッキー、レディーフィンガー、レモン果汁・レモンの皮なし
+  aliases:
+    - レディーフィンガー
+    - サヴォイアルディ
+    - スポンジフィンガー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋菓子材料コーナーで見つかることが多いです。
+    - ティラミスに使われることで知られており、製菓材料専門店でも取り扱いがあります。
+zh-CN:
+  name: 饼干，手指饼干，不含柠檬汁和柠檬皮
+  aliases:
+    - 手指饼干
+    - 萨沃亚迪饼干
+    - 意式手指饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 通常在超市烘焙区或进口食品区可以找到。
+    - 常用于制作提拉米苏，大型超市或进口超市较易购得。

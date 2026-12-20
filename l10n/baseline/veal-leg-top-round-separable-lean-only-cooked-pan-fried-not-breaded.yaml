@@ -1,0 +1,41 @@
+fdc_id: 175272
+slug: veal-leg-top-round-separable-lean-only-cooked-pan-fried-not-breaded
+description: Veal, leg (top round), separable lean only, cooked, pan-fried, not breaded
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal cutlet
+    - veal top round
+    - veal scallopini
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in many supermarkets; check a butcher shop or a
+      well-stocked grocer's meat case.
+    - Ask for veal top round or leg cutlets sliced thin.
+ja-JP:
+  name: 仔牛肉、もも（トップラウンド）、赤身のみ、加熱、パン焼き（衣なし）
+  aliases:
+    - 仔牛肉
+    - ヴィール
+    - 子牛のもも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般のスーパーではまれで、輸入食材店や精肉専門店で扱うことが多いです。
+    - 入手しにくい場合は薄切りの牛もも肉で代用できます。
+zh-CN:
+  name: 小牛肉、后腿（上后腿肉）、仅瘦肉、煮熟、煎制、未裹面包屑
+  aliases:
+    - 小牛肉
+    - 牛仔肉
+    - 小牛后腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市少见，多见于进口超市或高端肉品柜台。
+    - 买不到时可用切薄的牛后腿肉代替。

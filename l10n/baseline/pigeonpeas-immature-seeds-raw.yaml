@@ -1,0 +1,38 @@
+fdc_id: 170025
+slug: pigeonpeas-immature-seeds-raw
+description: Pigeonpeas, immature seeds, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pigeon peas
+    - gandules
+    - tropical peas
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh immature pigeon peas are rare in mainstream supermarkets; look in
+      Caribbean, Indian, or Latin American specialty grocers. Frozen pigeon peas
+      are a widely available substitute at many grocery stores.
+ja-JP:
+  name: キマメ（ヒメエンドウ）、未熟な種子、生
+  aliases:
+    - キマメ
+    - 木豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生の未熟なキマメは日本ではほとんど流通しておらず、インド系や南アジア系の食材店やネット通販を利用するのが現実的です。冷凍品も一部のインド食材店で入手できる場合があります。
+zh-CN:
+  name: 木豆，未成熟种子，生
+  aliases:
+    - 木豆
+    - 树豆
+    - 鸽豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜未成熟木豆在国内普通超市较难找到，可前往南亚或东南亚食材店购买，也可考虑用冷冻木豆或干木豆替代。

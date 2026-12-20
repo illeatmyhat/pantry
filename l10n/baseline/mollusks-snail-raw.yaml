@@ -1,0 +1,41 @@
+fdc_id: 167744
+slug: mollusks-snail-raw
+description: Mollusks, snail, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - snail
+    - escargot
+    - raw snail
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh live snails are rare in U.S. stores; canned escargot is sold in
+      gourmet or international sections.
+    - Check French specialty grocers or order online.
+ja-JP:
+  name: 軟体動物、巻貝（エスカルゴ）、生
+  aliases:
+    - エスカルゴ
+    - 食用カタツムリ
+    - 巻貝
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生のエスカルゴはほとんど流通しておらず、缶詰が輸入食材店や百貨店で手に入ります。
+    - 通信販売を利用するのが確実です。
+zh-CN:
+  name: 软体动物、蜗牛（食用螺），生
+  aliases:
+    - 食用蜗牛
+    - 法式焗蜗牛
+    - 螺肉
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜食用蜗牛很难买到，进口超市多售罐装蜗牛肉。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 174510
+slug: turkey-dark-meat-from-whole-meat-and-skin-with-added-solution-cooked-roasted
+description: Turkey, dark meat from whole, meat and skin, with added solution,
+  cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - roasted turkey dark meat
+    - turkey thigh and drumstick
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Buy raw turkey thighs or drumsticks in the meat case; many are pre-basted
+      with a solution.
+    - Most common around the holidays; available frozen year-round.
+ja-JP:
+  name: 七面鳥、丸鳥のもも肉（赤身肉）、肉と皮、調味液添加、加熱調理（ロースト）
+  aliases:
+    - ターキーのもも肉
+    - 七面鳥のもも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥は日本の一般スーパーではほとんど扱いがなく、輸入食材店やクリスマス時期の予約販売が確実です。
+    - 通年で入手したい場合は冷凍の輸入品を通販で探すとよいでしょう。
+zh-CN:
+  name: 火鸡、整鸡的红肉（腿肉）、含肉带皮、添加腌渍液、熟制、烤制
+  aliases:
+    - 火鸡腿肉
+    - 火鸡红肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，多在进口超市或电商的冷冻肉类区购买。
+    - 圣诞节前后较易买到整只火鸡，平时建议网购冷冻火鸡腿。

@@ -1,0 +1,38 @@
+fdc_id: 169863
+slug: snacks-granola-bar-with-coconut-chocolate-coated
+description: Snacks, granola bar, with coconut, chocolate coated
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - coconut chocolate granola bar
+    - chocolate covered granola bar with coconut
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack or granola bar aisle alongside other cereal bars.
+    - If unavailable, a plain chocolate-coated granola bar or a coconut-flavored
+      bar are the closest substitutes.
+ja-JP:
+  name: スナック、グラノーラバー、ココナッツ入り、チョコレートコーティング
+  aliases:
+    - ココナッツチョコグラノーラバー
+    - チョコがけグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されていることがあります。
+    - 見つからない場合は輸入食品店やオンラインショップをご利用ください。
+zh-CN:
+  name: 零食，格兰诺拉棒，含椰子，巧克力涂层
+  aliases:
+    - 椰子巧克力燕麦棒
+    - 巧克力椰子格兰诺拉棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市零食区或进口食品区找到此类产品。
+    - 若找不到，可用普通巧克力燕麦棒或椰子口味能量棒代替。

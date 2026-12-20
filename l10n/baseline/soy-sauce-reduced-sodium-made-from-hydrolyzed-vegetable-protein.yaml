@@ -1,0 +1,38 @@
+fdc_id: 172474
+slug: soy-sauce-reduced-sodium-made-from-hydrolyzed-vegetable-protein
+description: Soy sauce, reduced sodium, made from hydrolyzed vegetable protein
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - low-sodium soy sauce
+    - reduced-sodium soy sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or Asian foods aisle of most supermarkets.
+    - Regular soy sauce can substitute if sodium is not a concern; tamari works
+      as a gluten-free alternative.
+ja-JP:
+  name: 醤油、減塩、加水分解植物性たんぱく質使用
+  aliases:
+    - 減塩しょうゆ
+    - うすしお醤油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。
+    - 通常の醤油やだし醤油で代用も可能ですが、塩分量に注意してください。
+zh-CN:
+  name: 酱油，减钠，由水解植物蛋白制成
+  aliases:
+    - 减盐酱油
+    - 低钠酱油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区找到减盐酱油。
+    - 普通酱油可作替代，但需注意钠含量较高。

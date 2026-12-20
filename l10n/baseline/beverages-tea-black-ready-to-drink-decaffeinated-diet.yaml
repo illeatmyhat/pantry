@@ -1,0 +1,39 @@
+fdc_id: 173211
+slug: beverages-tea-black-ready-to-drink-decaffeinated-diet
+description: Beverages, tea, black, ready to drink, decaffeinated, diet
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet decaf black tea
+    - decaffeinated diet iced tea
+    - ready-to-drink decaf tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled tea or diet drinks aisle alongside other
+      ready-to-drink teas.
+    - Check the label for both 'decaffeinated' and 'diet' (unsweetened or
+      artificially sweetened) to match this product.
+ja-JP:
+  name: 飲料、紅茶、ブラック、レディ・トゥ・ドリンク、カフェインレス、ダイエット
+  aliases:
+    - デカフェ紅茶（無糖）
+    - カフェインレスブラックティー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ペットボトル飲料コーナーの紅茶・ティー飲料売り場で見つかります。
+    - カフェインレスかつ無糖（ダイエット）のラベルを確認してください。
+zh-CN:
+  name: 饮料，红茶，纯茶，即饮，脱咖啡因，低卡/无糖
+  aliases:
+    - 无糖脱因红茶
+    - 即饮脱咖啡因红茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市瓶装饮料区的茶饮料货架上寻找，注意标签同时标注

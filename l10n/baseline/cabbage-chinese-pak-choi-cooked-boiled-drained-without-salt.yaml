@@ -1,0 +1,41 @@
+fdc_id: 170391
+slug: cabbage-chinese-pak-choi-cooked-boiled-drained-without-salt
+description: Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bok choy
+    - pak choi
+    - Chinese cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh bok choy is widely available in the produce section; buy it raw and
+      boil or stir-fry at home.
+    - Baby bok choy is a common smaller variety found at the same location.
+ja-JP:
+  name: キャベツ、チンゲンサイ（パクチョイ）、加熱済み、茹でて水切り、食塩不使用
+  aliases:
+    - チンゲンサイ
+    - パクチョイ
+    - 青梗菜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で年中入手できます。
+    - 茹でたものは家庭で調理する前提で、生のチンゲンサイを購入してください。
+zh-CN:
+  name: 卷心菜，中国白菜（小白菜/青江菜），熟制，煮熟后沥水，不加盐
+  aliases:
+    - 小白菜
+    - 青江菜
+    - 上海青
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，也可在菜市场购买。
+    - 常见替代品为普通大白菜或娃娃菜。

@@ -1,0 +1,29 @@
+fdc_id: 168072
+slug: restaurant-chinese-beef-and-vegetables
+description: Restaurant, Chinese, beef and vegetables
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - beef and vegetables (Chinese takeout)
+    - beef with vegetables
+  errand: null
+  notes:
+    - This is a prepared restaurant dish, ordered from a Chinese restaurant or
+      takeout, not sold at retail.
+ja-JP:
+  name: レストラン、中華料理、牛肉と野菜の炒め物
+  aliases:
+    - 牛肉と野菜の中華炒め
+    - ビーフと野菜炒め
+  errand: null
+  notes:
+    - 中華料理店やテイクアウトで提供される調理済み料理で、小売販売はされていません。
+zh-CN:
+  name: 餐厅食品、中餐、牛肉炒蔬菜
+  aliases:
+    - 牛肉炒时蔬
+    - 时蔬牛肉
+  errand: null
+  notes:
+    - 这是中餐馆的现做菜肴，在餐厅点餐或外卖，不在零售出售。

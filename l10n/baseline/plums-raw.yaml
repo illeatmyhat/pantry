@@ -1,0 +1,40 @@
+fdc_id: 169949
+slug: plums-raw
+description: Plums, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - plums
+    - fresh plums
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available seasonally in summer; look for firm, slightly yielding fruit
+      with good color.
+    - Pluots or prunes can substitute depending on the recipe.
+ja-JP:
+  name: プラム、生
+  aliases:
+    - プラム
+    - すもも
+    - 西洋スモモ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏季を中心にスーパーの青果売り場で販売されます。
+    - 国産のすももや輸入プラムが出回る時期は限られるため、旬を確認してから購入を。
+zh-CN:
+  name: 李子，生
+  aliases:
+    - 李子
+    - 西梅（新鲜）
+    - plum
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 夏季上市，超市生鲜区有售，挑选时以果皮色泽均匀、捏起来略有弹性为佳。
+    - 部分地区也可在农贸市场购买到本地品种李子。

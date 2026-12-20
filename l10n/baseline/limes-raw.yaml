@@ -1,0 +1,33 @@
+fdc_id: 168155
+slug: limes-raw
+description: Limes, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - limes
+    - fresh limes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section year-round, though peak season is summer.
+ja-JP:
+  name: ライム、生
+  aliases:
+    - ライム
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで販売されていますが、取り扱いが少ない店舗もあります。レモンで代用できる場合もあります。
+zh-CN:
+  name: 青柠檬，新鲜
+  aliases:
+    - 青柠
+    - 莱姆
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区可以找到，部分城市供应较少，可用柠檬代替。

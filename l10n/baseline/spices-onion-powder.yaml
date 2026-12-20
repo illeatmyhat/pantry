@@ -1,0 +1,33 @@
+fdc_id: 171327
+slug: spices-onion-powder
+description: Spices, onion powder
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - onion powder
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle of any supermarket, often next to garlic powder
+      and other dried alliums.
+ja-JP:
+  name: スパイス、オニオンパウダー
+  aliases:
+    - オニオンパウダー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで購入できます。
+zh-CN:
+  name: 香辛料，洋葱粉
+  aliases:
+    - 洋葱粉
+    - 脱水洋葱粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料区可以找到，通常与蒜粉等干制调料摆放在一起。

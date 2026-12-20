@@ -1,0 +1,37 @@
+fdc_id: 171546
+slug: soup-chicken-and-vegetable-canned-ready-to-serve
+description: Soup, chicken and vegetable, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken vegetable soup
+    - canned chicken soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle alongside other ready-to-serve varieties.
+    - No prep needed — open and heat directly.
+ja-JP:
+  name: スープ、チキンと野菜、缶詰、そのまま食べられるタイプ
+  aliases:
+    - チキン野菜スープ缶
+    - 鶏肉と野菜のスープ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰食品コーナーのスープ売り場で販売されています。
+    - 温めるだけでそのまま食べられるレトルト・缶詰タイプです。
+zh-CN:
+  name: 汤，鸡肉蔬菜汤，罐装，即食
+  aliases:
+    - 鸡肉蔬菜汤罐头
+    - 即食鸡汤罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区的汤类货架上可以找到。
+    - 加热即可食用，无需额外准备。

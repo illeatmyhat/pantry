@@ -1,0 +1,39 @@
+fdc_id: 168929
+slug: cornmeal-degermed-unenriched-yellow
+description: Cornmeal, degermed, unenriched, yellow
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - yellow cornmeal
+    - degerminated cornmeal
+    - corn grits mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle alongside other grain flours and mixes.
+    - Enriched cornmeal is more widely available; unenriched is the less common
+      shelf variant.
+ja-JP:
+  name: コーンミール、脱胚芽、非強化、黄色
+  aliases:
+    - コーンミール
+    - とうもろこし粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで取り扱いがあることがあります。
+    - 国内では強化タイプのコーンミールの方が入手しやすい場合があります。
+zh-CN:
+  name: 玉米粉，脱胚，未强化，黄色
+  aliases:
+    - 黄玉米粉
+    - 玉米面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市粮油区或烘焙原料区可以找到。
+    - 国内常见的玉米面多为未脱胚型，脱胚型可在进口超市或网购平台选购。

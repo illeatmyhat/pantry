@@ -1,0 +1,39 @@
+fdc_id: 168518
+slug: carrots-canned-no-salt-added-drained-solids
+description: Carrots, canned, no salt added, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned carrots
+    - no-salt-added canned carrots
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle; look for labels marked 'no salt
+      added' or 'low sodium'.
+    - Fresh or frozen carrots can substitute if you don't need the convenience
+      of canned.
+ja-JP:
+  name: にんじん、缶詰、食塩無添加、固形分のみ
+  aliases:
+    - 缶詰にんじん
+    - 無塩にんじん缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。「食塩無添加」と表示されたものを選んでください。
+    - 冷凍にんじんや生のにんじんで代用することも可能です。
+zh-CN:
+  name: 胡萝卜，罐装，无盐，固形物（沥干）
+  aliases:
+    - 罐装胡萝卜
+    - 无盐胡萝卜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，注意选择标注
+    - " 可用新鲜胡萝卜或冷冻胡萝卜代替。"

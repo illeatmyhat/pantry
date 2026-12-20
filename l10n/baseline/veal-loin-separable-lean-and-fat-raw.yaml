@@ -1,0 +1,35 @@
+fdc_id: 173823
+slug: veal-loin-separable-lean-and-fat-raw
+description: Veal, loin, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal loin
+    - veal loin chops
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is not always stocked at ordinary supermarkets; ask a butcher or
+      check a specialty meat counter.
+ja-JP:
+  name: 仔牛肉、ロース、赤身と脂身、生
+  aliases:
+    - 仔牛肉ロース
+    - ヴィールロース
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉(ヴィール)は一般のスーパーではほとんど扱わず、輸入食材店や精肉専門店、通販で入手するのが現実的です。
+zh-CN:
+  name: 小牛肉、里脊（腰部）、瘦肉带肥肉、生
+  aliases:
+    - 小牛里脊
+    - 小牛肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见小牛肉，建议到进口超市或线上购买。

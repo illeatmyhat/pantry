@@ -1,0 +1,37 @@
+fdc_id: 175021
+slug: pie-pecan-commercially-prepared
+description: Pie, pecan, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pecan pie
+    - store-bought pecan pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section or shelf-stable dessert aisle of most
+      supermarkets, especially around the holidays.
+    - Refrigerated versions may be in the dairy/deli area; check both.
+ja-JP:
+  name: パイ、ピーカンナッツ、市販品
+  aliases:
+    - ピーカンパイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では市販のピーカンパイはあまり流通しておらず、輸入食品店やオンラインでの購入が現実的です。
+    - 自家製か、専門のベーカリーでオーダーするケースが多いです。
+zh-CN:
+  name: 派，山核桃派，商业制备
+  aliases:
+    - 碧根果派
+    - 胡桃派
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内大型超市烘焙区较少见，进口超市或西式烘焙专卖店偶有售卖。
+    - 也可在跨境电商平台搜索山核桃派（碧根果派）购买。

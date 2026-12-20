@@ -1,0 +1,43 @@
+fdc_id: 168589
+slug: nuts-chestnuts-japanese-boiled-and-steamed
+description: Nuts, chestnuts, japanese, boiled and steamed
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - Japanese chestnuts
+    - boiled chestnuts
+    - steamed chestnuts
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh Japanese chestnuts are seasonal (fall) and found at Asian grocery
+      stores; vacuum-packed or jarred cooked chestnuts may be available at
+      specialty or international food stores.
+    - European chestnuts are a common substitute available at mainstream
+      supermarkets in fall.
+ja-JP:
+  name: ナッツ、クリ、日本グリ、ゆでおよび蒸し
+  aliases:
+    - 栗
+    - ゆで栗
+    - 蒸し栗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋の季節商品として青果コーナーや惣菜コーナーで販売されます。
+    - むき甘栗や真空パックのゆで栗は年間を通じてスーパーで手に入ります。
+zh-CN:
+  name: 坚果，栗子，日本栗，煮熟及蒸熟
+  aliases:
+    - 日本栗
+    - 板栗
+    - 煮栗子
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 秋季在超市生鲜区或坚果区可找到新鲜板栗，真空包装的熟栗子全年均有售。
+    - 国产板栗风味相近，可作为替代品。

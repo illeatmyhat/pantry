@@ -1,0 +1,35 @@
+fdc_id: 174611
+slug: ham-honey-smoked-cooked
+description: Ham, honey, smoked, cooked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - honey ham
+    - honey-smoked ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Available sliced at the deli counter or pre-packaged in the lunch meat
+      section.
+ja-JP:
+  name: ハム、ハニー、スモーク、調理済み
+  aliases:
+    - ハニーハム
+    - スモークハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージの冷蔵コーナーにあります。
+zh-CN:
+  name: 火腿，蜂蜜，烟熏，熟制
+  aliases:
+    - 蜂蜜火腿
+    - 烟熏火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或熟食区可以找到。

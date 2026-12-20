@@ -1,0 +1,28 @@
+fdc_id: 173274
+slug: fast-foods-vanilla-light-soft-serve-ice-cream-with-cone
+description: Fast foods, vanilla, light, soft-serve ice cream, with cone
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - vanilla soft serve cone
+    - soft-serve ice cream cone
+  errand: null
+  notes:
+    - This is a fast-food menu item served at the counter, not a retail product.
+ja-JP:
+  name: ファストフード、バニラ、ライト、ソフトクリーム、コーン付き
+  aliases:
+    - ソフトクリーム
+    - バニラソフト
+  errand: null
+  notes:
+    - ファストフード店で提供されるメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，香草味，低脂，软冰淇淋，带蛋筒
+  aliases:
+    - 香草软冰淇淋
+    - 蛋筒冰淇淋
+  errand: null
+  notes:
+    - 这是快餐店现做的菜单产品，零售渠道不出售。

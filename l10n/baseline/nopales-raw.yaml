@@ -1,0 +1,37 @@
+fdc_id: 168571
+slug: nopales-raw
+description: Nopales, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cactus paddles
+    - cactus pads
+    - nopal
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh nopales at Mexican or Latin American grocery stores, often in
+      the produce section. Jarred or canned nopales are sometimes available at
+      larger supermarkets in the international aisle.
+ja-JP:
+  name: ノパレス（ウチワサボテン）、生
+  aliases:
+    - サボテン
+    - ノパル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やラテン系食材を扱う専門店で見つかることがあります。缶詰や瓶詰めタイプはオンラインでも入手可能です。
+zh-CN:
+  name: 仙人掌茎（诺帕莱斯），生
+  aliases:
+    - 仙人掌片
+    - 食用仙人掌
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜食用仙人掌在普通超市较难买到，可在进口食品超市或部分墨西哥食材店找到。罐装诺帕莱斯可在跨境电商平台购买。

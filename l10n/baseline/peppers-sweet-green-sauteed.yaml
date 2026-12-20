@@ -1,0 +1,40 @@
+fdc_id: 170024
+slug: peppers-sweet-green-sauteed
+description: Peppers, sweet, green, sauteed
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sautéed green bell peppers
+    - cooked green peppers
+    - green bell peppers
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh green bell peppers in the produce section and sauté at home;
+      pre-sautéed peppers are sometimes found in the frozen aisle.
+    - Frozen stir-fry pepper blends are a convenient substitute.
+ja-JP:
+  name: ピーマン（グリーン）、ソテー
+  aliases:
+    - ピーマン炒め
+    - グリーンピーマン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のグリーンピーマンを野菜売り場で購入し、家庭でソテーしてください。
+    - 冷凍ミックスピーマンでも代用できます。
+zh-CN:
+  name: 甜椒，绿色，炒制
+  aliases:
+    - 炒青椒
+    - 青甜椒
+    - 绿柿子椒
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜绿色甜椒，回家自行翻炒即可。
+    - 冷冻什锦彩椒也可作为便捷替代品。

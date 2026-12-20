@@ -1,0 +1,36 @@
+fdc_id: 168819
+slug: marmalade-orange
+description: Marmalade, orange
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - orange marmalade
+    - orange jam
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the jam and jelly aisle alongside other fruit spreads.
+    - Can substitute any citrus marmalade if orange is unavailable.
+ja-JP:
+  name: マーマレード、オレンジ
+  aliases:
+    - オレンジマーマレード
+    - オレンジジャム
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム・スプレッド売り場で販売されています。
+zh-CN:
+  name: 果酱，橙子马马兰
+  aliases:
+    - 橙子果酱
+    - 橙皮果酱
+    - 柑橘果酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市的果酱区可以找到，通常与其他水果酱摆放在一起。

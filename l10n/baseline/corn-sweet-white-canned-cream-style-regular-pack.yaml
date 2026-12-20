@@ -1,0 +1,36 @@
+fdc_id: 169362
+slug: corn-sweet-white-canned-cream-style-regular-pack
+description: Corn, sweet, white, canned, cream style, regular pack
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - creamed corn
+    - cream style corn
+    - canned creamed corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle. White sweet corn cream style is less
+      common than yellow; check stores with broader canned goods selections.
+ja-JP:
+  name: スイートコーン、ホワイト（白）、缶詰、クリームスタイル、レギュラーパック
+  aliases:
+    - クリームコーン缶
+    - クリームスタイルコーン
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食材店やコストコなどで見つかることがあります。通常の黄色いクリームコーン缶に比べ、白いスイートコーンのクリームスタイルは流通が限られています。
+zh-CN:
+  name: 玉米，甜，白色，罐装，奶油风格，普通装
+  aliases:
+    - 奶油玉米罐头
+    - 白糯玉米罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，但白色甜玉米奶油风格较黄色更少见，大型超市或进口超市更易购得。

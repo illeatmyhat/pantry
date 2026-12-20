@@ -1,0 +1,32 @@
+fdc_id: 169630
+slug: candies-reese-s-fast-break-milk-chocolate-peanut-butter-and-soft-nougats
+description: Candies, REESE'S, FAST BREAK, milk chocolate peanut butter and soft nougats
+category: Sweets
+brand: REESE'S
+en-US:
+  aliases:
+    - Reese's Fast Break
+    - Fast Break candy bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found on the candy aisle or near checkout.
+ja-JP:
+  name: キャンディー、REESE'S（リーシーズ）、FAST BREAK、ミルクチョコレート・ピーナッツバター入りソフトヌガー
+  aliases:
+    - リーシーズ ファストブレイク
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入菓子店やオンラインで入手できる。日本の一般的なスーパーではほぼ扱わない。
+zh-CN:
+  name: 糖果，REESE'S（瑞茜氏），FAST BREAK，牛奶巧克力花生酱与软牛轧糖
+  aliases:
+    - 瑞茜氏花生酱巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 主要通过进口商品超市或跨境电商购买，普通超市少见。

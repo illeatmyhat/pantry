@@ -1,0 +1,37 @@
+fdc_id: 171689
+slug: apples-raw-without-skin
+description: Apples, raw, without skin
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - peeled apple
+    - apple without skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section; buy whole apples and peel at home.
+    - Any eating apple variety (Fuji, Gala, Honeycrisp) works once peeled.
+ja-JP:
+  name: リンゴ、生、皮なし
+  aliases:
+    - むきりんご
+    - 皮をむいたリンゴ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 青果コーナーでリンゴを購入し、ご家庭で皮をむいてお使いください。
+    - ふじ・サンふじなど好みの品種をお選びください。
+zh-CN:
+  name: 苹果，生，去皮
+  aliases:
+    - 去皮苹果
+    - 削皮苹果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区购买整只苹果，回家自行削皮即可。
+    - 富士、嘎拉等品种均可使用。

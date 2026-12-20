@@ -1,0 +1,39 @@
+fdc_id: 169684
+slug: snacks-potato-chips-fat-free-made-with-olestra
+description: Snacks, potato chips, fat-free, made with olestra
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - fat-free potato chips
+    - olestra chips
+    - low-fat chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle; look for packaging labeled fat-free
+      or made with Olestra (Olean).
+    - These chips were popular in the late 1990s and early 2000s and may be
+      harder to find today — check online if unavailable locally.
+ja-JP:
+  name: スナック菓子、ポテトチップス、無脂肪、オレストラ使用
+  aliases:
+    - ノンファットポテトチップス
+  errand:
+    store: online
+    section: international
+  notes:
+    - オレストラ（オレアン）使用のポテトチップスは日本国内ではほぼ流通しておらず、輸入食品の通販サイトでの購入が現実的です。
+    - 国内の無脂肪スナックとしては他のノンオイルポテトチップス類が代替品になります。
+zh-CN:
+  name: 零食，薯片，无脂肪，含奥利斯特拉
+  aliases:
+    - 无脂薯片
+    - 低脂薯片
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 含奥利斯特拉（Olestra）的无脂薯片在中国大陆较为少见，可在进口超市或跨境电商平台寻找。
+    - 国内市场上的无油烘焙薯片可作为替代品。

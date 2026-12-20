@@ -1,0 +1,38 @@
+fdc_id: 172571
+slug: veal-shank-fore-and-hind-separable-lean-only-cooked-braised
+description: Veal, shank (fore and hind), separable lean only, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal shank
+    - osso buco (veal)
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in many U.S. supermarkets; ask a butcher or check
+      higher-end grocers.
+    - Cross-cut shank is sold as osso buco.
+ja-JP:
+  name: 仔牛肉、すね肉（前すね・後すね）、赤身のみ、調理済み、蒸し煮
+  aliases:
+    - 仔牛のすね肉
+    - オッソブーコ用すね肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般的なスーパーでは入手しにくく、輸入食材店や精肉専門店で扱う。
+    - オッソブーコ用の輪切りすね肉として売られることがある。
+zh-CN:
+  name: 小牛肉、小腿（前腿和后腿）、仅瘦肉、煮熟、焖
+  aliases:
+    - 小牛腱
+    - 牛膝（小牛）
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市少见，多在进口超市或高端生鲜店有售。
+    - 可买带骨横切的小牛腱用于炖煮。

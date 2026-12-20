@@ -1,0 +1,42 @@
+fdc_id: 170679
+slug: sweetener-herbal-extract-powder-from-stevia-leaf
+description: Sweetener, herbal extract powder from Stevia leaf
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - stevia powder
+    - stevia extract
+    - stevia sweetener
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle or near artificial sweeteners; look for packets
+      or small jars of powdered extract.
+    - Pure stevia extract is much more concentrated than stevia-blended products
+      like Truvia — check the label.
+ja-JP:
+  name: 甘味料、ステビア葉由来のハーブエキスパウダー
+  aliases:
+    - ステビア甘味料
+    - ステビアパウダー
+    - ステビアエキス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーや甘味料売り場に置かれていることが多い。
+    - 砂糖の代替甘味料として健康食品コーナーでも見つかることがある。
+zh-CN:
+  name: 甜味剂，甜叶菊叶草本提取物粉末
+  aliases:
+    - 甜菊糖粉
+    - 甜叶菊提取粉
+    - 甜菊素
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在超市烘焙原料区或甜味剂货架上可找到。
+    - 纯甜菊提取粉甜度极高，使用时用量远少于普通白糖。

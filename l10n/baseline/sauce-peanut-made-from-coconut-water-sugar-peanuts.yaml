@@ -1,0 +1,41 @@
+fdc_id: 171575
+slug: sauce-peanut-made-from-coconut-water-sugar-peanuts
+description: Sauce, peanut, made from coconut, water, sugar, peanuts
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - peanut sauce
+    - satay sauce
+    - coconut peanut sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look in the Asian foods or condiments aisle; also sold near stir-fry
+      sauces.
+    - If unavailable, peanut butter thinned with coconut milk makes a quick
+      substitute.
+ja-JP:
+  name: ソース、ピーナッツ、ココナッツ・水・砂糖・ピーナッツから作られたもの
+  aliases:
+    - ピーナッツソース
+    - サテーソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのエスニック食品コーナーやタレ・ソース売り場で見つかることが多いです。
+    - ピーナッツバターをココナッツミルクで伸ばして代用することもできます。
+zh-CN:
+  name: 酱，花生，由椰子、水、糖、花生制成
+  aliases:
+    - 花生酱（椰香）
+    - 沙爹酱
+    - 花生沙拉酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区或东南亚食品专区找到。
+    - 如购买困难，可用花生酱加椰浆调稀代替。

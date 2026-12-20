@@ -1,0 +1,40 @@
+fdc_id: 174077
+slug: bread-naan-whole-wheat-commercially-prepared-refrigerated
+description: Bread, naan, whole wheat, commercially prepared, refrigerated
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat naan
+    - whole grain naan
+    - wheat naan bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for refrigerated naan near packaged flatbreads or in the deli/bakery
+      refrigerated section.
+    - Whole wheat naan is increasingly stocked at mainstream supermarkets;
+      frozen varieties are a common substitute if refrigerated is unavailable.
+ja-JP:
+  name: ナン、全粒粉、市販品、冷蔵
+  aliases:
+    - 全粒粉ナン
+    - ホールウィートナン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店やインド食材店の冷蔵コーナーで見つかることがあります。
+    - 冷凍ナンであればインターネット通販や一部スーパーでも購入できます。
+zh-CN:
+  name: 印度烤饼（馕），全麦，商业制品，冷藏
+  aliases:
+    - 全麦馕
+    - 全麦印度烤饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在进口超市或大型会员制超市的冷藏烘焙区找到。
+    - 冷冻全麦馕在部分电商平台也有售，可作为替代选择。

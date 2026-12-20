@@ -1,0 +1,36 @@
+fdc_id: 169261
+slug: okra-cooked-boiled-drained-without-salt
+description: Okra, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - okra
+    - boiled okra
+    - cooked okra
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh okra is typically in the produce section; frozen okra is also widely
+      available in the frozen aisle.
+    - If fresh is unavailable, frozen okra is a convenient substitute.
+ja-JP:
+  name: オクラ、調理済み、茹で、水切り、塩なし
+  aliases:
+    - オクラ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のオクラが購入できます。冷凍オクラも冷凍食品コーナーで手に入ります。
+zh-CN:
+  name: 秋葵，熟，水煮，沥干，不加盐
+  aliases:
+    - 秋葵
+    - 煮秋葵
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜秋葵可在超市蔬菜区购买，部分超市冷冻区也有冷冻秋葵可供选择。

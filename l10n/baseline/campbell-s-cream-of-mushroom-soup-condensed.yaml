@@ -1,0 +1,37 @@
+fdc_id: 172901
+slug: campbell-s-cream-of-mushroom-soup-condensed
+description: CAMPBELL'S, Cream of Mushroom Soup, condensed
+category: Soups, Sauces, and Gravies
+brand: CAMPBELL'S
+en-US:
+  aliases:
+    - cream of mushroom soup
+    - condensed mushroom soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle.
+    - Commonly used as a base for casseroles and gravies.
+ja-JP:
+  name: キャンベル、マッシュルームクリームスープ、濃縮
+  aliases:
+    - マッシュルームクリームスープ
+    - 濃縮スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで見かけます。
+    - 入手しにくい場合はオンラインで購入できます。
+zh-CN:
+  name: 金宝，奶油蘑菇汤，浓缩
+  aliases:
+    - 奶油蘑菇汤
+    - 浓缩蘑菇汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或大型商超的进口食品区。
+    - 也可通过电商或跨境购物购买。

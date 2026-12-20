@@ -1,0 +1,38 @@
+fdc_id: 172625
+slug: lamb-new-zealand-imported-loin-saddle-separable-lean-only-raw
+description: Lamb, New Zealand, imported, loin saddle, separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb loin
+    - New Zealand lamb loin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for imported New Zealand lamb at a butcher or the meat counter of a
+      larger supermarket.
+    - Ask the butcher to trim it to lean only if needed.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ロインサドル（背肉）、赤身のみ、生
+  aliases:
+    - ラムロイン
+    - ニュージーランド産ラム
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は大型スーパーの精肉コーナーや輸入食材店、精肉専門店で扱う。
+    - 冷凍で売られていることも多い。
+zh-CN:
+  name: 羊肉，新西兰，进口，里脊鞍部，仅瘦肉，生
+  aliases:
+    - 羊里脊
+    - 新西兰羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉常见于大型超市进口区或精品超市的肉品区，也可在网上购买。
+    - 多以冷冻形式出售。

@@ -1,0 +1,38 @@
+fdc_id: 170083
+slug: sweet-potato-canned-syrup-pack-solids-and-liquids
+description: Sweet potato, canned, syrup pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned sweet potatoes in syrup
+    - sweet potatoes in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned vegetable or canned fruit aisle alongside other
+      canned yams and sweet potatoes.
+    - Drain and rinse if you prefer less sweetness; drain-only versions are also
+      common.
+ja-JP:
+  name: さつまいも、缶詰、シロップ漬け、固形分と液汁含む
+  aliases:
+    - さつまいも缶詰（シロップ漬け）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - シロップ漬けのさつまいも缶詰は国内スーパーではあまり見かけないため、輸入食品店やオンラインでの購入が確実です。
+    - 代替として、水煮のさつまいも缶や蒸したさつまいもが使えます。
+zh-CN:
+  name: 红薯，罐头，糖浆装，固形物和液体
+  aliases:
+    - 糖水红薯罐头
+    - 糖浆红薯罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区找到，通常与其他糖水蔬菜或水果罐头陈列在一起。
+    - 若不需要过甜，可将糖浆沥干后使用。

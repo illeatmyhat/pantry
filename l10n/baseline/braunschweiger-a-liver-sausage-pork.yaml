@@ -1,0 +1,39 @@
+fdc_id: 171621
+slug: braunschweiger-a-liver-sausage-pork
+description: Braunschweiger (a liver sausage), pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - braunschweiger
+    - liver sausage
+    - liverwurst
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated lunch meat case or at the deli counter.
+    - Liverwurst is a common substitute if braunschweiger isn't stocked.
+ja-JP:
+  name: ブラウンシュヴァイガー（レバーソーセージ）、豚肉
+  aliases:
+    - レバーソーセージ
+    - レバーヴルスト
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食品店やドイツ食材を扱う店、デパ地下の精肉コーナーで探すとよい。
+    - 一般的なレバーペーストで代用できる。
+zh-CN:
+  name: 不伦瑞克肝肠（一种肝脏香肠），猪肉
+  aliases:
+    - 猪肝肠
+    - 德国肝肠
+    - 肝泥香肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或德式食品专柜的冷藏区。
+    - 可用猪肝酱替代。

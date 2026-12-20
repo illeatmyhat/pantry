@@ -1,0 +1,37 @@
+fdc_id: 174989
+slug: croissants-cheese
+description: Croissants, cheese
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cheese croissant
+    - cheese-filled croissant
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section or grab-and-go case of most supermarkets and
+      coffee shops.
+    - Also available in the frozen section as ready-to-bake options.
+ja-JP:
+  name: クロワッサン、チーズ入り
+  aliases:
+    - チーズクロワッサン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで販売されています。
+    - 冷凍コーナーに冷凍タイプが置いてある場合もあります。
+zh-CN:
+  name: 羊角面包，奶酪味
+  aliases:
+    - 奶酪可颂
+    - 芝士牛角包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 通常在超市烘焙区或面包房有售。
+    - 部分超市冷冻区也有速烤款可供选择。

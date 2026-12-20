@@ -1,0 +1,40 @@
+fdc_id: 170849
+slug: cheese-port-de-salut
+description: Cheese, port de salut
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Port du Salut
+    - Port Salut
+    - semi-soft cheese
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Look for it at cheese specialty shops or well-stocked grocery stores with
+      an artisan cheese counter.
+    - Similar mild semi-soft cheeses like Havarti or Muenster can substitute in
+      most recipes.
+ja-JP:
+  name: チーズ、ポール・ド・サリュ
+  aliases:
+    - ポール・ド・サリュ
+    - ウォッシュチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やデパ地下のチーズ売り場で取り扱いがあります。
+    - 手に入らない場合はエダムやゴーダチーズで代用できます。
+zh-CN:
+  name: 奶酪，波特萨吕
+  aliases:
+    - 波特萨吕奶酪
+    - 圣保罗奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型商场的奶酪专柜找到。
+    - 若不易购得，可用哈瓦蒂或蒙斯特奶酪替代。

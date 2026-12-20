@@ -1,0 +1,42 @@
+fdc_id: 169282
+slug: soybeans-green-raw
+description: Soybeans, green, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - edamame
+    - fresh soybeans
+    - green soybeans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh edamame in the produce section, often in the pod; frozen
+      shelled edamame is widely available in the frozen aisle as well.
+    - If fresh is unavailable, frozen edamame is a convenient substitute with
+      nearly identical nutrition.
+ja-JP:
+  name: 大豆、枝豆（グリーン）、生
+  aliases:
+    - 枝豆
+    - 生枝豆
+    - グリーン大豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 旬の時期（夏〜秋）はスーパーの青果コーナーで枝付きや袋入りが購入できます。
+    - 旬以外の時期は冷凍コーナーの冷凍枝豆で代用できます。
+zh-CN:
+  name: 大豆，毛豆（绿色），生
+  aliases:
+    - 毛豆
+    - 新鲜毛豆
+    - 青大豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜毛豆在超市蔬菜区或农贸市场均可购买，夏秋季节最为常见。
+    - 淡季可用冷冻毛豆代替，营养价值相近。

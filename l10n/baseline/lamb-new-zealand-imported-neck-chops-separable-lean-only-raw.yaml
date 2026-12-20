@@ -1,0 +1,39 @@
+fdc_id: 174455
+slug: lamb-new-zealand-imported-neck-chops-separable-lean-only-raw
+description: Lamb, New Zealand, imported, neck chops, separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb neck chops
+    - lamb neck
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Often requires a butcher; supermarkets more commonly stock chops and
+      shoulder cuts.
+    - New Zealand lamb is common in US stores, but neck chops specifically may
+      need to be requested.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ネックチョップ、赤身のみ、生
+  aliases:
+    - ラムネック
+    - 仔羊の首肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入食材店、専門の肉店で扱われることが多い。
+    - 一般のスーパーではラムチョップやラムロインの方が見つけやすい。
+zh-CN:
+  name: 羊肉，新西兰，进口，颈部排，仅可分离瘦肉，生
+  aliases:
+    - 羊颈肉
+    - 羔羊颈排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 多见于进口超市或专门的肉铺，普通超市较少单独售卖羊颈排。
+    - 新西兰进口羊肉在大型超市和电商较常见。

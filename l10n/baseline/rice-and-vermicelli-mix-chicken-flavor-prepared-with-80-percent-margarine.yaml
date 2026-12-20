@@ -1,0 +1,37 @@
+fdc_id: 173348
+slug: rice-and-vermicelli-mix-chicken-flavor-prepared-with-80-percent-margarine
+description: Rice and vermicelli mix, chicken flavor, prepared with 80% margarine
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - chicken rice and pasta mix
+    - rice pilaf mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for boxed rice-and-vermicelli mixes in the rice and pasta aisle; the
+      margarine is added during cooking and bought separately.
+ja-JP:
+  name: 米とバーミセリ（極細パスタ）のミックス、チキン味、80%マーガリンで調理
+  aliases:
+    - チキンライスピラフの素
+    - ライス＆パスタミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - この種の箱入りミックスは輸入食品店で探すと見つかりやすい。
+    - 代わりに米と砕いたパスタ、固形チキンスープで自作できる。
+zh-CN:
+  name: 米与意大利细面（vermicelli）混合料，鸡肉味，用80%人造黄油烹制
+  aliases:
+    - 鸡味米面调理包
+    - 鸡肉味抓饭料
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这类盒装米面混合料在国内多通过进口食品网店购买。
+    - 可用大米加碎意面和鸡精自行调配替代。

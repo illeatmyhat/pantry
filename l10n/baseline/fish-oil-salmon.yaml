@@ -1,0 +1,42 @@
+fdc_id: 172343
+slug: fish-oil-salmon
+description: Fish oil, salmon
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - salmon oil
+    - salmon fish oil
+    - omega-3 fish oil
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - Found in the vitamins and supplements aisle, often alongside other fish
+      oil and omega-3 products.
+    - Look for softgel capsules or liquid bottle forms; liquid salmon oil is
+      also sold as a pet supplement.
+ja-JP:
+  name: 魚油、サーモン
+  aliases:
+    - サーモンオイル
+    - 鮭油
+    - オメガ3フィッシュオイル
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - ドラッグストアやスーパーのサプリメントコーナーで購入できます。
+    - ソフトジェルカプセルまたは液体タイプが一般的です。
+zh-CN:
+  name: 鱼油，三文鱼
+  aliases:
+    - 三文鱼鱼油
+    - 鲑鱼油
+    - 深海鱼油
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - 在超市或药店的保健品/膳食补充剂区域可以找到，常见软胶囊或液体瓶装形式。
+    - 也可在电商平台购买，选择时注意EPA和DHA含量。

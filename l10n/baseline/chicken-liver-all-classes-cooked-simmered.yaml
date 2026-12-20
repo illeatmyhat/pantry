@@ -1,0 +1,33 @@
+fdc_id: 171061
+slug: chicken-liver-all-classes-cooked-simmered
+description: Chicken, liver, all classes, cooked, simmered
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken livers
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found fresh or frozen near other poultry; sometimes sold in tubs by the
+      chicken parts.
+ja-JP:
+  name: 鶏肉、レバー、全種、調理済み、煮込み
+  aliases:
+    - 鶏レバー
+    - レバー
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーの鶏肉売り場で生のものが手に入ります。
+zh-CN:
+  name: 鸡，肝，各类，熟制，炖煮
+  aliases:
+    - 鸡肝
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜区禽肉处可买到新鲜鸡肝。

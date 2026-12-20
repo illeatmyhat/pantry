@@ -1,0 +1,36 @@
+fdc_id: 169136
+slug: lima-beans-immature-seeds-canned-regular-pack-solids-and-liquids
+description: Lima beans, immature seeds, canned, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned lima beans
+    - butter beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle alongside other beans. Also sold as
+      'butter beans' depending on the region.
+ja-JP:
+  name: ライマ豆、未熟種子、缶詰、レギュラーパック、固形分と液汁
+  aliases:
+    - ライマビーンズ缶詰
+    - バタービーンズ缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。国産の白いんげん豆缶詰で代用できる場合があります。
+zh-CN:
+  name: 利马豆，未成熟种子，罐装，普通装，固形物和液体
+  aliases:
+    - 青豆罐头
+    - 利马豆罐头
+    - 奶油豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，可在进口超市或跨境电商购买。可用国产白芸豆罐头代替。

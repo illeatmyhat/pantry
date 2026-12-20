@@ -1,0 +1,38 @@
+fdc_id: 171568
+slug: gravy-turkey-canned-ready-to-serve
+description: Gravy, turkey, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - turkey gravy
+    - canned turkey gravy
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods or condiments aisle alongside other jarred and
+      canned gravies.
+    - Dry turkey gravy packets are a common substitute and require adding water.
+ja-JP:
+  name: グレービーソース、ターキー、缶詰、そのまま使用可能
+  aliases:
+    - ターキーグレービー
+    - 七面鳥グレービー缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなど大型店の輸入食品コーナーで見つかることがあります。
+    - 国内では入手しにくいため、オンライン購入も検討してください。
+zh-CN:
+  name: 肉汁，火鸡，罐装，即食
+  aliases:
+    - 火鸡肉汁
+    - 火鸡汁罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 主要在进口超市或大型会员制超市的进口食品区可以找到。
+    - 国内较难购得，也可考虑跨境电商购买。

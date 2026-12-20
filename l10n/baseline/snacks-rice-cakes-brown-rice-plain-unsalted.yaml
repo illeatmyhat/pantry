@@ -1,0 +1,41 @@
+fdc_id: 170250
+slug: snacks-rice-cakes-brown-rice-plain-unsalted
+description: Snacks, rice cakes, brown rice, plain, unsalted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice cakes
+    - brown rice cakes
+    - plain rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or health food aisle of most supermarkets.
+    - Look for unsalted varieties if sodium is a concern; they are widely
+      stocked alongside salted versions.
+ja-JP:
+  name: スナック、ライスケーキ、玄米、プレーン、無塩
+  aliases:
+    - 玄米ライスケーキ
+    - 玄米せんべい（無塩）
+    - ライスケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - 無塩タイプは健康食品コーナーに置かれている場合もあります。
+zh-CN:
+  name: 零食，米饼，糙米，原味，无盐
+  aliases:
+    - 糙米饼
+    - 原味米饼
+    - 无盐米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 常见于超市零食区或健康食品区。
+    - 无盐款式通常与普通米饼摆放在一起。

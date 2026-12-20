@@ -1,0 +1,36 @@
+fdc_id: 174612
+slug: turkey-breast-smoked-lemon-pepper-flavor-97-percent-fat-free
+description: Turkey, breast, smoked, lemon pepper flavor, 97% fat-free
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - lemon pepper turkey breast
+    - smoked turkey breast deli meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found at the deli counter or pre-packaged sliced lunch meat case.
+ja-JP:
+  name: 七面鳥、胸肉、スモーク、レモンペッパー風味、脂肪97%カット
+  aliases:
+    - スモークターキー
+    - ターキーブレストスライス
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのハム・ソーセージ売り場で見かける。
+    - 入手しにくい場合はスモークチキンやハムで代用できる。
+zh-CN:
+  name: 火鸡、胸肉、烟熏、柠檬胡椒味、97%脱脂
+  aliases:
+    - 烟熏火鸡胸
+    - 火鸡胸切片
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市的熟食或火腿肠区。
+    - 不易购买时可用烟熏鸡胸或火腿代替。

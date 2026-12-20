@@ -1,0 +1,40 @@
+fdc_id: 168896
+slug: wheat-flour-white-bread-enriched
+description: Wheat flour, white, bread, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bread flour
+    - white bread flour
+    - enriched bread flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near all-purpose flour; look for bags labeled
+      'bread flour'—it has higher protein content than all-purpose.
+    - All-purpose flour can substitute in a pinch but will yield a slightly less
+      chewy loaf.
+ja-JP:
+  name: 小麦粉、白、強力粉、強化（栄養添加）
+  aliases:
+    - 強力粉
+    - パン用小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - スーパーの製菓・製パン材料コーナーで「強力粉」として販売されています。
+    - 薄力粉や中力粉では代替できないため、パン作りには強力粉を選んでください。
+zh-CN:
+  name: 小麦粉，白色，面包粉，强化营养
+  aliases:
+    - 高筋面粉
+    - 面包粉
+    - 强筋面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙原料区可以找到，通常标注为

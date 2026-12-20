@@ -1,0 +1,31 @@
+fdc_id: 171993
+slug: fish-drum-freshwater-cooked-dry-heat
+description: Fish, drum, freshwater, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - freshwater drum
+    - sheepshead fish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Freshwater drum is rarely sold in supermarkets; look at a fish market or
+      substitute another mild white fish like tilapia or catfish.
+ja-JP:
+  name: 魚、ニベ（淡水）、加熱調理、乾式加熱
+  aliases:
+    - 淡水ニベ
+  errand: null
+  notes:
+    - 淡水のニベは日本ではほとんど流通していません。代わりにスズキやティラピアなど淡白な白身魚を使うとよいでしょう。
+zh-CN:
+  name: 鱼，石首鱼，淡水，烹制，干热法
+  aliases:
+    - 淡水石首鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 淡水石首鱼在普通超市少见，可到水产市场购买，或用罗非鱼、鲈鱼等淡味白身鱼替代。

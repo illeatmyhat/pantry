@@ -1,0 +1,41 @@
+fdc_id: 173607
+slug: shortening-industrial-soy-partially-hydrogenated-for-baking-and-confections
+description: Shortening, industrial, soy (partially hydrogenated ) for baking
+  and confections
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - industrial shortening
+    - baking shortening
+    - confectionery shortening
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - This is a food-service/industrial product not typically sold in consumer
+      retail; look for it at restaurant supply stores or bulk food distributors.
+    - Consumer-grade all-vegetable shortening is the closest retail substitute.
+ja-JP:
+  name: ショートニング、業務用、大豆（部分水素添加）、製パン・菓子用
+  aliases:
+    - 業務用ショートニング
+    - 製菓用ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 主に業務用・食品加工向けの製品で、一般のスーパーでは入手困難です。製菓材料専門店や業務用食材店をご利用ください。
+    - 家庭用ショートニングで代用可能ですが、風味や特性が多少異なる場合があります。
+zh-CN:
+  name: 起酥油，工业用，大豆（部分氢化），用于烘焙和糖果制作
+  aliases:
+    - 工业起酥油
+    - 烘焙起酥油
+    - 糖果用起酥油
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 此为工业/食品加工级产品，普通超市通常不售，可前往食品原料批发市场或烘焙专业店购买。
+    - 普通家用植物起酥油可作为零售替代品，但性状略有差异。

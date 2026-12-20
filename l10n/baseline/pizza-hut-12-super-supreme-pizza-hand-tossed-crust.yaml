@@ -1,0 +1,29 @@
+fdc_id: 173281
+slug: pizza-hut-12-super-supreme-pizza-hand-tossed-crust
+description: PIZZA HUT 12" Super Supreme Pizza, Hand-Tossed Crust
+category: Fast Foods
+brand: Pizza Hut
+en-US:
+  aliases:
+    - Super Supreme pizza
+    - supreme pizza
+  errand: null
+  notes:
+    - This is a restaurant menu item available only from Pizza Hut locations or
+      delivery.
+ja-JP:
+  name: ピザハット 12インチ スーパー・スプリーム・ピザ、ハンドトス生地
+  aliases:
+    - スーパー・スプリーム
+    - スプリームピザ
+  errand: null
+  notes:
+    - ピザハットの店舗または宅配でのみ注文できるメニュー商品です。
+zh-CN:
+  name: 必胜客 12英寸 超级至尊比萨，手抛饼底
+  aliases:
+    - 超级至尊比萨
+    - 至尊比萨
+  errand: null
+  notes:
+    - 这是必胜客的餐厅菜单商品，只能在门店或外卖订购。

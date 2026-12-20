@@ -1,0 +1,33 @@
+fdc_id: 170317
+slug: pizza-cheese-topping-regular-crust-frozen-cooked
+description: Pizza, cheese topping, regular crust, frozen, cooked
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - frozen cheese pizza
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen foods aisle alongside other frozen pizzas.
+ja-JP:
+  name: ピザ、チーズトッピング、レギュラークラスト、冷凍、加熱済み
+  aliases:
+    - 冷凍ピザ
+    - 冷凍チーズピザ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーで購入できます。
+zh-CN:
+  name: 披萨，芝士口味，普通饼底，冷冻，已烤制
+  aliases:
+    - 冷冻披萨
+    - 冷冻芝士披萨
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到。

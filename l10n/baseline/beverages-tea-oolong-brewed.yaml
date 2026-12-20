@@ -1,0 +1,40 @@
+fdc_id: 174120
+slug: beverages-tea-oolong-brewed
+description: Beverages, tea, Oolong, brewed
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - oolong tea
+    - wu long tea
+    - brewed oolong
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find loose-leaf or bagged oolong tea in the tea aisle of most
+      supermarkets; wider selection at Asian grocery stores or specialty tea
+      shops.
+    - Green tea or black tea can substitute in recipes calling for brewed oolong.
+ja-JP:
+  name: 飲料、茶、烏龍茶、抽出液
+  aliases:
+    - ウーロン茶
+    - 烏龍茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ペットボトルや缶入りのウーロン茶はスーパーの飲料コーナーで広く販売されています。茶葉は茶・コーヒーコーナーや専門店でも入手できます。
+zh-CN:
+  name: 饮料、茶、乌龙茶、冲泡
+  aliases:
+    - 乌龙茶
+    - 青茶
+    - 泡好的乌龙茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 超市饮料区通常有瓶装乌龙茶，散装茶叶可在茶叶专柜或茶叶店购买。
+    - 铁观音、大红袍等均属乌龙茶类，可根据口味选择替代。

@@ -1,0 +1,27 @@
+fdc_id: 168071
+slug: restaurant-latino-bunuelos-fried-yeast-bread
+description: Restaurant, Latino, bunuelos (fried yeast bread)
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - buñuelos
+    - fried dough
+  errand: null
+  notes:
+    - This is a restaurant menu item; buñuelos are typically served fresh at
+      Latino restaurants or made at home.
+ja-JP:
+  name: レストラン、ラテンアメリカ料理、ブニュエロス（揚げイーストパン）
+  aliases:
+    - ブニュエロス
+  errand: null
+  notes:
+    - ラテン料理レストランのメニュー品で、市販はされていません。
+zh-CN:
+  name: 餐厅食品、拉丁风味、布努埃洛斯（油炸酵母面包）
+  aliases:
+    - 油炸面饼
+  errand: null
+  notes:
+    - 这是拉丁餐厅的现做菜品，零售店一般不出售。

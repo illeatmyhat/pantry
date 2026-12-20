@@ -1,0 +1,39 @@
+fdc_id: 167743
+slug: syrup-cane
+description: Syrup, Cane
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - cane syrup
+    - sugarcane syrup
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle near molasses and other sweeteners; it may also
+      appear in the Southern or international section.
+    - Steen's is a well-known regional brand; if unavailable, light molasses or
+      golden syrup can substitute.
+ja-JP:
+  name: シロップ、サトウキビ
+  aliases:
+    - ケインシロップ
+    - サトウキビシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 代替品としてはゴールデンシロップや黒蜜が近い風味です。
+zh-CN:
+  name: 糖浆，甘蔗
+  aliases:
+    - 甘蔗糖浆
+    - 蔗糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的调味品或烘焙原料区可找到。
+    - 如买不到，可用糖蜜或麦芽糖代替。

@@ -1,0 +1,41 @@
+fdc_id: 168596
+slug: nuts-almonds-dry-roasted-with-salt-added
+description: Nuts, almonds, dry roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - salted dry roasted almonds
+    - roasted almonds
+    - dry roasted almonds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nuts aisle, often sold in canisters, bags, or bulk bins.
+    - A lightly salted raw almond is a close substitute if dry roasted is
+      unavailable.
+ja-JP:
+  name: ナッツ、アーモンド、ドライロースト、塩味付き
+  aliases:
+    - 塩味ドライローストアーモンド
+    - ロースとアーモンド（塩）
+    - アーモンド塩味
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーや製菓材料売り場で袋入りが手軽に購入できます。
+    - 素焼きアーモンドに少量の塩を振れば代用可能です。
+zh-CN:
+  name: 坚果，杏仁，干烤，加盐
+  aliases:
+    - 盐焗杏仁
+    - 烤杏仁
+    - 咸味杏仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果货架上常见袋装或罐装产品。
+    - 如无干烤款，可用原味生杏仁加少许盐代替。

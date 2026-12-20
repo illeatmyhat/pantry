@@ -1,0 +1,34 @@
+fdc_id: 171334
+slug: babyfood-vegetables-corn-creamed-junior
+description: Babyfood, vegetables, corn, creamed, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food creamed corn
+    - junior creamed corn
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Look in the baby food aisle among the jarred vegetable purees.
+ja-JP:
+  name: ベビーフード、野菜、コーン、クリーム仕立て、ジュニア用
+  aliases:
+    - ベビーフード コーン
+    - クリームコーン 離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場の瓶詰め野菜コーナーで探してください。
+zh-CN:
+  name: 婴儿食品、蔬菜、玉米、奶油状、较大婴儿用
+  aliases:
+    - 婴儿奶油玉米泥
+    - 玉米泥辅食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在婴儿食品区的蔬菜泥瓶装产品中寻找。

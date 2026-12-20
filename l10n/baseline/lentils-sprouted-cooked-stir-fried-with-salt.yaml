@@ -1,0 +1,38 @@
+fdc_id: 168551
+slug: lentils-sprouted-cooked-stir-fried-with-salt
+description: Lentils, sprouted, cooked, stir-fried, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sprouted lentils
+    - lentil sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for lentil sprouts in the produce section near other fresh sprouts;
+      you can also sprout dry lentils at home in a few days.
+    - Sprouted mung beans or chickpea sprouts can substitute in a pinch.
+ja-JP:
+  name: レンズ豆、発芽、調理済み、炒め、塩味
+  aliases:
+    - レンズ豆もやし
+    - 発芽レンズ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 発芽レンズ豆は一般的なスーパーではあまり見かけないため、自然食品店や輸入食材店で探すか、乾燥レンズ豆を自宅で発芽させる方法もあります。
+    - 代替品としては発芽大豆やもやしが使えます。
+zh-CN:
+  name: 扁豆芽，熟制，盐炒
+  aliases:
+    - 扁豆芽
+    - 发芽扁豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 豆芽类蔬菜在大型超市蔬菜区通常有售，也可购买干扁豆自行发芽。
+    - 可用绿豆芽或黄豆芽代替。

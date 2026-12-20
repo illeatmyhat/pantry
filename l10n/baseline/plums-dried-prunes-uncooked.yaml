@@ -1,0 +1,41 @@
+fdc_id: 168162
+slug: plums-dried-prunes-uncooked
+description: Plums, dried (prunes), uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - prunes
+    - dried plums
+    - dried prunes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the dried fruit section near raisins and dates, sometimes also in
+      the produce aisle.
+    - Fresh prunes or other dried stone fruits can substitute in some recipes.
+ja-JP:
+  name: プラム、乾燥（プルーン）、未調理
+  aliases:
+    - プルーン
+    - ドライプルーン
+    - 干しプラム
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツコーナー（レーズンやデーツの近く）で見つかります。
+    - 代替品としてドライいちじくやドライあんずが使えることもあります。
+zh-CN:
+  name: 李子，干燥（西梅），未烹饪
+  aliases:
+    - 西梅干
+    - 干西梅
+    - 加州梅
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市的干果区（葡萄干、枣干附近）可以找到。
+    - 可用其他干制石果（如杏干）在部分食谱中代替。

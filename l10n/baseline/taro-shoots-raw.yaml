@@ -1,0 +1,40 @@
+fdc_id: 168489
+slug: taro-shoots-raw
+description: Taro shoots, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro stems
+    - taro stalks
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh taro shoots at Asian grocery stores, particularly those
+      carrying Southeast Asian or Hawaiian produce.
+    - Young taro stems can sometimes substitute for celery or bok choy stalks in
+      cooked dishes.
+ja-JP:
+  name: タロイモの茎・芽、生
+  aliases:
+    - 里芋の茎
+    - タロの茎
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系スーパーや沖縄食材を扱う専門店で取り扱いがある場合があります。
+    - 国内では流通が少ないため、見つからない場合はオンライン購入も検討してください。
+zh-CN:
+  name: 芋头茎（芋梗），生
+  aliases:
+    - 芋梗
+    - 芋荷
+    - 芋茎
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 在南方省份（如广东、福建）的农贸市场或特色农产品摊位上较易找到，北方城市普通超市较少见。
+    - 可用藕带或其他脆嫩茎菜代替。

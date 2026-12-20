@@ -1,0 +1,38 @@
+fdc_id: 168884
+slug: rye-grain
+description: Rye grain
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole rye
+    - rye berries
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for whole rye or rye berries in the grain or natural foods aisle;
+      also sold in bulk at natural foods stores.
+    - Wheat berries or spelt can substitute in most grain dishes.
+ja-JP:
+  name: ライ麦（穀粒）
+  aliases:
+    - ライ麦
+    - ライ麦の粒
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。国内の一般スーパーでは入手しにくい場合があります。
+    - 小麦粒や大麦で代用できることもあります。
+zh-CN:
+  name: 黑麦粒
+  aliases:
+    - 黑麦
+    - 裸麦
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般超市较少见，可在进口超市或网购平台购买。
+    - 可用小麦粒或大麦粒代替。

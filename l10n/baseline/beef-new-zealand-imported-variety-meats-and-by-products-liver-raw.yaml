@@ -1,0 +1,38 @@
+fdc_id: 174729
+slug: beef-new-zealand-imported-variety-meats-and-by-products-liver-raw
+description: Beef, New Zealand, imported, variety meats and by-products, liver, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef liver
+    - calf liver
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh beef liver is usually found at a butcher counter or specialty meat
+      market; New Zealand imported liver specifically may need to be
+      special-ordered.
+    - Frozen beef liver is a common substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、内臓・副生物、レバー、生
+  aliases:
+    - 牛レバー
+    - 牛肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や焼肉用食材を扱う店でレバーが手に入りやすい。
+    - スーパーでは国産牛レバーのパックで代用できる。
+zh-CN:
+  name: 牛肉，新西兰，进口，杂碎及副产品，肝，生
+  aliases:
+    - 牛肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 新鲜牛肝多在肉摊或专门的牛肉档口购买，进口新西兰牛肝可能需特别订购。
+    - 可用普通牛肝代替。

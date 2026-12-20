@@ -1,0 +1,39 @@
+fdc_id: 173164
+slug: alcoholic-beverage-whiskey-sour-prepared-with-water-whiskey-and-powder-mix
+description: Alcoholic beverage, whiskey sour, prepared with water, whiskey and powder mix
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - whiskey sour cocktail mix
+    - whiskey sour drink mix
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Look for powdered cocktail mix packets near the spirits or in the beverage
+      aisle; combine with whiskey and water per package directions.
+    - Ready-to-drink whiskey sour cans are a convenient alternative if you
+      prefer a pre-mixed option.
+ja-JP:
+  name: アルコール飲料、ウィスキーサワー、水・ウィスキー・粉末ミックスで調製したもの
+  aliases:
+    - ウィスキーサワー
+    - カクテルミックス
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入食品店やリカーショップのカクテルミックスコーナーで粉末タイプが見つかることがあります。
+    - 国内ではレモンサワーの素などで代用することもできます。
+zh-CN:
+  name: 含酒精饮料，威士忌酸酒，由水、威士忌和粉末调酒包调制
+  aliases:
+    - 威士忌酸
+    - 调酒粉包
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 粉末调酒包在进口超市或大型连锁会员店的洋酒区偶有销售。
+    - 也可用柠檬汁、糖浆和威士忌自行调配。

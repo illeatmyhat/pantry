@@ -1,0 +1,41 @@
+fdc_id: 169248
+slug: lettuce-iceberg-includes-crisphead-types-raw
+description: Lettuce, iceberg (includes crisphead types), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - iceberg lettuce
+    - crisphead lettuce
+    - head lettuce
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section, usually sold as a whole head or pre-shredded
+      in bags.
+    - Romaine or green leaf lettuce can substitute in most dishes.
+ja-JP:
+  name: レタス（アイスバーグ、クリスプヘッド種を含む）、生
+  aliases:
+    - アイスバーグレタス
+    - 玉レタス
+    - レタス
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年販売されています。
+    - グリーンリーフやサニーレタスで代用できます。
+zh-CN:
+  name: 生菜（冰山生菜，含脆头型），生
+  aliases:
+    - 冰山生菜
+    - 卷心生菜
+    - 圆生菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区常年有售，通常整颗或切丝袋装出售。
+    - 可用罗马生菜或散叶生菜代替。

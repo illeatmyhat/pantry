@@ -1,0 +1,38 @@
+fdc_id: 169388
+slug: nopales-cooked-without-salt
+description: Nopales, cooked, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked nopales
+    - cactus paddles
+    - nopal cactus
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh nopales pads at Mexican or Latin grocery stores; canned cooked
+      nopales are available at many Latin markets and some mainstream
+      supermarkets.
+    - If you can't find fresh, jarred or canned nopales are a ready substitute.
+ja-JP:
+  name: ノパレス（ウチワサボテン）、加熱調理済み、食塩不使用
+  aliases:
+    - ノパレス
+    - ウチワサボテン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - メキシコ食材を扱う輸入食品店やラテン系食材店で入手できます。缶詰タイプはオンラインでも購入可能です。
+zh-CN:
+  name: 仙人掌叶片，熟制，不加盐
+  aliases:
+    - 仙人掌菜
+    - 诺帕仙人掌
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 新鲜仙人掌叶片在墨西哥食材店或部分进口超市可找到，罐装熟制品可在网上购买。

@@ -1,0 +1,38 @@
+fdc_id: 174211
+slug: crustaceans-spiny-lobster-mixed-species-raw
+description: Crustaceans, spiny lobster, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - spiny lobster
+    - rock lobster
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter; often sold as frozen lobster tails.
+    - Clawless spiny lobster differs from Maine lobster but works in most
+      recipes.
+ja-JP:
+  name: 甲殻類、イセエビ、混合種、生
+  aliases:
+    - イセエビ
+    - 伊勢海老
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場や魚屋で扱うが、高級品で入荷は限られる。
+    - 冷凍のロブスターテールで代用できる。
+zh-CN:
+  name: 甲壳类，龙虾（多刺龙虾），混合品种，生
+  aliases:
+    - 龙虾
+    - 大龙虾
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在水产专柜或海鲜市场购买，常以鲜活或冷冻龙虾尾出售。
+    - 与波士顿龙虾不同，此种无大钳。

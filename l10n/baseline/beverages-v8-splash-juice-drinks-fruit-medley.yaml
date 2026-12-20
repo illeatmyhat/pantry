@@ -1,0 +1,35 @@
+fdc_id: 171929
+slug: beverages-v8-splash-juice-drinks-fruit-medley
+description: Beverages, V8 SPLASH Juice Drinks, Fruit Medley
+category: Beverages
+brand: V8
+en-US:
+  aliases:
+    - V8 Splash Fruit Medley
+    - fruit juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled juice aisle alongside other juice drinks.
+ja-JP:
+  name: 飲料、V8 SPLASH ジュースドリンク、フルーツメドレー
+  aliases:
+    - フルーツジュースドリンク
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食品店か通販で探す必要がある。
+    - 代わりに市販の果汁入りミックスジュースで代用できる。
+zh-CN:
+  name: 饮料、V8 SPLASH 果汁饮料、综合水果味
+  aliases:
+    - 果汁饮料
+    - 混合果汁饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内商超少见，通常需通过进口超市或跨境电商购买。
+    - 可用普通混合果汁饮料替代。

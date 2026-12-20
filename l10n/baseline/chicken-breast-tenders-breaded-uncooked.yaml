@@ -1,0 +1,40 @@
+fdc_id: 171515
+slug: chicken-breast-tenders-breaded-uncooked
+description: Chicken breast tenders, breaded, uncooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - breaded chicken tenders
+    - frozen chicken tenders
+    - raw breaded chicken strips
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Usually sold frozen; check the frozen poultry section.
+    - Some stores carry fresh breaded tenders in the refrigerated meat case.
+ja-JP:
+  name: 鶏むね肉テンダー、パン粉付き、未調理
+  aliases:
+    - チキンテンダー
+    - 鶏ささみフライ用
+    - 冷凍チキンテンダー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品の鶏肉コーナーで探してください。
+    - 生の状態のものは精肉売り場の鶏肉に並ぶこともあります。
+zh-CN:
+  name: 鸡胸柳条，裹面包屑，未烹制
+  aliases:
+    - 裹粉鸡柳
+    - 冷冻鸡柳
+    - 面包屑鸡柳
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 一般在冷冻区的鸡肉制品中可以找到。
+    - 进口超市或大型超市的冷冻柜更常见。

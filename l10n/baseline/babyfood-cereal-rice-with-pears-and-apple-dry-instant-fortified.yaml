@@ -1,0 +1,37 @@
+fdc_id: 167731
+slug: babyfood-cereal-rice-with-pears-and-apple-dry-instant-fortified
+description: Babyfood, cereal, rice with pears and apple, dry, instant fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby rice cereal with pears and apple
+    - instant rice cereal with fruit
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other infant cereals.
+    - Mix the dry flakes with milk, formula, or water before serving.
+ja-JP:
+  name: ベビーフード、シリアル、米・洋ナシ・リンゴ入り、乾燥、インスタント、栄養強化
+  aliases:
+    - 乳児用米シリアル
+    - ベビーライスシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - フルーツ入りの乾燥タイプは品揃えが限られ、輸入品やオンラインの方が見つけやすいです。
+zh-CN:
+  name: 婴儿食品、米粉、含梨和苹果、干燥、速溶、强化营养
+  aliases:
+    - 婴儿米粉
+    - 水果味米粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到。
+    - 用温水、配方奶或母乳冲调后食用。

@@ -1,0 +1,40 @@
+fdc_id: 174083
+slug: cookies-graham-crackers-plain-or-honey-lowfat
+description: Cookies, graham crackers, plain or honey, lowfat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low-fat graham crackers
+    - honey graham crackers
+    - graham crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cookie aisle alongside regular graham crackers.
+    - Standard graham crackers can substitute if the reduced-fat version is
+      unavailable.
+ja-JP:
+  name: クッキー、グラハムクラッカー、プレーンまたはハニー、低脂肪
+  aliases:
+    - グラハムクラッカー
+    - ローファットグラハムクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内のビスケット売り場では類似品が見つかることもあります。
+zh-CN:
+  name: 饼干，全麦饼干，原味或蜂蜜味，低脂
+  aliases:
+    - 全麦饼干
+    - 低脂全麦饼干
+    - 蜂蜜全麦饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或山姆会员店的饼干区有售。
+    - 普通全麦饼干可作为替代品。

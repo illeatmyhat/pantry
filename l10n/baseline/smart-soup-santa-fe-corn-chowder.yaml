@@ -1,0 +1,36 @@
+fdc_id: 171576
+slug: smart-soup-santa-fe-corn-chowder
+description: SMART SOUP, Santa Fe Corn Chowder
+category: Soups, Sauces, and Gravies
+brand: Smart Soup
+en-US:
+  aliases:
+    - corn chowder
+    - Santa Fe corn chowder
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the soup aisle alongside other ready-to-eat and shelf-stable soups.
+ja-JP:
+  name: スマートスープ、サンタフェ・コーンチャウダー
+  aliases:
+    - コーンチャウダー
+    - コーンスープ
+  errand:
+    store: online
+    section: canned
+  notes:
+    - この輸入ブランドは国内では入手しにくく、輸入食品店や通販が現実的。
+    - 代用には市販のコーンスープやチャウダー缶が使える。
+zh-CN:
+  name: 思满浓汤、圣菲玉米浓汤
+  aliases:
+    - 玉米浓汤
+    - 玉米奶油汤
+  errand:
+    store: online
+    section: canned
+  notes:
+    - 该进口品牌国内商超难寻，建议通过进口超市或跨境电商购买。
+    - 可用普通即食玉米浓汤罐头替代。

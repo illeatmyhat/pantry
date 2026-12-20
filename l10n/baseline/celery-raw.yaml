@@ -1,0 +1,39 @@
+fdc_id: 169988
+slug: celery-raw
+description: Celery, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - celery
+    - celery stalks
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the fresh produce section, usually sold by the bunch or as
+      individual stalks.
+    - Celeriac (celery root) is a related but distinct vegetable with a similar
+      flavor.
+ja-JP:
+  name: セロリ、生
+  aliases:
+    - セロリ
+    - セルリー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで1本または束で販売されています。
+    - 葉の部分も香りが強く、スープや炒め物に使えます。
+zh-CN:
+  name: 芹菜，生
+  aliases:
+    - 芹菜
+    - 西芹
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区均可购买，通常按把或按根出售。
+    - 西芹（洋芹菜）口感脆嫩，与本地芹菜风味略有不同。

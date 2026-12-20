@@ -1,0 +1,36 @@
+fdc_id: 172443
+slug: natto
+description: Natto
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - fermented soybeans
+    - natto
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find natto in the refrigerated section of Japanese or Asian grocery
+      stores. It is rarely stocked in mainstream supermarkets.
+    - Fermented black beans are a very different product and not a substitute;
+      there is no close Western equivalent.
+ja-JP:
+  name: 納豆
+  aliases:
+    - 納豆
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・納豆コーナーで広く販売されています。
+zh-CN:
+  name: 纳豆
+  aliases:
+    - 纳豆
+    - 日本发酵大豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在日式超市或进口食品店的冷藏区可以找到。普通大型超市偶尔也有售，但不稳定。

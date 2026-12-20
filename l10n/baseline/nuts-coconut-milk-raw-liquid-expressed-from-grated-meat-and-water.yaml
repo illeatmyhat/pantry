@@ -1,0 +1,41 @@
+fdc_id: 170172
+slug: nuts-coconut-milk-raw-liquid-expressed-from-grated-meat-and-water
+description: Nuts, coconut milk, raw (liquid expressed from grated meat and water)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - coconut milk
+    - fresh coconut milk
+    - homemade coconut milk
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Fresh raw coconut milk (pressed from grated coconut) is rarely sold
+      bottled; look for canned or carton coconut milk in the international or
+      Asian foods aisle as a practical substitute.
+    - Whole coconuts in the produce section let you make it at home.
+ja-JP:
+  name: ナッツ類、ココナッツミルク、生（すりおろした果肉と水から搾った液体）
+  aliases:
+    - ココナッツミルク
+    - 生ココナッツミルク
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 絞りたての生ココナッツミルクは市販されていないことが多く、缶詰やパック入りのものがスーパーの輸入食品コーナーで入手できます。
+    - 丸ごとのヤシの実から自家製することも可能です。
+zh-CN:
+  name: 坚果，椰奶，生（由磨碎的椰肉与水榨取的液体）
+  aliases:
+    - 椰奶
+    - 鲜椰奶
+    - 现榨椰汁
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 新鲜现榨椰奶在超市较难直接购买，罐装或利乐包椰奶通常在进口食品区或饮料区可找到。
+    - 也可在农贸市场或超市购买新鲜椰子自行榨取。

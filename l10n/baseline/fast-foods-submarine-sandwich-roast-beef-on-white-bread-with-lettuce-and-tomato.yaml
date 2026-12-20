@@ -1,0 +1,29 @@
+fdc_id: 170298
+slug: fast-foods-submarine-sandwich-roast-beef-on-white-bread-with-lettuce-and-tomato
+description: Fast foods, submarine sandwich, roast beef on white bread with
+  lettuce and tomato
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - roast beef sub
+    - roast beef submarine sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、サブマリンサンドイッチ、ローストビーフ・白パン・レタス・トマト入り
+  aliases:
+    - ローストビーフサブ
+    - サブサンド
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，潜艇三明治，白面包夹烤牛肉、生菜和番茄
+  aliases:
+    - 烤牛肉潜艇堡
+    - 潜艇三明治
+  errand: null
+  notes:
+    - 这是快餐店现做的菜品，零售渠道不出售成品。

@@ -1,0 +1,39 @@
+fdc_id: 173214
+slug: beverages-cranberry-juice-cocktail
+description: Beverages, Cranberry juice cocktail
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cranberry juice cocktail
+    - cranberry juice drink
+    - cranberry cocktail
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled and boxed juices.
+    - Contains added sugar and water; not 100% juice — check the label if you
+      need pure juice.
+ja-JP:
+  name: 飲料、クランベリージュースカクテル
+  aliases:
+    - クランベリージュースカクテル
+    - クランベリードリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入飲料コーナーで見つかることがあります。
+    - 100%果汁ではなく、砂糖や水が加えられた混合飲料です。
+zh-CN:
+  name: 饮料，蔓越莓果汁鸡尾酒
+  aliases:
+    - 蔓越莓果汁饮料
+    - 蔓越莓调配果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在大型超市的果汁饮料区可找到，通常为瓶装或利乐包装。
+    - 该产品含有添加糖和水，非100%纯果汁，购买时请注意标签说明。

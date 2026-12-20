@@ -1,0 +1,40 @@
+fdc_id: 172711
+slug: cake-cheesecake-commercially-prepared
+description: Cake, cheesecake, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cheesecake
+    - store-bought cheesecake
+    - ready-made cheesecake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery or refrigerated dessert section of most supermarkets,
+      sold whole or by the slice.
+    - Frozen cheesecake is also widely available in the freezer aisle.
+ja-JP:
+  name: ケーキ、チーズケーキ、市販品
+  aliases:
+    - チーズケーキ
+    - 市販チーズケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツコーナーや洋菓子売り場で販売されています。
+    - 冷凍タイプもフローズンコーナーで入手可能です。
+zh-CN:
+  name: 蛋糕，芝士蛋糕，市售成品
+  aliases:
+    - 芝士蛋糕
+    - 奶酪蛋糕
+    - 乳酪蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或冷藏甜点区通常有售，可整块或按切片购买。
+    - 冷冻芝士蛋糕在冷冻食品区也较常见。

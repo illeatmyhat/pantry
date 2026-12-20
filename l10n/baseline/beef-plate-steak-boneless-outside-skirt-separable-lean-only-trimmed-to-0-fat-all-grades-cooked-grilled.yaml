@@ -1,0 +1,40 @@
+fdc_id: 172140
+slug: beef-plate-steak-boneless-outside-skirt-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-grilled
+description: Beef, plate steak, boneless, outside skirt, separable lean only,
+  trimmed to 0" fat, all grades, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - outside skirt steak
+    - skirt steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Outside skirt is often sold at butcher shops or behind the meat counter;
+      many supermarkets only stock inside skirt.
+    - Flank steak is a common substitute if skirt is unavailable.
+ja-JP:
+  name: 牛肉、プレートステーキ、骨なし、アウトサイドスカート、赤身のみ、脂肪0インチにトリミング、全等級、調理済み、グリル
+  aliases:
+    - スカートステーキ
+    - ハラミ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - スカートステーキは精肉店や輸入食材店で扱われることが多い。
+    - 入手できない場合はハラミやフランクステーキで代用できる。
+zh-CN:
+  name: 牛肉，腹肉牛排，去骨，外横膈膜肉（外裙肉），仅瘦肉，修去脂肪至0英寸，所有等级，烹饪，烤制
+  aliases:
+    - 裙边牛排
+    - 外裙肉
+    - 横膈膜肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 外裙肉一般在进口超市或专门的牛排肉档可买到，普通超市较少见。
+    - 买不到时可用牛腹肉或膈肌肉替代。

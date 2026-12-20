@@ -1,0 +1,38 @@
+fdc_id: 174106
+slug: pancakes-gluten-free-frozen-ready-to-heat
+description: Pancakes, gluten-free, frozen, ready-to-heat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free frozen pancakes
+    - GF pancakes
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast section alongside regular frozen pancakes
+      and waffles.
+    - Check the natural/health food freezer aisle if not in the main frozen
+      section.
+ja-JP:
+  name: パンケーキ、グルテンフリー、冷凍、加熱調理済み
+  aliases:
+    - グルテンフリー冷凍パンケーキ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店や大型スーパーの輸入冷凍食品コーナーで見つかることがあります。
+    - 国内のグルテンフリー製品は種類が限られるため、オンライン購入も選択肢です。
+zh-CN:
+  name: 薄煎饼，无麸质，冷冻，即热型
+  aliases:
+    - 无麸质冷冻松饼
+    - 无麸质冷冻薄饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般大型超市较少见，可在进口超市或会员制仓储超市的冷冻区寻找。
+    - 也可通过跨境电商平台购买。

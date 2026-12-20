@@ -1,0 +1,36 @@
+fdc_id: 170362
+slug: digiorno-pizza-cheese-topping-rising-crust-frozen-baked
+description: DIGIORNO Pizza, cheese topping, rising crust, frozen, baked
+category: Fast Foods
+brand: DIGIORNO
+en-US:
+  aliases:
+    - frozen cheese pizza
+    - rising crust cheese pizza
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen pizza aisle.
+ja-JP:
+  name: ディジョルノ ピザ、チーズトッピング、ライジングクラスト（発酵生地）、冷凍、焼成
+  aliases:
+    - 冷凍ピザ
+    - チーズピザ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍食品売り場で扱われることがある。
+    - 一般的な冷凍ピザで代用できる。
+zh-CN:
+  name: DIGIORNO 比萨，奶酪馅料，发酵厚饼底，冷冻，烤制
+  aliases:
+    - 冷冻奶酪比萨
+    - 冷冻披萨
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 进口超市或大型卖场的冷冻食品区可能有售。
+    - 可用普通冷冻披萨替代。

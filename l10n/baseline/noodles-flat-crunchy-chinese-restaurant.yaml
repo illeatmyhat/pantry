@@ -1,0 +1,38 @@
+fdc_id: 169735
+slug: noodles-flat-crunchy-chinese-restaurant
+description: Noodles, flat, crunchy, Chinese restaurant
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - crunchy chow mein noodles
+    - crispy fried noodles
+    - Chinese noodle crisps
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found in the international or Asian foods aisle of most supermarkets. Also
+      sold in the snacks section at some stores.
+ja-JP:
+  name: 麺・平麺・揚げクリスピー・中華レストラン風
+  aliases:
+    - 揚げ麺
+    - パリパリ麺
+    - クリスピーチャウメン
+  errand:
+    store: primary
+    section: international
+  notes:
+    - スーパーの輸入食品コーナーや中華食材店で見つかることが多いです。中華料理店向けのサラダトッピング用としても流通しています。
+zh-CN:
+  name: 面条・扁平・脆炸・中餐馆风味
+  aliases:
+    - 脆面条
+    - 炸面条
+    - 脆炸面
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 在超市进口食品区或亚洲食品专区可找到。也常见于大型商超的零食区作为沙拉配料销售。

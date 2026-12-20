@@ -1,0 +1,42 @@
+fdc_id: 172884
+slug: soup-stock-chicken-home-prepared
+description: Soup, stock, chicken, home-prepared
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken stock
+    - chicken broth
+    - homemade chicken stock
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Store-bought chicken stock or broth is found in the soup/broth aisle; look
+      for low-sodium or no-salt-added options.
+    - Homemade stock can be approximated with store-bought cartons or canned
+      broth as a substitute.
+ja-JP:
+  name: スープ、ストック、チキン、自家製
+  aliases:
+    - 鶏がらスープ
+    - チキンブロス
+    - 鶏スープ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 市販の鶏がらスープの素（顆粒・液体タイプ）はスーパーの調味料コーナーで購入できます。
+    - 液体タイプの鶏ブロスは輸入食品店でも入手可能です。
+zh-CN:
+  name: 汤、高汤、鸡肉、家庭自制
+  aliases:
+    - 鸡高汤
+    - 鸡汤底
+    - 鸡骨汤
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 超市调味品区可购买盒装或罐装鸡高汤，也可找到浓缩鸡汤块作为替代。
+    - 自制鸡高汤可用市售清鸡汤或鸡精代替。

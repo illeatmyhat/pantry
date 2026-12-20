@@ -1,0 +1,38 @@
+fdc_id: 169224
+slug: cowpeas-leafy-tips-raw
+description: Cowpeas, leafy tips, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cowpea leaves
+    - black-eyed pea greens
+    - field pea tips
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for these at Asian or African grocery markets, especially West
+      African or Southern US-style stores. Young sweet potato leaves or spinach
+      can substitute in a pinch.
+ja-JP:
+  name: ササゲ、葉先、生
+  aliases:
+    - ササゲの葉
+    - カウピーの若葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系やアフリカ系の食材店で取り扱いがある場合があります。代用品としてほうれん草やサツマイモの葉が使えます。
+zh-CN:
+  name: 豇豆、嫩叶尖、生
+  aliases:
+    - 豇豆叶
+    - 豆叶尖
+    - 豆苗叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少见，可在农贸市场或南方地区菜市场找到。可用红薯叶或菠菜代替。

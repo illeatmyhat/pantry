@@ -1,0 +1,40 @@
+fdc_id: 170190
+slug: nuts-chestnuts-european-roasted
+description: Nuts, chestnuts, european, roasted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - roasted chestnuts
+    - European chestnuts
+    - roasted European chestnuts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh roasted chestnuts in the produce section or near seasonal
+      displays, especially in fall and winter. Vacuum-packed or jarred roasted
+      chestnuts are available in the international or canned goods aisle
+      year-round.
+ja-JP:
+  name: ナッツ類、クリ、ヨーロッパ栗、ロースト
+  aliases:
+    - 焼き栗
+    - マロン
+    - ヨーロッパ栗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋冬シーズンには青果コーナーや惣菜コーナーで焼き栗が販売されます。真空パックや瓶詰めのむき栗は乾物・缶詰コーナーで年中入手できます。
+zh-CN:
+  name: 坚果，栗子，欧洲栗，烤制
+  aliases:
+    - 烤栗子
+    - 糖炒栗子
+    - 欧洲栗
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 秋冬季节在超市零食区或熟食区可找到真空包装烤栗子，街头也常有现炒糖炒栗子出售。全年可在进口食品区或网上购买欧洲栗仁。

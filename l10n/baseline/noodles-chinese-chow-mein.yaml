@@ -1,0 +1,40 @@
+fdc_id: 168905
+slug: noodles-chinese-chow-mein
+description: Noodles, chinese, chow mein
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - chow mein noodles
+    - crispy chow mein noodles
+    - canned chow mein noodles
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta or Asian foods aisle; canned or dry crispy versions are
+      both common.
+    - Dry lo mein or yakisoba noodles can substitute in cooked dishes.
+ja-JP:
+  name: 麺類、中国式、チャウメン
+  aliases:
+    - 炒麺用麺
+    - チャウメン麺
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - スーパーの乾麺コーナーや中華食材コーナーで購入できます。
+    - 中華蒸し麺や焼きそば麺で代用できます。
+zh-CN:
+  name: 面条，中式，炒面
+  aliases:
+    - 炒面
+    - 炒面条
+    - 脆炒面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市面条区或进口食品区可购买到干炒面或罐装炒面。
+    - 也可用普通细面条或油面代替。

@@ -1,0 +1,40 @@
+fdc_id: 171553
+slug: soup-oyster-stew-canned-condensed
+description: Soup, oyster stew, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - oyster stew soup
+    - canned oyster stew
+    - condensed oyster stew
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned soup aisle; dilute with milk or water before serving as
+      directed on the can.
+    - This flavor is less common than other condensed soups and may not be
+      stocked at all locations.
+ja-JP:
+  name: スープ、オイスターシチュー、缶詰、濃縮タイプ
+  aliases:
+    - カキのクリームスープ缶
+    - オイスタースチュー缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では入手が難しく、カキの缶詰を使った手作りクリームスープで代用できます。
+zh-CN:
+  name: 汤，牡蛎浓汤，罐装，浓缩型
+  aliases:
+    - 牡蛎浓汤罐头
+    - 浓缩牡蛎汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可在进口食品超市或跨境电商平台购买。
+    - 可用牡蛎罐头加奶油自制替代。

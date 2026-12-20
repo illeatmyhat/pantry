@@ -1,0 +1,39 @@
+fdc_id: 174567
+slug: soup-cream-of-chicken-dry-mix-prepared-with-water
+description: Soup, cream of chicken, dry, mix, prepared with water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of chicken soup
+    - chicken cream soup mix
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find dry soup mix packets in the canned soup or instant soup aisle
+      alongside bouillon and broth products.
+    - Can be substituted with canned condensed cream of chicken soup prepared
+      with an equal amount of water.
+ja-JP:
+  name: スープ、クリームオブチキン、乾燥、ミックス、水で調理済み
+  aliases:
+    - チキンクリームスープの素
+    - クリームチキンスープミックス
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタントスープコーナーやスープの素売り場で見つかります。
+    - 缶詰のクリームオブチキンスープで代用可能です。
+zh-CN:
+  name: 汤，奶油鸡汤，干粉，混合，用水冲调
+  aliases:
+    - 奶油鸡汤粉
+    - 鸡汁奶油汤料
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 在超市速食汤或调味料区可找到干粉包装产品。
+    - 也可用罐装浓缩奶油鸡汤加水稀释代替。

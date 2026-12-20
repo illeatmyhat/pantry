@@ -1,0 +1,40 @@
+fdc_id: 169963
+slug: beans-snap-green-frozen-cooked-boiled-drained-without-salt
+description: Beans, snap, green, frozen, cooked, boiled, drained without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen green beans
+    - frozen snap beans
+    - string beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; buy plain (no sauce) bags to match
+      this preparation.
+    - Fresh green beans from the produce section are a common substitute.
+ja-JP:
+  name: いんげん豆（さやいんげん）、緑色、冷凍、調理済み、茹でて水切り、塩なし
+  aliases:
+    - 冷凍いんげん
+    - さやいんげん（冷凍）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで「いんげん」として販売されています。
+    - 生のさやいんげんは青果コーナーで代用できます。
+zh-CN:
+  name: 豆角（四季豆），冷冻，熟制，水煮后沥水，不加盐
+  aliases:
+    - 冷冻四季豆
+    - 冷冻豆角
+    - 冻豆角
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，通常以袋装形式出售。
+    - 新鲜四季豆在蔬菜区可作为替代。

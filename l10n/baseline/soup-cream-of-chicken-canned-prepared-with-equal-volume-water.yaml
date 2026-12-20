@@ -1,0 +1,39 @@
+fdc_id: 174553
+slug: soup-cream-of-chicken-canned-prepared-with-equal-volume-water
+description: Soup, cream of chicken, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of chicken soup
+    - cream of chicken
+    - chicken cream soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal volume of water before
+      serving.
+    - Can substitute cream of mushroom or cream of celery soup in most recipes.
+ja-JP:
+  name: スープ、クリームオブチキン、缶詰、同量の水で調製済み
+  aliases:
+    - クリームオブチキンスープ
+    - チキンクリームスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品が少ないため、オンラインでの購入も検討してください。
+zh-CN:
+  name: 汤，奶油鸡汤，罐装，加等量水调制
+  aliases:
+    - 奶油鸡汤罐头
+    - 忌廉鸡汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，购买后按1:1比例加水加热即可食用。
+    - 也可用奶油蘑菇汤罐头代替。

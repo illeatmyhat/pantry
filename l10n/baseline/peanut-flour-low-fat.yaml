@@ -1,0 +1,39 @@
+fdc_id: 172435
+slug: peanut-flour-low-fat
+description: Peanut flour, low fat
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - defatted peanut flour
+    - peanut powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle or near nut butters; lower fat than peanut
+      butter powder but used similarly.
+    - Can substitute peanut butter powder in most recipes, adjusting for the
+      higher fat content of the latter.
+ja-JP:
+  name: ピーナッツ粉、低脂肪
+  aliases:
+    - ピーナッツフラワー
+    - 脱脂ピーナッツ粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食材店で取り扱いがあります。
+    - ピーナッツバターパウダーで代用できる場合があります。
+zh-CN:
+  name: 花生粉，低脂
+  aliases:
+    - 脱脂花生粉
+    - 花生面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 可在超市烘焙原料区或杂粮区找到，部分电商平台也有售。
+    - 低脂花生粉与普通花生粉相比脂肪含量更低，适合减脂烘焙使用。

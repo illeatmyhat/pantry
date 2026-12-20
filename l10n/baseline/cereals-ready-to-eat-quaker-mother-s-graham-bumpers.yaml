@@ -1,0 +1,38 @@
+fdc_id: 174633
+slug: cereals-ready-to-eat-quaker-mother-s-graham-bumpers
+description: Cereals ready-to-eat, QUAKER, MOTHER'S GRAHAM BUMPERS
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - graham cereal
+    - kids cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+    - This is a discontinued/limited product; look for similar graham-flavored
+      cereals as substitutes.
+ja-JP:
+  name: シリアル（そのまま食べられるタイプ）、クエーカー、マザーズ・グラハム・バンパーズ
+  aliases:
+    - シリアル
+    - グラハムシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで取り扱う場合がある。
+    - 国内では入手しにくいため、通販を利用するのが確実。
+zh-CN:
+  name: 即食谷物早餐，桂格，妈妈牌全麦圈
+  aliases:
+    - 麦片
+    - 谷物早餐
+  errand:
+    store: online
+    section: international
+  notes:
+    - 此为美国进口产品，需通过跨境电商购买。
+    - 可用其他全麦谷物早餐替代。

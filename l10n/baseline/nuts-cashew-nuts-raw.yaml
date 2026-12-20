@@ -1,0 +1,38 @@
+fdc_id: 170162
+slug: nuts-cashew-nuts-raw
+description: Nuts, cashew nuts, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - raw cashews
+    - cashews
+    - cashew nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nut aisle or bulk bins at most supermarkets.
+    - Also available in the baking or natural foods section.
+ja-JP:
+  name: ナッツ、カシューナッツ、生
+  aliases:
+    - カシューナッツ
+    - 生カシューナッツ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのナッツ・乾物コーナーで購入できます。
+    - 製菓材料コーナーに置かれている場合もあります。
+zh-CN:
+  name: 坚果，腰果，生
+  aliases:
+    - 生腰果
+    - 腰果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专区均可购买到生腰果。
+    - 部分超市也在烘焙原料区有售。

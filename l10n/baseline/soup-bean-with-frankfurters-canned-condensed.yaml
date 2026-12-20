@@ -1,0 +1,38 @@
+fdc_id: 171143
+slug: soup-bean-with-frankfurters-canned-condensed
+description: Soup, bean with frankfurters, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - bean and frank soup
+    - bean with hot dog soup
+    - condensed bean with frankfurter soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with one can of water before
+      serving.
+    - Less common today — check store brands or stock up if you find it.
+ja-JP:
+  name: スープ、フランクフルト入りビーンズスープ、缶詰、濃縮タイプ
+  aliases:
+    - 豆とソーセージのスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手可能なアメリカ式の濃縮缶詰スープです。
+    - 使用時は同量の水で薄めてから温めてください。
+zh-CN:
+  name: 汤，法兰克福香肠豆汤，罐装，浓缩型
+  aliases:
+    - 香肠豆汤罐头
+    - 浓缩豆子热狗汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这是美式浓缩罐头汤，国内较难买到，可在进口超市或跨境电商平台购买。
+    - 食用前需加等量水稀释后加热。

@@ -1,0 +1,40 @@
+fdc_id: 169599
+slug: gelatins-dry-powder-unsweetened
+description: Gelatins, dry powder, unsweetened
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - unflavored gelatin
+    - plain gelatin powder
+    - Knox gelatin
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near pudding mixes and pectin.
+    - Can be used as a substitute for agar-agar in many recipes, though they are
+      not interchangeable 1:1.
+ja-JP:
+  name: ゼラチン、粉末乾燥、無糖
+  aliases:
+    - 粉ゼラチン
+    - 板ゼラチン（粉末タイプ）
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーや乾物コーナーに置かれていることが多いです。
+    - 寒天やアガーで代用できる場合がありますが、仕上がりの食感が異なります。
+zh-CN:
+  name: 明胶，干粉，无糖
+  aliases:
+    - 吉利丁粉
+    - 明胶粉
+    - 鱼胶粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区可以找到，与琼脂和卡拉胶同区陈列。
+    - 可用琼脂部分替代，但凝固效果和口感有所不同。

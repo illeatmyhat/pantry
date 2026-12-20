@@ -1,0 +1,41 @@
+fdc_id: 171942
+slug: beverages-rice-milk-unsweetened
+description: Beverages, rice milk, unsweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - rice milk
+    - unsweetened rice milk
+    - rice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the natural/health foods or non-dairy milk section, often
+      shelf-stable in aseptic cartons.
+    - A common substitute is unsweetened oat milk or almond milk.
+ja-JP:
+  name: 飲料、ライスミルク、無糖
+  aliases:
+    - ライスミルク
+    - 無糖ライスミルク
+    - 米のミルク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 自然食品コーナーや植物性ミルク売り場で常温の紙パック入りが見つかります。
+    - 豆乳やオーツミルクで代用できます。
+zh-CN:
+  name: 饮料，米浆，无糖
+  aliases:
+    - 米浆
+    - 无糖米浆
+    - 大米饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市植物性饮品区或健康食品区可以找到，多为利乐装常温产品。
+    - 可用无糖豆浆或燕麦奶代替。

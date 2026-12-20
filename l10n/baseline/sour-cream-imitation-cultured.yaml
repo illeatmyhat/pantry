@@ -1,0 +1,41 @@
+fdc_id: 170869
+slug: sour-cream-imitation-cultured
+description: Sour cream, imitation, cultured
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - imitation sour cream
+    - non-dairy sour cream
+    - cultured sour cream substitute
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for imitation or non-dairy sour cream near the regular sour cream in
+      the dairy aisle.
+    - Often made with vegetable oil instead of cream; check labels for
+      dairy-free certification if needed.
+ja-JP:
+  name: サワークリーム、イミテーション（代替品）、培養タイプ
+  aliases:
+    - 代替サワークリーム
+    - ノンデイリーサワークリーム
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 通常のサワークリームや植物性クリームで代用可能です。
+zh-CN:
+  name: 酸奶油，仿制品，培养型
+  aliases:
+    - 仿制酸奶油
+    - 植物性酸奶油
+    - 非乳制酸奶油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到。
+    - 可用普通酸奶油或植物性奶油替代。

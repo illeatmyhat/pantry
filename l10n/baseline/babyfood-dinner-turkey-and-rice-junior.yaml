@@ -1,0 +1,37 @@
+fdc_id: 173500
+slug: babyfood-dinner-turkey-and-rice-junior
+description: Babyfood, dinner, turkey and rice, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - turkey and rice baby food
+    - stage 3 turkey dinner
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle; junior/stage 3 jars or pouches are for older
+      infants.
+ja-JP:
+  name: ベビーフード、ディナー、七面鳥と米、ジュニア
+  aliases:
+    - ベビーフード
+    - 離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 七面鳥入りの製品は少ないため、鶏肉と米の離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品、正餐、火鸡和米饭、较大婴儿装
+  aliases:
+    - 火鸡米饭泥
+    - 婴儿辅食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的婴幼儿辅食区可找到。
+    - 国内火鸡口味较少，可用鸡肉米糊辅食替代。

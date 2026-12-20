@@ -1,0 +1,38 @@
+fdc_id: 171712
+slug: boysenberries-canned-heavy-syrup
+description: Boysenberries, canned, heavy syrup
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned boysenberries
+    - boysenberries in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle alongside other canned berries and pie
+      fillings.
+    - Fresh or frozen boysenberries can substitute if you adjust sweetness
+      separately.
+ja-JP:
+  name: ボイセンベリー、缶詰、ヘビーシロップ漬け
+  aliases:
+    - ボイセンベリー缶詰
+    - シロップ漬けボイセンベリー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 代替品としてブラックベリーやラズベリーのシロップ缶詰が利用できます。
+zh-CN:
+  name: 博伊森莓，罐装，浓糖浆
+  aliases:
+    - 糖水博伊森莓罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较难找到，建议在进口超市或跨境电商平台购买。
+    - 可用糖水黑莓罐头或糖水树莓罐头替代。

@@ -1,0 +1,29 @@
+fdc_id: 170291
+slug: fast-foods-nachos-with-cheese
+description: Fast foods, nachos, with cheese
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - nachos with cheese
+    - cheese nachos
+  errand: null
+  notes:
+    - This is a fast-food menu item; for home, buy tortilla chips in snacks and
+      cheese dip in the canned/snacks aisle.
+ja-JP:
+  name: ファストフード、ナチョス、チーズ添え
+  aliases:
+    - ナチョス
+    - チーズナチョス
+  errand: null
+  notes:
+    - ファストフードのメニュー品。自宅で作るならトルティーヤチップスとチーズソースを別々に購入する。
+zh-CN:
+  name: 快餐，玉米片，配奶酪
+  aliases:
+    - 芝士玉米片
+    - 奶酪纳乔
+  errand: null
+  notes:
+    - 这是快餐店食品；如需自制，可分别购买玉米片和奶酪酱。

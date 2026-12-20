@@ -1,0 +1,40 @@
+fdc_id: 174129
+slug: beverages-tea-ready-to-drink-lemon-diet
+description: Beverages, tea, ready-to-drink, lemon, diet
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet lemon iced tea
+    - lemon diet tea
+    - ready-to-drink diet lemon tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled beverages aisle alongside other ready-to-drink teas.
+    - Available in both bottles and cans; look for zero-calorie or diet labels.
+ja-JP:
+  name: 飲料、お茶、レディ・トゥ・ドリンク、レモン、ダイエット
+  aliases:
+    - ダイエットレモンティー
+    - レモンティー（カロリーゼロ）
+    - 無糖レモンティー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーやコンビニのペットボトル飲料売り場で購入できます。
+    - カロリーゼロまたは低カロリー表示の缶・ペットボトル入りレモンティーをご確認ください。
+zh-CN:
+  name: 饮料、茶、即饮、柠檬、低热量
+  aliases:
+    - 无糖柠檬茶
+    - 低卡柠檬茶
+    - 即饮柠檬茶（无糖）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的瓶装/罐装茶饮货架上可找到。
+    - 注意包装上的'零卡'或'无糖'标识以区分普通柠檬茶。

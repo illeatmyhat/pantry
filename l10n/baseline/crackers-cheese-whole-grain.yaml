@@ -1,0 +1,38 @@
+fdc_id: 174084
+slug: crackers-cheese-whole-grain
+description: Crackers, cheese, whole grain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole grain cheese crackers
+    - whole wheat cheese crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle alongside other crackers and chips.
+    - Look for varieties labeled 'whole grain' or 'made with whole wheat' on the
+      packaging.
+ja-JP:
+  name: クラッカー、チーズ、全粒粉
+  aliases:
+    - チーズクラッカー（全粒粉）
+    - ホールグレインチーズクラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で見つかります。
+    - 輸入食品コーナーや製菓材料店でも取り扱いがある場合があります。
+zh-CN:
+  name: 饼干，奶酪，全谷物
+  aliases:
+    - 全谷物奶酪饼干
+    - 全麦芝士饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食饼干区可以找到。
+    - 部分品种可在进口食品超市或大型商超找到更多选择。

@@ -1,0 +1,41 @@
+fdc_id: 171436
+slug: margarine-regular-80-percent-fat-composite-tub-with-salt-with-added-vitamin-d
+description: Margarine, regular, 80% fat, composite, tub, with salt, with added vitamin D
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - margarine
+    - tub margarine
+    - soft margarine
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or butter aisle near butter and other spreads.
+    - Look for tubs labeled 'regular' or 'soft' margarine with about 80% fat
+      content.
+ja-JP:
+  name: マーガリン、レギュラー、脂肪分80%、複合タイプ、チューブ入り、食塩添加、ビタミンD添加
+  aliases:
+    - マーガリン
+    - ソフトマーガリン
+    - チューブマーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのバター・乳製品コーナーで販売されています。
+    - チューブ（容器）タイプの食塩入りマーガリンとして流通しています。
+zh-CN:
+  name: 人造黄油，普通型，脂肪含量80%，复合型，桶装，加盐，添加维生素D
+  aliases:
+    - 人造黄油
+    - 麦淇淋
+    - 植物黄油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市的乳制品区或烘焙原料区可以找到。
+    - 桶装软质人造黄油适合涂抹面包或用于烹饪。

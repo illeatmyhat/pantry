@@ -1,0 +1,33 @@
+fdc_id: 168288
+slug: pork-cured-shoulder-blade-roll-separable-lean-and-fat-unheated
+description: Pork, cured, shoulder, blade roll, separable lean and fat, unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork shoulder blade roll
+    - cured pork roll
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A cured pork shoulder cut; ask at the butcher counter or a deli
+      specializing in cured meats.
+ja-JP:
+  name: 豚肉、塩漬け、肩肉、ブレードロール、赤身と脂身、加熱前
+  aliases:
+    - 豚肩ロースの塩漬け
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 塩漬けの豚肩肉で、輸入食材店や精肉専門店で扱われることがある。
+zh-CN:
+  name: 猪肉，腌制，肩肉，肩胛卷，瘦肉与肥肉，未加热
+  aliases:
+    - 腌猪肩肉卷
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 腌制猪肩肉，可在进口超市或熟食/西式肉品柜台寻找。

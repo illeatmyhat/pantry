@@ -1,0 +1,36 @@
+fdc_id: 171122
+slug: chicken-broilers-or-fryers-rotisserie-original-seasoning-back-meat-and-skin-cooked
+description: Chicken, broilers or fryers, rotisserie, original seasoning, back,
+  meat and skin, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken back
+    - rotisserie chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold hot from the deli or prepared-foods section as a whole rotisserie
+      chicken; back portion is part of it.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、ロティサリー、オリジナルシーズニング、背、肉と皮、調理済み
+  aliases:
+    - ローストチキン
+    - ロティサリーチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで丸鶏のロースト品として販売され、背の部分はその一部です。
+zh-CN:
+  name: 鸡肉，肉用仔鸡，烤制（电烤），原味调料，背部，肉和皮，熟
+  aliases:
+    - 烤鸡
+    - 电烤全鸡
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区作为整只烤鸡出售，背部是其中一部分。

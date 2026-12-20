@@ -1,0 +1,36 @@
+fdc_id: 170519
+slug: potatoes-boiled-cooked-in-skin-skin-with-salt
+description: Potatoes, boiled, cooked in skin, skin, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled potato skin
+    - potato skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole potatoes and boil them in their skins; the skins are then eaten
+      as-is or scooped out.
+    - Look for russet or Yukon Gold potatoes in the produce section.
+ja-JP:
+  name: ジャガイモ、皮ごと茹でたもの、皮、塩あり
+  aliases:
+    - ジャガイモの皮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 市販のジャガイモを皮ごと塩ゆでして、皮を食べます。
+    - スーパーの青果コーナーでじゃがいもをお求めください。
+zh-CN:
+  name: 土豆，带皮煮熟，皮，加盐
+  aliases:
+    - 煮土豆皮
+    - 马铃薯皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 购买整个土豆带皮加盐煮熟后食用其皮，超市蔬菜区即可购买。

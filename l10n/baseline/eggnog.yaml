@@ -1,0 +1,38 @@
+fdc_id: 171258
+slug: eggnog
+description: Eggnog
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - eggnog
+    - holiday nog
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Typically a seasonal item found in the dairy case from late October
+      through December.
+    - Look for shelf-stable cartons year-round in some stores or the
+      international aisle.
+ja-JP:
+  name: エッグノッグ
+  aliases:
+    - エッグノッグ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで季節限定で取り扱われることがあります。
+    - 見つからない場合はオンラインショッピングでも購入可能です。
+zh-CN:
+  name: 蛋奶酒（蛋诺格）
+  aliases:
+    - 蛋诺格
+    - 蛋奶饮料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或山姆会员店等店铺偶有销售，多为节日季节性商品。
+    - 也可通过跨境电商渠道购买。

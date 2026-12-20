@@ -1,0 +1,42 @@
+fdc_id: 172734
+slug: cookies-oatmeal-commercially-prepared-special-dietary
+description: Cookies, oatmeal, commercially prepared, special dietary
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal cookies
+    - dietary oatmeal cookies
+    - oatmeal snack cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for these in the health food or specialty diet aisle, often labeled
+      gluten-free, low-sugar, or reduced-fat.
+    - Standard oatmeal cookies from the regular cookie aisle can substitute if
+      dietary restrictions aren't a concern.
+ja-JP:
+  name: クッキー、オートミール、市販品、特別食用
+  aliases:
+    - オートミールクッキー
+    - ダイエットクッキー
+    - 健康クッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 健康食品コーナーや自然食品売り場に置かれていることが多いです。
+    - グルテンフリーや低糖質タイプはナチュラルフード専門店でも取り扱いがあります。
+zh-CN:
+  name: 饼干，燕麦，市售，特殊饮食
+  aliases:
+    - 燕麦饼干
+    - 健康燕麦饼干
+    - 特膳饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常陈列在超市健康食品区或无糖/低糖食品专区。
+    - 也可在进口超市或线上平台找到更多特殊膳食版本。

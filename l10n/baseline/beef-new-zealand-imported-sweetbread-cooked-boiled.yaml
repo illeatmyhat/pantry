@@ -1,0 +1,38 @@
+fdc_id: 173092
+slug: beef-new-zealand-imported-sweetbread-cooked-boiled
+description: Beef, New Zealand, imported, sweetbread, cooked, boiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef sweetbreads
+    - sweetbreads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A butcher or specialty meat counter will carry sweetbreads; ordinary
+      supermarkets rarely stock them.
+    - Often sold frozen or by special order.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、スイートブレッド（胸腺・膵臓）、加熱、ゆで
+  aliases:
+    - スイートブレッド
+    - 牛の胸腺肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店や輸入肉を扱う店、ネット通販で入手しやすい。
+    - 一般スーパーではほとんど取り扱いがない。
+zh-CN:
+  name: 牛肉，新西兰，进口，胰脏（杂碎/牛核），煮熟
+  aliases:
+    - 牛胰脏
+    - 牛核
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市很少销售，需到专门的肉铺或进口食材店购买。
+    - 也可通过线上生鲜渠道下单，常以冷冻形式出售。

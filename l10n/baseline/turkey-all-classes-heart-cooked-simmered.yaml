@@ -1,0 +1,38 @@
+fdc_id: 171485
+slug: turkey-all-classes-heart-cooked-simmered
+description: Turkey, all classes, heart, cooked, simmered
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey heart
+    - turkey hearts
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Turkey hearts are uncommon; ask a butcher or check ethnic/specialty meat
+      markets.
+    - Chicken hearts or gizzards are easier-to-find substitutes.
+ja-JP:
+  name: 七面鳥、全等級、心臓、加熱調理、煮込み
+  aliases:
+    - ターキーハート
+    - 七面鳥のハツ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 七面鳥の心臓は一般のスーパーではほぼ扱わず、輸入肉店や通販が現実的です。
+    - 入手しやすい鶏のハツで代用できます。
+zh-CN:
+  name: 火鸡，所有等级，心脏，熟，炖
+  aliases:
+    - 火鸡心
+    - 火鸡心脏
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 火鸡心在普通超市很难买到，多需通过进口超市或电商购买。
+    - 可用更易购买的鸡心替代。

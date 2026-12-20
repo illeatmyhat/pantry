@@ -1,0 +1,37 @@
+fdc_id: 172210
+slug: kraft-breakstone-s-reduced-fat-sour-cream
+description: KRAFT BREAKSTONE'S Reduced Fat Sour Cream
+category: Dairy and Egg Products
+brand: KRAFT BREAKSTONE'S
+en-US:
+  aliases:
+    - reduced fat sour cream
+    - light sour cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near regular sour cream and cream
+      cheese.
+ja-JP:
+  name: KRAFT BREAKSTONE'S 減脂肪サワークリーム
+  aliases:
+    - サワークリーム
+    - ライトサワークリーム
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - サワークリームは大型スーパーや輸入食材店の冷蔵乳製品コーナーで見つかる。
+    - プレーンヨーグルトの水切りで代用できる。
+zh-CN:
+  name: KRAFT BREAKSTONE'S 低脂酸奶油
+  aliases:
+    - 低脂酸奶油
+    - 酸奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 酸奶油多见于进口超市或大型超市的冷藏乳制品区。
+    - 可用浓稠原味酸奶代替。

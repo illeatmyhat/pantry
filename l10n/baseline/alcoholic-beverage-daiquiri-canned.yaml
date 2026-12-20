@@ -1,0 +1,39 @@
+fdc_id: 169573
+slug: alcoholic-beverage-daiquiri-canned
+description: Alcoholic beverage, daiquiri, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - canned daiquiri
+    - daiquiri cocktail
+    - ready-to-drink daiquiri
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Look for canned or bottled ready-to-drink daiquiris in the beer and wine
+      or premixed cocktails section of most supermarkets or liquor stores.
+    - These are shelf-stable RTD cocktails; refrigerate after opening.
+ja-JP:
+  name: アルコール飲料、ダイキリ、缶入り
+  aliases:
+    - 缶ダイキリ
+    - ダイキリカクテル缶
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 日本ではRTDカクテルの缶はコンビニやスーパーのお酒コーナーで購入できますが、ダイキリ特有の製品は輸入食品店や酒専門店での取り扱いが中心です。
+    - 同様のラムベースの缶カクテルで代用できる場合があります。
+zh-CN:
+  name: 酒精饮料，代基里，罐装
+  aliases:
+    - 罐装代基里
+    - 即饮代基里鸡尾酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 国内超市较少见到罐装代基里成品，建议在进口超市或电商平台选购。
+    - 也可在大型会员制超市的进口酒区找到类似即饮鸡尾酒产品。

@@ -1,0 +1,26 @@
+fdc_id: 170345
+slug: kfc-fried-chicken-extra-crispy-drumstick-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, EXTRA CRISPY, Drumstick, meat only, skin and
+  breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Extra Crispy drumstick
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at KFC restaurants.
+ja-JP:
+  name: KFC、フライドチキン、エクストラクリスピー、ドラムスティック、肉のみ、皮と衣を除く
+  aliases:
+    - ケンタッキーのフライドチキン
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）店舗でのみ購入できるファストフードです。
+zh-CN:
+  name: 肯德基，炸鸡，特脆，鸡腿，仅肉，去皮去裹粉
+  aliases:
+    - 肯德基炸鸡腿
+  errand: null
+  notes:
+    - 这是仅在肯德基门店出售的快餐食品。

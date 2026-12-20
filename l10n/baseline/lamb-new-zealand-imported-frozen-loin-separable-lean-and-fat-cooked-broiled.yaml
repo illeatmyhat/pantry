@@ -1,0 +1,41 @@
+fdc_id: 175259
+slug: lamb-new-zealand-imported-frozen-loin-separable-lean-and-fat-cooked-broiled
+description: Lamb, New Zealand, imported, frozen, loin, separable lean and fat,
+  cooked, broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb loin chops
+    - New Zealand lamb loin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Frozen New Zealand lamb loin chops are common at larger supermarkets;
+      check the freezer or fresh meat case.
+    - A butcher shop can also cut fresh lamb loin if frozen isn't available.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、冷凍、ロイン、赤身と脂身、調理済み、ブロイル
+  aliases:
+    - ラムロイン
+    - ラムロインチョップ
+    - ニュージーランド産ラム肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 冷凍ラム肉は大型スーパーや輸入食材店の精肉・冷凍コーナーで見つかります。
+    - 骨付きのラムチョップとして売られていることが多いです。
+zh-CN:
+  name: 羊肉、新西兰、进口、冷冻、里脊（腰肉）、瘦肉与肥肉、烹制、炙烤
+  aliases:
+    - 新西兰羊里脊
+    - 羊腰肉
+    - 羊排
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 进口新西兰冷冻羊肉常见于大型超市的冷冻肉区或进口食品区。
+    - 也可在线上生鲜平台购买。

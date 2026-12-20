@@ -1,0 +1,41 @@
+fdc_id: 170656
+slug: candies-sugar-coated-almonds
+description: Candies, sugar-coated almonds
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - Jordan almonds
+    - sugared almonds
+    - candy-coated almonds
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Find them in the candy aisle or bulk bins; also common at party supply and
+      specialty confectionery stores.
+    - Often sold in bulk for weddings and celebrations.
+ja-JP:
+  name: キャンディ、砂糖がけアーモンド
+  aliases:
+    - ジョルダンアーモンド
+    - 砂糖衣アーモンド
+    - コンフェッティ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 製菓材料店やスーパーのお菓子売り場で見つかります。
+    - ウェディング用の縁起菓子として輸入食品店でも扱われることがあります。
+zh-CN:
+  name: 糖果，糖衣杏仁
+  aliases:
+    - 糖衣杏仁
+    - 包糖衣的杏仁
+    - 彩色糖衣杏仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 常见于超市糖果零食区或进口食品区。
+    - 也可在婚庆用品店或烘焙材料店找到。

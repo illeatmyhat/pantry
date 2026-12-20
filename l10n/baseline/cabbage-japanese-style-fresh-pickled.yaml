@@ -1,0 +1,42 @@
+fdc_id: 169890
+slug: cabbage-japanese-style-fresh-pickled
+description: Cabbage, japanese style, fresh, pickled
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Japanese pickled cabbage
+    - tsukemono
+    - pickled cabbage
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for it in the refrigerated section of Japanese or Asian grocery
+      stores, often labeled tsukemono or Japanese pickles.
+    - Napa cabbage kimchi or store-bought sauerkraut can serve as rough
+      substitutes in a pinch.
+ja-JP:
+  name: キャベツ、日本式、浅漬け（新鮮）
+  aliases:
+    - キャベツの浅漬け
+    - 浅漬け
+    - 漬物
+  errand:
+    store: primary
+    section: pickles_surimi
+  notes:
+    - スーパーの漬物コーナーや惣菜コーナーで販売されています。
+    - 塩キャベツや白菜の浅漬けで代用することもできます。
+zh-CN:
+  name: 卷心菜，日式，新鲜腌制
+  aliases:
+    - 日式腌卷心菜
+    - 浅渍卷心菜
+    - 日式泡菜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在日系超市或进口食品超市的腌制食品区找到。
+    - 国内超市的泡菜区有时有类似的腌制蔬菜可替代。

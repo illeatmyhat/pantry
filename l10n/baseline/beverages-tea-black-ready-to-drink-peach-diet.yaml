@@ -1,0 +1,40 @@
+fdc_id: 174855
+slug: beverages-tea-black-ready-to-drink-peach-diet
+description: Beverages, tea, black, ready-to-drink, peach, diet
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet peach black tea
+    - sugar-free peach iced tea
+    - peach diet tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled tea or diet beverage aisle alongside other
+      ready-to-drink teas.
+    - Check the label for 'diet' or 'zero sugar' to confirm no added sugar.
+ja-JP:
+  name: 飲料、紅茶、ブラック、レディ・トゥ・ドリンク、ピーチ、ダイエット
+  aliases:
+    - ダイエットピーチティー
+    - 無糖ピーチ紅茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナーで見つかります。
+    - 無糖または低カロリー表示のラベルを確認してください。
+zh-CN:
+  name: 饮料、红茶、纯红茶、即饮、蜜桃味、无糖
+  aliases:
+    - 无糖蜜桃红茶
+    - 蜜桃口味即饮茶
+    - 低卡蜜桃茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常与其他即饮茶摆放在一起。
+    - 购买时注意标签上的

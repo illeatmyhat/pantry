@@ -1,0 +1,36 @@
+fdc_id: 168466
+slug: squash-summer-crookneck-and-straightneck-canned-drained-solid-without-salt
+description: Squash, summer, crookneck and straightneck, canned, drained, solid,
+  without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned crookneck squash
+    - canned yellow squash
+    - canned straightneck squash
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetable aisle; often labeled simply 'yellow squash.'
+      Fresh summer squash is far more widely available and can substitute in
+      most recipes.
+ja-JP:
+  name: スクワッシュ（夏）、クルックネック・ストレートネック種、缶詰、液汁切り、固形分のみ、無塩
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。国内ではズッキーニやかぼちゃで代用できます。
+zh-CN:
+  name: 西葫芦（夏南瓜），弯颈种和直颈种，罐装，沥干，固形物，无盐
+  aliases:
+    - 罐装黄南瓜
+    - 罐装夏南瓜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见此类罐头，可在进口超市或跨境电商购买。新鲜西葫芦在大型超市蔬菜区有售，可作替代。

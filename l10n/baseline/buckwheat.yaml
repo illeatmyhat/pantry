@@ -1,0 +1,42 @@
+fdc_id: 170286
+slug: buckwheat
+description: Buckwheat
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - buckwheat groats
+    - buckwheat grain
+    - raw buckwheat
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or natural foods aisle, often sold as groats or
+      flour.
+    - Bob's Red Mill and similar brands are widely available; look for both raw
+      and toasted (kasha) varieties.
+ja-JP:
+  name: そば（蕎麦の実）
+  aliases:
+    - そばの実
+    - ソバ
+    - ぬき
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーや自然食品売り場で販売されています。
+    - 殻付きのそばの実と、殻をむいたむきそばの両方が見られます。
+zh-CN:
+  name: 荞麦
+  aliases:
+    - 荞麦米
+    - 荞麦粒
+    - 荞麦仁
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 一般大型超市的粮油区或杂粮区均可购买到。
+    - 常见有带壳和去壳两种形式，也可购买荞麦粉替代。

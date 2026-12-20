@@ -1,0 +1,38 @@
+fdc_id: 171558
+slug: soup-turkey-chunky-canned-ready-to-serve
+description: Soup, turkey, chunky, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - turkey soup
+    - chunky turkey soup
+    - canned turkey soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups.
+    - Most common around the holidays; availability may be seasonal at some
+      stores.
+ja-JP:
+  name: スープ、七面鳥、チャンキー、缶詰、そのまま食べられるタイプ
+  aliases:
+    - ターキースープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱われることが多いです。
+    - 国内ではターキースープの缶詰は一般的ではないため、入手が難しい場合があります。
+zh-CN:
+  name: 汤，火鸡，大块，罐装，即食
+  aliases:
+    - 火鸡汤罐头
+    - 即食火鸡汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到。
+    - 国内超市较少见，可考虑用鸡肉罐头汤替代。

@@ -1,0 +1,40 @@
+fdc_id: 169597
+slug: gelatin-desserts-dry-mix-reduced-calorie-with-aspartame
+description: Gelatin desserts, dry mix, reduced calorie, with aspartame
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free gelatin mix
+    - diet Jell-O mix
+    - low-calorie gelatin powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or dessert aisle near regular gelatin mixes and
+      pudding mixes.
+    - Look for boxes labeled 'sugar-free' or 'reduced calorie' alongside
+      standard flavored gelatin.
+ja-JP:
+  name: ゼラチンデザート、粉末ミックス、カロリー減、アスパルテーム使用
+  aliases:
+    - シュガーフリーゼリーの素
+    - 低カロリーゼリーミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では寒天やゼラチンパウダーが一般的な代替品です。
+zh-CN:
+  name: 明胶甜点，干粉混合物，低热量，含阿斯巴甜
+  aliases:
+    - 无糖果冻粉
+    - 低卡果冻预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到此类产品。
+    - 国内常见替代品为普通果冻粉或低糖果冻粉。

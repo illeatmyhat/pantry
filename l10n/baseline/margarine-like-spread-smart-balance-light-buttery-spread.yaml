@@ -1,0 +1,34 @@
+fdc_id: 172372
+slug: margarine-like-spread-smart-balance-light-buttery-spread
+description: Margarine-like spread, SMART BALANCE Light Buttery Spread
+category: Fats and Oils
+brand: Smart Balance
+en-US:
+  aliases:
+    - light buttery spread
+    - margarine spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near the butter and margarine.
+ja-JP:
+  name: マーガリン様スプレッド、SMART BALANCE ライト・バタリースプレッド
+  aliases:
+    - マーガリン
+    - バタースプレッド
+  errand:
+    store: online
+    section: international
+  notes:
+    - この銘柄は輸入品で、通常の店舗では入手しにくい。国産のマーガリンやファットスプレッドが代替になる。
+zh-CN:
+  name: 人造黄油类涂抹酱，SMART BALANCE 清淡黄油味涂抹酱
+  aliases:
+    - 人造黄油
+    - 黄油涂抹酱
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌为进口商品，普通超市少见，可通过进口超市或跨境电商购买。普通人造黄油可作替代。

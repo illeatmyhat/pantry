@@ -1,0 +1,36 @@
+fdc_id: 171567
+slug: gravy-chicken-dry
+description: Gravy, chicken, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken gravy mix
+    - dry gravy mix
+    - instant chicken gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the gravy and sauce mix aisle, often near stuffing and broth.
+      Just add water or broth per package directions.
+ja-JP:
+  name: グレービー、チキン、乾燥（粉末）
+  aliases:
+    - チキングレービーミックス
+    - グレービーの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。コーンスターチと鶏がらスープの素で代用することもできます。
+zh-CN:
+  name: 肉汁酱，鸡肉味，干粉
+  aliases:
+    - 鸡肉肉汁粉
+    - 鸡汁调味粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到。可用鸡汁调味料加淀粉自制替代。

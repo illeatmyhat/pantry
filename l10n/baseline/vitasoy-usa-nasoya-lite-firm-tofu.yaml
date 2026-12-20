@@ -1,0 +1,39 @@
+fdc_id: 172468
+slug: vitasoy-usa-nasoya-lite-firm-tofu
+description: Vitasoy USA, Nasoya Lite Firm Tofu
+category: Legumes and Legume Products
+brand: Nasoya
+en-US:
+  aliases:
+    - lite firm tofu
+    - low-fat firm tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the refrigerated produce section near other tofu and soy
+      products.
+    - Lower in fat than regular firm tofu; can substitute regular firm tofu if
+      lite is unavailable.
+ja-JP:
+  name: Vitasoy USA、ナソヤ・ライトかたどうふ
+  aliases:
+    - ライト木綿豆腐
+    - カロリーオフ豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やアジア系スーパーの豆腐コーナーで見つかることがあります。
+    - 国産のライト（カロリーオフ）木綿豆腐で代用可能です。
+zh-CN:
+  name: Vitasoy USA，Nasoya低脂老豆腐
+  aliases:
+    - 低脂老豆腐
+    - 低卡豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台找到此品牌产品。
+    - 普通老豆腐或低脂豆腐可作为替代品。

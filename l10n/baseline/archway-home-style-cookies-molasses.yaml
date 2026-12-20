@@ -1,0 +1,36 @@
+fdc_id: 175073
+slug: archway-home-style-cookies-molasses
+description: Archway Home Style Cookies, Molasses
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - molasses cookies
+    - Archway molasses cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the cookie aisle alongside other packaged snack cookies.
+    - If not stocked locally, available through major online retailers.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、モラセス
+  aliases:
+    - モラセスクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 糖蜜風味のクッキーは国内では珍しく、代替品は見つけにくいです。
+zh-CN:
+  name: Archway家常风格饼干，糖蜜口味
+  aliases:
+    - 糖蜜饼干
+    - 美式糖蜜曲奇
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内普通超市较少见此类美式糖蜜口味饼干。

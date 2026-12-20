@@ -1,0 +1,36 @@
+fdc_id: 174639
+slug: cereals-ready-to-eat-uncle-sam-cereal
+description: Cereals ready-to-eat, UNCLE SAM CEREAL
+category: Breakfast Cereals
+brand: Uncle Sam Cereal
+en-US:
+  aliases:
+    - Uncle Sam cereal
+    - wheat flake and flaxseed cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle; some stores carry it only in the
+      natural/organic section.
+ja-JP:
+  name: シリアル(そのまま食べられる)、アンクルサム・シリアル
+  aliases:
+    - アンクルサム シリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 日本の一般スーパーではほぼ取り扱いがなく、輸入食品店か通販での購入が現実的です。
+    - 代用として全粒小麦フレークや亜麻仁入りシリアルが使えます。
+zh-CN:
+  name: 即食谷物早餐，山姆大叔牌谷物(全麦片配亚麻籽)
+  aliases:
+    - 山姆大叔麦片
+    - 全麦亚麻籽麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本不售，需通过进口超市或跨境电商购买。
+    - 可用普通全麦片加亚麻籽替代。

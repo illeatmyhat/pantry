@@ -1,0 +1,41 @@
+fdc_id: 171940
+slug: water-with-corn-syrup-and-or-sugar-and-low-calorie-sweetener-fruit-flavored
+description: Water, with corn syrup and/or sugar and low calorie sweetener, fruit flavored
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - flavored water
+    - fruit-flavored water
+    - zero-calorie flavored water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find these in the water and enhanced-water aisle alongside sports drinks
+      and sparkling waters.
+    - Common options range from lightly sweetened to diet versions sweetened
+      with stevia or sucralose.
+ja-JP:
+  name: 水・コーンシロップおよび/または砂糖・低カロリー甘味料入り、フルーツ風味
+  aliases:
+    - フレーバーウォーター
+    - 果物風味の水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのミネラルウォーターや清涼飲料水コーナーで購入できます。
+    - カロリーゼロまたは低カロリータイプが多く流通しています。
+zh-CN:
+  name: 水，添加玉米糖浆和/或糖及低卡路里甜味剂，水果风味
+  aliases:
+    - 果味水
+    - 调味水
+    - 低卡果味饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的矿泉水或功能水货架上可以找到。
+    - 常见的有含糖和低糖（代糖）两种版本。

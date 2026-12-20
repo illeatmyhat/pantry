@@ -1,0 +1,38 @@
+fdc_id: 174817
+slug: alcoholic-beverage-distilled-rum-80-proof
+description: Alcoholic beverage, distilled, rum, 80 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - rum
+    - white rum
+    - light rum
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor/spirits aisle of most supermarkets or liquor stores.
+    - 80 proof means 40% ABV; standard light rum is the most common variety.
+ja-JP:
+  name: アルコール飲料、蒸留酒、ラム、80プルーフ
+  aliases:
+    - ラム酒
+    - ラム
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやリカーショップの洋酒コーナーで購入できます。
+    - 80プルーフはアルコール度数40%に相当します。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，朗姆酒，80度（酒精度40%）
+  aliases:
+    - 朗姆酒
+    - 白朗姆
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市均设有洋酒专区，可购买到朗姆酒。
+    - 80 proof即酒精度40%vol，为标准朗姆酒规格。

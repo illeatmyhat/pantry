@@ -1,0 +1,38 @@
+fdc_id: 168389
+slug: asparagus-raw
+description: Asparagus, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - asparagus
+    - fresh asparagus
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets, with peak season in spring.
+    - Green asparagus is most common; white and purple varieties may require a
+      specialty store.
+ja-JP:
+  name: アスパラガス、生
+  aliases:
+    - アスパラガス
+    - グリーンアスパラ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 春が旬ですが、スーパーで年間を通じて購入できます。
+    - 国産と輸入品が並ぶことが多く、太さや品種が異なる場合があります。
+zh-CN:
+  name: 芦笋，生
+  aliases:
+    - 芦笋
+    - 鲜芦笋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区常年有售，春季品质最佳。
+    - 绿芦笋最为常见，白芦笋相对少见，可在进口超市或大型菜市场找到。

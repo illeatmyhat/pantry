@@ -1,0 +1,37 @@
+fdc_id: 170570
+slug: nuts-butternuts-dried
+description: Nuts, butternuts, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - white walnuts
+    - butternuts
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Butternuts are rarely found in mainstream supermarkets; look at specialty
+      nut shops, health food stores, or online retailers.
+    - Black walnuts or English walnuts can substitute in most recipes.
+ja-JP:
+  name: ナッツ、バターナッツ、乾燥
+  aliases:
+    - バターナッツ
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本国内ではほとんど流通しておらず、輸入食品の通販での購入が現実的です。
+    - クルミで代用できます。
+zh-CN:
+  name: 坚果，牛油果核（白胡桃），干制
+  aliases:
+    - 白核桃
+    - 黄油核桃
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 国内超市几乎没有销售，建议通过跨境电商平台购买。
+    - 可用普通核桃（英国核桃）代替。

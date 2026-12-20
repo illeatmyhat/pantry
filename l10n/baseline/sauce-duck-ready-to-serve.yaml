@@ -1,0 +1,37 @@
+fdc_id: 171823
+slug: sauce-duck-ready-to-serve
+description: Sauce, duck, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - duck sauce
+    - plum sauce
+    - Chinese duck sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or Asian foods aisle of most supermarkets. Also
+      sold in packets at Chinese takeout restaurants.
+ja-JP:
+  name: ソース、ダックソース、そのまま使えるタイプ
+  aliases:
+    - ダックソース
+    - プラムソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの中華食材コーナーや調味料売り場で見つかります。
+zh-CN:
+  name: 酱料，鸭酱，即食型
+  aliases:
+    - 鸭酱
+    - 甜面酱
+    - 酸甜酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区或进口食品区找到，部分大型超市有售。

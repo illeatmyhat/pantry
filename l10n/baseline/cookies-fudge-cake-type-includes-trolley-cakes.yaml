@@ -1,0 +1,38 @@
+fdc_id: 174951
+slug: cookies-fudge-cake-type-includes-trolley-cakes
+description: Cookies, fudge, cake-type (includes trolley cakes)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fudge cookies
+    - cake-type fudge cookies
+    - trolley cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of most supermarkets.
+    - Soft, cake-like texture distinguishes these from crisp fudge cookies.
+ja-JP:
+  name: クッキー、ファッジ、ケーキタイプ（トロリーケーキを含む）
+  aliases:
+    - ファッジクッキー
+    - ケーキタイプクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキーコーナーで見つかります。
+    - しっとりとしたケーキのような食感が特徴です。
+zh-CN:
+  name: 饼干，软糖味，蛋糕型（包括手推车蛋糕）
+  aliases:
+    - 软糖饼干
+    - 蛋糕型饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可以找到此类产品。
+    - 口感柔软，介于蛋糕和饼干之间。

@@ -1,0 +1,41 @@
+fdc_id: 170191
+slug: seeds-sesame-butter-paste
+description: Seeds, sesame butter, paste
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sesame paste
+    - tahini
+    - sesame butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or international aisle; tahini-style paste and
+      thicker sesame butter are both common varieties.
+    - Natural food stores and Middle Eastern markets carry a wider selection.
+ja-JP:
+  name: 種実類、ごまバター、ペースト
+  aliases:
+    - 練りごま
+    - ごまペースト
+    - タヒニ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや製菓材料コーナーで購入できます。
+    - 中東系食材店や輸入食品店ではタヒニとして販売されていることもあります。
+zh-CN:
+  name: 种子类，芝麻酱，糊状
+  aliases:
+    - 芝麻酱
+    - 芝麻糊
+    - 麻酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区通常可找到芝麻酱，是中餐常用调料。
+    - 芝麻糊冲调粉在冲调饮料区也有售，与此处的酱状产品有所不同。

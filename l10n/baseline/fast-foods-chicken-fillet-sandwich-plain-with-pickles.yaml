@@ -1,0 +1,28 @@
+fdc_id: 170295
+slug: fast-foods-chicken-fillet-sandwich-plain-with-pickles
+description: Fast foods, chicken fillet sandwich, plain with pickles
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - chicken sandwich
+    - fried chicken sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、チキンフィレサンドイッチ、プレーン、ピクルス入り
+  aliases:
+    - チキンサンド
+    - チキンフィレサンド
+  errand: null
+  notes:
+    - ファストフード店のメニュー品であり、小売販売はされていません。
+zh-CN:
+  name: 快餐、鸡柳三明治、原味配酸黄瓜
+  aliases:
+    - 鸡肉汉堡
+    - 炸鸡堡
+  errand: null
+  notes:
+    - 这是快餐店供应的食品，零售商店不出售。

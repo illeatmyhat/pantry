@@ -1,0 +1,39 @@
+fdc_id: 171331
+slug: spices-poultry-seasoning
+description: Spices, poultry seasoning
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - poultry seasoning
+    - chicken seasoning
+    - turkey seasoning
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle; a blend of herbs like sage, thyme, marjoram, and
+      rosemary.
+    - "Common substitute: make your own with sage, thyme, marjoram, rosemary,
+      and a pinch of nutmeg."
+ja-JP:
+  name: スパイス、ポルトリーシーズニング
+  aliases:
+    - ポルトリーシーズニング
+    - 鶏肉用スパイスミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - セージ、タイム、マジョラムなどを合わせて自作することもできます。
+zh-CN:
+  name: 香料，家禽调味料
+  aliases:
+    - 家禽调味料
+    - 鸡肉香料混合
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或网上购买，也可用鼠尾草、百里香、马郁兰等香料自行混合。

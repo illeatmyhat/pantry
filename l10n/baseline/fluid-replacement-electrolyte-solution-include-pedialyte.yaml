@@ -1,0 +1,35 @@
+fdc_id: 169883
+slug: fluid-replacement-electrolyte-solution-include-pedialyte
+description: Fluid replacement, electrolyte solution (include PEDIALYTE)
+category: Baby Foods
+brand: Pedialyte
+en-US:
+  aliases:
+    - electrolyte solution
+    - Pedialyte
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby/infant care aisle, often near formula; also stocked in
+      pharmacy or first-aid sections.
+ja-JP:
+  name: 水分補給用電解質溶液（PEDIALYTEを含む）
+  aliases:
+    - 経口補水液
+    - 電解質飲料
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ドラッグストアやスーパーの経口補水液コーナーで入手可能。OS-1などの経口補水液が一般的。
+zh-CN:
+  name: 补液、电解质溶液（包括PEDIALYTE）
+  aliases:
+    - 电解质水
+    - 口服补液盐溶液
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区或药品保健区可找到；口服补液盐（ORS）是常见替代品。

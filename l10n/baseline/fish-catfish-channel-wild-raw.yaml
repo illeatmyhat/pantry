@@ -1,0 +1,38 @@
+fdc_id: 174186
+slug: fish-catfish-channel-wild-raw
+description: Fish, catfish, channel, wild, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - wild catfish fillet
+    - channel catfish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most supermarket catfish is farm-raised; wild channel catfish usually
+      comes from a fish market or local source.
+    - Farmed catfish fillets are an easy substitute.
+ja-JP:
+  name: 魚、ナマズ、チャネルキャットフィッシュ、天然、生
+  aliases:
+    - ナマズ
+    - キャットフィッシュ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本ではナマズは一般的でなく、専門店や通販でしか入手しにくい。
+    - 白身魚として鯛やスズキで代用できる。
+zh-CN:
+  name: 鱼，鲶鱼，斑点叉尾鮰，野生，生
+  aliases:
+    - 鲶鱼
+    - 野生鮰鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 市售鲶鱼多为养殖，野生斑点叉尾鮰需到水产市场寻找。
+    - 可用养殖鲶鱼或巴沙鱼替代。

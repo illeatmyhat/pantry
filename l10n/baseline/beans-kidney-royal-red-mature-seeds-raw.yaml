@@ -1,0 +1,39 @@
+fdc_id: 175196
+slug: beans-kidney-royal-red-mature-seeds-raw
+description: Beans, kidney, royal red, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - royal red kidney beans
+    - red kidney beans
+    - dried kidney beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for them in the dried beans and legumes aisle, often near rice and
+      lentils.
+    - If not found at a regular supermarket, try a natural foods store or bulk
+      bins.
+ja-JP:
+  name: 豆、キドニー、ロイヤルレッド、完熟種、乾燥
+  aliases:
+    - レッドキドニービーンズ
+    - 赤いんげん豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やネット通販で入手可能です。国産の赤いんげん豆で代用できることもあります。
+zh-CN:
+  name: 菜豆，红腰豆，皇家红，成熟种子，生
+  aliases:
+    - 红腰豆
+    - 大红豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油干货区或杂粮区可找到干红腰豆。
+    - 也可在网上购买散装或袋装产品。

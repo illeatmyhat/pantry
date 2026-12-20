@@ -1,0 +1,37 @@
+fdc_id: 173491
+slug: babyfood-dinner-macaroni-and-tomato-and-beef-junior
+description: Babyfood, dinner, macaroni and tomato and beef, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food macaroni and beef dinner
+    - junior beef macaroni baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch dinners.
+    - Junior-stage products are for older babies/toddlers.
+ja-JP:
+  name: ベビーフード、ディナー、マカロニ・トマト・牛肉、ジュニア向け
+  aliases:
+    - ベビーフード
+    - 離乳食 マカロニ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品・離乳食コーナーにあります。
+    - 幼児向け（ジュニア）の月齢が高い赤ちゃん用です。
+zh-CN:
+  name: 婴儿食品，正餐，通心粉番茄牛肉，较大婴儿（junior）装
+  aliases:
+    - 婴儿辅食
+    - 宝宝牛肉通心粉泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴／婴儿辅食区可以找到。
+    - 进口品牌可能需在进口超市或线上购买。

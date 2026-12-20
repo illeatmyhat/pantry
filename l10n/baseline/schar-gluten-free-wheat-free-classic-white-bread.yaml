@@ -1,0 +1,40 @@
+fdc_id: 168009
+slug: schar-gluten-free-wheat-free-classic-white-bread
+description: Schar, Gluten-Free, Wheat-Free, Classic White Bread
+category: Baked Products
+brand: Schar
+en-US:
+  aliases:
+    - Schar white bread
+    - gluten-free white bread
+    - wheat-free white bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the gluten-free or natural foods section of most supermarkets,
+      often near the regular bread aisle or in a dedicated free-from section.
+    - Widely available at major grocery chains; also stocked at health food
+      stores.
+ja-JP:
+  name: Schar、グルテンフリー、小麦不使用、クラシックホワイトブレッド
+  aliases:
+    - グルテンフリー食パン
+    - 小麦不使用白パン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店、一部の大型スーパーの健康食品コーナーで取り扱いがあります。
+    - オンラインショップでも購入可能です。
+zh-CN:
+  name: Schar，无麸质，无小麦，经典白面包
+  aliases:
+    - 无麸质白面包
+    - 无小麦面包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员制商店的健康食品区找到，也可通过跨境电商购买。
+    - 国内大型超市的进口食品区偶有销售。

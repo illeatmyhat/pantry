@@ -1,0 +1,41 @@
+fdc_id: 169316
+slug: lima-beans-immature-seeds-cooked-boiled-drained-with-salt
+description: Lima beans, immature seeds, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lima beans
+    - butter beans
+    - baby limas
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh or frozen lima beans are widely available; canned cooked lima beans
+      are in the canned goods aisle.
+    - Frozen lima beans are a convenient substitute if fresh are out of season.
+ja-JP:
+  name: ライマビーン（未熟種子）、茹で・塩味
+  aliases:
+    - ライマビーン
+    - バターピー
+    - バターポッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの冷凍コーナーで取り扱いがある場合があります。
+    - 国内では冷凍そら豆や冷凍枝豆で代用できることもあります。
+zh-CN:
+  name: 利马豆（未熟种子），煮熟、沥水、加盐
+  aliases:
+    - 利马豆
+    - 棉豆
+    - 白扁豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市的蔬菜区或冷冻区通常可以找到新鲜或冷冻利马豆。
+    - 也可在进口超市或网购平台购买罐装利马豆。

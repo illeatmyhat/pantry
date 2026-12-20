@@ -1,0 +1,36 @@
+fdc_id: 168479
+slug: succotash-corn-and-limas-canned-with-whole-kernel-corn-solids-and-liquids
+description: Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned succotash
+    - succotash
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetables aisle; availability can be limited so check
+      regional or Southern-focused supermarkets.
+    - Frozen succotash or a mix of canned corn and canned lima beans makes a
+      ready substitute.
+ja-JP:
+  name: サッカタッシュ（コーンとライマメ）、缶詰、ホールカーネルコーン入り、固形分および液汁を含む
+  aliases: []
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本の一般的なスーパーではほぼ流通しておらず、輸入食品店やオンラインショップでの購入が現実的です。
+    - 代替品として、冷凍コーンと冷凍枝豆（またはライマメ）を組み合わせて自作できます。
+zh-CN:
+  name: 玉米豆（玉米与利马豆），罐装，含整粒玉米，固形物及汤汁
+  aliases:
+    - 玉米利马豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较难找到，可在进口超市或跨境电商平台购买。
+    - 可用罐装玉米粒与罐装白芸豆混合替代。

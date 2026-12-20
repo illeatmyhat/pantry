@@ -1,0 +1,35 @@
+fdc_id: 172998
+slug: cereals-malt-o-meal-farina-hot-wheat-cereal-dry
+description: Cereals, MALT-O-MEAL, Farina Hot Wheat Cereal, dry
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - farina
+    - hot wheat cereal
+    - cream of wheat
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal section near oatmeal and grits.
+ja-JP:
+  name: シリアル、MALT-O-MEAL、ファリーナ ホットウィートシリアル、乾燥
+  aliases:
+    - ファリーナ
+    - 小麦のホットシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 日本では一般的でなく、輸入食品店か通販で探すことになる。
+zh-CN:
+  name: 麦片，MALT-O-MEAL牌，法力那热小麦麦片，干
+  aliases:
+    - 小麦糊
+    - 热麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内不常见，需通过进口超市或跨境电商购买。

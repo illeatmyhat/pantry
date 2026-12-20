@@ -1,0 +1,32 @@
+fdc_id: 172251
+slug: babyfood-meat-turkey-junior
+description: Babyfood, meat, turkey, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - turkey baby food
+    - pureed turkey baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, in jars or pouches.
+ja-JP:
+  name: ベビーフード、肉、七面鳥、ジュニア向け
+  aliases:
+    - 七面鳥のベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場にありますが、七面鳥のみの瓶詰は日本では入手しにくいです。
+zh-CN:
+  name: 婴儿食品，肉类，火鸡，较大婴儿（junior）
+  aliases:
+    - 火鸡泥婴儿食品
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区，火鸡口味较少见，可用进口电商购买。

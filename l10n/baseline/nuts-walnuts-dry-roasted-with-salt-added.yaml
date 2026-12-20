@@ -1,0 +1,38 @@
+fdc_id: 170594
+slug: nuts-walnuts-dry-roasted-with-salt-added
+description: Nuts, walnuts, dry roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - salted dry roasted walnuts
+    - roasted walnuts
+    - dry roasted walnuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snack nut aisle or near baking nuts.
+    - Plain roasted walnuts can substitute if you add a pinch of salt.
+ja-JP:
+  name: ナッツ、クルミ、乾煎り、食塩添加
+  aliases:
+    - ローストくるみ（塩味）
+    - 塩くるみ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのナッツ・乾物コーナーで見つかります。
+    - 無塩のローストくるみで代用し、塩を加えることもできます。
+zh-CN:
+  name: 坚果，核桃，干焙，加盐
+  aliases:
+    - 盐焗核桃
+    - 烤核桃（加盐）
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或坚果货架上可以找到。
+    - 也可用无盐烤核桃代替，自行加盐调味。

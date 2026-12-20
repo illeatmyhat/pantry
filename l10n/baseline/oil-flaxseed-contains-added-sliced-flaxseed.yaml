@@ -1,0 +1,41 @@
+fdc_id: 171442
+slug: oil-flaxseed-contains-added-sliced-flaxseed
+description: Oil, flaxseed, contains added sliced flaxseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - flaxseed oil with flaxseeds
+    - linseed oil with flax
+    - flax oil with ground flaxseed
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - This specialty product combines flaxseed oil with added flaxseed pieces;
+      look for it at natural food stores or health food shops in the oils
+      section.
+    - Plain flaxseed oil is more widely available at health food stores; ground
+      flaxseed can be added separately as a substitute.
+ja-JP:
+  name: 油、亜麻仁油、スライス亜麻仁添加
+  aliases:
+    - フラックスシードオイル（亜麻仁入り）
+    - リンシードオイル（亜麻の実入り）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食品店で取り扱いがある場合があります。通常の亜麻仁油は一部の自然食品店でも入手可能です。
+    - 亜麻仁オイル単体と砕いた亜麻仁を別々に購入して代用することもできます。
+zh-CN:
+  name: 油，亚麻籽油，含添加切片亚麻籽
+  aliases:
+    - 亚麻籽油（含亚麻籽）
+    - 胡麻油（含亚麻籽片）
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 此类含亚麻籽颗粒的亚麻籽油在普通超市较难找到，建议前往进口超市或健康食品专卖店选购。
+    - 可用普通亚麻籽油加上研磨亚麻籽代替。

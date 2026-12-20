@@ -1,0 +1,38 @@
+fdc_id: 171045
+slug: salad-dressing-caesar-fat-free
+description: Salad dressing, caesar, fat-free
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free Caesar dressing
+    - Caesar salad dressing (fat-free)
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside regular Caesar dressings.
+    - Regular Caesar dressing can be used as a substitute if fat content is not
+      a concern.
+ja-JP:
+  name: サラダドレッシング、シーザー、無脂肪
+  aliases:
+    - ノンファットシーザードレッシング
+    - 脂質ゼロシーザードレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では通常のシーザードレッシングが市販されており、代用可能です。
+zh-CN:
+  name: 沙拉酱，凯撒，无脂
+  aliases:
+    - 无脂凯撒沙拉酱
+    - 脱脂凯撒酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或进口食品区可找到凯撒沙拉酱，无脂款可能需要到进口超市选购。
+    - 普通凯撒沙拉酱可作为替代品。

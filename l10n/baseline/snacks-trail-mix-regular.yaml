@@ -1,0 +1,37 @@
+fdc_id: 167561
+slug: snacks-trail-mix-regular
+description: Snacks, trail mix, regular
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - trail mix
+    - gorp
+    - snack mix
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle, often near nuts and dried fruit.
+    - Pre-made bags are widely available; loose mix is also common at bulk bins.
+ja-JP:
+  name: スナック、トレイルミックス、レギュラー
+  aliases:
+    - トレイルミックス
+    - ナッツミックス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーやナッツ売り場で見つかります。
+zh-CN:
+  name: 零食，什锦干果坚果混合（普通型）
+  aliases:
+    - 什锦坚果
+    - trail mix
+    - 混合干果坚果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果干果货架均有售。

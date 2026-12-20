@@ -1,0 +1,38 @@
+fdc_id: 171255
+slug: cream-fluid-half-and-half
+description: Cream, fluid, half and half
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - half and half
+    - half & half
+    - coffee cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near the milk and heavy cream.
+    - Can substitute with whole milk plus heavy cream in equal parts.
+ja-JP:
+  name: クリーム、液状、ハーフアンドハーフ
+  aliases:
+    - ハーフアンドハーフ
+    - コーヒークリーム（液状）
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やコストコなどで入手可能です。
+    - 生クリームと牛乳を1:1で混ぜることで代用できます。
+zh-CN:
+  name: 奶油，液态，半乳脂奶油（half and half）
+  aliases:
+    - 半对半奶油
+    - 咖啡用淡奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 一般在进口超市或会员制商店（如山姆会员店）的乳制品区可以找到。
+    - 可用等比例的全脂牛奶和淡奶油混合代替。

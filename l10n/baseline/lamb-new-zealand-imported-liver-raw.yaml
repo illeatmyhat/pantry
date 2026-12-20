@@ -1,0 +1,38 @@
+fdc_id: 172615
+slug: lamb-new-zealand-imported-liver-raw
+description: Lamb, New Zealand, imported, liver, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb liver
+    - New Zealand lamb liver
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb liver is uncommon in standard supermarkets; ask a butcher or check
+      halal/ethnic markets.
+    - Often sold frozen when imported.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入品、レバー、生
+  aliases:
+    - ラムレバー
+    - 羊レバー
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムのレバーは一般スーパーではほぼ扱いがなく、輸入食材店や専門の精肉店で探す。
+    - 冷凍で販売されることが多い。
+zh-CN:
+  name: 羊肉，新西兰，进口，肝，生
+  aliases:
+    - 羊肝
+    - 羔羊肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见羊肝，可到进口超市或专门的肉铺寻找。
+    - 常以冷冻形式出售。

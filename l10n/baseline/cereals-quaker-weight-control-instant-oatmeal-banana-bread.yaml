@@ -1,0 +1,35 @@
+fdc_id: 173923
+slug: cereals-quaker-weight-control-instant-oatmeal-banana-bread
+description: Cereals, QUAKER, Weight Control Instant Oatmeal, banana bread
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - instant oatmeal
+    - banana bread oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle, often near other instant oatmeal
+      packets.
+ja-JP:
+  name: シリアル、QUAKER、ウェイトコントロール インスタントオートミール、バナナブレッド味
+  aliases:
+    - インスタントオートミール
+    - オートミール
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手しやすい。プレーンのオートミールは大型スーパーのシリアル売り場にもある。
+zh-CN:
+  name: 谷物麦片，QUAKER（桂格），体重控制型即食燕麦片，香蕉面包味
+  aliases:
+    - 即食燕麦片
+    - 桂格燕麦
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 这种特定调味款多见于进口超市或电商；普通即食燕麦片在大超市冲调谷物区即可买到。

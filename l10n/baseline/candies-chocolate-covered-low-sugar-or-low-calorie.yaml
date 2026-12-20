@@ -1,0 +1,42 @@
+fdc_id: 169881
+slug: candies-chocolate-covered-low-sugar-or-low-calorie
+description: Candies, chocolate covered, low sugar or low calorie
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free chocolate candy
+    - low-calorie chocolate candy
+    - diet chocolate candy
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle, often near sugar-free or diabetic-friendly
+      products.
+    - Common in major supermarkets and pharmacies; look for varieties sweetened
+      with stevia, erythritol, or maltitol.
+ja-JP:
+  name: キャンデー、チョコレートコーティング、低糖または低カロリー
+  aliases:
+    - シュガーレスチョコ
+    - 低糖質チョコレート
+    - ダイエットチョコ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子売り場やドラッグストアの健康食品コーナーで見つかることが多いです。
+    - 糖質オフや砂糖不使用と表示された商品が該当します。
+zh-CN:
+  name: 糖果，巧克力包衣，低糖或低卡路里
+  aliases:
+    - 无糖巧克力糖
+    - 低糖巧克力
+    - 低卡巧克力糖果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或健康食品专区可以找到。
+    - 可留意标注'无糖'、'代糖'或'低GI'的巧克力糖果产品。

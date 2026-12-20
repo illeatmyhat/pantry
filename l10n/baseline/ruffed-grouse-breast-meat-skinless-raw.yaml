@@ -1,0 +1,35 @@
+fdc_id: 172831
+slug: ruffed-grouse-breast-meat-skinless-raw
+description: Ruffed Grouse, breast meat, skinless, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - grouse breast
+    - wild grouse breast
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Ruffed grouse is wild game and not sold in ordinary supermarkets; order
+      from a game meat supplier or obtain through hunting.
+ja-JP:
+  name: エリマキライチョウ、胸肉、皮なし、生
+  aliases:
+    - ライチョウの胸肉
+    - グラウス
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 野生のジビエで一般のスーパーでは扱っていません。ジビエ専門の通販で取り寄せるのが現実的です。
+zh-CN:
+  name: 披肩榛鸡，胸肉，去皮，生
+  aliases:
+    - 榛鸡胸肉
+    - 野味松鸡
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 属野味禽肉，普通超市不售，需通过专营野味的网店订购。

@@ -1,0 +1,39 @@
+fdc_id: 169940
+slug: pear-nectar-canned-without-added-ascorbic-acid
+description: Pear nectar, canned, without added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pear nectar
+    - pear juice drink
+    - canned pear nectar
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice or international aisle; it is less common than
+      apple or grape juice but most larger supermarkets stock it.
+    - If unavailable, pear juice or diluted pear purée can substitute.
+ja-JP:
+  name: 洋梨ネクター、缶詰、アスコルビン酸無添加
+  aliases:
+    - ペアネクター
+    - 洋梨ジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 果汁飲料コーナーやジュース売り場で見つかります。
+    - アスコルビン酸（ビタミンC）無添加のものを選ぶ際はラベルをご確認ください。
+zh-CN:
+  name: 梨子花蜜饮料，罐装，未添加抗坏血酸
+  aliases:
+    - 梨汁饮料
+    - 梨子果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区或果汁货架找到。
+    - 若购买困难，可用梨汁或稀释梨泥代替。

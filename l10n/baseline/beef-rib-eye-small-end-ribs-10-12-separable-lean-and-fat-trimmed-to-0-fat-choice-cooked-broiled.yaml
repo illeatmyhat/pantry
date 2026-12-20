@@ -1,0 +1,36 @@
+fdc_id: 169436
+slug: beef-rib-eye-small-end-ribs-10-12-separable-lean-and-fat-trimmed-to-0-fat-choice-cooked-broiled
+description: Beef, rib, eye, small end (ribs 10-12), separable lean and fat,
+  trimmed to 0" fat, choice, cooked, broiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - ribeye steak
+    - rib eye
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as ribeye steaks in the meat case; choice grade is the common
+      supermarket grade.
+ja-JP:
+  name: 牛肉、リブ、リブアイ、スモールエンド（第10～12肋骨）、赤身と脂身、脂身0インチにトリミング、チョイス等級、調理済み、ブロイル
+  aliases:
+    - リブアイステーキ
+    - リブロースステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生のリブロース・リブアイステーキとして売られています。
+zh-CN:
+  name: 牛肉，肋部，眼肉，小端（第10-12肋），瘦肉与肥肉，修去脂肪至0英寸，choice级，烹制，炙烤
+  aliases:
+    - 眼肉牛排
+    - 肋眼牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可买到生的眼肉牛排，进口或高档超市选择更多。

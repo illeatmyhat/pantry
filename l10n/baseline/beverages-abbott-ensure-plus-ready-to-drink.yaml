@@ -1,0 +1,37 @@
+fdc_id: 167727
+slug: beverages-abbott-ensure-plus-ready-to-drink
+description: Beverages, ABBOTT, ENSURE PLUS, ready-to-drink
+category: Beverages
+brand: Abbott Ensure Plus
+en-US:
+  aliases:
+    - Ensure Plus
+    - nutrition shake
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the pharmacy or nutrition/supplement aisle, often near the
+      health-food drinks.
+ja-JP:
+  name: 飲料、アボット、エンシュア・プラス、そのまま飲めるタイプ
+  aliases:
+    - エンシュア
+    - 栄養補助飲料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本では医薬品扱いの場合があり、薬局やオンラインでの入手が一般的。
+    - 類似の栄養補助飲料（メイバランス等）がスーパーや薬局で買える。
+zh-CN:
+  name: 饮料、雅培、安素加（即饮型）
+  aliases:
+    - 安素
+    - 营养液
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过药店、母婴店或跨境电商购买。
+    - 也可选用国产肠内营养液作为替代。

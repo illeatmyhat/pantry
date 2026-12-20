@@ -1,0 +1,37 @@
+fdc_id: 171005
+slug: salad-dressing-russian-dressing
+description: Salad dressing, russian dressing
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - Russian dressing
+    - Russian salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Can be approximated by mixing mayonnaise, ketchup, and a little
+      horseradish.
+ja-JP:
+  name: サラダドレッシング、ロシアンドレッシング
+  aliases:
+    - ロシアンドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やネット通販で入手可能です。
+    - マヨネーズ、ケチャップ、ホースラディッシュを混ぜて代用できます。
+zh-CN:
+  name: 沙拉酱，俄式沙拉酱
+  aliases:
+    - 俄式沙拉酱
+    - 俄罗斯沙拉酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 可用蛋黄酱加番茄酱和少量辣根酱混合代替。

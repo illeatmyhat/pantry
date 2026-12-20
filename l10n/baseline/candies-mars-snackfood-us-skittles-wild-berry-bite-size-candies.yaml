@@ -1,0 +1,32 @@
+fdc_id: 168840
+slug: candies-mars-snackfood-us-skittles-wild-berry-bite-size-candies
+description: Candies, MARS SNACKFOOD US, SKITTLES Wild Berry Bite Size Candies
+category: Sweets
+brand: SKITTLES
+en-US:
+  aliases:
+    - Skittles Wild Berry
+  errand:
+    store: primary
+    section: candy
+  notes: []
+ja-JP:
+  name: キャンディー、マーズ・スナックフード US、スキットルズ ワイルドベリー 一口サイズキャンディー
+  aliases:
+    - スキットルズ
+    - スキットルズ ワイルドベリー
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入菓子店やドン・キホーテ、大型スーパーの輸入菓子コーナーで見つかることが多い。
+zh-CN:
+  name: 糖果，玛氏休闲食品（美国），彩虹糖 野莓味 一口大小糖果
+  aliases:
+    - 彩虹糖
+    - 野莓味彩虹糖
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 普通彩虹糖商超有售，野莓味多见于进口超市或电商。

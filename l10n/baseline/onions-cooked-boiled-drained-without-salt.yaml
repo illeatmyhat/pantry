@@ -1,0 +1,38 @@
+fdc_id: 170001
+slug: onions-cooked-boiled-drained-without-salt
+description: Onions, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled onions
+    - cooked onions
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh yellow, white, or red onions from the produce section and boil
+      at home.
+    - Sweet or yellow onions are the most common choice for boiling.
+ja-JP:
+  name: タマネギ、加熱調理済み、ゆで、水切り、塩なし
+  aliases:
+    - ゆでたまねぎ
+    - 茹で玉ねぎ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のたまねぎを青果コーナーで購入し、自宅でゆでて使用します。
+    - 北海道産や淡路島産など産地によって甘みが異なります。
+zh-CN:
+  name: 洋葱，煮熟，水煮，沥干，不加盐
+  aliases:
+    - 煮洋葱
+    - 水煮洋葱
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜洋葱，回家水煮即可。
+    - 黄洋葱或白洋葱均适合水煮，口感偏甜。

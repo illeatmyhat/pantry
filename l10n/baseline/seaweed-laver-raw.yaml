@@ -1,0 +1,41 @@
+fdc_id: 168458
+slug: seaweed-laver-raw
+description: Seaweed, laver, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - nori
+    - laver
+    - purple seaweed
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Fresh raw laver is rarely sold in US supermarkets; look for it at Asian
+      grocery stores or fishmongers near coastal areas.
+    - Dried nori sheets are a widely available substitute found in the
+      international aisle of most supermarkets.
+ja-JP:
+  name: 海藻、のり（海苔）、生
+  aliases:
+    - 生のり
+    - 生海苔
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生の海苔は一般的なスーパーでは入手しにくく、鮮魚専門店や産地の直売所などで取り扱われることがあります。
+    - 乾燥した板のりや焼き海苔はスーパーの乾物・海苔コーナーで広く販売されています。
+zh-CN:
+  name: 海藻，紫菜，生鲜
+  aliases:
+    - 紫菜
+    - 鲜紫菜
+    - 生紫菜
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜生紫菜在普通超市较难买到，可前往海鲜市场或沿海地区的水产摊位购买。
+    - 干紫菜在各大超市的干货区有售，可作为替代品。

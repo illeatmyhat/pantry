@@ -1,0 +1,38 @@
+fdc_id: 174878
+slug: lamb-new-zealand-imported-tenderloin-separable-lean-and-fat-raw
+description: Lamb, New Zealand, imported, tenderloin, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb tenderloin
+    - New Zealand lamb tenderloin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most supermarkets stock lamb chops or leg; tenderloin often requires a
+      butcher or specialty meat counter.
+    - Imported New Zealand lamb is sold frozen at some larger grocers.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入品、ヒレ、赤身と脂身、生
+  aliases:
+    - ラムヒレ肉
+    - ニュージーランド産ラム
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではラムチョップやラムロールが中心で、ヒレは精肉専門店や輸入食材店で扱うことが多い。
+    - 冷凍のニュージーランド産ラムは大型店で見つかることがある。
+zh-CN:
+  name: 羊肉，新西兰，进口，里脊，瘦肉与肥肉，生
+  aliases:
+    - 羊里脊
+    - 新西兰羊里脊
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市多售羊腿、羊排，里脊需到进口超市或专门肉档购买。
+    - 进口新西兰羊肉常以冷冻形式出售。

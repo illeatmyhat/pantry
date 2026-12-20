@@ -1,0 +1,31 @@
+fdc_id: 173086
+slug: beef-new-zealand-imported-manufacturing-beef-raw
+description: Beef, New Zealand, imported, manufacturing beef, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - ground beef
+    - beef trimmings
+  errand: null
+  notes:
+    - This is bulk manufacturing-grade beef sold to processors, not at retail.
+    - For home use, buy ground beef or stew beef instead.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、加工用牛肉、生
+  aliases:
+    - 加工用牛肉
+    - ひき肉用牛肉
+  errand: null
+  notes:
+    - これは加工業者向けの業務用牛肉で、一般小売では販売されていません。
+    - 家庭用には牛ひき肉や煮込み用牛肉で代用してください。
+zh-CN:
+  name: 牛肉，新西兰，进口，加工用牛肉，生
+  aliases:
+    - 加工牛肉
+    - 碎牛肉原料
+  errand: null
+  notes:
+    - 这是供加工厂使用的工业级牛肉，零售渠道不出售。
+    - 家用可购买牛肉馅或炖煮用牛肉代替。

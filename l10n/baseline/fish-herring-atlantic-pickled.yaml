@@ -1,0 +1,39 @@
+fdc_id: 175118
+slug: fish-herring-atlantic-pickled
+description: Fish, herring, Atlantic, pickled
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - pickled herring
+    - herring in vinegar
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Often found in jars in the refrigerated deli or near the smoked fish
+      section.
+    - Common around delis and at supermarkets with a Scandinavian or Jewish
+      foods selection.
+ja-JP:
+  name: 魚、ニシン、大西洋産、酢漬け
+  aliases:
+    - ニシンの酢漬け
+    - ピクルドヘリング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や北欧食材を扱う店で瓶詰めが見つかります。
+    - 一般のスーパーでは入手しにくいことがあります。
+zh-CN:
+  name: 鱼，鲱鱼，大西洋，腌渍
+  aliases:
+    - 腌鲱鱼
+    - 醋渍鲱鱼
+  errand:
+    store: online
+    section: international
+  notes:
+    - 多为瓶装进口产品，可在进口超市或跨境电商购买。
+    - 普通超市通常不售。

@@ -1,0 +1,33 @@
+fdc_id: 171362
+slug: babyfood-cereal-oatmeal-with-applesauce-and-bananas-strained
+description: Babyfood, cereal, oatmeal, with applesauce and bananas, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby oatmeal with apples and bananas
+    - stage 2 oatmeal banana baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、シリアル、オートミール、アップルソースとバナナ入り、裏ごし
+  aliases:
+    - 離乳食 オートミール りんご バナナ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食売り場にあります。
+zh-CN:
+  name: 婴儿食品，谷物，燕麦片，含苹果酱和香蕉，过滤细泥
+  aliases:
+    - 婴儿燕麦米糊 苹果香蕉味
+    - 宝宝辅食燕麦泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的婴儿辅食区可找到，进口品牌可在跨境电商购买。

@@ -1,0 +1,41 @@
+fdc_id: 170063
+slug: vegetable-juice-cocktail-canned
+description: Vegetable juice cocktail, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - vegetable juice
+    - V8-style juice
+    - veggie juice cocktail
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and beverages aisle, often near tomato juice and canned
+      tomatoes.
+    - Common brands blend tomatoes with celery, carrots, beets, and other
+      vegetables.
+ja-JP:
+  name: 野菜ジュースカクテル、缶詰
+  aliases:
+    - 野菜ジュース
+    - ミックス野菜ジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで缶入り野菜ジュースとして販売されています。
+    - トマトベースの野菜ミックスジュースが一般的です。
+zh-CN:
+  name: 蔬菜混合果汁，罐装
+  aliases:
+    - 蔬菜汁
+    - 杂蔬汁
+    - 综合蔬菜饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常与番茄汁等蔬菜饮料摆放在一起。
+    - 多为番茄为主的多种蔬菜混合榨汁，部分进口品牌可在大型超市或进口超市购得。

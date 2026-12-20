@@ -1,0 +1,37 @@
+fdc_id: 171180
+slug: soup-swanson-vegetable-broth
+description: Soup, SWANSON, vegetable broth
+category: Soups, Sauces, and Gravies
+brand: SWANSON
+en-US:
+  aliases:
+    - vegetable broth
+    - veggie broth
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the soup aisle, often near the broths and bouillon.
+    - Bouillon cubes or paste are easy substitutes.
+ja-JP:
+  name: スープ、SWANSON、野菜ブロス（ベジタブルブイヨン）
+  aliases:
+    - 野菜ブイヨン
+    - ベジタブルブロス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店で見つかりやすい。
+    - 顆粒や固形の野菜コンソメで代用できる。
+zh-CN:
+  name: 汤、SWANSON、蔬菜高汤
+  aliases:
+    - 蔬菜高汤
+    - 素高汤
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口超市或电商可购买。
+    - 可用蔬菜浓汤宝或素高汤粉替代。

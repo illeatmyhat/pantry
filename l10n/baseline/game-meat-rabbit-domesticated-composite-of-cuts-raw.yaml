@@ -1,0 +1,37 @@
+fdc_id: 172521
+slug: game-meat-rabbit-domesticated-composite-of-cuts-raw
+description: Game meat, rabbit, domesticated, composite of cuts, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - rabbit meat
+    - rabbit
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; try a butcher shop or farmers
+      market.
+    - Some specialty or gourmet grocers carry it frozen.
+ja-JP:
+  name: ジビエ肉、ウサギ、家畜飼育、各部位の混合、生
+  aliases:
+    - うさぎ肉
+    - ラビット
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱っていないため、専門店や通販で入手する。
+    - 冷凍で販売されることが多い。
+zh-CN:
+  name: 野味肉，兔，家养，混合部位，生
+  aliases:
+    - 兔肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可在专门肉铺或电商购买。
+    - 常以冷冻形式出售。

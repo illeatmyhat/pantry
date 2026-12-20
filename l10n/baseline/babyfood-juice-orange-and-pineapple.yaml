@@ -1,0 +1,31 @@
+fdc_id: 170963
+slug: babyfood-juice-orange-and-pineapple
+description: Babyfood, juice, orange and pineapple
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby orange pineapple juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside other infant juices.
+ja-JP:
+  name: ベビーフード、ジュース、オレンジ・パイナップル
+  aliases:
+    - ベビー用オレンジパイナップルジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で扱われます。
+zh-CN:
+  name: 婴儿食品、果汁、橙子和菠萝
+  aliases:
+    - 婴儿橙菠萝果汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴食品区可找到。

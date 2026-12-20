@@ -1,0 +1,37 @@
+fdc_id: 174255
+slug: lima-beans-thin-seeded-baby-mature-seeds-raw
+description: Lima beans, thin seeded (baby), mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - baby lima beans
+    - butter beans
+    - small lima beans
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Find dried baby lima beans in the bulk bins or bagged dried beans aisle.
+      Canned baby limas are also widely available.
+ja-JP:
+  name: ライマメ、薄皮・小粒種（ベビー）、完熟種子、乾燥（生）
+  aliases:
+    - ベビーライマ豆
+    - バター豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。国内では白いんげん豆で代用できることもあります。
+zh-CN:
+  name: 利马豆，薄皮种（小粒/嫩豆），成熟种子，生
+  aliases:
+    - 小粒利马豆
+    - 嫩利马豆
+    - 白扁豆（小粒）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，可在进口食品店或跨境电商购买。国内可用白芸豆或白扁豆替代。

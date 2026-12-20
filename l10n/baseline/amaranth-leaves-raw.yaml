@@ -1,0 +1,40 @@
+fdc_id: 168385
+slug: amaranth-leaves-raw
+description: Amaranth leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - amaranth greens
+    - Chinese spinach
+    - callaloo
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh amaranth leaves at Asian or Caribbean grocery stores,
+      especially in warmer months.
+    - Spinach or Swiss chard makes a reasonable substitute in most recipes.
+ja-JP:
+  name: アマランサスの葉、生
+  aliases:
+    - ヒユの葉
+    - アマランサスグリーン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店や自然食品店で取り扱いがある場合があります。
+    - ほうれん草や小松菜で代用できます。
+zh-CN:
+  name: 苋菜叶，生
+  aliases:
+    - 苋菜
+    - 红苋菜
+    - 绿苋菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在普通超市和菜市场的蔬菜区均可购买，夏季上市较多。
+    - 可用菠菜或空心菜代替。

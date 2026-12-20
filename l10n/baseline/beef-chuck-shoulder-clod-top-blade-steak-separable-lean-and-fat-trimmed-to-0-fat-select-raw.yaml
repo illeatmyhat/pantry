@@ -1,0 +1,38 @@
+fdc_id: 173359
+slug: beef-chuck-shoulder-clod-top-blade-steak-separable-lean-and-fat-trimmed-to-0-fat-select-raw
+description: Beef, chuck, shoulder clod, top blade, steak, separable lean and
+  fat, trimmed to 0" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - flat iron steak
+    - top blade steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for flat iron or top blade steak in the beef case; a butcher counter
+      can cut it to order.
+ja-JP:
+  name: 牛肉、肩(チャック)、ショルダークロッド、トップブレード、ステーキ、赤身と脂身、脂肪0インチにトリミング、セレクト等級、生
+  aliases:
+    - ミスジステーキ
+    - 牛肩肉ステーキ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ミスジ(トップブレード)は精肉店や輸入肉を扱う店で入手しやすい。
+    - 一般的な肩ロースやステーキ用牛肉で代用できる。
+zh-CN:
+  name: 牛肉、前夹（牛肩）、肩胛部、上嫩肩肉、牛排、瘦肉与肥肉、修去脂肪至0英寸、Select级、生
+  aliases:
+    - 板腱牛排
+    - 牡蛎肉牛排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 板腱牛排可在进口超市或专门的牛排供应商购买。
+    - 普通牛肩肉可作替代。

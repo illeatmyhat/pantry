@@ -1,0 +1,44 @@
+fdc_id: 174683
+slug: grapes-red-or-green-european-type-such-as-thompson-seedless-raw
+description: Grapes, red or green (European type, such as Thompson seedless), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - table grapes
+    - seedless grapes
+    - green grapes
+    - red grapes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the fresh produce section, typically sold in 1–2 lb bags or loose
+      bunches.
+    - Red and green seedless varieties are both widely available year-round at
+      most supermarkets.
+ja-JP:
+  name: ブドウ、赤または緑（ヨーロッパ種、トンプソン・シードレスなど）、生
+  aliases:
+    - ぶどう
+    - グレープ
+    - シードレスグレープ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 青果コーナーで販売されており、房売りまたはパック詰めで入手できます。
+    - 国産品は夏〜秋が旬ですが、輸入品は通年流通しています。
+zh-CN:
+  name: 葡萄，红色或绿色（欧洲种，如汤普森无籽葡萄），生
+  aliases:
+    - 葡萄
+    - 无籽葡萄
+    - 青提
+    - 红提
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区有售，通常按串或按斤销售。
+    - 红提和青提全年均有供应，也可在水果店购买。

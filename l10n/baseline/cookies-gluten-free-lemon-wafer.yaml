@@ -1,0 +1,40 @@
+fdc_id: 171859
+slug: cookies-gluten-free-lemon-wafer
+description: Cookies, gluten-free, lemon wafer
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free lemon wafers
+    - lemon wafer cookies
+    - GF lemon cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the gluten-free or natural foods aisle; also check the
+      snack/cookie aisle.
+    - Regular lemon wafers can substitute if gluten is not a concern.
+ja-JP:
+  name: クッキー、グルテンフリー、レモンウエハース
+  aliases:
+    - グルテンフリーレモンウエハース
+    - レモンウエハースクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - グルテンフリー対応の輸入食品店や健康食品店で取り扱いがあります。
+    - 国内メーカーのグルテンフリービスケットで代用できる場合があります。
+zh-CN:
+  name: 饼干，无麸质，柠檬威化
+  aliases:
+    - 无麸质柠檬威化饼干
+    - 柠檬威化饼
+    - 无麦麸柠檬饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或健康食品专区可以找到无麸质饼干。
+    - 对麸质不敏感者可用普通柠檬威化饼干代替。

@@ -1,0 +1,29 @@
+fdc_id: 172969
+slug: scrapple-pork
+description: Scrapple, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - scrapple
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A regional Pennsylvania Dutch product; most common in the Mid-Atlantic
+      refrigerated meat or breakfast meat case.
+    - Outside that region you may need a butcher or specialty grocer.
+ja-JP:
+  name: スクラップル、豚肉
+  aliases:
+    - スクラップル
+  errand: null
+  notes:
+    - 米国の地域的な豚肉加工品で、日本の小売店ではほぼ流通していません。
+zh-CN:
+  name: 猪肉黑布丁饼（scrapple）
+  aliases:
+    - 猪肉玉米饼煎肉
+  errand: null
+  notes:
+    - 这是美国地方性猪肉制品，中国零售渠道基本无售。

@@ -1,0 +1,38 @@
+fdc_id: 173840
+slug: veal-sirloin-separable-lean-only-raw
+description: Veal, sirloin, separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal sirloin
+    - veal top sirloin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in ordinary supermarkets; ask a butcher or look at
+      gourmet/Italian meat counters.
+    - Trim the fat yourself to get lean-only, or substitute lean beef sirloin.
+ja-JP:
+  name: 仔牛肉、サーロイン、赤身のみ、生
+  aliases:
+    - 仔牛肉
+    - ヴィール
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般のスーパーではまれで、輸入食材店や精肉専門店、デパ地下で扱う。
+    - 入手しにくい場合は赤身の牛肉で代用できる。
+zh-CN:
+  name: 小牛肉、西冷（后腰脊）、仅瘦肉、生
+  aliases:
+    - 小牛肉
+    - 牛仔肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市少见，多见于进口超市或高端肉铺。
+    - 买不到可用瘦牛里脊代替。

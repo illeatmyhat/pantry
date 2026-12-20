@@ -1,0 +1,39 @@
+fdc_id: 170161
+slug: nuts-beechnuts-dried
+description: Nuts, beechnuts, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - beechnuts
+    - beech nuts
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - Beechnuts are rarely found even in specialty stores; online retailers are
+      the most reliable source.
+    - No close substitute exists, though raw hazelnuts share a similar mild,
+      slightly sweet flavor.
+ja-JP:
+  name: ナッツ、ブナの実、乾燥
+  aliases:
+    - ブナの実
+    - ビーチナッツ
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 国内では流通がほとんどなく、輸入食品の通販での入手が現実的です。
+    - 風味が近いものとしてはヘーゼルナッツが代替になる場合があります。
+zh-CN:
+  name: 坚果，山毛榉果，干燥
+  aliases:
+    - 山毛榉坚果
+    - 欧洲山毛榉果
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 山毛榉果在国内超市几乎没有销售，建议通过跨境电商平台购买。
+    - 风味上可用榛子作为替代品。

@@ -1,0 +1,39 @@
+fdc_id: 167767
+slug: pineapple-canned-juice-pack-drained
+description: Pineapple, canned, juice pack, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned pineapple
+    - pineapple chunks
+    - pineapple tidbits
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle; drain before using in recipes.
+    - Comes in chunks, tidbits, slices, or crushed — choose the cut that fits
+      your dish.
+ja-JP:
+  name: パイナップル、缶詰、ジュース漬け、固形分のみ
+  aliases:
+    - 缶詰パイナップル
+    - パイン缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツのコーナーで購入できます。汁を切って使用してください。
+    - スライス・チャンク・砕いたタイプなど形状が選べます。
+zh-CN:
+  name: 菠萝，罐装，果汁浸泡，沥干
+  aliases:
+    - 罐头菠萝
+    - 凤梨罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，使用前沥干汁液。
+    - 常见形态有片装、块装和碎装，可根据菜肴需要选择。

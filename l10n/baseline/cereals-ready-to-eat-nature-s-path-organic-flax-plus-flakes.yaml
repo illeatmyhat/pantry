@@ -1,0 +1,37 @@
+fdc_id: 173017
+slug: cereals-ready-to-eat-nature-s-path-organic-flax-plus-flakes
+description: Cereals ready-to-eat, NATURE'S PATH, Organic FLAX PLUS flakes
+category: Breakfast Cereals
+brand: Nature's Path
+en-US:
+  aliases:
+    - flax cereal
+    - flax flakes
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle, often near the organic or natural
+      cereals.
+ja-JP:
+  name: シリアル、そのまま食べられる、NATURE'S PATH、オーガニック FLAX PLUS フレーク
+  aliases:
+    - フラックスシリアル
+    - 亜麻仁フレーク
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオーガニック系スーパーのシリアル売り場で探すとよい。
+    - 一般的なコーンフレークで代用できる。
+zh-CN:
+  name: 即食谷物，NATURE'S PATH，有机 FLAX PLUS 亚麻片
+  aliases:
+    - 亚麻谷物片
+    - 有机麦片
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 国内多通过进口超市或跨境电商购买。
+    - 可用普通玉米片或燕麦片替代。

@@ -1,0 +1,41 @@
+fdc_id: 172717
+slug: cookies-chocolate-chip-commercially-prepared-soft-type
+description: Cookies, chocolate chip, commercially prepared, soft-type
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - soft chocolate chip cookies
+    - chocolate chip cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookies and snack cakes aisle at most supermarkets.
+    - Look for varieties labeled 'soft-baked' or 'chewy' for this texture.
+ja-JP:
+  name: クッキー、チョコレートチップ、市販品、ソフトタイプ
+  aliases:
+    - チョコチップクッキー
+    - ソフトクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - 「しっとり」「ソフト」と表示された製品を選ぶとこのタイプに近いものが見つかります。
+zh-CN:
+  name: 曲奇饼干，巧克力豆，商业制备，软式
+  aliases:
+    - 软曲奇
+    - 巧克力豆曲奇
+    - 软饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可以找到。
+    - 选购时注意包装上标有
+    - " 或"
+    - 软
+    - 的产品即为此类型。

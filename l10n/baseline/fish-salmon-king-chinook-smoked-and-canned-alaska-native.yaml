@@ -1,0 +1,39 @@
+fdc_id: 167614
+slug: fish-salmon-king-chinook-smoked-and-canned-alaska-native
+description: Fish, salmon, king, chinook, smoked and canned (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - canned smoked king salmon
+    - smoked chinook salmon
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - Canned smoked salmon is found near canned tuna or in gourmet/seafood
+      sections; traditional Alaska Native smoked salmon may require specialty or
+      regional sources.
+    - Regular canned or smoked salmon is a common substitute.
+ja-JP:
+  name: 魚、サーモン、キング（マスノスケ）、燻製・缶詰（アラスカ先住民食）
+  aliases:
+    - スモークサーモン缶
+    - キングサーモン缶詰
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 缶詰のスモークサーモンは輸入食材店や缶詰コーナーで探せます。
+    - 通常のサーモン缶やスモークサーモンで代用できます。
+zh-CN:
+  name: 鱼、鲑鱼、大鳞鲑（帝王鲑）、烟熏并制成罐头（阿拉斯加原住民食品）
+  aliases:
+    - 烟熏三文鱼罐头
+    - 帝王鲑罐头
+  errand:
+    store: online
+    section: canned
+  notes:
+    - 烟熏三文鱼罐头多通过进口超市或跨境电商购买。
+    - 可用普通三文鱼罐头或烟熏三文鱼替代。

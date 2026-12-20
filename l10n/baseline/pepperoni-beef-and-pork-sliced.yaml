@@ -1,0 +1,36 @@
+fdc_id: 174575
+slug: pepperoni-beef-and-pork-sliced
+description: Pepperoni, beef and pork, sliced
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - pepperoni
+    - sliced pepperoni
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced near the deli or refrigerated lunch meats; pizza-topping
+      packs may be near the cheese.
+ja-JP:
+  name: ペパロニ、牛肉と豚肉、スライス
+  aliases:
+    - ペパロニ
+    - スライスペパロニ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 輸入食品店やピザ材料コーナーで見つかりやすい。サラミで代用可能。
+zh-CN:
+  name: 意式辣香肠（培根肠），牛肉和猪肉，切片
+  aliases:
+    - 意大利香肠
+    - 披萨肠
+    - 佩珀罗尼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市少见，进口超市或电商较易购得，可用萨拉米肠替代。

@@ -1,0 +1,37 @@
+fdc_id: 171072
+slug: chicken-broilers-or-fryers-back-meat-and-skin-cooked-stewed
+description: Chicken, broilers or fryers, back, meat and skin, cooked, stewed
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken back
+    - chicken backs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Chicken backs are often used for stock; ask a butcher or check Asian
+      markets as supermarkets rarely stock them packaged.
+ja-JP:
+  name: 鶏肉、ブロイラー（若鶏）、背肉、肉と皮、加熱調理、煮込み
+  aliases:
+    - 鶏の背肉
+    - 鶏ガラ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 背肉は主にスープ用で、精肉店や鶏肉専門店で扱うことが多いです。
+    - 一般のスーパーでは鶏ガラとして売られることがあります。
+zh-CN:
+  name: 鸡，肉鸡或炸用仔鸡，背部，肉和皮，煮熟，炖
+  aliases:
+    - 鸡背
+    - 鸡架
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 鸡背常用于熬汤，可在菜市场或肉摊购买。
+    - 超市多以鸡架形式出售。

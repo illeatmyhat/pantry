@@ -1,0 +1,36 @@
+fdc_id: 171344
+slug: babyfood-fruit-applesauce-and-pineapple-junior
+description: Babyfood, fruit, applesauce and pineapple, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby applesauce with pineapple
+    - applesauce and pineapple baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch fruit purees.
+ja-JP:
+  name: ベビーフード、果物、アップルソースとパイナップル、ジュニア向け
+  aliases:
+    - ベビーフード りんごとパイナップル
+    - 離乳食 フルーツ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの瓶詰め・パウチ離乳食の棚にあります。
+    - パイナップル入りの製品は種類が少なく、りんご単品の離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品、水果、苹果泥加菠萝、较大婴儿（junior）
+  aliases:
+    - 苹果菠萝婴儿果泥
+    - 宝宝果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴专区的瓶装或袋装果泥处可找到。
+    - 菠萝口味较少见，可用苹果泥替代。

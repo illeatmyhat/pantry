@@ -1,0 +1,39 @@
+fdc_id: 171833
+slug: sauce-horseradish
+description: Sauce, horseradish
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - horseradish sauce
+    - prepared horseradish
+    - creamy horseradish
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments aisle near mustard and steak sauces.
+    - Also available as a stronger, vinegar-based prepared horseradish in the
+      same section.
+ja-JP:
+  name: ソース、ホースラディッシュ
+  aliases:
+    - ホースラディッシュソース
+    - 西洋わさびソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋風調味料コーナーで見つかることが多いです。
+    - わさびで代用できる場合もありますが、風味は異なります。
+zh-CN:
+  name: 酱料，辣根酱
+  aliases:
+    - 辣根酱
+    - 山葵酱（西式）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或大型商超的进口调味品区可以找到。
+    - 也可在跨境电商平台购买。

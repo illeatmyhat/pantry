@@ -1,0 +1,42 @@
+fdc_id: 171926
+slug: water-non-carbonated-bottles-natural-fruit-flavors-sweetened-with-low-calorie-sweetener
+description: Water, non-carbonated, bottles, natural fruit flavors, sweetened
+  with low calorie sweetener
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - flavored water
+    - enhanced water
+    - low-calorie flavored water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled water or beverages aisle alongside other enhanced and
+      flavored waters.
+    - Sugar-free or low-calorie versions are widely available; check labels for
+      sweetener type (stevia, sucralose, etc.).
+ja-JP:
+  name: 水（非炭酸）、ボトル入り、天然果実フレーバー、低カロリー甘味料入り
+  aliases:
+    - フレーバーウォーター
+    - 低カロリーフレーバーウォーター
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのミネラルウォーター・飲料水コーナーで見つかります。
+    - 砂糖不使用のフレーバーウォーターとして販売されていることが多いです。
+zh-CN:
+  name: 水（非碳酸）、瓶装、天然果味、低卡路里甜味剂加甜
+  aliases:
+    - 调味水
+    - 低卡果味水
+    - 风味水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市瓶装水或饮料区可找到此类低卡果味饮用水。
+    - 常见甜味剂为甜菊糖或三氯蔗糖，购买时可查看配料表。

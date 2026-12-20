@@ -1,0 +1,41 @@
+fdc_id: 169402
+slug: mushrooms-white-microwaved
+description: Mushrooms, white, microwaved
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - white mushrooms
+    - button mushrooms
+    - microwaved mushrooms
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh white button mushrooms are widely available in the produce section;
+      sold whole, sliced, or pre-washed in bags.
+    - Buy raw and microwave at home; no special preparation equipment needed.
+ja-JP:
+  name: マッシュルーム（ホワイト）、電子レンジ調理済み
+  aliases:
+    - マッシュルーム
+    - ホワイトマッシュルーム
+    - ボタンマッシュルーム
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のホワイトマッシュルームはスーパーの青果売り場で購入できます。
+    - 電子レンジで加熱調理してお使いください。
+zh-CN:
+  name: 白蘑菇，微波炉烹制
+  aliases:
+    - 白蘑菇
+    - 口蘑
+    - 纽扣蘑菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜白蘑菇在各大超市蔬菜区均有销售，购买后自行用微波炉加热即可。
+    - 也可用平菇或香菇代替。

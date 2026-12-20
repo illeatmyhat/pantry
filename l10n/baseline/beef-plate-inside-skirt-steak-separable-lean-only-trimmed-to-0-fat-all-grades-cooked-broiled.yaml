@@ -1,0 +1,39 @@
+fdc_id: 168744
+slug: beef-plate-inside-skirt-steak-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-broiled
+description: Beef, plate, inside skirt steak, separable lean only, trimmed to 0"
+  fat, all grades, cooked, broiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - inside skirt steak
+    - skirt steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the beef case; ask the butcher if not displayed.
+    - Often used for fajitas; outside skirt or flank steak are common
+      substitutes.
+ja-JP:
+  name: 牛肉、プレート、インサイドスカートステーキ、赤身のみ、脂肪0インチにトリミング、全等級、調理済み、ブロイル
+  aliases:
+    - スカートステーキ
+    - ハラミ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - この部位は精肉店や輸入肉を扱う店で探すと見つかりやすい。
+    - ハラミやサガリで代用できる。
+zh-CN:
+  name: 牛肉，胸腹部，内裙肉牛排，仅瘦肉部分，修剪至0英寸脂肪，所有等级，烹饪，炙烤
+  aliases:
+    - 裙肉牛排
+    - 内裙肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在进口超市或专门的牛肉摊位购买生肉。
+    - 可用牛腹肉或牛横膈膜肉替代。

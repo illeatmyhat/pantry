@@ -1,0 +1,28 @@
+fdc_id: 170794
+slug: school-lunch-chicken-patty-whole-grain-breaded
+description: School Lunch, chicken patty, whole grain breaded
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - chicken patty
+    - whole grain breaded chicken patty
+  errand: null
+  notes:
+    - This is a school food-service item not sold at retail; for a similar
+      product look for frozen breaded chicken patties in the freezer aisle.
+ja-JP:
+  name: 学校給食、チキンパティ、全粒粉パン粉付き
+  aliases:
+    - チキンパティ
+  errand: null
+  notes:
+    - これは学校給食用の食品で小売販売はされていません。似た商品は冷凍のチキンパティが該当します。
+zh-CN:
+  name: 学校午餐，鸡肉饼，全谷物面包屑裹
+  aliases:
+    - 鸡肉饼
+    - 鸡排饼
+  errand: null
+  notes:
+    - 这是学校供餐食品，零售不售卖；类似产品可在冷冻区找到裹粉鸡肉饼。

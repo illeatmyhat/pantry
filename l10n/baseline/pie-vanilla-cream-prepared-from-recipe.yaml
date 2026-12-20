@@ -1,0 +1,37 @@
+fdc_id: 172789
+slug: pie-vanilla-cream-prepared-from-recipe
+description: Pie, vanilla cream, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - vanilla cream pie
+    - vanilla custard pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it at the bakery counter or make from scratch using vanilla pudding,
+      eggs, and a pastry shell.
+    - Individual slices are often available at grocery store bakeries and delis.
+ja-JP:
+  name: パイ、バニラクリーム、手作りレシピによる調製品
+  aliases:
+    - バニラクリームパイ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本のスーパーでは見かけることが少なく、製菓材料店や洋菓子店で入手できる場合があります。
+    - カスタードパイやエッグタルトで代用可能です。
+zh-CN:
+  name: 派，香草奶油，按食谱自制
+  aliases:
+    - 香草奶油派
+    - 香草奶油馅饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内超市较少见，可在西式烘焙店或进口食品店购买，也可自制。
+    - 可用蛋挞或卡仕达酱馅饼代替。

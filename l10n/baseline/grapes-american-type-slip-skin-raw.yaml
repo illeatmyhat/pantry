@@ -1,0 +1,40 @@
+fdc_id: 174682
+slug: grapes-american-type-slip-skin-raw
+description: Grapes, american type (slip skin), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Concord grapes
+    - slip-skin grapes
+    - American grapes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for Concord or other American-type grapes in the produce section,
+      typically available late summer through fall.
+    - If out of season, check frozen fruit sections or farmers' markets.
+ja-JP:
+  name: ブドウ、アメリカン種（スリップスキン）、生
+  aliases:
+    - コンコードグレープ
+    - アメリカンブドウ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入果物コーナーで取り扱いがある場合があります。
+    - 国産の巨峰やピオーネが代替品として使えます。
+zh-CN:
+  name: 葡萄，美洲种（滑皮葡萄），生
+  aliases:
+    - 康科德葡萄
+    - 美洲葡萄
+    - 滑皮葡萄
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 美洲种葡萄在国内较少见，可在进口超市或大型会员店的进口水果区寻找。
+    - 国产巨峰葡萄或玫瑰香葡萄可作为替代品。

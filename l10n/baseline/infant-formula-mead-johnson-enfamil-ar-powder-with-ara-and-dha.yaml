@@ -1,0 +1,38 @@
+fdc_id: 172322
+slug: infant-formula-mead-johnson-enfamil-ar-powder-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, ENFAMIL, AR, powder, with ARA and DHA
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - baby formula
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with other infant formulas.
+    - AR is a thickened formula for spit-up; check store for the specific
+      variety.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル、AR(吐き戻し対応)、粉末、ARA・DHA配合
+  aliases:
+    - 粉ミルク
+    - 乳児用粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この海外ブランドは日本の店頭ではほぼ扱いがなく、輸入品として通販が現実的です。
+    - 日本の店頭では国内メーカーの粉ミルクが一般的です。
+zh-CN:
+  name: 婴儿配方奶粉,美赞臣,Enfamil(铂睿),AR(防吐奶),粉状,添加ARA和DHA
+  aliases:
+    - 婴儿配方奶粉
+    - 婴儿奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 此美版产品多通过跨境电商购买。
+    - 国内超市母婴区有售本地版配方奶粉。

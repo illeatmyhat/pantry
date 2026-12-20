@@ -1,0 +1,39 @@
+fdc_id: 171150
+slug: soup-chili-beef-canned-condensed
+description: Soup, chili beef, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - canned chili beef soup
+    - chili beef soup
+    - condensed chili beef soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle alongside other condensed soups; dilute
+      with one can of water before serving.
+    - A hearty chili or beef stew can substitute if this specific style is
+      unavailable.
+ja-JP:
+  name: スープ、チリビーフ、缶詰、濃縮タイプ
+  aliases:
+    - チリビーフスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内で入手しにくい場合は、海外食品専門のオンラインショップを利用するか、市販のチリコンカン缶で代用できます。
+zh-CN:
+  name: 汤，辣椒牛肉味，罐装，浓缩型
+  aliases:
+    - 辣椒牛肉汤罐头
+    - 浓缩辣椒牛肉汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的进口罐头区找到，食用前需加等量水稀释。
+    - 若不易购得，可用国产辣椒牛肉罐头或自制辣味牛肉汤替代。

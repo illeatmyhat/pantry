@@ -1,0 +1,40 @@
+fdc_id: 169392
+slug: broccoli-chinese-cooked
+description: Broccoli, chinese, cooked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Chinese broccoli
+    - gai lan
+    - kai-lan
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for gai lan in Asian grocery stores, usually in the fresh produce
+      section.
+    - Regular broccoli or broccolini can substitute in most recipes.
+ja-JP:
+  name: チャイニーズブロッコリー（芥蘭）、加熱調理済み
+  aliases:
+    - カイラン
+    - 芥蘭
+    - 中国ブロッコリー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 中華系スーパーや業務用食材店の野菜売り場で見つかることがあります。
+    - 入手困難な場合はブロッコリーや小松菜で代用できます。
+zh-CN:
+  name: 芥蓝，已烹饪
+  aliases:
+    - 芥蓝
+    - 盖蓝
+    - 中国芥蓝
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在各大超市及农贸市场的蔬菜区均可购买到新鲜芥蓝。

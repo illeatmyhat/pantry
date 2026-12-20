@@ -1,0 +1,43 @@
+fdc_id: 171271
+slug: milk-nonfat-fluid-protein-fortified-with-added-vitamin-a-and-vitamin-d-fat-free-and-skim
+description: Milk, nonfat, fluid, protein fortified, with added vitamin A and
+  vitamin D (fat free and skim)
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - skim milk
+    - fat-free milk
+    - nonfat milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case alongside regular milk; look for labels reading
+      'fat free' or 'skim.'
+    - Protein-fortified versions may be labeled 'skim plus' or similar — check
+      the nutrition panel for higher protein content.
+ja-JP:
+  name: 牛乳、無脂肪、液体、タンパク質強化、ビタミンA・ビタミンD添加（脂肪ゼロ・スキムミルク）
+  aliases:
+    - 無脂肪牛乳
+    - 脱脂乳
+    - スキムミルク
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 国内スーパーでは通常の低脂肪乳は手に入りますが、タンパク質強化タイプは輸入食品店やオンラインでの購入が現実的です。
+    - 代替品として、国産の低脂肪牛乳（脂肪分1%未満）が利用できます。
+zh-CN:
+  name: 牛奶，脱脂，液态，蛋白质强化，添加维生素A和维生素D（零脂肪及脱脂）
+  aliases:
+    - 脱脂牛奶
+    - 脱脂奶
+    - 零脂牛奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市乳制品区可找到普通脱脂牛奶，蛋白质强化型产品可在进口超市或线上购买。
+    - 国内市售脱脂牛奶通常已添加维生素A和维生素D，可直接选用。

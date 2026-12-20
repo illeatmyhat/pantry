@@ -1,0 +1,41 @@
+fdc_id: 167528
+slug: pastry-pastelitos-de-guava-guava-pastries
+description: Pastry, Pastelitos de Guava (guava pastries)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - guava pastries
+    - guava pastelitos
+    - guava puff pastry
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - Found at Latin American bakeries and Cuban or Puerto Rican specialty
+      markets. Some larger supermarkets in areas with a significant Hispanic
+      population may carry them in the bakery or frozen section.
+    - Frozen guava and cream cheese pastelitos are available at some grocery
+      stores and online as a substitute.
+ja-JP:
+  name: ペストリー、パステリートス・デ・グアバ（グアバのペストリー）
+  aliases:
+    - グアバパイ
+    - グアバペストリー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の輸入食品店やデパ地下の輸入菓子コーナーで見つかることがあります。
+    - 冷凍品はオンラインショップで取り寄せ可能な場合があります。
+zh-CN:
+  name: 糕点，番石榴酥饼（番石榴馅酥皮糕点）
+  aliases:
+    - 番石榴酥饼
+    - 芭乐酥饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 在拉丁美洲风味烘焙店或进口食品超市（如山姆会员店）偶尔可以找到。
+    - 国内较难购得，可用自制酥皮包裹番石榴果酱替代。

@@ -1,0 +1,27 @@
+fdc_id: 173318
+slug: fast-foods-hamburger-single-regular-patty-double-decker-bun-with-condiments-and-special-sauce
+description: Fast foods, hamburger; single, regular patty; double decker bun
+  with condiments and special sauce
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - Big Mac-style burger
+    - double decker hamburger
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ハンバーガー、シングル、レギュラーパティ、ダブルデッカーバン、調味料・スペシャルソース付き
+  aliases:
+    - ビッグマック風バーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，汉堡包；单层普通肉饼；双层面包配调味料和特制酱
+  aliases:
+    - 巨无霸式汉堡
+  errand: null
+  notes:
+    - 这是快餐店菜单食品，零售渠道不售卖。

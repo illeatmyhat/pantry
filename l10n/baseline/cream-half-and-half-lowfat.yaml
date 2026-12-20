@@ -1,0 +1,39 @@
+fdc_id: 171308
+slug: cream-half-and-half-lowfat
+description: Cream, half and half, lowfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low-fat half and half
+    - light half and half
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near regular half and half and
+      creamers.
+    - A standard supermarket item; check labels as some brands use fat-free
+      versions instead.
+ja-JP:
+  name: クリーム、ハーフアンドハーフ（低脂肪）
+  aliases:
+    - 低脂肪ハーフアンドハーフ
+    - ライトクリーム
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やコストコなどで見つかることがあります。
+    - 代替品として低脂肪牛乳と生クリームを混ぜて使うことができます。
+zh-CN:
+  name: 奶油、半对半（低脂）
+  aliases:
+    - 低脂半对半奶油
+    - 低脂淡奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或山姆会员店的乳制品区找到。
+    - 也可用低脂牛奶与淡奶油按比例混合代替。

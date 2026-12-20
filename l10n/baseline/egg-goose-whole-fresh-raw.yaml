@@ -1,0 +1,36 @@
+fdc_id: 172190
+slug: egg-goose-whole-fresh-raw
+description: Egg, goose, whole, fresh, raw
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - goose egg
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Look for goose eggs at farmers markets, farm stands, or specialty food
+      stores — they are rarely stocked in ordinary supermarkets.
+    - Duck or large chicken eggs can substitute in most recipes, though goose
+      eggs are much larger (roughly equal to 2–3 large chicken eggs).
+ja-JP:
+  name: 卵、ガチョウ、全卵、未加工、生
+  aliases:
+    - ガチョウの卵
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - スーパーではほとんど取り扱いがなく、農家の直売所や輸入食材店、デパ地下などで入手できる場合があります。
+    - 一般的な代替品として鶏卵やアヒルの卵が使われます。ガチョウの卵は鶏卵約2〜3個分の大きさがあります。
+zh-CN:
+  name: 鸡蛋，鹅，全蛋，新鲜，生
+  aliases:
+    - 鹅蛋
+  errand:
+    store: specialty
+    section: eggs
+  notes:
+    - 普通超市较少见，可在农贸市场、禽蛋专卖摊位或农家直售处购买。
+    - 鹅蛋体积约为鸡蛋的2至3倍，食谱中可用鸭蛋或鸡蛋替代。

@@ -1,0 +1,39 @@
+fdc_id: 173553
+slug: infant-formula-mead-johnson-next-step-prosobee-prepared-from-powder
+description: Infant formula, MEAD JOHNSON,NEXT STEP PROSOBEE, prepared from powder
+category: Baby Foods
+brand: Mead Johnson
+en-US:
+  aliases:
+    - soy infant formula
+    - ProSobee Next Step formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Sold as a powder to mix with water; find it in the baby aisle near other
+      infant formulas.
+    - Soy-based formula for older infants; cow's-milk formulas are the common
+      alternative.
+ja-JP:
+  name: 乳児用調製粉乳、MEAD JOHNSON、NEXT STEP PROSOBEE、粉末から調製
+  aliases:
+    - 大豆乳児用ミルク
+    - 粉ミルク（大豆）
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆ベースの輸入粉ミルクで、国内の一般スーパーではほぼ扱いがなく通販が現実的です。
+    - 国内では牛乳ベースの粉ミルクが一般的で、入手しやすい代替品です。
+zh-CN:
+  name: 婴儿配方奶粉，MEAD JOHNSON（美赞臣），NEXT STEP PROSOBEE，由粉末冲调
+  aliases:
+    - 大豆配方奶粉
+    - 美赞臣豆奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆基配方奶粉，国内多通过进口/跨境电商购买。
+    - 对牛奶蛋白过敏的婴儿常用此类豆基配方作为替代。

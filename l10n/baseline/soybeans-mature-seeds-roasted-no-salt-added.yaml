@@ -1,0 +1,38 @@
+fdc_id: 174300
+slug: soybeans-mature-seeds-roasted-no-salt-added
+description: Soybeans, mature seeds, roasted, no salt added
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - roasted soybeans
+    - soy nuts
+    - dry roasted edamame
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle or bulk bins, often labeled as soy nuts. Also
+      available at health food stores and online.
+ja-JP:
+  name: 大豆、完熟種子、ロースト、食塩不使用
+  aliases:
+    - 炒り大豆
+    - ロースト大豆
+    - 煎り豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾物コーナーや製菓材料売り場で見つかることが多いです。節分の炒り豆としても流通しています。
+zh-CN:
+  name: 大豆，成熟豆粒，烘烤，不加盐
+  aliases:
+    - 烤黄豆
+    - 炒黄豆
+    - 焙炒大豆
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在零食区或干货区可以找到，也常见于健康食品专区。

@@ -1,0 +1,38 @@
+fdc_id: 167533
+slug: bagels-wheat
+description: Bagels, wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat bagels
+    - whole wheat bagels
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find these in the bread aisle or bakery section of most supermarkets.
+    - Look for '100% whole wheat' on the label if you want a denser,
+      higher-fiber option.
+ja-JP:
+  name: ベーグル、小麦
+  aliases:
+    - 小麦ベーグル
+    - ウィートベーグル
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やデパートの食料品売り場で見つかることが多いです。
+    - 一般的なスーパーのパン売り場にもベーグルが置いてある場合があります。
+zh-CN:
+  name: 百吉饼，小麦
+  aliases:
+    - 小麦贝果
+    - 全麦百吉饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般可在进口超市或大型商超的烘焙区找到。
+    - 普通超市较少见，可考虑在网上购买或自制。

@@ -1,0 +1,37 @@
+fdc_id: 171364
+slug: babyfood-cereal-with-egg-yolks-junior
+description: Babyfood, cereal, with egg yolks, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby cereal with egg yolk
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle among jarred and pureed varieties.
+    - This specific cereal-and-egg-yolk blend is largely discontinued; plain
+      baby cereals are the common substitute.
+ja-JP:
+  name: ベビーフード、シリアル、卵黄入り、ジュニア向け
+  aliases:
+    - 離乳食シリアル
+    - 卵黄入りベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 卵黄入りの製品は少なく、プレーンのベビーシリアルが一般的な代替品です。
+zh-CN:
+  name: 婴儿食品、米糊、含蛋黄、较大婴儿装
+  aliases:
+    - 蛋黄米粉
+    - 婴儿米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可以找到。
+    - 含蛋黄的款式较少，普通婴儿米粉是常见替代品。

@@ -1,0 +1,41 @@
+fdc_id: 169880
+slug: candies-hard-dietetic-or-low-calorie-sorbitol
+description: Candies, hard, dietetic or low calorie (sorbitol)
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free hard candy
+    - dietetic hard candy
+    - sorbitol candy
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Look in the sugar-free or diabetic-friendly section of the candy aisle.
+    - "Common substitute: any sugar-free hard candy sweetened with xylitol or
+      maltitol."
+ja-JP:
+  name: キャンディ、ハードキャンディ、ダイエット用または低カロリー（ソルビトール）
+  aliases:
+    - シュガーフリーキャンディ
+    - 糖質オフ飴
+    - ダイエットキャンディ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーにある砂糖不使用・低カロリー商品コーナーで探せます。
+    - キシリトールやマルチトールを使用した無糖キャンディで代用できます。
+zh-CN:
+  name: 糖果，硬糖，无糖或低热量型（山梨糖醇）
+  aliases:
+    - 无糖硬糖
+    - 低卡糖果
+    - 代糖硬糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市零食区的无糖或糖尿病专用食品货架找到。
+    - 可用木糖醇或麦芽糖醇甜味剂制成的无糖硬糖代替。

@@ -1,0 +1,38 @@
+fdc_id: 168384
+slug: alfalfa-seeds-sprouted-raw
+description: Alfalfa seeds, sprouted, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - alfalfa sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find these in the produce section, often near other sprouts and
+      microgreens.
+    - Mung bean sprouts or clover sprouts can substitute in salads and
+      sandwiches.
+ja-JP:
+  name: アルファルファ、発芽・生
+  aliases:
+    - アルファルファスプラウト
+    - カイワレ類（アルファルファ）
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でスプラウトコーナーに並んでいることが多いです。
+    - カイワレ大根やブロッコリースプラウトで代用できます。
+zh-CN:
+  name: 苜蓿种子，发芽，生
+  aliases:
+    - 苜蓿芽
+    - 紫花苜蓿芽苗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区的芽苗菜货架上可以找到。
+    - 可用绿豆芽或豌豆苗代替。

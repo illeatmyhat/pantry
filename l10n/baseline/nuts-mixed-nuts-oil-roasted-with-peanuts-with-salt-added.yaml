@@ -1,0 +1,40 @@
+fdc_id: 168600
+slug: nuts-mixed-nuts-oil-roasted-with-peanuts-with-salt-added
+description: Nuts, mixed nuts, oil roasted, with peanuts, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - salted mixed nuts
+    - oil roasted mixed nuts
+    - mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack aisle, often sold in cans or resealable bags
+      alongside other nuts and trail mixes.
+    - Dry roasted mixed nuts are a common substitute if you prefer less oil.
+ja-JP:
+  name: ナッツ類、ミックスナッツ、油で炒り、ピーナッツ入り、食塩添加
+  aliases:
+    - ミックスナッツ（有塩）
+    - 塩味ミックスナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーや、製菓材料コーナーで缶入りや袋入りが購入できます。
+    - ドライロースト（素焼き）タイプも同じ売り場で見つかります。
+zh-CN:
+  name: 坚果，什锦坚果，油炸，含花生，加盐
+  aliases:
+    - 混合坚果（加盐）
+    - 什锦坚果
+    - 盐焗混合坚果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区以罐装或袋装形式出售，与其他坚果和果仁混合产品摆放在一起。
+    - 如需减少油脂摄入，可选择干烤版本的什锦坚果作为替代。

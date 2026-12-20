@@ -1,0 +1,25 @@
+fdc_id: 170700
+slug: burger-king-vanilla-shake
+description: BURGER KING, Vanilla Shake
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Burger King vanilla milkshake
+  errand: null
+  notes:
+    - Available only at Burger King restaurants.
+ja-JP:
+  name: バーガーキング、バニラシェイク
+  aliases:
+    - バニラシェイク
+  errand: null
+  notes:
+    - バーガーキングの店舗でのみ購入可能。
+zh-CN:
+  name: 汉堡王，香草奶昔
+  aliases:
+    - 香草奶昔
+  errand: null
+  notes:
+    - 仅在汉堡王餐厅供应。

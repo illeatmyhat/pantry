@@ -1,0 +1,40 @@
+fdc_id: 172421
+slug: lentils-mature-seeds-cooked-boiled-without-salt
+description: Lentils, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - cooked lentils
+    - boiled lentils
+    - lentils
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find dry lentils in the bulk bins or bagged dry goods aisle; canned cooked
+      lentils are in the canned goods aisle.
+    - No soaking needed — dry lentils cook in about 20–30 minutes.
+ja-JP:
+  name: レンズ豆、完熟種子、調理済み、茹で、塩なし
+  aliases:
+    - レンズ豆
+    - ゆでレンズ豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥レンズ豆はスーパーの乾物コーナーや輸入食品コーナーで見つかります。
+    - 缶詰のレンズ豆は輸入食品売り場で取り扱いがあることもあります。
+zh-CN:
+  name: 扁豆，成熟种子，熟制，水煮，不加盐
+  aliases:
+    - 扁豆
+    - 熟扁豆
+    - 煮扁豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干扁豆可在超市杂粮区找到，部分超市也有罐装熟扁豆。
+    - 无需提前浸泡，直接煮约20–30分钟即可。

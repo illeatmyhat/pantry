@@ -1,0 +1,38 @@
+fdc_id: 174471
+slug: guinea-hen-meat-only-raw
+description: Guinea hen, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - guinea fowl meat
+    - guinea hen
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked at ordinary supermarkets; try a specialty butcher, game
+      meat supplier, or order online.
+    - Chicken or pheasant can substitute in most recipes.
+ja-JP:
+  name: ホロホロ鳥、肉のみ、生
+  aliases:
+    - ホロホロ鳥
+    - ホロホロチョウ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わず、精肉専門店やジビエ・通販で入手するのが現実的です。
+    - 鶏肉やキジ肉で代用できます。
+zh-CN:
+  name: 珍珠鸡，仅肉，生
+  aliases:
+    - 珍珠鸡肉
+    - 珠鸡
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，多需通过专门禽肉店或网购获得。
+    - 可用鸡肉或野味禽肉替代。

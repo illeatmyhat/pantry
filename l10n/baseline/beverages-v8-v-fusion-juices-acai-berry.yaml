@@ -1,0 +1,32 @@
+fdc_id: 174170
+slug: beverages-v8-v-fusion-juices-acai-berry
+description: Beverages, V8 V- FUSION Juices, Acai Berry
+category: Beverages
+brand: V8
+en-US:
+  aliases:
+    - V8 V-Fusion Acai Berry juice
+    - acai berry vegetable juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle with other shelf-stable juices.
+ja-JP:
+  name: 飲料、V8 V-FUSION ジュース、アサイーベリー
+  aliases:
+    - アサイーベリージュース
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本では取り扱いが少なく、輸入食品店や通販で探すのが現実的です。
+zh-CN:
+  name: 饮料、V8 V-FUSION 果蔬汁、巴西莓
+  aliases:
+    - 巴西莓果蔬汁
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内一般通过进口商品或跨境电商购买。

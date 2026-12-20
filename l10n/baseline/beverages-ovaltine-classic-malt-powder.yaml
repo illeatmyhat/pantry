@@ -1,0 +1,34 @@
+fdc_id: 174864
+slug: beverages-ovaltine-classic-malt-powder
+description: Beverages, OVALTINE, Classic Malt powder
+category: Beverages
+brand: Ovaltine
+en-US:
+  aliases:
+    - Ovaltine
+    - malt drink mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it near hot cocoa and powdered drink mixes.
+ja-JP:
+  name: 飲料、オバルチン、クラシックモルト パウダー
+  aliases:
+    - オバルチン
+    - 麦芽飲料の素
+  errand:
+    store: online
+    section: tea_coffee
+  notes:
+    - 輸入食品店やネット通販で入手しやすい。ミロが近い代替品。
+zh-CN:
+  name: 饮料，阿华田，经典麦芽粉
+  aliases:
+    - 阿华田
+    - 麦芽冲饮粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在冲饮品区与可可粉、奶茶粉一起摆放。

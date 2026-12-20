@@ -1,0 +1,35 @@
+fdc_id: 167801
+slug: lemon-juice-from-concentrate-bottled-concord
+description: Lemon juice from concentrate, bottled, CONCORD
+category: Fruits and Fruit Juices
+brand: Concord
+en-US:
+  aliases:
+    - bottled lemon juice
+    - lemon juice
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the juice or condiment aisle near salad dressings and vinegars.
+    - Often shelved beside bottled lime juice.
+ja-JP:
+  name: レモン果汁、濃縮還元、ボトル入り、CONCORD
+  aliases:
+    - レモン果汁
+    - ポッカレモン
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料売り場の酢やドレッシングの近くに置かれていることが多いです。
+zh-CN:
+  name: 浓缩还原柠檬汁、瓶装、CONCORD
+  aliases:
+    - 瓶装柠檬汁
+    - 柠檬汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在调味品区，靠近食醋和沙拉酱的货架。

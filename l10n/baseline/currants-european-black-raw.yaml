@@ -1,0 +1,42 @@
+fdc_id: 173963
+slug: currants-european-black-raw
+description: Currants, european black, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - black currants
+    - blackcurrants
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh black currants are rarely found in mainstream US supermarkets; check
+      farmers markets, specialty grocers, or Eastern European markets in season
+      (summer).
+    - Frozen black currants are more widely available and can substitute in most
+      recipes.
+ja-JP:
+  name: カシス（ヨーロッパクロスグリ）、生
+  aliases:
+    - カシス
+    - クロスグリ
+    - ブラックカラント
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生のカシスは国内での流通が少なく、輸入食材店やデパ地下の果物売り場で稀に見かける程度です。
+    - 冷凍カシスはネット通販や製菓材料店で入手しやすく、代用として使えます。
+zh-CN:
+  name: 黑加仑（欧洲黑醋栗），新鲜生果
+  aliases:
+    - 黑加仑
+    - 黑醋栗
+    - 黑茶藨子
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 新鲜黑加仑在国内较难买到，可在进口超市或高端商超的进口水果区寻找。
+    - 冷冻黑加仑在大型超市或电商平台更易购得，可作为替代品用于烘焙和制酱。

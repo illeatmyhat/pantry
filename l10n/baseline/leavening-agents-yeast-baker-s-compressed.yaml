@@ -1,0 +1,41 @@
+fdc_id: 175042
+slug: leavening-agents-yeast-baker-s-compressed
+description: Leavening agents, yeast, baker's, compressed
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fresh yeast
+    - compressed yeast
+    - cake yeast
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the refrigerated baking or dairy section near butter and
+      cream cheese.
+    - Active dry or instant yeast can substitute at about half the volume.
+ja-JP:
+  name: 膨張剤、イースト、ベーカーズ、生（圧縮）
+  aliases:
+    - 生イースト
+    - フレッシュイースト
+    - 圧縮イースト
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食材店で取り扱いがあることが多いです。
+    - ドライイーストで代用する場合は約半量を目安にしてください。
+zh-CN:
+  name: 膨松剂、酵母、面包用、鲜酵母（压缩型）
+  aliases:
+    - 鲜酵母
+    - 压缩酵母
+    - 块状酵母
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较难找到，可前往烘焙专营店或进口食品店购买。
+    - 可用干酵母代替，用量约为鲜酵母的一半。

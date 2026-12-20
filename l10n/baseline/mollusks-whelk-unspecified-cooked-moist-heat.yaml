@@ -1,0 +1,37 @@
+fdc_id: 171984
+slug: mollusks-whelk-unspecified-cooked-moist-heat
+description: Mollusks, whelk, unspecified, cooked, moist heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - whelk
+    - sea snail
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh or frozen whelk at Asian or Italian seafood markets.
+    - Conch is a common substitute in many recipes.
+ja-JP:
+  name: 軟体動物、つぶ貝、種類指定なし、加熱調理（湿熱）
+  aliases:
+    - つぶ貝
+    - ばい貝
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場や魚屋で生または冷凍のものが手に入る。
+    - スーパーでは缶詰や刺身用パックで見かけることもある。
+zh-CN:
+  name: 软体动物，蛾螺，未指明种类，熟制，湿热烹饪
+  aliases:
+    - 海螺
+    - 香螺
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在水产市场或海鲜摊可买到鲜活或冷冻的海螺。
+    - 可用其他大型螺类代替。

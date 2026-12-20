@@ -1,0 +1,36 @@
+fdc_id: 172416
+slug: guinea-hen-meat-and-skin-raw
+description: Guinea hen, meat and skin, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - guinea fowl
+    - guinea hen
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; try a butcher, gourmet grocer, or
+      game-bird supplier.
+    - Order online if no local source carries it.
+ja-JP:
+  name: ホロホロ鳥、肉と皮、生
+  aliases:
+    - ホロホロ鳥
+    - ほろほろ鳥
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではまず扱っておらず、精肉専門店やネット通販で入手するのが現実的です。
+zh-CN:
+  name: 珍珠鸡，肉和皮，生
+  aliases:
+    - 珍珠鸡
+    - 珠鸡
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可在高端生鲜店或电商平台购买。

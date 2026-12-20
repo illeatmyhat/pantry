@@ -1,0 +1,40 @@
+fdc_id: 167931
+slug: pie-crust-deep-dish-frozen-baked-made-with-enriched-flour
+description: Pie crust, deep dish, frozen, baked, made with enriched flour
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - deep dish pie shell
+    - frozen pie crust
+    - deep dish pie crust
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen bakery/dessert aisle near frozen pie shells and puff
+      pastry.
+    - Available both pre-baked and unbaked; this is the pre-baked version, ready
+      to fill.
+ja-JP:
+  name: パイクラスト、ディープディッシュ、冷凍、焼き済み、強化小麦粉使用
+  aliases:
+    - 冷凍パイシェル
+    - ディープディッシュパイクラスト
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで見つかることがあります。
+    - 国内では入手しにくい場合はオンラインショップも検討してください。
+zh-CN:
+  name: 派皮，深盘型，冷冻，已烘焙，使用强化面粉制作
+  aliases:
+    - 冷冻派皮
+    - 深盘派壳
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般超市较少见，可在进口超市或会员制超市的冷冻烘焙区找到。
+    - 也可通过跨境电商平台购买。

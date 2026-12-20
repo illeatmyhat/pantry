@@ -1,0 +1,40 @@
+fdc_id: 171856
+slug: crackers-water-biscuits
+description: Crackers, water biscuits
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - water crackers
+    - water biscuits
+    - plain crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle of most supermarkets.
+    - Often used as a base for cheese boards; also sold in the specialty cheese
+      section.
+ja-JP:
+  name: クラッカー、ウォータービスケット
+  aliases:
+    - ウォータークラッカー
+    - 薄焼きクラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で取り扱いがあります。
+    - チーズコーナー付近に置かれていることもあります。
+zh-CN:
+  name: 饼干，水饼干
+  aliases:
+    - 水饼干
+    - 薄脆饼干
+    - 苏打饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可以找到。
+    - 常用于搭配奶酪，也可在进口食品区找到更多品种。

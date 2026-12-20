@@ -1,0 +1,25 @@
+fdc_id: 170730
+slug: burger-king-double-whopper-with-cheese
+description: BURGER KING, DOUBLE WHOPPER, with cheese
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Double Whopper with Cheese
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at Burger King restaurants.
+ja-JP:
+  name: バーガーキング、ダブルワッパー、チーズ入り
+  aliases:
+    - ダブルワッパーチーズ
+  errand: null
+  notes:
+    - バーガーキングの店舗でのみ購入できるファストフードメニューです。
+zh-CN:
+  name: 汉堡王，双层皇堡，加奶酪
+  aliases:
+    - 双层皇堡芝士
+  errand: null
+  notes:
+    - 这是仅在汉堡王餐厅供应的快餐菜品。

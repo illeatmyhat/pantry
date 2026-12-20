@@ -1,0 +1,42 @@
+fdc_id: 170066
+slug: waterchestnuts-chinese-matai-raw
+description: Waterchestnuts, chinese, (matai), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - water chestnuts
+    - Chinese water chestnuts
+    - matai
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh water chestnuts are sold at Asian grocery stores in the produce
+      section; canned versions are widely available at most supermarkets.
+    - Canned water chestnuts are a convenient substitute if fresh are
+      unavailable.
+ja-JP:
+  name: クワイ（マタイ）、中国産、生
+  aliases:
+    - クワイ
+    - マタイ
+    - シナクワイ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生の中国産クワイはアジア系食材店や一部の百貨店の食料品売り場で入手できます。
+    - 缶詰のクワイはスーパーの輸入食品コーナーで見つかることがあります。
+zh-CN:
+  name: 荸荠（马蹄），中国产，生
+  aliases:
+    - 荸荠
+    - 马蹄
+    - 地栗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜荸荠在大多数超市蔬菜区均有销售，尤其在南方城市更为常见。
+    - 罐装马蹄可在超市罐头区作为替代品购买。

@@ -1,0 +1,35 @@
+fdc_id: 167710
+slug: turkey-drumstick-smoked-cooked-with-skin-bone-removed
+description: Turkey, drumstick, smoked, cooked, with skin, bone removed
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - smoked turkey drumstick
+    - smoked turkey leg
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Often found pre-cooked near the deli or smoked meats case; some stores
+      stock it in the refrigerated meat section.
+ja-JP:
+  name: 七面鳥、ドラムスティック（もも下部）、燻製、調理済み、皮付き、骨取り
+  aliases:
+    - スモークターキーレッグ
+    - ターキーの燻製もも
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入食材店や精肉専門店で扱われることが多い。一般のスーパーでは入手しにくい。
+zh-CN:
+  name: 火鸡，琵琶腿，烟熏，熟制，带皮，去骨
+  aliases:
+    - 烟熏火鸡腿
+    - 熏火鸡腿
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内一般超市少见，多通过进口超市或电商购买。

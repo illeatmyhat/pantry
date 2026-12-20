@@ -1,0 +1,39 @@
+fdc_id: 172672
+slug: bread-cracked-wheat
+description: Bread, cracked-wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cracked wheat bread
+    - whole wheat bread
+    - multigrain bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other whole grain and multigrain loaves.
+    - If unavailable, whole wheat or bulgur wheat bread makes a reasonable
+      substitute.
+ja-JP:
+  name: パン、砕き小麦
+  aliases:
+    - クラックドウィートブレッド
+    - 雑穀パン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店や一部の高級スーパーで取り扱いがあります。
+    - 全粒粉パン（ホールウィートブレッド）で代用できます。
+zh-CN:
+  name: 面包，碎小麦
+  aliases:
+    - 碎麦面包
+    - 全麦面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般超市较少见，可在进口超市或烘焙专卖店找到。
+    - 可用全麦面包代替。

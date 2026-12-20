@@ -1,0 +1,29 @@
+fdc_id: 172033
+slug: fast-foods-english-muffin-with-egg-cheese-and-canadian-bacon
+description: Fast foods, english muffin, with egg, cheese, and canadian bacon
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - egg McMuffin-style sandwich
+    - breakfast sandwich
+  errand: null
+  notes:
+    - This is a fast-food breakfast sandwich; assemble at home from English
+      muffins, eggs, cheese, and Canadian bacon.
+ja-JP:
+  name: ファストフード、イングリッシュマフィン、卵・チーズ・カナディアンベーコン入り
+  aliases:
+    - エッグマフィン
+    - 朝食サンド
+  errand: null
+  notes:
+    - ファストフードの朝食サンドイッチで、店頭では販売されていません。
+zh-CN:
+  name: 快餐，英式麦芬，含鸡蛋、奶酪和加拿大培根
+  aliases:
+    - 满福堡
+    - 早餐三明治
+  errand: null
+  notes:
+    - 这是快餐早餐三明治，零售店不出售成品。

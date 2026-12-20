@@ -1,0 +1,40 @@
+fdc_id: 168911
+slug: spaghetti-spinach-dry
+description: Spaghetti, spinach, dry
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - spinach spaghetti
+    - spinach pasta
+    - green spaghetti
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for it in the pasta aisle alongside other specialty dried pastas.
+    - Regular dried spaghetti is an easy substitute if unavailable.
+ja-JP:
+  name: スパゲッティ、ほうれん草入り、乾燥
+  aliases:
+    - ほうれん草スパゲッティ
+    - ほうれん草パスタ
+    - グリーンスパゲッティ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾麺コーナーのパスタ売り場で取り扱いがあります。
+    - 見つからない場合は輸入食品店やオンラインでも購入できます。
+zh-CN:
+  name: 意大利面，菠菜味，干
+  aliases:
+    - 菠菜意面
+    - 菠菜干面
+    - 菠菜长面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市面条或进口食品区可以找到菠菜意面。
+    - 普通干意大利面可作为替代品。

@@ -1,0 +1,39 @@
+fdc_id: 169968
+slug: broccoli-frozen-chopped-unprepared
+description: Broccoli, frozen, chopped, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen chopped broccoli
+    - chopped broccoli florets
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen vegetables aisle, usually in bags or boxes.
+    - A good substitute for fresh broccoli in cooked dishes; no need to thaw
+      before adding to soups or casseroles.
+ja-JP:
+  name: ブロッコリー、冷凍、刻み、未調理
+  aliases:
+    - 冷凍ブロッコリー（カット）
+    - 冷凍刻みブロッコリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで見つかります。
+    - スープや炒め物に解凍せずそのまま使えます。
+zh-CN:
+  name: 西兰花，冷冻，切碎，未经烹制
+  aliases:
+    - 冷冻西兰花
+    - 速冻花椰菜
+    - 冷冻碎西蓝花
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，通常以袋装或盒装销售。
+    - 可直接替代新鲜西兰花用于炒菜或煲汤，无需提前解冻。

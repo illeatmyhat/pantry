@@ -1,0 +1,34 @@
+fdc_id: 174626
+slug: cereals-quaker-oat-bran-quaker-mother-s-oat-bran-dry
+description: Cereals, QUAKER, Oat Bran, QUAKER/MOTHER'S Oat Bran, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - oat bran
+    - oat bran hot cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle near the oats.
+ja-JP:
+  name: シリアル、QUAKER（クエーカー）、オートブラン、QUAKER/MOTHER'S オートブラン、乾燥
+  aliases:
+    - オートブラン
+    - オーツブラン
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオートミール売り場で扱う。普通のオートミールで代用できる。
+zh-CN:
+  name: 麦片，QUAKER（桂格），燕麦麸，QUAKER/MOTHER'S 燕麦麸，干
+  aliases:
+    - 燕麦麸
+    - 燕麦麸皮
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 进口超市或电商可购，常与燕麦片一同陈列。

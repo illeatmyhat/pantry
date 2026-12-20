@@ -1,0 +1,39 @@
+fdc_id: 170460
+slug: tomato-products-canned-puree-without-salt-added
+description: Tomato products, canned, puree, without salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato puree
+    - tomato puree
+    - unsalted tomato puree
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned tomato aisle alongside crushed and diced tomatoes.
+    - If you can only find salted versions, reduce or omit added salt in your
+      recipe.
+ja-JP:
+  name: トマト加工品、缶詰、ピューレ、食塩無添加
+  aliases:
+    - トマトピューレ（無塩）
+    - 食塩不使用トマトピューレ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト加工品売り場で見つかります。
+    - 食塩添加のものしかない場合は、レシピの塩分量を調整してください。
+zh-CN:
+  name: 番茄制品，罐装，番茄泥，未加盐
+  aliases:
+    - 无盐番茄泥
+    - 番茄泥罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄制品货架上可以找到。
+    - 若只有含盐版本，烹饪时需相应减少食谱中的用盐量。

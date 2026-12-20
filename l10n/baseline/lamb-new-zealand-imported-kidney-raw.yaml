@@ -1,0 +1,39 @@
+fdc_id: 174442
+slug: lamb-new-zealand-imported-kidney-raw
+description: Lamb, New Zealand, imported, kidney, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb kidney
+    - lamb kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Order from a butcher; organ meats like kidney are rarely stocked at
+      ordinary supermarkets.
+    - Beef or veal kidney can substitute in most recipes.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入、腎臓、生
+  aliases:
+    - ラムのキドニー
+    - 羊の腎臓
+    - マメ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国産スーパーではほぼ扱いがなく、精肉専門店か通販での入手が現実的です。
+    - 牛や豚の腎臓で代用できます。
+zh-CN:
+  name: 羊肉，新西兰，进口，肾，生
+  aliases:
+    - 羊腰子
+    - 羊肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可在清真肉铺或专门肉店购买。
+    - 可用牛腰或猪腰代替。

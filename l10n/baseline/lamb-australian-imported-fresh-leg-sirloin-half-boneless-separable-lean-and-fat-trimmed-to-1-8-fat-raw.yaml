@@ -1,0 +1,39 @@
+fdc_id: 174406
+slug: lamb-australian-imported-fresh-leg-sirloin-half-boneless-separable-lean-and-fat-trimmed-to-1-8-fat-raw
+description: Lamb, Australian, imported, fresh, leg, sirloin half, boneless,
+  separable lean and fat, trimmed to 1/8" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb leg sirloin half
+    - boneless lamb leg roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Larger supermarkets and butcher shops carry boneless lamb leg; Australian
+      imported lamb is common in U.S. stores.
+    - If unavailable, ask the butcher to bone and tie a leg portion.
+ja-JP:
+  name: 羊肉、オーストラリア産、輸入、フレッシュ（非塩漬け）、もも肉、サーロイン側、骨なし、赤身と脂身、脂身1/8インチにトリミング、生
+  aliases:
+    - ラムもも肉
+    - ラム肉ブロック
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入食材店や精肉店、大型スーパーの精肉コーナーで入手しやすい。
+    - オーストラリア産ラムは冷凍ブロックで売られることも多い。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），后腿，西冷半块，去骨，瘦肉带肥膘，修整至1/8英寸脂肪，生
+  aliases:
+    - 羊后腿肉
+    - 去骨羊腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 大型超市或进口生鲜区可见澳洲进口羊腿肉，常以冷冻块状出售。
+    - 也可在电商平台购买进口羊肉。

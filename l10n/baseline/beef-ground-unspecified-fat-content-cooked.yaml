@@ -1,0 +1,39 @@
+fdc_id: 172161
+slug: beef-ground-unspecified-fat-content-cooked
+description: Beef, ground, unspecified fat content, cooked
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - ground beef
+    - hamburger meat
+    - ground chuck
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw by fat content (80/20, 85/15, etc.) in the meat case.
+    - Ground turkey or ground pork are common substitutes.
+ja-JP:
+  name: 牛肉、ひき肉、脂肪含有量不明、加熱調理済み
+  aliases:
+    - 牛ひき肉
+    - 牛挽肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで生の状態で販売されています。
+    - 合いびき肉で代用できる場合もあります。
+zh-CN:
+  name: 牛肉，绞碎，脂肪含量不详，已烹制
+  aliases:
+    - 牛肉馅
+    - 牛肉末
+    - 绞牛肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区以生肉形式出售。
+    - 可用猪肉馅替代。

@@ -1,0 +1,40 @@
+fdc_id: 171161
+slug: soup-vegetarian-vegetable-canned-condensed
+description: Soup, vegetarian vegetable, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - vegetarian vegetable soup
+    - canned vegetable soup
+    - condensed vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; dilute with one can of water before
+      serving.
+    - A vegan-friendly option; use vegetable broth instead of water for richer
+      flavor.
+ja-JP:
+  name: スープ、ベジタリアン野菜、缶詰、濃縮タイプ
+  aliases:
+    - 野菜スープ缶
+    - ベジタリアンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では同様の野菜コンソメスープ缶で代用できます。
+zh-CN:
+  name: 汤，素食蔬菜汤，罐装，浓缩型
+  aliases:
+    - 素菜汤罐头
+    - 浓缩蔬菜汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到此类产品。
+    - 国内普通超市可用蔬菜浓汤宝或自制蔬菜高汤代替。

@@ -1,0 +1,32 @@
+fdc_id: 174166
+slug: beverages-v8-splash-juice-drinks-orange-pineapple
+description: Beverages, V8 SPLASH Juice Drinks, Orange Pineapple
+category: Beverages
+brand: V8 SPLASH
+en-US:
+  aliases:
+    - V8 Splash Orange Pineapple
+    - orange pineapple juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle with other bottled juice drinks.
+ja-JP:
+  name: 飲料、V8 SPLASH ジュースドリンク、オレンジパイナップル
+  aliases:
+    - オレンジパイナップルジュースドリンク
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本ではほとんど流通しておらず、輸入品として通販で探す必要がある。
+zh-CN:
+  name: 饮料、V8 SPLASH 果汁饮料、橙子菠萝味
+  aliases:
+    - 橙菠萝果汁饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内商超少见，多需通过进口商品渠道或跨境电商购买。

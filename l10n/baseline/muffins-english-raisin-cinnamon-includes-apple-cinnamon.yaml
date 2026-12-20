@@ -1,0 +1,38 @@
+fdc_id: 174997
+slug: muffins-english-raisin-cinnamon-includes-apple-cinnamon
+description: Muffins, English, raisin-cinnamon (includes apple-cinnamon)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - raisin cinnamon English muffin
+    - apple cinnamon English muffin
+    - cinnamon raisin English muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle near other English muffins and bagels.
+    - Most major supermarkets carry several flavors; look for them pre-sliced in
+      bags.
+ja-JP:
+  name: マフィン・イングリッシュ、レーズンシナモン（アップルシナモンを含む）
+  aliases:
+    - イングリッシュマフィン（レーズンシナモン）
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内の一般的なスーパーではプレーンのイングリッシュマフィンも入手しにくいことがあるため、専門店やオンラインも検討してください。
+zh-CN:
+  name: 英式松饼，葡萄干肉桂味（含苹果肉桂味）
+  aliases:
+    - 葡萄干肉桂英式玛芬
+    - 肉桂葡萄干英式松饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 在进口超市或山姆会员店等大型连锁店的烘焙区可能有售。
+    - 普通超市较难找到，建议前往进口食品专区或通过跨境电商购买。

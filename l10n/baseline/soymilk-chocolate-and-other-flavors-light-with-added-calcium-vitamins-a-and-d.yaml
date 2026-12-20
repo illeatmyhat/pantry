@@ -1,0 +1,43 @@
+fdc_id: 173767
+slug: soymilk-chocolate-and-other-flavors-light-with-added-calcium-vitamins-a-and-d
+description: Soymilk, chocolate and other flavors, light, with added calcium,
+  vitamins A and D
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - light flavored soy milk
+    - chocolate soy milk
+    - calcium-fortified soy milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or plant-based milk section, and sometimes
+      in shelf-stable cartons in the natural foods or beverage aisle.
+    - A reduced-calorie alternative to regular soymilk; can substitute for
+      regular light soy milk in most recipes.
+ja-JP:
+  name: 豆乳、チョコレートおよびその他のフレーバー、ライト、カルシウム・ビタミンA・D添加
+  aliases:
+    - 調製豆乳（フレーバー）
+    - チョコレート豆乳
+    - 低カロリー豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳・大豆製品コーナーまたは飲料コーナーで見つかります。
+    - カルシウムやビタミンが添加されたフレーバー豆乳は、健康食品売り場にもあります。
+zh-CN:
+  name: 豆浆，巧克力及其他口味，低脂型，添加钙、维生素A和D
+  aliases:
+    - 口味豆浆
+    - 巧克力豆浆
+    - 低脂豆浆
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区或饮料区可找到，常见纸盒或瓶装。
+    - 低脂型豆浆热量较低，适合控制热量摄入的人群。

@@ -1,0 +1,39 @@
+fdc_id: 170533
+slug: squash-summer-scallop-cooked-boiled-drained-with-salt
+description: Squash, summer, scallop, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - patty pan squash
+    - scallop squash
+    - UFO squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for patty pan squash in the produce section, especially at farmers
+      markets in summer.
+    - Zucchini or yellow summer squash can substitute in most recipes.
+ja-JP:
+  name: 夏カボチャ、スカラップ（パティパン）、調理済み、茹でて水を切ったもの、塩味付き
+  aliases:
+    - パティパンスクワッシュ
+    - 花形ズッキーニ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの野菜売り場で見かけることがあります。
+    - ズッキーニで代用できます。
+zh-CN:
+  name: 夏南瓜，碟形南瓜，熟制，沸水煮后沥干，加盐
+  aliases:
+    - 飞碟南瓜
+    - 碟形西葫芦
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 碟形南瓜在普通超市较少见，可在进口超市或农贸市场寻找。
+    - 可用普通西葫芦代替。

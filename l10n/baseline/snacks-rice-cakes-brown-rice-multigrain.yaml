@@ -1,0 +1,42 @@
+fdc_id: 169680
+slug: snacks-rice-cakes-brown-rice-multigrain
+description: Snacks, rice cakes, brown rice, multigrain
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - multigrain rice cakes
+    - brown rice multigrain cakes
+    - rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snacks aisle, often near popcorn cakes and other light
+      snacks.
+    - Common plain brown rice or corn cakes can substitute if multigrain
+      varieties are unavailable.
+ja-JP:
+  name: スナック、ライスケーキ、玄米、マルチグレイン（雑穀）
+  aliases:
+    - マルチグレインライスケーキ
+    - 雑穀玄米せんべい
+    - 玄米ケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - お菓子・スナックコーナーや健康食品コーナーで取り扱いがあります。
+    - 見当たらない場合は輸入食品店やオンラインショップでも購入可能です。
+zh-CN:
+  name: 零食，糙米饼，多谷物
+  aliases:
+    - 杂粮米饼
+    - 糙米米饼
+    - 多谷物米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或健康食品区可以找到。
+    - 若无多谷物款，可用普通糙米饼或玉米米饼替代。

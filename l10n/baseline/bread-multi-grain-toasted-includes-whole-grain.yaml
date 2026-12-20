@@ -1,0 +1,42 @@
+fdc_id: 174914
+slug: bread-multi-grain-toasted-includes-whole-grain
+description: Bread, multi-grain, toasted (includes whole-grain)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - multigrain bread
+    - whole grain bread
+    - multigrain toast
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; look for loaves labeled multigrain or whole
+      grain.
+    - Whole wheat or sprouted grain bread can substitute if multigrain is
+      unavailable.
+ja-JP:
+  name: パン、マルチグレイン（雑穀）、トースト済み（全粒穀物を含む）
+  aliases:
+    - マルチグレインパン
+    - 雑穀パン
+    - 全粒粉パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場で「雑穀パン」や「マルチグレインパン」として販売されています。
+    - 全粒粉パンや全粒穀物パンで代用できます。
+zh-CN:
+  name: 面包，多谷物，烤制（含全谷物）
+  aliases:
+    - 杂粮面包
+    - 多谷物面包
+    - 全谷物面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架可找到杂粮面包或全谷物面包。
+    - 全麦面包可作为替代品。

@@ -1,0 +1,38 @@
+fdc_id: 170559
+slug: seeds-safflower-seed-meal-partially-defatted
+description: Seeds, safflower seed meal, partially defatted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - safflower meal
+    - defatted safflower seed meal
+  errand:
+    store: online
+    section: baking
+  notes:
+    - Partially defatted safflower seed meal is a niche product rarely found in
+      stores; order from specialty grain or health food suppliers online.
+    - Can sometimes substitute with other partially defatted seed meals like
+      sunflower seed meal in baking applications.
+ja-JP:
+  name: 種子類、サフラワー種子粉末、部分脱脂
+  aliases:
+    - サフラワーシードミール
+    - 紅花種子粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 部分脱脂サフラワーシードミールは国内での流通がほとんどなく、海外通販や自然食品の専門サイトでの購入が現実的です。
+zh-CN:
+  name: 种子类，红花籽粉，部分脱脂
+  aliases:
+    - 红花籽粕
+    - 脱脂红花籽粉
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 部分脱脂红花籽粉在国内超市基本无售，建议通过跨境电商或专业健康食品平台购买。
+    - 可在烘焙配方中以葵花籽粕等其他部分脱脂种子粉替代。

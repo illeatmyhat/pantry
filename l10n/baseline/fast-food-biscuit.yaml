@@ -1,0 +1,26 @@
+fdc_id: 170302
+slug: fast-food-biscuit
+description: Fast food, biscuit
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fast food biscuit
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product. For a similar product
+      at the store, look for refrigerated canned biscuit dough in the dairy
+      section or frozen biscuits.
+ja-JP:
+  name: ファストフード、ビスケット
+  aliases: []
+  errand: null
+  notes:
+    - これはファストフード店のメニュー品で、小売販売されていません。
+zh-CN:
+  name: 快餐，比司吉（美式松饼面包）
+  aliases:
+    - 美式比司吉
+  errand: null
+  notes:
+    - 这是快餐店的食品，零售店不出售；如需类似产品可在进口超市冷冻区找比司吉面团。

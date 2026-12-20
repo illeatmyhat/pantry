@@ -1,0 +1,40 @@
+fdc_id: 171673
+slug: cereals-corn-grits-yellow-regular-quick-enriched-cooked-with-water-with-salt
+description: Cereals, corn grits, yellow, regular, quick, enriched, cooked with
+  water, with salt
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - yellow corn grits
+    - quick grits
+    - hominy grits
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Find dry corn grits in the cereal or hot cereal aisle; cook with water
+      according to package directions.
+    - "Common substitute: polenta or yellow cornmeal for a similar corn flavor
+      and texture."
+ja-JP:
+  name: コーングリッツ（黄色）、レギュラー・クイックタイプ、強化、水で塩を加えて調理済み
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで乾燥グリッツを探すと見つかりやすいです。
+    - 代替品としてポレンタ用コーングリッツが使えることがあります。
+zh-CN:
+  name: 玉米粗粉（黄色），普通/快熟型，强化，加盐水煮熟
+  aliases:
+    - 玉米糁
+    - 黄玉米糊
+    - 速熟玉米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在粮油区或杂粮区可找到干燥玉米粗粉，按包装说明加盐水煮制即可。
+    - 可用粗玉米面或玉米糁代替，风味相近。

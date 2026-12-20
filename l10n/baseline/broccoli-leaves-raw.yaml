@@ -1,0 +1,38 @@
+fdc_id: 169329
+slug: broccoli-leaves-raw
+description: Broccoli, leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - broccoli leaves
+    - broccoli greens
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Broccoli leaves are rarely stocked at mainstream supermarkets; look for
+      them at farmers markets or specialty produce shops.
+    - Kale or collard greens are common substitutes if unavailable.
+ja-JP:
+  name: ブロッコリー、葉、生
+  aliases:
+    - ブロッコリーの葉
+    - ブロッコリーリーフ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではほとんど見かけないため、農産物専門店やファーマーズマーケットで探すとよいでしょう。
+    - 代替品としてケールや小松菜が使えます。
+zh-CN:
+  name: 西蓝花、叶片、生
+  aliases:
+    - 西蓝花叶
+    - 花椰菜叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少单独销售西蓝花叶，可在农贸市场或有机蔬菜店寻找。
+    - 可用羽衣甘蓝或油菜叶代替。

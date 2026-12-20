@@ -1,0 +1,37 @@
+fdc_id: 169699
+slug: couscous-dry
+description: Couscous, dry
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - couscous
+    - dry couscous
+    - uncooked couscous
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta or grains aisle of most supermarkets.
+    - Whole wheat versions are also widely available.
+ja-JP:
+  name: クスクス、乾燥
+  aliases:
+    - クスクス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで取り扱いがあります。
+    - オンラインでも購入可能です。
+zh-CN:
+  name: 库斯库斯，干
+  aliases:
+    - 古斯古斯
+    - 北非小米
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市的进口食品区或进口超市可以找到。
+    - 也可通过跨境电商购买。

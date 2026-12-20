@@ -1,0 +1,40 @@
+fdc_id: 168109
+slug: salad-dressing-coleslaw-reduced-fat
+description: Salad Dressing, coleslaw, reduced fat
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - coleslaw dressing
+    - low-fat coleslaw dressing
+    - reduced fat slaw dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near other salad dressings and condiments in most supermarkets.
+    - Can substitute with a mix of light mayonnaise, vinegar, and a touch of
+      sugar.
+ja-JP:
+  name: サラダドレッシング、コールスロー用、低脂肪
+  aliases:
+    - コールスロードレッシング
+    - 減脂肪コールスロードレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - コールスロー専用ドレッシングは輸入食品店やオンラインで見つかることが多いです。
+    - マヨネーズ、酢、砂糖を混ぜて代用することができます。
+zh-CN:
+  name: 沙拉酱，凉拌卷心菜用，低脂
+  aliases:
+    - 卷心菜沙拉酱
+    - 低脂沙拉酱
+    - 低脂凉拌菜酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类酱料在进口超市或跨境电商平台较易找到。
+    - 可用低脂蛋黄酱加醋和少许糖自制替代。

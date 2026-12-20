@@ -1,0 +1,38 @@
+fdc_id: 173870
+slug: liver-sausage-liverwurst-pork
+description: Liver sausage, liverwurst, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - liverwurst
+    - liver sausage
+    - braunschweiger
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the deli case or packaged lunch meat section.
+    - German-style markets carry a wider selection.
+ja-JP:
+  name: レバーソーセージ、レバーヴルスト、豚肉
+  aliases:
+    - レバーソーセージ
+    - レバーヴルスト
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下の精肉・ハムコーナーで扱うことが多い。
+    - 一般スーパーでは見つかりにくいため輸入食品店を確認するとよい。
+zh-CN:
+  name: 肝肠（肝泥香肠），猪肉
+  aliases:
+    - 肝肠
+    - 猪肝肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的冷藏火腿肠区。
+    - 普通超市较少销售，可在进口食品店或线上购买。

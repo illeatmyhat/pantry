@@ -1,0 +1,37 @@
+fdc_id: 175162
+slug: fish-wolffish-atlantic-raw
+description: Fish, wolffish, Atlantic, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - wolffish
+    - ocean catfish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold as fresh or frozen fillets at well-stocked fish counters; often
+      labeled ocean catfish.
+    - Cod, halibut, or monkfish make good substitutes.
+ja-JP:
+  name: 魚、オオカミウオ、大西洋産、生
+  aliases:
+    - オオカミウオ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 国内ではほとんど流通せず、専門店や輸入業者経由になることが多い。
+    - タラやアンコウなど身のしっかりした白身魚で代用できる。
+zh-CN:
+  name: 鱼、狼鱼、大西洋、生
+  aliases:
+    - 狼鱼
+    - 海鲶鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内市场少见，多需通过进口或电商购买。
+    - 可用鳕鱼或鮟鱇鱼等肉质紧实的白身鱼替代。

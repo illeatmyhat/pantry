@@ -1,0 +1,38 @@
+fdc_id: 171186
+slug: sauce-hot-chile-sriracha
+description: Sauce, hot chile, sriracha
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - sriracha
+    - sriracha sauce
+    - hot chili sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle, often near hot sauces and Asian sauces.
+    - Also stocked in the international foods aisle in some supermarkets.
+ja-JP:
+  name: ソース、ホットチリ、スリラチャ
+  aliases:
+    - スリラチャソース
+    - シラチャーソース
+    - チリソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーやエスニック食品コーナーで見つかります。
+zh-CN:
+  name: 酱汁，辣椒酱，是拉差
+  aliases:
+    - 是拉差辣椒酱
+    - 是拉差酱
+    - 甜辣椒酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品货架或进口食品区均可找到。

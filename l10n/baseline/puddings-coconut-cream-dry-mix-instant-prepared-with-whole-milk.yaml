@@ -1,0 +1,40 @@
+fdc_id: 168827
+slug: puddings-coconut-cream-dry-mix-instant-prepared-with-whole-milk
+description: Puddings, coconut cream, dry mix, instant, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - coconut cream pudding
+    - instant coconut pudding
+    - coconut pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find the dry instant pudding mix in the baking or dessert aisle; prepare
+      at home with whole milk.
+    - Coconut cream and vanilla or white chocolate pudding mixes can serve as
+      substitutes.
+ja-JP:
+  name: プディング、ココナッツクリーム、ドライミックス、インスタント、全乳で調製したもの
+  aliases:
+    - ココナッツクリームプディングミックス
+    - インスタントプディング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。
+    - バニラ風味のインスタントプディングミックスで代用できる場合があります。
+zh-CN:
+  name: 布丁、椰奶油、干混合料、即溶型、用全脂牛奶调制
+  aliases:
+    - 椰奶油布丁粉
+    - 即溶椰香布丁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型超市或进口食品店的进口区可能有售，也可通过跨境电商购买。
+    - 可用椰子口味果冻粉或自制椰奶布丁代替。

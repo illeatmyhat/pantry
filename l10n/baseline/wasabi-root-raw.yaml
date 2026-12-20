@@ -1,0 +1,38 @@
+fdc_id: 168583
+slug: wasabi-root-raw
+description: Wasabi, root, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fresh wasabi root
+    - wasabi rhizome
+    - hon-wasabi
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh wasabi root is rare and expensive; look for it at Japanese grocery
+      stores or upscale Asian markets. Powdered or tube wasabi paste is far more
+      common at regular supermarkets as a substitute.
+ja-JP:
+  name: わさび、根茎、生
+  aliases:
+    - 本わさび
+    - わさびの根
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーや道の駅などで見つかることがあります。すりおろして薬味として使用します。
+zh-CN:
+  name: 山葵，根茎，生
+  aliases:
+    - 鲜山葵根
+    - 本山葵
+    - 芥末根
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜山葵根在国内较为少见，可在日式食材专卖店或进口超市找到。日常替代品可选用管装山葵酱或芥末粉。

@@ -1,0 +1,39 @@
+fdc_id: 174306
+slug: yardlong-beans-mature-seeds-cooked-boiled-with-salt
+description: Yardlong beans, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - asparagus bean
+    - Chinese long bean
+    - yard-long bean
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Mature dried yardlong beans (also called asparagus beans) are most
+      reliably found at Asian grocery stores. Black-eyed peas or cowpeas are
+      close substitutes since yardlong beans are in the same family.
+ja-JP:
+  name: ジュウロクササゲ、完熟種子、調理済み、塩ゆで
+  aliases:
+    - ジュウロクインゲン
+    - 十六ササゲ
+    - ロングビーン
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 乾燥した完熟種子はアジア系食材店や輸入食材店で取り扱いがあります。代替品としてはサヤインゲンの豆や黒目豆が使えます。
+zh-CN:
+  name: 豇豆，成熟种子，烹饪，水煮加盐
+  aliases:
+    - 豇豆
+    - 长豆角（干豆）
+    - 饭豇豆
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 干豇豆在超市杂粮/干货区通常有售。可用红豆或黑眼豆代替。

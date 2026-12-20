@@ -1,0 +1,37 @@
+fdc_id: 169623
+slug: candies-reese-s-bites
+description: Candies, REESE'S BITES
+category: Sweets
+brand: REESE'S
+en-US:
+  aliases:
+    - Reese's Bites
+    - Reese's Peanut Butter Bites
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle; this specific discontinued item may be hard to
+      find, so standard Reese's cups are the usual substitute.
+ja-JP:
+  name: キャンディ、リーセス・バイツ
+  aliases:
+    - リーセス
+    - ピーナッツバターチョコ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や大型スーパーの輸入食品コーナーで扱うことがある。
+    - 入手が難しい場合はオンライン購入が確実。
+zh-CN:
+  name: 糖果，REESE'S（瑞氏）花生酱巧克力豆
+  aliases:
+    - 瑞氏花生酱巧克力
+    - Reese's糖果
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口超市或跨境电商购买。
+    - 进口食品区偶有瑞氏花生酱杯等同类产品可替代。

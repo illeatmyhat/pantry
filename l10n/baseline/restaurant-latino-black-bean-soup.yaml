@@ -1,0 +1,30 @@
+fdc_id: 168068
+slug: restaurant-latino-black-bean-soup
+description: Restaurant, Latino, black bean soup
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - black bean soup
+  errand: null
+  notes:
+    - This is a restaurant menu item, not a retail product.
+    - Canned or dried black beans for making your own soup are sold in the
+      canned or pasta_rice aisle.
+ja-JP:
+  name: レストラン、ラテン系、ブラックビーンスープ
+  aliases:
+    - ブラックビーンスープ
+    - 黒豆のスープ
+  errand: null
+  notes:
+    - これはレストランのメニュー品であり、小売商品ではありません。
+    - 自作する場合の黒豆（缶詰や乾燥）は輸入食品店などで入手できます。
+zh-CN:
+  name: 餐厅食品、拉丁风味、黑豆汤
+  aliases:
+    - 黑豆汤
+  errand: null
+  notes:
+    - 这是餐厅菜品，并非零售商品。
+    - 若想自制，可购买罐装或干黑豆，通常在罐头或粮油区。

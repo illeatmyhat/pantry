@@ -1,0 +1,41 @@
+fdc_id: 168578
+slug: peppers-hungarian-raw
+description: Peppers, hungarian, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Hungarian wax pepper
+    - banana pepper
+    - yellow wax pepper
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the produce section alongside other fresh peppers; also
+      available pickled in jars in the condiments aisle.
+    - If fresh are unavailable, banana peppers or mild yellow wax peppers are
+      close substitutes.
+ja-JP:
+  name: ピーマン、ハンガリー産、生
+  aliases:
+    - ハンガリアンワックスペッパー
+    - バナナペッパー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで見つかることがあります。
+    - 代替品としてはししとうや甘長とうがらしが近い風味です。
+zh-CN:
+  name: 辣椒，匈牙利蜡椒，生
+  aliases:
+    - 匈牙利蜡椒
+    - 香蕉椒
+    - 黄蜡椒
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般大型超市较难找到，可前往进口超市或会员制商店的蔬菜区查找。
+    - 若买不到，可用普通甜椒或糟辣椒代替。

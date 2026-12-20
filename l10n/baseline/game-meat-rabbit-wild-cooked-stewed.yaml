@@ -1,0 +1,37 @@
+fdc_id: 174348
+slug: game-meat-rabbit-wild-cooked-stewed
+description: Game meat, rabbit, wild, cooked, stewed
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - wild rabbit
+    - rabbit meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Wild rabbit is rarely sold in ordinary supermarkets; check a butcher shop
+      or game/specialty meat supplier.
+    - Farmed rabbit is a more common substitute.
+ja-JP:
+  name: ジビエ肉、ウサギ、野生、調理済み、煮込み
+  aliases:
+    - 野ウサギ肉
+    - ウサギ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 野生のウサギ肉は一般のスーパーではほぼ扱いがなく、ジビエ専門店や通販で入手するのが現実的です。
+zh-CN:
+  name: 野味肉，兔肉，野生，熟制，炖
+  aliases:
+    - 野兔肉
+    - 兔肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 野生兔肉普通超市基本不售，可在专门的野味店或电商平台购买。
+    - 家养兔肉是更易购得的替代品。

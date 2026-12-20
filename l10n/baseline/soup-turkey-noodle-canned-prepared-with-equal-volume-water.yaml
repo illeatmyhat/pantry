@@ -1,0 +1,38 @@
+fdc_id: 174562
+slug: soup-turkey-noodle-canned-prepared-with-equal-volume-water
+description: Soup, turkey noodle, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - turkey noodle soup
+    - canned turkey noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle alongside other condensed soups; prepare
+      by mixing with an equal volume of water as directed on the can.
+    - Chicken noodle soup is a widely available substitute if turkey noodle is
+      hard to find.
+ja-JP:
+  name: スープ、ターキーヌードル、缶詰、同量の水で希釈調理済み
+  aliases:
+    - ターキーヌードルスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - チキンヌードルスープで代用できます。
+zh-CN:
+  name: 汤，火鸡面条汤，罐装，加等量水调制
+  aliases:
+    - 火鸡面条汤
+    - 罐装火鸡汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，国内普通超市较少见。
+    - 可用鸡肉面条汤罐头代替。

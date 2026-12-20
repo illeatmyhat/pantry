@@ -1,0 +1,37 @@
+fdc_id: 167728
+slug: babyfood-rice-and-apples-dry
+description: Babyfood, rice and apples, dry
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby rice cereal with apples
+    - infant rice and apple cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near infant cereals.
+    - Mix with breast milk, formula, or water before serving.
+ja-JP:
+  name: ベビーフード、米とりんご、乾燥
+  aliases:
+    - ベビーライスシリアル
+    - 乳児用米粉(りんご入り)
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品・離乳食コーナーで探してください。
+    - 国内では米のおかゆ(おかゆの素)で代用されることが多いです。
+zh-CN:
+  name: 婴儿食品、大米与苹果、干粉
+  aliases:
+    - 婴儿米粉(苹果味)
+    - 宝宝米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区或婴儿辅食货架查找。
+    - 用温水、母乳或配方奶冲调后食用。

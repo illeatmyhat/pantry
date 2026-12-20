@@ -1,0 +1,37 @@
+fdc_id: 174565
+slug: soup-vegetable-beef-canned-prepared-with-equal-volume-water
+description: Soup, vegetable beef, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - vegetable beef soup
+    - canned vegetable beef soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal amount of water before
+      heating.
+    - Condensed canned soup — do not confuse with ready-to-serve varieties that
+      require no dilution.
+ja-JP:
+  name: スープ、野菜ビーフ、缶詰、同量の水で調製済み
+  aliases:
+    - 野菜ビーフスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で見つかることが多いです。
+    - 水で薄めて使う濃縮タイプの缶詰スープです。
+zh-CN:
+  name: 汤，蔬菜牛肉味，罐装，加等量水调制
+  aliases:
+    - 蔬菜牛肉汤罐头
+    - 浓缩蔬菜牛肉汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到此类浓缩汤罐头，按1:1加水加热即可食用。

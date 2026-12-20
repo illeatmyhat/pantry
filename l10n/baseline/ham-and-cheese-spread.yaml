@@ -1,0 +1,32 @@
+fdc_id: 171629
+slug: ham-and-cheese-spread
+description: Ham and cheese spread
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - ham and cheese spread
+    - ham salad spread
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the refrigerated deli case near lunch meats and prepared spreads.
+ja-JP:
+  name: ハムとチーズのスプレッド
+  aliases:
+    - ハムチーズスプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般スーパーでは扱いが少なく、輸入食材店で探すとよい。
+zh-CN:
+  name: 火腿芝士酱
+  aliases:
+    - 火腿奶酪酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市少见，可在进口超市或跨境电商寻找。

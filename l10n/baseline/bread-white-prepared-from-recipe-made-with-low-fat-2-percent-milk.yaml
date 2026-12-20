@@ -1,0 +1,39 @@
+fdc_id: 174927
+slug: bread-white-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: Bread, white, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - homemade white bread
+    - white bread from scratch
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - This is a home-baked loaf; buy bread flour and active dry yeast in the
+      baking aisle to make it yourself.
+    - Pre-made white bread is widely available in the bread aisle if you prefer
+      not to bake.
+ja-JP:
+  name: 白パン、レシピから手作り、低脂肪（2%）牛乳使用
+  aliases:
+    - 手作り白パン
+    - 自家製食パン
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 家庭で焼くパンのレシピです。強力粉やイーストはスーパーの製菓・製パン材料コーナーで購入できます。
+    - 市販の食パンで代用することも可能です。
+zh-CN:
+  name: 白面包，按食谱自制，使用低脂（2%）牛奶
+  aliases:
+    - 自制白面包
+    - 家庭烘焙白面包
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 此为家庭自制面包，所需高筋面粉、酵母等材料可在超市粮油区购买。
+    - 若不自制，可在超市烘焙区购买成品白面包代替。

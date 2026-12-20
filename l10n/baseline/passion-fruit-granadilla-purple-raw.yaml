@@ -1,0 +1,42 @@
+fdc_id: 169108
+slug: passion-fruit-granadilla-purple-raw
+description: Passion-fruit, (granadilla), purple, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - passion fruit
+    - purple passion fruit
+    - granadilla
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for passion fruit in the produce section, often near other tropical
+      fruits; availability is best at larger supermarkets and Latin or Asian
+      markets.
+    - Choose fruits that are heavy and slightly wrinkled — wrinkling indicates
+      ripeness.
+ja-JP:
+  name: パッションフルーツ（グラナディラ）、紫色、生
+  aliases:
+    - パッションフルーツ
+    - グラナディラ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 国産品は沖縄産が中心で、夏季に一部スーパーや輸入食材店で扱われることがあります。
+    - 皮が少しシワシワになったものが食べ頃のサインです。
+zh-CN:
+  name: 百香果（鸡蛋果），紫色，生
+  aliases:
+    - 百香果
+    - 鸡蛋果
+    - 西番莲果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市水果区通常有售，夏秋季为盛产期，广西、云南等产区货源丰富。
+    - 表皮出现皱褶时风味最浓郁，是成熟的标志。

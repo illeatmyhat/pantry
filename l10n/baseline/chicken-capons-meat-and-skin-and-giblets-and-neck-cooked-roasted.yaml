@@ -1,0 +1,38 @@
+fdc_id: 172407
+slug: chicken-capons-meat-and-skin-and-giblets-and-neck-cooked-roasted
+description: Chicken, capons, meat and skin and giblets and neck, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - capon
+    - roasting chicken
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Capons are a specialty poultry item; order from a butcher or look near
+      holiday roasting birds.
+    - A regular roasting chicken is the everyday substitute.
+ja-JP:
+  name: 鶏肉、去勢雄鶏（カポン）、肉・皮・内臓・首、加熱調理、ロースト
+  aliases:
+    - カポン
+    - 去勢鶏
+  errand:
+    store: online
+    section: meat
+  notes:
+    - カポンは日本では一般的でなく、通販や専門精肉店での取り寄せが現実的です。
+    - 通常のローストチキン用丸鶏が代用になります。
+zh-CN:
+  name: 鸡肉，阉鸡，肉、皮、内脏及颈，熟，烤
+  aliases:
+    - 阉鸡
+    - 太监鸡
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 阉鸡较为少见，多需网购或在专门禽肉店预订。
+    - 可用普通整鸡（适合烤制的童子鸡或三黄鸡）替代。

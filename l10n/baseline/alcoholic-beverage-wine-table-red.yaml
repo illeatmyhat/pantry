@@ -1,0 +1,40 @@
+fdc_id: 173190
+slug: alcoholic-beverage-wine-table-red
+description: Alcoholic beverage, wine, table, red
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - red wine
+    - table wine
+    - dry red wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets; look for bottles labeled
+      'table wine' or simply 'red wine'.
+    - Common varieties include Cabernet Sauvignon, Merlot, and Pinot Noir.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤
+  aliases:
+    - 赤ワイン
+    - テーブルワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのお酒売り場で購入できます。
+    - カベルネ・ソーヴィニヨンやメルローなど手頃な価格の赤ワインが多数揃っています。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、红葡萄酒
+  aliases:
+    - 红酒
+    - 红葡萄酒
+    - 餐酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 各大超市均有销售，通常位于酒水专区。
+    - 常见品种有赤霞珠、梅洛等，价格区间较宽。

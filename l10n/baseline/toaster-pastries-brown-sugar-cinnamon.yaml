@@ -1,0 +1,41 @@
+fdc_id: 172801
+slug: toaster-pastries-brown-sugar-cinnamon
+description: Toaster pastries, brown-sugar-cinnamon
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toaster strudel
+    - pop tart
+    - breakfast pastry
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread or breakfast aisle near other toaster pastries and
+      breakfast items.
+    - Many supermarkets stock multiple varieties; look for brown sugar cinnamon
+      near similar flavors.
+ja-JP:
+  name: トースタースナック菓子（ブラウンシュガーシナモン味）
+  aliases:
+    - ポップタルト
+    - トースター菓子パン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品が少ないため、オンライン通販でも入手可能です。
+zh-CN:
+  name: 烤面包机夹心派，红糖肉桂味
+  aliases:
+    - 夹心派
+    - 早餐派
+    - 波普挞
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到类似产品。
+    - 也可通过跨境电商平台购买。

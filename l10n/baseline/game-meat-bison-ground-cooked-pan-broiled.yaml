@@ -1,0 +1,38 @@
+fdc_id: 174422
+slug: game-meat-bison-ground-cooked-pan-broiled
+description: Game meat, bison, ground, cooked, pan-broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - ground bison
+    - bison burger meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Some larger supermarkets stock ground bison near the beef; otherwise check
+      a butcher or natural-foods grocer.
+    - Ground beef is the easy substitute.
+ja-JP:
+  name: ジビエ肉、バイソン、挽き肉、加熱調理済み、フライパン焼き
+  aliases:
+    - バイソン挽き肉
+    - バッファロー挽き肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - バイソン肉は一般的なスーパーではほぼ扱いがなく、輸入精肉の通販が現実的です。
+    - 入手できない場合は牛挽き肉で代用できます。
+zh-CN:
+  name: 野味肉、野牛（美洲野牛）、肉糜、熟、平底锅煎
+  aliases:
+    - 野牛肉馅
+    - 美洲野牛绞肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内普通超市基本不售野牛肉，多通过进口生鲜电商购买。
+    - 买不到时可用牛肉馅替代。

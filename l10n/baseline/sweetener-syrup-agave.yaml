@@ -1,0 +1,42 @@
+fdc_id: 170277
+slug: sweetener-syrup-agave
+description: Sweetener, syrup, agave
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - agave syrup
+    - agave nectar
+    - blue agave syrup
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking or natural foods aisle alongside honey and
+      maple syrup.
+    - Can substitute 1:1 for honey or use about ¾ the amount in place of sugar
+      in recipes.
+ja-JP:
+  name: 甘味料、シロップ、アガベ
+  aliases:
+    - アガベシロップ
+    - アガベネクター
+    - 竜舌蘭シロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。
+    - はちみつの代替として同量で使用できます。
+zh-CN:
+  name: 甜味剂、糖浆、龙舌兰
+  aliases:
+    - 龙舌兰糖浆
+    - 龙舌兰蜜
+    - agave糖浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或健康食品店可以找到，也可通过跨境电商购买。
+    - 可作为蜂蜜的替代品，用量相同，或替代白糖时用量约减少四分之一。

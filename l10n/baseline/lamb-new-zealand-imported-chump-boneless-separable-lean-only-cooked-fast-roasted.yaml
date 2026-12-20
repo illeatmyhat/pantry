@@ -1,0 +1,39 @@
+fdc_id: 172612
+slug: lamb-new-zealand-imported-chump-boneless-separable-lean-only-cooked-fast-roasted
+description: Lamb, New Zealand, imported, chump, boneless, separable lean only,
+  cooked, fast roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb chump
+    - boneless lamb chump
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb chump (the rump cut) is uncommon in US supermarkets; ask a butcher or
+      look for imported New Zealand lamb.
+    - Substitute lamb leg or loin if chump is unavailable.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、チャンプ（尻肉）、骨なし、赤身のみ、加熱調理済み、高温ロースト
+  aliases:
+    - ラムチャンプ
+    - ラム尻肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ニュージーランド産ラムは輸入食材店や大型スーパーの精肉売り場で扱うことがある。
+    - チャンプ（尻肉）が手に入らない場合はラムもも肉やロースで代用できる。
+zh-CN:
+  name: 羊肉，新西兰，进口，臀肉（chump），去骨，仅瘦肉部分，烹熟，高温烤制
+  aliases:
+    - 羊臀肉
+    - 去骨羊臀肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 新西兰进口羊肉多见于进口超市或大型卖场的冷鲜肉区。
+    - 买不到臀肉时可用羊腿肉或羊里脊代替。

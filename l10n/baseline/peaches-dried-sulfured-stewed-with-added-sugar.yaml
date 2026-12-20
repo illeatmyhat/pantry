@@ -1,0 +1,38 @@
+fdc_id: 169115
+slug: peaches-dried-sulfured-stewed-with-added-sugar
+description: Peaches, dried, sulfured, stewed, with added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried peaches
+    - cooked dried peaches
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for sulfured dried peaches in the bulk foods or dried fruit aisle;
+      they have a brighter color than unsulfured varieties.
+    - To prepare, simmer dried peaches with water and sugar until tender.
+ja-JP:
+  name: モモ、乾燥、硫黄処理、砂糖加え煮込み
+  aliases:
+    - ドライピーチの砂糖煮
+    - 乾燥桃の煮物
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥フルーツコーナーで硫黄処理済みのドライピーチを探してください。色が鮮やかなものが硫黄処理品です。
+    - 乾燥ももを水と砂糖で柔らかくなるまで煮て仕上げます。
+zh-CN:
+  name: 桃子，干制，硫磺熏制，加糖炖煮
+  aliases:
+    - 炖干桃
+    - 糖水干桃
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干果区可找到硫磺熏制的干桃，颜色较鲜亮。
+    - 将干桃加水和糖慢炖至软烂即可食用。

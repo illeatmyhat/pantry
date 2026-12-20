@@ -1,0 +1,38 @@
+fdc_id: 169084
+slug: potatoes-canned-drained-solids-no-salt-added
+description: Potatoes, canned, drained solids, no salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned potatoes
+    - tinned potatoes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle, typically near other canned potatoes
+      and root vegetables.
+    - No-salt-added versions may be on the same shelf as regular canned potatoes
+      but look for 'no salt added' labeling.
+ja-JP:
+  name: じゃがいも、缶詰、固形分のみ（食塩不使用）
+  aliases:
+    - 缶詰じゃがいも
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで見つかりますが、食塩不使用タイプは取り扱いが少ない場合があります。
+    - 輸入食品店やオンラインでも購入可能です。
+zh-CN:
+  name: 土豆，罐装，固形物（不加盐）
+  aliases:
+    - 罐装土豆
+    - 罐头马铃薯
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与其他蔬菜罐头放在一起。
+    - 无盐版本可能较少见，可在进口超市或网购平台上选购。

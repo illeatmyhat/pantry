@@ -1,0 +1,40 @@
+fdc_id: 169265
+slug: potatoes-french-fried-cottage-cut-salt-not-added-in-processing-frozen-as-purchased
+description: Potatoes, french fried, cottage-cut, salt not added in processing,
+  frozen, as purchased
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - frozen steak fries
+    - cottage-cut fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other fry styles.
+    - Cottage-cut fries are thicker-cut; look for 'steak fries' or 'thick-cut'
+      labels if you can't find this exact style.
+ja-JP:
+  name: ポテト、フレンチフライ、コテージカット、加工時に食塩不使用、冷凍、購入時の状態
+  aliases:
+    - 冷凍フライドポテト
+    - 冷凍ポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで冷凍ポテトフライとして販売されています。
+    - コテージカットは太めのカットで、スティックタイプや厚切りポテトで代用できます。
+zh-CN:
+  name: 土豆，炸薯条，粗条切，加工过程中未加盐，冷冻，购买时状态
+  aliases:
+    - 冷冻薯条
+    - 冷冻粗条薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的冷冻薯条货架上可以找到。
+    - 粗条切薯条较厚，若找不到此规格，可用普通粗薯条代替。

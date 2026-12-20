@@ -1,0 +1,40 @@
+fdc_id: 170192
+slug: seeds-sesame-flour-high-fat
+description: Seeds, sesame flour, high-fat
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sesame flour
+    - high-fat sesame flour
+    - sesame seed flour
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Look for it at natural food stores, Middle Eastern markets, or online; it
+      is less common than tahini or sesame paste.
+    - Defatted sesame flour is easier to find; high-fat sesame flour retains
+      more oil and has a richer flavor.
+ja-JP:
+  name: ごま粉、高脂肪
+  aliases:
+    - ごま粉
+    - セサミフラワー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食品店、またはオンラインで探すと見つかりやすいです。
+    - 脂肪分を除いたごま粉より流通量が少ないため、ネット通販が確実です。
+zh-CN:
+  name: 芝麻粉，高脂肪
+  aliases:
+    - 高脂芝麻粉
+    - 芝麻面粉
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 普通超市较难找到高脂肪芝麻粉，建议通过网购或进口食品店购买。
+    - 脱脂芝麻粉相对更易购得，可作为部分替代，但风味和油脂含量有所不同。

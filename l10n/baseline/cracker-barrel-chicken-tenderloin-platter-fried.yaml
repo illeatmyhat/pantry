@@ -1,0 +1,26 @@
+fdc_id: 169842
+slug: cracker-barrel-chicken-tenderloin-platter-fried
+description: CRACKER BARREL, chicken tenderloin platter, fried
+category: Restaurant Foods
+brand: CRACKER BARREL
+en-US:
+  aliases:
+    - fried chicken tenders platter
+  errand: null
+  notes:
+    - This is a restaurant menu item served at Cracker Barrel; not sold at
+      retail.
+ja-JP:
+  name: クラッカーバレル、チキンテンダーロイン・プラッター、フライ
+  aliases:
+    - フライドチキンテンダー
+  errand: null
+  notes:
+    - クラッカーバレルのレストランメニュー品であり、小売では販売されていません。
+zh-CN:
+  name: Cracker Barrel（克莱克巴雷尔），鸡里脊拼盘，油炸
+  aliases:
+    - 炸鸡柳拼盘
+  errand: null
+  notes:
+    - 这是 Cracker Barrel 餐厅的菜单菜品，零售渠道无售。

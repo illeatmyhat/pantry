@@ -1,0 +1,39 @@
+fdc_id: 172940
+slug: thuringer-cervelat-summer-sausage-beef-pork
+description: Thuringer, cervelat, summer sausage, beef, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - summer sausage
+    - thuringer
+    - cervelat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found near the deli or packaged lunch meats, often sold as a whole stick
+      or pre-sliced.
+    - Salami is a close substitute if summer sausage isn't available.
+ja-JP:
+  name: チューリンガー、セルブラート、サマーソーセージ、牛肉・豚肉
+  aliases:
+    - サマーソーセージ
+    - セミドライソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や成城石井などの洋食材売り場で探すとよい。
+    - 入手しにくい場合はサラミで代用できる。
+zh-CN:
+  name: 图林根肠、塞尔维拉特肠、夏季香肠，牛肉、猪肉
+  aliases:
+    - 夏季香肠
+    - 萨拉米类香肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的香肠冷藏或货架区。
+    - 买不到时可用萨拉米肠替代。

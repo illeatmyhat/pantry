@@ -1,0 +1,41 @@
+fdc_id: 167986
+slug: candies-fondant-prepared-from-recipe
+description: Candies, fondant, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fondant
+    - fondant candy
+    - homemade fondant
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find powdered sugar and corn syrup in the baking aisle to make fondant
+      from scratch; pre-made fondant is also sold in the cake decorating
+      section.
+    - Can be used as a candy center or cake coating; marshmallow fondant is a
+      popular homemade alternative.
+ja-JP:
+  name: キャンディ、フォンダン、手作りレシピ使用
+  aliases:
+    - フォンダン
+    - フォンダンキャンディ
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 手作りの場合は粉砂糖やコーンスターチが製菓材料コーナーで購入できます。既製品のフォンダンは輸入食材店や製菓専門店で取り扱いがあります。
+zh-CN:
+  name: 糖果，翻糖，自制配方
+  aliases:
+    - 翻糖
+    - 翻糖糖果
+    - 自制翻糖
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 自制翻糖所需的糖粉和玉米糖浆可在烘焙原料区找到；成品翻糖在烘焙专区或进口超市也有售。
+    - 翻糖常用于包覆蛋糕或制作糖果夹心，也可用棉花糖翻糖作为替代。

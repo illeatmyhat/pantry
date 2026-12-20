@@ -1,0 +1,38 @@
+fdc_id: 167631
+slug: corn-dried-navajo
+description: Corn, dried (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - dried corn
+    - steamed dried corn
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Navajo dried steam corn is sold by Native American food suppliers and some
+      Southwestern specialty shops.
+    - Dried hominy or parched corn are the closest mainstream substitutes.
+ja-JP:
+  name: トウモロコシ、乾燥（ナバホ族）
+  aliases:
+    - 乾燥トウモロコシ
+    - ドライコーン
+  errand:
+    store: online
+    section: international
+  notes:
+    - ナバホ族の乾燥トウモロコシは入手困難で、通常は輸入・専門の通販で取り寄せます。
+    - 乾燥ホミニーや煎りトウモロコシが代用になります。
+zh-CN:
+  name: 玉米，干制（纳瓦霍族）
+  aliases:
+    - 干玉米
+    - 玉米干
+  errand:
+    store: online
+    section: international
+  notes:
+    - 纳瓦霍族干玉米属小众食材，一般需通过跨境电商或专门渠道购买。
+    - 可用干玉米粒或玉米糁等替代。

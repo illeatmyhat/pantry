@@ -1,0 +1,36 @@
+fdc_id: 170099
+slug: okra-frozen-cooked-boiled-drained-with-salt
+description: Okra, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen okra
+    - boiled okra
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen vegetables aisle; sold plain whole or sliced.
+    - Fresh okra is available in the produce section as a substitute.
+ja-JP:
+  name: オクラ、冷凍、調理済み、茹で、水切り、塩味
+  aliases:
+    - 冷凍オクラ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで取り扱いがあります。
+    - 生のオクラは青果コーナーで代用できます。
+zh-CN:
+  name: 秋葵，冷冻，熟制，水煮，沥干，加盐
+  aliases:
+    - 冷冻秋葵
+    - 冻秋葵
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 也可用新鲜秋葵自行水煮代替。

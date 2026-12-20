@@ -1,0 +1,37 @@
+fdc_id: 173945
+slug: bananas-dehydrated-or-banana-powder
+description: Bananas, dehydrated, or banana powder
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - banana powder
+    - dried banana powder
+    - dehydrated banana
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or natural foods aisle; also sold at health food stores
+      and online.
+    - Can substitute blended freeze-dried bananas in most recipes.
+ja-JP:
+  name: バナナ、乾燥、またはバナナパウダー
+  aliases:
+    - バナナパウダー
+    - 乾燥バナナパウダー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食品店で取り扱いがあることが多いです。オンラインでも購入可能です。
+zh-CN:
+  name: 香蕉，脱水，或香蕉粉
+  aliases:
+    - 香蕉粉
+    - 脱水香蕉粉
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 一般在进口超市或网购平台可以找到，部分烘焙材料店也有售。

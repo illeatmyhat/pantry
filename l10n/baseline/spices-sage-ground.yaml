@@ -1,0 +1,36 @@
+fdc_id: 170935
+slug: spices-sage-ground
+description: Spices, sage, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground sage
+    - dried sage
+    - powdered sage
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle alongside other dried herbs. Often sold in small
+      jars or tins.
+ja-JP:
+  name: スパイス、セージ、粉末
+  aliases:
+    - 粉末セージ
+    - セージパウダー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで入手できます。輸入食材店でも取り扱いがあります。
+zh-CN:
+  name: 香料，鼠尾草，研磨粉
+  aliases:
+    - 鼠尾草粉
+    - 干鼠尾草
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区找到，进口超市或网购也有售。

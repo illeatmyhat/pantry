@@ -1,0 +1,41 @@
+fdc_id: 172345
+slug: animal-fat-bacon-grease
+description: Animal fat, bacon grease
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - bacon grease
+    - bacon drippings
+    - bacon fat
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found jarred or in tubs near oils and shortening, or in the cooking fats
+      section.
+    - You can also save your own by straining pan drippings from cooked bacon.
+ja-JP:
+  name: 動物性脂肪、ベーコングリース
+  aliases:
+    - ベーコングリース
+    - ベーコンドリッピング
+    - ベーコン脂
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般スーパーではほとんど販売されていないため、輸入食品店やオンラインでの購入が現実的です。
+    - 自宅でベーコンを焼いた際の脂を保存して代用することもできます。
+zh-CN:
+  name: 动物脂肪，培根油脂
+  aliases:
+    - 培根油
+    - 培根猪油
+    - 熏肉油脂
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少有售，可在进口超市或跨境电商平台购买。
+    - 也可在家煎培根时自行收集滤净的油脂备用。

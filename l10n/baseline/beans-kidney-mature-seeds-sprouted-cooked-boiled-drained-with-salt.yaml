@@ -1,0 +1,38 @@
+fdc_id: 169315
+slug: beans-kidney-mature-seeds-sprouted-cooked-boiled-drained-with-salt
+description: Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sprouted kidney beans
+    - kidney bean sprouts, cooked
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh kidney bean sprouts are uncommon in mainstream supermarkets; look in
+      Asian grocery stores or natural food stores.
+    - Sprouted lentils or mung bean sprouts can substitute in most recipes.
+ja-JP:
+  name: インゲン豆、金時豆、成熟した種子、もやし（発芽）、調理済み、茹で、水切り、塩あり
+  aliases:
+    - キドニービーンスプラウト
+    - 金時豆の発芽豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - キドニービーンのスプラウトは一般的なスーパーではほとんど扱いがなく、自然食品店や輸入食品店での取り扱いが多いです。
+    - 緑豆もやしやレンズ豆スプラウトで代用できる場合があります。
+zh-CN:
+  name: 菜豆（腰豆），成熟种子，发芽，熟制，水煮，沥干，加盐
+  aliases:
+    - 腰豆芽
+    - 红腰豆芽
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 腰豆芽在普通超市较为少见，可在有机食品店或进口超市的蔬菜区寻找。
+    - 可用绿豆芽或扁豆芽代替。

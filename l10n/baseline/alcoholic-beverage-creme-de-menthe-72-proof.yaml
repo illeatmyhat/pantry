@@ -1,0 +1,38 @@
+fdc_id: 173168
+slug: alcoholic-beverage-creme-de-menthe-72-proof
+description: Alcoholic beverage, creme de menthe, 72 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - crème de menthe
+    - mint liqueur
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liqueur aisle of most liquor stores and many supermarkets
+      that sell spirits.
+    - Available in both green and clear (white) varieties.
+ja-JP:
+  name: アルコール飲料、クレーム・ド・ミント、72プルーフ
+  aliases:
+    - クレームドマント
+    - ミントリキュール
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入食品店や大型酒販店で取り扱いがあります。
+    - 緑色と無色（ホワイト）の2種類があります。
+zh-CN:
+  name: 含酒精饮料，薄荷奶油利口酒，72度（美制）
+  aliases:
+    - 薄荷力娇酒
+    - 绿薄荷酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 一般在进口超市或大型连锁超市的洋酒区可以找到。
+    - 分绿色和无色（白色）两种，常用于调制鸡尾酒。

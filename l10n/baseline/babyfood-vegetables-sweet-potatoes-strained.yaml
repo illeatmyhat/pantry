@@ -1,0 +1,34 @@
+fdc_id: 172276
+slug: babyfood-vegetables-sweet-potatoes-strained
+description: Babyfood, vegetables, sweet potatoes strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - strained sweet potato baby food
+    - sweet potato baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, usually in jars or pouches.
+ja-JP:
+  name: ベビーフード、野菜、さつまいも、裏ごし
+  aliases:
+    - さつまいもの裏ごし離乳食
+    - ベビーフード さつまいも
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、蔬菜、红薯泥
+  aliases:
+    - 红薯泥婴儿辅食
+    - 红薯泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到，常为瓶装或袋装。

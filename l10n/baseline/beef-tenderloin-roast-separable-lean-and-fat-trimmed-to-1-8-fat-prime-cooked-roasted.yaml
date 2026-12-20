@@ -1,0 +1,39 @@
+fdc_id: 169549
+slug: beef-tenderloin-roast-separable-lean-and-fat-trimmed-to-1-8-fat-prime-cooked-roasted
+description: Beef, tenderloin, roast, separable lean and fat, trimmed to 1/8"
+  fat, prime, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef tenderloin roast
+    - filet roast
+    - prime tenderloin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold in the fresh beef case as a whole tenderloin roast; prime grade may
+      require a butcher counter or specialty meat shop.
+ja-JP:
+  name: 牛肉、ヒレ肉、ロースト用、赤身と脂身、脂身を1/8インチに整形、プライム等級、加熱調理済み、ロースト
+  aliases:
+    - 牛ヒレ肉
+    - フィレ
+    - ヒレロースト
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入食材を扱う店で塊のヒレ肉が手に入りやすい。一般スーパーではステーキ用に小分けされた物が中心。
+zh-CN:
+  name: 牛肉、里脊（嫩腰肉）、烤制用、瘦肉与肥肉、修整至1/8英寸脂肪、特级（prime）、熟、烤
+  aliases:
+    - 牛里脊
+    - 菲力
+    - 牛柳
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可买到整条牛里脊；特级（prime）等级一般需到精品超市或肉铺选购。

@@ -1,0 +1,40 @@
+fdc_id: 172366
+slug: oil-industrial-palm-kernel-hydrogenated-used-for-whipped-toppings-non-dairy
+description: Oil, industrial, palm kernel (hydrogenated) , used for whipped
+  toppings, non-dairy
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hydrogenated palm kernel oil
+    - palm kernel oil
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is an industrial/food-service ingredient not typically sold at retail
+      in consumer quantities.
+    - In home baking contexts, refined coconut oil or shortening can serve as
+      partial substitutes.
+ja-JP:
+  name: 油脂、業務用、パームカーネル油（水素添加）、ホイップトッピング・非乳製品用
+  aliases:
+    - 水素添加パームカーネル油
+    - 硬化パーム核油
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用の加工油脂で、一般の小売店ではほとんど販売されていません。
+    - 家庭用途にはコプラ油（精製ココナッツオイル）や植物性ショートニングが代替品となります。
+zh-CN:
+  name: 油脂，工业用，棕榈仁油（氢化），用于奶油状裱花料、非乳制品
+  aliases:
+    - 氢化棕榈仁油
+    - 硬化棕榈仁油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业级食品配料，一般超市不售卖散装或小包装产品，需通过食品原料供应商或电商渠道购买。
+    - 家庭烘焙中可用精炼椰子油或植物起酥油替代。

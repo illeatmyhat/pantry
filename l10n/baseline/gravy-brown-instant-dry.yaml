@@ -1,0 +1,39 @@
+fdc_id: 171588
+slug: gravy-brown-instant-dry
+description: Gravy, brown instant, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - instant brown gravy mix
+    - brown gravy mix
+    - dry gravy mix
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or baking aisle near other sauce and gravy mixes.
+    - Just add water or broth to prepare.
+ja-JP:
+  name: グレービーソース、ブラウン、インスタント、粉末
+  aliases:
+    - インスタントグレービーミックス
+    - ブラウングレービーの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やインターナショナルコーナーで取り扱いがあることが多いです。
+    - 国内では代替品として市販のデミグラスソースの素が利用できる場合があります。
+zh-CN:
+  name: 肉汁酱，棕色，速溶，干粉
+  aliases:
+    - 速溶棕色肉汁粉
+    - 即溶咖喱肉汁粉
+    - 干拌肉汁粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以购买到。
+    - 国内可用蚝油或其他调味酱汁作为替代品。

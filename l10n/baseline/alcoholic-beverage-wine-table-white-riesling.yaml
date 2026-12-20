@@ -1,0 +1,36 @@
+fdc_id: 173200
+slug: alcoholic-beverage-wine-table-white-riesling
+description: Alcoholic beverage, wine, table, white, Riesling
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Riesling
+    - white Riesling
+    - Riesling wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets or at a dedicated wine/liquor
+      store; look for dry, off-dry, and sweet styles on the label.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、白、リースリング
+  aliases:
+    - リースリング
+    - 白ワイン・リースリング
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワイン売り場や酒専門店で購入できます。甘口・辛口など味わいのスタイルがラベルに記載されています。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、白葡萄酒、雷司令
+  aliases:
+    - 雷司令
+    - 雷司令白葡萄酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市的葡萄酒区或专业酒类门店均可购买，注意区分干型、半干型和甜型风格。

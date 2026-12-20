@@ -1,0 +1,36 @@
+fdc_id: 168297
+slug: pork-fresh-composite-of-trimmed-retail-cuts-leg-loin-shoulder-and-spareribs-separable-lean-and-fat-cooked
+description: Pork, fresh, composite of trimmed retail cuts (leg, loin, shoulder,
+  and spareribs), separable lean and fat, cooked
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork
+    - fresh pork
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh meat case; choose any cut such as loin, shoulder, leg,
+      or ribs.
+ja-JP:
+  name: 豚肉、生鮮（非加工）、小売用カット（もも・ロース・肩・スペアリブ）の混合、赤身と脂身、加熱調理済み
+  aliases:
+    - 豚肉
+    - 豚肉各種
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で各種の豚肉（ロース・肩・もも・スペアリブ）が手に入ります。
+zh-CN:
+  name: 猪肉，鲜（未腌制），修整后零售分割部位（腿、里脊、肩、肋排）的综合，瘦肉和肥肉，已烹制
+  aliases:
+    - 猪肉
+    - 鲜猪肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区可买到各种猪肉部位，如里脊、肩肉、腿肉和排骨。

@@ -1,0 +1,39 @@
+fdc_id: 171655
+slug: cereals-corn-grits-white-regular-and-quick-enriched-cooked-with-water-without-salt
+description: Cereals, corn grits, white, regular and quick, enriched, cooked
+  with water, without salt
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - white grits
+    - hominy grits
+    - quick grits
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold dry in the cereal or grain aisle; cook with water or milk. Look for
+      both regular and quick-cook varieties.
+    - "Common substitute: yellow corn grits or polenta, which differ slightly in
+      flavor and texture."
+ja-JP:
+  name: コーングリッツ（白・レギュラーおよびクイックタイプ・強化栄養素添加）、水で調理・塩なし
+  aliases: []
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本の一般的なスーパーではほぼ取り扱いがなく、輸入食品店やオンラインショップでの購入が現実的です。
+    - 代替品としてポレンタ用のコーングリッツが輸入食品店で見つかることがあります。
+zh-CN:
+  name: 玉米糁（白色，普通及速煮型，强化营养，加水烹饪，不加盐）
+  aliases:
+    - 玉米糁
+    - 白玉米粥
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较难找到白玉米糁，可前往进口超市或会员制商店的进口食品区选购。
+    - 可用粗玉米粉（波伦塔粉）代替，口感相近。

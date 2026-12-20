@@ -1,0 +1,38 @@
+fdc_id: 172233
+slug: dill-weed-fresh
+description: Dill weed, fresh
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - fresh dill
+    - dill
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the fresh herb section of the produce aisle, often sold in small
+      bunches.
+    - Dried dill weed can substitute in a pinch; use about one-third the amount.
+ja-JP:
+  name: ディルウィード、生
+  aliases:
+    - ディル
+    - フレッシュディル
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーのハーブコーナーで取り扱いがある場合があります。
+    - 乾燥ディルで代用可能ですが、量は生の約3分の1が目安です。
+zh-CN:
+  name: 莳萝草，新鲜
+  aliases:
+    - 新鲜莳萝
+    - 莳萝叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜莳萝在普通超市较难找到，可前往进口超市或大型生鲜市场的香草区寻找。
+    - 可用干燥莳萝代替，用量约为新鲜莳萝的三分之一。

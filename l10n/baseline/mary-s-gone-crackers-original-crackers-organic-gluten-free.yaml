@@ -1,0 +1,39 @@
+fdc_id: 168004
+slug: mary-s-gone-crackers-original-crackers-organic-gluten-free
+description: Mary's Gone Crackers, Original Crackers, Organic Gluten Free
+category: Baked Products
+brand: Mary's Gone Crackers
+en-US:
+  aliases:
+    - Mary's Gone Crackers
+    - gluten-free crackers
+    - seed crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the natural/gluten-free snack aisle of most major supermarkets or
+      health food stores.
+    - Also available at specialty health grocers like Whole Foods.
+ja-JP:
+  name: メアリーズ・ゴーン・クラッカーズ、オリジナルクラッカー、オーガニック グルテンフリー
+  aliases:
+    - グルテンフリークラッカー
+    - シードクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店、一部のデパ地下で取り扱いがあります。
+    - 国内のグルテンフリー専門店やオンラインでも購入可能です。
+zh-CN:
+  name: Mary's Gone Crackers，原味饼干，有机无麸质
+  aliases:
+    - 无麸质饼干
+    - 有机薄脆饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或会员店（如山姆会员店、盒马）的进口零食区可能有售。
+    - 也可通过跨境电商平台购买。

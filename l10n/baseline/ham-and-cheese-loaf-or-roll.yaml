@@ -1,0 +1,35 @@
+fdc_id: 171628
+slug: ham-and-cheese-loaf-or-roll
+description: Ham and cheese loaf or roll
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - ham and cheese loaf
+    - ham & cheese loaf
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced in the deli or refrigerated lunchmeat section.
+    - Ask the deli counter to slice it fresh if you want thicker cuts.
+ja-JP:
+  name: ハムチーズローフ（またはロール）
+  aliases:
+    - ハムチーズローフ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのハム・ソーセージ売り場で探すとよい。
+    - 入手しにくい場合はハムとプロセスチーズで代用できる。
+zh-CN:
+  name: 火腿芝士午餐肉（条状或卷状）
+  aliases:
+    - 火腿芝士午餐肉
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市或大型超市的冷藏熟食区。
+    - 不易购得时可用火腿片加芝士片替代。

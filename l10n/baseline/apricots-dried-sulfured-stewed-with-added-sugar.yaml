@@ -1,0 +1,39 @@
+fdc_id: 173943
+slug: apricots-dried-sulfured-stewed-with-added-sugar
+description: Apricots, dried, sulfured, stewed, with added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried apricots
+    - cooked dried apricots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Dried sulfured apricots are sold in the produce or bulk section; stew them
+      at home with sugar and water.
+    - Sulfured apricots have a bright orange color; unsulfured are darker and
+      can be substituted.
+ja-JP:
+  name: あんず、乾燥、亜硫酸塩処理、砂糖添加の煮たもの
+  aliases:
+    - ドライアプリコットの砂糖煮
+    - 干しあんずのコンポート
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥あんず（ドライアプリコット）はスーパーのドライフルーツコーナーで購入し、砂糖と水で煮て作ります。
+    - 亜硫酸塩不使用の茶色いタイプも代替として使用できます。
+zh-CN:
+  name: 杏，干制，硫处理，炖煮，加糖
+  aliases:
+    - 糖水炖杏干
+    - 杏脯糖水
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市干货区可购买硫处理杏干，加糖和水炖煮即可还原。
+    - 亮橙色为硫处理款，深棕色为无硫款，可互为替代。

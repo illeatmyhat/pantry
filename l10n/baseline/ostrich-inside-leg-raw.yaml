@@ -1,0 +1,38 @@
+fdc_id: 172839
+slug: ostrich-inside-leg-raw
+description: Ostrich, inside leg, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ostrich leg meat
+    - ostrich steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; try a specialty butcher or
+      game-meat supplier.
+    - Often easiest to order frozen online.
+ja-JP:
+  name: ダチョウ、内もも、生
+  aliases:
+    - ダチョウ肉
+    - オーストリッチ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーでは扱わず、ジビエ専門店や通販で入手するのが現実的です。
+    - 冷凍で販売されることが多いです。
+zh-CN:
+  name: 鸵鸟肉、内侧腿肉、生
+  aliases:
+    - 鸵鸟肉
+    - 鸵鸟腿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，多通过网购或特种肉类供应商购买。
+    - 通常为冷冻产品。

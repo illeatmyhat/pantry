@@ -1,0 +1,36 @@
+fdc_id: 174818
+slug: alcoholic-beverage-distilled-vodka-80-proof
+description: Alcoholic beverage, distilled, vodka, 80 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - vodka
+    - 80-proof vodka
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or at a dedicated liquor store depending on your
+      state's laws.
+    - 80 proof (40% ABV) is the standard strength sold at most retailers.
+ja-JP:
+  name: アルコール飲料、蒸留酒、ウォッカ、80プルーフ
+  aliases:
+    - ウォッカ
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 酒類売り場またはリカーショップで購入できます。
+    - 80プルーフ（アルコール度数40%）は最も一般的な規格です。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，伏特加，80度（美制）
+  aliases:
+    - 伏特加
+    - 伏特加酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 可在大型超市酒水区或专卖店购买，80 proof即酒精度约40%vol，为市售最常见规格。

@@ -1,0 +1,39 @@
+fdc_id: 169360
+slug: corn-sweet-white-canned-whole-kernel-no-salt-added-solids-and-liquids
+description: Corn, sweet, white, canned, whole kernel, no salt added, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned white corn
+    - white sweet corn
+    - no-salt-added canned corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for white sweet corn in the canned vegetables aisle; yellow sweet
+      corn is far more common and works as a direct substitute.
+    - Check the label for 'no salt added' if sodium content matters.
+ja-JP:
+  name: スイートコーン、ホワイト、缶詰、ホールカーネル、食塩無添加、固形分および液汁
+  aliases:
+    - ホワイトコーン缶
+    - 白いスイートコーン缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 白いスイートコーンの缶詰は輸入食材店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - 一般的な黄色いスイートコーン缶で代用可能です。
+zh-CN:
+  name: 甜玉米、白色、罐装、整粒、不加盐、固形物及汤汁
+  aliases:
+    - 白玉米罐头
+    - 无盐白甜玉米罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 白色甜玉米罐头在进口超市或大型商超的进口食品区较易找到。
+    - 普通黄色甜玉米罐头可作为替代品。

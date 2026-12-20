@@ -1,0 +1,36 @@
+fdc_id: 173878
+slug: kielbasa-fully-cooked-pan-fried
+description: Kielbasa, fully cooked, pan-fried
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - kielbasa
+    - Polish sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found near other smoked sausages in the refrigerated meat or deli case.
+ja-JP:
+  name: キルバサ（ポーランド風ソーセージ）、完全加熱済み、フライパン焼き
+  aliases:
+    - キルバサ
+    - ポーリッシュソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのソーセージ売り場で見つかる。
+    - 入手しにくい場合は粗びきの燻製ソーセージで代用できる。
+zh-CN:
+  name: 波兰熏肠，全熟，煎制
+  aliases:
+    - 波兰熏肠
+    - 波兰香肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市的冷藏香肠区。
+    - 不易购得时可用其他烟熏粗香肠替代。

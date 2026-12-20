@@ -1,0 +1,39 @@
+fdc_id: 169363
+slug: corn-sweet-white-canned-cream-style-no-salt-added
+description: Corn, sweet, white, canned, cream style, no salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cream style white corn
+    - creamed white corn
+    - canned cream corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for no-salt-added cream style white corn in the canned vegetable
+      aisle; white corn varieties may have fewer options than yellow.
+    - Yellow cream-style corn is an easy substitute if white is unavailable.
+ja-JP:
+  name: コーン（スイート、ホワイト）、缶詰、クリームスタイル、食塩無添加
+  aliases:
+    - クリームコーン缶
+    - ホワイトコーンクリーム缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国産のクリームコーン缶（イエロー種）で代用可能です。
+zh-CN:
+  name: 甜玉米（白色），罐装，奶油风味，无盐添加
+  aliases:
+    - 奶油玉米罐头
+    - 白玉米羹罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区找到奶油玉米罐头，白色甜玉米品种可能较少见。
+    - 黄色奶油玉米罐头可作为替代品。

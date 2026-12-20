@@ -1,0 +1,41 @@
+fdc_id: 174104
+slug: crackers-gluten-free-multi-seeded-and-multigrain
+description: Crackers, gluten-free, multi-seeded and multigrain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free crackers
+    - multigrain seed crackers
+    - gluten-free seed crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or natural foods aisle; look for dedicated gluten-free
+      sections in larger supermarkets.
+    - Many brands now carry these; check labels to confirm both gluten-free
+      certification and multigrain/seed content.
+ja-JP:
+  name: クラッカー、グルテンフリー、マルチシード・マルチグレイン
+  aliases:
+    - グルテンフリークラッカー
+    - 雑穀・種入りクラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 健康食品コーナーやグルテンフリー専用棚に置かれていることが多いです。
+    - 輸入食品店やオンラインショップでも多種類取り扱いがあります。
+zh-CN:
+  name: 饼干，无麸质，多种子和多谷物
+  aliases:
+    - 无麸质饼干
+    - 多谷物杂粮饼干
+    - 无麸质杂粮种子饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常陈列在超市零食区或健康食品专区，部分大型超市设有无麸质专柜。
+    - 进口超市或线上电商平台选择更为丰富。

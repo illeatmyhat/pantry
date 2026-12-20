@@ -1,0 +1,38 @@
+fdc_id: 172905
+slug: soup-bean-with-frankfurters-canned-prepared-with-equal-volume-water
+description: Soup, bean with frankfurters, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - bean and frank soup
+    - bean with hot dog soup
+    - franks and bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal volume of water before
+      heating.
+    - A classic comfort food; look for it near other condensed soups.
+ja-JP:
+  name: スープ、フランクフルトソーセージ入り豆スープ、缶詰、同量の水で調製済み
+  aliases:
+    - フランクフルト入り豆スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内では類似品が少ないため、オンライン購入が確実です。
+zh-CN:
+  name: 汤，法兰克福香肠豆汤，罐装，加等量水调制
+  aliases:
+    - 法兰克福香肠豆汤
+    - 热狗豆汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内较少见，可用普通豆汤罐头加香肠自制替代。

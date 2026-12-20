@@ -1,0 +1,33 @@
+fdc_id: 171645
+slug: cereals-ready-to-eat-post-fruity-pebbles
+description: Cereals ready-to-eat, POST, FRUITY PEBBLES
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - Fruity Pebbles
+    - fruity pebbles cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられる）、ポスト、フルーティ・ペブルズ
+  aliases:
+    - フルーティペブルズ
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインの輸入食品コーナーで入手できる。
+zh-CN:
+  name: 即食谷物麦片，POST，水果味石头麦片
+  aliases:
+    - 水果味麦片
+    - 果味石头麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内一般通过进口商品超市或跨境电商购买。

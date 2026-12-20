@@ -1,0 +1,42 @@
+fdc_id: 172431
+slug: peanuts-spanish-oil-roasted-with-salt
+description: Peanuts, spanish, oil-roasted, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - salted Spanish peanuts
+    - oil-roasted Spanish peanuts
+    - Spanish peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other roasted nuts and trail mix
+      ingredients.
+    - Spanish peanuts are smaller and have a higher oil content than
+      Virginia-type peanuts; regular salted roasted peanuts can substitute in
+      most uses.
+ja-JP:
+  name: ピーナッツ、スペイン種、油で炒り、塩味付き
+  aliases:
+    - スペイン種ピーナッツ
+    - 素揚げピーナッツ（塩味）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子売り場やナッツコーナーで取り扱いがあります。
+    - スペイン種が見つからない場合は、一般的な塩味の素揚げピーナッツで代用できます。
+zh-CN:
+  name: 花生，西班牙种，油炸，加盐
+  aliases:
+    - 油炸花生米
+    - 咸花生
+    - 油炸西班牙花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市零食区或坚果货架找到。
+    - 西班牙种花生颗粒较小、含油量高，普通油炸咸花生米可替代使用。

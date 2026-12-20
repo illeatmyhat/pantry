@@ -1,0 +1,38 @@
+fdc_id: 173932
+slug: apples-frozen-unsweetened-heated-includes-foods-for-usda-s-food-distribution-program
+description: Apples, frozen, unsweetened, heated (Includes foods for USDA's Food
+  Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen apples
+    - unsweetened frozen apples
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit aisle; look for bags labeled unsweetened with no
+      added sugar.
+    - Fresh or canned sliced apples can substitute in most cooked applications.
+ja-JP:
+  name: リンゴ、冷凍、無糖、加熱済み（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - 冷凍りんご
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍フルーツコーナーで無糖タイプを選んでください。
+    - 生のりんごや缶詰のりんごで代用できます。
+zh-CN:
+  name: 苹果，冷冻，无糖，加热（含美国农业部食品分配计划食品）
+  aliases:
+    - 冷冻苹果
+    - 无糖冷冻苹果
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻水果区可找到无糖冷冻苹果。
+    - 可用新鲜苹果或罐装苹果片代替用于烹饪。

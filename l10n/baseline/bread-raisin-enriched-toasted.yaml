@@ -1,0 +1,37 @@
+fdc_id: 172681
+slug: bread-raisin-enriched-toasted
+description: Bread, raisin, enriched, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - raisin toast
+    - toasted raisin bread
+    - raisin bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find raisin bread in the bread aisle; toast it at home before serving.
+    - Works as a direct substitute for cinnamon raisin bread in most recipes.
+ja-JP:
+  name: レーズンブレッド、強化、トースト済み
+  aliases:
+    - レーズンパン
+    - レーズントースト
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで購入し、自宅でトーストして使用します。
+    - シナモンレーズンブレッドで代用できることが多いです。
+zh-CN:
+  name: 葡萄干面包，强化，烤制
+  aliases:
+    - 葡萄干吐司
+    - 葡萄干面包片
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包区可以找到葡萄干面包，购买后自行烤制即可。

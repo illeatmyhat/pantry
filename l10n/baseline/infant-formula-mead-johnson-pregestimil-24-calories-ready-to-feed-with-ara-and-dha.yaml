@@ -1,0 +1,41 @@
+fdc_id: 172293
+slug: infant-formula-mead-johnson-pregestimil-24-calories-ready-to-feed-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, Pregestimil 24 Calories, ready to
+  feed, with ARA and DHA
+category: Baby Foods
+brand: Mead Johnson
+en-US:
+  aliases:
+    - Pregestimil 24 ready to feed
+    - Pregestimil hypoallergenic formula
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - This is a specialized hypoallergenic, higher-calorie formula often kept
+      behind the pharmacy counter or ordered through a pharmacy or medical
+      supplier.
+    - Standard supermarkets may not stock the 24-calorie ready-to-feed version;
+      check a pharmacy or order online.
+ja-JP:
+  name: 乳児用調製乳、MEAD JOHNSON、Pregestimil 24カロリー、そのまま授乳用、ARAおよびDHA配合
+  aliases:
+    - プレジェスティミル
+    - 加水分解乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 特殊な加水分解・高カロリーの治療用ミルクで、日本では一般の店舗にはほぼ置かれていません。
+    - 輸入品の取り寄せや医療機関を通じた入手が現実的です。
+zh-CN:
+  name: 婴儿配方奶，MEAD JOHNSON（美赞臣），Pregestimil 24卡路里，即食型，含ARA和DHA
+  aliases:
+    - 美赞臣防过敏配方奶
+    - 深度水解婴儿奶粉（即食）
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这是深度水解、高热量的特殊医用配方，普通超市基本不售。
+    - 通常需通过跨境电商或医疗渠道购买。

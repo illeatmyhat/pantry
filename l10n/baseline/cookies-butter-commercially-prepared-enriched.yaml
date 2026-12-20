@@ -1,0 +1,38 @@
+fdc_id: 174950
+slug: cookies-butter-commercially-prepared-enriched
+description: Cookies, butter, commercially prepared, enriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - butter cookies
+    - butter biscuits
+    - shortbread cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of most supermarkets.
+    - Danish-style butter cookies in tins are a common variety widely available.
+ja-JP:
+  name: クッキー、バター、市販品、強化小麦粉使用
+  aliases:
+    - バタークッキー
+    - サブレ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキーコーナーで販売されています。
+    - 缶入りのデンマーク風バタークッキーなどが代表的な市販品です。
+zh-CN:
+  name: 曲奇饼干，黄油，商业制备，强化面粉
+  aliases:
+    - 黄油曲奇
+    - 奶油饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可轻松找到。
+    - 丹麦风格的铁罐黄油曲奇是常见的市售品种。

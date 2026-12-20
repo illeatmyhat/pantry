@@ -1,0 +1,37 @@
+fdc_id: 174284
+slug: lentils-pink-or-red-raw
+description: Lentils, pink or red, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - red lentils
+    - pink lentils
+    - masoor dal
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find them in the bulk bins, dried beans/grains aisle, or international
+      section. Red lentils cook quickly and need no soaking.
+ja-JP:
+  name: レンズ豆、ピンクまたは赤、乾燥
+  aliases:
+    - 赤レンズ豆
+    - マスールダール
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やインド・中東系食材店で取り扱いがあります。国内スーパーでも扱う店舗が増えています。
+zh-CN:
+  name: 扁豆，粉红或红色，生
+  aliases:
+    - 红扁豆
+    - 红色小扁豆
+    - 马苏尔豆
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市杂粮区或进口食品区可以找到。红扁豆无需浸泡，煮熟速度较快。

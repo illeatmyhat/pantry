@@ -1,0 +1,41 @@
+fdc_id: 171874
+slug: beverages-chocolate-malt-powder-prepared-with-1-percent-milk-fortified
+description: Beverages, chocolate malt powder, prepared with 1% milk, fortified
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate malt drink
+    - malted milk drink
+    - chocolate malt milk
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for chocolate malt powder mixes in the beverage or baking aisle; mix
+      with 1% milk at home.
+    - Ovaltine and similar fortified malt powder mixes are widely available at
+      most supermarkets.
+ja-JP:
+  name: 飲料、チョコレートモルトパウダー、1%牛乳で調製、栄養強化
+  aliases:
+    - チョコレートモルトドリンク
+    - 麦芽チョコレートミルク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - チョコレートモルトパウダーは輸入食品コーナーや飲料コーナーで見つかることがあります。
+    - 国内ではオバルチンなどの類似製品がインターネット通販でも購入可能です。
+zh-CN:
+  name: 饮料，巧克力麦芽粉，用1%牛奶冲调，强化营养
+  aliases:
+    - 巧克力麦芽饮料
+    - 麦芽可可牛奶
+    - 巧克力麦乳精
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市冲调饮料区可找到巧克力麦芽粉，按说明用1%低脂牛奶冲调即可。
+    - 麦乳精是常见的国产替代品，风味相近。

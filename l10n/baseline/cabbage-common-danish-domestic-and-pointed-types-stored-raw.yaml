@@ -1,0 +1,40 @@
+fdc_id: 169336
+slug: cabbage-common-danish-domestic-and-pointed-types-stored-raw
+description: Cabbage, common (danish, domestic, and pointed types), stored, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green cabbage
+    - head cabbage
+    - cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find it in the produce section year-round; stored cabbage may be slightly
+      more mature than fresh-harvested but is widely available.
+    - Savoy or Napa cabbage can substitute in many recipes.
+ja-JP:
+  name: キャベツ、普通（デンマーク種、国内種、尖頭種）、貯蔵、生
+  aliases:
+    - キャベツ
+    - 玉キャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年入手できます。
+    - 貯蔵品は春キャベツより葉が硬めです。
+zh-CN:
+  name: 卷心菜，普通型（丹麦种、国产种及尖头种），储藏，生
+  aliases:
+    - 圆白菜
+    - 卷心菜
+    - 包菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区常年有售，储藏型卷心菜叶片较紧实。
+    - 可用大白菜或娃娃菜替代部分菜谱中的用途。

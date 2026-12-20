@@ -1,0 +1,41 @@
+fdc_id: 170155
+slug: seeds-sunflower-seed-butter-without-salt
+description: Seeds, sunflower seed butter, without salt
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sunflower butter
+    - sunflower seed butter
+    - sunbutter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near peanut butter and other nut/seed butters in the condiments or
+      natural foods aisle.
+    - A popular nut-free alternative to peanut butter, widely available in most
+      supermarkets.
+ja-JP:
+  name: 種実類、ひまわりの種バター、食塩不使用
+  aliases:
+    - ひまわりバター
+    - サンフラワーバター
+    - ひまわりシードバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店のナッツバターコーナーで見つかることがあります。
+    - ピーナッツバターの代替品として、オンラインでも購入可能です。
+zh-CN:
+  name: 籽实类，葵花籽酱，无盐
+  aliases:
+    - 葵花籽酱
+    - 向日葵籽酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到。
+    - 可作为花生酱的替代品，适合对坚果过敏人群。

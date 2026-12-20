@@ -1,0 +1,35 @@
+fdc_id: 173773
+slug: silk-light-chocolate-soymilk
+description: SILK Light Chocolate, soymilk
+category: Legumes and Legume Products
+brand: Silk
+en-US:
+  aliases:
+    - chocolate soymilk
+    - light chocolate soy milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near other plant milks, or sometimes
+      in shelf-stable cartons in the natural foods aisle.
+ja-JP:
+  name: シルク ライト チョコレート、豆乳
+  aliases:
+    - チョコレート豆乳
+    - 調整豆乳（チョコ味）
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳コーナーで購入できます。チョコ味は種類が限られるため大型店が確実です。
+zh-CN:
+  name: Silk 低糖巧克力味豆奶
+  aliases:
+    - 巧克力味豆奶
+    - 巧克力豆浆
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在常温奶或豆奶货架可找到，巧克力口味多为进口或大型超市供应。

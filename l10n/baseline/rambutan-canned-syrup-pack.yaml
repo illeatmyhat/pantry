@@ -1,0 +1,35 @@
+fdc_id: 168167
+slug: rambutan-canned-syrup-pack
+description: Rambutan, canned, syrup pack
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned rambutan
+    - rambutan in syrup
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look in the canned goods aisle of Asian grocery stores. Fresh rambutan is
+      rare in the US, so the canned version is the most common retail form.
+ja-JP:
+  name: ランブータン、缶詰、シロップ漬け
+  aliases:
+    - 缶詰ランブータン
+    - ランブータンシロップ漬け
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーや輸入食品コーナーで見つかることがあります。アジア系食料品店の方が入手しやすい場合もあります。
+zh-CN:
+  name: 红毛丹，罐头，糖浆装
+  aliases:
+    - 糖水红毛丹罐头
+    - 红毛丹罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头区或进口食品区可找到。东南亚进口品牌较为常见。

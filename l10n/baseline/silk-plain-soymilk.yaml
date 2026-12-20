@@ -1,0 +1,37 @@
+fdc_id: 175218
+slug: silk-plain-soymilk
+description: SILK Plain, soymilk
+category: Legumes and Legume Products
+brand: Silk
+en-US:
+  aliases:
+    - soy milk
+    - plain soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look in the refrigerated dairy case near other plant milks; shelf-stable
+      versions may be in the dairy or beverage aisle.
+ja-JP:
+  name: SILK プレーン、豆乳
+  aliases:
+    - 豆乳
+    - 無調整豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 豆乳は常温の紙パックで売られていることが多い。
+    - この特定ブランドは入手しにくく、国産の無調整豆乳で代用できる。
+zh-CN:
+  name: SILK 原味豆奶
+  aliases:
+    - 豆奶
+    - 原味豆浆
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 常温利乐包豆奶多在饮料或乳品区。
+    - 该进口品牌不常见，可用国产原味豆奶替代。

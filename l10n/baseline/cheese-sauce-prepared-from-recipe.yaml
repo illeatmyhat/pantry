@@ -1,0 +1,39 @@
+fdc_id: 172200
+slug: cheese-sauce-prepared-from-recipe
+description: Cheese sauce, prepared from recipe
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - homemade cheese sauce
+    - cheese sauce
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Shredded or block cheese from the dairy aisle is the base; melt with
+      butter, flour, and milk to prepare from recipe.
+    - Pre-made jarred cheese sauce is also available in the condiments aisle if
+      you prefer a shortcut.
+ja-JP:
+  name: チーズソース、レシピから調製したもの
+  aliases:
+    - チーズソース
+    - 手作りチーズソース
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - レシピ通りに作る場合は、スーパーのチーズ売り場でブロックまたはシュレッドチーズを購入してください。
+    - 市販の瓶入りチーズソースはチルドまたは常温の調味料コーナーでも入手できます。
+zh-CN:
+  name: 奶酪酱，按食谱自制
+  aliases:
+    - 芝士酱
+    - 奶酪酱
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 按食谱自制时，可在超市乳制品区购买块状或丝状奶酪作为原料。
+    - 超市调味品区通常也有现成的瓶装芝士酱可供选择。

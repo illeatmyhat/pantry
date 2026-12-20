@@ -1,0 +1,41 @@
+fdc_id: 172819
+slug: cookies-butter-commercially-prepared-unenriched
+description: Cookies, butter, commercially prepared, unenriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - butter cookies
+    - shortbread cookies
+    - Danish butter cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle; look for tins or bags near other
+      packaged cookies.
+    - Shortbread or Danish-style butter cookies are the closest everyday
+      equivalent.
+ja-JP:
+  name: クッキー、バター、市販品、非強化
+  aliases:
+    - バタークッキー
+    - ショートブレッド
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで缶入りや袋入りのバタークッキーとして販売されています。
+    - ショートブレッドや輸入菓子コーナーのデンマーク風バタークッキーが近い商品です。
+zh-CN:
+  name: 曲奇饼干，黄油，商业制品，未强化
+  aliases:
+    - 黄油曲奇
+    - 奶油曲奇
+    - 黄油饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干货架上可找到袋装或铁罐装黄油曲奇。
+    - 丹麦风味黄油曲奇（铁罐装）是常见的同类商品。

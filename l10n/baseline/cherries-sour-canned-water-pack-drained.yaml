@@ -1,0 +1,40 @@
+fdc_id: 167769
+slug: cherries-sour-canned-water-pack-drained
+description: Cherries, sour, canned, water pack, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned sour cherries
+    - tart cherries in water
+    - canned tart cherries
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find them in the canned fruit aisle; look for 'no sugar added' or 'water
+      pack' on the label.
+    - Commonly used for pies and baked goods; fresh or frozen tart cherries can
+      substitute.
+ja-JP:
+  name: サクランボ、サワーチェリー、缶詰、水煮、固形分のみ
+  aliases:
+    - サワーチェリー缶詰
+    - 酸味チェリー水煮缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やネット通販で入手できます。
+    - パイやジャム作りに使われることが多く、冷凍サワーチェリーで代用も可能です。
+zh-CN:
+  name: 樱桃，酸樱桃，罐装，清水浸，固形物沥干
+  aliases:
+    - 酸樱桃罐头
+    - 水浸酸樱桃
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，建议在进口超市或跨境电商购买。
+    - 可用新鲜或冷冻酸樱桃代替，用于烘焙效果相近。

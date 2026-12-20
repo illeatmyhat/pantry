@@ -1,0 +1,37 @@
+fdc_id: 168425
+slug: kohlrabi-cooked-boiled-drained-without-salt
+description: Kohlrabi, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - kohlrabi
+    - German turnip
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for kohlrabi in the produce section, especially at larger
+      supermarkets or farmers markets; availability peaks in spring and fall.
+    - Turnips or broccoli stems can substitute in cooked dishes.
+ja-JP:
+  name: コールラビ、加熱調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - コールラビ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや自然食品店の青果コーナーで見つかることがあります。
+    - カブやブロッコリーの茎で代用できます。
+zh-CN:
+  name: 苤蓝，熟制，水煮，沥水，不加盐
+  aliases:
+    - 苤蓝
+    - 球茎甘蓝
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区通常有售，秋冬季节更易找到。
+    - 可用大头菜或西兰花茎替代。

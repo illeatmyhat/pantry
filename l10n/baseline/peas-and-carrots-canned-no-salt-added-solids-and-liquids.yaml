@@ -1,0 +1,35 @@
+fdc_id: 170512
+slug: peas-and-carrots-canned-no-salt-added-solids-and-liquids
+description: Peas and carrots, canned, no salt added, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned peas and carrots
+    - peas and carrots no salt added
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle; look for 'no salt added' on the label.
+    - Frozen peas and carrots are a common substitute with similar convenience.
+ja-JP:
+  name: グリンピースとにんじん、缶詰、食塩無添加、固形分と液汁含む
+  aliases:
+    - グリンピースとにんじん缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーの野菜缶詰売り場で見つかります。
+    - 冷凍のグリンピースとにんじんミックスで代用できます。
+zh-CN:
+  name: 豌豆和胡萝卜，罐装，不加盐，含固形物和汤汁
+  aliases:
+    - 豌豆胡萝卜罐头
+    - 无盐豌豆胡萝卜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，注意选择标注

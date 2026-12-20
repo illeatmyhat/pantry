@@ -1,0 +1,34 @@
+fdc_id: 172301
+slug: infant-formula-mead-johnson-enfamil-with-iron-powder
+description: Infant formula, MEAD JOHNSON, ENFAMIL, with iron, powder
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - baby formula
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside diapers and baby food.
+ja-JP:
+  name: 乳児用粉ミルク、ミードジョンソン、エンファミル、鉄分配合、粉末
+  aliases:
+    - 粉ミルク
+    - 乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内の薬局やスーパーでは日本ブランドの粉ミルクが主流で、エンファミルは輸入品として通販で入手することが多い。
+zh-CN:
+  name: 婴儿配方奶粉，美赞臣，安婴儿，含铁，粉状
+  aliases:
+    - 婴儿奶粉
+    - 配方奶粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 大型超市母婴区有售，进口版本可通过跨境电商购买。

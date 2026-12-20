@@ -1,0 +1,42 @@
+fdc_id: 172024
+slug: pasta-whole-grain-51-percent-whole-wheat-remaining-enriched-semolina-cooked-includes-foods-for-usda-s-food-distribution-program
+description: Pasta, whole grain, 51% whole wheat, remaining enriched semolina,
+  cooked (Includes foods for USDA's Food Distribution Program)
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole wheat pasta
+    - whole grain pasta
+    - whole wheat spaghetti
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta aisle alongside regular pasta; look for boxes labeled
+      '51% whole wheat' or 'whole grain blend'.
+    - Standard all-whole-wheat pasta is a common substitute and is widely
+      available at most supermarkets.
+ja-JP:
+  name: パスタ、全粒穀物、全粒小麦51%・残りは強化セモリナ粉使用、調理済み（USDAの食品配布プログラム対象食品を含む）
+  aliases:
+    - 全粒粉パスタ
+    - ホールグレインパスタ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで取り扱いがある場合があります。
+    - 通常の全粒粉パスタ（100%全粒粉）で代用可能です。
+zh-CN:
+  name: 意大利面，全谷物，51%全麦粉、其余为强化粗粒小麦粉，熟制（含美国农业部食品分发计划食品）
+  aliases:
+    - 全麦意面
+    - 全谷物意大利面
+    - 全麦通心粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市的意大利面货架或进口食品区可找到全麦意面。
+    - 可用100%全麦意大利面代替，风味和营养接近。

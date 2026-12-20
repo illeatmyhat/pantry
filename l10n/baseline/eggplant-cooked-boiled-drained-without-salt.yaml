@@ -1,0 +1,39 @@
+fdc_id: 169229
+slug: eggplant-cooked-boiled-drained-without-salt
+description: Eggplant, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled eggplant
+    - cooked eggplant
+    - aubergine
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh eggplant in the produce section and boil at home; no salt added
+      during cooking.
+    - Japanese or Italian eggplant varieties work equally well.
+ja-JP:
+  name: ナス、調理済み、茹で、水切り、塩なし
+  aliases:
+    - 茹でなす
+    - なすの煮物
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のナスを青果コーナーで購入し、塩を加えずに茹でて水を切って使用します。
+    - 米なす・長なすなど種類は問いません。
+zh-CN:
+  name: 茄子，熟制，水煮，沥水，不加盐
+  aliases:
+    - 水煮茄子
+    - 煮茄子
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜茄子，煮熟后沥干水分即可，烹饪时不加盐。
+    - 圆茄、长茄均可使用，按个人口味选择。

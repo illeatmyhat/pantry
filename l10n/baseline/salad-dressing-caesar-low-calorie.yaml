@@ -1,0 +1,40 @@
+fdc_id: 169877
+slug: salad-dressing-caesar-low-calorie
+description: Salad dressing, caesar, low calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - low calorie Caesar dressing
+    - light Caesar dressing
+    - reduced calorie Caesar dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings,
+      typically labeled 'light' or 'low calorie'.
+    - Regular Caesar dressing can be substituted if calorie content is not a
+      concern.
+ja-JP:
+  name: サラダドレッシング、シーザー、低カロリー
+  aliases:
+    - 低カロリーシーザードレッシング
+    - ライトシーザードレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内メーカーのシーザーサラダドレッシングで代用可能です。
+zh-CN:
+  name: 沙拉酱，凯撒，低卡路里
+  aliases:
+    - 低卡凯撒沙拉酱
+    - 低热量凯撒沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 大型超市的调味品区通常可以找到凯撒沙拉酱，低卡版本可在进口超市或线上购买。
+    - 如不限制热量，可用普通凯撒沙拉酱代替。

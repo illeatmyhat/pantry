@@ -1,0 +1,40 @@
+fdc_id: 174253
+slug: lima-beans-large-mature-seeds-cooked-boiled-without-salt
+description: Lima beans, large, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - lima beans
+    - butter beans
+    - large dried lima beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find dried large lima beans in the dry beans aisle or canned lima beans in
+      the canned goods section.
+    - Canned butter beans are a convenient ready-to-use substitute.
+ja-JP:
+  name: ライマビーン、大粒、乾燥豆、調理済み、塩なしで茹でたもの
+  aliases:
+    - ライマ豆
+    - バタービーン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や一部の大型スーパーの乾物コーナーで乾燥ライマビーンが見つかることがあります。
+    - 大粒の白いんげん豆（白花豆）で代用できる場合があります。
+zh-CN:
+  name: 利马豆，大粒，成熟干豆，烹饪熟，水煮，不加盐
+  aliases:
+    - 利马豆
+    - 棉豆
+    - 白扁豆（大粒）
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或杂粮区可以找到干利马豆。
+    - 也可用白芸豆或大白豆代替。

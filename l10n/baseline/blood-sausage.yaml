@@ -1,0 +1,39 @@
+fdc_id: 171618
+slug: blood-sausage
+description: Blood sausage
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - blood sausage
+    - blood pudding
+    - morcilla
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at butcher shops or European/Latin markets; mainstream supermarkets
+      rarely stock it.
+    - Sometimes sold as black pudding in British or Irish food sections.
+ja-JP:
+  name: ブラッドソーセージ
+  aliases:
+    - ブラッドソーセージ
+    - ブルートヴルスト
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ系の専門店で扱われることが多い。
+    - 一般のスーパーではほとんど見かけない。
+zh-CN:
+  name: 血肠
+  aliases:
+    - 血肠
+    - 猪血肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 进口超市或东北、西式熟食店较易找到。
+    - 普通超市通常不售，可在生鲜电商搜索。

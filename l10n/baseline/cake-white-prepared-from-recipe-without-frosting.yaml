@@ -1,0 +1,41 @@
+fdc_id: 172709
+slug: cake-white-prepared-from-recipe-without-frosting
+description: Cake, white, prepared from recipe without frosting
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white cake
+    - homemade white cake
+    - scratch white cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made white cakes in the bakery section; for homemade, pick up
+      cake flour, sugar, egg whites, and butter in the baking aisle.
+    - A box of white cake mix from the baking aisle is a common shortcut.
+ja-JP:
+  name: ケーキ、ホワイト、レシピから手作り、フロスティングなし
+  aliases:
+    - ホワイトケーキ
+    - バニラスポンジケーキ
+    - 白いケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツ・ベーカリーコーナーで販売されているホワイトケーキで代用できます。
+    - 手作りする場合は、薄力粉・砂糖・バター・卵白などを製菓材料売り場で揃えてください。
+zh-CN:
+  name: 蛋糕，白色，按食谱自制，无糖霜
+  aliases:
+    - 白蛋糕
+    - 原味白蛋糕
+    - 自制白蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区通常有成品白蛋糕出售，可直接购买。
+    - 如需自制，可在烘焙原料区购买低筋面粉、细砂糖、黄油和蛋清等食材。

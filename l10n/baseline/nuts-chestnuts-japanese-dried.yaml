@@ -1,0 +1,37 @@
+fdc_id: 169408
+slug: nuts-chestnuts-japanese-dried
+description: Nuts, chestnuts, japanese, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dried Japanese chestnuts
+    - dried chestnuts
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for dried Japanese chestnuts at Asian grocery stores or online. Dried
+      European chestnuts from specialty or gourmet stores can substitute in most
+      recipes.
+ja-JP:
+  name: ナッツ類、クリ、和グリ（日本グリ）、乾燥
+  aliases:
+    - 干し栗
+    - 乾燥栗
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーや製菓材料売り場で見つかります。秋には生栗も出回りますが、乾燥品は年間を通じて入手可能です。
+zh-CN:
+  name: 坚果，栗子，日本栗，干制
+  aliases:
+    - 干栗子
+    - 日本干栗
+    - 板栗干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或坚果零食区可找到干栗子。日本产干栗可在进口超市或电商平台购买。

@@ -1,0 +1,41 @@
+fdc_id: 175030
+slug: rolls-dinner-wheat
+description: Rolls, dinner, wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat dinner rolls
+    - wheat rolls
+    - brown-and-serve wheat rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bakery or bread aisle; look for both fresh-baked and packaged
+      varieties.
+    - Whole wheat or multigrain dinner rolls are a close substitute.
+ja-JP:
+  name: ロールパン、ディナー用、小麦
+  aliases:
+    - ディナーロール
+    - 小麦ロールパン
+    - ウィートロール
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで購入できます。
+    - 全粒粉ロールパンなどで代用可能です。
+zh-CN:
+  name: 餐包，晚餐用，小麦
+  aliases:
+    - 小麦餐包
+    - 全麦餐包
+    - 小麦晚餐面包卷
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在超市烘焙区或面包货架找到。
+    - 可用全麦面包卷或普通餐包代替。

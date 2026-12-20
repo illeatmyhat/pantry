@@ -1,0 +1,38 @@
+fdc_id: 168605
+slug: beef-retail-cuts-separable-fat-raw
+description: Beef, retail cuts, separable fat, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef fat
+    - beef trimmings
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask the butcher counter for beef fat trimmings or suet; often free or
+      cheap.
+    - Rendered, this becomes beef tallow.
+ja-JP:
+  name: 牛肉、小売部位、分離した脂肪、生
+  aliases:
+    - 牛脂
+    - ヘット
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - スーパーの精肉コーナーで牛脂が無料または安価で手に入ることが多い。
+    - 精肉店に頼めば脂身を分けてもらえる。
+zh-CN:
+  name: 牛肉，零售分割部位，分离的脂肪，生
+  aliases:
+    - 牛油
+    - 牛肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在肉摊或市场向摊主索要牛肥膘，通常很便宜。
+    - 熬制后即为牛油（牛脂）。

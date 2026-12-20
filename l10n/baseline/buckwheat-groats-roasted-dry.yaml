@@ -1,0 +1,42 @@
+fdc_id: 170685
+slug: buckwheat-groats-roasted-dry
+description: Buckwheat groats, roasted, dry
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - kasha
+    - roasted buckwheat
+    - toasted buckwheat groats
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for it labeled 'kasha' in the pasta or grains aisle; also found in
+      the natural/bulk foods section.
+    - Unroasted buckwheat groats can substitute but will have a milder, earthier
+      flavor.
+ja-JP:
+  name: そば米（丸粒）、ロースト、乾燥
+  aliases:
+    - ローストそば米
+    - カーシャ
+    - 焙煎そば粒
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。オンラインでも購入可能です。
+    - 代替品として生のそば米（丸粒）を使用する場合は、フライパンで乾煎りすると近い風味になります。
+zh-CN:
+  name: 荞麦米（整粒），烘烤，干燥
+  aliases:
+    - 烤荞麦粒
+    - 荞麦仁
+    - 卡莎
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 普通超市较少见，可前往进口食品超市或有机食品店购买，也可在网上购买。
+    - 未烘烤的荞麦粒可作为替代品，使用前在干锅中翻炒至香即可。

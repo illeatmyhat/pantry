@@ -1,0 +1,40 @@
+fdc_id: 175156
+slug: fish-tuna-fresh-skipjack-raw
+description: Fish, tuna, fresh, skipjack, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - skipjack tuna
+    - bonito
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh skipjack is uncommon in ordinary supermarkets; check a fishmonger or
+      Asian/Japanese market.
+    - Other fresh tuna or canned skipjack can substitute.
+ja-JP:
+  name: 魚、まぐろ、生鮮、かつお、生
+  aliases:
+    - カツオ
+    - 鰹
+    - かつお
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで刺身用やたたき用が手に入ります。
+    - 旬の時期は入手しやすくなります。
+zh-CN:
+  name: 鱼，金枪鱼，鲜，鲣鱼，生
+  aliases:
+    - 鲣鱼
+    - 正鲣
+    - 烟仔鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 普通超市少见鲜鲣鱼，可到海鲜市场或日料食材店购买。
+    - 也可用其他鲜金枪鱼替代。

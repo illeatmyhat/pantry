@@ -1,0 +1,40 @@
+fdc_id: 175246
+slug: beans-small-white-mature-seeds-cooked-boiled-with-salt
+description: Beans, small white, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - small white beans
+    - navy beans
+    - pea beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned small white beans in the canned goods aisle; dried versions
+      are in the dry goods or bean aisle and need soaking and boiling.
+    - Navy beans are the most common label name to look for.
+ja-JP:
+  name: インゲン豆、小粒白色、完熟種子、調理済み、ゆで、塩使用
+  aliases:
+    - 白インゲン豆
+    - ネイビービーン
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰の白インゲン豆はスーパーの缶詰コーナーで見つかります。乾燥豆は輸入食材店や大型スーパーの乾物コーナーで取り扱いがあります。
+    - 大豆の水煮缶で代用できる場合もあります。
+zh-CN:
+  name: 菜豆，小粒白色，成熟种子，烹饪，水煮，加盐
+  aliases:
+    - 小白豆
+    - 海军豆
+    - 白芸豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 罐装小白豆可在超市罐头区找到，干豆通常在粮油干货区出售，需提前浸泡煮熟。
+    - 可用普通白芸豆或其他白色豆类代替。

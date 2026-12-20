@@ -1,0 +1,41 @@
+fdc_id: 174287
+slug: veggie-burgers-or-soyburgers-unprepared
+description: Veggie burgers or soyburgers, unprepared
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie burger
+    - plant-based burger patty
+    - soy burger
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen foods aisle alongside other meat alternatives.
+    - Also available refrigerated in some stores near the deli or produce
+      section.
+ja-JP:
+  name: ベジバーガーまたは大豆バーガー、未調理
+  aliases:
+    - ベジバーガー
+    - 大豆ハンバーガーパティ
+    - 植物性バーガー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで取り扱いがあります。
+    - 輸入食品コーナーや自然食品店でも見つかることがあります。
+zh-CN:
+  name: 蔬菜汉堡或大豆汉堡，未烹制
+  aliases:
+    - 素食汉堡
+    - 蔬菜堡
+    - 大豆汉堡饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 通常在超市冷冻食品区可以找到，部分进口超市也有售。
+    - 也可在主打健康或素食的专门店购买。

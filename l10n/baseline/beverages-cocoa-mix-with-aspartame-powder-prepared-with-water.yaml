@@ -1,0 +1,37 @@
+fdc_id: 175092
+slug: beverages-cocoa-mix-with-aspartame-powder-prepared-with-water
+description: Beverages, cocoa mix, with aspartame, powder, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sugar-free hot cocoa mix
+    - diet hot chocolate mix
+    - aspartame cocoa powder
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the hot cocoa and instant beverage aisle near coffee and tea.
+      Look for packets or tins labeled 'no sugar added' or 'diet.'
+ja-JP:
+  name: 飲料、ココアミックス、アスパルテーム入り、粉末、水で調製したもの
+  aliases:
+    - シュガーフリーココア
+    - ダイエットホットチョコレート
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのコーヒー・ティー売り場でインスタントココアのコーナーをご確認ください。砂糖不使用タイプは輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 饮料，可可粉冲剂，含阿斯巴甜，粉末，用水冲调
+  aliases:
+    - 无糖可可粉
+    - 代糖热巧克力粉
+    - 低糖可可冲饮
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常摆放在超市冲饮区或固体饮料货架，可寻找标注'无糖'或'代糖'字样的产品。

@@ -1,0 +1,40 @@
+fdc_id: 167972
+slug: candies-butterscotch
+description: Candies, butterscotch
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - butterscotch candies
+    - butterscotch drops
+    - butterscotch hard candy
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle; often sold in bags of individually wrapped
+      pieces.
+    - Also available at bulk candy stores or in seasonal gift tins.
+ja-JP:
+  name: キャンディ、バタースコッチ
+  aliases:
+    - バタースコッチキャンディ
+    - バタースコッチ飴
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・飴コーナーで見つかることが多いです。
+    - 輸入菓子売場や輸入食品店でも取り扱いがあります。
+zh-CN:
+  name: 糖果，奶油太妃糖
+  aliases:
+    - 奶油太妃糖
+    - 黄油太妃糖
+    - 硬糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市糖果零食区可以找到，通常以袋装或散装销售。
+    - 进口食品超市或网购平台选择更多。

@@ -1,0 +1,38 @@
+fdc_id: 169939
+slug: pears-canned-heavy-syrup-pack-solids-and-liquids
+description: Pears, canned, heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned pears in heavy syrup
+    - pears in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned fruits.
+    - No-sugar-added or juice-packed versions are common substitutes if you
+      prefer less sweetness.
+ja-JP:
+  name: 洋ナシ、缶詰、重シロップ漬け、固形分および液汁含む
+  aliases:
+    - 洋梨の缶詰（ヘビーシロップ）
+    - シロップ漬け洋梨缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - ライトシロップや果汁漬けの缶詰も代替として利用できます。
+zh-CN:
+  name: 梨，罐装，浓糖浆，固体及液体
+  aliases:
+    - 糖水梨罐头
+    - 罐装梨（浓糖浆）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到。
+    - 如需降低甜度，可选择果汁糖浆或无糖版本作为替代。

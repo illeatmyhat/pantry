@@ -1,0 +1,40 @@
+fdc_id: 174115
+slug: beverages-carob-flavor-beverage-mix-powder-prepared-with-whole-milk
+description: Beverages, Carob-flavor beverage mix, powder, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - carob milk
+    - carob drink
+    - carob cocoa mix
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Carob beverage powder is rarely stocked in standard supermarkets; look in
+      natural food stores or health food shops.
+    - It can be substituted with cocoa or hot chocolate mix if carob flavor is
+      not essential.
+ja-JP:
+  name: 飲料、キャロブ風味飲料ミックス、粉末、全乳で調製したもの
+  aliases:
+    - キャロブドリンク
+    - キャロブミルク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - キャロブパウダーの飲料ミックスは一般的なスーパーではほぼ取り扱いがなく、自然食品店や輸入食材店での購入が現実的です。
+    - ココアパウダーで代用することも可能です。
+zh-CN:
+  name: 饮料，角豆风味饮料粉，粉末状，用全脂牛奶冲调
+  aliases:
+    - 角豆饮料
+    - 角豆奶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 角豆风味饮料粉在普通超市较难买到，建议在进口食品店或健康食品店寻找。
+    - 可用可可粉或热巧克力粉代替。

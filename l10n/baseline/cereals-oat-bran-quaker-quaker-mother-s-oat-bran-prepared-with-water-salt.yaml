@@ -1,0 +1,37 @@
+fdc_id: 172978
+slug: cereals-oat-bran-quaker-quaker-mother-s-oat-bran-prepared-with-water-salt
+description: Cereals, Oat Bran, QUAKER, QUAKER/MOTHER'S Oat Bran, prepared with water, salt
+category: Breakfast Cereals
+brand: Quaker
+en-US:
+  aliases:
+    - oat bran hot cereal
+    - oat bran
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold as dry oat bran in the hot cereal/oatmeal aisle; you prepare it with
+      water at home.
+ja-JP:
+  name: シリアル、オートブラン、QUAKER、QUAKER/MOTHER'S オートブラン、水と塩で調理
+  aliases:
+    - オートブラン
+    - オーツふすま
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで乾燥オートブランを購入し、家庭で水を加えて調理します。
+    - オートミールで代用できます。
+zh-CN:
+  name: 麦片、燕麦麸、桂格（QUAKER）、QUAKER/MOTHER'S 燕麦麸、加水和盐煮制
+  aliases:
+    - 燕麦麸
+    - 燕麦麸皮
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 通常以干燥燕麦麸出售，需在家加水煮制；进口超市或电商较易购得。
+    - 可用燕麦片替代。

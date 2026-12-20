@@ -1,0 +1,34 @@
+fdc_id: 171622
+slug: bratwurst-pork-beef-link
+description: Bratwurst, pork, beef, link
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - bratwurst
+    - brats
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found with fresh sausages in the refrigerated meat case.
+ja-JP:
+  name: ブラートヴルスト、豚肉・牛肉、リンク（一本もの）
+  aliases:
+    - ブラートヴルスト
+    - 焼きソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのソーセージ売り場で見つかることがある。
+zh-CN:
+  name: 德式香肠（油煎肠），猪肉、牛肉，整条
+  aliases:
+    - 德式香肠
+    - 煎肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品超市的冷藏香肠区。

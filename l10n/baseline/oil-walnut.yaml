@@ -1,0 +1,37 @@
+fdc_id: 171030
+slug: oil-walnut
+description: Oil, walnut
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - walnut oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found near other specialty oils and vinegars in the condiments or
+      salad dressing aisle.
+    - Not heat-stable; best used for finishing or dressings rather than
+      high-heat cooking.
+ja-JP:
+  name: 油、クルミ
+  aliases:
+    - ウォールナッツオイル
+    - くるみ油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - サラダ油売り場やオイル・ドレッシングコーナーで取り扱いがあります。
+    - 加熱に弱いため、仕上げやドレッシング用に向いています。
+zh-CN:
+  name: 油，核桃油
+  aliases:
+    - 核桃油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市粮油区与其他食用油摆放在一起。
+    - 不耐高温，适合凉拌或作为调味油使用。

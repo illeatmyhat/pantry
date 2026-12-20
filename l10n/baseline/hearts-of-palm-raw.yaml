@@ -1,0 +1,40 @@
+fdc_id: 167714
+slug: hearts-of-palm-raw
+description: Hearts of palm, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - hearts of palm
+    - palm hearts
+    - swamp cabbage
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Fresh hearts of palm are rarely found in US supermarkets; the canned or
+      jarred version is widely available in the canned vegetables aisle.
+    - Look in the international or specialty produce section if seeking fresh.
+ja-JP:
+  name: ヤシの芽（ハーツ・オブ・パーム）、生
+  aliases:
+    - ハーツオブパーム
+    - パームハート
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では生のハーツオブパームはほとんど流通しておらず、輸入食材店や通販で缶詰・瓶詰めが手に入ります。
+    - 缶詰タイプをオンラインショップで探すのが確実です。
+zh-CN:
+  name: 棕榈心，生
+  aliases:
+    - 棕榈芯
+    - 心棕
+    - 棕榈嫩芽
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 新鲜棕榈心在中国大陆极为少见，通常在进口超市或跨境电商平台可找到罐装产品。
+    - 可在大型进口超市的进口蔬菜罐头区寻找。

@@ -1,0 +1,40 @@
+fdc_id: 168948
+slug: potatoes-french-fried-cross-cut-frozen-unprepared
+description: Potatoes, french fried, cross cut, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - crinkle-cut fries
+    - waffle fries
+    - frozen fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other frozen fries and
+      vegetables.
+    - Look for 'crinkle cut' or 'cross cut' labeling on the bag.
+ja-JP:
+  name: ポテト、フライドポテト、クロスカット、冷凍、未調理
+  aliases:
+    - 冷凍フライドポテト
+    - クロスカットフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで冷凍ポテトフライとして販売されています。
+    - クリンクルカットやウェーブカットとも呼ばれることがあります。
+zh-CN:
+  name: 马铃薯，炸薯条，十字切，冷冻，未经烹制
+  aliases:
+    - 冷冻薯条
+    - 格纹薯条
+    - 花纹薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的冷冻薯条货架上可找到。
+    - 常见的波纹切或格纹切款式，口感与普通直条薯条相近。

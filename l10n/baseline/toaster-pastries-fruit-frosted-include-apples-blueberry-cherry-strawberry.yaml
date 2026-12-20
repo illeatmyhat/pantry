@@ -1,0 +1,40 @@
+fdc_id: 167927
+slug: toaster-pastries-fruit-frosted-include-apples-blueberry-cherry-strawberry
+description: Toaster Pastries, fruit, frosted (include apples, blueberry,
+  cherry, strawberry)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toaster strudel
+    - pop tarts
+    - frosted fruit toaster pastries
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread or breakfast pastry aisle near other toaster pastries
+      and breakfast items.
+    - Available in apple, blueberry, cherry, and strawberry flavors.
+ja-JP:
+  name: トースタースイーツ（ペストリー）、フルーツ入り、フロスティング付き（アップル、ブルーベリー、チェリー、ストロベリーを含む）
+  aliases:
+    - ポップタルト
+    - トースタースイーツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品がほとんどないため、オンラインでも購入可能です。
+zh-CN:
+  name: 烤面包机糕点，水果馅，有糖霜（包括苹果、蓝莓、樱桃、草莓）
+  aliases:
+    - 果酱夹心烤饼
+    - PopTarts
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或山姆会员店等大型会员店可能有售。
+    - 国内类似产品较少，也可通过跨境电商购买。

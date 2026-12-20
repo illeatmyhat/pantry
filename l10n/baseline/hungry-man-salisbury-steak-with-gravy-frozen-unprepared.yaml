@@ -1,0 +1,35 @@
+fdc_id: 169782
+slug: hungry-man-salisbury-steak-with-gravy-frozen-unprepared
+description: HUNGRY MAN, Salisbury Steak With Gravy, frozen, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: Hungry-Man
+en-US:
+  aliases:
+    - Salisbury steak TV dinner
+    - frozen Salisbury steak meal
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen meals/TV dinner aisle.
+ja-JP:
+  name: ハングリーマン、グレービーソース添えソールズベリーステーキ、冷凍、調理前
+  aliases:
+    - 冷凍ソールズベリーステーキ
+    - 冷凍ミール
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 米国系冷凍ミールは輸入食品店か通販でないと入手しにくい。
+    - 和風ハンバーグの冷凍弁当で代用可能。
+zh-CN:
+  name: Hungry-Man（饿汉）牌，索尔兹伯里牛肉饼配肉汁，冷冻，未加工
+  aliases:
+    - 冷冻牛肉饼套餐
+    - 冷冻西式正餐
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 这类美式冷冻速食套餐多需进口超市或跨境电商购买。

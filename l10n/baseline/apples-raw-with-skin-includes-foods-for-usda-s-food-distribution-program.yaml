@@ -1,0 +1,37 @@
+fdc_id: 171688
+slug: apples-raw-with-skin-includes-foods-for-usda-s-food-distribution-program
+description: Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apple
+    - fresh apple
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section; many varieties available year-round.
+    - Common varieties include Fuji, Gala, Honeycrisp, and Granny Smith.
+ja-JP:
+  name: リンゴ、生、皮付き（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - りんご
+    - リンゴ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 青果コーナーで年間を通じて販売されています。
+    - ふじ、サンふじ、王林など多くの品種があります。
+zh-CN:
+  name: 苹果，生，带皮（包含美国农业部食品分发计划食品）
+  aliases:
+    - 苹果
+    - 鲜苹果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区常年有售，品种丰富。
+    - 常见品种有富士、嘎啦、红星等。

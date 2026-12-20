@@ -1,0 +1,36 @@
+fdc_id: 174795
+slug: snacks-granola-bars-quaker-oatmeal-to-go-all-flavors
+description: Snacks, granola bars, QUAKER OATMEAL TO GO, all flavors
+category: Snacks
+brand: QUAKER
+en-US:
+  aliases:
+    - Oatmeal to Go bars
+    - breakfast bars
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cereal or snack-bar aisle with other granola and breakfast
+      bars.
+ja-JP:
+  name: スナック、グラノーラバー、QUAKER オートミール・トゥ・ゴー、全フレーバー
+  aliases:
+    - グラノーラバー
+    - シリアルバー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手可能。一般的なスーパーでは取り扱いが少ない。
+zh-CN:
+  name: 零食、格兰诺拉燕麦棒、桂格即食燕麦棒、全口味
+  aliases:
+    - 燕麦棒
+    - 谷物棒
+    - 早餐棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口超市或跨境电商购买，普通超市少见。

@@ -1,0 +1,41 @@
+fdc_id: 174080
+slug: cookie-chocolate-with-icing-or-coating
+description: Cookie, chocolate, with icing or coating
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate iced cookie
+    - chocolate frosted cookie
+    - chocolate coated cookie
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle; includes products like
+      chocolate-dipped or chocolate-frosted cookies.
+    - Also available in the bakery section for fresh-made versions.
+ja-JP:
+  name: クッキー、チョコレート、アイシングまたはコーティング付き
+  aliases:
+    - チョコがけクッキー
+    - チョコレートコーティングクッキー
+    - チョコアイシングクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキー売り場で購入できます。
+    - チョコがけビスケットやアイシングクッキーとして販売されていることが多いです。
+zh-CN:
+  name: 曲奇饼干，巧克力，带糖霜或涂层
+  aliases:
+    - 巧克力涂层曲奇
+    - 巧克力糖霜饼干
+    - 巧克力裹衣饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干区可以找到，有糖霜款和巧克力涂层款两种常见形式。
+    - 进口品牌版本可在进口超市或线上购买。

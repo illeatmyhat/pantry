@@ -1,0 +1,41 @@
+fdc_id: 170871
+slug: milk-reduced-fat-fluid-2-percent-milkfat-protein-fortified-with-added-vitamin-a-and-vitamin-d
+description: Milk, reduced fat, fluid, 2% milkfat, protein fortified, with added
+  vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - 2% milk
+    - reduced fat milk
+    - protein-fortified 2% milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the refrigerated dairy aisle alongside other fluid milks.
+    - Less common than standard 2% milk; check labels for 'protein fortified' if
+      the recipe specifies it.
+ja-JP:
+  name: 牛乳、低脂肪、液状、乳脂肪分2%、タンパク質強化、ビタミンA・ビタミンD添加
+  aliases:
+    - 低脂肪牛乳
+    - 2%牛乳
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - タンパク質強化タイプは国内スーパーではほぼ見かけないため、輸入食品店やオンラインでの購入が現実的です。
+    - 一般的な低脂肪牛乳（成分調整牛乳）で代用可能です。
+zh-CN:
+  name: 牛奶，低脂，液态，乳脂含量2%，强化蛋白质，添加维生素A和维生素D
+  aliases:
+    - 低脂牛奶
+    - 2%脂肪牛奶
+    - 减脂牛奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市冷藏乳制品区可找到低脂牛奶，但强化蛋白质款式较少见，可留意标签说明。
+    - 若找不到蛋白质强化款，可用普通低脂牛奶代替。

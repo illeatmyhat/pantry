@@ -1,0 +1,43 @@
+fdc_id: 173219
+slug: beverages-malted-drink-mix-natural-with-added-nutrients-powder-prepared-with-whole-milk
+description: Beverages, Malted drink mix, natural, with added nutrients, powder,
+  prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - malted milk drink
+    - malt drink mix with milk
+    - natural malt powder drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for powdered malted drink mixes in the beverage or breakfast drink
+      aisle; Ovaltine and similar brands are widely available.
+    - Prepare by stirring powder into warm or cold whole milk per package
+      directions.
+ja-JP:
+  name: 飲料、麦芽飲料ミックス、ナチュラル、栄養素添加、粉末、全乳で調製したもの
+  aliases:
+    - 麦芽飲料
+    - モルトドリンク
+    - オバルチン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 全脂牛乳に溶かして飲む粉末タイプの麦芽飲料です。
+zh-CN:
+  name: 饮料，麦芽饮料粉，天然，添加营养素，粉末，用全脂牛奶冲调
+  aliases:
+    - 麦芽饮料粉
+    - 麦乳精
+    - 营养麦芽奶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市冲调饮料或奶粉区可找到类似产品，麦乳精在国内较为常见。
+    - 用全脂牛奶冲调后饮用，口感更浓郁。

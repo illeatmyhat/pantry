@@ -1,0 +1,37 @@
+fdc_id: 174790
+slug: pretzels-soft-unsalted
+description: Pretzels, soft, unsalted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - soft pretzels
+    - unsalted soft pretzels
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find fresh soft pretzels at the bakery counter or in the frozen foods
+      aisle. Unsalted versions are less common; check the frozen snacks section
+      or specialty bakeries.
+ja-JP:
+  name: プレッツェル、ソフト、無塩
+  aliases:
+    - ソフトプレッツェル
+    - 塩なしソフトプレッツェル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで冷凍品が見つかることがあります。国内では塩あり商品が主流で、無塩タイプは入手が難しい場合があります。
+zh-CN:
+  name: 椒盐卷饼，软式，无盐
+  aliases:
+    - 软椒盐饼
+    - 软蝴蝶饼
+    - 软扭结饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 进口超市或大型会员店（如山姆会员店）的冷冻区偶有销售。无盐版本较少见，可考虑在跨境电商平台购买。

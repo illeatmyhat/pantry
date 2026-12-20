@@ -1,0 +1,41 @@
+fdc_id: 173054
+slug: beef-ribeye-cap-steak-boneless-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-grilled
+description: Beef, ribeye cap steak, boneless, separable lean only, trimmed to
+  0" fat, all grades, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - ribeye cap steak
+    - spinalis
+    - ribeye cap
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ribeye cap (spinalis dorsi) is a premium cut usually requested from a
+      butcher; most supermarkets sell whole ribeye instead.
+    - Ask the butcher to separate the cap, or buy a whole ribeye and trim it
+      yourself.
+ja-JP:
+  name: 牛肉、リブアイキャップステーキ、骨なし、赤身のみ分離、脂肪0インチにトリミング、全等級、加熱、グリル
+  aliases:
+    - リブキャップ
+    - リブアイキャップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - リブアイキャップ（リブ芯の外側の肉）は精肉店や専門店で取り寄せが必要なことが多いです。
+    - 一般的なスーパーではリブロース全体で売られています。
+zh-CN:
+  name: 牛肉、眼肉盖牛排、去骨、仅可分离瘦肉、修整至0英寸脂肪、所有等级、烹制、烤
+  aliases:
+    - 眼肉盖
+    - 上脑盖肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 眼肉盖是高端部位，通常需在专门肉铺或进口超市订购。
+    - 普通超市多只售整块眼肉（肋眼），可请师傅分割出盖肉。

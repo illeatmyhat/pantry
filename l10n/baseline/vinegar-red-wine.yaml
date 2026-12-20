@@ -1,0 +1,33 @@
+fdc_id: 172240
+slug: vinegar-red-wine
+description: Vinegar, red wine
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - red wine vinegar
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or salad dressing aisle of most supermarkets.
+ja-JP:
+  name: ビネガー、赤ワイン
+  aliases:
+    - 赤ワインビネガー
+    - 赤ワイン酢
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。
+zh-CN:
+  name: 醋，红葡萄酒醋
+  aliases:
+    - 红酒醋
+    - 红葡萄酒醋
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可以找到，部分小超市可能备货有限。

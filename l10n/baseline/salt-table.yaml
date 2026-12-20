@@ -1,0 +1,40 @@
+fdc_id: 173468
+slug: salt-table
+description: Salt, table
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - table salt
+    - salt
+    - iodized salt
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spices and baking aisle of any supermarket.
+    - Both iodized and non-iodized varieties are widely available.
+ja-JP:
+  name: 塩、食卓塩
+  aliases:
+    - 食卓塩
+    - 塩
+    - テーブルソルト
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。
+    - 精製塩・天然塩など種類が豊富に揃っています。
+zh-CN:
+  name: 盐，食盐
+  aliases:
+    - 食盐
+    - 盐
+    - 加碘盐
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区即可购买。
+    - 通常有加碘盐和未加碘盐两种选择。

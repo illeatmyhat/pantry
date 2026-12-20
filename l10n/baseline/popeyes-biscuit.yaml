@@ -1,0 +1,26 @@
+fdc_id: 172086
+slug: popeyes-biscuit
+description: POPEYES, biscuit
+category: Fast Foods
+brand: POPEYES
+en-US:
+  aliases:
+    - Popeyes biscuit
+  errand: null
+  notes:
+    - This is a menu item sold only at Popeyes restaurants; buy refrigerated or
+      boxed biscuit mix at a supermarket to make similar biscuits at home.
+ja-JP:
+  name: ポパイズ、ビスケット
+  aliases:
+    - ポパイズのビスケット
+  errand: null
+  notes:
+    - ポパイズの店舗で提供されるメニュー品で、小売店では購入できません。
+zh-CN:
+  name: 博派斯（Popeyes）、比斯吉
+  aliases:
+    - 博派斯饼
+  errand: null
+  notes:
+    - 这是博派斯餐厅的菜单食品，零售店不出售。

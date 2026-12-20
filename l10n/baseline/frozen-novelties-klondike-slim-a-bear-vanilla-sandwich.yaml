@@ -1,0 +1,36 @@
+fdc_id: 170666
+slug: frozen-novelties-klondike-slim-a-bear-vanilla-sandwich
+description: Frozen novelties, KLONDIKE, SLIM-A-BEAR Vanilla Sandwich
+category: Sweets
+brand: KLONDIKE
+en-US:
+  aliases:
+    - ice cream sandwich
+    - Slim-a-Bear vanilla sandwich
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen novelties/ice cream aisle of any supermarket.
+ja-JP:
+  name: 冷菓、KLONDIKE、SLIM-A-BEAR バニラサンドイッチ
+  aliases:
+    - アイスサンド
+    - アイスクリームサンドイッチ
+  errand:
+    store: online
+    section: ice_cream
+  notes:
+    - この特定ブランドは輸入品で、国内のスーパーではほぼ扱いがない。
+    - 一般的なアイスサンドで代用可。
+zh-CN:
+  name: 冷冻甜点，KLONDIKE，SLIM-A-BEAR 香草夹心冰淇淋三明治
+  aliases:
+    - 冰淇淋三明治
+    - 香草夹心冰砖
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 该品牌为进口商品，国内普通超市少见，可通过跨境电商购买。
+    - 可用普通冰淇淋三明治替代。

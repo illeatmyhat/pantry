@@ -1,0 +1,40 @@
+fdc_id: 169731
+slug: noodles-egg-dry-enriched
+description: Noodles, egg, dry, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - dry egg noodles
+    - egg noodles
+    - dried egg noodles
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta or dry noodle aisle alongside other egg-based pastas.
+    - Wide, medium, and fine cuts are all common; choose the width that suits
+      your recipe.
+ja-JP:
+  name: 卵麺、乾燥、強化小麦粉使用
+  aliases:
+    - エッグヌードル
+    - 乾燥卵麺
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - スーパーの乾麺コーナーで販売されていることがあります。
+    - 輸入食材店やオンラインでも入手可能です。
+zh-CN:
+  name: 鸡蛋面条，干，强化
+  aliases:
+    - 鸡蛋挂面
+    - 干鸡蛋面
+    - 蛋面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的挂面/面条区可购买到。
+    - 常见于干货或粮油区，可替代普通挂面使用。

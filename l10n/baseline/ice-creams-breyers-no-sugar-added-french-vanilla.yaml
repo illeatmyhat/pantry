@@ -1,0 +1,36 @@
+fdc_id: 170263
+slug: ice-creams-breyers-no-sugar-added-french-vanilla
+description: Ice creams, BREYERS, No Sugar Added, French Vanilla
+category: Sweets
+brand: BREYERS
+en-US:
+  aliases:
+    - no sugar added French vanilla ice cream
+    - sugar free vanilla ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - In the frozen dessert aisle alongside other ice cream tubs.
+ja-JP:
+  name: アイスクリーム、BREYERS（ブレイヤーズ）、砂糖無添加、フレンチバニラ
+  aliases:
+    - シュガーフリーアイスクリーム
+    - フレンチバニラアイス
+  errand:
+    store: online
+    section: ice_cream
+  notes:
+    - この米国ブランドは輸入食品店か通販でないと入手しにくい。
+    - 砂糖無添加のバニラアイスは国内メーカー品で代用できる。
+zh-CN:
+  name: 冰淇淋，BREYERS（百瑞）牌，无添加糖，法式香草味
+  aliases:
+    - 无糖香草冰淇淋
+    - 法式香草冰淇淋
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 该美国品牌通常需通过进口超市或跨境电商购买。
+    - 可用国产无糖香草冰淇淋替代。

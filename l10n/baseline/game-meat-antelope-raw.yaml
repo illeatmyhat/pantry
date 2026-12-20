@@ -1,0 +1,37 @@
+fdc_id: 175292
+slug: game-meat-antelope-raw
+description: Game meat, antelope, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - antelope meat
+    - antelope
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Antelope is not stocked by ordinary supermarkets; order from a game-meat
+      supplier online.
+    - Venison is the closest widely available substitute.
+ja-JP:
+  name: ジビエ肉、アンテロープ（カモシカ）、生
+  aliases:
+    - アンテロープ肉
+    - カモシカ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱いがなく、ジビエ専門の通販で入手するのが現実的です。
+    - 入手しにくい場合は鹿肉で代用できます。
+zh-CN:
+  name: 野味肉，羚羊，生
+  aliases:
+    - 羚羊肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市不售，需通过野味肉类电商订购。
+    - 可用鹿肉作为较易获得的替代品。

@@ -1,0 +1,26 @@
+fdc_id: 170790
+slug: chick-fil-a-chicken-sandwich
+description: CHICK-FIL-A, chicken sandwich
+category: Fast Foods
+brand: CHICK-FIL-A
+en-US:
+  aliases:
+    - chicken sandwich
+    - Chick-fil-A chicken sandwich
+  errand: null
+  notes:
+    - Menu item sold only at Chick-fil-A restaurants.
+ja-JP:
+  name: チックフィレイ、チキンサンドイッチ
+  aliases:
+    - チキンサンド
+  errand: null
+  notes:
+    - チックフィレイ店舗のみで販売されるメニュー品です。
+zh-CN:
+  name: 福来鸡（Chick-fil-A），鸡肉三明治
+  aliases:
+    - 鸡肉三明治
+  errand: null
+  notes:
+    - 福来鸡餐厅的菜单食品，仅在门店出售。

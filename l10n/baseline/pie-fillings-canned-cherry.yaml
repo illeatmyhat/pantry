@@ -1,0 +1,38 @@
+fdc_id: 168824
+slug: pie-fillings-canned-cherry
+description: Pie fillings, canned, cherry
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - cherry pie filling
+    - canned cherry pie filling
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the baking or canned goods aisle alongside other pie fillings
+      and fruit.
+    - Also works as a topping for cheesecake, ice cream, or pancakes.
+ja-JP:
+  name: パイフィリング、缶詰、チェリー
+  aliases:
+    - チェリーパイフィリング
+    - 缶詰チェリーフィリング
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーまたはお菓子・製菓材料コーナーで見つかることが多いです。
+    - チーズケーキやアイスクリームのトッピングにも使えます。
+zh-CN:
+  name: 派馅，罐装，樱桃
+  aliases:
+    - 樱桃派馅
+    - 罐装樱桃馅
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 通常在超市罐头区或烘焙原料区可以找到。
+    - 也可用作芝士蛋糕或冰淇淋的配料。

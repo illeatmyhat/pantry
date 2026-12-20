@@ -1,0 +1,36 @@
+fdc_id: 170204
+slug: beef-cured-pastrami
+description: Beef, cured, pastrami
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - pastrami
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found at the deli counter sliced to order, or pre-packaged near other cold
+      cuts.
+ja-JP:
+  name: 牛肉、塩漬け、パストラミ
+  aliases:
+    - パストラミ
+    - パストラミビーフ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下のデリコーナーで見つかりやすい。
+    - 一般スーパーでは取り扱いが少ない。
+zh-CN:
+  name: 牛肉，腌制，五香熏牛肉（帕斯特拉米）
+  aliases:
+    - 熏牛肉
+    - 帕斯特拉米牛肉
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市或会员制商超的冷切肉区。
+    - 普通超市较难买到，可考虑跨境电商。

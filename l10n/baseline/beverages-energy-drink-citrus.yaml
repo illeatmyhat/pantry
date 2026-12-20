@@ -1,0 +1,36 @@
+fdc_id: 174108
+slug: beverages-energy-drink-citrus
+description: Beverages,  Energy drink, Citrus
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - citrus energy drink
+    - energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage or energy drink aisle of most supermarkets and
+      convenience stores.
+    - Common citrus varieties include lemon-lime, orange, and grapefruit flavors.
+ja-JP:
+  name: 飲料、エナジードリンク、シトラス
+  aliases:
+    - エナジードリンク（シトラス味）
+    - 柑橘系エナジードリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーやコンビニの清涼飲料水コーナーで購入できます。
+zh-CN:
+  name: 饮料、能量饮料、柑橘味
+  aliases:
+    - 柑橘味能量饮料
+    - 功能饮料（柑橘味）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市或便利店的饮料区可以找到。

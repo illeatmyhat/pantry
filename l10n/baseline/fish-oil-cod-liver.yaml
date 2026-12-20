@@ -1,0 +1,36 @@
+fdc_id: 173577
+slug: fish-oil-cod-liver
+description: Fish oil, cod liver
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cod liver oil
+    - cod oil supplement
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - Usually found in the vitamin and supplement aisle, sold as liquid or
+      softgel capsules.
+    - Also available at pharmacies and health food stores.
+ja-JP:
+  name: 魚油、タラの肝臓由来
+  aliases:
+    - タラ肝油
+    - 肝油
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - 薬局やスーパーのサプリメントコーナーで液体またはカプセル状で販売されています。
+zh-CN:
+  name: 鱼油，鳕鱼肝脏
+  aliases:
+    - 鳕鱼肝油
+    - 肝油
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - 通常在超市或药店的保健品/营养补充剂区域可以找到，有液体和胶囊两种形式。

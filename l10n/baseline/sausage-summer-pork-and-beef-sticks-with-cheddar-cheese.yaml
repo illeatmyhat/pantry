@@ -1,0 +1,38 @@
+fdc_id: 174599
+slug: sausage-summer-pork-and-beef-sticks-with-cheddar-cheese
+description: Sausage, summer, pork and beef, sticks, with cheddar cheese
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - summer sausage sticks with cheddar
+    - cheddar summer sausage sticks
+    - meat sticks with cheese
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found near packaged cured meats and snack sticks, often by the deli or in
+      the meat snack aisle.
+ja-JP:
+  name: ソーセージ、サマーソーセージ、豚肉と牛肉、スティック状、チェダーチーズ入り
+  aliases:
+    - サマーソーセージ
+    - チーズ入りサラミスティック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やカルディなどの専門店で扱われることが多い。
+    - 一般的なサラミやドライソーセージで代用できる。
+zh-CN:
+  name: 香肠、夏季香肠、猪肉与牛肉、条状、含切达奶酪
+  aliases:
+    - 夏季香肠条
+    - 奶酪味肉肠条
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市少见，多通过进口食品电商购买。
+    - 可用萨拉米或其他即食肉肠替代。

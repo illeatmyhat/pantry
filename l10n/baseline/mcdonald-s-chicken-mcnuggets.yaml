@@ -1,0 +1,32 @@
+fdc_id: 173297
+slug: mcdonald-s-chicken-mcnuggets
+description: McDONALD'S, Chicken McNUGGETS
+category: Fast Foods
+brand: McDONALD'S
+en-US:
+  aliases:
+    - Chicken McNuggets
+    - McNuggets
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at McDonald's restaurants.
+    - For a grocery alternative, look for frozen breaded chicken nuggets in the
+      frozen section.
+ja-JP:
+  name: マクドナルド、チキンマックナゲット
+  aliases:
+    - チキンマックナゲット
+    - マックナゲット
+  errand: null
+  notes:
+    - マクドナルドの店舗でのみ購入できるファストフードメニューです。
+    - 代わりに冷凍のチキンナゲットがスーパーの冷凍食品売り場で買えます。
+zh-CN:
+  name: 麦当劳，麦乐鸡块
+  aliases:
+    - 麦乐鸡
+    - 麦乐鸡块
+  errand: null
+  notes:
+    - 这是仅在麦当劳餐厅供应的快餐食品。
+    - 若想在超市购买，可在冷冻食品区找鸡块替代。

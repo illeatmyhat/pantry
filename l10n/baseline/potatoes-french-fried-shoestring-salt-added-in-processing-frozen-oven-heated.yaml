@@ -1,0 +1,40 @@
+fdc_id: 170452
+slug: potatoes-french-fried-shoestring-salt-added-in-processing-frozen-oven-heated
+description: Potatoes, french fried, shoestring, salt added in processing,
+  frozen, oven-heated
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - shoestring fries
+    - frozen shoestring fries
+    - thin-cut frozen fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato/side dish aisle of any supermarket.
+    - Shoestring fries are thinner than standard cut fries; look for that label
+      if thickness matters.
+ja-JP:
+  name: ジャガイモ、フライドポテト、シューストリング（細切り）、加工時に食塩添加、冷凍、オーブン加熱済み
+  aliases:
+    - 冷凍シューストリングフライ
+    - 細切り冷凍フライドポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで購入できます。
+    - 細切りタイプは「シューストリング」と表記されていることが多いです。
+zh-CN:
+  name: 马铃薯，炸薯条，细条型，加工时添加食盐，冷冻，烤箱加热
+  aliases:
+    - 冷冻细薯条
+    - 细条炸薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到，通常与其他冷冻薯条放在一起。
+    - 细条型薯条比普通薯条更细，购买时注意包装上的规格说明。

@@ -1,0 +1,41 @@
+fdc_id: 173931
+slug: apples-dehydrated-low-moisture-sulfured-uncooked
+description: Apples, dehydrated (low moisture), sulfured, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried apples
+    - dehydrated apples
+    - low-moisture dried apples
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for them in the dried fruit section near raisins and other dehydrated
+      fruits.
+    - Sulfured varieties have a lighter color and longer shelf life than
+      unsulfured ones.
+ja-JP:
+  name: リンゴ、脱水（低水分）、亜硫酸塩処理、未調理
+  aliases:
+    - ドライアップル
+    - 乾燥りんご
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥フルーツコーナーで見つかることが多いです。
+    - 無添加（亜硫酸塩不使用）のものと色味が異なり、やや黄みがかった色をしています。
+zh-CN:
+  name: 苹果，脱水（低水分），经亚硫酸盐处理，未烹制
+  aliases:
+    - 脱水苹果
+    - 干苹果片
+    - 苹果干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干果区可以找到，通常与葡萄干、杏干等摆放在一起。
+    - 经亚硫酸盐处理的产品颜色较浅，保质期更长。

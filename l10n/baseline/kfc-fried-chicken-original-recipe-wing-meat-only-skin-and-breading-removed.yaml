@@ -1,0 +1,25 @@
+fdc_id: 170342
+slug: kfc-fried-chicken-original-recipe-wing-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Wing, meat only, skin and breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Original Recipe wing
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at KFC restaurants.
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、手羽、肉のみ、皮と衣を除く
+  aliases:
+    - ケンタッキーのオリジナルチキン（手羽）
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）の店舗でのみ購入できるファストフードです。
+zh-CN:
+  name: 肯德基，炸鸡，原味，鸡翅，仅肉，去皮去裹粉
+  aliases:
+    - 肯德基原味鸡翅
+  errand: null
+  notes:
+    - 这是肯德基餐厅的快餐食品，仅在门店出售。

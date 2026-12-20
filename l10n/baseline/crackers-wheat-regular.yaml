@@ -1,0 +1,40 @@
+fdc_id: 174985
+slug: crackers-wheat-regular
+description: Crackers, wheat, regular
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat crackers
+    - whole wheat crackers
+    - wheat snack crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other crackers and cookies.
+    - Common brands come in plain or lightly salted varieties; look for both
+      whole wheat and refined wheat options.
+ja-JP:
+  name: クラッカー、小麦、レギュラー
+  aliases:
+    - ウィートクラッカー
+    - 小麦クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で購入できます。
+    - 輸入食品コーナーに置かれている場合もあります。
+zh-CN:
+  name: 饼干，小麦，普通
+  aliases:
+    - 小麦饼干
+    - 麦饼干
+    - 咸饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或饼干货架上可以找到。
+    - 普通小麦饼干在各大超市均有销售，品种多样。

@@ -1,0 +1,36 @@
+fdc_id: 173903
+slug: cereals-malt-o-meal-original-plain-dry
+description: Cereals, MALT-O-MEAL, original, plain, dry
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - Malt-O-Meal hot cereal
+    - hot wheat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal section near oatmeal and Cream of Wheat.
+ja-JP:
+  name: シリアル、MALT-O-MEAL、オリジナル、プレーン、乾燥
+  aliases:
+    - ホットシリアル
+    - 小麦のホットシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 日本ではあまり流通しておらず、輸入食品店か通販での入手が現実的です。
+    - オートミールが代用になります。
+zh-CN:
+  name: 麦片，MALT-O-MEAL牌，原味，普通，干
+  aliases:
+    - 热麦片
+    - 小麦热麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内超市少见，通常需通过进口食品渠道或跨境电商购买。
+    - 可用燕麦片替代。

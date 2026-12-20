@@ -1,0 +1,37 @@
+fdc_id: 171503
+slug: turkey-roast-boneless-frozen-seasoned-light-and-dark-meat-raw
+description: Turkey roast, boneless, frozen, seasoned, light and dark meat, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - frozen turkey roast
+    - boneless turkey roast
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen meat/poultry case, most prominently around the
+      holidays.
+ja-JP:
+  name: 七面鳥ロースト、骨なし、冷凍、味付け、白身と赤身肉、生
+  aliases:
+    - ターキーロースト
+    - 冷凍七面鳥ロースト
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本では一般のスーパーでほとんど扱わず、輸入食材店やネット通販で探すのが現実的。
+    - クリスマス時期に一部の大型店や業務用スーパーで見かけることがある。
+zh-CN:
+  name: 火鸡烤肉卷，去骨，冷冻，调味，白肉和红肉混合，生
+  aliases:
+    - 冷冻火鸡卷
+    - 去骨火鸡肉
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内普通超市基本不售，建议通过进口超市或跨境电商购买。
+    - 圣诞节前后部分精品超市或会员店可能有售。

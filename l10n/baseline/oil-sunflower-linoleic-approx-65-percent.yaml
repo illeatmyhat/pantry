@@ -1,0 +1,40 @@
+fdc_id: 171025
+slug: oil-sunflower-linoleic-approx-65-percent
+description: Oil, sunflower, linoleic, (approx. 65%)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sunflower oil
+    - sunflower seed oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for 'high-linoleic' sunflower oil on the cooking oils shelf; it has a
+      mild flavor and high smoke point suitable for frying and salad dressings.
+    - Regular (not high-oleic) sunflower oil is the most common variety and is
+      widely available.
+ja-JP:
+  name: 油、ひまわり、リノール酸タイプ（約65%）
+  aliases:
+    - ひまわり油
+    - サンフラワーオイル
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油売り場でサンフラワーオイルまたはひまわり油として販売されています。
+    - リノール酸タイプ（約65%）は一般的なひまわり油で、スーパーで広く手に入ります。
+zh-CN:
+  name: 葵花籽油，亚油酸型（约65%）
+  aliases:
+    - 葵花油
+    - 向日葵油
+    - 葵籽油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可轻松找到，是常见的家用食用油之一。
+    - 亚油酸含量约65%为普通葵花籽油的常见规格，适合炒菜和凉拌。

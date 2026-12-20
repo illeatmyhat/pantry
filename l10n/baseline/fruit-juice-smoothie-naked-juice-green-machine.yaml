@@ -1,0 +1,36 @@
+fdc_id: 167796
+slug: fruit-juice-smoothie-naked-juice-green-machine
+description: Fruit juice smoothie, NAKED JUICE, GREEN MACHINE
+category: Fruits and Fruit Juices
+brand: Naked Juice
+en-US:
+  aliases:
+    - Green Machine smoothie
+    - Naked Green Machine
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look in the refrigerated juice case near other bottled juices and
+      smoothies.
+ja-JP:
+  name: フルーツジュース・スムージー、NAKED JUICE、GREEN MACHINE
+  aliases:
+    - グリーンスムージー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本の一般スーパーでは入手困難で、輸入品店やオンラインで探す必要があります。
+    - 代用として市販の野菜・果物グリーンスムージーが使えます。
+zh-CN:
+  name: 果汁冰沙，NAKED JUICE 牌，GREEN MACHINE（绿色能量）口味
+  aliases:
+    - 绿色蔬果昔
+    - 绿色冰沙
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内普通超市少见，多通过进口超市或跨境电商购买。
+    - 可用市售蔬果昔或绿色果蔬汁替代。

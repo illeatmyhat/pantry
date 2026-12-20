@@ -1,0 +1,37 @@
+fdc_id: 171145
+slug: soup-chicken-canned-chunky-ready-to-serve
+description: Soup, chicken, canned, chunky, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chunky chicken soup
+    - canned chicken soup
+    - ready-to-serve chicken soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket. No preparation needed —
+      just heat and serve.
+ja-JP:
+  name: スープ、チキン、缶詰、チャンキー、そのまま食べられるタイプ
+  aliases:
+    - チキンチャンキースープ
+    - 缶詰チキンスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで販売されています。温めるだけでそのまま食べられます。
+zh-CN:
+  name: 汤，鸡肉，罐装，浓料，即食
+  aliases:
+    - 即食鸡肉汤罐头
+    - 浓料鸡汤罐头
+    - 鸡肉浓汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区即可找到，加热后即可食用。

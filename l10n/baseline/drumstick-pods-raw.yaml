@@ -1,0 +1,37 @@
+fdc_id: 170483
+slug: drumstick-pods-raw
+description: Drumstick pods, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - moringa pods
+    - drumstick vegetable
+    - horseradish tree pods
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh drumstick pods at Indian or South Asian grocery stores. Frozen
+      versions may also be available at larger Asian supermarkets.
+ja-JP:
+  name: ドラムスティックポッド（モリンガの鞘）、生
+  aliases:
+    - モリンガのさや
+    - ドラムスティック野菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - インド食材専門店やアジア系スーパーで取り扱われることがあります。冷凍品が見つかりやすい場合もあります。
+zh-CN:
+  name: 辣木荚（鼓槌荚），生
+  aliases:
+    - 辣木豆荚
+    - 鼓槌菜
+    - 辣木条
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 可在南亚食材专卖店或大型进口超市找到，部分电商平台也有冷冻品出售。

@@ -1,0 +1,38 @@
+fdc_id: 168998
+slug: rose-hips-wild-northern-plains-indians
+description: Rose Hips, wild (Northern Plains Indians)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - rose hips
+    - wild rose hips
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh wild rose hips are rarely sold; dried rose hips are found in
+      herbal/tea shops or online.
+    - Look for them with herbal teas or dried botanicals.
+ja-JP:
+  name: ローズヒップ、野生（北部平原インディアン）
+  aliases:
+    - ローズヒップ
+    - ローズヒップ（野生）
+  errand:
+    store: specialty
+    section: tea_coffee
+  notes:
+    - 生の野生ローズヒップはほぼ流通せず、乾燥品がハーブティー売り場や通販で入手できます。
+    - ハーブティーやドライハーブの棚を探してください。
+zh-CN:
+  name: 野生玫瑰果（北部平原印第安人）
+  aliases:
+    - 玫瑰果
+    - 野生玫瑰果
+  errand:
+    store: online
+    section: tea
+  notes:
+    - 新鲜野生玫瑰果几乎不出售，干制品多见于花草茶专区或网购。
+    - 可在花草茶或干花类商品中寻找。

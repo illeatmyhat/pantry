@@ -1,0 +1,36 @@
+fdc_id: 169973
+slug: brussels-sprouts-frozen-cooked-boiled-drained-without-salt
+description: Brussels sprouts, frozen, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen Brussels sprouts
+    - Brussels sprouts
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; sold plain or with sauce.
+    - Fresh Brussels sprouts are a good substitute when in season.
+ja-JP:
+  name: 芽キャベツ、冷凍、調理済み、ゆで、水切り、食塩不使用
+  aliases:
+    - 冷凍芽キャベツ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで購入できます。
+    - 旬の時期には生の芽キャベツで代用可能です。
+zh-CN:
+  name: 抱子甘蓝，冷冻，熟制，水煮，沥干，无盐
+  aliases:
+    - 冷冻小包菜
+    - 冷冻抱子甘蓝
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 抱子甘蓝在国内普通超市较少见，可前往进口超市或大型会员店的冷冻区选购。
+    - 新鲜抱子甘蓝也可在部分进口食品店找到。

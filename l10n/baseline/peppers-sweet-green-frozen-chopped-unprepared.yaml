@@ -1,0 +1,39 @@
+fdc_id: 170022
+slug: peppers-sweet-green-frozen-chopped-unprepared
+description: Peppers, sweet, green, frozen, chopped, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen green bell peppers
+    - frozen diced green peppers
+    - frozen chopped bell peppers
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, usually alongside other stir-fry
+      blends and chopped vegetables.
+    - Fresh green bell peppers can substitute if you chop them yourself.
+ja-JP:
+  name: ピーマン（甘味種）、緑、冷凍、刻み、未調理
+  aliases:
+    - 冷凍ピーマン
+    - 冷凍グリーンピーマン
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで購入できます。
+    - 生のピーマンを刻んで代用することも可能です。
+zh-CN:
+  name: 甜椒（青椒），冷冻，切碎，未加工
+  aliases:
+    - 冷冻青椒丁
+    - 冷冻甜椒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在超市冷冻蔬菜区购买。
+    - 也可用新鲜青椒自行切碎代替。

@@ -1,0 +1,37 @@
+fdc_id: 170974
+slug: babyfood-cereal-rice-with-bananas-dry
+description: Babyfood, cereal, rice, with bananas, dry
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby rice cereal with banana
+    - infant rice cereal with banana
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other infant cereals.
+    - Mix with breast milk, formula, or water before serving.
+ja-JP:
+  name: ベビーフード、シリアル、米、バナナ入り、乾燥
+  aliases:
+    - 米のおかゆ（ベビーフード）
+    - バナナ入りライスシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で取り扱いがあります。
+    - 米国製のライスシリアルは輸入食品店や通販でも入手しやすいです。
+zh-CN:
+  name: 婴儿食品、谷物、大米、含香蕉、干粉
+  aliases:
+    - 婴儿米粉（香蕉味）
+    - 宝宝米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区可找到，食用前用温水或奶冲调。
+    - 进口品牌可在跨境电商或母婴专卖店购买。

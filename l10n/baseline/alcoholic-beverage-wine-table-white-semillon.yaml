@@ -1,0 +1,40 @@
+fdc_id: 174845
+slug: alcoholic-beverage-wine-table-white-semillon
+description: Alcoholic beverage, wine, table, white, Semillon
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Sémillon wine
+    - white Semillon
+    - Semillon table wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Look for Semillon in the white wine section; Australian (Hunter Valley)
+      and French (Bordeaux) bottlings are most common.
+    - If you can't find a varietal Semillon, a Bordeaux Blanc or
+      Semillon-Sauvignon Blanc blend is a close substitute.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、白、セミヨン
+  aliases:
+    - セミヨン
+    - 白ワイン（セミヨン）
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 輸入ワイン売り場でオーストラリア産やボルドー産のセミヨンを探してみてください。
+    - 単独品種のセミヨンが見つからない場合は、ボルドー・ブランやソーヴィニヨン・ブランとのブレンドが代替になります。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、白葡萄酒、赛美蓉
+  aliases:
+    - 赛美蓉白葡萄酒
+    - 白葡萄酒（赛美蓉）
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 可在超市进口葡萄酒区找到赛美蓉，澳大利亚猎人谷和法国波尔多产区较为常见。
+    - 若找不到单一品种赛美蓉，波尔多白葡萄酒或赛美蓉与长相思的混酿可作替代。

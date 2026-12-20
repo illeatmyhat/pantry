@@ -1,0 +1,42 @@
+fdc_id: 168418
+slug: pepeao-dried
+description: Pepeao, dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - wood ear mushroom, dried
+    - cloud ear mushroom, dried
+    - black fungus, dried
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find dried pepeao (wood ear mushroom) in Asian grocery stores, typically
+      in the dried goods or international aisle.
+    - Widely available in Chinese or Japanese markets; can also be ordered
+      online if no local Asian market is nearby.
+ja-JP:
+  name: ペペアオ（木耳）、乾燥
+  aliases:
+    - 乾燥きくらげ
+    - 干しきくらげ
+    - 木耳
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥きくらげはスーパーの乾物コーナーで広く販売されています。
+    - 水で戻してから使用します。生きくらげが手に入る場合は代用も可能です。
+zh-CN:
+  name: 珊瑚草（ペペアオ），干制
+  aliases:
+    - 干木耳
+    - 干黑木耳
+    - 木耳干货
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 干木耳在各大超市的干货区均有销售，价格实惠，品种丰富。
+    - 使用前需提前用清水泡发，冷水慢泡口感更佳。

@@ -1,0 +1,39 @@
+fdc_id: 169400
+slug: malabar-spinach-cooked
+description: Malabar spinach, cooked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Malabar spinach
+    - Ceylon spinach
+    - climbing spinach
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at Asian grocery stores or farmers markets; it is rarely
+      stocked in mainstream supermarkets.
+    - Regular spinach or New Zealand spinach can substitute in cooked dishes.
+ja-JP:
+  name: ツルムラサキ、加熱調理済み
+  aliases:
+    - ツルムラサキ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果売り場で夏季を中心に販売されています。
+    - ほうれん草や小松菜で代用できます。
+zh-CN:
+  name: 木耳菜（落葵），熟
+  aliases:
+    - 木耳菜
+    - 落葵
+    - 藤菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市或农贸市场的蔬菜区通常有售，夏秋季节更为常见。
+    - 可用菠菜或地瓜叶代替。

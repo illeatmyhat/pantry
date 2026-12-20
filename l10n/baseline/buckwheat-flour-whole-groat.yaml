@@ -1,0 +1,39 @@
+fdc_id: 170687
+slug: buckwheat-flour-whole-groat
+description: Buckwheat flour, whole-groat
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - buckwheat flour
+    - whole buckwheat flour
+    - dark buckwheat flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle, often near specialty or gluten-free flours.
+    - Stone-ground whole-groat buckwheat flour is darker and stronger in flavor
+      than light (sifted) buckwheat flour.
+ja-JP:
+  name: そば粉、全粒
+  aliases:
+    - 全粒そば粉
+    - 石臼挽きそば粉
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 製菓・製パン材料コーナーや乾物コーナーで取り扱いがあります。
+    - 外皮ごと挽いた全粒タイプは風味が強く、色が濃いのが特徴です。
+zh-CN:
+  name: 荞麦粉，全粒
+  aliases:
+    - 荞麦面粉
+    - 全麦荞麦粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在粮油区或烘焙原料区可以找到。
+    - 全粒荞麦粉颜色较深、风味较浓，与精制荞麦粉有所不同。

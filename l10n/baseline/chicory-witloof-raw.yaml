@@ -1,0 +1,41 @@
+fdc_id: 170404
+slug: chicory-witloof-raw
+description: Chicory, witloof, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Belgian endive
+    - witloof chicory
+    - endive
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for firm, pale white-to-yellow heads in the specialty produce or
+      packaged salad area of the produce section.
+    - Curly endive (frisée) is a different plant; radicchio is the closest easy
+      substitute.
+ja-JP:
+  name: チコリー、ウィットロフ、生
+  aliases:
+    - ベルギーエンダイブ
+    - チコリ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや成城石井などのグルメスーパーで見つかることがあります。
+    - 見つからない場合はラディッキオやエンダイブで代用できます。
+zh-CN:
+  name: 菊苣、球形菊苣（威特洛夫），生
+  aliases:
+    - 比利时菊苣
+    - 苦苣
+    - 玉兰菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般大型进口超市或高端超市（如盒马、Ole'）的蔬菜区可能有售。
+    - 不易购得时可用普通菊苣或红菊苣代替。

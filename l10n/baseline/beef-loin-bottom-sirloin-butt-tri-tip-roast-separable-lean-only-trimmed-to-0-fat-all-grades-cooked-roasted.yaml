@@ -1,0 +1,39 @@
+fdc_id: 169571
+slug: beef-loin-bottom-sirloin-butt-tri-tip-roast-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-roasted
+description: Beef, loin, bottom sirloin butt, tri-tip roast, separable lean
+  only, trimmed to 0" fat, all grades, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - tri-tip roast
+    - tri-tip
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher if not displayed, as tri-tip
+      is more common on the West Coast.
+    - Sirloin tip or sirloin roast can substitute if unavailable.
+ja-JP:
+  name: 牛肉、ロイン、ボトムサーロインバット、トライチップロースト、赤身のみ、脂肪0インチにトリミング、全等級、調理済み、ロースト
+  aliases:
+    - 牛もも肉（サーロイン側）
+    - トライチップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - この部位は日本では珍しく、輸入肉専門店や精肉店で扱うことが多い。
+    - サーロインやももの塊肉で代用できる。
+zh-CN:
+  name: 牛肉、里脊、下西冷臀肉、三角尖（tri-tip）烤肉块、仅瘦肉、修去全部脂肪、各等级、烹饪、烤制
+  aliases:
+    - 三角尖牛肉
+    - 西冷臀肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 此部位在国内不常见，多见于进口超市或精品肉铺。
+    - 可用西冷或牛后腿整块肉替代。

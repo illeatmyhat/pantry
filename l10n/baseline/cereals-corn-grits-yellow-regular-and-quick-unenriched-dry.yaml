@@ -1,0 +1,41 @@
+fdc_id: 171670
+slug: cereals-corn-grits-yellow-regular-and-quick-unenriched-dry
+description: Cereals, corn grits, yellow, regular and quick, unenriched, dry
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - yellow corn grits
+    - quick grits
+    - dry grits
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Find dry grits in the cereal or hot cereal aisle, often near oatmeal and
+      cream of wheat.
+    - Look for both regular and quick-cook varieties; stone-ground or coarse
+      grits are sold separately.
+ja-JP:
+  name: コーングリッツ、黄色、レギュラー・クイックタイプ、強化なし、乾燥
+  aliases:
+    - コーングリッツ
+    - 黄色いグリッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - ポレンタ（粗挽きコーンミール）が代替品として使える場合があります。
+zh-CN:
+  name: 玉米粗粉，黄色，普通及速食型，未强化，干燥
+  aliases:
+    - 黄玉米粗粉
+    - 玉米糁
+    - 粗玉米粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或网购平台购买。
+    - 可用玉米面或粗玉米粉代替。

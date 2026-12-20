@@ -1,0 +1,40 @@
+fdc_id: 168464
+slug: squash-summer-crookneck-and-straightneck-raw
+description: Squash, summer, crookneck and straightneck, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow squash
+    - crookneck squash
+    - summer squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find it in the produce section alongside zucchini and other summer squash.
+    - Zucchini or pattypan squash can substitute in most recipes.
+ja-JP:
+  name: スカッシュ、サマー、クルックネック・ストレートネック、生
+  aliases:
+    - クルックネックスカッシュ
+    - サマースカッシュ
+    - 黄色ズッキーニ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やデパ地下の野菜コーナーで見つかることがあります。
+    - 見当たらない場合はズッキーニで代用できます。
+zh-CN:
+  name: 夏南瓜，弯颈南瓜和直颈南瓜，生
+  aliases:
+    - 黄南瓜
+    - 弯颈南瓜
+    - 夏南瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可找到，通常与西葫芦摆放在一起。
+    - 可用西葫芦或其他夏南瓜品种代替。

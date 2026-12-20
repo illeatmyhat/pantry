@@ -1,0 +1,38 @@
+fdc_id: 171024
+slug: oil-cottonseed-salad-or-cooking
+description: Oil, cottonseed, salad or cooking
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cottonseed oil
+    - cottonseed cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the cooking oils aisle alongside vegetable and canola oils.
+    - Less common than other oils; larger supermarkets carry it, but smaller
+      stores may not stock it.
+ja-JP:
+  name: 油、綿実油、サラダ用または調理用
+  aliases:
+    - 綿実油
+    - コットンシードオイル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本のスーパーでは綿実油はあまり見かけないため、輸入食材店やオンラインでの購入が現実的です。
+    - 代替品としてサラダ油やなたね油が一般的です。
+zh-CN:
+  name: 油，棉籽油，色拉或烹饪用
+  aliases:
+    - 棉籽油
+    - 棉子油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 可在超市粮油区找到，部分地区较为常见，尤其是新疆等棉花产区周边。
+    - 如不易购得，可用大豆油或玉米油代替。

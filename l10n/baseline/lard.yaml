@@ -1,0 +1,37 @@
+fdc_id: 171401
+slug: lard
+description: Lard
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - lard
+    - pork fat
+    - rendered pork fat
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or cooking oil aisle, sometimes refrigerated near
+      butter. Also available at Latino grocery stores and butcher shops.
+ja-JP:
+  name: ラード（豚の脂肪）
+  aliases:
+    - ラード
+    - 豚脂
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのラード・油脂コーナーか、精肉売り場付近で見つかります。チューブ入りや缶入りが一般的です。
+zh-CN:
+  name: 猪油
+  aliases:
+    - 猪油
+    - 板油
+    - 荤油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可找到桶装或袋装猪油，也可在肉食摊购买新鲜猪板油自行熬制。

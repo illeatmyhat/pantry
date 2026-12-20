@@ -1,0 +1,39 @@
+fdc_id: 169160
+slug: pork-cured-ham-and-water-product-whole-boneless-separable-lean-and-fat-unheated
+description: Pork, cured, ham and water product, whole, boneless, separable lean
+  and fat, unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - boneless ham
+    - deli ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated deli case or with packaged lunch meats.
+    - '"Ham and water product" indicates added water; look at the label for
+      water-added hams.'
+ja-JP:
+  name: 豚肉、塩漬け、ハム・加水製品、骨なし丸ごと、赤身と脂身、未加熱
+  aliases:
+    - ボンレスハム
+    - ロースハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場の冷蔵コーナーにあります。
+    - 加水タイプのハムで、ブロックまたはスライスで売られています。
+zh-CN:
+  name: 猪肉，腌制，火腿加水制品，整块，去骨，可分离的瘦肉和肥肉，未加热
+  aliases:
+    - 无骨火腿
+    - 西式火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或包装熟食区可以找到。
+    - '"加水制品"指添加了水分，可购买整块或切片装。'

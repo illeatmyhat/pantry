@@ -1,0 +1,39 @@
+fdc_id: 171303
+slug: milk-chocolate-fat-free-with-added-vitamin-a-and-vitamin-d
+description: Milk, chocolate, fat free, with added vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free chocolate milk
+    - nonfat chocolate milk
+    - skim chocolate milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle alongside regular chocolate milk and white milk.
+    - A common substitute is low-fat (1%) chocolate milk if fat-free is
+      unavailable.
+ja-JP:
+  name: 牛乳、チョコレート風味、無脂肪、ビタミンAおよびビタミンD添加
+  aliases:
+    - 脂肪ゼロチョコレートミルク
+    - 無脂肪チョコレート牛乳
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなど大型会員制スーパーで見つかることがあります。
+    - 国内では低脂肪タイプのチョコレートドリンクが代替品として売られています。
+zh-CN:
+  name: 牛奶，巧克力味，脱脂，添加维生素A和维生素D
+  aliases:
+    - 脱脂巧克力牛奶
+    - 无脂巧克力奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市乳制品区可找到，部分品牌有脱脂巧克力牛奶出售。
+    - 若找不到脱脂款，可用低脂巧克力牛奶代替。

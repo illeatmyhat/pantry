@@ -1,0 +1,38 @@
+fdc_id: 173167
+slug: beverages-abbott-eas-whey-protein-powder
+description: Beverages, ABBOTT, EAS whey protein powder
+category: Beverages
+brand: EAS
+en-US:
+  aliases:
+    - whey protein powder
+    - protein powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the nutrition or sports supplement aisle; also sold at supplement
+      shops and online.
+    - Any whey protein powder works as a substitute.
+ja-JP:
+  name: 飲料、ABBOTT、EAS ホエイプロテインパウダー
+  aliases:
+    - ホエイプロテイン
+    - プロテインパウダー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - スポーツ用品店やドラッグストアのサプリ売り場、通販で入手できます。
+    - 他社のホエイプロテインで代用できます。
+zh-CN:
+  name: 饮料、雅培、EAS 乳清蛋白粉
+  aliases:
+    - 乳清蛋白粉
+    - 蛋白粉
+  errand:
+    store: online
+    section: drink_mixes
+  notes:
+    - 一般在电商或健身补剂专卖店购买。
+    - 可用其他品牌乳清蛋白粉替代。

@@ -1,0 +1,36 @@
+fdc_id: 171375
+slug: babyfood-dessert-peach-cobbler-strained
+description: Babyfood, dessert, peach cobbler, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby peach cobbler
+    - strained peach baby food dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、デザート、ピーチコブラー、裏ごし
+  aliases:
+    - ベビーフード ピーチデザート
+    - 離乳食 もも
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 同等品が少ないため、ももの裏ごし離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品、甜点、桃子酥派、过滤泥状
+  aliases:
+    - 婴儿桃子泥甜点
+    - 宝宝辅食桃子味
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架可以找到。
+    - 可用桃子味婴儿果泥代替。

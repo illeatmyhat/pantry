@@ -1,0 +1,32 @@
+fdc_id: 172099
+slug: spaghetti-with-meatballs-in-tomato-sauce-canned
+description: Spaghetti, with meatballs in tomato sauce, canned
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - canned spaghetti and meatballs
+    - spaghetti and meatballs in a can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned pasta aisle near canned soups and ravioli.
+ja-JP:
+  name: スパゲッティ、ミートボール入りトマトソース、缶詰
+  aliases:
+    - ミートボールスパゲッティ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店の缶詰・パスタコーナーで見つかることがある。国産品はほとんどなく、入手しづらい。
+zh-CN:
+  name: 意大利面，番茄酱肉丸味，罐装
+  aliases:
+    - 罐装肉丸意面
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市的罐头或意面区有售，普通超市较难找到。

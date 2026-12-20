@@ -1,0 +1,30 @@
+fdc_id: 173321
+slug: fast-foods-chicken-tenders
+description: Fast foods, chicken tenders
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - chicken tenders
+    - chicken fingers
+    - chicken strips
+  errand: null
+  notes:
+    - This is a fast-food menu item; for a grocery version, look for frozen
+      breaded chicken tenders in the freezer aisle.
+ja-JP:
+  name: ファストフード、チキンテンダー
+  aliases:
+    - チキンテンダー
+    - チキンストリップ
+  errand: null
+  notes:
+    - ファストフードのメニュー品。冷凍の鶏ささみフライなら冷凍食品売り場にある。
+zh-CN:
+  name: 快餐、鸡柳
+  aliases:
+    - 鸡柳
+    - 鸡条
+  errand: null
+  notes:
+    - 这是快餐店餐品；超市可买到冷冻的裹粉鸡柳，在冷冻食品区。

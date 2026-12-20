@@ -1,0 +1,36 @@
+fdc_id: 171110
+slug: chicken-canned-no-broth
+description: Chicken, canned, no broth
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - canned chicken
+    - canned chicken breast
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned meat aisle near canned tuna.
+ja-JP:
+  name: 鶏肉、缶詰、ブロスなし
+  aliases:
+    - チキン缶
+    - 鶏肉の缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのツナ缶の近くにあります。
+    - 取り扱いがない場合はサラダチキンで代用できます。
+zh-CN:
+  name: 鸡肉，罐装，无肉汤
+  aliases:
+    - 鸡肉罐头
+    - 罐装鸡肉
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区，金枪鱼罐头附近。
+    - 国内此类产品较少，可用即食鸡胸肉替代。

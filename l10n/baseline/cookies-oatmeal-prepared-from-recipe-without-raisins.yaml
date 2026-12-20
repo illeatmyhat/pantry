@@ -1,0 +1,38 @@
+fdc_id: 172807
+slug: cookies-oatmeal-prepared-from-recipe-without-raisins
+description: Cookies, oatmeal, prepared from recipe, without raisins
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal cookies
+    - homemade oatmeal cookies
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made versions in the bakery or cookie aisle; refrigerated dough
+      is in the dairy section.
+    - To make from scratch, oats and other ingredients are in the baking aisle.
+ja-JP:
+  name: クッキー、オートミール、レシピから手作り、レーズンなし
+  aliases:
+    - オートミールクッキー
+    - 手作りオートミールクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 市販品はお菓子・スナックコーナーや製菓材料コーナーで見つかります。
+    - 手作りの場合、オートミールは輸入食品コーナーや乾物コーナーにあります。
+zh-CN:
+  name: 饼干，燕麦，按食谱自制，不含葡萄干
+  aliases:
+    - 燕麦饼干
+    - 自制燕麦曲奇
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 成品燕麦饼干可在超市零食或饼干区找到。
+    - 自制所需燕麦片可在粮油区或进口食品区购买。

@@ -1,0 +1,40 @@
+fdc_id: 173225
+slug: beverages-pineapple-and-orange-juice-drink-canned
+description: Beverages, pineapple and orange juice drink, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - pineapple orange juice drink
+    - pineapple orange drink
+    - tropical juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Usually found in the juice or canned beverage aisle alongside other fruit
+      drinks and juice blends.
+    - Note this is a juice 'drink' (contains added sugar and less than 100%
+      juice), not pure juice.
+ja-JP:
+  name: 飲料、パイナップル・オレンジジュース飲料、缶入り
+  aliases:
+    - パイナップルオレンジドリンク
+    - トロピカルジュース缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネットショッピングで入手可能です。国内スーパーでは見かけることが少ない商品です。
+    - 100%果汁ではなく、砂糖などが加えられたジュースドリンクです。
+zh-CN:
+  name: 饮料，菠萝橙汁饮料，罐装
+  aliases:
+    - 菠萝橙汁饮料
+    - 热带果汁饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或果汁货架上可以找到类似的罐装果汁饮料。
+    - 注意这是含糖调配饮料，并非100%纯果汁。

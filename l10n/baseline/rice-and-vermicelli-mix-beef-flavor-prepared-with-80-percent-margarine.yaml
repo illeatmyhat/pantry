@@ -1,0 +1,35 @@
+fdc_id: 168950
+slug: rice-and-vermicelli-mix-beef-flavor-prepared-with-80-percent-margarine
+description: Rice and vermicelli mix, beef flavor, prepared with 80% margarine
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - beef flavored rice pilaf mix
+    - rice-a-roni beef
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold as a boxed rice and pasta mix; the margarine is added when you cook
+      it at home.
+ja-JP:
+  name: 米とバーミセリ（細麺）のミックス、ビーフ風味、マーガリン80%で調理
+  aliases:
+    - ライスピラフの素
+    - ビーフ味ライスミックス
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 箱入り・袋入りの米料理の素として売られている。輸入食品店ではより見つけやすい。
+zh-CN:
+  name: 米饭与细面混合料，牛肉味，用80%人造黄油烹制
+  aliases:
+    - 牛肉味米饭料
+    - 调味米饭速食包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这种盒装米面调味料属于进口食品，普通超市少见，可在进口超市或电商购买。

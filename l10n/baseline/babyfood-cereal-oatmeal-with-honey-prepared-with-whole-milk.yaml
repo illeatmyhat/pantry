@@ -1,0 +1,35 @@
+fdc_id: 172298
+slug: babyfood-cereal-oatmeal-with-honey-prepared-with-whole-milk
+description: Babyfood, cereal, oatmeal, with honey, prepared with whole milk
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby oatmeal with honey
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Sold as dry infant oatmeal cereal in the baby aisle; you mix it with milk
+      at home.
+    - Honey is not recommended for infants under 12 months.
+ja-JP:
+  name: ベビーフード、シリアル、オートミール、はちみつ入り、全乳で調製
+  aliases:
+    - 乳児用オートミール
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場で乾燥タイプの乳児用シリアルとして売られ、家庭で牛乳と混ぜます。
+    - はちみつは1歳未満の乳児には与えないでください。
+zh-CN:
+  name: 婴儿食品、谷物、燕麦片、加蜂蜜、用全脂牛奶冲调
+  aliases:
+    - 婴儿燕麦米粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴区可买到干燥的婴儿燕麦米粉，在家用牛奶冲调。
+    - 蜂蜜不宜给1岁以下婴儿食用。

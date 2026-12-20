@@ -1,0 +1,41 @@
+fdc_id: 174277
+slug: soy-sauce-made-from-soy-and-wheat-shoyu
+description: Soy sauce made from soy and wheat (shoyu)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy sauce
+    - shoyu
+    - Japanese soy sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments or Asian foods aisle of most supermarkets.
+    - Tamari is a good wheat-free substitute; dark soy sauce is richer and less
+      salty.
+ja-JP:
+  name: 醤油（大豆と小麦から作られた醤油）
+  aliases:
+    - 醤油
+    - しょうゆ
+    - 濃口醤油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで広く販売されています。
+    - 淡口醤油や白醤油など用途に応じて使い分けられます。
+zh-CN:
+  name: 酱油（由大豆和小麦制成的生抽/老抽，日式酱油）
+  aliases:
+    - 酱油
+    - 生抽
+    - 日式酱油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在各大超市调味品区均可找到。
+    - 国产酱油可作为替代品，风味略有不同。

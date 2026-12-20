@@ -1,0 +1,40 @@
+fdc_id: 170237
+slug: beef-loin-tenderloin-steak-boneless-separable-lean-and-fat-trimmed-to-0-fat-all-grades-cooked-grilled
+description: Beef, loin, tenderloin steak, boneless, separable lean and fat,
+  trimmed to 0" fat, all grades, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - filet mignon
+    - beef tenderloin steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the butcher counter or in the packaged beef case.
+    - Look for tenderloin or filet mignon; it's a premium cut.
+ja-JP:
+  name: 牛肉、ロイン、ヒレステーキ、骨なし、赤身と脂身、脂肪0インチにトリミング、全等級、調理済み、グリル
+  aliases:
+    - 牛ヒレ肉
+    - フィレ
+    - ヒレステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーでヒレ肉（フィレ）として販売されています。
+    - 厚切りステーキ用は専門の精肉店の方が選びやすいです。
+zh-CN:
+  name: 牛肉、里脊、里脊牛排、去骨、瘦肉与肥肉、修去全部脂肪、所有等级、烹饪、烤制
+  aliases:
+    - 菲力牛排
+    - 牛里脊
+    - 牛柳
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可买到牛里脊（菲力），多为冷鲜或冷冻包装。
+    - 进口超市的牛排切块更适合做菲力牛排。

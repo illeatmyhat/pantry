@@ -1,0 +1,30 @@
+fdc_id: 170782
+slug: school-lunch-pizza-sausage-topping-thin-crust-whole-grain-frozen-cooked
+description: School Lunch, pizza, sausage topping, thin crust, whole grain, frozen, cooked
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - frozen sausage pizza
+    - whole grain school pizza
+  errand: null
+  notes:
+    - This is a USDA school-lunch institutional product not sold at retail.
+    - For a similar product, look for frozen whole-grain sausage pizza in any
+      supermarket freezer.
+ja-JP:
+  name: スクールランチ、ピザ、ソーセージトッピング、薄焼き生地、全粒粉、冷凍、調理済み
+  aliases:
+    - 冷凍ソーセージピザ
+  errand: null
+  notes:
+    - これは米国の給食用業務食品で、小売では販売されていません。
+    - 似た商品なら一般のスーパーの冷凍コーナーで全粒粉ピザを探してください。
+zh-CN:
+  name: 校餐、披萨、香肠浇头、薄底、全谷物、冷冻、熟制
+  aliases:
+    - 冷冻香肠披萨
+  errand: null
+  notes:
+    - 这是美国校餐配餐用的机构食品，零售市场不出售。
+    - 如需类似产品，可在超市冷冻区找冷冻披萨。

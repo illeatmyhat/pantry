@@ -1,0 +1,38 @@
+fdc_id: 172768
+slug: muffins-blueberry-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: Muffins, blueberry, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - blueberry muffins
+    - homemade blueberry muffins
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section as a ready-made option, or bake at home using
+      standard pantry ingredients.
+    - Boxed blueberry muffin mix is available in the baking aisle as a
+      convenient alternative.
+ja-JP:
+  name: マフィン、ブルーベリー、レシピから手作り、低脂肪（2%）牛乳使用
+  aliases:
+    - ブルーベリーマフィン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン・ベーカリーコーナーで市販品が手に入ります。
+    - 手作りの場合は薄力粉・砂糖・ブルーベリーなど製菓材料コーナーの素材を使用してください。
+zh-CN:
+  name: 松饼，蓝莓味，按食谱自制，使用低脂（2%）牛奶
+  aliases:
+    - 蓝莓松饼
+    - 蓝莓马芬
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区通常有售成品蓝莓松饼。
+    - 也可在烘焙材料区购买松饼预拌粉自行制作。

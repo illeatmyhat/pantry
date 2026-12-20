@@ -1,0 +1,42 @@
+fdc_id: 170907
+slug: yogurt-greek-vanilla-lowfat
+description: Yogurt, Greek, vanilla, lowfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Greek yogurt
+    - vanilla Greek yogurt
+    - low-fat Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section of the dairy aisle alongside other Greek and
+      regular yogurts.
+    - Plain Greek yogurt with a splash of vanilla extract can substitute in most
+      recipes.
+ja-JP:
+  name: ヨーグルト、ギリシャ式、バニラ風味、低脂肪
+  aliases:
+    - ギリシャヨーグルト
+    - バニラギリシャヨーグルト
+    - 低脂肪ギリシャヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでギリシャヨーグルトの棚に置かれています。
+    - バニラ風味がない場合は、プレーンのギリシャヨーグルトにバニラエッセンスを加えることで代用できます。
+zh-CN:
+  name: 酸奶，希腊式，香草味，低脂
+  aliases:
+    - 希腊酸奶
+    - 香草希腊酸奶
+    - 低脂希腊酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的酸奶货架上可以找到。
+    - 如无香草口味，可用原味希腊酸奶加少量香草精代替。

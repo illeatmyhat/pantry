@@ -1,0 +1,33 @@
+fdc_id: 174443
+slug: lamb-new-zealand-imported-heart-cooked-soaked-and-simmered
+description: Lamb, New Zealand, imported, heart, cooked, soaked and simmered
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb heart
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Order from a butcher; offal like lamb heart is rarely stocked in ordinary
+      supermarkets.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入品、心臓（ハツ）、調理済み、浸して煮込んだもの
+  aliases:
+    - ラムハツ
+    - 羊の心臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊のハツは一般のスーパーではほぼ扱いがなく、精肉専門店やジビエ・輸入肉の店で取り寄せるのが確実です。
+zh-CN:
+  name: 羊肉、新西兰、进口、心脏、煮熟、浸泡后炖煮
+  aliases:
+    - 羊心
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊心属于内脏，普通超市少见，可到肉铺、清真肉店或线上购买。

@@ -1,0 +1,36 @@
+fdc_id: 170397
+slug: cauliflower-cooked-boiled-drained-without-salt
+description: Cauliflower, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled cauliflower
+    - cooked cauliflower
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy a fresh head or florets in the produce section and boil at home;
+      frozen cauliflower is a convenient alternative in the frozen aisle.
+ja-JP:
+  name: カリフラワー、調理済み、茹で、水切り、塩なし
+  aliases:
+    - ゆでカリフラワー
+    - カリフラワーの塩なし茹で
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のカリフラワーは野菜売り場で購入し、自宅で茹でてください。冷凍カリフラワーも冷凍食品コーナーで入手できます。
+zh-CN:
+  name: 花椰菜（西兰花白色），煮熟，水煮，沥干，不加盐
+  aliases:
+    - 煮花椰菜
+    - 白花椰菜
+    - 菜花
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜花椰菜（菜花）在超市蔬菜区均有销售，购买后在家煮熟即可。冷冻花椰菜可在冷冻区找到。

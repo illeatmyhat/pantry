@@ -1,0 +1,41 @@
+fdc_id: 172469
+slug: peanut-butter-chunk-style-without-salt
+description: Peanut butter, chunk style, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - crunchy peanut butter
+    - chunky peanut butter
+    - no-salt peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it alongside regular peanut butter; the no-salt variety may have
+      fewer shelf facings, so check the natural or health-food aisle if not
+      found in the main peanut butter section.
+    - Salted chunky peanut butter is a straightforward substitute if sodium is
+      not a concern.
+ja-JP:
+  name: ピーナッツバター、チャンクスタイル（粒入り）、無塩
+  aliases:
+    - 粒入りピーナッツバター
+    - クランチピーナッツバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで販売されていることが多いです。
+    - 無塩タイプは取り扱いが少ない場合があり、オンライン購入が確実です。
+zh-CN:
+  name: 花生酱，颗粒型，无盐
+  aliases:
+    - 粗粒花生酱
+    - 颗粒花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般超市的调味品区或进口食品区可找到，无盐款选择相对较少，可留意健康食品货架。
+    - 普通含盐颗粒花生酱可作为替代品，注意控制用盐量。

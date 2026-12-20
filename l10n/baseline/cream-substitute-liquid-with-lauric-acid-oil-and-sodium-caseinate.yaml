@@ -1,0 +1,42 @@
+fdc_id: 171262
+slug: cream-substitute-liquid-with-lauric-acid-oil-and-sodium-caseinate
+description: Cream substitute, liquid, with lauric acid oil and sodium caseinate
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - liquid coffee creamer
+    - non-dairy creamer
+    - coffee whitener
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy section near coffee creamers, or sometimes in a
+      shelf-stable version in the coffee aisle.
+    - This type uses lauric acid oil (coconut or palm kernel) and sodium
+      caseinate, so it is not truly dairy-free despite being called non-dairy.
+ja-JP:
+  name: クリーム代替品、液体、ラウリン酸油およびカゼイン酸ナトリウム使用
+  aliases:
+    - コーヒークリーマー
+    - 液体クリーマー
+    - ポーションクリーム
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーや、常温保存タイプはコーヒー・飲料コーナーで見つかります。
+    - カゼイン酸ナトリウムを含むため、乳アレルギーの方はご注意ください。
+zh-CN:
+  name: 奶油替代品，液态，含月桂酸油和酪蛋白酸钠
+  aliases:
+    - 液态咖啡伴侣
+    - 植脂末（液态）
+    - 奶精
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 常温款通常在咖啡/饮品区，冷藏款在乳品区。
+    - 含酪蛋白酸钠，并非完全无乳制品成分，乳糖不耐受者可饮用，但乳蛋白过敏者需注意。

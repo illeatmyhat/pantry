@@ -1,0 +1,41 @@
+fdc_id: 173580
+slug: margarine-like-vegetable-oil-butter-spread-tub-with-salt
+description: Margarine-like, vegetable oil-butter spread, tub, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable oil butter spread
+    - butter spread
+    - margarine spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter and margarine, typically in plastic
+      tubs.
+    - Can substitute for margarine or softened butter in most recipes.
+ja-JP:
+  name: マーガリン様、植物油バタースプレッド、タブ入り、有塩
+  aliases:
+    - バタースプレッド
+    - 植物油スプレッド
+    - マーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのバター・マーガリン売り場のチルドコーナーに置かれています。
+    - マーガリンや有塩バターの代替品として使用できます。
+zh-CN:
+  name: 类人造黄油、植物油黄油涂抹酱、桶装、含盐
+  aliases:
+    - 植物黄油
+    - 植物涂抹酱
+    - 黄油替代品
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳制品区的黄油/人造黄油货架上出售，桶装冷藏保存。
+    - 可作为人造黄油或软化黄油的替代品使用。

@@ -1,0 +1,35 @@
+fdc_id: 172644
+slug: veal-loin-chop-separable-lean-only-cooked-grilled
+description: Veal, loin, chop, separable lean only, cooked, grilled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal loin chop
+    - veal chop
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in many ordinary supermarkets; a butcher shop or gourcer
+      grocer is your best bet.
+ja-JP:
+  name: 仔牛肉、ロース、骨付き肉、赤身のみ、加熱調理、グリル
+  aliases:
+    - 仔牛肉のロース
+    - ヴィールチョップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般のスーパーでは入手しにくく、輸入食材店や精肉専門店、通販が確実です。
+zh-CN:
+  name: 小牛肉、里脊、排块、仅瘦肉、烹制、烤
+  aliases:
+    - 小牛排
+    - 牛仔骨排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市少见，建议在进口超市或线上采购。

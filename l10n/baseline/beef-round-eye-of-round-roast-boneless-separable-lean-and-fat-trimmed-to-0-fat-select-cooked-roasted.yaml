@@ -1,0 +1,36 @@
+fdc_id: 170632
+slug: beef-round-eye-of-round-roast-boneless-separable-lean-and-fat-trimmed-to-0-fat-select-cooked-roasted
+description: Beef, round, eye of round roast, boneless, separable lean and fat,
+  trimmed to 0" fat, select, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - eye of round roast
+    - eye round roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the beef section; a lean roast good for slow roasting or roast
+      beef.
+ja-JP:
+  name: 牛肉、もも、内もも（アイ・オブ・ラウンド）ロースト用、骨なし、赤身と脂身、脂身0インチにトリミング、セレクトグレード、加熱、ロースト
+  aliases:
+    - 牛もも肉
+    - ローストビーフ用牛もも肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生の状態で精肉売り場にあります。ローストビーフ用のかたまり肉として売られています。
+zh-CN:
+  name: 牛肉，后腿，眼肉烤肉块（内后腿心），去骨，瘦肉与肥肉，修剪至0英寸脂肪，精选级，煮熟，烤制
+  aliases:
+    - 牛后腿肉
+    - 烤牛肉块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区购买生肉，是适合做烤牛肉的瘦肉块。

@@ -1,0 +1,39 @@
+fdc_id: 169620
+slug: frostings-vanilla-creamy-ready-to-eat
+description: Frostings, vanilla, creamy, ready-to-eat
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - vanilla frosting
+    - vanilla icing
+    - canned frosting
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near cake mixes, typically sold in tubs.
+    - Can be thinned with a little milk to use as a glaze or drizzle.
+ja-JP:
+  name: フロスティング、バニラ、クリーミー、すぐに使えるタイプ
+  aliases:
+    - バニラフロスティング
+    - バニラアイシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国内では粉糖とバターで手作りするのが一般的です。
+zh-CN:
+  name: 糖霜，香草味，乳脂状，即食型
+  aliases:
+    - 香草糖霜
+    - 奶油糖霜
+    - 蛋糕裱花霜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员店的烘焙/进口食品区找到。
+    - 也可用黄油、糖粉和香草精自制奶油糖霜替代。

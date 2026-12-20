@@ -1,0 +1,40 @@
+fdc_id: 168413
+slug: escarole-cooked-boiled-drained-no-salt-added
+description: Escarole, cooked, boiled, drained, no salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked escarole
+    - boiled escarole
+    - broad-leaved endive
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh escarole in the produce section; it's often stocked near
+      other leafy greens and chicories.
+    - Curly endive or Belgian endive can substitute in a pinch, though the
+      flavor differs slightly.
+ja-JP:
+  name: エスカロール（広葉エンダイブ）、調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - エスカロール
+    - ブロードリーフエンダイブ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの野菜売り場で見つかることがあります。
+    - チコリやエンダイブで代用可能です。
+zh-CN:
+  name: 宽叶苦苣（埃斯卡罗尔），熟制，煮熟，沥水，不加盐
+  aliases:
+    - 宽叶苦苣
+    - 阔叶菊苣
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内普通超市较少见，可在进口超市或高端菜市场寻找。
+    - 可用普通苦苣或菊苣代替。

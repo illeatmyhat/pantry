@@ -1,0 +1,40 @@
+fdc_id: 170560
+slug: seeds-sesame-flour-low-fat
+description: Seeds, sesame flour, low-fat
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sesame flour
+    - defatted sesame flour
+    - low-fat sesame flour
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Look for it at natural food stores, Middle Eastern markets, or online in
+      the baking or alternative flour section.
+    - Sesame meal or tahini powder are sometimes used as partial substitutes,
+      though they differ in fat content.
+ja-JP:
+  name: ごまの粉、低脂肪
+  aliases:
+    - 低脂肪ごま粉
+    - 脱脂ごまパウダー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 自然食品店や輸入食材店の製菓材料コーナーで取り扱いがある場合があります。
+    - 見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 芝麻粉，低脂
+  aliases:
+    - 低脂芝麻粉
+    - 脱脂芝麻粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般超市较少见，可在进口超市、健康食品店或网购平台购买。
+    - 普通芝麻粉（全脂）在超市较易找到，可作为风味替代，但脂肪含量不同。

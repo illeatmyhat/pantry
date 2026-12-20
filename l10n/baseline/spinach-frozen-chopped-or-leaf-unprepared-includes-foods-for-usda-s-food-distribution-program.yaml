@@ -1,0 +1,40 @@
+fdc_id: 169287
+slug: spinach-frozen-chopped-or-leaf-unprepared-includes-foods-for-usda-s-food-distribution-program
+description: Spinach, frozen, chopped or leaf, unprepared (Includes foods for
+  USDA's Food Distribution Program)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen spinach
+    - frozen chopped spinach
+    - frozen leaf spinach
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle alongside other leafy greens.
+    - Fresh baby spinach can substitute in most cooked dishes; thaw and squeeze
+      out excess water before use.
+ja-JP:
+  name: ほうれん草、冷凍、刻みまたはリーフ、未調理
+  aliases:
+    - 冷凍ほうれん草
+    - 冷凍ホウレンソウ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで入手できます。
+    - 調理前に解凍し、水気をしっかり絞ってからお使いください。
+zh-CN:
+  name: 菠菜，冷冻，切碎或整叶，未经烹制
+  aliases:
+    - 冷冻菠菜
+    - 速冻菠菜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 使用前需解冻并挤干多余水分，可用新鲜菠菜焯水后代替。

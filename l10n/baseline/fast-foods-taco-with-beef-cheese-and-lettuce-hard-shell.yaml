@@ -1,0 +1,28 @@
+fdc_id: 170689
+slug: fast-foods-taco-with-beef-cheese-and-lettuce-hard-shell
+description: Fast foods, taco with beef, cheese and lettuce, hard shell
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - hard shell beef taco
+    - crunchy taco
+  errand: null
+  notes:
+    - This is a prepared fast-food menu item, not sold at retail.
+ja-JP:
+  name: ファストフード、ビーフ・チーズ・レタス入りタコス、ハードシェル
+  aliases:
+    - ハードタコス
+    - ビーフタコス
+  errand: null
+  notes:
+    - ファストフード店の調理済みメニュー品で、小売では販売されていません。
+zh-CN:
+  name: 快餐，牛肉、奶酪和生菜玉米卷，硬壳
+  aliases:
+    - 硬壳塔可
+    - 牛肉塔可
+  errand: null
+  notes:
+    - 这是快餐店现做的菜品，零售商店不出售。

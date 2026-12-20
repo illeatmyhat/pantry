@@ -1,0 +1,41 @@
+fdc_id: 168939
+slug: wheat-flour-white-industrial-11-5-percent-protein-bleached-enriched
+description: Wheat flour, white (industrial), 11.5% protein, bleached, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bleached all-purpose flour
+    - enriched white flour
+    - bleached enriched flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Standard bleached all-purpose flour; found in the baking aisle of any
+      supermarket.
+    - The industrial designation refers to high-volume milling specs; retail
+      bags sold as all-purpose bleached enriched flour are essentially the same
+      product.
+ja-JP:
+  name: 小麦粉、白（業務用）、タンパク質11.5%、漂白・強化処理済み
+  aliases:
+    - 薄力粉
+    - 中力粉
+    - 漂白小麦粉
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの製菓・製パン材料コーナーで購入できます。「薄力粉」に近いタンパク質含量ですが、漂白・強化処理は日本の一般的な小麦粉とは異なります。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量11.5%，漂白、强化处理
+  aliases:
+    - 漂白富强粉
+    - 低筋面粉
+    - 漂白小麦粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 普通超市粮油区可购买，通常标注为富强粉或低筋面粉。漂白处理在国内较少见，可用普通低筋面粉替代。

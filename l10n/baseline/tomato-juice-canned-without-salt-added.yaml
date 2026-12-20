@@ -1,0 +1,41 @@
+fdc_id: 170545
+slug: tomato-juice-canned-without-salt-added
+description: Tomato juice, canned, without salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tomato juice
+    - no-salt-added tomato juice
+    - unsalted tomato juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice or canned vegetable aisle, often shelved near V8
+      and other vegetable juices.
+    - No-salt-added versions are widely available; check the label carefully as
+      regular salted tomato juice looks nearly identical.
+ja-JP:
+  name: トマトジュース、缶詰、食塩無添加
+  aliases:
+    - 食塩無添加トマトジュース
+    - 無塩トマトジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや野菜ジュース売り場に置かれています。
+    - 食塩添加のものと見た目が似ているため、ラベルで「食塩無添加」を確認してください。
+zh-CN:
+  name: 番茄汁，罐装，未加盐
+  aliases:
+    - 番茄汁
+    - 无盐番茄汁
+    - 西红柿汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或果蔬汁货架上可以找到。
+    - 购买时注意与含盐款区分，查看包装标注'无盐'或'低钠'字样。

@@ -1,0 +1,38 @@
+fdc_id: 168504
+slug: beans-snap-yellow-canned-no-salt-added-solids-and-liquids
+description: Beans, snap, yellow, canned, no salt added, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned yellow wax beans
+    - canned wax beans
+    - no-salt-added yellow green beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetable aisle; often shelved near green beans.
+    - No-salt-added versions are widely available at most supermarkets.
+ja-JP:
+  name: インゲンマメ（さやいんげん）、黄色、缶詰、食塩無添加、固形分および液汁含む
+  aliases:
+    - 黄色インゲン缶詰
+    - ワックスビーンズ缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で取り扱いがあります。
+    - 国内では通常の緑色のさやいんげん缶詰で代用できます。
+zh-CN:
+  name: 四季豆（刀豆）、黄色品种、罐装、无盐、固形物及汤汁
+  aliases:
+    - 黄色四季豆罐头
+    - 蜡豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或跨境电商平台可以找到此类产品。
+    - 可用普通绿色四季豆罐头代替。

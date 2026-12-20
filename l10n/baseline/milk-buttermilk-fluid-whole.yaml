@@ -1,0 +1,41 @@
+fdc_id: 172225
+slug: milk-buttermilk-fluid-whole
+description: Milk, buttermilk, fluid, whole
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole buttermilk
+    - cultured buttermilk
+    - whole milk buttermilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near other fluid milks; whole-fat buttermilk can
+      be harder to find than lowfat versions — check larger supermarkets.
+    - Lowfat buttermilk works as a substitute in most recipes, or make a quick
+      substitute by adding 1 tablespoon of vinegar or lemon juice to 1 cup of
+      whole milk.
+ja-JP:
+  name: ミルク、バターミルク、液状、全乳
+  aliases:
+    - バターミルク
+    - ホールバターミルク
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 国内では全乳タイプのバターミルクは入手困難なため、輸入食材店やオンラインショップでの購入をお勧めします。
+    - 低脂肪バターミルクで代用できる場合が多く、牛乳にレモン汁や酢を加えた自家製代用品も使われます。
+zh-CN:
+  name: 牛奶、酪乳、液态、全脂
+  aliases:
+    - 全脂酪乳
+    - 白脱牛奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 全脂酪乳在国内普通超市较难找到，可前往进口超市或山姆会员店等购买。
+    - 低脂酪乳可作替代，或在全脂牛奶中加入少量白醋或柠檬汁自制替代品。

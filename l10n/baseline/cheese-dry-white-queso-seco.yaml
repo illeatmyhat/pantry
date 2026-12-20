@@ -1,0 +1,40 @@
+fdc_id: 172222
+slug: cheese-dry-white-queso-seco
+description: Cheese, dry white, queso seco
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - queso seco
+    - dry white cheese
+    - Mexican dry cheese
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Look for queso seco in Latin or Mexican grocery stores, usually near other
+      fresh and aged Hispanic cheeses.
+    - Cotija (aged) or Parmesan can substitute in a pinch for a dry, crumbly
+      texture.
+ja-JP:
+  name: チーズ、乾燥白チーズ、ケソ・セコ
+  aliases:
+    - ケソセコ
+    - メキシコ乾燥チーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の輸入食品店やデパ地下の輸入チーズコーナーで取り扱いがある場合があります。
+    - 代替品としてコティハチーズやパルメザンチーズが使えます。
+zh-CN:
+  name: 奶酪，干白奶酪，墨西哥干白奶酪（queso seco）
+  aliases:
+    - 奇素塞科奶酪
+    - 墨西哥干奶酪
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或墨西哥/拉美食品专卖店的奶酪区找到。
+    - 如买不到，可用帕马森干酪或其他干硬奶酪代替。

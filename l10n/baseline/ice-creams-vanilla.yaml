@@ -1,0 +1,38 @@
+fdc_id: 167575
+slug: ice-creams-vanilla
+description: Ice creams, vanilla
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - vanilla ice cream
+    - vanilla
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle; available in a wide range of styles
+      from light to super-premium.
+    - French vanilla and homestyle vanilla are common variations.
+ja-JP:
+  name: アイスクリーム、バニラ
+  aliases:
+    - バニラアイスクリーム
+    - バニラアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで販売されています。
+    - ラクトアイスやアイスミルクなど種類によって乳脂肪分が異なります。
+zh-CN:
+  name: 冰淇淋，香草味
+  aliases:
+    - 香草冰淇淋
+    - 香草冰激凌
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在各大超市的冷冻甜品区均有销售。
+    - 常见规格有杯装、桶装和雪糕棒等多种形式。

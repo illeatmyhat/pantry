@@ -1,0 +1,38 @@
+fdc_id: 171195
+slug: beef-chuck-eye-country-style-ribs-boneless-separable-lean-only-trimmed-to-0-fat-all-grades-raw
+description: Beef, chuck eye Country-Style ribs, boneless, separable lean only,
+  trimmed to 0" fat, all grades, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - country-style beef ribs
+    - boneless beef chuck eye ribs
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher if not pre-packaged.
+    - Regular chuck roast or chuck steak makes an easy substitute.
+ja-JP:
+  name: 牛肉、チャックアイ・カントリースタイルリブ、骨なし、赤身のみ、脂肪0インチにトリミング、全等級、生
+  aliases:
+    - 牛肩ロース肉
+    - 牛カルビ用肩肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーで肩ロースやカルビ用の肉が代用になります。
+    - この特定の部位は手に入りにくいため、肩ロース肉で代用してください。
+zh-CN:
+  name: 牛肉，去骨牛肩眼乡村式肋排，仅瘦肉，修剪至0英寸脂肪，所有等级，生
+  aliases:
+    - 牛肩肉
+    - 去骨牛肋条
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜牛肉区可找到，常用牛肩肉或上脑肉替代。
+    - 此具体部位较难买到，可用牛肩肉代替。

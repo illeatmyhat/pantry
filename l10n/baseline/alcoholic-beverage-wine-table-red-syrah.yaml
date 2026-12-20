@@ -1,0 +1,46 @@
+fdc_id: 174836
+slug: alcoholic-beverage-wine-table-red-syrah
+description: Alcoholic Beverage, wine, table, red, Syrah
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Syrah
+    - Shiraz
+    - red wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle at most supermarkets; also sold at wine and liquor
+      stores.
+    - Labeled 'Shiraz' in Australian wines, 'Syrah' in French and American
+      bottles.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、シラー
+  aliases:
+    - シラー
+    - シラーズ
+    - 赤ワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやワインショップのアルコール売り場で購入できます。
+    - オーストラリア産は「シラーズ」、フランス・アメリカ産は「シラー」と表記されることが多いです。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、红葡萄酒、西拉
+  aliases:
+    - 西拉
+    - 设拉子
+    - 红酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市的酒水区或专卖店均可购买。
+    - 澳大利亚产品常标注为
+    - 设拉子
+    - （Shiraz），法国和美国产品多标注为
+    - 西拉
+    - （Syrah）。

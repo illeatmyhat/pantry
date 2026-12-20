@@ -1,0 +1,37 @@
+fdc_id: 171155
+slug: soup-cream-of-mushroom-canned-condensed
+description: Soup, cream of mushroom, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of mushroom soup
+    - condensed mushroom soup
+    - canned cream of mushroom
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other condensed soups. Dilute
+      with one can of water or milk before serving, or use straight from the can
+      as a cooking sauce.
+ja-JP:
+  name: スープ、マッシュルームのクリームスープ、缶詰、濃縮タイプ
+  aliases:
+    - クリームオブマッシュルームスープ
+    - マッシュルームポタージュ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。国内では類似のマッシュルームポタージュ缶で代用可能です。
+zh-CN:
+  name: 汤，奶油蘑菇汤，罐装，浓缩
+  aliases:
+    - 奶油蘑菇浓汤罐头
+    - 蘑菇忌廉汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或会员制商场（如山姆会员店）的进口食品区可以找到。也可在跨境电商平台购买。

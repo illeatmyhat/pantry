@@ -1,0 +1,39 @@
+fdc_id: 169352
+slug: eggplant-cooked-boiled-drained-with-salt
+description: Eggplant, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - eggplant
+    - aubergine
+    - boiled eggplant
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh eggplant in the produce section; boil and salt at home.
+    - Globe, Japanese, and Italian varieties are all commonly available.
+ja-JP:
+  name: ナス、加熱調理済み、茹で、水切り、塩味
+  aliases:
+    - なす
+    - 茄子
+    - ゆでなす
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 青果売り場で生のナスを購入し、家庭で塩茹でにします。
+    - 長なす・丸なす・水なすなど季節によって品種が変わります。
+zh-CN:
+  name: 茄子，熟制，水煮，沥水，加盐
+  aliases:
+    - 茄子
+    - 煮茄子
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜茄子，回家煮熟即可。
+    - 圆茄、长茄均常见，按需选购。

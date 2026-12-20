@@ -1,0 +1,40 @@
+fdc_id: 169328
+slug: broadbeans-immature-seeds-cooked-boiled-drained-with-salt
+description: Broadbeans, immature seeds, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fava beans
+    - broad beans
+    - horse beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh or frozen fava beans are available in the produce or frozen section
+      of most supermarkets, often shelled or in the pod.
+    - Frozen edamame or lima beans can substitute in many recipes.
+ja-JP:
+  name: ソラマメ、未熟種子、調理済み、茹で、水切り、塩味
+  aliases:
+    - そら豆
+    - 空豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 春から初夏にかけて青果コーナーで旬のそら豆が入手できます。
+    - 冷凍コーナーに冷凍そら豆が年間を通じて販売されていることもあります。
+zh-CN:
+  name: 蚕豆，未成熟种子，烹饪，水煮，沥干，加盐
+  aliases:
+    - 蚕豆
+    - 胡豆
+    - 罗汉豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜蚕豆在春季上市，各大超市蔬菜区均有销售，冷冻蚕豆则全年可在冷冻区找到。
+    - 毛豆或豌豆可在部分菜肴中作为替代食材。

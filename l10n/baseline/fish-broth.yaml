@@ -1,0 +1,40 @@
+fdc_id: 171606
+slug: fish-broth
+description: Fish broth
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - fish stock
+    - fish broth
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it near other broths and stocks in the soup aisle; may also be
+      sold in cartons.
+    - Clam juice is a widely available substitute with a similar oceanic flavor.
+ja-JP:
+  name: 魚のブロス
+  aliases:
+    - 魚のだし
+    - フィッシュブロス
+    - 魚スープストック
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - だしコーナーや洋風スープの素のそばに置かれていることが多い。
+    - 代用品としてあさりの汁や昆布だしも使える。
+zh-CN:
+  name: 鱼高汤
+  aliases:
+    - 鱼汤底
+    - 鱼骨汤
+    - 鱼清汤
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在高汤、浓汤宝货架区可以找到，也可在进口超市购买。
+    - 可用蛤蜊汁或鱼骨熬制的清汤代替。

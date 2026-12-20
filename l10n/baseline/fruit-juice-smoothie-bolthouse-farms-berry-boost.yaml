@@ -1,0 +1,37 @@
+fdc_id: 167797
+slug: fruit-juice-smoothie-bolthouse-farms-berry-boost
+description: Fruit juice smoothie, BOLTHOUSE FARMS, BERRY BOOST
+category: Fruits and Fruit Juices
+brand: Bolthouse Farms
+en-US:
+  aliases:
+    - Berry Boost smoothie
+    - fruit smoothie
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the refrigerated juice/smoothie case, often near produce or the
+      dairy section.
+ja-JP:
+  name: フルーツジュース・スムージー、BOLTHOUSE FARMS、ベリーブースト
+  aliases:
+    - スムージー
+    - フルーツスムージー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - この輸入ブランドは一般のスーパーにはなく、輸入食品店か通販で探す必要がある。
+    - 代わりに国産のチルドスムージー飲料で代用できる。
+zh-CN:
+  name: 果汁冰沙、BOLTHOUSE FARMS、浆果活力
+  aliases:
+    - 果昔
+    - 水果冰沙
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 该进口品牌一般超市没有，多见于进口超市或跨境电商。
+    - 可用国产冷藏果昔饮品替代。

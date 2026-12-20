@@ -1,0 +1,24 @@
+fdc_id: 171943
+slug: beverages-energy-drink-vault-citrus-flavor
+description: Beverages, Energy drink, VAULT, citrus flavor
+category: Beverages
+brand: VAULT
+en-US:
+  aliases:
+    - Vault energy drink
+  errand: null
+  notes:
+    - VAULT was discontinued in the U.S. and is no longer sold in stores.
+ja-JP:
+  name: 飲料、エナジードリンク、VAULT、柑橘風味
+  aliases:
+    - ボルト
+  errand: null
+  notes:
+    - VAULTは販売終了しており、日本では入手できません。
+zh-CN:
+  name: 饮料、能量饮料、VAULT、柑橘味
+  aliases: []
+  errand: null
+  notes:
+    - VAULT已停产，市面上无法购买。

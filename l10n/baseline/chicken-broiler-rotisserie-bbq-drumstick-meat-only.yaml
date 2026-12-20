@@ -1,0 +1,35 @@
+fdc_id: 171114
+slug: chicken-broiler-rotisserie-bbq-drumstick-meat-only
+description: Chicken, broiler, rotisserie, BBQ, drumstick, meat only
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken drumstick
+    - BBQ chicken leg
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold as part of a whole rotisserie chicken at the deli counter; standalone
+      BBQ drumsticks are less common.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー、ドラムスティック(骨付きもも下)、赤身のみ
+  aliases:
+    - ローストチキンの骨付きもも
+    - チキンドラム
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 大型スーパーやコストコの惣菜コーナーで丸鶏のロティサリーとして売られていることが多い。
+zh-CN:
+  name: 鸡肉，肉鸡，烤炉旋转烤，烧烤味，小腿(琵琶腿)，仅瘦肉
+  aliases:
+    - 烤鸡腿
+    - 烧烤鸡腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 常见于超市熟食区的整只烤鸡；单独的烤鸡腿可在熟食柜台购买。

@@ -1,0 +1,39 @@
+fdc_id: 175217
+slug: soymilk-chocolate-nonfat-with-added-calcium-vitamins-a-and-d
+description: Soymilk, chocolate, nonfat, with added calcium, vitamins A and D
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - chocolate soy milk
+    - nonfat chocolate soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Usually found in the refrigerated dairy-alternative section alongside
+      other plant-based milks; shelf-stable versions may also be in the natural
+      foods aisle.
+    - Look for the 'nonfat' or 'fat-free' label to match this specific variety.
+ja-JP:
+  name: 豆乳、チョコレート風味、無脂肪、カルシウム・ビタミンA・D添加
+  aliases:
+    - チョコレート豆乳
+    - ノンファット チョコ豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳コーナーまたは健康食品コーナーで取り扱いがあります。
+    - チョコレート風味の無脂肪タイプは取り扱いが少ない場合があり、大型スーパーや自然食品店での確認をお勧めします。
+zh-CN:
+  name: 豆浆，巧克力味，脱脂，添加钙及维生素A和D
+  aliases:
+    - 巧克力豆浆
+    - 脱脂巧克力豆奶
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在大型超市豆制品区或植物奶货架可找到，部分门店也在保健食品区陈列。
+    - 脱脂巧克力口味较为小众，若超市无货可考虑在电商平台购买。

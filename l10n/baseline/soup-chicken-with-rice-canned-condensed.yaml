@@ -1,0 +1,40 @@
+fdc_id: 171545
+slug: soup-chicken-with-rice-canned-condensed
+description: Soup, chicken with rice, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken with rice soup
+    - canned chicken rice soup
+    - condensed chicken rice soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; dilute with one can of water before
+      serving.
+    - A ready-to-serve (non-condensed) version is also widely available if you
+      prefer no prep.
+ja-JP:
+  name: スープ、チキンとライス入り、缶詰、濃縮タイプ
+  aliases:
+    - チキンライススープ缶
+    - 濃縮チキンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 使用時は同量の水で薄めてから温めてください。
+zh-CN:
+  name: 汤，鸡肉米饭，罐装，浓缩型
+  aliases:
+    - 鸡肉米饭浓缩罐头汤
+    - 浓缩鸡汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到此类浓缩罐头汤。
+    - 食用前需加等量水稀释后加热。

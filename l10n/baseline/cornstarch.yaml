@@ -1,0 +1,39 @@
+fdc_id: 169698
+slug: cornstarch
+description: Cornstarch
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - corn starch
+    - cornflour
+    - maize starch
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside flour and other starches.
+    - Can substitute arrowroot or potato starch in most recipes.
+ja-JP:
+  name: コーンスターチ
+  aliases:
+    - コーンスターチ
+    - とうもろこしでんぷん
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや片栗粉の近くに置かれていることが多いです。
+    - 片栗粉で代用できる場合があります。
+zh-CN:
+  name: 玉米淀粉
+  aliases:
+    - 玉米淀粉
+    - 生粉
+    - 玉米生粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常陈列在粮油区或调味品区的淀粉货架上。
+    - 可用土豆淀粉或木薯淀粉代替。

@@ -1,0 +1,26 @@
+fdc_id: 169032
+slug: on-the-border-refried-beans
+description: ON THE BORDER, refried beans
+category: Restaurant Foods
+brand: On The Border
+en-US:
+  aliases:
+    - refried beans
+  errand: null
+  notes:
+    - This is a restaurant menu item; canned refried beans are a common at-home
+      substitute.
+ja-JP:
+  name: オン・ザ・ボーダー、リフライドビーンズ（豆の煮込みつぶし）
+  aliases:
+    - リフライドビーンズ
+  errand: null
+  notes:
+    - レストランのメニュー品です。家庭用には缶詰のリフライドビーンズが代用になります。
+zh-CN:
+  name: On The Border（连锁餐厅），墨西哥豆泥
+  aliases:
+    - 墨西哥豆泥
+  errand: null
+  notes:
+    - 这是餐厅菜品；家庭可用罐装墨西哥豆泥替代。

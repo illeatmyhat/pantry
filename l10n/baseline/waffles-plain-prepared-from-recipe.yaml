@@ -1,0 +1,39 @@
+fdc_id: 175039
+slug: waffles-plain-prepared-from-recipe
+description: Waffles, plain, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - homemade waffles
+    - waffles from scratch
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - This is a from-scratch recipe item; buy the dry ingredients in the baking
+      aisle and make them at home, or look for fresh-baked waffles at the bakery
+      counter.
+    - Frozen waffles are a widely available ready-made alternative.
+ja-JP:
+  name: ワッフル、プレーン、レシピから調製
+  aliases:
+    - 手作りワッフル
+    - プレーンワッフル
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 手作りが前提のレシピ品ですが、市販のワッフルはパン売り場や冷凍食品コーナーで入手できます。
+    - 冷凍ワッフルやホットケーキミックスを使った代替品も一般的です。
+zh-CN:
+  name: 华夫饼，原味，按食谱制作
+  aliases:
+    - 格子饼
+    - 华夫饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 此为自制配方食品，所需原料可在烘焙原料区购买；也可在烘焙区或冷冻区购买现成华夫饼。
+    - 冷冻华夫饼在大多数超市均有售，可作为便捷替代品。

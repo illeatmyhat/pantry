@@ -1,0 +1,37 @@
+fdc_id: 171125
+slug: chicken-broiler-rotisserie-bbq-breast-meat-and-skin
+description: Chicken, broiler, rotisserie, BBQ, breast, meat and skin
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken breast
+    - BBQ rotisserie chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold hot from the deli or prepared-foods counter as whole rotisserie
+      chickens; buy a whole bird and use the breast.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー味、胸肉、肉と皮
+  aliases:
+    - ロティサリーチキン
+    - ローストチキン（胸肉）
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで丸鶏のロティサリーチキンとして売られていることが多い。
+    - 専門店や輸入系スーパーの方が見つけやすい場合もある。
+zh-CN:
+  name: 鸡肉，肉鸡，烤炉转烤，烧烤味，鸡胸，带皮带肉
+  aliases:
+    - 烤鸡胸
+    - 烧烤烤鸡
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 常见于大型超市的熟食区，以整只烤鸡形式出售。
+    - 也可在烤鸡店或外卖窗口买到。

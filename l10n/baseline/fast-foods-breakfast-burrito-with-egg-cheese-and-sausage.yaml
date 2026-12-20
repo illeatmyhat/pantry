@@ -1,0 +1,28 @@
+fdc_id: 170787
+slug: fast-foods-breakfast-burrito-with-egg-cheese-and-sausage
+description: Fast foods, breakfast burrito, with egg, cheese, and sausage
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - breakfast burrito
+    - sausage egg and cheese burrito
+  errand: null
+  notes:
+    - This is a fast-food menu item; buy from a fast-food restaurant or make at
+      home with tortillas, eggs, cheese, and breakfast sausage.
+ja-JP:
+  name: ファストフード、朝食用ブリトー、卵・チーズ・ソーセージ入り
+  aliases:
+    - ブレックファストブリトー
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品です。家庭で作る場合はトルティーヤ、卵、チーズ、ソーセージを用意してください。
+zh-CN:
+  name: 快餐，早餐卷饼，含鸡蛋、奶酪和香肠
+  aliases:
+    - 早餐卷饼
+    - 鸡蛋香肠奶酪卷饼
+  errand: null
+  notes:
+    - 这是快餐店的菜品。如需在家制作，可用玉米饼、鸡蛋、奶酪和早餐香肠。

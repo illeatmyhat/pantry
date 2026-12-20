@@ -1,0 +1,36 @@
+fdc_id: 172700
+slug: cake-coffeecake-cinnamon-with-crumb-topping-commercially-prepared-enriched
+description: Cake, coffeecake, cinnamon with crumb topping, commercially prepared, enriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon crumb coffeecake
+    - crumb cake
+    - cinnamon streusel coffeecake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it in the bakery section or near breakfast pastries. Also sold in the
+      snack cake aisle in individually wrapped portions.
+ja-JP:
+  name: ケーキ、コーヒーケーキ、シナモン・クラムトッピング付き、市販品、強化小麦粉使用
+  aliases:
+    - シナモンコーヒーケーキ
+    - クラムケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの大型店で見つかることがあります。国内のパン屋でも類似品が販売されている場合があります。
+zh-CN:
+  name: 蛋糕，咖啡蛋糕，肉桂碎粒顶料，市售，强化面粉制
+  aliases:
+    - 肉桂碎粒蛋糕
+    - 咖啡蛋糕
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 通常在进口超市或大型会员店的烘焙区可以找到。国内烘焙店也有类似风味的产品可作替代。

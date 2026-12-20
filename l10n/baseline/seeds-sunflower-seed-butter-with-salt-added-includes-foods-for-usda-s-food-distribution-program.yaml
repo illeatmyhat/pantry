@@ -1,0 +1,39 @@
+fdc_id: 168595
+slug: seeds-sunflower-seed-butter-with-salt-added-includes-foods-for-usda-s-food-distribution-program
+description: Seeds, sunflower seed butter, with salt added (Includes foods for
+  USDA's Food Distribution Program)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sunflower butter
+    - sunflower seed butter
+    - sunbutter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near peanut butter and other nut/seed butters in most supermarkets.
+    - A common allergen-friendly alternative to peanut butter.
+ja-JP:
+  name: ひまわりの種、ひまわりシードバター、食塩添加
+  aliases:
+    - ひまわりバター
+    - サンフラワーシードバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーのナッツバターコーナーで見つかることがあります。
+    - ピーナッツバターの代替品として利用されることが多いです。
+zh-CN:
+  name: 葵花籽，葵花籽酱，含盐
+  aliases:
+    - 葵花籽酱
+    - 向日葵籽酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或电商平台购买。
+    - 常作为花生酱的过敏友好型替代品使用。

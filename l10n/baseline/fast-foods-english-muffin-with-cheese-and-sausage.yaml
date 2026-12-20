@@ -1,0 +1,28 @@
+fdc_id: 172032
+slug: fast-foods-english-muffin-with-cheese-and-sausage
+description: Fast foods, english muffin, with cheese and sausage
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sausage and cheese English muffin sandwich
+    - sausage McMuffin-style sandwich
+  errand: null
+  notes:
+    - This is a fast-food breakfast sandwich, not a retail product.
+ja-JP:
+  name: ファストフード、イングリッシュマフィン、チーズとソーセージ入り
+  aliases:
+    - ソーセージチーズマフィン
+    - ソーセージマフィンサンド
+  errand: null
+  notes:
+    - ファストフードの朝食サンドイッチで、店頭販売の商品ではありません。
+zh-CN:
+  name: 快餐、英式松饼、加奶酪和香肠
+  aliases:
+    - 香肠芝士松饼堡
+    - 香肠满福堡
+  errand: null
+  notes:
+    - 这是快餐早餐三明治，并非零售商品。

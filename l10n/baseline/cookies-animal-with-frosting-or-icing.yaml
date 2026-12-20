@@ -1,0 +1,39 @@
+fdc_id: 171837
+slug: cookies-animal-with-frosting-or-icing
+description: Cookies, animal, with frosting or icing
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frosted animal crackers
+    - iced animal cookies
+    - animal crackers with frosting
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cookie aisle alongside other crackers and cookies.
+    - The pink-and-white frosted variety in the circus wagon box is the most
+      common form.
+ja-JP:
+  name: クッキー、アニマル、フロスティングまたはアイシング付き
+  aliases:
+    - アニマルクッキー（アイシング）
+    - フロスティングアニマルクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多い。
+    - 国内のスーパーでは取り扱いが少ないため、輸入菓子専門店やネット通販が確実。
+zh-CN:
+  name: 饼干，动物形，带糖霜或翻糖装饰
+  aliases:
+    - 动物饼干（糖霜）
+    - 彩色动物饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或跨境电商平台，普通超市较少见。
+    - 常见为粉白色糖霜涂层的动物造型饼干。

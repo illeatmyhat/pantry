@@ -1,0 +1,38 @@
+fdc_id: 172242
+slug: seasoning-mix-dry-sazon-coriander-and-annatto
+description: Seasoning mix, dry, sazon, coriander & annatto
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - sazon seasoning
+    - sazon mix
+    - coriander and annatto seasoning
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Usually found in the Latin foods aisle or spice section of most
+      supermarkets. Annatto gives the characteristic orange color and mild
+      earthy flavor.
+ja-JP:
+  name: シーズニングミックス、乾燥、サソン、コリアンダー＆アナトー
+  aliases:
+    - サソンシーズニング
+    - ラテン系スパイスミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やラテン系食材を扱うスーパーの国際食品コーナーで見つかることがあります。見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 干混合调味料，萨松，香菜与胭脂树红
+  aliases:
+    - 萨松调味料
+    - 拉丁调味粉
+    - 胭脂树红香料粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或拉丁美洲食品专区可以找到，也可通过跨境电商购买。胭脂树红赋予菜肴独特的橙红色泽。

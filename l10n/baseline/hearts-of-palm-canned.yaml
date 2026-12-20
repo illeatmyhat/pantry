@@ -1,0 +1,39 @@
+fdc_id: 168569
+slug: hearts-of-palm-canned
+description: Hearts of palm, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned hearts of palm
+    - palmito
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Usually found in the canned vegetable aisle; also sometimes stocked near
+      jarred artichoke hearts or in the international foods section.
+    - Can be used fresh if you find them at a specialty grocer, but canned is
+      the standard retail form.
+ja-JP:
+  name: ハーツ・オブ・パーム（椰子の芯）、缶詰
+  aliases:
+    - パルミット
+    - ヤシの芯の缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - 国内での流通は少ないため、見当たらない場合はオンラインショップを利用するのが確実です。
+zh-CN:
+  name: 棕榈心，罐装
+  aliases:
+    - 棕榈芯罐头
+    - 洋棕榈芯
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，建议在进口超市或山姆、麦德龙等会员店的进口食品区寻找。
+    - 也可通过跨境电商购买。

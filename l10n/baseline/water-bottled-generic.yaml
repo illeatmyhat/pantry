@@ -1,0 +1,38 @@
+fdc_id: 174158
+slug: water-bottled-generic
+description: Water, bottled, generic
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - bottled water
+    - drinking water
+    - spring water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the water/beverage aisle; available in still varieties. Sold in
+      single bottles or multipacks.
+ja-JP:
+  name: 水、ボトル入り、一般
+  aliases:
+    - ミネラルウォーター
+    - ペットボトルの水
+    - 飲料水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料水コーナーで販売。500ml〜2Lのペットボトルが一般的。
+zh-CN:
+  name: 水，瓶装，通用
+  aliases:
+    - 瓶装水
+    - 矿泉水
+    - 纯净水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 超市饮料区均有销售，常见规格有500ml、1L和2L装。

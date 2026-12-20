@@ -1,0 +1,39 @@
+fdc_id: 172189
+slug: egg-duck-whole-fresh-raw
+description: Egg, duck, whole, fresh, raw
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - duck egg
+    - fresh duck egg
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Duck eggs are rarely found in mainstream supermarkets; look at Asian
+      grocery stores, farmers markets, or specialty food shops.
+    - Chicken eggs can substitute in most recipes, though duck eggs have a
+      richer yolk and slightly different texture.
+ja-JP:
+  name: 卵、アヒル、全卵、未加工（生）
+  aliases:
+    - アヒルの卵
+    - 鴨卵
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - スーパーではほとんど取り扱いがなく、中華食材店やアジア系食品店、または農産物直売所で見つかることが多いです。
+    - 鶏卵で代用可能ですが、アヒルの卵は黄身が濃厚で風味が異なります。
+zh-CN:
+  name: 鸭蛋、全蛋、新鲜、生
+  aliases:
+    - 鸭蛋
+    - 生鸭蛋
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 在大多数超市的蛋品区或农贸市场均可购买到新鲜鸭蛋。
+    - 鸭蛋黄味比鸡蛋更浓郁，常用于腌制咸蛋或制作皮蛋。

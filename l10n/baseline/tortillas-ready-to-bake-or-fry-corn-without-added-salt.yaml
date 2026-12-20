@@ -1,0 +1,38 @@
+fdc_id: 173241
+slug: tortillas-ready-to-bake-or-fry-corn-without-added-salt
+description: Tortillas, ready-to-bake or -fry, corn, without added salt
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - corn tortillas
+    - masa tortillas
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or sometimes the international/Hispanic foods
+      aisle; refrigerated versions are in the dairy section.
+    - Flour tortillas are a common substitute but have a different flavor and
+      texture.
+ja-JP:
+  name: トルティーヤ、焼き調理または揚げ調理用、コーン、食塩無添加
+  aliases:
+    - コーントルティーヤ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やメキシコ・ラテン系食材を扱うスーパーのインターナショナルコーナーで見つかります。
+    - オンラインでも購入可能です。
+zh-CN:
+  name: 玉米薄饼，即烤或即炸型，玉米，无盐
+  aliases:
+    - 玉米饼
+    - 玉米托尔蒂亚
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型连锁超市的进口食品区可以找到。
+    - 也可通过跨境电商购买。

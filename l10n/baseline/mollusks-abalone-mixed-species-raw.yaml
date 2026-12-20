@@ -1,0 +1,37 @@
+fdc_id: 174212
+slug: mollusks-abalone-mixed-species-raw
+description: Mollusks, abalone, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - abalone
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh abalone is rare; check Asian seafood markets or upscale fishmongers.
+    - Often sold frozen, canned, or dried as an alternative.
+ja-JP:
+  name: 軟体動物、アワビ、混合種、生
+  aliases:
+    - アワビ
+    - あわび
+    - 鮑
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生の活アワビは鮮魚店や百貨店の鮮魚売り場で扱うことが多い。
+    - 冷凍や缶詰、干しアワビもある。
+zh-CN:
+  name: 软体动物，鲍鱼，混合品种，生
+  aliases:
+    - 鲍鱼
+    - 活鲍
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 活鲍多见于水产市场或大型超市的海鲜区。
+    - 也可买到冷冻、罐头或干鲍作替代。

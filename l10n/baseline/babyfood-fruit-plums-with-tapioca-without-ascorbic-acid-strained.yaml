@@ -1,0 +1,36 @@
+fdc_id: 170944
+slug: babyfood-fruit-plums-with-tapioca-without-ascorbic-acid-strained
+description: Babyfood, fruit, plums with tapioca, without ascorbic acid, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food plums with tapioca
+    - strained plums baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、果物、プラムとタピオカ入り、アスコルビン酸無添加、裏ごし
+  aliases:
+    - ベビーフード プラム
+    - 離乳食 プラム
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの瓶詰め・パウチ離乳食のあたりにあります。
+    - 同じ商品が見つからない場合は果物の裏ごし離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品，水果，西梅配木薯，未添加抗坏血酸，过滤泥状
+  aliases:
+    - 婴儿西梅泥
+    - 西梅木薯泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装或袋装果泥处可找到。
+    - 买不到同款可用其他水果泥代替。

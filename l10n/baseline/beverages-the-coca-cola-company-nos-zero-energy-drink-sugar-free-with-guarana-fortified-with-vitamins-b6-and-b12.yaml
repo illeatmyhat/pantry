@@ -1,0 +1,37 @@
+fdc_id: 174809
+slug: beverages-the-coca-cola-company-nos-zero-energy-drink-sugar-free-with-guarana-fortified-with-vitamins-b6-and-b12
+description: Beverages, THE COCA-COLA COMPANY, NOS Zero, energy drink,
+  sugar-free with guarana, fortified with vitamins B6 and B12
+category: Beverages
+brand: NOS
+en-US:
+  aliases:
+    - NOS Zero
+    - sugar-free energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found with energy drinks in the beverage aisle or refrigerated section.
+ja-JP:
+  name: 飲料、ザ コカ・コーラ カンパニー、NOS Zero、エナジードリンク、無糖、ガラナ入り、ビタミンB6・B12強化
+  aliases:
+    - エナジードリンク
+    - ノス ゼロ
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - この銘柄は日本ではほぼ流通しておらず、輸入品店か通販で探す必要がある。
+    - 代替として国内で入手しやすい他のエナジードリンクを利用できる。
+zh-CN:
+  name: 饮料、可口可乐公司、NOS Zero、能量饮料、无糖、含瓜拿纳、强化维生素B6和B12
+  aliases:
+    - 无糖能量饮料
+    - NOS能量饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 该品牌在国内基本无售，需通过进口超市或跨境电商购买。
+    - 可用其他常见能量饮料替代。

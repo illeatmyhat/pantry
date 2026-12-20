@@ -1,0 +1,38 @@
+fdc_id: 167571
+slug: candies-white-chocolate
+description: Candies, white chocolate
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - white chocolate
+    - white chocolate candy
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle; also available in the baking aisle in chip or
+      bar form.
+    - Couverture-grade bars are available at specialty or gourmet shops.
+ja-JP:
+  name: キャンディ、ホワイトチョコレート
+  aliases:
+    - ホワイトチョコ
+    - ホワイトチョコレート
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーで購入できます。
+    - 製菓用チップやブロックタイプは製菓材料コーナーにもあります。
+zh-CN:
+  name: 糖果，白巧克力
+  aliases:
+    - 白巧克力
+    - 白朱古力
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或糖果区可购买到。
+    - 烘焙专区有时也会出售白巧克力豆或烘焙用白巧克力块。

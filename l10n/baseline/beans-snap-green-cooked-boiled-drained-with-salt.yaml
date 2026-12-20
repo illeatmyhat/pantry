@@ -1,0 +1,40 @@
+fdc_id: 169321
+slug: beans-snap-green-cooked-boiled-drained-with-salt
+description: Beans, snap, green, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green beans
+    - string beans
+    - snap beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh green beans in the produce section; frozen and canned versions
+      are also widely available.
+    - Fresh beans are boiled and salted per this description — buy raw and cook
+      at home.
+ja-JP:
+  name: インゲン豆、さやいんげん、緑、茹で、湯切り、塩あり
+  aliases:
+    - さやいんげん
+    - インゲン
+    - いんげん豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のさやいんげんは野菜売り場で通年購入できます。冷凍品も冷凍コーナーにあります。
+zh-CN:
+  name: 豆类，四季豆，绿色，煮熟，水煮，沥水，加盐
+  aliases:
+    - 四季豆
+    - 芸豆
+    - 刀豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜四季豆在超市蔬菜区常年有售，冷冻区也有速冻四季豆可选。

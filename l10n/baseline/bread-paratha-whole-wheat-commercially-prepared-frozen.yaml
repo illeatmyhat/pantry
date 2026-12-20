@@ -1,0 +1,38 @@
+fdc_id: 174076
+slug: bread-paratha-whole-wheat-commercially-prepared-frozen
+description: Bread, paratha, whole wheat, commercially prepared, frozen
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen paratha
+    - whole wheat paratha
+    - layered flatbread
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - Find frozen paratha in the freezer section of Indian or South Asian
+      grocery stores. It can also be ordered online if no local Indian market is
+      available.
+ja-JP:
+  name: パン、パラタ、全粒粉、市販品、冷凍
+  aliases:
+    - 冷凍パラタ
+    - 全粒粉パラタ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - インド・南アジア系の食材店や輸入食品店の冷凍コーナーで取り扱いがあります。見つからない場合はオンラインでの購入が便利です。
+zh-CN:
+  name: 面包，帕拉塔，全麦，商业制备，冷冻
+  aliases:
+    - 冷冻帕拉塔
+    - 全麦印度薄饼
+    - 全麦帕拉塔
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在印度食品专卖店或进口超市的冷冻区找到。也可通过跨境电商平台购买。

@@ -1,0 +1,37 @@
+fdc_id: 175244
+slug: beans-kidney-royal-red-mature-seeds-cooked-boiled-with-salt
+description: Beans, kidney, royal red, mature seeds, cooked, boiled with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - royal red kidney beans
+    - red kidney beans
+    - cooked kidney beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Canned cooked kidney beans are widely available; look in the canned beans
+      or legume aisle. Dry royal red kidney beans can be found in the dry goods
+      or bulk section and boiled at home.
+ja-JP:
+  name: インゲン豆、キドニー、ロイヤルレッド、完熟種子、調理済み、塩ゆで
+  aliases:
+    - レッドキドニービーンズ
+    - 赤いんげん豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰のキドニービーンズはスーパーの缶詰コーナーで入手可能です。乾燥豆は輸入食材店や大型スーパーのインターナショナルコーナーで見つかることがあります。
+zh-CN:
+  name: 菜豆，红腰豆，皇家红，成熟种子，熟制，加盐水煮
+  aliases:
+    - 红腰豆
+    - 芸豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头区通常有熟制红腰豆罐头出售。干红腰豆可在粮油干货区找到，购回后自行煮制。

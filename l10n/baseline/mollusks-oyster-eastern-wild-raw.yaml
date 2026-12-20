@@ -1,0 +1,41 @@
+fdc_id: 171978
+slug: mollusks-oyster-eastern-wild-raw
+description: Mollusks, oyster, eastern, wild, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - raw oysters
+    - eastern oysters
+    - wild oysters
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter; freshness varies, so buy live in-shell or
+      freshly shucked.
+    - Coastal supermarkets may stock them at the fish counter, otherwise try a
+      fishmonger.
+ja-JP:
+  name: 軟体動物、牡蠣、アメリカ産（イースタンオイスター）、天然、生
+  aliases:
+    - 生牡蠣
+    - 生ガキ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで殻付きまたはむき身が買える。
+    - 「生食用」と「加熱用」の表示を確認すること。
+zh-CN:
+  name: 软体动物、牡蛎、东方牡蛎（美洲牡蛎）、野生、生
+  aliases:
+    - 生蚝
+    - 牡蛎
+    - 海蛎子
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在水产区可买到带壳鲜活或去壳的生蚝。
+    - 注意区分生食级和需加热的产品。

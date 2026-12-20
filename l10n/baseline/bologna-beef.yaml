@@ -1,0 +1,35 @@
+fdc_id: 172012
+slug: bologna-beef
+description: Bologna, beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - beef bologna
+    - bologna
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found packaged in the refrigerated lunch meat section or sliced at the
+      deli counter.
+ja-JP:
+  name: ボロニアソーセージ、ビーフ
+  aliases:
+    - ボロニアソーセージ
+    - ボロニア
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場のスライス肉の近くにあります。
+zh-CN:
+  name: 博洛尼亚香肠，牛肉
+  aliases:
+    - 大红肠
+    - 博洛尼亚肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或熟食区可找到，类似国产大红肠可替代。

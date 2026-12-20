@@ -1,0 +1,39 @@
+fdc_id: 168011
+slug: van-s-gluten-free-totally-original-waffles
+description: Van's, Gluten Free, Totally Original Waffles
+category: Baked Products
+brand: Van's
+en-US:
+  aliases:
+    - Van's gluten-free waffles
+    - gluten-free frozen waffles
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen breakfast or gluten-free frozen section of most
+      major supermarkets.
+    - They are a widely available gluten-free alternative to standard frozen
+      waffles.
+ja-JP:
+  name: ヴァンズ、グルテンフリー、トータリーオリジナルワッフル
+  aliases:
+    - グルテンフリーワッフル
+    - 冷凍ワッフル（グルテンフリー）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では一般スーパーでの入手は難しく、オンラインでの購入が確実です。
+zh-CN:
+  name: Van's，无麸质，原味华夫饼
+  aliases:
+    - 无麸质华夫饼
+    - 冷冻华夫饼（无麸质）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或山姆会员店的冷冻区找到，也可通过跨境电商购买。
+    - 国内普通超市较少见，建议通过电商平台搜索进口无麸质产品。

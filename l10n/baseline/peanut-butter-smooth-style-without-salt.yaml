@@ -1,0 +1,41 @@
+fdc_id: 172470
+slug: peanut-butter-smooth-style-without-salt
+description: Peanut butter, smooth style, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter
+    - creamy peanut butter
+    - smooth peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for unsalted or no-salt-added varieties in the peanut butter aisle,
+      often shelved near natural/organic options.
+    - Can substitute regular salted peanut butter and simply reduce added salt
+      in your recipe.
+ja-JP:
+  name: ピーナッツバター、なめらかタイプ、食塩不使用
+  aliases:
+    - ピーナッツバター
+    - 無塩ピーナッツバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで取り扱いがあります。
+    - 一般的な加塩タイプのピーナッツバターで代用し、レシピの塩分量を調整することも可能です。
+zh-CN:
+  name: 花生酱，细滑型，不含盐
+  aliases:
+    - 花生酱
+    - 无盐花生酱
+    - 细滑花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或进口食品区可找到无盐款，部分大型超市有售。
+    - 可用普通含盐花生酱代替，相应减少食谱中其他盐分的用量。

@@ -1,0 +1,38 @@
+fdc_id: 174908
+slug: bread-cornbread-dry-mix-enriched-includes-corn-muffin-mix
+description: Bread, cornbread, dry mix, enriched (includes corn muffin mix)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cornbread mix
+    - corn muffin mix
+    - cornbread baking mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry muffin and quick-bread mixes.
+    - Can be used interchangeably for cornbread, corn muffins, or corn cakes.
+ja-JP:
+  name: パン、コーンブレッド、ドライミックス、強化（コーンマフィンミックスを含む）
+  aliases:
+    - コーンブレッドミックス
+    - コーンマフィンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあることが多いです。
+    - 国内では入手しにくいため、オンライン通販も選択肢の一つです。
+zh-CN:
+  name: 面包，玉米面包，干混合粉，强化型（含玉米松饼混合粉）
+  aliases:
+    - 玉米面包预拌粉
+    - 玉米马芬混合粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，可在进口超市或跨境电商平台购买。
+    - 也可用普通玉米粉加泡打粉自行配制代替。

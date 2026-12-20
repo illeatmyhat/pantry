@@ -1,0 +1,35 @@
+fdc_id: 173343
+slug: potato-salad-with-egg
+description: Potato salad with egg
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - potato salad
+    - egg potato salad
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold prepared in the deli case; also easy to make from boiled potatoes,
+      eggs, and mayonnaise.
+ja-JP:
+  name: ポテトサラダ、卵入り
+  aliases:
+    - ポテトサラダ
+    - たまご入りポテサラ
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーやチルド惣菜で売られている。
+zh-CN:
+  name: 土豆沙拉，含鸡蛋
+  aliases:
+    - 土豆沙拉
+    - 鸡蛋土豆沙拉
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 常见于超市熟食区，也可用煮土豆、鸡蛋和蛋黄酱自制。

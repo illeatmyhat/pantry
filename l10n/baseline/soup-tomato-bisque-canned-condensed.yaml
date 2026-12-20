@@ -1,0 +1,36 @@
+fdc_id: 172881
+slug: soup-tomato-bisque-canned-condensed
+description: Soup, tomato bisque, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato bisque soup
+    - canned tomato bisque
+    - condensed tomato bisque
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle alongside other condensed soups. Dilute
+      with an equal part of water or milk before serving.
+ja-JP:
+  name: スープ、トマトビスク、缶詰、濃縮タイプ
+  aliases:
+    - トマトビスクスープ
+    - 缶入りトマトビスク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。国産のトマトスープ缶で代用できます。
+zh-CN:
+  name: 汤，番茄浓汤（bisque），罐装，浓缩型
+  aliases:
+    - 番茄浓汤罐头
+    - 浓缩番茄汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。也可用国产番茄汤罐头替代。

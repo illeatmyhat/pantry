@@ -1,0 +1,37 @@
+fdc_id: 169422
+slug: nuts-cashew-nuts-oil-roasted-with-salt-added
+description: Nuts, cashew nuts, oil roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - salted cashews
+    - roasted cashews
+    - cashew nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle near other nuts and trail mixes.
+    - Also available in bulk bins at many grocery stores.
+ja-JP:
+  name: ナッツ、カシューナッツ、油で煎った、食塩添加
+  aliases:
+    - カシューナッツ（塩味）
+    - 塩カシュー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーやナッツ売り場で購入できます。
+zh-CN:
+  name: 坚果，腰果，油炸，加盐
+  aliases:
+    - 盐焗腰果
+    - 咸味腰果
+    - 烤腰果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专柜即可购买。

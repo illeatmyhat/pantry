@@ -1,0 +1,37 @@
+fdc_id: 173927
+slug: cereals-ready-to-eat-mom-s-best-sweetened-wheat-fuls
+description: Cereals ready-to-eat, MOM'S BEST, Sweetened WHEAT-FULS
+category: Breakfast Cereals
+brand: Mom's Best
+en-US:
+  aliases:
+    - frosted wheat cereal
+    - sweetened wheat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle alongside other frosted wheat biscuit
+      cereals.
+ja-JP:
+  name: そのまま食べられるシリアル、MOM'S BEST、加糖ウィートフルズ
+  aliases:
+    - 小麦シリアル
+    - フロステッドシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - このアメリカのブランドは輸入食品店か通販で探すのが現実的です。
+    - 国産では小麦やコーンのシリアルが代替になります。
+zh-CN:
+  name: 即食谷物、MOM'S BEST牌、加糖小麦块
+  aliases:
+    - 小麦早餐谷物
+    - 糖霜小麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这是美国品牌，建议在进口超市或跨境电商购买。
+    - 可用国产小麦或玉米早餐麦片替代。

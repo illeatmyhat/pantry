@@ -1,0 +1,35 @@
+fdc_id: 169486
+slug: beef-composite-of-trimmed-retail-cuts-separable-lean-and-fat-trimmed-to-1-8-fat-choice-cooked
+description: Beef, composite of trimmed retail cuts, separable lean and fat,
+  trimmed to 1/8" fat, choice, cooked
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef
+    - beef cuts
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Buy any choice-grade beef cut at the meat counter; this is a research
+      composite, not a single product.
+ja-JP:
+  name: 牛肉、小売用各種カット混合、赤身と脂身、脂身を1/8インチに整形、チョイス等級、調理済み
+  aliases:
+    - 牛肉
+    - ビーフ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で各種の牛肉カットが買えます。これは分析用の混合データで単一商品ではありません。
+zh-CN:
+  name: 牛肉，零售切块综合，瘦肉与肥肉，修整至1/8英寸脂肪，特选级，烹制
+  aliases:
+    - 牛肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区可买到各种牛肉切块；此为研究用综合数据，并非单一商品。

@@ -1,0 +1,37 @@
+fdc_id: 171183
+slug: smart-soup-thai-coconut-curry
+description: SMART SOUP, Thai Coconut Curry
+category: Soups, Sauces, and Gravies
+brand: Smart Soup
+en-US:
+  aliases:
+    - Thai coconut curry soup
+    - coconut curry soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the soup aisle with shelf-stable soups.
+    - Asian markets carry similar Thai coconut curry soups if unavailable.
+ja-JP:
+  name: スマートスープ、タイ風ココナッツカレー
+  aliases:
+    - タイ風ココナッツカレースープ
+    - ココナッツカレースープ
+  errand:
+    store: online
+    section: international
+  notes:
+    - この輸入ブランドは通販で探すのが確実です。
+    - 代用にはレトルトのタイカレーやココナッツミルク缶が使えます。
+zh-CN:
+  name: 思马特汤，泰式椰子咖喱
+  aliases:
+    - 泰式椰子咖喱汤
+    - 椰浆咖喱汤
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这是进口品牌，建议通过跨境电商购买。
+    - 可用泰式咖喱即食包加椰浆替代。

@@ -1,0 +1,38 @@
+fdc_id: 173411
+slug: butter-whipped-with-salt
+description: Butter, whipped, with salt
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whipped butter
+    - whipped salted butter
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near regular butter and margarine.
+    - A fluffier, easier-to-spread alternative to stick butter; regular salted
+      butter is a direct substitute by weight (use less volume).
+ja-JP:
+  name: バター、ホイップ、加塩
+  aliases:
+    - ホイップバター
+    - 加塩ホイップバター
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店やデパ地下の乳製品コーナーで取り扱いがある場合があります。
+    - 一般的な有塩バターで代用可能です（ホイップ状のため分量に注意）。
+zh-CN:
+  name: 黄油，打发，含盐
+  aliases:
+    - 打发黄油
+    - 充气黄油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或会员制商店的乳制品区找到。
+    - 普通有盐黄油可作为替代品，但注意打发黄油体积较大，按重量换算使用。

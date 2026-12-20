@@ -1,0 +1,36 @@
+fdc_id: 169780
+slug: turnover-chicken-or-turkey-and-vegetable-filled-reduced-fat-frozen
+description: Turnover, chicken- or turkey-, and vegetable-filled, reduced fat, frozen
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - chicken pot pie turnover
+    - frozen chicken turnover
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen meals or frozen snacks aisle.
+ja-JP:
+  name: ターンオーバー（鶏肉または七面鳥と野菜入り）、低脂肪、冷凍
+  aliases:
+    - 冷凍ターンオーバー
+    - チキンパイ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで探すとよい。
+    - 入手しにくい場合は冷凍ミートパイで代用できる。
+zh-CN:
+  name: 翻角派（鸡肉或火鸡肉及蔬菜馅）、低脂、冷冻
+  aliases:
+    - 冷冻鸡肉派
+    - 三角酥派
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或大型卖场的冷冻食品区寻找。
+    - 不易买到时可用冷冻肉派代替。

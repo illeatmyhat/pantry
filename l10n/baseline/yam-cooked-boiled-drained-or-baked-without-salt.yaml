@@ -1,0 +1,42 @@
+fdc_id: 170072
+slug: yam-cooked-boiled-drained-or-baked-without-salt
+description: Yam, cooked, boiled, drained, or baked, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yam
+    - boiled yam
+    - baked yam
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for true yams (Dioscorea species) in the produce section; note that
+      most items labeled 'yam' in US supermarkets are actually orange-fleshed
+      sweet potatoes.
+    - True yams are more commonly found at African, Caribbean, or Asian grocery
+      stores.
+ja-JP:
+  name: ヤム芋、調理済み、茹でまたは焼き、水切り、塩なし
+  aliases:
+    - ヤム芋
+    - ヤムいも
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 本来のヤム芋（ディオスコレア属）はアフリカ系・アジア系の輸入食材店や大型スーパーの国際食品コーナーで見つかることがあります。
+    - 日本ではサツマイモや山芋で代用されることがあります。
+zh-CN:
+  name: 山药（薯蓣），熟制，煮或烤，沥水，不加盐
+  aliases:
+    - 山药
+    - 煮山药
+    - 烤山药
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 中国超市蔬菜区通常有新鲜山药出售，常见品种为铁棍山药或普通山药。
+    - 注意：此处山药指薯蓣属植物，与非洲大薯（真薯蓣）有所区别。

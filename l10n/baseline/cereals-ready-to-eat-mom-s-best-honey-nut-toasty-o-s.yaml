@@ -1,0 +1,37 @@
+fdc_id: 174644
+slug: cereals-ready-to-eat-mom-s-best-honey-nut-toasty-o-s
+description: Cereals ready-to-eat, MOM'S BEST, Honey Nut TOASTY O'S
+category: Breakfast Cereals
+brand: MOM'S BEST
+en-US:
+  aliases:
+    - honey nut O's cereal
+    - honey nut toasted oat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle alongside other honey nut oat ring
+      cereals.
+ja-JP:
+  name: シリアル（そのまま食べられる）、MOM'S BEST、ハニーナッツ・トースティーO'S
+  aliases:
+    - シリアル
+    - オーツのリングシリアル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの海外食品コーナーで見つかることがあります。
+    - 入手しにくい場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 即食谷物早餐、MOM'S BEST牌、蜂蜜坚果烤燕麦圈
+  aliases:
+    - 蜂蜜坚果麦圈
+    - 燕麦圈早餐麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这是美国进口品牌，国内一般通过跨境电商购买。
+    - 可用其他蜂蜜燕麦圈早餐麦片替代。

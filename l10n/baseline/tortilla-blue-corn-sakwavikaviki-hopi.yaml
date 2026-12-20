@@ -1,0 +1,36 @@
+fdc_id: 169829
+slug: tortilla-blue-corn-sakwavikaviki-hopi
+description: Tortilla, blue corn, Sakwavikaviki (Hopi)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - blue corn tortilla
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Blue corn tortillas are sold at some natural-foods or Southwestern/Mexican
+      grocers; standard yellow or white corn tortillas are a common substitute.
+    - Traditional Hopi blue corn flatbreads are rarely sold at retail and may
+      need to be made at home from blue corn masa.
+ja-JP:
+  name: トルティーヤ、青トウモロコシ、サクワヴィカヴィキ（ホピ族）
+  aliases:
+    - ブルーコーントルティーヤ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 青トウモロコシのトルティーヤは日本ではほぼ流通せず、輸入食品店かオンラインで探す必要があります。
+    - 通常のコーントルティーヤで代用できます。
+zh-CN:
+  name: 玉米薄饼、蓝玉米、Sakwavikaviki（霍皮族）
+  aliases:
+    - 蓝玉米饼
+  errand:
+    store: online
+    section: international
+  notes:
+    - 蓝玉米薄饼在国内基本买不到，需通过进口商品或跨境电商购买。
+    - 可用普通玉米薄饼替代。

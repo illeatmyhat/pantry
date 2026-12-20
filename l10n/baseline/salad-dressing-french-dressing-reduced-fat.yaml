@@ -1,0 +1,38 @@
+fdc_id: 171404
+slug: salad-dressing-french-dressing-reduced-fat
+description: Salad dressing, french dressing, reduced fat
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - reduced fat French dressing
+    - light French dressing
+    - low-fat French dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Regular French dressing or other reduced-fat vinaigrettes can substitute.
+ja-JP:
+  name: サラダドレッシング、フレンチドレッシング、低脂肪
+  aliases:
+    - 低脂肪フレンチドレッシング
+    - ライトフレンチドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で瓶入りタイプが見つかります。
+    - 国内では一般的なフレンチドレッシングやノンオイルドレッシングで代用できます。
+zh-CN:
+  name: 沙拉酱，法式沙拉酱，减脂型
+  aliases:
+    - 低脂法式沙拉酱
+    - 减脂法式沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的沙拉酱货架上可找到。
+    - 可用普通法式沙拉酱或其他低脂油醋汁代替。

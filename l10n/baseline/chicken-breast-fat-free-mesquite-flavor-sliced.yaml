@@ -1,0 +1,37 @@
+fdc_id: 172962
+slug: chicken-breast-fat-free-mesquite-flavor-sliced
+description: Chicken breast, fat-free, mesquite flavor, sliced
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - mesquite chicken breast lunch meat
+    - sliced mesquite chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the refrigerated lunch meat case or sliced fresh at
+      the deli counter.
+ja-JP:
+  name: 鶏むね肉、無脂肪、メスキート風味、スライス
+  aliases:
+    - スライスチキン
+    - 鶏むねハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - メスキート味のスライスチキンは輸入食材店で見つかることが多いです。
+    - 一般的なスライスチキンやサラダチキンで代用できます。
+zh-CN:
+  name: 鸡胸肉、无脂、牧豆树（梅斯基特）风味、切片
+  aliases:
+    - 即食鸡胸片
+    - 熏鸡胸切片
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这种牧豆树风味的切片鸡胸肉多见于进口超市的冷藏熟食区。
+    - 可用普通即食鸡胸肉或火腿切片替代。

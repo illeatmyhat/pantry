@@ -1,0 +1,42 @@
+fdc_id: 173598
+slug: oil-industrial-soy-refined-for-woks-and-light-frying
+description: Oil, industrial, soy, refined, for woks and light frying
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - soybean oil
+    - refined soy oil
+    - cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle at most supermarkets; labeled as soybean
+      oil or vegetable oil.
+    - Regular refined soybean oil is a fine substitute for this industrial-grade
+      product in home cooking.
+ja-JP:
+  name: 油、業務用、大豆、精製、中華炒め・軽い揚げ物用
+  aliases:
+    - 大豆油
+    - サラダ油
+    - 精製大豆油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油コーナーで大豆サラダ油として販売されています。
+    - 業務用グレードは製菓・業務用食材店やオンラインでも入手可能です。
+zh-CN:
+  name: 食用油，工业用，大豆，精炼，适用于炒锅及轻度煎炸
+  aliases:
+    - 大豆油
+    - 精炼豆油
+    - 色拉油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 各大超市粮油区均有销售，通常标注为大豆色拉油或精炼大豆油。
+    - 家用精炼大豆油可代替此工业规格产品用于日常烹饪。

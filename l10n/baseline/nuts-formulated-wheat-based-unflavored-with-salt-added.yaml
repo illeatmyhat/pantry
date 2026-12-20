@@ -1,0 +1,40 @@
+fdc_id: 170180
+slug: nuts-formulated-wheat-based-unflavored-with-salt-added
+description: Nuts, formulated, wheat-based, unflavored, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - wheat nuts
+    - soy nuts (wheat-based)
+    - simulated nuts
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Wheat-based formulated nuts are a niche snack rarely found in mainstream
+      supermarkets; look in natural food or specialty grocery stores.
+    - Sometimes found in bulk bins at health food stores as a lower-fat nut
+      alternative.
+ja-JP:
+  name: ナッツ、人工成形・小麦ベース、無香料、食塩添加
+  aliases:
+    - ウィートナッツ
+    - 小麦ナッツ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 自然食品店や輸入食品店のスナックコーナーで取り扱われることがあります。
+    - 国内では流通が少なく、オンライン購入が確実な場合もあります。
+zh-CN:
+  name: 坚果，人工成型，小麦基，无调味，加盐
+  aliases:
+    - 小麦坚果
+    - 仿坚果零食
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 此类小麦基人工成型坚果在国内较为少见，可在进口超市或健康食品店的零食区寻找。
+    - 线上渠道（如跨境电商）也可购得。

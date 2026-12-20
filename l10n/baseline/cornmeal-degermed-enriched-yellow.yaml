@@ -1,0 +1,40 @@
+fdc_id: 168867
+slug: cornmeal-degermed-enriched-yellow
+description: Cornmeal, degermed, enriched, yellow
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - yellow cornmeal
+    - enriched cornmeal
+    - degermed cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside flour and other grain products.
+    - Degermed cornmeal has a longer shelf life than whole-grain cornmeal;
+      common in cornbread mixes.
+ja-JP:
+  name: コーンミール、胚芽除去、強化栄養素添加、黄色
+  aliases:
+    - コーンミール
+    - トウモロコシ粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店や製菓材料店で取り扱いがあります。
+    - 見つからない場合はオンライン通販でも購入できます。
+zh-CN:
+  name: 玉米粉，去胚芽，强化营养，黄色
+  aliases:
+    - 黄玉米粉
+    - 玉米面
+    - 脱胚玉米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的粮油区可以找到。
+    - 常用于制作玉米饼或玉米面包，可用普通玉米面代替。

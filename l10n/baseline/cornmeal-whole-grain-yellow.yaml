@@ -1,0 +1,40 @@
+fdc_id: 169697
+slug: cornmeal-whole-grain-yellow
+description: Cornmeal, whole-grain, yellow
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - yellow cornmeal
+    - whole grain cornmeal
+    - stone-ground cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside flour and other grains.
+    - Whole-grain varieties are sometimes labeled 'stone-ground'; check the
+      natural foods section if not in the main baking aisle.
+ja-JP:
+  name: コーンミール、全粒、イエロー
+  aliases:
+    - とうもろこし粉（全粒）
+    - 粗挽きコーンミール
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店や製菓材料専門店で取り扱われることが多いです。
+    - 見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 玉米粉，全谷物，黄色
+  aliases:
+    - 黄玉米粉
+    - 全谷玉米粉
+    - 粗玉米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的粮油区或烘焙原料区可以找到。
+    - 进口超市或大型超市备货较全，品种更多。

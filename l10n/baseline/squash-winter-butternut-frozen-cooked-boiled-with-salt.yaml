@@ -1,0 +1,39 @@
+fdc_id: 170536
+slug: squash-winter-butternut-frozen-cooked-boiled-with-salt
+description: Squash, winter, butternut, frozen, cooked, boiled, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen butternut squash
+    - butternut squash
+    - winter squash
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, typically sold as cubed or pureed
+      butternut squash.
+    - Fresh butternut squash can be substituted and cooked from scratch.
+ja-JP:
+  name: カボチャ、冬カボチャ、バターナッツ、冷凍、調理済み、茹で、塩あり
+  aliases:
+    - バターナッツかぼちゃ（冷凍）
+    - 冷凍かぼちゃ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで取り扱いがあります。
+    - バターナッツかぼちゃが見つからない場合は、通常のかぼちゃで代用できます。
+zh-CN:
+  name: 冬南瓜，奶油南瓜，冷冻，熟制，水煮，加盐
+  aliases:
+    - 冷冻奶油南瓜
+    - 冷冻南瓜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市的冷冻蔬菜区可以找到。
+    - 也可用新鲜奶油南瓜或普通南瓜代替，自行烹煮。

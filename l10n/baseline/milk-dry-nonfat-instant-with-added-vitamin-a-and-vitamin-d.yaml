@@ -1,0 +1,40 @@
+fdc_id: 171272
+slug: milk-dry-nonfat-instant-with-added-vitamin-a-and-vitamin-d
+description: Milk, dry, nonfat, instant, with added vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - instant nonfat dry milk
+    - instant powdered skim milk
+    - dried skim milk
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near other powdered milk and dry dairy
+      products.
+    - Can substitute equal parts reconstituted for fresh skim milk in most
+      recipes.
+ja-JP:
+  name: 脱脂粉乳（インスタント）、ビタミンA・ビタミンD添加
+  aliases:
+    - スキムミルクパウダー
+    - 脱脂粉乳
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや粉末飲料の近くに置かれていることが多いです。
+    - 水で溶かして低脂肪牛乳の代わりに使えます。
+zh-CN:
+  name: 脱脂奶粉（速溶），添加维生素A和维生素D
+  aliases:
+    - 速溶脱脂奶粉
+    - 脱脂奶粉
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市冲调区或奶粉区可以找到。
+    - 可用水冲调后替代鲜脱脂牛奶用于烹饪或烘焙。

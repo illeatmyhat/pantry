@@ -1,0 +1,41 @@
+fdc_id: 172331
+slug: shortening-frying-heavy-duty-palm-hydrogenated
+description: Shortening frying (heavy duty), palm (hydrogenated)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - palm shortening
+    - frying shortening
+    - heavy duty frying fat
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Hydrogenated palm-based frying shortening is used in commercial kitchens;
+      retail bags or buckets can be found at restaurant supply stores or online.
+    - Refined coconut oil or standard vegetable shortening can substitute in
+      home cooking.
+ja-JP:
+  name: ショートニング・フライ用（業務用ヘビーデューティー）、パーム（水素添加）
+  aliases:
+    - パームショートニング
+    - 揚げ油用ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 業務用の水素添加パームショートニングは、製菓材料店や業務用食材店で取り扱いがある場合があります。
+    - 家庭用にはパーム油やラードで代用できます。
+zh-CN:
+  name: 起酥油・油炸用（重型商用），棕榈油（氢化）
+  aliases:
+    - 棕榈起酥油
+    - 氢化棕榈油炸油
+    - 商用炸油
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 此类氢化棕榈起酥油主要面向餐饮业，可在餐饮食材供应商或进口超市购得。
+    - 家庭烹饪可用普通植物起酥油或精炼棕榈油代替。

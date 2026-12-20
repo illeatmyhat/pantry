@@ -1,0 +1,37 @@
+fdc_id: 168092
+slug: ham-turkey-sliced-extra-lean-prepackaged-or-deli
+description: Ham, turkey, sliced, extra lean, prepackaged or deli
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - turkey ham
+    - sliced turkey ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found prepackaged in the lunch meat case or sliced fresh at the deli
+      counter.
+ja-JP:
+  name: ハム、ターキー（七面鳥）、スライス、エクストラリーン、包装済みまたはデリ
+  aliases:
+    - ターキーハム
+    - 七面鳥のハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - ターキーハムは一般的なスーパーでは入手しにくく、輸入食品店やデリで探すとよい。
+    - 普通のロースハムやチキンハムで代用できる。
+zh-CN:
+  name: 火腿，火鸡，切片，特瘦，预包装或熟食店
+  aliases:
+    - 火鸡火腿
+    - 火鸡肉火腿片
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 火鸡火腿在普通超市较少见，可在进口超市或电商购买。
+    - 可用普通切片火腿或鸡肉火腿替代。

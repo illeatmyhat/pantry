@@ -1,0 +1,41 @@
+fdc_id: 169234
+slug: hyacinth-beans-immature-seeds-raw
+description: Hyacinth-beans, immature seeds, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lablab beans
+    - dolichos beans
+    - field beans
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh hyacinth beans in South Asian or African grocery stores,
+      typically in the produce section during summer months.
+    - Dried lablab beans are more widely available online or at international
+      markets as a substitute.
+ja-JP:
+  name: フジマメ（ヒヤシンスビーン）、未熟種子、生
+  aliases:
+    - フジマメ
+    - 藤豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店やインド食材専門店の野菜売り場で取り扱いがある場合があります。
+    - 生の未熟種子の入手は難しく、乾燥フジマメで代用できます。
+zh-CN:
+  name: 扁豆（风信子豆），未成熟种子，生
+  aliases:
+    - 扁豆
+    - 鹊豆
+    - 沿篱豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜扁豆在中国各地超市和农贸市场较为常见，夏秋季节上市。
+    - 可在蔬菜区直接购买带荚嫩扁豆，也可用四季豆替代。

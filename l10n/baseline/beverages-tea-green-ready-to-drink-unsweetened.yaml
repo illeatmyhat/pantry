@@ -1,0 +1,42 @@
+fdc_id: 171911
+slug: beverages-tea-green-ready-to-drink-unsweetened
+description: Beverages, tea, green, ready to drink, unsweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - unsweetened green tea
+    - bottled green tea
+    - ready-to-drink green tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the bottled tea or non-carbonated beverage aisle alongside
+      other ready-to-drink teas.
+    - Unsweetened varieties are widely available; check labels carefully as many
+      bottled green teas contain added sweeteners.
+ja-JP:
+  name: 飲料、緑茶、ストレート（無糖）
+  aliases:
+    - 無糖緑茶
+    - ペットボトル緑茶
+    - お茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナーで広く販売されています。
+    - 伊藤園や綾鷹など多くのブランドが無糖で販売しており、選択肢が豊富です。
+zh-CN:
+  name: 饮料、绿茶、即饮、无糖
+  aliases:
+    - 无糖绿茶饮料
+    - 瓶装绿茶
+    - 即饮绿茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可轻松找到，与其他瓶装茶饮料放在一起。
+    - 购买时注意查看配料表，部分产品虽标榜清淡但仍含有少量添加糖。

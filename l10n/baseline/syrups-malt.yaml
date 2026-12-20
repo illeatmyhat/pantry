@@ -1,0 +1,40 @@
+fdc_id: 169660
+slug: syrups-malt
+description: Syrups, malt
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - malt syrup
+    - malted barley syrup
+    - barley malt syrup
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Find it at homebrew supply shops, natural food stores, or specialty baking
+      retailers.
+    - Can substitute with molasses or brown rice syrup in most recipes.
+ja-JP:
+  name: シロップ、モルト
+  aliases:
+    - 麦芽シロップ
+    - モルトシロップ
+    - 麦芽エキス
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製パン材料専門店や輸入食品店で取り扱いがあります。
+    - 代替品として水飴や米飴が使用できる場合があります。
+zh-CN:
+  name: 糖浆，麦芽
+  aliases:
+    - 麦芽糖浆
+    - 麦芽糖
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般可在进口超市或烘焙原料专卖店购得。
+    - 可用麦芽糖或米糖浆代替。

@@ -1,0 +1,40 @@
+fdc_id: 168934
+slug: spaghetti-protein-fortified-cooked-enriched-n-x-6-25
+description: Spaghetti, protein-fortified, cooked, enriched (n x 6.25)
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - high-protein spaghetti
+    - protein-fortified pasta
+    - enriched protein spaghetti
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for protein-fortified or high-protein pasta in the pasta aisle;
+      brands often use soy or wheat protein to boost content.
+    - Regular enriched spaghetti can substitute if the protein boost is not
+      essential.
+ja-JP:
+  name: スパゲッティ、タンパク質強化、調理済み、強化 (n × 6.25)
+  aliases:
+    - 高タンパクスパゲッティ
+    - プロテイン強化パスタ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - タンパク質強化スパゲッティは一般スーパーではほぼ見かけず、輸入食品店やオンラインでの購入が現実的です。
+    - 通常の強化スパゲッティで代用可能です。
+zh-CN:
+  name: 意大利细面，强化蛋白质，熟制，营养强化（n × 6.25）
+  aliases:
+    - 高蛋白意面
+    - 蛋白质强化意大利面
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 蛋白质强化意大利面在普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 普通富强意大利面可作为替代品。

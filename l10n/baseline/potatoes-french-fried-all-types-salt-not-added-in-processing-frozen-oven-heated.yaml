@@ -1,0 +1,37 @@
+fdc_id: 170118
+slug: potatoes-french-fried-all-types-salt-not-added-in-processing-frozen-oven-heated
+description: Potatoes, french fried, all types, salt not added in processing,
+  frozen, oven-heated
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - oven fries
+    - frozen fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section of any supermarket. Look for varieties
+      labeled 'no salt added' if sodium is a concern.
+ja-JP:
+  name: ポテト、フライドポテト（全種類）、加工時に食塩不使用、冷凍、オーブン加熱済み
+  aliases:
+    - 冷凍フライドポテト
+    - オーブンフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで販売されています。食塩不使用タイプは少ない場合があるので、パッケージの成分表示を確認してください。
+zh-CN:
+  name: 土豆，炸薯条（所有类型），加工时未添加盐，冷冻，烤箱加热
+  aliases:
+    - 冷冻薯条
+    - 冷冻炸薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到。无盐添加款式选择较少，购买时注意查看配料表。

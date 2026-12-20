@@ -1,0 +1,41 @@
+fdc_id: 171413
+slug: oil-olive-salad-or-cooking
+description: Oil, olive, salad or cooking
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - olive oil
+    - extra virgin olive oil
+    - EVOO
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside vegetable and canola oils.
+    - Labeled grades include extra virgin, virgin, and pure/light — extra virgin
+      is most common for salads.
+ja-JP:
+  name: 油、オリーブ、サラダ用または料理用
+  aliases:
+    - オリーブオイル
+    - エクストラバージンオリーブオイル
+    - EXVオリーブオイル
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油コーナーに各種グレード（エクストラバージン、ピュアなど）が揃っています。
+    - サラダドレッシング用にはエクストラバージン、加熱調理用にはピュアタイプが一般的です。
+zh-CN:
+  name: 油、橄榄油、沙拉用或烹饪用
+  aliases:
+    - 橄榄油
+    - 特级初榨橄榄油
+    - 食用橄榄油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可找到，常见特级初榨和纯橄榄油两种规格。
+    - 用于凉拌选特级初榨，用于炒菜可选精炼橄榄油，价格更实惠。

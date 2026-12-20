@@ -1,0 +1,37 @@
+fdc_id: 173470
+slug: thyme-fresh
+description: Thyme, fresh
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - fresh thyme
+    - thyme sprigs
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Sold in small bunches in the fresh herb section of the produce aisle.
+    - Dried thyme is a common substitute; use about one-third the amount.
+ja-JP:
+  name: タイム、生
+  aliases:
+    - フレッシュタイム
+    - 生タイム
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーのハーブコーナーで小束で販売されています。
+    - 乾燥タイムで代用する場合は量を約3分の1に減らしてください。
+zh-CN:
+  name: 百里香，鲜
+  aliases:
+    - 新鲜百里香
+    - 鲜百里香
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 大型进口超市或精品超市的新鲜香草区偶有销售，普通超市较难找到。
+    - 可用干百里香代替，用量约为鲜品的三分之一。

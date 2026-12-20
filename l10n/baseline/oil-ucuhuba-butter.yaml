@@ -1,0 +1,39 @@
+fdc_id: 173570
+slug: oil-ucuhuba-butter
+description: Oil, ucuhuba butter
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - ucuhuba butter oil
+    - ucuhuba fat
+  errand:
+    store: online
+    section: baking
+  notes:
+    - Ucuhuba butter is a tropical fat from the Amazonian ucuhuba tree; it is
+      rarely stocked even in specialty stores in the US and is most reliably
+      sourced online.
+    - Cocoa butter or kokum butter can serve as rough substitutes in cosmetic or
+      confectionery applications.
+ja-JP:
+  name: 油脂、ウクウババター
+  aliases:
+    - ウクウバ脂
+  errand:
+    store: online
+    section: baking
+  notes:
+    - アマゾン原産のウクウバ種子から採れる植物脂で、日本国内では一般流通しておらず、オンライン専門店からの取り寄せが必要です。
+    - 製菓・化粧品用途ではカカオバターで代用できる場合があります。
+zh-CN:
+  name: 油脂，乌库巴脂
+  aliases:
+    - 乌库巴黄油
+    - 乌库巴植物脂
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 乌库巴脂来源于亚马逊地区的乌库巴树种子，国内实体店几乎无货，需通过跨境电商购买。
+    - 在烘焙或油脂配方中可考虑用可可脂作为替代品。

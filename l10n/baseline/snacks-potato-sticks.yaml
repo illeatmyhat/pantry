@@ -1,0 +1,40 @@
+fdc_id: 168854
+slug: snacks-potato-sticks
+description: Snacks, potato sticks
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - potato sticks
+    - shoestring potato snacks
+    - crispy potato sticks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle near potato chips and other crunchy
+      snacks.
+    - A common substitute is shoestring potato chips or regular potato chips.
+ja-JP:
+  name: スナック、ポテトスティック
+  aliases:
+    - ポテトスティック
+    - 細切りポテトスナック
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子コーナーのポテトチップス近くに置かれていることが多いです。
+    - 細切りのポテトチップスで代用できます。
+zh-CN:
+  name: 零食，土豆条
+  aliases:
+    - 土豆条
+    - 薯条脆片
+    - 细薯条零食
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区薯片附近可找到。
+    - 可用普通薯片或薯条代替。

@@ -1,0 +1,42 @@
+fdc_id: 174707
+slug: beef-loin-top-sirloin-cap-steak-boneless-separable-lean-and-fat-trimmed-to-1-8-fat-choice-raw
+description: Beef, loin, top sirloin cap steak, boneless, separable lean and
+  fat, trimmed to 1/8" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin cap steak
+    - picanha
+    - coulotte steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Often sold as picanha or coulotte at butcher shops and Brazilian markets.
+    - A regular supermarket may stock top sirloin steaks but rarely the cap cut
+      specifically.
+ja-JP:
+  name: 牛肉、ロイン、トップサーロインキャップ（イチボ）ステーキ、骨なし、赤身と脂身、脂身を1/8インチに整形、チョイス、生
+  aliases:
+    - イチボ
+    - ピッカーニャ
+    - ランプキャップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店やブラジル系食材店でイチボ・ピッカーニャとして購入できます。
+    - 一般のスーパーでは入手しにくいため肉専門店がおすすめです。
+zh-CN:
+  name: 牛肉、里脊、上后腰脊盖肉牛排（picanha），去骨，瘦肉带肥，修整至1/8英寸脂肪，特选级（choice），生
+  aliases:
+    - 臀盖肉
+    - 西冷盖
+    - picanha牛排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在进口超市或专业肉铺购买，巴西烤肉店常称其为picanha。
+    - 普通超市较难买到此特定部位，可咨询肉档定制。

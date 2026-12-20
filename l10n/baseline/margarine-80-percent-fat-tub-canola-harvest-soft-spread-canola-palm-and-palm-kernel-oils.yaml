@@ -1,0 +1,38 @@
+fdc_id: 171432
+slug: margarine-80-percent-fat-tub-canola-harvest-soft-spread-canola-palm-and-palm-kernel-oils
+description: Margarine, 80% fat, tub, CANOLA HARVEST Soft Spread (canola, palm
+  and palm kernel oils)
+category: Fats and Oils
+brand: Canola Harvest
+en-US:
+  aliases:
+    - canola spread
+    - margarine tub
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated case near butter and dairy spreads.
+ja-JP:
+  name: マーガリン、脂肪分80%、タブ入り、CANOLA HARVEST ソフトスプレッド（キャノーラ油、パーム油、パーム核油）
+  aliases:
+    - マーガリン
+    - ソフトマーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - バターの近く、冷蔵のマーガリン売り場にあります。
+    - この特定ブランドは輸入品店でないと見つからない場合があります。
+zh-CN:
+  name: 人造黄油，脂肪含量80%，盒装，CANOLA HARVEST 软质涂抹酱（菜籽油、棕榈油及棕榈仁油）
+  aliases:
+    - 人造黄油
+    - 植物黄油
+    - 软质人造奶油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在黄油附近的冷藏区可以找到。
+    - 该特定品牌可能需在进口超市或网购购买。

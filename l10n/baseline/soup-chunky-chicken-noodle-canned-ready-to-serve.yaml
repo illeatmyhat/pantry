@@ -1,0 +1,40 @@
+fdc_id: 171148
+slug: soup-chunky-chicken-noodle-canned-ready-to-serve
+description: Soup, chunky chicken noodle, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chunky chicken noodle soup
+    - chicken noodle soup
+    - canned chicken noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket.
+    - Look for 'ready-to-serve' or 'chunky' style varieties that require no
+      added water.
+ja-JP:
+  name: スープ、チャンキーチキンヌードル、缶詰、そのまま食べられるタイプ
+  aliases:
+    - チキンヌードルスープ缶
+    - チャンキーチキンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では類似品としてチキン系のレトルトスープが代替になります。
+zh-CN:
+  name: 汤，浓块鸡肉面条汤，罐装，即食
+  aliases:
+    - 鸡肉面条汤罐头
+    - 浓汤鸡肉面
+    - 即食鸡汤面罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台可购买到。
+    - 国内超市的罐装汤品货架上可能有类似的鸡汤面产品作为替代。

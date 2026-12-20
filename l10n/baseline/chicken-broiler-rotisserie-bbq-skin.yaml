@@ -1,0 +1,35 @@
+fdc_id: 171524
+slug: chicken-broiler-rotisserie-bbq-skin
+description: Chicken, broiler, rotisserie, BBQ, skin
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken skin
+    - BBQ rotisserie chicken skin
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold as part of a whole BBQ rotisserie chicken in the deli section; the
+      skin isn't sold separately.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー味、皮
+  aliases:
+    - ローストチキンの皮
+    - ロティサリーチキンの皮
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーで丸鶏のロティサリーチキンとして売られており、皮だけの販売はない。
+zh-CN:
+  name: 鸡肉，肉鸡，旋转烤，烧烤味，鸡皮
+  aliases:
+    - 烤鸡皮
+    - 烤全鸡的鸡皮
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 作为整只烤鸡的一部分在熟食区出售，鸡皮不单独售卖。

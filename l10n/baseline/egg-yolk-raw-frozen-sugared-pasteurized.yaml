@@ -1,0 +1,39 @@
+fdc_id: 173422
+slug: egg-yolk-raw-frozen-sugared-pasteurized
+description: Egg, yolk, raw, frozen, sugared, pasteurized
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - frozen egg yolks
+    - sugared egg yolks
+    - pasteurized egg yolks
+  errand: null
+  notes:
+    - Sugared frozen pasteurized egg yolks are primarily a foodservice/bakery
+      ingredient; look for them at restaurant supply stores or specialty baking
+      suppliers.
+    - Pasteurized liquid or frozen plain egg yolks are sometimes available at
+      wholesale club stores or online as a partial substitute.
+ja-JP:
+  name: 卵黄・生・冷凍・加糖・殺菌済み
+  aliases:
+    - 冷凍加糖卵黄
+    - 加糖卵黄(冷凍)
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 製菓業務用として販売されているため、一般スーパーでの入手は難しく、業務用食材店やネット通販での購入が現実的です。
+    - 代替品として市販の冷凍卵黄（無糖）に砂糖を加えて使用することもできます。
+zh-CN:
+  name: 鸡蛋黄、生、冷冻、加糖、经巴氏杀菌
+  aliases:
+    - 冷冻加糖蛋黄
+    - 加糖冷冻蛋黄液
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 此产品主要为烘焙食品工业原料，普通超市难以购得，建议通过食品原料批发商或跨境电商平台采购。
+    - 家庭制作可用新鲜蛋黄加糖自行调配替代。

@@ -1,0 +1,41 @@
+fdc_id: 169754
+slug: wheat-flour-white-all-purpose-enriched-calcium-fortified
+description: Wheat flour, white, all-purpose, enriched, calcium-fortified
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - all-purpose flour
+    - white flour
+    - AP flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other flours and sugars.
+    - Calcium-fortified versions are less common; standard enriched all-purpose
+      flour is the usual substitute.
+ja-JP:
+  name: 小麦粉、白、薄力・中力・強力粉（万能粉）、栄養強化、カルシウム強化
+  aliases:
+    - 薄力粉
+    - 中力粉
+    - オールパーパスフラワー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーで販売されています。
+    - カルシウム強化タイプは国内では入手しにくく、通常の強化小麦粉で代用可能です。
+zh-CN:
+  name: 小麦粉，白色，多用途，营养强化，加钙强化
+  aliases:
+    - 中筋面粉
+    - 普通面粉
+    - 多用途面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在粮油区或烘焙原料区均可找到。
+    - 加钙强化款较少见，普通营养强化中筋面粉可替代使用。

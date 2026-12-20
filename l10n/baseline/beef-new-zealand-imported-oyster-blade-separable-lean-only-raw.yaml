@@ -1,0 +1,40 @@
+fdc_id: 173088
+slug: beef-new-zealand-imported-oyster-blade-separable-lean-only-raw
+description: Beef, New Zealand, imported, oyster blade, separable lean only, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - oyster blade steak
+    - flat iron steak
+    - blade roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Oyster blade (top blade) is a chuck cut; ask a butcher, as it's not always
+      pre-packaged.
+    - Flat iron steak comes from the same muscle and is a common substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ミスジ（肩甲骨内側）、赤身のみ、生
+  aliases:
+    - ミスジ
+    - 肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入肉を扱う店で扱われることが多い赤身の肩肉です。
+    - 手に入らない場合は肩ロースやウデ肉で代用できます。
+zh-CN:
+  name: 牛肉、新西兰、进口、嫩肩肉（牡蛎刀）、仅瘦肉、生
+  aliases:
+    - 嫩肩肉
+    - 牡蛎肉
+    - 板腱肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 板腱（嫩肩）属于前肩部位，进口冷鲜肉多见于大型超市进口肉柜或专门肉店。
+    - 买不到时可用其他肩部瘦牛肉代替。

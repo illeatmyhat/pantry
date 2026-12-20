@@ -1,0 +1,36 @@
+fdc_id: 175205
+slug: broadbeans-fava-beans-mature-seeds-raw
+description: Broadbeans (fava beans), mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - fava beans
+    - broad beans
+    - faba beans
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Find dried fava beans in the bulk bins or dried legumes aisle. Look for
+      split or whole varieties; split cook faster and don't require peeling.
+ja-JP:
+  name: ソラマメ（ファバビーン）、完熟種子、乾燥生
+  aliases:
+    - そら豆（乾燥）
+    - ドライファバビーン
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 乾燥そら豆は中東系・輸入食材店や一部の自然食品店で取り扱いがあります。国産の生・冷凍そら豆はスーパーで手に入りますが、乾燥豆は流通が限られます。
+zh-CN:
+  name: 蚕豆（蚕豆），成熟种子，生（干燥）
+  aliases:
+    - 干蚕豆
+    - 蚕豆干
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干蚕豆在超市粮油区或干货区均有销售，也可在农贸市场购买。

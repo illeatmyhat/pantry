@@ -1,0 +1,38 @@
+fdc_id: 171085
+slug: turkey-gizzard-all-classes-raw
+description: Turkey, gizzard, all classes, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey gizzards
+    - turkey gizzard
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold at butcher counters or alongside turkey giblets, especially around
+      the holidays.
+    - Sometimes included in the giblet packet inside whole turkeys.
+ja-JP:
+  name: 七面鳥、砂肝、全等級、生
+  aliases:
+    - ターキーの砂肝
+    - 七面鳥の砂肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥の内臓は一般的なスーパーではほぼ扱いがなく、輸入食材店や精肉専門店、通販が現実的です。
+    - 鶏の砂肝で代用できます。
+zh-CN:
+  name: 火鸡，胗，所有等级，生
+  aliases:
+    - 火鸡胗
+    - 火鸡肫
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内市场少见火鸡内脏，多需进口超市或网购。
+    - 可用鸡胗替代。

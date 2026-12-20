@@ -1,0 +1,38 @@
+fdc_id: 167592
+slug: glutino-gluten-free-cookies-chocolate-vanilla-creme
+description: Glutino, Gluten Free Cookies, Chocolate Vanilla Creme
+category: Baked Products
+brand: Glutino
+en-US:
+  aliases:
+    - gluten-free chocolate vanilla creme cookies
+    - gluten-free sandwich cookies
+    - Glutino creme cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the gluten-free or natural foods aisle of most supermarkets.
+    - A gluten-free alternative to classic sandwich creme cookies.
+ja-JP:
+  name: Glutino、グルテンフリークッキー、チョコレートバニラクリーム
+  aliases:
+    - グルテンフリーサンドクッキー
+    - グルテンフリークリームクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオーガニック系スーパーのグルテンフリーコーナーで見つかることがあります。
+    - 国内では入手困難な場合はオンラインショップもご利用ください。
+zh-CN:
+  name: Glutino，无麸质饼干，巧克力香草奶油夹心
+  aliases:
+    - 无麸质夹心饼干
+    - 无麸质奥利奥风味饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或会员店的无麸质/健康食品专区可以找到。
+    - 也可通过跨境电商平台购买。

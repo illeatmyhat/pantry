@@ -1,0 +1,39 @@
+fdc_id: 169751
+slug: pasta-cooked-enriched-with-added-salt
+description: Pasta, cooked, enriched, with added salt
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cooked pasta
+    - boiled pasta
+    - salted pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Buy dry enriched pasta in the pasta aisle; cook and salt at home.
+    - White, whole wheat, and gluten-free varieties are all widely available.
+ja-JP:
+  name: パスタ、調理済み、強化、食塩添加
+  aliases:
+    - ゆでパスタ
+    - パスタ（塩ゆで）
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾燥パスタはスーパーの乾麺コーナーで手軽に購入できます。
+    - 茹でて塩を加えた状態は家庭調理を想定しています。
+zh-CN:
+  name: 意大利面，熟，强化，加盐
+  aliases:
+    - 煮熟意面
+    - 加盐意大利面
+    - 熟意粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区可购买干燥强化意大利面，煮熟时加盐即可。
+    - 多种形状（直面、螺旋面、蝴蝶面等）均有售。

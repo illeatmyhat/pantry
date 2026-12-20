@@ -1,0 +1,36 @@
+fdc_id: 171599
+slug: gravy-heinz-home-style-savory-beef
+description: Gravy, HEINZ Home Style, savory beef
+category: Soups, Sauces, and Gravies
+brand: HEINZ
+en-US:
+  aliases:
+    - beef gravy
+    - brown gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in jars near canned gravies and broths, often in the soup or
+      condiment aisle.
+ja-JP:
+  name: グレイビーソース、ハインツ ホームスタイル、ビーフ風味
+  aliases:
+    - ビーフグレイビー
+    - ブラウングレイビー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入コーナーで瓶詰めが見つかることがあります。
+    - 入手しにくい場合は粉末のグレイビーミックスで代用できます。
+zh-CN:
+  name: 肉汁酱，亨氏家常风味，牛肉味
+  aliases:
+    - 牛肉肉汁酱
+    - 褐色肉汁
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内一般通过进口商品超市或跨境电商购买瓶装产品。

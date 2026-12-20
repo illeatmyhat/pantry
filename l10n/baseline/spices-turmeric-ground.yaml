@@ -1,0 +1,38 @@
+fdc_id: 172231
+slug: spices-turmeric-ground
+description: Spices, turmeric, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground turmeric
+    - turmeric powder
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle alongside other ground spices.
+    - A key ingredient in curry powder; fresh turmeric root is a possible
+      substitute grated and used in smaller amounts.
+ja-JP:
+  name: スパイス、ターメリック、粉末
+  aliases:
+    - ターメリックパウダー
+    - ウコン粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで入手できます。
+    - カレー粉の主成分でもあります。
+zh-CN:
+  name: 香料，姜黄，粉状
+  aliases:
+    - 姜黄粉
+    - 黄姜粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料货架上可以找到。
+    - 常用于咖喱料理，也可用新鲜姜黄根磨碎代替。

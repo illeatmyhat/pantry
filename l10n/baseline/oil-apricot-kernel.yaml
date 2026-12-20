@@ -1,0 +1,39 @@
+fdc_id: 171032
+slug: oil-apricot-kernel
+description: Oil, apricot kernel
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - apricot kernel oil
+    - apricot oil
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - Look for it at natural food stores, gourmet grocers, or online — it is
+      rarely stocked in ordinary supermarkets.
+    - Sometimes used as a substitute for almond or light olive oil in cooking
+      and dressings.
+ja-JP:
+  name: 油、アプリコット核（仁）
+  aliases:
+    - アプリコットカーネルオイル
+    - あんず核油
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 自然食品店や輸入食材店で取り扱われることがあります。一般的なスーパーではほとんど見かけません。
+    - アーモンドオイルやグレープシードオイルの代替としても使われます。
+zh-CN:
+  name: 油，杏仁核（杏核仁油）
+  aliases:
+    - 杏仁油
+    - 杏核油
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 通常在进口超市或网上购物平台可以找到，普通超市较少有售。
+    - 可用葡萄籽油或甜杏仁油作为替代品。

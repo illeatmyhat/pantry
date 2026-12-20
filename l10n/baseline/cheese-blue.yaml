@@ -1,0 +1,36 @@
+fdc_id: 172175
+slug: cheese-blue
+description: Cheese, blue
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - blue cheese
+    - bleu cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the specialty cheese section of the dairy or deli area.
+    - Common varieties include Gorgonzola, Roquefort, and Stilton.
+ja-JP:
+  name: チーズ、ブルー
+  aliases:
+    - ブルーチーズ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのチーズコーナーや輸入食品売り場で見つかります。
+    - ゴルゴンゾーラやロックフォールなどが代表的な種類です。
+zh-CN:
+  name: 奶酪，蓝纹
+  aliases:
+    - 蓝纹奶酪
+    - 蓝霉奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 在进口超市或大型会员店的奶酪区可以找到。
+    - 常见品种有戈贡佐拉、洛克福和斯蒂尔顿等。

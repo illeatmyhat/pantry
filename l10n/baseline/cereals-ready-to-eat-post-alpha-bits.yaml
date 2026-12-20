@@ -1,0 +1,33 @@
+fdc_id: 171641
+slug: cereals-ready-to-eat-post-alpha-bits
+description: Cereals ready-to-eat, POST, ALPHA-BITS
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - Alpha-Bits
+    - alphabet cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル(そのまま食べられるタイプ)、POST、アルファビッツ
+  aliases:
+    - アルファベットシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - アメリカ製のシリアルで、輸入食品店やオンラインでないと入手しにくい。
+zh-CN:
+  name: 即食谷物麦片、POST、字母圈麦片
+  aliases:
+    - 字母麦片
+    - 早餐麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 美国品牌麦片，多通过进口超市或跨境电商购买。

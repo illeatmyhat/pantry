@@ -1,0 +1,38 @@
+fdc_id: 172788
+slug: pie-pumpkin-prepared-from-recipe
+description: Pie, pumpkin, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pumpkin pie
+    - homemade pumpkin pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made versions in the bakery section or frozen aisle of most
+      supermarkets, especially around fall and the holidays.
+    - Canned pumpkin purée and pie spice in the baking aisle make home
+      preparation straightforward.
+ja-JP:
+  name: パイ、パンプキン、レシピから調理済み
+  aliases:
+    - パンプキンパイ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本では一般的なスーパーではほとんど見かけないため、輸入食品店やデパ地下の洋菓子コーナーで探すか、自家製が現実的です。
+    - かぼちゃを使った自家製アレンジでも近い風味が楽しめます。
+zh-CN:
+  name: 派，南瓜，按食谱自制
+  aliases:
+    - 南瓜派
+    - 南瓜饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区或面包区偶有销售，秋冬季节供应更多。
+    - 也可在进口超市或网上购买预制南瓜派，或自行购买南瓜泥和派皮材料在家制作。

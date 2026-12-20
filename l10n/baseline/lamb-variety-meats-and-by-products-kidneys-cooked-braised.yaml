@@ -1,0 +1,35 @@
+fdc_id: 174355
+slug: lamb-variety-meats-and-by-products-kidneys-cooked-braised
+description: Lamb, variety meats and by-products, kidneys, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb kidneys are an offal cut rarely stocked in ordinary US supermarkets;
+      ask a butcher or check halal/ethnic markets.
+    - Veal or beef kidneys can substitute.
+ja-JP:
+  name: ラム肉、内臓および副生物、腎臓、調理済み、蒸し煮
+  aliases:
+    - ラムのマメ
+    - 羊の腎臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊の腎臓は一般的なスーパーではほとんど扱わず、精肉専門店や輸入食材店、ハラルショップでの取り扱いが現実的です。
+zh-CN:
+  name: 羊肉，杂碎及副产品，肾，熟，焖
+  aliases:
+    - 羊腰子
+    - 羊肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊腰子在普通超市较少见，可到清真肉店、菜市场或专门肉铺购买。

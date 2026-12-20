@@ -1,0 +1,38 @@
+fdc_id: 171705
+slug: avocados-raw-all-commercial-varieties
+description: Avocados, raw, all commercial varieties
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - avocado
+    - Hass avocado
+    - fresh avocado
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section year-round; Hass is the most common variety.
+    - Ripen at room temperature; refrigerate once ripe to extend shelf life.
+ja-JP:
+  name: アボカド、生、全商業品種
+  aliases:
+    - アボカド
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年販売されています。
+    - 未熟なものは常温で追熟させ、熟したら冷蔵保存してください。
+zh-CN:
+  name: 牛油果，生，所有商业品种
+  aliases:
+    - 牛油果
+    - 鳄梨
+    - 油梨
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市果蔬区全年有售，以哈斯品种最为常见。
+    - 未熟时可置于室温催熟，熟后放入冰箱冷藏保存。

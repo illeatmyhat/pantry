@@ -1,0 +1,42 @@
+fdc_id: 168938
+slug: wheat-flour-white-industrial-10-percent-protein-unbleached-enriched
+description: Wheat flour, white (industrial), 10% protein, unbleached, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - all-purpose flour
+    - white flour
+    - unbleached flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for unbleached all-purpose flour with roughly 10% protein (standard
+      AP range) in the baking aisle.
+    - Bread flour (higher protein) or cake flour (lower protein) can substitute
+      depending on your recipe's gluten needs.
+ja-JP:
+  name: 小麦粉、白（業務用）、タンパク質10%、未漂白、強化栄養添加
+  aliases:
+    - 薄力粉
+    - 中力粉
+    - 小麦粉
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 未漂白タイプはスーパーの製菓・製パン材料コーナーや輸入食材店で見つかることがあります。
+    - 国内では薄力粉（タンパク質約8〜9%）または中力粉（約9〜11%）が近い代替品です。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量10%，未漂白，营养强化
+  aliases:
+    - 中筋面粉
+    - 普通面粉
+    - 未漂白面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可找到中筋面粉，蛋白质含量与此接近。
+    - 未漂白款可在进口超市或电商平台选购，国产中筋粉可作为常规替代。

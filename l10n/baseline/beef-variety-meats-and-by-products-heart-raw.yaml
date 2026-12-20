@@ -1,0 +1,35 @@
+fdc_id: 168625
+slug: beef-variety-meats-and-by-products-heart-raw
+description: Beef, variety meats and by-products, heart, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef heart
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask a butcher or look at ethnic/Hispanic markets; rarely on the regular
+      supermarket case.
+ja-JP:
+  name: 牛肉、内臓および副生物、心臓、生
+  aliases:
+    - 牛ハツ
+    - ハツ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 焼肉店向けの精肉店やホルモンを扱う店で入手しやすい。
+    - 一般スーパーでは置いていないことが多い。
+zh-CN:
+  name: 牛肉、杂碎及副产品、心、生
+  aliases:
+    - 牛心
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在菜市场肉摊或卤味专门店购买。
+    - 大型连锁超市不一定有售。

@@ -1,0 +1,35 @@
+fdc_id: 172538
+slug: lamb-variety-meats-and-by-products-pancreas-raw
+description: Lamb, variety meats and by-products, pancreas, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb sweetbreads
+    - lamb pancreas
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Pancreas sweetbreads are an offal cut rarely stocked; ask a butcher or
+      order in advance.
+ja-JP:
+  name: ラム、内臓および副生物、膵臓、生
+  aliases:
+    - ラムの膵臓
+    - シビレ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊の内臓は一般のスーパーではほとんど扱わず、精肉専門店や輸入肉店での取り寄せが必要です。
+zh-CN:
+  name: 羊肉，杂碎及副产品，胰脏，生
+  aliases:
+    - 羊胰脏
+    - 羊杂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊胰脏属于内脏类，普通超市少见，需到清真肉铺或专门店预订。

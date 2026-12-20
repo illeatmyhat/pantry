@@ -1,0 +1,37 @@
+fdc_id: 169666
+slug: toppings-nuts-in-syrup
+description: Toppings, nuts in syrup
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - nuts in syrup topping
+    - candied nut topping
+    - nut dessert topping
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found near ice cream toppings and sundae sauces in the condiments
+      or baking aisle.
+    - Can also be found in the baking aisle near pie fillings and dessert syrups.
+ja-JP:
+  name: トッピング、シロップ漬けナッツ
+  aliases:
+    - シロップナッツトッピング
+    - ナッツシロップがけ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - アイスクリームトッピングコーナーやお菓子作りコーナーで見つかることが多いです。
+zh-CN:
+  name: 甜品配料，糖浆坚果
+  aliases:
+    - 糖浆坚果酱
+    - 坚果糖浆配料
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市的甜品配料区或烘焙原料区可以找到。

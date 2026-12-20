@@ -1,0 +1,38 @@
+fdc_id: 169893
+slug: bacon-bits-meatless
+description: Bacon bits, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - fake bacon bits
+    - vegetarian bacon bits
+    - imitation bacon bits
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found near salad dressings and toppings. These are made from soy
+      protein, not real bacon.
+ja-JP:
+  name: ベーコンビット、ミートレス（大豆製）
+  aliases:
+    - ソイベーコンビット
+    - 大豆ベーコン
+    - ベジベーコンビット
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。国内では大豆加工品売場や健康食品コーナーで見つかることもあります。
+zh-CN:
+  name: 培根碎粒，无肉（大豆制）
+  aliases:
+    - 素培根碎
+    - 仿培根粒
+    - 大豆培根碎
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或健康食品店有售，也可通过跨境电商购买。

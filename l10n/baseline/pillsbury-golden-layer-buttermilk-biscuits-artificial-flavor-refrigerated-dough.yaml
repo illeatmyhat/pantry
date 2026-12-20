@@ -1,0 +1,37 @@
+fdc_id: 167512
+slug: pillsbury-golden-layer-buttermilk-biscuits-artificial-flavor-refrigerated-dough
+description: Pillsbury Golden Layer Buttermilk Biscuits, Artificial Flavor,
+  refrigerated dough
+category: Baked Products
+brand: Pillsbury
+en-US:
+  aliases:
+    - refrigerated biscuit dough
+    - canned biscuits
+    - buttermilk biscuits
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated section, usually near the dairy case with other
+      refrigerated dough tubes.
+ja-JP:
+  name: ピルズベリー ゴールデンレイヤー バターミルクビスケット、人工香料、冷蔵生地
+  aliases:
+    - 冷蔵ビスケット生地
+    - バターミルクビスケット
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本では缶入り冷蔵ビスケット生地はほとんど流通しておらず、輸入食品店やオンラインでの取り寄せが現実的です。
+zh-CN:
+  name: 品食乐 金层酪乳比司吉、人工香料、冷藏面团
+  aliases:
+    - 冷藏比司吉面团
+    - 酪乳比司吉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本没有罐装冷藏比司吉面团，需通过进口超市或跨境电商购买。

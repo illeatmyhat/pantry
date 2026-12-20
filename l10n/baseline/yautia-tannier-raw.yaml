@@ -1,0 +1,40 @@
+fdc_id: 169401
+slug: yautia-tannier-raw
+description: Yautia (tannier), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tannier
+    - malanga
+    - cocoyam
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it in Latin American or Caribbean grocery stores, sometimes
+      labeled malanga or cocoyam.
+    - Taro root is a common substitute if yautia is unavailable.
+ja-JP:
+  name: ヤウティア（タニア）、生
+  aliases:
+    - タニア
+    - マランガ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やラテン系食材店で取り扱いがある場合があります。
+    - タロイモ（里芋の仲間）で代用できることがあります。
+zh-CN:
+  name: 芋艿（塔妮亚芋），生
+  aliases:
+    - 马兰加芋
+    - 塔妮亚芋
+    - 热带芋头
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较难找到，可前往进口食品超市或东南亚食材店购买。
+    - 可用普通芋头或魔芋作为替代品。

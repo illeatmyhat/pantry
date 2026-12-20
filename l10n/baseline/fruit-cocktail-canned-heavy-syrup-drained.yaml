@@ -1,0 +1,38 @@
+fdc_id: 168178
+slug: fruit-cocktail-canned-heavy-syrup-drained
+description: Fruit cocktail, canned, heavy syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle; simply drain the syrup before using.
+    - Light syrup or juice-packed versions are available as lower-sugar
+      alternatives.
+ja-JP:
+  name: フルーツカクテル、缶詰、ヘビーシロップ漬け、固形分のみ
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - シロップを切った状態で使用します。
+zh-CN:
+  name: 水果鸡尾酒，罐装，浓糖浆，沥干
+  aliases:
+    - 什锦水果罐头
+    - 水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，使用前沥干糖浆即可。
+    - 也可选择清水或淡糖浆装的低糖版本。

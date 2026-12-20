@@ -1,0 +1,37 @@
+fdc_id: 173414
+slug: cheese-cheddar-includes-foods-for-usda-s-food-distribution-program
+description: Cheese, cheddar (Includes foods for USDA's Food Distribution Program)
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - cheddar cheese
+    - cheddar
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle in blocks, slices, or shredded; mild to
+      extra-sharp varieties widely available.
+    - Can substitute with Colby or Monterey Jack for a milder flavor.
+ja-JP:
+  name: チーズ、チェダー（USDA食料配給プログラム対象食品を含む）
+  aliases:
+    - チェダーチーズ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでブロックやスライス、シュレッドタイプが購入できます。
+    - 国産チーズで代用する場合はゴーダやプロセスチーズが近い風味です。
+zh-CN:
+  name: 奶酪，切达（含美国农业部食品分发计划食品）
+  aliases:
+    - 切达奶酪
+    - 车打芝士
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市的乳制品区可找到块状、片状或丝状切达奶酪。
+    - 可用高达奶酪或蒙特雷杰克奶酪代替。

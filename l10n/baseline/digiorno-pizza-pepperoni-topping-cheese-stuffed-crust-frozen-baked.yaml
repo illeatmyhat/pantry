@@ -1,0 +1,36 @@
+fdc_id: 170759
+slug: digiorno-pizza-pepperoni-topping-cheese-stuffed-crust-frozen-baked
+description: DIGIORNO Pizza, pepperoni topping, cheese stuffed crust, frozen, baked
+category: Fast Foods
+brand: DIGIORNO
+en-US:
+  aliases:
+    - frozen pepperoni stuffed crust pizza
+    - DiGiorno stuffed crust pizza
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen pizza aisle of any supermarket.
+ja-JP:
+  name: ディジョルノ ピザ、ペパロニトッピング、チーズ入りクラスト、冷凍、焼き調理済み
+  aliases:
+    - 冷凍ピザ
+    - ペパロニピザ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - この銘柄は輸入食品店やコストコなどで見かけることがあります。
+    - 一般的な冷凍ピザは普通のスーパーの冷凍食品コーナーにあります。
+zh-CN:
+  name: DIGIORNO 比萨，意大利香肠配料，芝士夹心饼底，冷冻，烤制
+  aliases:
+    - 冷冻比萨
+    - 芝士夹心披萨
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 该品牌通常需在进口超市或山姆会员店等冷冻区购买。
+    - 普通超市冷冻区可找到其他品牌的冷冻比萨。

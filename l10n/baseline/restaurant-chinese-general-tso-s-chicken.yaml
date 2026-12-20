@@ -1,0 +1,30 @@
+fdc_id: 167675
+slug: restaurant-chinese-general-tso-s-chicken
+description: Restaurant, Chinese, general tso's chicken
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - General Tso's chicken
+  errand: null
+  notes:
+    - This is a restaurant menu item, ordered from Chinese-American takeout or
+      sit-down restaurants.
+    - Frozen versions exist in supermarkets but are a different food entry.
+ja-JP:
+  name: レストラン、中華料理、ジェネラル・ツォ・チキン
+  aliases:
+    - ジェネラルソーチキン
+  errand: null
+  notes:
+    - これはアメリカの中華料理店のメニュー料理で、店舗で注文します。
+    - 日本では一般的に提供されておらず、似た料理として鶏の甘辛揚げ（陳皮鶏など）があります。
+zh-CN:
+  name: 餐厅，中式，左宗棠鸡
+  aliases:
+    - 左宗棠鸡
+    - 左公鸡
+  errand: null
+  notes:
+    - 这是美式中餐馆的菜品，需在餐厅点餐。
+    - 国内餐馆少见此名，类似菜品有糖醋鸡或陈皮鸡。

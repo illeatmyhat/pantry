@@ -1,0 +1,40 @@
+fdc_id: 169900
+slug: frozen-novelties-ice-cream-type-sundae-prepackaged
+description: Frozen novelties, ice cream type, sundae, prepackaged
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - ice cream sundae
+    - frozen sundae bar
+    - sundae cup
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside ice cream bars and
+      sandwiches.
+    - Individual prepackaged sundae cups or bars from brands like Good Humor or
+      Kemps.
+ja-JP:
+  name: 冷凍スイーツ、アイスクリーム類、サンデー、個包装済み
+  aliases:
+    - アイスクリームサンデー
+    - 冷凍サンデー
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで個包装の冷凍サンデーとして販売されています。
+    - ソフトクリーム系のカップアイスで代用できる場合があります。
+zh-CN:
+  name: 冷冻甜品，冰淇淋类，圣代，预包装
+  aliases:
+    - 预包装圣代
+    - 冰淇淋圣代杯
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的冰淇淋货架上可以找到。
+    - 国内预包装圣代产品较少，可用杯装冰淇淋代替。

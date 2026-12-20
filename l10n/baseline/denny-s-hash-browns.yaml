@@ -1,0 +1,31 @@
+fdc_id: 169025
+slug: denny-s-hash-browns
+description: DENNY'S, hash browns
+category: Restaurant Foods
+brand: DENNY'S
+en-US:
+  aliases:
+    - hash browns
+  errand: null
+  notes:
+    - This is a restaurant menu item from Denny's.
+    - For home cooking, buy refrigerated or frozen hash brown potatoes at a
+      supermarket.
+ja-JP:
+  name: デニーズ、ハッシュブラウン
+  aliases:
+    - ハッシュブラウン
+    - ハッシュドポテト
+  errand: null
+  notes:
+    - これはデニーズのレストランメニュー商品です。
+    - 自宅で作る場合は冷凍のハッシュドポテトがスーパーで買えます。
+zh-CN:
+  name: 丹尼斯（DENNY'S），土豆饼（薯饼）
+  aliases:
+    - 薯饼
+    - 土豆煎饼
+  errand: null
+  notes:
+    - 这是丹尼斯餐厅的菜品。
+    - 若想在家制作，可在超市冷冻区购买薯饼。

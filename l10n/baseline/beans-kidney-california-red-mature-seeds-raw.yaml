@@ -1,0 +1,37 @@
+fdc_id: 173742
+slug: beans-kidney-california-red-mature-seeds-raw
+description: Beans, kidney, california red, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - California red kidney beans
+    - red kidney beans
+    - dried kidney beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find dried kidney beans in the rice and dried bean aisle. California red
+      is a specific variety; standard dark red kidney beans are an easy
+      substitute.
+ja-JP:
+  name: インゲン豆、キドニー、カリフォルニアレッド、完熟種、乾燥
+  aliases:
+    - キドニービーンズ
+    - 赤いんげん豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥豆コーナーで取り扱いがあります。カリフォルニアレッド種が見つからない場合は、一般的な赤いんげん豆（キドニービーンズ）で代用できます。
+zh-CN:
+  name: 菜豆，肾形豆，加利福尼亚红，成熟种子，生
+  aliases:
+    - 红腰豆
+    - 干腰豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在杂粮/干货区可以找到干红腰豆。加州红腰豆不易单独售卖，普通红腰豆可代替使用。

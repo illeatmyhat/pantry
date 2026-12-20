@@ -1,0 +1,39 @@
+fdc_id: 172728
+slug: cookies-peanut-butter-commercially-prepared-soft-type
+description: Cookies, peanut butter, commercially prepared, soft-type
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter cookies
+    - soft peanut butter cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle; look for packaged soft-baked
+      varieties.
+    - Homemade versions or bakery fresh-baked are common alternatives if a
+      softer texture is desired.
+ja-JP:
+  name: クッキー、ピーナッツバター、市販品、ソフトタイプ
+  aliases:
+    - ピーナッツバタークッキー
+    - やわらかいクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 国内の市販クッキーコーナーにはあまり流通していないため、輸入菓子専門店を探してみてください。
+zh-CN:
+  name: 饼干，花生酱，市售，软型
+  aliases:
+    - 花生酱饼干
+    - 软饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在大型超市的饼干零食区找到花生酱口味的软饼干。
+    - 进口超市或线上平台品类更丰富。

@@ -1,0 +1,35 @@
+fdc_id: 174542
+slug: sauce-white-thin-prepared-from-recipe-with-butter
+description: Sauce, white, thin, prepared-from-recipe, with butter
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - thin white sauce
+    - béchamel sauce
+    - cream sauce
+  errand: null
+  notes:
+    - This is a homemade thin béchamel sauce; it is not sold as a retail product
+      in this form.
+    - Make it at home with butter, flour, and milk, or look for jarred béchamel
+      sauce as a substitute.
+ja-JP:
+  name: ソース、ホワイト、薄口、レシピから調製、バター使用
+  aliases:
+    - ホワイトソース
+    - ベシャメルソース
+  errand: null
+  notes:
+    - これは手作りの薄いホワイトソースであり、この形態で市販されている製品はありません。
+    - 瓶入りのベシャメルソースや市販のホワイトソースで代用できます。
+zh-CN:
+  name: 酱汁、白色、稀薄、按食谱自制、含黄油
+  aliases:
+    - 白酱
+    - 薄白汁
+    - 白色调味汁
+  errand: null
+  notes:
+    - 此为按食谱自制的稀薄白酱，市面上无此形态的零售商品。
+    - 可用超市售卖的瓶装白酱或奶油酱作为替代。

@@ -1,0 +1,40 @@
+fdc_id: 174676
+slug: grapefruit-raw-white-all-areas
+description: Grapefruit, raw, white, all areas
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - white grapefruit
+    - grapefruit
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the citrus section of the produce aisle, available year-round
+      with peak season in winter.
+    - White-fleshed varieties are milder and less bitter than pink or ruby red
+      grapefruit.
+ja-JP:
+  name: グレープフルーツ、生、ホワイト、全産地
+  aliases:
+    - グレープフルーツ
+    - 白グレープフルーツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。
+    - ピンクやルビーレッドより甘みが少なく、さっぱりとした味わいです。
+zh-CN:
+  name: 葡萄柚，生，白肉，所有产地
+  aliases:
+    - 葡萄柚
+    - 西柚
+    - 白肉西柚
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区常年有售，冬春季节较为集中。
+    - 白肉品种口感比粉红或红宝石品种更清淡，苦味较轻。

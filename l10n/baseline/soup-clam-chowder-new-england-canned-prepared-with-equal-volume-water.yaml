@@ -1,0 +1,39 @@
+fdc_id: 174555
+slug: soup-clam-chowder-new-england-canned-prepared-with-equal-volume-water
+description: Soup, clam chowder, new england, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - New England clam chowder
+    - canned clam chowder
+    - cream of clam soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; just add equal parts water before serving.
+    - Condensed style — look for the word 'condensed' on the label if you want
+      to prepare it the same way.
+ja-JP:
+  name: スープ、クラムチャウダー、ニューイングランド風、缶詰、同量の水で調製済み
+  aliases:
+    - クラムチャウダー
+    - ニューイングランドクラムチャウダー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - 国内の缶詰スープコーナーにはない場合が多いため、輸入食材店をご確認ください。
+zh-CN:
+  name: 汤，蛤蜊浓汤，新英格兰风味，罐装，加等量水调制
+  aliases:
+    - 新英格兰蛤蜊浓汤
+    - 奶油蛤蜊汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，可在进口超市或跨境电商购买。
+    - 调制时按罐装浓缩汤与等量清水1:1混合加热即可食用。

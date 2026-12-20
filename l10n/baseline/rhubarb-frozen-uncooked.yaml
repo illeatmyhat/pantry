@@ -1,0 +1,37 @@
+fdc_id: 168168
+slug: rhubarb-frozen-uncooked
+description: Rhubarb, frozen, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen rhubarb
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen fruit section; availability may be seasonal or limited
+      at smaller stores.
+    - Fresh rhubarb can be substituted when in season (spring through early
+      summer).
+ja-JP:
+  name: ルバーブ、冷凍、未調理
+  aliases:
+    - 冷凍ルバーブ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 生のルバーブも一部の輸入食材店で春から初夏にかけて入手できることがあります。
+zh-CN:
+  name: 大黄，冷冻，未烹饪
+  aliases:
+    - 冷冻大黄
+    - 冷冻食用大黄
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 新鲜大黄在春季部分城市的进口商超或农贸市场有售，可替代冷冻品使用。

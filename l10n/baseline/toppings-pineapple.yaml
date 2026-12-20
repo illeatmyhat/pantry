@@ -1,0 +1,40 @@
+fdc_id: 169665
+slug: toppings-pineapple
+description: Toppings, pineapple
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - pineapple topping
+    - pineapple ice cream topping
+    - pineapple sundae sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found near ice cream toppings and hot fudge sauces in the
+      condiments or baking aisle.
+    - Can substitute crushed pineapple in juice, drained and sweetened, in a
+      pinch.
+ja-JP:
+  name: トッピング、パイナップル
+  aliases:
+    - パイナップルソース
+    - パイナップルトッピング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 缶詰のパイナップル（シロップ漬け）を代用として使うこともできます。
+zh-CN:
+  name: 甜品配料，菠萝味
+  aliases:
+    - 菠萝冰淇淋酱
+    - 菠萝糖浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或线上平台可以找到此类冰淇淋配料。
+    - 可用罐装糖水菠萝碎沥干后加糖代替。

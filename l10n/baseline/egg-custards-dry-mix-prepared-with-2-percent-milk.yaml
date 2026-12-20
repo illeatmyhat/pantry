@@ -1,0 +1,39 @@
+fdc_id: 168787
+slug: egg-custards-dry-mix-prepared-with-2-percent-milk
+description: Egg custards, dry mix, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - egg custard mix
+    - custard pudding mix
+    - prepared custard
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for dry custard mix packets in the baking or pudding aisle; prepare
+      with 2% milk as directed.
+    - Instant vanilla pudding mix can serve as a close substitute.
+ja-JP:
+  name: エッグカスタード、ドライミックス、低脂肪乳（2%）で調製したもの
+  aliases:
+    - カスタードプリンの素
+    - カスタードミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーにカスタードミックスが見つかります。
+    - プリンの素でも代用可能です。
+zh-CN:
+  name: 蛋奶冻，干混合粉，用2%低脂牛奶调制
+  aliases:
+    - 卡仕达粉
+    - 蛋奶布丁粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 国内超市较少见，可在进口超市或烘焙原料店的烘焙区找到干混合粉。
+    - 可用普通布丁粉加牛奶代替。

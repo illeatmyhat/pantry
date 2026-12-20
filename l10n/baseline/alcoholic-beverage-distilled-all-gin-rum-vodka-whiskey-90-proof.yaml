@@ -1,0 +1,43 @@
+fdc_id: 171920
+slug: alcoholic-beverage-distilled-all-gin-rum-vodka-whiskey-90-proof
+description: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 90 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - liquor
+    - spirits
+    - distilled spirits
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or a dedicated spirits section; availability
+      varies by state due to alcohol laws — some states require purchase at a
+      separate liquor store.
+    - 90 proof means 45% ABV; covers gin, rum, vodka, and whiskey at that
+      strength.
+ja-JP:
+  name: アルコール飲料、蒸留酒、全種類（ジン、ラム、ウォッカ、ウイスキー）90プルーフ
+  aliases:
+    - 蒸留酒
+    - スピリッツ
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニの酒類売り場で購入可能。90プルーフはアルコール度数45%に相当します。
+    - ジン・ラム・ウォッカ・ウイスキーいずれも同プルーフのものを指します。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，各类（金酒、朗姆酒、伏特加、威士忌），90标准度
+  aliases:
+    - 蒸馏酒
+    - 烈酒
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市均设有洋酒专区，可购得各类蒸馏烈酒；90标准度即酒精含量45%ABV。
+    - 金酒、朗姆酒、伏特加、威士忌均有该酒精度数的产品可选。

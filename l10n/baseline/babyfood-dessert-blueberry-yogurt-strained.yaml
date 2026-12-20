@@ -1,0 +1,35 @@
+fdc_id: 168134
+slug: babyfood-dessert-blueberry-yogurt-strained
+description: Babyfood, dessert, blueberry yogurt, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby blueberry yogurt dessert
+    - strained blueberry yogurt baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、デザート、ブルーベリーヨーグルト、裏ごし
+  aliases:
+    - ベビーフード ブルーベリーヨーグルト
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 日本ではブルーベリーヨーグルト味の市販品は少なく、取り寄せが必要な場合もあります。
+zh-CN:
+  name: 婴儿食品，甜点，蓝莓酸奶，过滤
+  aliases:
+    - 蓝莓酸奶婴儿泥
+    - 婴儿蓝莓酸奶甜点
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架查找。
+    - 此口味国产较少，可能需通过电商或进口渠道购买。

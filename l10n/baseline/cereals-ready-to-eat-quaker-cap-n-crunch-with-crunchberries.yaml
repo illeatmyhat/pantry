@@ -1,0 +1,33 @@
+fdc_id: 171643
+slug: cereals-ready-to-eat-quaker-cap-n-crunch-with-crunchberries
+description: Cereals ready-to-eat, QUAKER, CAP'N CRUNCH with CRUNCHBERRIES
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Cap'n Crunch Crunch Berries
+    - Crunch Berries cereal
+  errand:
+    store: primary
+    section: cereal
+  notes: []
+ja-JP:
+  name: そのまま食べられるシリアル、QUAKER、CAP'N CRUNCH クランチベリー入り
+  aliases:
+    - キャプテンクランチ
+    - コーンシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 輸入食品扱いの甘いシリアル。輸入食品店やオンラインで探すのが確実。
+zh-CN:
+  name: 即食谷物早餐，QUAKER（桂格），CAP'N CRUNCH 船长脆莓味
+  aliases:
+    - 脆莓麦片
+    - 船长麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口甜味麦片，普通超市少见，建议在进口商品区或电商购买。

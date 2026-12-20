@@ -1,0 +1,28 @@
+fdc_id: 173285
+slug: papa-john-s-14-pepperoni-pizza-original-crust
+description: PAPA JOHN'S 14" Pepperoni Pizza, Original Crust
+category: Fast Foods
+brand: Papa John's
+en-US:
+  aliases:
+    - pepperoni pizza
+    - Papa John's pizza
+  errand: null
+  notes:
+    - Order from Papa John's; not sold in grocery stores.
+ja-JP:
+  name: パパ・ジョンズ 14インチ ペパロニピザ、オリジナルクラスト
+  aliases:
+    - ペパロニピザ
+    - パパジョンズのピザ
+  errand: null
+  notes:
+    - パパ・ジョンズの店舗またはデリバリーで注文する商品です。
+zh-CN:
+  name: 棒约翰 14英寸 意大利香肠披萨，原味饼底
+  aliases:
+    - 意大利辣香肠披萨
+    - 棒约翰披萨
+  errand: null
+  notes:
+    - 需在棒约翰门店或外卖平台下单，超市不售。

@@ -1,0 +1,38 @@
+fdc_id: 175264
+slug: lamb-new-zealand-imported-square-cut-shoulder-separable-lean-only-raw
+description: Lamb, New Zealand, imported, square-cut shoulder, separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shoulder
+    - lamb shoulder meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - New Zealand lamb is sold at many supermarkets, but a square-cut boneless
+      shoulder often requires a butcher.
+    - Look in the freezer case, as imported lamb is frequently sold frozen.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、角切りショルダー、赤身のみ、生
+  aliases:
+    - ラム肩肉
+    - ラムショルダー
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ニュージーランド産ラムは輸入食材店や大型スーパーの精肉・冷凍コーナーで扱われることが多いです。
+    - 骨なしの肩肉は精肉店に相談すると確実です。
+zh-CN:
+  name: 羊肉，新西兰，进口，方切肩肉，仅瘦肉，生
+  aliases:
+    - 羊肩肉
+    - 新西兰羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉多见于大型超市或进口超市的冷冻肉区。
+    - 去骨方切肩肉常需在专门肉店或电商购买。

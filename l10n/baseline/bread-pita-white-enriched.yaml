@@ -1,0 +1,40 @@
+fdc_id: 174915
+slug: bread-pita-white-enriched
+description: Bread, pita, white, enriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pita bread
+    - white pita
+    - pocket bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or sometimes the deli/international section of
+      most supermarkets.
+    - Whole wheat pita is a common substitute if white pita is unavailable.
+ja-JP:
+  name: パン、ピタ、白、強化小麦粉使用
+  aliases:
+    - ピタパン
+    - ポケットパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで取り扱いがあることが多いです。
+    - 見つからない場合はオンラインでも購入できます。
+zh-CN:
+  name: 面包，皮塔饼，白面，强化面粉
+  aliases:
+    - 皮塔饼
+    - 口袋饼
+    - 阿拉伯口袋面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般大型超市较少见，可在进口超市或中东食品专卖店找到。
+    - 也可通过跨境电商平台购买。

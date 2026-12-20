@@ -1,0 +1,28 @@
+fdc_id: 173322
+slug: fast-foods-bagel-with-egg-sausage-patty-cheese-and-condiments
+description: Fast foods, bagel, with egg, sausage patty, cheese, and condiments
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sausage egg and cheese bagel
+    - breakfast bagel sandwich
+  errand: null
+  notes:
+    - This is a fast-food breakfast item, not a retail product.
+ja-JP:
+  name: ファストフード、ベーグル、卵・ソーセージパティ・チーズ・調味料入り
+  aliases:
+    - ソーセージエッグチーズベーグル
+    - 朝食ベーグルサンド
+  errand: null
+  notes:
+    - ファストフード店の朝食メニューであり、小売販売はされていない。
+zh-CN:
+  name: 快餐，贝果，含鸡蛋、香肠饼、奶酪及调味料
+  aliases:
+    - 香肠鸡蛋奶酪贝果
+    - 早餐贝果三明治
+  errand: null
+  notes:
+    - 这是快餐店的早餐食品，并非零售商品。

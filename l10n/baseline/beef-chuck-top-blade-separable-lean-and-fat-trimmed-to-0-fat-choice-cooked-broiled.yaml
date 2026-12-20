@@ -1,0 +1,39 @@
+fdc_id: 174021
+slug: beef-chuck-top-blade-separable-lean-and-fat-trimmed-to-0-fat-choice-cooked-broiled
+description: Beef, chuck, top blade, separable lean and fat, trimmed to 0" fat,
+  choice, cooked, broiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - flat iron steak
+    - top blade steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as flat iron or top blade steak in the beef case.
+    - Any well-marbled chuck steak works as a substitute.
+ja-JP:
+  name: 牛肉、肩肉（チャック）、トップブレード、赤身と脂身、脂肪0インチにトリミング、チョイス等級、調理済み、ブロイル
+  aliases:
+    - ミスジ
+    - 肩ロースステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肩肉（ミスジ）として生で販売されています。
+    - 輸入牛のチョイス等級は大型スーパーや業務用店で見つかりやすいです。
+zh-CN:
+  name: 牛肉，前夹肉（chuck），上肩胛（top blade），可分离瘦肉与肥肉，修剪至0英寸脂肪，choice级，烹饪后，扒制
+  aliases:
+    - 板腱
+    - 嫩肩牛排
+    - 平铁牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 以生鲜板腱（嫩肩肉）的形式在肉类区出售。
+    - 可用其他前夹部位牛排替代。

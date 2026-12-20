@@ -1,0 +1,42 @@
+fdc_id: 169702
+slug: millet-raw
+description: Millet, raw
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - millet
+    - whole millet
+    - millet grain
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find it in the grains or rice aisle; some stores stock it in the
+      natural/bulk foods section.
+    - Can substitute quinoa or couscous in most recipes, though flavor and
+      texture will differ.
+ja-JP:
+  name: キビ、生
+  aliases:
+    - きび
+    - 黍
+    - キビ粒
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。国内スーパーでは見つけにくい場合があります。
+    - 雑穀ミックスの一部として販売されていることもあります。
+zh-CN:
+  name: 小米，生
+  aliases:
+    - 小米
+    - 黍米
+    - 谷子
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的粮油区或杂粮区可以找到。
+    - 也可在粮油专卖店或网购平台购买。

@@ -1,0 +1,39 @@
+fdc_id: 170014
+slug: peas-green-canned-seasoned-solids-and-liquids
+description: Peas, green, canned, seasoned, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned peas
+    - seasoned canned peas
+    - green peas in brine
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle alongside other canned peas and corn.
+    - Unseasoned canned peas or frozen peas are easy substitutes if seasoned
+      varieties are unavailable.
+ja-JP:
+  name: グリーンピース、缶詰、味付き、固形分と液汁込み
+  aliases:
+    - グリーンピース缶詰
+    - 味付きグリーンピース
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで取り扱いがあります。
+    - 味付きでない缶詰や冷凍グリーンピースで代用できます。
+zh-CN:
+  name: 青豌豆，罐装，调味，固形物和液体
+  aliases:
+    - 罐装青豌豆
+    - 调味豌豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区找到。
+    - 若找不到调味款，可用普通罐装或冷冻青豌豆代替。

@@ -1,0 +1,40 @@
+fdc_id: 169379
+slug: pickles-cucumber-sour
+description: Pickles, cucumber, sour
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sour pickles
+    - dill pickles
+    - half-sour pickles
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near relish and olives; also check the
+      refrigerated deli section for true barrel-cured sour pickles.
+    - Half-sour (less fermented) and full-sour (fully fermented) varieties
+      differ in tang — read the label.
+ja-JP:
+  name: ピクルス、きゅうり、サワー（酸味タイプ）
+  aliases:
+    - きゅうりのピクルス
+    - サワーピクルス
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・瓶詰めコーナーで見つかります。輸入食品売り場にも置いてあることがあります。
+    - 日本のきゅうりの浅漬けや古漬けが代替として使えます。
+zh-CN:
+  name: 泡菜，黄瓜，酸味型
+  aliases:
+    - 酸黄瓜
+    - 腌黄瓜
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般超市的调味品或瓶装食品区可以找到，进口超市品种更多。
+    - 国内酸黄瓜口味与西式sour pickle略有差异，可在进口食品店选购更接近原味的产品。

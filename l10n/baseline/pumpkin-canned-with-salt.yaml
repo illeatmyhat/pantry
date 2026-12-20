@@ -1,0 +1,36 @@
+fdc_id: 170527
+slug: pumpkin-canned-with-salt
+description: Pumpkin, canned, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned pumpkin
+    - pumpkin puree
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables or baking aisle. Plain canned pumpkin and
+      pumpkin pie filling are shelved nearby — check the label to confirm no
+      spices or sugar are added.
+ja-JP:
+  name: カボチャ、缶詰、食塩入り
+  aliases:
+    - かぼちゃ缶
+    - パンプキン缶詰
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。国産のかぼちゃペーストや裏ごしかぼちゃで代用できます。
+zh-CN:
+  name: 南瓜，罐装，含盐
+  aliases:
+    - 南瓜罐头
+    - 南瓜泥罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商平台购买。国内可用新鲜南瓜蒸熟打泥代替。

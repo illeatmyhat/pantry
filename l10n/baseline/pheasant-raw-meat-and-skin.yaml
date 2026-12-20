@@ -1,0 +1,38 @@
+fdc_id: 174472
+slug: pheasant-raw-meat-and-skin
+description: Pheasant, raw, meat and skin
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - pheasant
+    - whole pheasant
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Game birds like pheasant are rarely in ordinary supermarkets; try a
+      butcher, game dealer, or order online.
+    - Around the holidays some specialty grocers stock it fresh or frozen.
+ja-JP:
+  name: キジ、生、肉と皮
+  aliases:
+    - キジ肉
+    - 雉肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わないため、ジビエ専門店や通販で入手する。
+    - 狩猟期の冬場に取り扱いが増える。
+zh-CN:
+  name: 野鸡，生，肉和皮
+  aliases:
+    - 野鸡
+    - 雉鸡肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，需在野味专门店或网购购买。
+    - 可用走地鸡或乌鸡作替代。

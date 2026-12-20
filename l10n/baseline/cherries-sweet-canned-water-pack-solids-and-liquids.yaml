@@ -1,0 +1,37 @@
+fdc_id: 173957
+slug: cherries-sweet-canned-water-pack-solids-and-liquids
+description: Cherries, sweet, canned, water pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned cherries
+    - cherries in water
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned stone fruits.
+    - A lower-sugar alternative to cherries packed in syrup.
+ja-JP:
+  name: チェリー（甘味種）、缶詰、水煮、固形分および液汁込み
+  aliases:
+    - さくらんぼ缶
+    - チェリー缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰フルーツコーナーで見つかります。
+    - シロップ漬けよりも糖分が少ないタイプです。
+zh-CN:
+  name: 甜樱桃，罐装，水浸，固形物及液体
+  aliases:
+    - 罐装樱桃
+    - 水浸樱桃罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区水果罐头货架上可以找到。
+    - 与糖水罐头相比，水浸款含糖量较低。

@@ -1,0 +1,37 @@
+fdc_id: 173203
+slug: beverages-carbonated-grape-soda
+description: Beverages, carbonated, grape soda
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - grape soda
+    - grape pop
+    - carbonated grape drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside other carbonated soft drinks.
+    - Available in both regular and diet varieties at most supermarkets.
+ja-JP:
+  name: 飲料、炭酸、グレープソーダ
+  aliases:
+    - グレープソーダ
+    - グレープ炭酸飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの清涼飲料コーナーで購入できます。
+zh-CN:
+  name: 饮料，碳酸，葡萄味苏打水
+  aliases:
+    - 葡萄汽水
+    - 葡萄碳酸饮料
+    - 葡萄苏打
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的碳酸饮料货架上可找到。

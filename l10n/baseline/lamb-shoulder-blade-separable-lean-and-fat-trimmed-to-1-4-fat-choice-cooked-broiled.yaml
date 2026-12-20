@@ -1,0 +1,36 @@
+fdc_id: 174332
+slug: lamb-shoulder-blade-separable-lean-and-fat-trimmed-to-1-4-fat-choice-cooked-broiled
+description: Lamb, shoulder, blade, separable lean and fat, trimmed to 1/4" fat,
+  choice, cooked, broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shoulder blade chops
+    - lamb shoulder chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look in the fresh meat case; larger supermarkets carry lamb, otherwise ask
+      a butcher.
+ja-JP:
+  name: ラム肉、肩肉、ブレード（肩ロース）、赤身と脂身、脂身を1/4インチに整形、チョイス等級、調理済み、ブロイル
+  aliases:
+    - ラム肩ロース
+    - 仔羊肩肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で扱うが、ラム肉は大型スーパーや輸入食材店の方が見つけやすい。
+zh-CN:
+  name: 羊肉，肩部，上脑（肩胛），可分离瘦肉与肥肉，修整至1/4英寸脂肪，精选级，烹制，炙烤
+  aliases:
+    - 羊肩肉
+    - 羔羊肩排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区购买，大型超市或清真肉铺更易找到羊肉。

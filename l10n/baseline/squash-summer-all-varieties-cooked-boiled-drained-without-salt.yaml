@@ -1,0 +1,42 @@
+fdc_id: 170488
+slug: squash-summer-all-varieties-cooked-boiled-drained-without-salt
+description: Squash, summer, all varieties, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - summer squash
+    - zucchini
+    - yellow squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh summer squash in the produce section; buy it raw and boil or
+      steam at home.
+    - Zucchini and yellow crookneck are the most common varieties available
+      year-round.
+ja-JP:
+  name: サマースクワッシュ（夏カボチャ）、全品種、調理済み・茹でて水切り・塩なし
+  aliases:
+    - ズッキーニ
+    - 夏カボチャ
+    - サマースクワッシュ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でズッキーニや夏カボチャを生のまま購入し、自宅で茹でてください。
+    - ズッキーニが最も入手しやすい品種です。
+zh-CN:
+  name: 西葫芦（夏南瓜），所有品种，煮熟、沸水煮后沥干、不加盐
+  aliases:
+    - 西葫芦
+    - 夏南瓜
+    - 嫩南瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可购买新鲜西葫芦，买回后自行焯水或水煮。
+    - 西葫芦是最常见的夏南瓜品种，各大超市均有售。

@@ -1,0 +1,25 @@
+fdc_id: 170350
+slug: popeyes-fried-chicken-mild-skin-and-breading
+description: POPEYES, Fried Chicken, Mild, Skin and Breading
+category: Fast Foods
+brand: Popeyes
+en-US:
+  aliases:
+    - Popeyes fried chicken skin and breading
+  errand: null
+  notes:
+    - This is a fast-food menu item from Popeyes, not a retail product.
+ja-JP:
+  name: ポパイズ、フライドチキン、マイルド、皮と衣の部分
+  aliases:
+    - ポパイズのフライドチキン
+  errand: null
+  notes:
+    - ファストフード店ポパイズのメニュー商品で、小売では販売されていません。
+zh-CN:
+  name: Popeyes（博派斯）、炸鸡、微辣、鸡皮与裹粉部分
+  aliases:
+    - Popeyes炸鸡
+  errand: null
+  notes:
+    - 这是Popeyes快餐店的菜单食品，零售店不出售。

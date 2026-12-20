@@ -1,0 +1,38 @@
+fdc_id: 170440
+slug: potatoes-boiled-cooked-without-skin-flesh-without-salt
+description: Potatoes, boiled, cooked without skin, flesh, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled potatoes
+    - plain boiled potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy raw potatoes in the produce section and boil at home without salt.
+    - Russet, Yukon Gold, or red potatoes all work well for boiling.
+ja-JP:
+  name: ジャガイモ、茹でたもの、皮なしで調理、果肉のみ、塩なし
+  aliases:
+    - ゆでじゃがいも
+    - 塩なしボイルポテト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のじゃがいもを購入し、皮をむいて塩なしで茹でてください。
+    - 男爵やメークインなど国産品種が手軽に入手できます。
+zh-CN:
+  name: 土豆，水煮，去皮烹饪，果肉，不加盐
+  aliases:
+    - 煮土豆
+    - 白水煮马铃薯
+    - 水煮洋芋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜土豆，去皮后不加盐水煮即可。
+    - 黄心土豆或普通白土豆均适合水煮食用。

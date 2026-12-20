@@ -1,0 +1,39 @@
+fdc_id: 168753
+slug: alcoholic-beverage-tequila-sunrise-canned
+description: Alcoholic beverage, tequila sunrise, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - canned tequila sunrise
+    - tequila sunrise cocktail can
+    - ready-to-drink tequila sunrise
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Find in the beer and wine aisle or the ready-to-drink (RTD) cocktail
+      section of most liquor stores and supermarkets where spirits are sold.
+    - Check local laws — some states restrict grocery store alcohol sales.
+ja-JP:
+  name: アルコール飲料、テキーラサンライズ、缶入り
+  aliases:
+    - 缶カクテル テキーラサンライズ
+    - RTDテキーラサンライズ
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入食品店や大型酒販店、コストコなどで取り扱いがある場合があります。
+    - 国内ではチューハイや缶カクテルが主流のため、テキーラベースの缶カクテルは見つけにくいことがあります。
+zh-CN:
+  name: 酒精饮料，龙舌兰日出，罐装
+  aliases:
+    - 罐装龙舌兰日出
+    - 龙舌兰日出预调鸡尾酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 可在进口超市或大型商超的进口酒水区找到，也可通过跨境电商购买。
+    - 国内罐装预调鸡尾酒以本土品牌为主，龙舌兰基底产品较少见。

@@ -1,0 +1,38 @@
+fdc_id: 169642
+slug: jellies
+description: Jellies
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - jelly
+    - fruit jelly
+    - jam
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the jam and jelly aisle alongside peanut butter and preserves.
+    - Fruit spreads or preserves can substitute if jelly is unavailable.
+ja-JP:
+  name: ゼリー（果実ジャム類）
+  aliases:
+    - ジャム
+    - フルーツゼリー
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム・スプレッド売り場で購入できます。
+    - ジャムやプレザーブで代用可能です。
+zh-CN:
+  name: 果冻（果酱类）
+  aliases:
+    - 果酱
+    - 果冻酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市的果酱/调味品货架上可以找到。
+    - 可用果酱或果肉酱代替。

@@ -1,0 +1,41 @@
+fdc_id: 171708
+slug: cherries-tart-dried-sweetened-includes-foods-for-usda-s-food-distribution-program
+description: Cherries, tart, dried, sweetened (Includes foods for USDA's Food
+  Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried tart cherries
+    - dried sour cherries
+    - sweetened dried cherries
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find them in the dried fruit or snack aisle; sometimes also in the baking
+      section.
+    - Sweetened dried cranberries can substitute in most recipes, though flavor
+      will differ.
+ja-JP:
+  name: チェリー（タルト種）、乾燥、加糖
+  aliases:
+    - ドライサワーチェリー
+    - 砂糖漬けドライチェリー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあることが多いです。
+    - 代替品としてドライクランベリーが使えますが、風味は異なります。
+zh-CN:
+  name: 酸樱桃，干制，加糖（含美国农业部食品分发计划食品）
+  aliases:
+    - 蜜渍酸樱桃干
+    - 甜味干樱桃
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在大型超市的果干区或进口食品区可以找到。
+    - 可用蔓越莓干代替，但风味有所不同。

@@ -1,0 +1,38 @@
+fdc_id: 173596
+slug: oil-industrial-soy-partially-hydrogenated-principal-uses-popcorn-and-flavoring-vegetables
+description: Oil, industrial, soy (partially hydrogenated), principal uses
+  popcorn and flavoring vegetables
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - partially hydrogenated soybean oil
+    - hydrogenated soy oil
+    - industrial popcorn oil
+  errand: null
+  notes:
+    - This is an industrial/food-service grade oil not typically sold in
+      consumer retail; it may be found through restaurant supply or bulk food
+      vendors online.
+    - For home use, refined soybean oil or coconut oil are common substitutes
+      for popcorn applications.
+ja-JP:
+  name: 油、業務用、大豆（部分水素添加）、主な用途：ポップコーンおよび野菜の風味付け
+  aliases:
+    - 部分水素添加大豆油
+    - 硬化大豆油
+  errand: null
+  notes:
+    - 業務用・食品製造向けの油脂であり、一般的なスーパーや小売店では入手困難です。業務用食材の通販サイトなどから購入できます。
+    - 家庭用代替品としては、精製大豆油やサラダ油が代用できます。
+zh-CN:
+  name: 油脂，工业用，大豆油（部分氢化），主要用途：爆米花及蔬菜调味
+  aliases:
+    - 部分氢化大豆油
+    - 氢化豆油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业/餐饮级用油，普通超市不售，可通过餐饮食材批发平台或跨境电商渠道购买。
+    - 家庭可用普通大豆色拉油或精炼植物油替代。

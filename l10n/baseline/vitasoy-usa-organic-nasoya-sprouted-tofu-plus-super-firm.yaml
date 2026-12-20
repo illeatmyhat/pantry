@@ -1,0 +1,41 @@
+fdc_id: 175234
+slug: vitasoy-usa-organic-nasoya-sprouted-tofu-plus-super-firm
+description: Vitasoy USA Organic Nasoya Sprouted, Tofu Plus Super Firm
+category: Legumes and Legume Products
+brand: Nasoya
+en-US:
+  aliases:
+    - sprouted super firm tofu
+    - Nasoya Tofu Plus
+    - organic super firm tofu
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look for it in the refrigerated section near other tofu and plant-based
+      proteins.
+    - Most major supermarkets carry Nasoya brand tofu.
+ja-JP:
+  name: Vitasoy USA オーガニック Nasoya 発芽豆腐 超硬め（スーパーファーム）
+  aliases:
+    - 発芽豆腐
+    - 超硬豆腐
+    - スーパーファーム豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では輸入食材店やオーガニック専門店で入手できる場合があります。
+    - 国産の木綿豆腐（水切りしたもの）が代替として使えます。
+zh-CN:
+  name: Vitasoy USA 有机 Nasoya 发芽豆腐 超硬型
+  aliases:
+    - 发芽豆腐
+    - 超硬豆腐
+    - 有机豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 该品牌在国内较难购得，可在进口超市或跨境电商平台上寻找。
+    - 可用国产老豆腐（北豆腐）压干水分后代替。

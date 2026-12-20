@@ -1,0 +1,27 @@
+fdc_id: 168084
+slug: restaurant-chinese-vegetable-chow-mein-without-meat-or-noodles
+description: Restaurant, Chinese, vegetable chow mein, without meat or noodles
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - vegetable chow mein
+  errand: null
+  notes:
+    - This is a restaurant menu item; order it from a Chinese restaurant.
+ja-JP:
+  name: レストラン、中華、野菜チャーメン、肉・麺なし
+  aliases:
+    - 野菜チャーメン
+    - 野菜焼きそば
+  errand: null
+  notes:
+    - 中華料理店のメニュー品です。
+zh-CN:
+  name: 餐厅，中式，蔬菜炒面，不含肉或面条
+  aliases:
+    - 素炒面
+    - 蔬菜炒面
+  errand: null
+  notes:
+    - 这是餐厅菜品，需到中餐馆点餐。

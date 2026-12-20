@@ -1,0 +1,36 @@
+fdc_id: 173144
+slug: snacks-granola-bar-kashi-golean-crunchy-mixed-flavors
+description: Snacks, granola bar, KASHI GOLEAN, crunchy, mixed flavors
+category: Snacks
+brand: KASHI GOLEAN
+en-US:
+  aliases:
+    - GoLean crunchy bars
+    - protein granola bars
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cereal-bar aisle alongside other granola bars.
+ja-JP:
+  name: スナック、グラノーラバー、KASHI GOLEAN、クランチタイプ、ミックスフレーバー
+  aliases:
+    - グラノーラバー
+    - プロテインバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - このブランドは輸入食品店か通販でないと入手しにくい。
+    - 代わりに国内のグラノーラバーやプロテインバーで代用できる。
+zh-CN:
+  name: 零食、格兰诺拉燕麦棒、KASHI GOLEAN、酥脆型、混合口味
+  aliases:
+    - 燕麦棒
+    - 蛋白棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 该品牌一般需通过进口超市或跨境电商购买。
+    - 可用国产的燕麦能量棒或蛋白棒替代。

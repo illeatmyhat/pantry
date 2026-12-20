@@ -1,0 +1,40 @@
+fdc_id: 167988
+slug: candies-fudge-chocolate-with-nuts-prepared-from-recipe
+description: Candies, fudge, chocolate, with nuts, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate fudge with nuts
+    - homemade chocolate fudge
+    - nut fudge
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Find pre-made fudge at the candy counter, bakery section, or specialty
+      confectionery shops.
+    - To make at home, all ingredients (chocolate, sugar, butter, nuts) are
+      available at any supermarket.
+ja-JP:
+  name: キャンディ、ファッジ、チョコレート、ナッツ入り、手作りレシピ
+  aliases:
+    - チョコレートファッジ
+    - ナッツ入りファッジ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本ではファッジは一般的なお菓子ではなく、輸入食品店や製菓材料店で見つかることがあります。
+    - 自家製の場合は、チョコレート・砂糖・バター・ナッツ類をスーパーで揃えられます。
+zh-CN:
+  name: 糖果，软糖，巧克力，含坚果，自制配方
+  aliases:
+    - 巧克力果仁软糖
+    - 手工巧克力软糖
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 国内超市较少见到此类西式软糖成品，可在进口食品店或烘焙专卖店寻找。
+    - 自制所需的巧克力、糖、黄油和坚果在大型超市均可购买。

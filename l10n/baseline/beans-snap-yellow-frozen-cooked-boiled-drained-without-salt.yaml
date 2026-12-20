@@ -1,0 +1,38 @@
+fdc_id: 169326
+slug: beans-snap-yellow-frozen-cooked-boiled-drained-without-salt
+description: Beans, snap, yellow, frozen, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow wax beans
+    - wax beans
+    - frozen wax beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle. Fresh yellow wax beans can be used
+      as a substitute if available in the produce section.
+ja-JP:
+  name: インゲン、さやいんげん、黄色、冷凍、調理済み、ゆで、水切り、塩なし
+  aliases:
+    - 黄インゲン
+    - ワックスビーン
+    - さやいんげん（黄）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店や大型スーパーの冷凍野菜コーナーで見つかることがあります。緑のさやいんげん（冷凍）で代用可能です。
+zh-CN:
+  name: 豆角，荚豆，黄色，冷冻，烹饪，水煮，沥干，不加盐
+  aliases:
+    - 黄豆角
+    - 蜡豆
+    - 黄色四季豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在大型超市的冷冻蔬菜区找到，绿色四季豆冷冻产品可作为替代。

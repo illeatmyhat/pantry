@@ -1,0 +1,41 @@
+fdc_id: 169348
+slug: corn-sweet-yellow-frozen-kernels-cut-off-cob-boiled-drained-with-salt
+description: Corn, sweet, yellow, frozen, kernels, cut off cob, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen corn
+    - frozen corn kernels
+    - yellow corn kernels
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen vegetables aisle, typically sold in bags or steamable
+      pouches.
+    - Fresh or canned corn kernels can substitute in most recipes.
+ja-JP:
+  name: とうもろこし、スイートコーン、黄色、冷凍、粒、穂軸から外したもの、茹でて水を切ったもの、塩使用
+  aliases:
+    - 冷凍コーン
+    - スイートコーン（冷凍）
+    - 冷凍とうもろこし
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで袋入りやレンジ対応パウチ入りが手軽に購入できます。
+    - 生のとうもろこしや缶詰コーンで代用も可能です。
+zh-CN:
+  name: 玉米，甜玉米，黄色，冷冻，玉米粒，从穗轴剥离，煮熟沥水，加盐
+  aliases:
+    - 冷冻玉米粒
+    - 速冻甜玉米粒
+    - 冷冻甜玉米
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 超市冷冻蔬菜区常见袋装或微波加热装产品。
+    - 可用新鲜玉米粒或罐装甜玉米粒代替。

@@ -1,0 +1,38 @@
+fdc_id: 174095
+slug: cookies-chocolate-chip-sandwich-with-creme-filling
+description: Cookies, chocolate chip sandwich, with creme filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate chip sandwich cookies
+    - chocolate chip cream-filled cookies
+    - chocolate chip cookie sandwiches
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of any supermarket.
+    - Look near other sandwich-style cookies and packaged cookie varieties.
+ja-JP:
+  name: クッキー、チョコレートチップサンドイッチ、クリームフィリング入り
+  aliases:
+    - チョコチップサンドクッキー
+    - クリームサンドクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキー売り場で見つかります。
+    - チョコチップ入りのサンドクッキーとして販売されています。
+zh-CN:
+  name: 饼干，巧克力豆夹心饼干，含奶油夹心
+  aliases:
+    - 巧克力豆夹心饼干
+    - 奶油夹心饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市的饼干零食区可以找到。
+    - 常见于各大超市的休闲零食货架。

@@ -1,0 +1,39 @@
+fdc_id: 174922
+slug: bread-reduced-calorie-white
+description: Bread, reduced-calorie, white
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - light white bread
+    - low-calorie white bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside regular sandwich loaves; look for
+      labels like 'light' or 'reduced calorie'.
+    - Standard white bread can substitute, though it will have more calories per
+      slice.
+ja-JP:
+  name: パン、カロリー控えめ、白パン
+  aliases:
+    - ライト食パン
+    - 低カロリー白パン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 日本の一般的なスーパーでは取り扱いが少ないため、輸入食品店やオンラインショップで探すと見つかりやすいです。
+    - 代替品として、薄切りの通常の食パンをお使いいただけます。
+zh-CN:
+  name: 面包，低卡路里，白面包
+  aliases:
+    - 低卡白面包
+    - 轻食白吐司
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内普通超市较少见，可在进口超市或网购平台（如跨境电商）购买。
+    - 可用普通白吐司代替，但热量相对较高。

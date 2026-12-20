@@ -1,0 +1,37 @@
+fdc_id: 169267
+slug: potatoes-frozen-french-fried-par-fried-extruded-unprepared
+description: Potatoes, frozen, french fried, par fried, extruded, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - tater tots (extruded style)
+    - frozen potato puffs
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look for extruded/formed fries or potato puffs in the frozen potato
+      section. Bake or air-fry from frozen per package directions.
+ja-JP:
+  name: ジャガイモ、冷凍、フレンチフライ、半揚げ済み、押し出し成形、未調理
+  aliases:
+    - 冷凍ポテト
+    - 冷凍フライドポテト（成形タイプ）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで「冷凍ポテト」として販売されています。成形タイプはハッシュブラウンやポテトクロケットに近い形状のものが多いです。
+zh-CN:
+  name: 土豆，冷冻，炸薯条，半炸，挤压成型，未烹制
+  aliases:
+    - 冷冻薯条
+    - 冷冻成型薯条
+    - 冷冻土豆制品
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可找到此类挤压成型的冷冻薯条或土豆制品，按包装说明烤制或油炸即可食用。

@@ -1,0 +1,36 @@
+fdc_id: 173333
+slug: lasagna-cheese-frozen-prepared
+description: Lasagna, cheese, frozen, prepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen cheese lasagna
+    - cheese lasagna
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen entrees or frozen Italian meals section.
+ja-JP:
+  name: ラザニア、チーズ、冷凍、調理済み
+  aliases:
+    - 冷凍チーズラザニア
+    - 冷凍ラザニア
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのパスタ・洋食類にあります。
+    - 品揃えが少ない店では輸入食品店の方が見つかりやすいです。
+zh-CN:
+  name: 千层面，奶酪，冷冻，已制熟
+  aliases:
+    - 冷冻奶酪千层面
+    - 芝士千层面
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区的西餐或意式速食处寻找。
+    - 普通超市可能种类有限，进口超市更易找到。

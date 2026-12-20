@@ -1,0 +1,41 @@
+fdc_id: 172790
+slug: puff-pastry-frozen-ready-to-bake
+description: Puff pastry, frozen, ready-to-bake
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen puff pastry
+    - puff pastry sheets
+    - puff pastry dough
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen desserts or frozen dough section near pie crusts and
+      crescent rolls.
+    - Thaw in the refrigerator overnight before using.
+ja-JP:
+  name: パイ生地（パフペストリー）、冷凍、焼くだけ
+  aliases:
+    - 冷凍パイシート
+    - パイシート
+    - 冷凍パフペストリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍コーナーで、冷凍パイシートとして販売されています。
+    - 使用前に冷蔵庫で解凍してください。
+zh-CN:
+  name: 千层酥皮，冷冻，即烤型
+  aliases:
+    - 冷冻酥皮
+    - 酥皮面团
+    - 千层饼皮
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区可找到，通常与冷冻面团或烘焙食材放在一起。
+    - 使用前需在冰箱中提前解冻。

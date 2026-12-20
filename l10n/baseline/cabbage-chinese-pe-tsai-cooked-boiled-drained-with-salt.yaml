@@ -1,0 +1,38 @@
+fdc_id: 169337
+slug: cabbage-chinese-pe-tsai-cooked-boiled-drained-with-salt
+description: Cabbage, chinese (pe-tsai), cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - napa cabbage
+    - Chinese cabbage
+    - pe-tsai
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find napa cabbage in the produce section; sold whole or halved.
+    - Can substitute bok choy or savoy cabbage in most cooked dishes.
+ja-JP:
+  name: キャベツ、白菜（ペツァイ）、調理済み、茹でて水を切り、塩味付き
+  aliases:
+    - 白菜
+    - はくさい
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年入手可能です。
+    - チンゲン菜やキャベツで代用できます。
+zh-CN:
+  name: 大白菜（结球白菜），熟制，水煮后沥水，加盐
+  aliases:
+    - 大白菜
+    - 黄芽白
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，四季皆可购得。
+    - 可用小白菜或圆白菜替代。

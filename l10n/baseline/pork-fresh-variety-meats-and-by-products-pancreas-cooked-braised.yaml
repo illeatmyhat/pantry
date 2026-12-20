@@ -1,0 +1,35 @@
+fdc_id: 168274
+slug: pork-fresh-variety-meats-and-by-products-pancreas-cooked-braised
+description: Pork, fresh, variety meats and by-products, pancreas, cooked, braised
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork sweetbread
+    - pork pancreas
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sweetbreads (pancreas or thymus) are a special-order item from a butcher;
+      rarely stocked in ordinary supermarkets.
+ja-JP:
+  name: 豚肉、生、内臓および副生物、膵臓、調理済み、蒸し煮
+  aliases:
+    - 豚の膵臓
+    - シビレ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 膵臓（シビレ）は精肉専門店やホルモン取扱店で取り寄せになることが多い。
+zh-CN:
+  name: 猪肉，鲜，杂碎及副产品，胰脏，熟，焖
+  aliases:
+    - 猪胰
+    - 猪横脷
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 猪胰多在肉铺或专做下水的摊位购买，普通超市少见。

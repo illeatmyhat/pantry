@@ -1,0 +1,41 @@
+fdc_id: 167749
+slug: lemon-peel-raw
+description: Lemon peel, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - lemon zest
+    - lemon rind
+    - fresh lemon peel
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section with whole lemons — simply peel or zest a
+      fresh lemon yourself.
+    - Dried lemon peel is available in the spice aisle as a substitute.
+ja-JP:
+  name: レモンの皮、生
+  aliases:
+    - レモンピール
+    - レモンの皮
+    - レモンゼスト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮売り場のレモンからご自身で剥いてご使用ください。
+    - 乾燥レモンピールはスパイスコーナーでも入手できます。
+zh-CN:
+  name: 柠檬皮，生
+  aliases:
+    - 柠檬皮
+    - 柠檬外皮
+    - 新鲜柠檬皮
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区购买新鲜柠檬，自行削皮或刨丝即可使用。
+    - 干柠檬皮可在调料区找到，可作为替代品。

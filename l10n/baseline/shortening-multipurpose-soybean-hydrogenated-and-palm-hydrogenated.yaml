@@ -1,0 +1,39 @@
+fdc_id: 173579
+slug: shortening-multipurpose-soybean-hydrogenated-and-palm-hydrogenated
+description: Shortening, multipurpose, soybean (hydrogenated) and palm (hydrogenated)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable shortening
+    - all-purpose shortening
+    - solid shortening
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near oils and butter substitutes.
+    - Can substitute with lard or butter in most recipes.
+ja-JP:
+  name: ショートニング、多目的用、大豆（水素添加）およびパーム（水素添加）
+  aliases:
+    - ショートニング
+    - 植物性ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで取り扱いがあります。
+    - バターやラードで代用できる場合があります。
+zh-CN:
+  name: 起酥油，多用途，大豆（氢化）和棕榈（氢化）
+  aliases:
+    - 起酥油
+    - 植物起酥油
+    - 白油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙原料区可以找到。
+    - 可用黄油或猪油替代。

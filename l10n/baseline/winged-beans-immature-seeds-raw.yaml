@@ -1,0 +1,38 @@
+fdc_id: 170476
+slug: winged-beans-immature-seeds-raw
+description: Winged beans, immature seeds, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winged beans
+    - goa beans
+    - four-angled beans
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh winged beans at Southeast Asian or Filipino grocery stores.
+      Edamame or snap peas can substitute in a pinch.
+ja-JP:
+  name: ウィングドビーン（四角豆）、未熟種子、生
+  aliases:
+    - 四角豆
+    - シカクマメ
+    - ウィングドビーン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 沖縄産のシカクマメは沖縄物産店やアジア系食材店で入手できます。旬の時期以外はオンラインでも探せます。
+zh-CN:
+  name: 四棱豆，未成熟种子，生
+  aliases:
+    - 四棱豆
+    - 翼豆
+    - 四角豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 四棱豆在东南亚食材店或部分农贸市场可以找到，普通超市较少见。嫩毛豆或豇豆可作为替代品。

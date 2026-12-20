@@ -1,0 +1,43 @@
+fdc_id: 174143
+slug: beverages-tea-green-instant-decaffeinated-lemon-unsweetened-fortified-with-vitamin-c
+description: Beverages, tea, green, instant, decaffeinated, lemon, unsweetened,
+  fortified with vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant green tea
+    - decaf lemon green tea mix
+    - vitamin C fortified green tea
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for it in the tea or instant drink mix aisle alongside other powdered
+      tea products.
+    - Decaffeinated and fortified varieties may have a narrower selection; check
+      online if your store carries limited options.
+ja-JP:
+  name: 飲料、緑茶、インスタント、デカフェイン、レモン、無糖、ビタミンC強化
+  aliases:
+    - インスタント緑茶（デカフェ）
+    - 粉末緑茶レモン味
+    - ビタミンC入り緑茶パウダー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - 粉末インスタントティーコーナーまたは健康飲料コーナーで見つかることがあります。
+    - デカフェ・ビタミンC強化タイプは取り扱いが限られる場合があり、輸入食品店やオンラインも選択肢です。
+zh-CN:
+  name: 饮料，绿茶，速溶，脱咖啡因，柠檬味，无糖，添加维生素C强化
+  aliases:
+    - 速溶绿茶粉
+    - 柠檬脱咖啡因绿茶
+    - 维生素C强化绿茶
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 可在超市冲饮/茶饮料货架上寻找速溶茶粉产品。
+    - 脱咖啡因且添加维生素C的品种较少见，可考虑进口超市或线上购买。

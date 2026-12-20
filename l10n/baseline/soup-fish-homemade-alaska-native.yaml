@@ -1,0 +1,29 @@
+fdc_id: 168027
+slug: soup-fish-homemade-alaska-native
+description: Soup, fish, homemade (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - fish soup
+  errand: null
+  notes:
+    - This is a homemade traditional Alaska Native fish soup; no retail product
+      corresponds to it.
+    - Make it from fresh or frozen fish found in the meat/seafood section.
+ja-JP:
+  name: スープ、魚、自家製（アラスカ先住民）
+  aliases:
+    - 魚のスープ
+  errand: null
+  notes:
+    - アラスカ先住民の伝統的な自家製魚スープで、市販品はありません。
+    - 鮮魚や冷凍魚を使って手作りします。
+zh-CN:
+  name: 汤，鱼，自制（阿拉斯加原住民）
+  aliases:
+    - 鱼汤
+  errand: null
+  notes:
+    - 这是阿拉斯加原住民传统自制鱼汤，没有对应的零售成品。
+    - 可用生鲜或冷冻鱼自行熬制。

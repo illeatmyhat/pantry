@@ -1,0 +1,39 @@
+fdc_id: 171152
+slug: soup-clam-chowder-manhattan-canned-condensed
+description: Soup, clam chowder, manhattan, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - Manhattan clam chowder
+    - canned clam chowder
+    - condensed clam chowder
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with one can of water before
+      serving.
+    - Manhattan style uses a tomato base rather than cream — read the label to
+      distinguish from New England style.
+ja-JP:
+  name: スープ、クラムチャウダー、マンハッタン風、缶詰、濃縮タイプ
+  aliases:
+    - マンハッタンクラムチャウダー缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - ニューイングランド風（クリームベース）と異なり、トマトベースのチャウダーです。
+zh-CN:
+  name: 汤，蛤蜊浓汤，曼哈顿风味，罐装，浓缩型
+  aliases:
+    - 曼哈顿蛤蜊浓汤罐头
+    - 番茄蛤蜊周打汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 曼哈顿风味以番茄为汤底，区别于奶油基底的新英格兰风味。

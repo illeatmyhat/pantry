@@ -1,0 +1,40 @@
+fdc_id: 171430
+slug: oil-pam-cooking-spray-original
+description: Oil, PAM cooking spray, original
+category: Fats and Oils
+brand: PAM
+en-US:
+  aliases:
+    - cooking spray
+    - non-stick spray
+    - PAM spray
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or oils aisle near other cooking oils and sprays.
+    - Generic store-brand versions are widely available as a less expensive
+      substitute.
+ja-JP:
+  name: 油、PAMクッキングスプレー、オリジナル
+  aliases:
+    - クッキングスプレー
+    - ノンスティックスプレー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 日本ではクッキングシートやオイルスプレーが一般的な代替品です。
+zh-CN:
+  name: 油，PAM烹饪喷雾，原味
+  aliases:
+    - 烹饪喷雾油
+    - 不粘锅喷雾
+    - 食用油喷雾
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或会员制超市（如山姆会员店）的调味品或烹饪用品区可找到。
+    - 国内超市一般有国产食用油喷雾可作替代。

@@ -1,0 +1,39 @@
+fdc_id: 169060
+slug: candies-nougat-with-almonds
+description: Candies, nougat, with almonds
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - almond nougat
+    - nougat candy
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Look in the candy aisle; individually wrapped bars or bulk nougat pieces
+      are common around the holidays.
+    - European-style nougat with almonds may be found in specialty or import
+      stores year-round.
+ja-JP:
+  name: キャンディ、ヌガー、アーモンド入り
+  aliases:
+    - アーモンドヌガー
+    - ヌガーキャンディ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入菓子店やデパ地下の洋菓子コーナーで見つかることが多いです。
+    - 国内スーパーの輸入菓子コーナーでも扱う場合があります。
+zh-CN:
+  name: 糖果，牛轧糖，含杏仁
+  aliases:
+    - 杏仁牛轧糖
+    - 牛轧糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或糖果区可以找到，节日前后品种更丰富。
+    - 进口超市或网购平台上有更多欧式杏仁牛轧糖可选。

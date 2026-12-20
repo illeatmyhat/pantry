@@ -1,0 +1,40 @@
+fdc_id: 167760
+slug: sapote-mamey-raw
+description: Sapote, mamey, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - mamey sapote
+    - mamey
+    - zapote mamey
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for mamey sapote at Latin American or Caribbean grocery stores,
+      especially in Florida, California, and Texas markets.
+    - When ripe, the skin yields slightly to pressure and the flesh is
+      salmon-pink to reddish-brown.
+ja-JP:
+  name: サポテ、マメイ、生
+  aliases:
+    - マメイサポテ
+    - マメー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やラテン系食材店で取り扱いがある場合があります。見つからない場合はオンラインショップをご利用ください。
+zh-CN:
+  name: 蛋黄果（马米苹果），生
+  aliases:
+    - 马米苹果
+    - 蛋黄果
+    - 犀榄
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 一般大型超市较难买到，可前往进口超市或东南亚食品专卖店寻找。
+    - 成熟时果皮稍软，果肉呈橙红色，口感绵密香甜。

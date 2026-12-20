@@ -1,0 +1,38 @@
+fdc_id: 174523
+slug: sauce-barbecue
+description: Sauce, barbecue
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - BBQ sauce
+    - barbecue sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside ketchup and mustard.
+    - Available in many regional styles including Kansas City, Carolina, and
+      Texas varieties.
+ja-JP:
+  name: ソース、バーベキュー
+  aliases:
+    - バーベキューソース
+    - BBQソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。
+    - 輸入食品コーナーに置いている場合もあります。
+zh-CN:
+  name: 酱料，烧烤酱
+  aliases:
+    - 烧烤酱
+    - BBQ酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的调味品区可以找到。
+    - 也可在进口食品区或网购平台购买到多种口味。

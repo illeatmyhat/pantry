@@ -1,0 +1,39 @@
+fdc_id: 173762
+slug: vitasoy-usa-organic-nasoya-extra-firm-tofu
+description: Vitasoy USA, Organic Nasoya Extra Firm Tofu
+category: Legumes and Legume Products
+brand: Nasoya
+en-US:
+  aliases:
+    - extra firm tofu
+    - organic extra firm tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Typically found in the refrigerated produce section near other tofu and
+      fresh soy products.
+    - Widely available at most major supermarkets and natural food stores.
+ja-JP:
+  name: Vitasoy USA、オーガニック Nasoya エクストラファーム豆腐
+  aliases:
+    - 木綿豆腐（有機）
+    - 有機エクストラファーム豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーで購入できます。
+    - 国産の有機木綿豆腐で代用可能です。
+zh-CN:
+  name: Vitasoy USA，有机 Nasoya 超硬豆腐
+  aliases:
+    - 有机老豆腐
+    - 有机超硬豆腐
+    - 有机北豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在大型超市豆制品区或进口商品区可找到此类有机豆腐。
+    - 可用国产有机老豆腐（北豆腐）代替。

@@ -1,0 +1,35 @@
+fdc_id: 172284
+slug: babyfood-vegetables-garden-vegetable-strained
+description: Babyfood, vegetables, garden vegetable, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - garden vegetable baby food
+    - strained vegetable baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside other pureed vegetable jars and
+      pouches.
+ja-JP:
+  name: ベビーフード、野菜、ガーデンベジタブル(混合野菜)、裏ごし
+  aliases:
+    - 野菜の裏ごしベビーフード
+    - 野菜ペースト離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食売り場にあります。
+zh-CN:
+  name: 婴儿食品、蔬菜、什锦蔬菜、过滤(细泥)
+  aliases:
+    - 蔬菜泥婴儿食品
+    - 什锦蔬菜泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架可找到瓶装或袋装蔬菜泥。

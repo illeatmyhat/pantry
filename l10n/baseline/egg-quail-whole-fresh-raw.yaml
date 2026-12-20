@@ -1,0 +1,37 @@
+fdc_id: 172191
+slug: egg-quail-whole-fresh-raw
+description: Egg, quail, whole, fresh, raw
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - quail eggs
+    - fresh quail eggs
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Look for quail eggs at Asian grocery stores, upscale specialty markets, or
+      farmers' markets — most standard supermarkets do not carry them.
+    - No close substitute, but chicken eggs can replace them in most recipes
+      using a 3-to-1 ratio.
+ja-JP:
+  name: 卵、うずら、全卵、未加工、生
+  aliases:
+    - うずらの卵
+    - うずら卵
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの卵売り場でパック入りのうずらの卵が広く販売されています。
+zh-CN:
+  name: 蛋、鹌鹑蛋、全蛋、新鲜、生
+  aliases:
+    - 鹌鹑蛋
+    - 鹑蛋
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 各大超市均有销售，通常与鸡蛋摆放在同一货架区域。

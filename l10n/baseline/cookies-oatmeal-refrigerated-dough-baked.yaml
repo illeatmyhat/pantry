@@ -1,0 +1,37 @@
+fdc_id: 174962
+slug: cookies-oatmeal-refrigerated-dough-baked
+description: Cookies, oatmeal, refrigerated dough, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal cookies
+    - slice-and-bake oatmeal cookies
+    - refrigerator oatmeal cookies
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dough section near biscuits and crescent rolls.
+    - Ready-to-bake log or tub; just slice, place, and bake at home.
+ja-JP:
+  name: クッキー、オートミール、冷蔵生地、焼き上げ済み
+  aliases:
+    - オートミールクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では輸入食品店やオンラインで冷蔵クッキー生地を入手できる場合があります。
+    - 焼き上げ済みの市販クッキーで代用可能です。
+zh-CN:
+  name: 曲奇，燕麦，冷藏生面团，烘焙成品
+  aliases:
+    - 燕麦饼干
+    - 燕麦曲奇
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 冷藏曲奇生面团在国内普通超市较少见，可在进口超市或跨境电商购买。
+    - 也可购买成品燕麦饼干代替。

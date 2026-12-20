@@ -1,0 +1,35 @@
+fdc_id: 173881
+slug: ham-smoked-extra-lean-low-sodium
+description: Ham, smoked, extra lean, low sodium
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - low sodium ham
+    - extra lean ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the deli or refrigerated lunch meat section for low-sodium
+      varieties.
+ja-JP:
+  name: ハム、スモーク、エクストラリーン（極低脂肪）、低塩
+  aliases:
+    - 減塩ハム
+    - ロースハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 減塩タイプはハム・ソーセージ売り場で探してください。
+zh-CN:
+  name: 火腿，烟熏，特瘦，低钠
+  aliases:
+    - 低盐火腿
+    - 瘦火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区寻找低钠或减盐款。

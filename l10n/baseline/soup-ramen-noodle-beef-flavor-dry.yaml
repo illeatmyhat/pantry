@@ -1,0 +1,41 @@
+fdc_id: 171614
+slug: soup-ramen-noodle-beef-flavor-dry
+description: Soup, ramen noodle, beef flavor, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef ramen
+    - instant ramen noodles
+    - ramen noodle soup packets
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found in the dry soup or instant noodle aisle alongside other packaged
+      ramen varieties.
+    - A staple in most supermarkets; also available in bulk packs online or at
+      warehouse stores.
+ja-JP:
+  name: スープ、ラーメン（即席麺）、ビーフ風味、乾燥
+  aliases:
+    - インスタントラーメン（ビーフ味）
+    - 袋麺（牛肉味）
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 即席麺コーナーで販売されています。
+    - チキン味やしょうゆ味など他のフレーバーも同じ売り場に揃っています。
+zh-CN:
+  name: 汤，拉面，牛肉味，干制
+  aliases:
+    - 牛肉味方便面
+    - 袋装拉面
+    - 速食拉面（牛肉味）
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 在超市方便面货架上即可购买，品种丰富。
+    - 也可在网上批量购买，价格更实惠。

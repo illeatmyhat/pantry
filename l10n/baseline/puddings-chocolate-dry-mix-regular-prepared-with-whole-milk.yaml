@@ -1,0 +1,40 @@
+fdc_id: 169604
+slug: puddings-chocolate-dry-mix-regular-prepared-with-whole-milk
+description: Puddings, chocolate, dry mix, regular, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate pudding
+    - instant chocolate pudding mix
+    - chocolate pudding made with milk
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Dry pudding mix boxes are found in the baking or dessert aisle; just add
+      whole milk and chill.
+    - Regular (cook-and-serve) mix requires stovetop cooking, unlike instant
+      varieties.
+ja-JP:
+  name: プディング、チョコレート、ドライミックス、レギュラー（加熱調理タイプ）、全乳で調製済み
+  aliases:
+    - チョコレートプリンの素
+    - チョコレートプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではコック&サーブタイプのプディングミックスは輸入食品店やオンラインで入手できます。
+    - 市販のチョコレートプリンの素（ハウス食品など）で代用可能です。
+zh-CN:
+  name: 布丁，巧克力，干混合粉，普通型，用全脂牛奶调制
+  aliases:
+    - 巧克力布丁粉
+    - 巧克力布丁预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 布丁预拌粉通常在超市烘焙原料区或进口食品区可以找到。
+    - 普通型需要加热煮制，与免煮即食型有所区别。

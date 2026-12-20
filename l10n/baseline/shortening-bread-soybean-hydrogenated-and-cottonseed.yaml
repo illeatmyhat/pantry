@@ -1,0 +1,38 @@
+fdc_id: 172329
+slug: shortening-bread-soybean-hydrogenated-and-cottonseed
+description: Shortening bread, soybean (hydrogenated) and cottonseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - bread shortening
+    - baking shortening
+    - vegetable shortening
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other shortenings and oils. This blend
+      of hydrogenated soybean and cottonseed oil is a standard commercial
+      bread-baking shortening.
+ja-JP:
+  name: ショートニング（パン用）、大豆（水素添加）およびコットンシード油
+  aliases:
+    - ショートニング
+    - パン用ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓・製パン材料の専門店や輸入食材店で取り扱いがあります。一般のスーパーでは見つかりにくい場合があります。
+zh-CN:
+  name: 起酥油（面包用），大豆油（氢化）和棉籽油
+  aliases:
+    - 起酥油
+    - 面包用起酥油
+    - 氢化植物起酥油
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较少见，可在烘焙专业材料店或大型进口超市购买。也可在网上烘焙材料店订购。

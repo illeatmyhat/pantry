@@ -1,0 +1,36 @@
+fdc_id: 171380
+slug: babyfood-dessert-custard-pudding-vanilla-junior
+description: Babyfood, dessert, custard pudding, vanilla, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby vanilla custard pudding
+    - vanilla pudding baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch baby desserts.
+ja-JP:
+  name: ベビーフード、デザート、カスタードプリン、バニラ、ジュニア用
+  aliases:
+    - ベビーフードのプリン
+    - バニラカスタードのベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場のデザート類にあります。
+    - 日本では同等品が少なく、品揃えは店舗により異なります。
+zh-CN:
+  name: 婴儿食品，甜点，蛋奶布丁，香草味，较大婴儿用
+  aliases:
+    - 香草蛋奶布丁婴儿食品
+    - 婴儿布丁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在婴儿食品区的辅食甜点处寻找。
+    - 国内同类产品较少，可在进口超市或电商查找。

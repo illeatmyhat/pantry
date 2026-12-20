@@ -1,0 +1,32 @@
+fdc_id: 169653
+slug: candies-mars-snackfood-us-cocoavia-crispy-chocolate-bar
+description: Candies, MARS SNACKFOOD US, COCOAVIA Crispy Chocolate Bar
+category: Sweets
+brand: CocoaVia
+en-US:
+  aliases:
+    - CocoaVia crispy chocolate bar
+  errand:
+    store: online
+    section: candy
+  notes:
+    - This was a discontinued cocoa-flavanol functional chocolate bar; standard
+      crispy chocolate bars are the everyday substitute in the candy aisle.
+ja-JP:
+  name: キャンディー類、マーズ・スナックフード US、ココアヴィア クリスピー チョコレートバー
+  aliases:
+    - ココアヴィア チョコレートバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 機能性をうたった輸入チョコバーで、国内の一般店では入手困難。代わりにクリスプ入り板チョコが使えます。
+zh-CN:
+  name: 糖果类、玛氏休闲食品美国公司、CocoaVia 脆芯巧克力棒
+  aliases:
+    - CocoaVia 巧克力棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 这是一款主打可可黄烷醇的进口功能性巧克力棒，普通超市难寻，可用普通脆芯巧克力代替。

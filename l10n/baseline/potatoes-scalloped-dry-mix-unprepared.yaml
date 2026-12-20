@@ -1,0 +1,38 @@
+fdc_id: 170449
+slug: potatoes-scalloped-dry-mix-unprepared
+description: Potatoes, scalloped, dry mix, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - scalloped potato mix
+    - boxed scalloped potatoes
+    - au gratin potato mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dry potato/side dish aisle near boxed rice and pasta mixes.
+    - Knorr, Betty Crocker, and similar brands offer this in most supermarkets.
+ja-JP:
+  name: ポテト、スカラップド（グラタン風）、ドライミックス、未調理
+  aliases:
+    - スカラップドポテトの素
+    - インスタントグラタンポテトミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内ではシチューやグラタンの素で代用できる場合があります。
+zh-CN:
+  name: 土豆，奶汁焗烤，干粉混合料，未调制
+  aliases:
+    - 焗土豆粉
+    - 奶汁土豆预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台可以找到此类西式料理预拌粉。
+    - 国内可用土豆配奶油白酱自制替代。

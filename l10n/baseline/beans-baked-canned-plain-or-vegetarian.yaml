@@ -1,0 +1,37 @@
+fdc_id: 175182
+slug: beans-baked-canned-plain-or-vegetarian
+description: Beans, baked, canned, plain or vegetarian
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - baked beans
+    - vegetarian baked beans
+    - canned baked beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other canned beans and soups.
+    - Vegetarian versions contain no meat; check the label if avoiding pork.
+ja-JP:
+  name: ベイクドビーンズ、缶詰、プレーンまたはベジタリアン
+  aliases:
+    - ベイクドビーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内スーパーの缶詰コーナーには置いていないことが多いため、輸入食品店やオンラインでの購入をお勧めします。
+zh-CN:
+  name: 焗豆，罐装，原味或素食
+  aliases:
+    - 茄汁焗豆
+    - 番茄焗豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市不常见，可在进口超市或跨境电商平台购买。
+    - 常见于西式早餐食材区，也可在山姆会员店等会员制超市找到。

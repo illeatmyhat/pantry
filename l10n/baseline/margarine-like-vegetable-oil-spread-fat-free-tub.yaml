@@ -1,0 +1,39 @@
+fdc_id: 172353
+slug: margarine-like-vegetable-oil-spread-fat-free-tub
+description: Margarine-like, vegetable oil spread, fat-free, tub
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free vegetable spread
+    - fat-free margarine spread
+    - non-fat spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it near butter and margarine in the dairy case, typically in tubs.
+    - Fat-free spreads may have limited availability; light or reduced-fat tub
+      spreads are more common alternatives.
+ja-JP:
+  name: マーガリン様食品・植物油スプレッド・無脂肪・タブ入り
+  aliases:
+    - 無脂肪スプレッド
+    - ノンファットマーガリン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではほぼ流通しておらず、輸入食品店やオンラインでの購入が現実的です。
+    - 一般的な代替品として、低脂肪マーガリンや植物性スプレッドがスーパーのバター・マーガリンコーナーで入手できます。
+zh-CN:
+  name: 类人造黄油·植物油涂抹酱·无脂肪·桶装
+  aliases:
+    - 无脂植物油涂抹酱
+    - 无脂代黄油酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见此类无脂涂抹酱，可在进口超市或跨境电商平台购买。
+    - 低脂人造黄油或普通植物油涂抹酱可作为替代品，在大型超市乳品区有售。

@@ -1,0 +1,36 @@
+fdc_id: 174230
+slug: fish-burbot-cooked-dry-heat
+description: Fish, burbot, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - burbot
+    - eelpout
+    - lawyer fish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A freshwater cod rarely sold commercially; check local lake-fish markets
+      or anglers in northern regions.
+    - Cod or other lean white fish are easy substitutes.
+ja-JP:
+  name: 魚、カワメンタイ(ブルボット)、加熱調理、乾熱
+  aliases:
+    - カワメンタイ
+  errand: null
+  notes:
+    - 日本ではほぼ流通しておらず、入手は困難です。
+    - タラなど淡白な白身魚で代用できます。
+zh-CN:
+  name: 鱼，江鳕，烹熟，干热法
+  aliases:
+    - 江鳕
+    - 山鳕
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内极少零售，多需通过电商或产地渠道购买。
+    - 可用鳕鱼等清淡白肉鱼代替。

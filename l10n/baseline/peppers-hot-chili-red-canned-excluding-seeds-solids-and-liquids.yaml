@@ -1,0 +1,40 @@
+fdc_id: 170107
+slug: peppers-hot-chili-red-canned-excluding-seeds-solids-and-liquids
+description: Peppers, hot chili, red, canned, excluding seeds, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned hot red chili peppers
+    - canned red chili peppers
+    - hot red peppers in can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle, often near other canned peppers and
+      tomatoes.
+    - Diced fresh or jarred roasted red chiles can substitute if seeds are
+      removed.
+ja-JP:
+  name: 唐辛子、辛口チリ、赤、缶詰、種除く、固形分および液汁含む
+  aliases:
+    - 赤唐辛子缶詰
+    - 缶入り赤チリペッパー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やインターナショナルスーパーの缶詰コーナーで見つかることがあります。
+    - 代替品として国産の赤唐辛子の水煮缶や瓶詰めを使用できます。
+zh-CN:
+  name: 辣椒，辣味红辣椒，罐装，去籽，含固体和液体
+  aliases:
+    - 红辣椒罐头
+    - 罐装红辣椒
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，通常与番茄及其他蔬菜罐头摆放在一起。
+    - 若买不到，可用新鲜红辣椒代替，去籽后使用效果相近。

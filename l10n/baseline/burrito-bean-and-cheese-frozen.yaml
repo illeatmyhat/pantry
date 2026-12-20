@@ -1,0 +1,36 @@
+fdc_id: 173336
+slug: burrito-bean-and-cheese-frozen
+description: Burrito, bean and cheese, frozen
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen bean and cheese burrito
+    - frozen burrito
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen meals aisle near other handheld frozen entrees.
+ja-JP:
+  name: ブリトー、豆とチーズ入り、冷凍
+  aliases:
+    - 冷凍ブリトー
+    - ブリトー
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの冷凍食品コーナーで見つかります。
+    - 一般的なスーパーでは扱っていないことが多いです。
+zh-CN:
+  name: 墨西哥卷饼，豆类与奶酪馅，冷冻
+  aliases:
+    - 冷冻墨西哥卷饼
+    - 冷冻卷饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 多见于进口超市或山姆、Costco等会员店的冷冻区。
+    - 普通超市一般不售，可在跨境电商购买。

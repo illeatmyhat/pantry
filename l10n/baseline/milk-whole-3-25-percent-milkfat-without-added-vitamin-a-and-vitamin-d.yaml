@@ -1,0 +1,40 @@
+fdc_id: 172217
+slug: milk-whole-3-25-percent-milkfat-without-added-vitamin-a-and-vitamin-d
+description: Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole milk
+    - full-fat milk
+    - 3.25% milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy aisle next to other fluid milks.
+    - Most whole milk sold today has added vitamins; look for specialty or
+      organic labels if you need non-fortified.
+ja-JP:
+  name: 牛乳、全乳、乳脂肪分3.25%、ビタミンAおよびビタミンD無添加
+  aliases:
+    - 全脂牛乳
+    - 普通牛乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品売り場で販売されています。
+    - 日本ではビタミン無添加の全脂牛乳が一般的ですが、成分表示をご確認ください。
+zh-CN:
+  name: 牛奶，全脂，乳脂含量3.25%，未添加维生素A和维生素D
+  aliases:
+    - 全脂牛奶
+    - 纯牛奶
+    - 全脂纯牛奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区的冷藏货架上可以找到。
+    - 国内大多数全脂牛奶未额外强化维生素，购买时注意查看配料表。

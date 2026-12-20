@@ -1,0 +1,43 @@
+fdc_id: 173966
+slug: beef-australian-imported-wagyu-loin-tenderloin-steak-roast-boneless-separable-lean-only-aust-marble-score-4-5-raw
+description: Beef, Australian, imported, Wagyu, loin, tenderloin steak/roast,
+  boneless, separable lean only, Aust. marble score 4/5, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Wagyu tenderloin
+    - Wagyu filet mignon
+    - Australian Wagyu beef tenderloin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported Australian Wagyu is usually found at high-end butchers, gourmet
+      grocers, or ordered online.
+    - An ordinary supermarket may carry domestic beef tenderloin but rarely
+      graded Australian Wagyu.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、和牛、ロイン、テンダーロイン（ヒレ）ステーキ/ロースト、骨なし、赤身のみ、豪州マーブルスコア4/5、生
+  aliases:
+    - オージーワギュウのヒレ
+    - ヒレ肉
+    - フィレ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入和牛は高級スーパーや精肉専門店、通販で扱われることが多いです。
+    - 一般のスーパーでは国産和牛や輸入牛フィレを扱っていても、格付けされた豪州産和牛は珍しいです。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，和牛，里脊部位，牛柳（菲力）牛排/烤肉块，去骨，仅瘦肉部分，澳洲大理石花纹评分4/5，生
+  aliases:
+    - 澳洲和牛里脊
+    - 菲力牛排
+    - 牛柳
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口澳洲和牛多见于高端超市、精品肉铺或进口生鲜电商。
+    - 普通超市可能有国产牛里脊，但带评级的澳洲和牛较难买到。

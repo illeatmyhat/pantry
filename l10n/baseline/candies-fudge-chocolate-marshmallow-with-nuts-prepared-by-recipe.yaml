@@ -1,0 +1,40 @@
+fdc_id: 168817
+slug: candies-fudge-chocolate-marshmallow-with-nuts-prepared-by-recipe
+description: Candies, fudge, chocolate marshmallow, with nuts, prepared-by-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate marshmallow fudge with nuts
+    - rocky road fudge
+    - homemade fudge
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Look in the candy or bakery aisle for pre-made fudge; this style is also
+      commonly found at candy shops or holiday gift counters.
+    - Homemade versions combine chocolate fudge base, marshmallows, and chopped
+      nuts — walnuts or pecans are typical.
+ja-JP:
+  name: キャンディー、ファッジ、チョコレートマシュマロ、ナッツ入り、レシピ調製品
+  aliases:
+    - チョコレートファッジ
+    - マシュマロナッツファッジ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本では洋菓子専門店や輸入食品店で見つかることがあります。
+    - チョコレート系ファッジはオンラインでも購入可能です。
+zh-CN:
+  name: 糖果，软糖，巧克力棉花糖，含坚果，按食谱制作
+  aliases:
+    - 巧克力棉花糖软糖
+    - 坚果巧克力软糖
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 此类西式软糖在进口超市或专业烘焙店偶有售卖。
+    - 也可自制，主要原料为巧克力、棉花糖和坚果。

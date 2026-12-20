@@ -1,0 +1,42 @@
+fdc_id: 169765
+slug: ginger-root-pickled-canned-with-artificial-sweetener
+description: Ginger root, pickled, canned, with artificial sweetener
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pickled ginger
+    - gari
+    - sushi ginger
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Find it in the Asian or international aisle, often near sushi supplies or
+      Japanese condiments.
+    - Sugar-free versions are less common; check health-food sections or Asian
+      grocery stores if the artificial-sweetener variety is needed.
+ja-JP:
+  name: ショウガの根、酢漬け、缶詰、人工甘味料使用
+  aliases:
+    - ガリ
+    - 甘酢生姜
+    - 寿司生姜
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの漬物・薬味コーナーや缶詰コーナーで見つかります。
+    - 人工甘味料使用タイプは通常品より少ないため、見当たらない場合はオンライン購入も検討してください。
+zh-CN:
+  name: 生姜根，腌制，罐装，含人工甜味剂
+  aliases:
+    - 腌姜
+    - 甜醋姜
+    - 寿司姜
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或进口食品区可以找到。
+    - 含人工甜味剂的版本较少见，可在进口超市或网购平台选购。

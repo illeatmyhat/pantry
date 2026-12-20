@@ -1,0 +1,37 @@
+fdc_id: 169082
+slug: pork-oriental-style-dehydrated
+description: Pork, oriental style, dehydrated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - dried pork
+    - pork bouillon flavoring
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look in the Asian section as a dehydrated pork seasoning or soup base.
+    - Sold in Asian grocery stores; uncommon in ordinary supermarkets.
+ja-JP:
+  name: 豚肉、中華風、乾燥
+  aliases:
+    - 乾燥豚肉
+    - 中華風乾燥ポーク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中華食材を扱う輸入食品店や中華食材コーナーで探すとよい。
+    - スープの素や乾燥肉として販売されていることが多い。
+zh-CN:
+  name: 猪肉，东方风味，脱水
+  aliases:
+    - 脱水猪肉
+    - 猪肉干
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 可在干货区或进口食品区寻找脱水猪肉制品。
+    - 普通超市少见，多见于专营店或网购。

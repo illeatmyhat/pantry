@@ -1,0 +1,38 @@
+fdc_id: 168159
+slug: prunes-canned-heavy-syrup-pack-solids-and-liquids
+description: Prunes, canned, heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned prunes in heavy syrup
+    - prunes in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside peaches and pears in syrup.
+    - Dried prunes or fresh plums are common alternatives if canned are
+      unavailable.
+ja-JP:
+  name: プルーン、缶詰、濃厚シロップ漬け、固形分および液汁
+  aliases:
+    - シロップ漬けプルーン缶
+    - プルーン缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで桃や洋梨の缶詰と並んで販売されています。
+    - 見つからない場合はドライプルーンで代用できます。
+zh-CN:
+  name: 梅子，罐装，浓糖浆，固体与液体
+  aliases:
+    - 糖水梅子罐头
+    - 西梅罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头水果区可以找到，与糖水桃子、糖水梨等摆放在一起。
+    - 若买不到，可用干西梅或新鲜李子替代。

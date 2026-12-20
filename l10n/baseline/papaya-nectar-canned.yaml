@@ -1,0 +1,39 @@
+fdc_id: 169107
+slug: papaya-nectar-canned
+description: Papaya nectar, canned
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - papaya nectar
+    - canned papaya nectar
+    - papaya juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the international or Latin foods aisle, or with other
+      canned/bottled fruit nectars.
+    - Mango nectar or guava nectar can substitute in most recipes.
+ja-JP:
+  name: パパイヤネクター、缶詰
+  aliases:
+    - パパイヤネクター
+    - パパイヤジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーの飲料コーナーで見つかることがあります。
+    - 見つからない場合はマンゴーネクターで代用できます。
+zh-CN:
+  name: 木瓜花蜜饮料，罐装
+  aliases:
+    - 木瓜果汁饮料
+    - 木瓜蜜汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 一般超市的饮料区或进口食品区可找到罐装木瓜汁饮料。
+    - 也可用芒果汁或番石榴汁代替。

@@ -1,0 +1,35 @@
+fdc_id: 171092
+slug: turkey-all-classes-back-meat-and-skin-cooked-roasted
+description: Turkey, all classes, back, meat and skin, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey back
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Turkey backs are usually sold by butchers or found seasonally; often used
+      for stock or soup.
+    - Whole turkeys are common around the holidays at any supermarket.
+ja-JP:
+  name: 七面鳥、全等級、背肉、肉と皮、加熱・ロースト
+  aliases:
+    - ターキーの背肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 七面鳥は日本の一般的なスーパーではほとんど扱っておらず、輸入食材店や通販での取り寄せが現実的です。
+    - 出汁やスープ用に使われます。
+zh-CN:
+  name: 火鸡，所有等级，背部，肉和皮，熟，烤
+  aliases:
+    - 火鸡背
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 火鸡在国内普通超市很少见，通常需在进口超市或电商购买整只火鸡。
+    - 火鸡背常用于熬汤。

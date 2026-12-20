@@ -1,0 +1,42 @@
+fdc_id: 174990
+slug: doughnuts-cake-type-plain-includes-unsugared-old-fashioned
+description: Doughnuts, cake-type, plain (includes unsugared, old-fashioned)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cake donut
+    - old-fashioned donut
+    - plain donut
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section or near the bread aisle in most supermarkets;
+      also available at doughnut shops and convenience stores.
+    - Old-fashioned and plain cake-style doughnuts are widely available; look
+      for them packaged or fresh-made in the bakery.
+ja-JP:
+  name: ドーナツ、ケーキタイプ、プレーン（無糖・オールドファッションを含む）
+  aliases:
+    - ケーキドーナツ
+    - プレーンドーナツ
+    - オールドファッションドーナツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのパン・洋菓子コーナーやコンビニで購入できます。
+    - ミスタードーナツなどのドーナツ専門店でも同様の商品が手に入ります。
+zh-CN:
+  name: 甜甜圈，蛋糕型，原味（含无糖型、老式型）
+  aliases:
+    - 蛋糕甜甜圈
+    - 原味甜甜圈
+    - 老式甜甜圈
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包区通常有售，便利店也常见袋装产品。
+    - 若购买新鲜现做的，可前往烘焙坊或甜甜圈专卖店。

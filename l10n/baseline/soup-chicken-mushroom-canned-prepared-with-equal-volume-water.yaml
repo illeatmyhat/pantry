@@ -1,0 +1,36 @@
+fdc_id: 171573
+slug: soup-chicken-mushroom-canned-prepared-with-equal-volume-water
+description: Soup, chicken mushroom, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken mushroom soup
+    - canned chicken mushroom soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of most supermarkets.
+    - Prepared by mixing with an equal volume of water before serving.
+ja-JP:
+  name: スープ、チキンマッシュルーム、缶詰、同量の水で調製済み
+  aliases:
+    - チキンマッシュルームスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品が少ないため、クリームオブマッシュルームスープで代用できます。
+zh-CN:
+  name: 汤，鸡肉蘑菇味，罐装，按等量水冲调
+  aliases:
+    - 鸡蓉蘑菇汤
+    - 罐装鸡肉蘑菇汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型进口超市或会员制超市（如山姆会员店）可能有售。
+    - 国内较少见，可用奶油蘑菇汤罐头代替。

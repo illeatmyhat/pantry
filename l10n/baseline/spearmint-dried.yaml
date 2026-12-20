@@ -1,0 +1,35 @@
+fdc_id: 172239
+slug: spearmint-dried
+description: Spearmint, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried spearmint
+    - spearmint leaves
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle alongside other dried herbs. Fresh spearmint
+      can be dried at home as a substitute.
+ja-JP:
+  name: スペアミント、乾燥
+  aliases:
+    - ドライスペアミント
+    - 乾燥スペアミント
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイス・ハーナーコーナーで見つかります。ない場合は輸入食品店やオンラインで購入できます。
+zh-CN:
+  name: 留兰香（绿薄荷），干燥
+  aliases:
+    - 干留兰香
+    - 干薄荷叶
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市较少见，可在进口超市或网购平台购买。也可用干薄荷代替。

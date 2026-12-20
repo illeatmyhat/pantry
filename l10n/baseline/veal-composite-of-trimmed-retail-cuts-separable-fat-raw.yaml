@@ -1,0 +1,33 @@
+fdc_id: 175266
+slug: veal-composite-of-trimmed-retail-cuts-separable-fat-raw
+description: Veal, composite of trimmed retail cuts, separable fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Trimmed veal fat is not a standalone retail product; ask a butcher for
+      trimmings.
+ja-JP:
+  name: 仔牛肉、小売用整形カットの混合、分離した脂肪、生
+  aliases:
+    - 仔牛の脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉自体が一般のスーパーでは入手しにくく、脂身だけの販売はほぼない。精肉店で相談を。
+zh-CN:
+  name: 小牛肉，修整后零售分割肉的综合，可分离脂肪，生
+  aliases:
+    - 小牛肥膘
+    - 小牛脂肪
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉本身较难购得，单独的脂肪几乎不零售，可向肉档询问修边脂肪。

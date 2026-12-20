@@ -1,0 +1,37 @@
+fdc_id: 174224
+slug: fish-salmon-chum-canned-without-salt-drained-solids-with-bone
+description: Fish, salmon, chum, canned, without salt, drained solids with bone
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned salmon
+    - canned chum salmon
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near the tuna.
+    - Low-sodium or no-salt-added versions may be limited; check the label.
+ja-JP:
+  name: 魚、サケ、シロザケ、缶詰、食塩無添加、固形分(骨入り)
+  aliases:
+    - 鮭缶
+    - サケの water煮缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - ツナ缶の近くの缶詰コーナーにあります。
+    - 食塩無添加タイプは品揃えが限られる場合があります。
+zh-CN:
+  name: 鱼、鲑鱼、大马哈鱼、罐头、不加盐、沥干固形物含骨
+  aliases:
+    - 三文鱼罐头
+    - 大马哈鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区金枪鱼罐头附近可找到。
+    - 无盐款式较少，进口超市或网购更易买到。

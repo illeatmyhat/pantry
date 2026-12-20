@@ -1,0 +1,38 @@
+fdc_id: 170546
+slug: tomato-products-canned-puree-with-salt-added
+description: Tomato products, canned, puree, with salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tomato puree
+    - canned tomato puree
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned tomatoes aisle alongside crushed and diced tomatoes.
+    - Tomato paste thinned with water or crushed tomatoes can substitute in most
+      recipes.
+ja-JP:
+  name: トマト加工品、缶詰、ピューレ、食塩添加
+  aliases:
+    - トマトピューレ
+    - 缶入りトマトピューレ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト製品売り場で見つかります。
+    - トマトペーストを水で薄めることで代用できます。
+zh-CN:
+  name: 番茄制品，罐装，番茄泥，加盐
+  aliases:
+    - 番茄泥罐头
+    - 茄泥罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄制品货架上可以找到。
+    - 可用番茄酱加水稀释代替。

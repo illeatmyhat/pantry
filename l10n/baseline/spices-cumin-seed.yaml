@@ -1,0 +1,40 @@
+fdc_id: 170923
+slug: spices-cumin-seed
+description: Spices, cumin seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - cumin
+    - cumin seeds
+    - whole cumin
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, sold both whole and ground; this entry is the
+      whole seed form.
+    - Ground cumin is an easy substitute if whole seeds are unavailable.
+ja-JP:
+  name: スパイス、クミンシード
+  aliases:
+    - クミン
+    - クミンシード
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで取り扱いがあります。
+    - パウダー状のクミンパウダーで代用可能です。
+zh-CN:
+  name: 香料，孜然籽
+  aliases:
+    - 孜然
+    - 孜然粒
+    - 整粒孜然
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或香料货架可找到，整粒和粉末两种形式均有售。
+    - 若买不到整粒，孜然粉可作为替代品。

@@ -1,0 +1,36 @@
+fdc_id: 175066
+slug: popovers-dry-mix-unenriched
+description: Popovers, dry mix, unenriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - popover mix
+    - popover baking mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle near other specialty dry mixes and bread mixes.
+    - If unavailable, a standard popover batter can be made from all-purpose
+      flour, eggs, and milk.
+ja-JP:
+  name: ポップオーバー、ドライミックス、非強化
+  aliases:
+    - ポップオーバーミックス
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本の一般的なスーパーではほぼ流通しておらず、製菓材料の専門店やオンラインショップで入手可能です。
+    - 薄力粉・卵・牛乳で代用の生地を作ることもできます。
+zh-CN:
+  name: 泡芙卷，干粉混合物，未强化
+  aliases:
+    - 泡芙卷预拌粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 国内普通超市较难找到，建议在烘焙专营店或进口超市的烘焙区查找。
+    - 也可用低筋面粉、鸡蛋和牛奶自行调配面糊代替。

@@ -1,0 +1,39 @@
+fdc_id: 172439
+slug: bacon-meatless
+description: Bacon, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - meatless bacon
+    - veggie bacon
+    - vegetarian bacon
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Usually found in the refrigerated deli or natural foods section alongside
+      other meat alternatives.
+    - Can also appear in the frozen aisle as a shelf-stable or frozen product.
+ja-JP:
+  name: ベーコン、ミートレス
+  aliases:
+    - 大豆ベーコン
+    - ベジベーコン
+    - 植物性ベーコン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの大豆・代替肉コーナーや冷蔵デリコーナーで見つかることが多いです。
+zh-CN:
+  name: 培根，无肉（植物性）
+  aliases:
+    - 素培根
+    - 植物培根
+    - 大豆培根
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 通常在超市的素食/植物肉区或冷藏熟食区可以找到。

@@ -1,0 +1,36 @@
+fdc_id: 167985
+slug: candies-5th-avenue-candy-bar
+description: Candies, 5TH AVENUE Candy Bar
+category: Sweets
+brand: 5th Avenue
+en-US:
+  aliases:
+    - 5th Avenue bar
+    - Fifth Avenue candy bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle or near the checkout.
+ja-JP:
+  name: キャンディ、5TH AVENUE（フィフス・アベニュー）チョコレートバー
+  aliases:
+    - フィフスアベニュー
+    - チョコバー
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入菓子店やオンラインの海外チョコレート売り場で入手できる。
+    - 一般のスーパーではほとんど見かけない。
+zh-CN:
+  name: 糖果，5TH AVENUE（第五大道）巧克力棒
+  aliases:
+    - 第五大道巧克力棒
+    - 花生酱巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口食品店或跨境电商购买。
+    - 普通超市一般不售。

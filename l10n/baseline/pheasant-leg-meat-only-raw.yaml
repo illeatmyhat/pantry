@@ -1,0 +1,39 @@
+fdc_id: 172417
+slug: pheasant-leg-meat-only-raw
+description: Pheasant, leg, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - pheasant leg
+    - pheasant drumstick
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Game birds like pheasant are rarely in ordinary supermarkets; try a
+      butcher, game dealer, or order online.
+    - Some specialty or upscale grocers stock it frozen, especially in autumn
+      hunting season.
+ja-JP:
+  name: キジ、もも肉、赤身のみ、生
+  aliases:
+    - キジ肉
+    - 雉のもも肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - キジ肉は一般のスーパーではほぼ扱っておらず、ジビエ専門店や通販で入手するのが現実的です。
+    - 入手しにくい場合は鴨肉や地鶏で代用できます。
+zh-CN:
+  name: 雉鸡（野鸡），腿，仅瘦肉，生
+  aliases:
+    - 野鸡腿
+    - 山鸡腿
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售野鸡肉，多通过专营禽类/野味的商家或网购获得。
+    - 买不到时可用鸭腿或土鸡腿替代。

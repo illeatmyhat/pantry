@@ -1,0 +1,33 @@
+fdc_id: 175160
+slug: fish-tuna-salad
+description: Fish, tuna salad
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - tuna salad
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Pre-made tuna salad is sold in the deli case; many shoppers also make it
+      at home from canned tuna in the canned aisle.
+ja-JP:
+  name: 魚、ツナサラダ
+  aliases:
+    - ツナサラダ
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーで売られていることがあるが、多くはツナ缶（缶詰売場）とマヨネーズで自作する。
+zh-CN:
+  name: 鱼，金枪鱼沙拉
+  aliases:
+    - 金枪鱼沙拉
+    - 吞拿鱼沙拉
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 熟食区偶有现成品，多数人用金枪鱼罐头（罐头区）加蛋黄酱自制。

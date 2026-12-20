@@ -1,0 +1,35 @@
+fdc_id: 168961
+slug: chicken-thighs-frozen-breaded-reheated
+description: Chicken, thighs, frozen, breaded, reheated
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen breaded chicken thighs
+    - breaded chicken thighs
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen section near other breaded chicken products like
+      nuggets and tenders.
+ja-JP:
+  name: 鶏肉、もも、冷凍、パン粉付き、再加熱
+  aliases:
+    - 冷凍チキン
+    - 冷凍からあげ風チキン
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場の唐揚げやチキン製品の近くにあります。
+zh-CN:
+  name: 鸡肉、鸡腿、冷冻、裹面包屑、再加热
+  aliases:
+    - 冷冻裹粉鸡腿
+    - 冷冻炸鸡腿
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区，靠近鸡块、炸鸡等速冻肉制品。

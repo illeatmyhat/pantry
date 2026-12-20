@@ -1,0 +1,39 @@
+fdc_id: 169950
+slug: plums-canned-purple-water-pack-solids-and-liquids
+description: Plums, canned, purple, water pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned plums
+    - purple plums in water
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle; less common than peaches or pears but
+      carried by most large supermarkets.
+    - No-sugar-added option; can substitute canned plums in light syrup if
+      unavailable in water pack.
+ja-JP:
+  name: プラム、缶詰、パープル、水煮、固形分および液汁
+  aliases:
+    - プラム缶詰
+    - 西洋すもも缶
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食品店や大型スーパーの輸入缶詰コーナーで見つかることがあります。
+    - 国産のすもも缶詰は少ないため、見当たらない場合はオンライン購入が確実です。
+zh-CN:
+  name: 李子，罐装，紫色，水浸，固形物及液体
+  aliases:
+    - 罐头李子
+    - 水浸李子罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 普通超市较少见，可在进口超市或会员制商店的进口罐头区寻找。
+    - 也可通过跨境电商购买，国内罐装李子产品较少见。

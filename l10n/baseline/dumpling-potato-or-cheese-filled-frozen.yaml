@@ -1,0 +1,35 @@
+fdc_id: 169779
+slug: dumpling-potato-or-cheese-filled-frozen
+description: Dumpling, potato- or cheese-filled, frozen
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - pierogi
+    - frozen pierogies
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen aisle near other frozen meals and dumplings.
+ja-JP:
+  name: ダンプリング、ポテトまたはチーズ入り、冷凍
+  aliases:
+    - ピエロギ
+    - 冷凍ピエロギ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで見つかることがある。
+    - 入手しづらい場合はオンラインでも購入できる。
+zh-CN:
+  name: 饺子，土豆或奶酪馅，冷冻
+  aliases:
+    - 波兰饺子
+    - 冷冻土豆奶酪饺
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 这是西式馅饺（如波兰皮罗吉），需在进口超市冷冻区或网购。

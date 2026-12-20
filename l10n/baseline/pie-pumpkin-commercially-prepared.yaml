@@ -1,0 +1,36 @@
+fdc_id: 172787
+slug: pie-pumpkin-commercially-prepared
+description: Pie, pumpkin, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pumpkin pie
+    - store-bought pumpkin pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery or dessert section of most supermarkets, especially
+      around the fall and holiday season.
+    - Available year-round in some stores in the frozen foods section.
+ja-JP:
+  name: パイ、パンプキン、市販品
+  aliases:
+    - パンプキンパイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では市販のパンプキンパイはあまり一般的でなく、オンライン購入が確実です。
+zh-CN:
+  name: 派，南瓜，商业成品
+  aliases:
+    - 南瓜派
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 南瓜派在国内不常见，可在进口超市或山姆会员店等处找到。
+    - 也可通过跨境电商平台购买。

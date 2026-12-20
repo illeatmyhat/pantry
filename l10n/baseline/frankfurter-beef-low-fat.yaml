@@ -1,0 +1,37 @@
+fdc_id: 167696
+slug: frankfurter-beef-low-fat
+description: Frankfurter, beef, low fat
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - low fat beef hot dogs
+    - beef franks
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated hot dog/sausage case near lunch meats.
+    - Look for 'reduced fat' or 'low fat' on the package.
+ja-JP:
+  name: フランクフルト、ビーフ、低脂肪
+  aliases:
+    - ビーフフランク
+    - 低脂肪フランクフルト
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉・ハムソーセージの冷蔵コーナーにあります。
+    - 低脂肪タイプは商品が限られるため、見つからない場合は通常のビーフフランクで代用できます。
+zh-CN:
+  name: 法兰克福肠，牛肉，低脂
+  aliases:
+    - 牛肉热狗肠
+    - 低脂法兰克福肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠/香肠区可以找到。
+    - 低脂款式较少，找不到时可用普通牛肉肠替代。

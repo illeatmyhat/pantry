@@ -1,0 +1,40 @@
+fdc_id: 169957
+slug: mung-beans-mature-seeds-sprouted-raw
+description: Mung beans, mature seeds, sprouted, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bean sprouts
+    - mung bean sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh mung bean sprouts in the produce section, often near other
+      fresh vegetables or tofu products.
+    - Soybean sprouts can substitute in most recipes, though they are larger and
+      crunchier.
+ja-JP:
+  name: 緑豆、完熟種子、もやし、生
+  aliases:
+    - 緑豆もやし
+    - もやし
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で年中手軽に購入できます。
+    - 大豆もやしで代用することもできますが、食感が異なります。
+zh-CN:
+  name: 绿豆，成熟种子，发芽，生
+  aliases:
+    - 绿豆芽
+    - 豆芽
+    - 豆芽菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，新鲜豆芽常见于散装或小袋包装。
+    - 黄豆芽可作为替代品，但口感更粗，豆腥味稍重。

@@ -1,0 +1,38 @@
+fdc_id: 169534
+slug: beef-round-top-round-separable-lean-and-fat-trimmed-to-1-8-fat-prime-raw
+description: Beef, round, top round, separable lean and fat, trimmed to 1/8" fat, prime, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top round steak
+    - top round roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Prime grade is uncommon at ordinary supermarkets; ask a butcher or order
+      online.
+    - Choice or Select grade top round is the everyday substitute.
+ja-JP:
+  name: 牛肉、ももブロック、内もも、赤身と脂身、脂身を1/8インチに整形、プライム等級、生
+  aliases:
+    - 内もも肉
+    - 牛もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - プライム等級の輸入牛は精肉専門店や輸入食材店、通販で扱う。
+    - 普通の和牛・国産牛のもも肉でも代用できる。
+zh-CN:
+  name: 牛肉、后腿、上后腿肉、瘦肉带肥、修整至1/8英寸脂肪、特级（Prime）、生
+  aliases:
+    - 牛后腿肉
+    - 上后腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 特级（Prime）进口牛肉多在进口超市或电商购买。
+    - 普通牛后腿肉可作日常替代。

@@ -1,0 +1,37 @@
+fdc_id: 172825
+slug: danish-pastry-fruit-unenriched-includes-apple-cinnamon-raisin-strawberry
+description: Danish pastry, fruit, unenriched (includes apple, cinnamon, raisin, strawberry)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fruit Danish
+    - Danish roll
+    - fruit pastry
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section, either fresh or packaged. Common fruit
+      fillings include apple, cinnamon-raisin, and strawberry.
+ja-JP:
+  name: デニッシュペストリー、フルーツ入り、強化なし（アップル、シナモン、レーズン、ストロベリーを含む）
+  aliases:
+    - フルーツデニッシュ
+    - デニッシュパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで購入できます。個包装の商品が多く流通しています。
+zh-CN:
+  name: 丹麦酥皮糕点，水果馅，非强化（包括苹果、肉桂、葡萄干、草莓）
+  aliases:
+    - 水果丹麦包
+    - 果馅牛角酥
+    - 丹麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包区可以找到，常见口味有苹果、肉桂葡萄干和草莓。

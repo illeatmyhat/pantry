@@ -1,0 +1,32 @@
+fdc_id: 174189
+slug: fish-cod-atlantic-canned-solids-and-liquid
+description: Fish, cod, Atlantic, canned, solids and liquid
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned cod
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - Canned cod is uncommon in the US; canned tuna or salmon are far easier to
+      find as substitutes.
+ja-JP:
+  name: 魚、タラ（マダラ）、大西洋産、缶詰、固形物および液汁
+  aliases:
+    - タラの缶詰
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - タラの缶詰は珍しく、輸入食品店などで探す必要があります。ツナ缶やサバ缶が入手しやすい代替品です。
+zh-CN:
+  name: 鱼，鳕鱼，大西洋，罐装，固形物及汤汁
+  aliases:
+    - 鳕鱼罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 鳕鱼罐头较少见，可在进口超市或网购寻找；金枪鱼罐头更易购买。

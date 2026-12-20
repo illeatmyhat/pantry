@@ -1,0 +1,38 @@
+fdc_id: 171887
+slug: cocoa-mix-nestle-rich-chocolate-hot-cocoa-mix
+description: Cocoa mix, NESTLE, Rich Chocolate Hot Cocoa Mix
+category: Beverages
+brand: NESTLE
+en-US:
+  aliases:
+    - hot cocoa mix
+    - hot chocolate mix
+    - instant cocoa
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the coffee and tea aisle, often near instant coffee and drink
+      mixes.
+ja-JP:
+  name: ココアミックス、ネスレ、リッチチョコレート・ホットココアミックス
+  aliases:
+    - ホットココア
+    - ミルクココア
+    - インスタントココア
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - コーヒー・紅茶コーナーやココア飲料の棚にあります。
+zh-CN:
+  name: 可可冲饮粉，雀巢，浓巧克力热可可冲饮粉
+  aliases:
+    - 热可可粉
+    - 冲饮可可粉
+    - 巧克力冲饮粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在冲饮品或咖啡茶饮货架可以找到。

@@ -1,0 +1,35 @@
+fdc_id: 172833
+slug: emu-ground-cooked-pan-broiled
+description: Emu, ground, cooked, pan-broiled
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ground emu
+    - emu burger meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold by specialty game/exotic meat suppliers or farm direct, rarely in
+      ordinary supermarkets.
+    - Often easiest to order frozen online.
+ja-JP:
+  name: エミュー、挽き肉、調理済み、フライパン焼き
+  aliases:
+    - エミューの挽き肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内ではほぼ流通せず、専門業者の通販で冷凍品を取り寄せるのが現実的です。
+zh-CN:
+  name: 鸸鹋肉、绞碎、煮熟、煎制
+  aliases:
+    - 鸸鹋肉馅
+    - 鸵鸟科肉糜
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本买不到，多通过电商或特种肉类供应商订购冷冻品。

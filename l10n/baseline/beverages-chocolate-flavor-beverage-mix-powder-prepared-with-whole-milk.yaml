@@ -1,0 +1,42 @@
+fdc_id: 171879
+slug: beverages-chocolate-flavor-beverage-mix-powder-prepared-with-whole-milk
+description: Beverages, chocolate-flavor beverage mix, powder, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate milk mix
+    - hot cocoa mix
+    - chocolate drink mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find powdered chocolate drink mixes in the beverage aisle near hot cocoa
+      and malted milk products.
+    - When prepared with whole milk as described, this is a cold or warm
+      chocolate-flavored milk drink.
+ja-JP:
+  name: 飲料、チョコレート風味飲料ミックス、粉末、全乳で調製したもの
+  aliases:
+    - ココアミックス
+    - チョコレートドリンクミックス
+    - チョコレートパウダー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 粉末ココアや飲料ミックスは飲料・ドリンクコーナーに置かれています。
+    - 全乳で溶かして温かくも冷たくも飲めます。
+zh-CN:
+  name: 饮料，巧克力味饮料粉，粉末，用全脂牛奶冲调
+  aliases:
+    - 巧克力冲调粉
+    - 可可粉饮料
+    - 巧克力奶粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冲调饮品货架可找到此类巧克力风味粉末。
+    - 按说明用全脂牛奶冲调即可饮用，冷热皆宜。

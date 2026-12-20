@@ -1,0 +1,36 @@
+fdc_id: 172254
+slug: babyfood-gerber-3rd-foods-apple-mango-and-kiwi
+description: Babyfood, GERBER, 3rd Foods, apple, mango and kiwi
+category: Baby Foods
+brand: GERBER
+en-US:
+  aliases:
+    - Gerber 3rd Foods apple mango kiwi
+    - baby food apple mango kiwi
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、ガーバー、3rd Foods、りんご・マンゴー・キウイ
+  aliases:
+    - ガーバー ベビーフード
+    - 果物ピューレ
+  errand:
+    store: online
+    section: baby
+  notes:
+    - ガーバーは日本の店頭では入手しにくく、輸入食品店やネット通販が確実です。
+    - 国産のりんごやマンゴーの離乳食ピューレで代用できます。
+zh-CN:
+  name: 婴儿食品，嘉宝（GERBER），第3阶段，苹果、芒果和猕猴桃
+  aliases:
+    - 嘉宝果泥
+    - 婴儿果泥
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 嘉宝进口产品多在跨境电商或进口超市购买。
+    - 可用国产婴儿水果泥替代。

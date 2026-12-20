@@ -1,0 +1,40 @@
+fdc_id: 168800
+slug: frostings-chocolate-creamy-dry-mix-prepared-with-butter
+description: Frostings, chocolate, creamy, dry mix, prepared with butter
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate frosting
+    - chocolate buttercream frosting
+    - chocolate cake frosting
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find dry frosting mix packets in the baking aisle; just add butter and
+      follow package directions.
+    - Store-bought ready-made frosting is also available in the same aisle if
+      you prefer to skip the mixing step.
+ja-JP:
+  name: フロスティング、チョコレート、クリーミー、ドライミックス、バターで調製済み
+  aliases:
+    - チョコレートフロスティング
+    - チョコレートクリームデコレーション
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで取り扱いがあります。
+    - 国内では既製品のチョコレートクリームやガナッシュで代用できる場合があります。
+zh-CN:
+  name: 糖霜，巧克力味，奶油型，干混合物，用黄油调制
+  aliases:
+    - 巧克力糖霜
+    - 巧克力裱花霜
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 国内烘焙专卖店或进口超市的烘焙原料区可能有售。
+    - 也可用可可粉、黄油和糖粉自行调配，或以市售巧克力奶油代替。

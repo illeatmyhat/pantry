@@ -1,0 +1,38 @@
+fdc_id: 174728
+slug: beef-new-zealand-imported-variety-meats-and-by-products-liver-cooked-boiled
+description: Beef, New Zealand, imported, variety meats and by-products liver,
+  cooked, boiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef liver
+    - calf liver
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh beef liver is sold at butcher counters and some supermarket meat
+      sections; New Zealand imported specifically may require a specialty or
+      online source.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、内臓類および副生物 レバー、調理済み、ゆで
+  aliases:
+    - 牛レバー
+    - ビーフレバー
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛レバーは精肉店や一部のスーパーの精肉コーナーで購入できます。
+    - ニュージーランド産の指定品は輸入食材店や通販が必要な場合があります。
+zh-CN:
+  name: 牛肉，新西兰，进口，杂碎及副产品 肝，烹制，水煮
+  aliases:
+    - 牛肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛肝可在菜市场或部分超市的鲜肉区购买。
+    - 新西兰进口的特定产品可能需要进口超市或网购。

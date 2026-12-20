@@ -1,0 +1,41 @@
+fdc_id: 171861
+slug: rolls-gluten-free-white-made-with-brown-rice-flour-tapioca-starch-and-potato-starch
+description: Rolls, gluten-free, white, made with brown rice flour, tapioca
+  starch, and potato starch
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free white rolls
+    - GF dinner rolls
+    - gluten-free rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the gluten-free or health food aisle, or sometimes near the
+      regular bread section; some stores keep them frozen.
+    - Standard supermarkets increasingly stock gluten-free rolls, but selection
+      is wider at natural food stores.
+ja-JP:
+  name: ロールパン・グルテンフリー・白・玄米粉、タピオカスターチ、ポテトスターチ使用
+  aliases:
+    - グルテンフリーロールパン
+    - 米粉ロール
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 自然食品店や輸入食品店のグルテンフリーコーナーで見つかることが多いです。
+    - 通常のスーパーでの取り扱いは限られているため、健康食品専門店やオンラインショップも利用するとよいでしょう。
+zh-CN:
+  name: 面包卷・无麸质・白・用糙米粉、木薯淀粉和马铃薯淀粉制作
+  aliases:
+    - 无麸质白面包卷
+    - 无麸质餐包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 通常在进口超市或健康食品店的无麸质专区可以找到。
+    - 也可通过跨境电商平台购买，普通超市较少有售。

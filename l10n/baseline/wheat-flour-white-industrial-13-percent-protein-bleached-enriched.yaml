@@ -1,0 +1,41 @@
+fdc_id: 168942
+slug: wheat-flour-white-industrial-13-percent-protein-bleached-enriched
+description: Wheat flour, white (industrial), 13% protein, bleached, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bread flour
+    - high-protein white flour
+    - bleached bread flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Sold in 5–50 lb bags in the baking aisle; look for flour labeled '13%
+      protein' or 'bread flour' (bleached, enriched).
+    - All-purpose flour (10–12% protein) is the closest common substitute,
+      though it yields slightly less gluten development.
+ja-JP:
+  name: 小麦粉、白色（業務用）、タンパク質13%、漂白、栄養強化
+  aliases:
+    - 強力粉
+    - 高タンパク小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - スーパーの製菓・製パン材料コーナーで強力粉として販売されています。漂白・栄養強化品は輸入品が多く、製菓材料専門店やオンラインでも入手可能です。
+    - 代替品として国産の強力粉（タンパク質11.5〜13%程度）が使えます。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量13%，漂白，营养强化
+  aliases:
+    - 高筋面粉
+    - 漂白高筋粉
+    - 面包粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市粮油区可购买到高筋面粉，蛋白质含量通常在12%–14%之间，与该产品接近。
+    - 漂白且营养强化的进口工业级产品可在进口超市或跨境电商平台购买。

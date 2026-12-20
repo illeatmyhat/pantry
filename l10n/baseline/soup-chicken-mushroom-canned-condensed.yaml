@@ -1,0 +1,40 @@
+fdc_id: 174522
+slug: soup-chicken-mushroom-canned-condensed
+description: Soup, chicken mushroom, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken mushroom soup
+    - condensed chicken mushroom soup
+    - canned chicken mushroom soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with one can of water or milk
+      before serving.
+    - Chicken cream of mushroom or chicken with mushrooms varieties are widely
+      available.
+ja-JP:
+  name: スープ、チキンマッシュルーム、缶詰、濃縮タイプ
+  aliases:
+    - チキンマッシュルームスープ缶
+    - 濃縮チキンきのこスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国内では同等品が少ないため、クリームオブマッシュルームスープ缶で代用できます。
+zh-CN:
+  name: 汤，鸡肉蘑菇味，罐装，浓缩型
+  aliases:
+    - 鸡肉蘑菇浓汤罐头
+    - 浓缩鸡肉蘑菇汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到同类进口罐装浓缩汤。
+    - 国内较少见，可用奶油蘑菇浓汤罐头代替。

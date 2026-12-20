@@ -1,0 +1,40 @@
+fdc_id: 171939
+slug: beverages-meal-supplement-drink-canned-peanut-flavor
+description: Beverages, Meal supplement drink, canned, peanut flavor
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - peanut meal replacement drink
+    - peanut nutritional shake
+    - peanut supplement beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for meal supplement or nutritional shake drinks in the
+      health/nutrition aisle or near protein shakes.
+    - Peanut flavor is uncommon; chocolate or vanilla are far more widely
+      available.
+ja-JP:
+  name: 飲料、栄養補助飲料、缶入り、ピーナッツ風味
+  aliases:
+    - 栄養補助ドリンク（ピーナッツ）
+    - ミールサプリメント缶飲料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ピーナッツ風味の栄養補助缶飲料は日本では一般的でなく、輸入食品店やオンラインでの購入が現実的です。
+    - バニラやコーヒー風味の栄養補助ドリンクは国内でも一部スーパーで購入できます。
+zh-CN:
+  name: 饮料、餐食补充饮料、罐装、花生口味
+  aliases:
+    - 花生味营养代餐饮料
+    - 花生味代餐罐装饮品
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 花生口味的罐装代餐补充饮料在国内较为少见，可在进口超市或跨境电商平台购买。
+    - 香草或巧克力口味的代餐饮料在大型超市更易找到。

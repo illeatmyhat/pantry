@@ -1,0 +1,40 @@
+fdc_id: 170154
+slug: seeds-sunflower-seed-kernels-toasted-without-salt
+description: Seeds, sunflower seed kernels, toasted, without salt
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - toasted sunflower seeds
+    - roasted sunflower kernels
+    - sunflower seed kernels
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack or nut aisle; also common in the bulk foods
+      section.
+    - Salted roasted varieties are widely available; unsalted versions may
+      require checking health-food or bulk sections.
+ja-JP:
+  name: ひまわりの種（種子）、トースト済み、塩なし
+  aliases:
+    - ひまわりの種
+    - サンフラワーシード
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 製菓材料コーナーやナッツ・種子コーナーで見つかります。
+    - 無塩タイプは健康食品売り場や輸入食品店に多い場合があります。
+zh-CN:
+  name: 葵花籽仁，烘烤，无盐
+  aliases:
+    - 烤葵花籽仁
+    - 熟葵花籽
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果干果区通常有售，也可在散装食品区找到。
+    - 无盐款相对少见，可在健康食品专区或网购选购。

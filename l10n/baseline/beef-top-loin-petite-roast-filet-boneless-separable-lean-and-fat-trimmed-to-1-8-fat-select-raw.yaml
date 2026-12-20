@@ -1,0 +1,39 @@
+fdc_id: 173067
+slug: beef-top-loin-petite-roast-filet-boneless-separable-lean-and-fat-trimmed-to-1-8-fat-select-raw
+description: Beef, top loin petite roast/filet, boneless, separable lean and
+  fat, trimmed to 1/8" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top loin petite roast
+    - strip loin filet
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found with the beef cuts; this is a boneless strip loin roast, similar to
+      a New York strip.
+    - A butcher counter can cut it to size if not pre-packaged.
+ja-JP:
+  name: 牛肉、トップロイン（プチロースト／フィレ）、骨なし、赤身と脂身、脂肪1/8インチにトリミング、セレクト、生
+  aliases:
+    - 牛ロース肉
+    - サーロイン
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで牛ロース（サーロイン）のかたまり肉として販売されています。
+    - かたまり肉は精肉店や輸入食材店で取り寄せられる場合があります。
+zh-CN:
+  name: 牛肉，上腰肉小烤肉块/里脊，去骨，瘦肉与肥肉，修整至1/8英寸脂肪，精选级，生
+  aliases:
+    - 西冷牛排
+    - 牛上腰肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可找到，是西冷（前腰脊）部位的整块牛肉。
+    - 大型超市或进口超市的肉柜更易买到整块烤用牛肉。

@@ -1,0 +1,38 @@
+fdc_id: 174234
+slug: fish-ling-cooked-dry-heat
+description: Fish, ling, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - ling
+    - ling fish
+    - ling cod
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ling is a lean white-fleshed fish sold at full-service seafood counters;
+      cod or haddock are easy substitutes.
+    - Often only available fresh at fishmongers or by special order.
+ja-JP:
+  name: 魚、リング(ヨーロッパアナゴ科の白身魚)、調理済み、乾熱調理
+  aliases:
+    - リング
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 日本ではあまり流通していない白身魚で、輸入食材店や鮮魚専門店を当たる必要があります。
+    - タラなど他の白身魚で代用できます。
+zh-CN:
+  name: 鱼，鳕鳗（魣鳕），熟，干热烹制
+  aliases:
+    - 鳕鳗
+    - 魣鳕
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 这种白肉海鱼在国内不常见，可到进口超市或海鲜专卖店寻找。
+    - 可用鳕鱼或其他白肉鱼代替。

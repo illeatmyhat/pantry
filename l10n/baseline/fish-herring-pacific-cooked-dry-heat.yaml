@@ -1,0 +1,37 @@
+fdc_id: 174233
+slug: fish-herring-pacific-cooked-dry-heat
+description: Fish, herring, Pacific, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Pacific herring
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh Pacific herring is uncommon at ordinary supermarkets; check a
+      fishmonger or Asian market.
+    - Atlantic herring or sardines are reasonable substitutes.
+ja-JP:
+  name: 魚、ニシン、太平洋産、調理済み、乾熱調理
+  aliases:
+    - ニシン
+    - 太平洋ニシン
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで旬の時期に入手しやすい。
+    - 入手できない場合は塩漬けや干物のニシンでも代用可。
+zh-CN:
+  name: 鱼，鲱鱼，太平洋，烹制，干热法
+  aliases:
+    - 太平洋鲱鱼
+    - 鲱鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 普通超市较少见鲜鲱鱼，可到海鲜市场或进口超市寻找。
+    - 可用沙丁鱼等小型海鱼替代。

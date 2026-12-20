@@ -1,0 +1,42 @@
+fdc_id: 175027
+slug: rolls-dinner-egg
+description: Rolls, dinner, egg
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - egg dinner rolls
+    - dinner rolls
+    - egg rolls (bread)
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery or bread aisle; packaged versions are also common
+      in the bread section.
+    - They are slightly richer and more tender than standard dinner rolls due to
+      the egg content.
+ja-JP:
+  name: ロール、ディナー、エッグ（卵入りディナーロール）
+  aliases:
+    - エッグロール（パン）
+    - ディナーロール
+    - 卵入りロールパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやインストアベーカリーで見つかります。
+    - 卵入りで風味豊かでしっとりとした食感が特徴です。
+zh-CN:
+  name: 面包卷，餐包，鸡蛋
+  aliases:
+    - 鸡蛋餐包
+    - 蛋奶卷
+    - 鸡蛋小面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架可以找到。
+    - 加入鸡蛋的餐包口感更柔软细腻，风味更丰富。

@@ -1,0 +1,38 @@
+fdc_id: 168428
+slug: lentils-sprouted-cooked-stir-fried-without-salt
+description: Lentils, sprouted, cooked, stir-fried, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sprouted lentils
+    - lentil sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for lentil sprouts in the produce section near other sprouts and
+      microgreens; you can also sprout dry lentils at home in a few days.
+    - If unavailable, mung bean sprouts are a common substitute in stir-fries.
+ja-JP:
+  name: レンズ豆、発芽、調理済み、炒め、食塩不使用
+  aliases:
+    - レンズ豆もやし
+    - 発芽レンズ豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 発芽レンズ豆は一般的なスーパーではあまり見かけないため、自然食品店や輸入食材店をお探しください。
+    - 自宅でレンズ豆を水に浸して数日で発芽させることもできます。
+zh-CN:
+  name: 小扁豆，发芽，熟制，翻炒，不加盐
+  aliases:
+    - 扁豆芽
+    - 发芽小扁豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 发芽小扁豆在普通超市较少见，可在有机食品店或进口超市的蔬菜区寻找。
+    - 也可在家将干小扁豆泡水后自行发芽，数日即可食用。

@@ -1,0 +1,38 @@
+fdc_id: 169925
+slug: tangerine-juice-raw
+description: Tangerine juice, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - tangerine juice
+    - fresh-squeezed tangerine juice
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find bottled tangerine juice in the refrigerated juice section; fresh
+      tangerines for juicing are in the produce aisle.
+    - Mandarin orange juice or clementine juice can substitute in most recipes.
+ja-JP:
+  name: タンジェリンジュース、生搾り
+  aliases:
+    - タンジェリンジュース
+    - みかんジュース（生）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーまたは青果コーナーで販売されています。
+    - 温州みかんのフレッシュジュースで代用できます。
+zh-CN:
+  name: 橘子汁，鲜榨
+  aliases:
+    - 橘子汁
+    - 鲜榨橘汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 超市饮料区可购买瓶装橘子汁，鲜榨可在水果区选购新鲜橘子。
+    - 可用砂糖橘汁或芦柑汁代替。

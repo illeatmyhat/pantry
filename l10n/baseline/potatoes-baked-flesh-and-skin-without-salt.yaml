@@ -1,0 +1,40 @@
+fdc_id: 170093
+slug: potatoes-baked-flesh-and-skin-without-salt
+description: Potatoes, baked, flesh and skin, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato
+    - jacket potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Idaho potatoes from the produce section and bake at home —
+      no special preparation needed.
+    - Any starchy potato variety works; russets are the classic choice for
+      baking.
+ja-JP:
+  name: じゃがいも、ベイクド（皮付き・果肉含む）、塩なし
+  aliases:
+    - ベイクドポテト
+    - 焼きじゃがいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを購入し、オーブンで丸ごと焼いて作ります。
+    - 男爵いもやメークインが一般的に入手しやすい品種です。
+zh-CN:
+  name: 土豆，烤制，含皮和肉，不加盐
+  aliases:
+    - 烤土豆
+    - 烤马铃薯
+    - 烤洋芋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买土豆，自行在家烤制即可。
+    - 推荐选用淀粉含量较高的黄心土豆或普通圆土豆，口感更佳。

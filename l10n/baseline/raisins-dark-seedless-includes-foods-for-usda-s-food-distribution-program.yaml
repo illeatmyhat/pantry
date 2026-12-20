@@ -1,0 +1,41 @@
+fdc_id: 168165
+slug: raisins-dark-seedless-includes-foods-for-usda-s-food-distribution-program
+description: Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dark raisins
+    - seedless raisins
+    - raisins
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find them in the snack or dried fruit aisle; also stocked in the baking
+      section of most supermarkets.
+    - Golden raisins or Zante currants can substitute in many recipes.
+ja-JP:
+  name: レーズン、ダーク、種なし
+  aliases:
+    - レーズン
+    - 干しブドウ
+    - ダークレーズン
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの製菓・乾物コーナーで購入できます。
+    - ゴールデンレーズンで代用可能です。
+zh-CN:
+  name: 葡萄干，深色，无核
+  aliases:
+    - 葡萄干
+    - 无核葡萄干
+    - 黑葡萄干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或零食区均可找到。
+    - 可用金黄色葡萄干或其他无核葡萄干代替。

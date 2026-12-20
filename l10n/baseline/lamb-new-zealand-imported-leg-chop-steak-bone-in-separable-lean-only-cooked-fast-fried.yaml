@@ -1,0 +1,37 @@
+fdc_id: 174459
+slug: lamb-new-zealand-imported-leg-chop-steak-bone-in-separable-lean-only-cooked-fast-fried
+description: Lamb, New Zealand, imported, leg chop/steak, bone-in, separable
+  lean only, cooked, fast fried
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb leg steak
+    - lamb leg chop
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported New Zealand lamb leg steaks are sold at well-stocked supermarkets
+      or butcher shops; ask the butcher to cut bone-in leg steaks if not
+      displayed.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、もも肉のチョップ／ステーキ、骨付き、赤身のみ、加熱調理済み、強火で短時間焼き
+  aliases:
+    - ラムステーキ
+    - ニュージーランド産ラム
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は大型スーパーや精肉専門店、輸入食材店で扱う。骨付きもも肉は冷凍で売られていることが多い。
+zh-CN:
+  name: 羊肉，新西兰，进口，腿排／腿扒，带骨，仅瘦肉部分，烹制，急火快煎
+  aliases:
+    - 羊腿排
+    - 新西兰羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉多见于大型超市、进口超市或会员店的冷冻或冷鲜肉区。

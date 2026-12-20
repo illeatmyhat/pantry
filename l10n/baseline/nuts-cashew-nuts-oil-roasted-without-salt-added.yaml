@@ -1,0 +1,40 @@
+fdc_id: 170572
+slug: nuts-cashew-nuts-oil-roasted-without-salt-added
+description: Nuts, cashew nuts, oil roasted, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - cashews
+    - roasted cashews
+    - unsalted cashews
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nuts aisle; look for cans or resealable bags labeled
+      'no salt added' or 'unsalted'.
+    - Salted oil-roasted cashews are far more common — check the label carefully
+      if you need the unsalted variety.
+ja-JP:
+  name: ナッツ、カシューナッツ、油で炒り焼き、食塩不使用
+  aliases:
+    - カシューナッツ
+    - 素焼きカシュー（無塩）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのおつまみ・ナッツ売り場で購入できます。無塩タイプは健康食品コーナーにある場合もあります。
+    - 有塩タイプが多いため、パッケージの「食塩不使用」表示を確認してください。
+zh-CN:
+  name: 坚果，腰果，油炸烤制，未添加食盐
+  aliases:
+    - 腰果
+    - 无盐腰果
+    - 油炸腰果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果货架均可找到，注意选择标注

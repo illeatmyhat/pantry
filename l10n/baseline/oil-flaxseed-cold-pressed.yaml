@@ -1,0 +1,38 @@
+fdc_id: 167702
+slug: oil-flaxseed-cold-pressed
+description: Oil, flaxseed, cold pressed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - flaxseed oil
+    - linseed oil
+    - flax oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the natural foods or cooking oils aisle, often refrigerated after
+      opening. Look for cold-pressed varieties near other specialty oils.
+ja-JP:
+  name: 油、亜麻仁、コールドプレス
+  aliases:
+    - 亜麻仁油
+    - フラックスシードオイル
+    - フラックス油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 自然食品コーナーや食用油売り場で見つかります。開封後は冷蔵保存が必要なものが多いです。
+zh-CN:
+  name: 油，亚麻籽，冷压榨
+  aliases:
+    - 亚麻籽油
+    - 胡麻油
+    - 冷压亚麻油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在大型超市的食用油区可以找到冷压亚麻籽油。开封后建议冷藏保存，保质期较短。

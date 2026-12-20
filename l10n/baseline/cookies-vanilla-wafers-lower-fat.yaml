@@ -1,0 +1,39 @@
+fdc_id: 174973
+slug: cookies-vanilla-wafers-lower-fat
+description: Cookies, vanilla wafers, lower fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - vanilla wafers
+    - reduced fat vanilla wafers
+    - low fat vanilla wafers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of most supermarkets.
+    - A common substitute for full-fat vanilla wafers in recipes like banana
+      pudding.
+ja-JP:
+  name: クッキー、バニラウエハース、低脂肪
+  aliases:
+    - バニラウエハース
+    - 低脂肪バニラウエハース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルスーパーで取り扱いがあります。
+    - 国内のバニラウエハース系のお菓子で代用できる場合もあります。
+zh-CN:
+  name: 饼干，香草威化饼，低脂
+  aliases:
+    - 香草威化饼干
+    - 低脂香草威化
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的饼干零食区可以找到。
+    - 可作为普通香草威化饼干的低脂替代品，常用于甜点制作。

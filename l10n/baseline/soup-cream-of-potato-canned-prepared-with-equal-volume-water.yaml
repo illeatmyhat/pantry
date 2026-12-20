@@ -1,0 +1,36 @@
+fdc_id: 172917
+slug: soup-cream-of-potato-canned-prepared-with-equal-volume-water
+description: Soup, cream of potato, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of potato soup
+    - potato soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add water or milk to prepare.
+    - Cream of mushroom or cream of celery soup can substitute in most recipes.
+ja-JP:
+  name: スープ、ポテトクリームスープ、缶詰、同量の水で調製したもの
+  aliases:
+    - ポテトクリームスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや缶詰コーナーで見つかることがあります。
+    - 国内ではクノールなどのインスタントポテージュで代用できます。
+zh-CN:
+  name: 汤，奶油土豆汤，罐装，加等量水调制
+  aliases:
+    - 奶油土豆汤
+    - 土豆浓汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到进口款，也可在跨境电商平台购买。
+    - 可用速溶土豆浓汤粉代替。

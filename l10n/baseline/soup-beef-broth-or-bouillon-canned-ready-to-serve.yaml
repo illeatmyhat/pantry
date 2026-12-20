@@ -1,0 +1,41 @@
+fdc_id: 171538
+slug: soup-beef-broth-or-bouillon-canned-ready-to-serve
+description: Soup, beef broth or bouillon canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef broth
+    - beef bouillon
+    - beef stock
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups and broths aisle; also available in cartons near
+      the same section.
+    - Low-sodium and organic varieties are widely available at most supermarkets.
+ja-JP:
+  name: スープ、牛肉ブロスまたはブイヨン、缶詰、そのまま使用可能
+  aliases:
+    - ビーフブロス
+    - 牛肉ブイヨン
+    - ビーフスープストック
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーや洋風スープ売り場で見つかります。
+    - 顆粒や固形のビーフブイヨンで代用することもできます。
+zh-CN:
+  name: 汤，牛肉清汤或牛肉高汤，罐装，即食
+  aliases:
+    - 牛肉清汤
+    - 牛肉高汤
+    - 牛骨汤罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，部分大型超市也有利乐包装的牛肉高汤。
+    - 也可用牛肉浓汤宝（固体或颗粒状）加水溶解代替。

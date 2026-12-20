@@ -1,0 +1,38 @@
+fdc_id: 168779
+slug: puddings-chocolate-dry-mix-instant
+description: Puddings, chocolate, dry mix, instant
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - instant chocolate pudding mix
+    - chocolate pudding mix
+    - instant pudding
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry pudding and gelatin mixes.
+    - Can be used in recipes as a flavor booster in cakes and cookies.
+ja-JP:
+  name: プディング、チョコレート、乾燥ミックス、インスタント
+  aliases:
+    - チョコレートプリンの素
+    - インスタントプリンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - 日本では板チョコや市販のプリンミックスで代用できることがあります。
+zh-CN:
+  name: 布丁，巧克力，干混合料，速溶
+  aliases:
+    - 速溶巧克力布丁粉
+    - 巧克力布丁预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区可以找到，部分大型超市或进口超市有售。
+    - 也可在网上购物平台购买到进口品牌的速溶布丁粉。

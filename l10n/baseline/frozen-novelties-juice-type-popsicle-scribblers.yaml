@@ -1,0 +1,36 @@
+fdc_id: 170255
+slug: frozen-novelties-juice-type-popsicle-scribblers
+description: Frozen novelties, juice type, POPSICLE SCRIBBLERS
+category: Sweets
+brand: Popsicle
+en-US:
+  aliases:
+    - juice popsicles
+    - freezer pops
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen treats aisle near ice cream.
+ja-JP:
+  name: 冷凍菓子、ジュースタイプ、ポプシクル スクリブラーズ
+  aliases:
+    - アイスキャンディー
+    - 氷菓
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリーム売り場の冷凍ケースにあります。
+    - この特定ブランドは日本では入手しにくく、同種のジュース系アイスバーで代用できます。
+zh-CN:
+  name: 冷冻甜食，果汁型，Popsicle Scribblers 冰棍
+  aliases:
+    - 果汁冰棍
+    - 冰棒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋柜台可找到。
+    - 该具体品牌在国内不常见，可用同类果汁冰棍替代。

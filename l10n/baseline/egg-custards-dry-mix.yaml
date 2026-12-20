@@ -1,0 +1,38 @@
+fdc_id: 168772
+slug: egg-custards-dry-mix
+description: Egg custards, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - custard powder
+    - custard mix
+    - egg custard mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle alongside pudding and gelatin mixes.
+    - Bird's custard powder is a widely available option if egg-based mixes are
+      hard to find.
+ja-JP:
+  name: エッグカスタード、ドライミックス
+  aliases:
+    - カスタードパウダー
+    - カスタードミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーやプリンの素の近くで見つかることが多いです。
+zh-CN:
+  name: 蛋奶冻干粉混合物
+  aliases:
+    - 卡仕达粉
+    - 吉士粉
+    - 蛋奶糕粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区可以找到，常见于大型超市的布丁粉或果冻粉附近。

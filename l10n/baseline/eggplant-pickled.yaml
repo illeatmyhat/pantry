@@ -1,0 +1,42 @@
+fdc_id: 169892
+slug: eggplant-pickled
+description: Eggplant, pickled
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pickled eggplant
+    - marinated eggplant
+    - eggplant pickles
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - Look for it at Italian, Middle Eastern, or Asian specialty grocery stores
+      in the condiment or pickled goods aisle.
+    - Pickled roasted red peppers or other marinated vegetables can serve as a
+      substitute in antipasto-style dishes.
+ja-JP:
+  name: ナス、漬物
+  aliases:
+    - なすの漬物
+    - 茄子の漬け物
+    - ピクルスなす
+  errand:
+    store: primary
+    section: pickles_surimi
+  notes:
+    - スーパーの漬物コーナーで購入できます。
+    - 浅漬けやぬか漬けのナスが一般的です。
+zh-CN:
+  name: 茄子，腌制
+  aliases:
+    - 腌茄子
+    - 泡茄子
+    - 酱茄子
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市的腌制品或酱菜区可以找到。
+    - 也可以在调味品区寻找瓶装腌茄子产品。

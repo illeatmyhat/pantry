@@ -1,0 +1,38 @@
+fdc_id: 172770
+slug: muffins-wheat-bran-dry-mix
+description: Muffins, wheat bran, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat bran muffin mix
+    - bran muffin mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle alongside other boxed muffin mixes.
+    - All-bran or oat bran muffin mixes can substitute if wheat bran–specific
+      mixes are unavailable.
+ja-JP:
+  name: マフィン、小麦ふすま、ドライミックス
+  aliases:
+    - ふすまマフィンミックス
+    - ブランマフィンの素
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 国内では小麦ブランマフィンミックスの入手が難しいため、オートブランミックスで代用できます。
+zh-CN:
+  name: 松饼，小麦麸皮，干混合粉
+  aliases:
+    - 麦麸松饼预拌粉
+    - 麸皮玛芬混合粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 普通超市较少见，可在进口超市或网购平台购买。
+    - 如无法找到小麦麸皮专用预拌粉，可用燕麦麸预拌粉代替。

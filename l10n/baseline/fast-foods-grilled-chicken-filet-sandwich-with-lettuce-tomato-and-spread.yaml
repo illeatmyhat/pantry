@@ -1,0 +1,25 @@
+fdc_id: 170368
+slug: fast-foods-grilled-chicken-filet-sandwich-with-lettuce-tomato-and-spread
+description: Fast Foods, grilled chicken filet sandwich, with lettuce, tomato and spread
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - grilled chicken sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、グリルドチキンフィレサンドイッチ、レタス・トマト・スプレッド入り
+  aliases:
+    - グリルチキンサンド
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐、烤鸡柳三明治、含生菜、番茄和酱料
+  aliases:
+    - 烤鸡肉三明治
+  errand: null
+  notes:
+    - 这是快餐店的菜单产品，超市不销售。

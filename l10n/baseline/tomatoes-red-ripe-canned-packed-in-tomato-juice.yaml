@@ -1,0 +1,40 @@
+fdc_id: 170051
+slug: tomatoes-red-ripe-canned-packed-in-tomato-juice
+description: Tomatoes, red, ripe, canned, packed in tomato juice
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomatoes
+    - whole peeled tomatoes
+    - canned whole tomatoes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle alongside other canned tomato products.
+    - Diced or crushed canned tomatoes make a convenient substitute if whole
+      tomatoes aren't available.
+ja-JP:
+  name: トマト、赤、熟成、缶詰、トマトジュース漬け
+  aliases:
+    - ホールトマト缶
+    - 缶詰トマト
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - カットトマト缶やトマト缶（ダイスト）でも代用可能です。
+zh-CN:
+  name: 番茄，红色，成熟，罐装，浸于番茄汁中
+  aliases:
+    - 罐装番茄
+    - 整番茄罐头
+    - 去皮整番茄
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，通常与其他番茄制品放在一起。
+    - 如买不到整粒番茄罐头，可用切丁或碎番茄罐头代替。

@@ -1,0 +1,37 @@
+fdc_id: 171711
+slug: blueberries-raw
+description: Blueberries, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - blueberries
+    - fresh blueberries
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets; peak season is late spring
+      through summer.
+    - Frozen blueberries are a good off-season substitute and found in the
+      frozen aisle.
+ja-JP:
+  name: ブルーベリー、生
+  aliases:
+    - ブルーベリー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで購入できます。旬は夏季ですが、冷凍品は年間を通じて冷凍食品コーナーで入手可能です。
+zh-CN:
+  name: 蓝莓，新鲜
+  aliases:
+    - 蓝莓
+    - 新鲜蓝莓
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市水果区常年有售，夏季为旺季，品质最佳。
+    - 非当季时可在冷冻区购买冷冻蓝莓代替。

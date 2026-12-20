@@ -1,0 +1,38 @@
+fdc_id: 174228
+slug: fish-bass-striped-cooked-dry-heat
+description: Fish, bass, striped, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - striped bass
+    - striper
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole or filleted striped bass at the seafood counter or
+      fishmonger; not always stocked at ordinary supermarkets.
+    - Black sea bass or branzino make reasonable substitutes.
+ja-JP:
+  name: 魚、バス、ストライプドバス（シマスズキ）、調理済み、乾熱
+  aliases:
+    - シマスズキ
+    - ストライプドバス
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - シマスズキは入手しにくく、鮮魚店や輸入食材店で探すとよい。
+    - スズキ（シーバス）で代用できる。
+zh-CN:
+  name: 鱼，鲈鱼，条纹鲈鱼，烹制，干热
+  aliases:
+    - 条纹鲈鱼
+    - 条斑鲈
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 条纹鲈鱼较少见，可在水产专门店或进口超市寻找。
+    - 可用普通鲈鱼或海鲈替代。

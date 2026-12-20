@@ -1,0 +1,36 @@
+fdc_id: 170911
+slug: ice-cream-lowfat-no-sugar-added-cone-added-peanuts-and-chocolate-sauce
+description: Ice cream, lowfat, no sugar added, cone, added peanuts and chocolate sauce
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low-fat no-sugar-added ice cream cone
+    - sugar-free ice cream cone with peanuts and chocolate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen novelties or low-fat/sugar-free ice cream section.
+    - Often sold as individually wrapped cones in multi-packs.
+ja-JP:
+  name: アイスクリーム、低脂肪、砂糖不使用、コーン、ピーナッツとチョコレートソース添え
+  aliases:
+    - 低脂肪シュガーフリーアイスコーン
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリーム売り場で砂糖不使用コーナーを探してください。
+    - 輸入品や特定ブランドは見つかりにくい場合があります。
+zh-CN:
+  name: 冰淇淋，低脂，无糖，甜筒，含花生和巧克力酱
+  aliases:
+    - 低脂无糖冰淇淋甜筒
+    - 无糖脆皮甜筒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋货架查找无糖或低脂系列。
+    - 此类产品在国内部分超市可能品种较少，进口超市选择更多。

@@ -1,0 +1,37 @@
+fdc_id: 168419
+slug: jute-potherb-raw
+description: Jute, potherb, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - jute leaves
+    - molokhia
+    - mallow leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen jute leaves at Middle Eastern, African, or Asian
+      grocery stores.
+    - Dried or frozen versions are more commonly available than fresh in the US.
+ja-JP:
+  name: ジュート（シマツナソ）、葉野菜、生
+  aliases:
+    - モロヘイヤ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで夏季を中心に販売されています。冷凍品も取り扱う店舗があります。
+zh-CN:
+  name: 黄麻嫩叶，蔬菜用，生
+  aliases:
+    - 摩洛哈叶
+    - 麻叶
+    - 黄麻叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在中东食品专卖店或进口超市的蔬菜区找到，冷冻品相对更易购得。

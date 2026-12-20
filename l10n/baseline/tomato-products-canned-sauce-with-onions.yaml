@@ -1,0 +1,38 @@
+fdc_id: 170056
+slug: tomato-products-canned-sauce-with-onions
+description: Tomato products, canned, sauce, with onions
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato sauce with onions
+    - tomato sauce with onions
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned tomato aisle alongside pasta sauces and plain tomato
+      sauce.
+    - If you can't find this specific variety, plain tomato sauce plus fresh or
+      sautéed onions is an easy substitute.
+ja-JP:
+  name: トマト加工品、缶詰、ソース、玉ねぎ入り
+  aliases:
+    - オニオン入りトマトソース缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト加工品売り場で見つかります。
+    - 見当たらない場合は、プレーンのトマトソース缶に炒め玉ねぎを加えると代用できます。
+zh-CN:
+  name: 番茄制品，罐装，酱，含洋葱
+  aliases:
+    - 洋葱番茄酱罐头
+    - 含洋葱番茄酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区的番茄制品货架上可以找到。
+    - 若买不到，可用普通番茄酱加炒洋葱代替。

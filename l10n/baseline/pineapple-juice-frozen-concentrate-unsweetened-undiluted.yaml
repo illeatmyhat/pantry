@@ -1,0 +1,37 @@
+fdc_id: 169948
+slug: pineapple-juice-frozen-concentrate-unsweetened-undiluted
+description: Pineapple juice, frozen concentrate, unsweetened, undiluted
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen pineapple juice concentrate
+    - pineapple juice concentrate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen juice aisle alongside other fruit juice concentrates.
+    - Mix with water per label directions; shelf-stable concentrate is also
+      available in cans if the frozen version is hard to find.
+ja-JP:
+  name: パイナップルジュース、冷凍濃縮、無糖、希釈前
+  aliases:
+    - パイナップルジュース濃縮還元（冷凍）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで取り扱いがある場合があります。
+    - 缶入りのパイナップルジュースや紙パック入りで代用できます。
+zh-CN:
+  name: 菠萝汁，冷冻浓缩，无糖，未稀释
+  aliases:
+    - 冷冻菠萝汁浓缩液
+    - 菠萝浓缩果汁（冷冻）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般超市较少见，可在进口超市或会员制超市的冷冻区寻找。
+    - 可用利乐包装的菠萝汁或罐装菠萝汁代替。

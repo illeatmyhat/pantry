@@ -1,0 +1,37 @@
+fdc_id: 167787
+slug: pomegranate-juice-bottled
+description: Pomegranate juice, bottled
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pomegranate juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the juice aisle alongside other bottled fruit juices.
+    - 100% pomegranate juice is widely available; look for blends if pure juice
+      is hard to find.
+ja-JP:
+  name: ザクロジュース、瓶入り
+  aliases:
+    - ポメグラネートジュース
+    - ざくろジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュースコーナーで瓶入りのものが購入できます。
+    - 輸入食品店や大型スーパーでも取り扱いがあります。
+zh-CN:
+  name: 石榴汁，瓶装
+  aliases:
+    - 石榴汁
+    - 石榴果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可以找到瓶装石榴汁。
+    - 部分超市果汁区也有100%纯石榴汁出售。

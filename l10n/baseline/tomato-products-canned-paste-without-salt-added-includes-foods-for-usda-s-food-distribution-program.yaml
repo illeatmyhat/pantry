@@ -1,0 +1,39 @@
+fdc_id: 170459
+slug: tomato-products-canned-paste-without-salt-added-includes-foods-for-usda-s-food-distribution-program
+description: Tomato products, canned, paste, without salt added (Includes foods
+  for USDA's Food Distribution Program)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tomato paste
+    - no-salt-added tomato paste
+    - unsalted tomato paste
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned tomatoes aisle alongside regular tomato paste; look
+      for 'no salt added' on the label.
+    - Regular tomato paste can substitute if sodium content is not a concern.
+ja-JP:
+  name: トマト加工品、缶詰、ペースト、食塩無添加（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - トマトペースト
+    - 無塩トマトペースト
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト加工品売り場で見つかります。無塩タイプは取り扱いが少ない場合があり、輸入食品店やネットでも入手可能です。
+    - 塩分が気にならない場合は通常のトマトペーストで代用できます。
+zh-CN:
+  name: 番茄制品，罐装，番茄酱，不加盐（包括美国农业部食品分发计划食品）
+  aliases:
+    - 无盐番茄酱
+    - 番茄浓缩酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄制品货架上寻找，注意选择标注

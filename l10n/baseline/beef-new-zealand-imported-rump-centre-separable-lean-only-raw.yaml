@@ -1,0 +1,38 @@
+fdc_id: 174749
+slug: beef-new-zealand-imported-rump-centre-separable-lean-only-raw
+description: Beef, New Zealand, imported, rump centre, separable lean only, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - New Zealand rump steak
+    - imported beef rump
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported New Zealand beef rump is uncommon in ordinary US supermarkets;
+      check a butcher or specialty grocer.
+    - Domestic rump roast or top round is a close substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ランプ中心部、赤身のみ、生
+  aliases:
+    - ニュージーランド産牛ランプ
+    - 輸入牛ランプ肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入のニュージーランド産牛ランプは輸入食材店や精肉専門店で扱われることが多いです。
+    - 国産や豪州産のランプ肉でも代用できます。
+zh-CN:
+  name: 牛肉、新西兰、进口、臀肉中心部位、仅瘦肉、生
+  aliases:
+    - 新西兰进口牛臀肉
+    - 进口牛后腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰牛臀肉多见于进口超市或精品肉店，普通超市少有。
+    - 可用国产或澳洲牛臀肉替代。

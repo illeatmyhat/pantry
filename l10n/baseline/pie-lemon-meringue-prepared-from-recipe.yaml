@@ -1,0 +1,36 @@
+fdc_id: 175018
+slug: pie-lemon-meringue-prepared-from-recipe
+description: Pie, lemon meringue, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - lemon meringue pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it in the bakery section of most supermarkets, or bake from scratch
+      using lemon curd, meringue, and a pastry shell.
+    - Frozen lemon meringue pie is available in the frozen desserts aisle as a
+      convenient alternative.
+ja-JP:
+  name: パイ、レモンメレンゲ、レシピから手作り
+  aliases:
+    - レモンメレンゲパイ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本のスーパーではあまり見かけないため、製菓材料店や輸入食品店、デパ地下のパティスリーで探すか、手作りするのが一般的です。
+zh-CN:
+  name: 派，柠檬蛋白霜，按食谱自制
+  aliases:
+    - 柠檬蛋白霜派
+    - 柠檬派
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内大型超市烘焙区偶有售卖，但更常见于西式甜品店或进口超市。
+    - 也可在家按食谱自制，主要原料为柠檬凝乳、蛋白霜和派皮。

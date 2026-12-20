@@ -1,0 +1,41 @@
+fdc_id: 172454
+slug: hummus-home-prepared
+description: Hummus, home prepared
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - hummus
+    - homemade hummus
+    - chickpea dip
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Store-bought hummus is widely available in the refrigerated deli or
+      produce section; look for plain varieties as the closest match to
+      home-prepared.
+    - To make your own, you'll need canned or dried chickpeas, tahini, lemon
+      juice, and garlic.
+ja-JP:
+  name: フムス、家庭で調理したもの
+  aliases:
+    - フムス
+    - ひよこ豆のペースト
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 市販のフムスは輸入食品コーナーや大型スーパーの国際食品売り場で見つかることがあります。
+    - 手作りする場合はひよこ豆・練りごま（タヒニ）・レモン汁・にんにくが必要です。
+zh-CN:
+  name: 鹰嘴豆泥，家庭自制
+  aliases:
+    - 鹰嘴豆泥
+    - 胡姆斯
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自制鹰嘴豆泥需要鹰嘴豆、芝麻酱、柠檬汁和大蒜，普通超市可购买到鹰嘴豆。
+    - 成品鹰嘴豆泥可在进口超市或跨境电商平台找到。

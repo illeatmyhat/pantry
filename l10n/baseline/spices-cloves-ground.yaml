@@ -1,0 +1,38 @@
+fdc_id: 171321
+slug: spices-cloves-ground
+description: Spices, cloves, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground cloves
+    - clove powder
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle alongside other ground spices.
+    - A little goes a long way — use sparingly as it is very potent.
+ja-JP:
+  name: スパイス、クローブ（丁子）、粉末
+  aliases:
+    - クローブパウダー
+    - 丁子粉
+    - 丁香粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで瓶入りのものが購入できます。
+    - 非常に香りが強いため、少量ずつ使うのがポイントです。
+zh-CN:
+  name: 香料，丁香，磨碎
+  aliases:
+    - 丁香粉
+    - 磨碎丁香
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料区可以找到瓶装丁香粉。
+    - 香味浓烈，烹饪时用量宜少。

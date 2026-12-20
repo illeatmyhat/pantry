@@ -1,0 +1,32 @@
+fdc_id: 169011
+slug: applebee-s-mozzarella-sticks
+description: APPLEBEE'S, mozzarella sticks
+category: Restaurant Foods
+brand: APPLEBEE'S
+en-US:
+  aliases:
+    - mozzarella sticks
+    - fried mozzarella
+  errand: null
+  notes:
+    - Restaurant menu item; not sold at retail.
+    - Frozen mozzarella sticks from a grocery freezer are a close at-home
+      substitute.
+ja-JP:
+  name: アップルビーズ、モッツァレラスティック
+  aliases:
+    - モッツァレラスティック
+    - モッツァレラフライ
+  errand: null
+  notes:
+    - レストランのメニュー品で、小売では販売されていません。
+    - スーパーの冷凍食品売場の冷凍モッツァレラスティックが家庭での代替になります。
+zh-CN:
+  name: АppleЬee's（西式连锁餐厅）、马苏里拉芝士条
+  aliases:
+    - 炸芝士条
+    - 马苏里拉芝士条
+  errand: null
+  notes:
+    - 这是餐厅菜品，零售渠道不出售。
+    - 超市冷冻区的冷冻芝士条可作为在家自制的替代品。

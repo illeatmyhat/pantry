@@ -1,0 +1,38 @@
+fdc_id: 169123
+slug: pears-dried-sulfured-stewed-with-added-sugar
+description: Pears, dried, sulfured, stewed, with added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried pears
+    - sulfured dried pears with sugar
+    - cooked dried pears
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Dried pears are sold in the dried fruit aisle; stew them at home with
+      sugar. Sulfured varieties help preserve color and are found at natural or
+      bulk food stores.
+ja-JP:
+  name: 洋梨、乾燥、硫黄処理、砂糖入りで煮たもの
+  aliases:
+    - ドライペア（煮込み）
+    - 砂糖入り煮洋梨
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥洋梨はスーパーのドライフルーツ売り場で入手できます。硫黄処理のものは輸入食品店やオンラインで探すと見つかりやすいです。
+zh-CN:
+  name: 梨，干制，硫磺熏制，加糖炖煮
+  aliases:
+    - 炖干梨
+    - 糖煮干梨
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 干梨在超市的干果区可以买到，硫磺熏制的品种在进口超市或网上更容易找到。
+    - 可在家中加糖炖煮食用。

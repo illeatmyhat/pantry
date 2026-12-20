@@ -1,0 +1,36 @@
+fdc_id: 171388
+slug: babyfood-fortified-cereal-bar-fruit-filling
+description: Babyfood, fortified cereal bar, fruit filling
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby cereal bar
+    - toddler fruit-filled bar
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near toddler snacks and cereals.
+ja-JP:
+  name: ベビーフード、強化シリアルバー、フルーツ入り
+  aliases:
+    - 赤ちゃん用シリアルバー
+    - 幼児用フルーツバー
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の幼児用おやつコーナーにあります。
+    - 取り扱いが少ない場合は通販も利用できます。
+zh-CN:
+  name: 婴儿食品、强化谷物棒、含水果馅
+  aliases:
+    - 宝宝谷物棒
+    - 婴幼儿水果夹心棒
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的幼儿零食货架可找到。
+    - 进口品牌可在跨境电商购买。

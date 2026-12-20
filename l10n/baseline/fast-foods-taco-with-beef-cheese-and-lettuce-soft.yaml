@@ -1,0 +1,28 @@
+fdc_id: 170763
+slug: fast-foods-taco-with-beef-cheese-and-lettuce-soft
+description: Fast foods, taco with beef, cheese and lettuce, soft
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - soft beef taco
+    - soft taco
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、タコス（牛肉、チーズ、レタス入り）、ソフトタイプ
+  aliases:
+    - ソフトタコス
+    - ビーフタコス
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、店頭販売はされていません。
+zh-CN:
+  name: 快餐，墨西哥卷饼（牛肉、奶酪和生菜），软质
+  aliases:
+    - 软壳牛肉塔可
+    - 软塔可
+  errand: null
+  notes:
+    - 这是快餐店的菜品，零售渠道不出售成品。

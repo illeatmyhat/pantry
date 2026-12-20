@@ -1,0 +1,39 @@
+fdc_id: 175200
+slug: beans-pinto-mature-seeds-cooked-boiled-without-salt
+description: Beans, pinto, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - pinto beans
+    - cooked pinto beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned cooked pinto beans in the canned goods aisle; dry pinto beans
+      are nearby in the dry goods or pasta/rice aisle.
+    - Canned kidney or black beans are common substitutes if pinto beans are
+      unavailable.
+ja-JP:
+  name: インゲン豆（ピント）、成熟種子、調理済み、茹で、塩なし
+  aliases:
+    - ピント豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの国際食材コーナーで缶詰または乾燥豆として見つかることがあります。
+    - 代替品として、国産の金時豆やうずら豆が使えます。
+zh-CN:
+  name: 菜豆（花豆/斑豆），成熟种子，熟制，水煮，不加盐
+  aliases:
+    - 花豆
+    - 斑豆
+    - 云豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头区可以找到熟制花豆罐头，干燥花豆通常在杂粮区出售。
+    - 可用红腰豆或红芸豆代替。

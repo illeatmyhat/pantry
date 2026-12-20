@@ -1,0 +1,36 @@
+fdc_id: 170950
+slug: babyfood-fruit-applesauce-and-cherries-junior
+description: Babyfood, fruit, applesauce and cherries, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food applesauce and cherries
+    - junior fruit applesauce cherries
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch fruit purees.
+ja-JP:
+  name: ベビーフード、果物、アップルソースとチェリー、ジュニア向け
+  aliases:
+    - ベビーフード りんごとチェリー
+    - 離乳食 フルーツ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場の瓶詰め・パウチの果物ピューレの棚にあります。
+    - この組み合わせは入手しにくいため、りんごのベビーフードで代用できます。
+zh-CN:
+  name: 婴儿食品，水果，苹果泥与樱桃，较大婴儿装
+  aliases:
+    - 苹果樱桃泥婴儿食品
+    - 宝宝果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在婴幼儿食品区的瓶装或袋装果泥处可找到。
+    - 此口味较少见，可用苹果泥婴儿食品替代。

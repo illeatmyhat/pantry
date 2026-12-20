@@ -1,0 +1,41 @@
+fdc_id: 172236
+slug: vanilla-extract-imitation-no-alcohol
+description: Vanilla extract, imitation, no alcohol
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - imitation vanilla
+    - artificial vanilla extract
+    - vanilla flavoring
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside real vanilla extract and other flavor
+      extracts.
+    - A common substitute for pure vanilla extract; alcohol-free versions are
+      also suitable for recipes that avoid alcohol.
+ja-JP:
+  name: バニラエキストラクト、イミテーション（人工）、ノンアルコール
+  aliases:
+    - 人工バニラエッセンス
+    - バニラフレーバー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーやバニラエッセンスの近くに置かれていることが多いです。
+    - 純粋なバニラエッセンスの代替品として使用でき、アルコール不使用のためお子様向けの料理にも適しています。
+zh-CN:
+  name: 香草精，仿制，无酒精
+  aliases:
+    - 人工香草精
+    - 香草香精
+    - 无醇香草精
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常摆放在烘焙调料区或香精香料货架上。
+    - 可替代纯香草精使用，无酒精配方适合不宜使用含醇产品的场合。

@@ -1,0 +1,38 @@
+fdc_id: 171700
+slug: apricots-canned-heavy-syrup-pack-without-skin-solids-and-liquids
+description: Apricots, canned, heavy syrup pack, without skin, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned apricots in heavy syrup
+    - apricots in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle alongside peaches and pears.
+    - Light syrup or juice-packed versions are common substitutes if heavy syrup
+      is unavailable.
+ja-JP:
+  name: アプリコット、缶詰、ヘビーシロップ漬け、皮なし、固形分および液汁含む
+  aliases:
+    - アプリコット缶詰
+    - あんず缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーの果物缶詰売り場で見つかります。
+    - 皮付きや薄いシロップ漬けの商品で代用できます。
+zh-CN:
+  name: 杏，罐装，重糖浆，去皮，固液全量
+  aliases:
+    - 杏罐头
+    - 糖水杏罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的水果罐头货架上可以找到。
+    - 如无重糖浆款，可用淡糖浆或汁水浸泡的杏罐头代替。

@@ -1,0 +1,28 @@
+fdc_id: 170297
+slug: fast-foods-fish-sandwich-with-tartar-sauce-and-cheese
+description: Fast foods, fish sandwich, with tartar sauce and cheese
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fish sandwich
+    - filet-o-fish style sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item, not sold at retail.
+ja-JP:
+  name: ファストフード、フィッシュサンドイッチ、タルタルソースとチーズ入り
+  aliases:
+    - フィッシュバーガー
+    - フィレオフィッシュ
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 快餐、鱼肉三明治、配塔塔酱和奶酪
+  aliases:
+    - 鱼肉汉堡
+    - 鳕鱼堡
+  errand: null
+  notes:
+    - 这是快餐店的菜单产品，零售商店不出售。

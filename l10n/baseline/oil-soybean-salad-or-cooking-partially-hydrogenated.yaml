@@ -1,0 +1,42 @@
+fdc_id: 171012
+slug: oil-soybean-salad-or-cooking-partially-hydrogenated
+description: Oil, soybean, salad or cooking, (partially hydrogenated)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - partially hydrogenated soybean oil
+    - soybean cooking oil
+    - vegetable oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Fully hydrogenated soybean oils have largely been phased out in the US due
+      to FDA trans fat regulations; look for non-hydrogenated soybean or
+      vegetable oil as a substitute.
+    - Found in the cooking oil aisle near other vegetable oils.
+ja-JP:
+  name: 油、大豆、サラダ用または調理用（部分水素添加）
+  aliases:
+    - 大豆油
+    - サラダ油
+    - 植物油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 部分水素添加油脂はトランス脂肪酸規制の観点から流通が減っており、通常の大豆サラダ油で代用可能です。
+    - 食用油売り場でサラダ油として販売されているものが近い商品です。
+zh-CN:
+  name: 大豆油，色拉油或烹饪油（部分氢化）
+  aliases:
+    - 大豆色拉油
+    - 氢化大豆油
+    - 植物油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 部分氢化油因反式脂肪问题在市场上已较少见，可用普通大豆色拉油或调和油代替。
+    - 在超市粮油区的食用油货架上可找到普通大豆油。

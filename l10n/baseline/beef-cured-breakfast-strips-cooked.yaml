@@ -1,0 +1,37 @@
+fdc_id: 170198
+slug: beef-cured-breakfast-strips-cooked
+description: Beef, cured, breakfast strips, cooked
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef breakfast strips
+    - beef bacon
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look near the bacon in the refrigerated meat case; some stores stock it
+      with breakfast meats.
+    - Pork bacon is the common substitute if beef strips aren't available.
+ja-JP:
+  name: 牛肉、塩漬け、ブレックファストストリップ（ベーコン状）、調理済み
+  aliases:
+    - ビーフベーコン
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 国産スーパーでは入手しにくく、輸入食材店やネット通販が確実です。
+    - 代わりに豚のベーコンが一般的に使われます。
+zh-CN:
+  name: 牛肉，腌制，早餐肉条（培根状），熟
+  aliases:
+    - 牛肉培根
+    - 牛培根
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内普通超市少见，多通过进口商品超市或电商购买。
+    - 可用普通猪肉培根替代。

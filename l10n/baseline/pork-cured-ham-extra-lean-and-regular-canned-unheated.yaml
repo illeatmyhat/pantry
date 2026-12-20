@@ -1,0 +1,33 @@
+fdc_id: 167885
+slug: pork-cured-ham-extra-lean-and-regular-canned-unheated
+description: Pork, cured, ham, extra lean and regular, canned, unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - canned ham
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned meat aisle near canned chicken and Spam.
+ja-JP:
+  name: 豚肉、塩漬け、ハム、エクストラリーンおよびレギュラー、缶詰、未加熱
+  aliases:
+    - 缶詰ハム
+    - プレスハム缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのランチョンミート類の近くにあります。
+zh-CN:
+  name: 猪肉，腌制，火腿，特瘦及普通，罐装，未加热
+  aliases:
+    - 火腿罐头
+    - 罐装火腿
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区午餐肉附近查找。

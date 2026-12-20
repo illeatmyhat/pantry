@@ -1,0 +1,35 @@
+fdc_id: 167563
+slug: candies-twizzlers-cherry-bites
+description: Candies, TWIZZLERS CHERRY BITES
+category: Sweets
+brand: TWIZZLERS
+en-US:
+  aliases:
+    - cherry licorice bites
+    - Twizzlers bites
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle near other licorice-style chews.
+ja-JP:
+  name: キャンディー、TWIZZLERS チェリー味ビッツ
+  aliases:
+    - ツイズラー
+    - チェリーグミ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店やアメリカ食品を扱う店で見つかります。
+    - 通販でも購入できます。
+zh-CN:
+  name: 糖果，TWIZZLERS 樱桃味扭扭糖（小粒装）
+  aliases:
+    - 扭扭糖
+    - 樱桃软糖
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 国内多通过进口零食店或跨境电商购买。

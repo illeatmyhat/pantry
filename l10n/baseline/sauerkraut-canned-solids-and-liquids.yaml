@@ -1,0 +1,39 @@
+fdc_id: 169279
+slug: sauerkraut-canned-solids-and-liquids
+description: Sauerkraut, canned, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned sauerkraut
+    - sauerkraut
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned vegetables aisle, often near pickles or canned
+      tomatoes.
+    - Fresh refrigerated sauerkraut is available in the deli or dairy section as
+      an alternative.
+ja-JP:
+  name: ザワークラウト、缶詰、固形分および液汁
+  aliases:
+    - ザワークラウト缶
+    - 酢キャベツ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで販売されていることが多いです。
+    - 冷蔵タイプのザワークラウトは輸入食材店やデパ地下で見つかることもあります。
+zh-CN:
+  name: 酸菜，罐装，固形物及液汁
+  aliases:
+    - 罐装酸菜
+    - 德式酸菜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区找到，通常与泡菜或腌制蔬菜类产品相邻。
+    - 新鲜冷藏德式酸菜可在进口超市的冷藏区找到。

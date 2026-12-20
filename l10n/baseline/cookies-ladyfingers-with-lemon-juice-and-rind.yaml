@@ -1,0 +1,39 @@
+fdc_id: 174959
+slug: cookies-ladyfingers-with-lemon-juice-and-rind
+description: Cookies, ladyfingers, with lemon juice and rind
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - lemon ladyfingers
+    - ladyfinger cookies
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Look in the bakery or cookie aisle; some stores stock plain ladyfingers
+      near Italian specialty ingredients.
+    - Lemon-flavored varieties may be seasonal or limited — plain ladyfingers
+      are a ready substitute.
+ja-JP:
+  name: クッキー、レディフィンガー（サvoiardi）、レモン果汁・レモンの皮入り
+  aliases:
+    - レモン風味のサvoiardi
+    - レモンレディフィンガー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の洋菓子コーナーで取り扱いがある場合があります。
+    - レモン風味のものは珍しく、プレーンのサvoiardiで代用できます。
+zh-CN:
+  name: 饼干，手指饼干，含柠檬汁和柠檬皮
+  aliases:
+    - 柠檬味手指饼干
+    - 柠檬萨伏依饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口超市或精品烘焙店可能有售，普通超市较难找到柠檬口味款。
+    - 可用普通手指饼干代替，制作提拉米苏等甜品时效果接近。

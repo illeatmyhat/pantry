@@ -1,0 +1,36 @@
+fdc_id: 174576
+slug: pickle-and-pimiento-loaf-pork
+description: Pickle and pimiento loaf, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - pickle loaf
+    - pickle and pimento loaf
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the packaged lunch meat case or sliced fresh at the deli counter.
+ja-JP:
+  name: ピクルス・ピメントローフ、豚肉
+  aliases:
+    - ランチョンミート
+    - ローフハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 日本では珍しく、輸入食品店やオンラインで探すのが確実です。
+    - 近い代用品としてボロニアソーセージやランチョンミートが使えます。
+zh-CN:
+  name: 腌黄瓜甜椒午餐肉块，猪肉
+  aliases:
+    - 午餐肉
+    - 腌黄瓜午餐肉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内不常见，多通过进口商品或跨境电商购买。
+    - 可用普通午餐肉或波罗尼亚香肠替代。

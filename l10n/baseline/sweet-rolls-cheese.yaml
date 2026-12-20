@@ -1,0 +1,41 @@
+fdc_id: 175033
+slug: sweet-rolls-cheese
+description: Sweet rolls, cheese
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cheese danish
+    - cheese sweet roll
+    - cheese pastry
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section, often near danishes and breakfast
+      pastries.
+    - Pre-packaged versions are also available in the bread aisle.
+ja-JP:
+  name: スイートロール、チーズ入り
+  aliases:
+    - チーズデニッシュ
+    - チーズロールパン
+    - チーズ入り菓子パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで見つけられます。
+    - チーズデニッシュやチーズ入りクリームパンが近い代替品です。
+zh-CN:
+  name: 甜面包卷，奶酪味
+  aliases:
+    - 奶酪甜卷
+    - 奶酪丹麦面包
+    - 奶酪面包卷
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 通常在超市烘焙区或面包区可以找到。
+    - 也可在便利店或西式糕点店购买到类似产品。

@@ -1,0 +1,26 @@
+fdc_id: 169855
+slug: restaurant-mexican-cheese-enchilada
+description: Restaurant, Mexican, cheese enchilada
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - cheese enchilada
+  errand: null
+  notes:
+    - This is a restaurant menu item, not a retail product.
+ja-JP:
+  name: レストラン、メキシコ料理、チーズエンチラーダ
+  aliases:
+    - チーズエンチラーダ
+  errand: null
+  notes:
+    - これはレストランのメニュー料理で、小売販売はされていません。
+zh-CN:
+  name: 餐厅，墨西哥菜，奶酪玉米卷饼
+  aliases:
+    - 奶酪安吉拉达
+    - 芝士卷饼
+  errand: null
+  notes:
+    - 这是餐厅菜品，零售商店不出售。

@@ -1,0 +1,42 @@
+fdc_id: 174269
+slug: sausage-meatless
+description: Sausage, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie sausage
+    - plant-based sausage
+    - vegetarian sausage
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetarian/plant-based section; refrigerated patty or
+      link forms may also be in the dairy-adjacent refrigerated case.
+    - Common forms include patties, links, and crumbles — check both frozen and
+      refrigerated aisles.
+ja-JP:
+  name: ソーセージ、肉不使用
+  aliases:
+    - 大豆ミートソーセージ
+    - ベジソーセージ
+    - 植物性ソーセージ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーの大豆ミート・ベジタリアン食品売り場で見つかることが多いです。
+    - チルド品として豆腐・大豆製品コーナーに置かれている場合もあります。
+zh-CN:
+  name: 香肠，无肉（素香肠）
+  aliases:
+    - 素肠
+    - 植物肉香肠
+    - 大豆蛋白肠
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 通常在超市冷冻食品区的素食/植物蛋白制品货架上可找到。
+    - 部分品牌也在冷藏豆制品区销售，可一并查看。

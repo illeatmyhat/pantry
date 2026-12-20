@@ -1,0 +1,41 @@
+fdc_id: 175169
+slug: crustaceans-crayfish-mixed-species-farmed-raw
+description: Crustaceans, crayfish, mixed species, farmed, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - crayfish
+    - crawfish
+    - crawdads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter, especially in the South where live crawfish
+      are common in season.
+    - Frozen crawfish tail meat is a year-round substitute at larger
+      supermarkets or Asian markets.
+ja-JP:
+  name: 甲殻類、ザリガニ、混合種、養殖、生
+  aliases:
+    - ザリガニ
+    - クローフィッシュ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内ではほとんど流通しておらず、通販や一部の輸入食材店で冷凍品が入手できる程度です。
+    - 代用にはエビを使うとよいでしょう。
+zh-CN:
+  name: 甲壳类，小龙虾，混合品种，养殖，生
+  aliases:
+    - 小龙虾
+    - 龙虾
+    - 麻小
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 夏季在水产区或菜市场常见活体小龙虾。
+    - 冷冻小龙虾全年可在超市冷冻区购买。

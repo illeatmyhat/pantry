@@ -1,0 +1,41 @@
+fdc_id: 169749
+slug: corn-flour-yellow-masa-enriched
+description: Corn flour, yellow, masa, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - masa harina
+    - masa flour
+    - corn masa flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking or international aisle; many supermarkets stock
+      it year-round.
+    - It is not the same as regular cornmeal or cornstarch — the nixtamalization
+      process makes it distinct.
+ja-JP:
+  name: コーンフラワー、黄色、マサ、強化小麦粉添加
+  aliases:
+    - マサハリナ
+    - トルティーヤ粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やメキシコ・ラテン料理専門店で取り扱いがあります。
+    - 通常のコーンミールやコーンスターチとは製法が異なり（ニシュタマル化処理済み）、代替品としては使用できません。
+zh-CN:
+  name: 玉米粉，黄色，马萨粉，强化
+  aliases:
+    - 马萨哈里纳
+    - 玉米马萨粉
+    - 墨西哥玉米粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或墨西哥/拉丁美洲食材专卖店购买，普通超市较少见。
+    - 与普通玉米粉不同，经过碱处理（nixtamalization），不可互相替代。

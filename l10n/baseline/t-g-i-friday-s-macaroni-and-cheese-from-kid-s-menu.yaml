@@ -1,0 +1,32 @@
+fdc_id: 169835
+slug: t-g-i-friday-s-macaroni-and-cheese-from-kid-s-menu
+description: T.G.I. FRIDAY'S, macaroni & cheese, from kid's menu
+category: Restaurant Foods
+brand: T.G.I. FRIDAY'S
+en-US:
+  aliases:
+    - kids mac and cheese
+    - macaroni and cheese
+  errand: null
+  notes:
+    - Restaurant kid's menu item; not sold in stores.
+    - For a home version, look for boxed mac and cheese in the pasta or canned
+      aisle.
+ja-JP:
+  name: T.G.I.フライデーズ、マカロニ＆チーズ、キッズメニュー
+  aliases:
+    - マカロニチーズ
+    - マック＆チーズ
+  errand: null
+  notes:
+    - レストランのキッズメニュー商品で、店頭では購入できません。
+    - 家庭で作る場合は箱入りのマカロニチーズが代用になります。
+zh-CN:
+  name: 星期五餐厅，通心粉芝士，儿童菜单
+  aliases:
+    - 芝士通心粉
+    - 奶酪通心粉
+  errand: null
+  notes:
+    - 餐厅儿童菜单菜品，商店不出售。
+    - 想在家做可买盒装芝士通心粉作替代。

@@ -1,0 +1,40 @@
+fdc_id: 168758
+slug: toppings-strawberry
+description: Toppings, strawberry
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - strawberry topping
+    - strawberry ice cream topping
+    - strawberry sundae sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found near the ice cream toppings and syrups in the condiments or
+      baking aisle.
+    - Can also be found in the ice cream section of some stores alongside hot
+      fudge and caramel sauces.
+ja-JP:
+  name: トッピング、ストロベリー
+  aliases:
+    - ストロベリーソース
+    - いちごトッピング
+    - いちごシロップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - アイスクリームコーナー付近やジャム・シロップ売り場に置いてあることが多いです。
+zh-CN:
+  name: 浇头，草莓味
+  aliases:
+    - 草莓酱
+    - 草莓冰淇淋酱
+    - 草莓糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市的酱料区或烘焙区可以找到，常与焦糖酱、热巧克力酱等放在一起。

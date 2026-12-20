@@ -1,0 +1,39 @@
+fdc_id: 172404
+slug: chicken-stewing-dark-meat-meat-only-raw
+description: Chicken, stewing, dark meat, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - stewing hen dark meat
+    - stewing chicken thighs and legs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Stewing hens are older birds sold mainly at butcher shops or specialty
+      markets; ordinary supermarkets usually stock young broiler chicken
+      instead.
+    - Regular chicken thighs and drumsticks are an easy substitute.
+ja-JP:
+  name: 鶏肉、シチュー用（成鶏）、もも肉（赤身）、肉のみ、生
+  aliases:
+    - 親鶏のもも肉
+    - ひね鶏もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 親鶏（ひね鶏）は精肉店や専門店、業務用スーパーで扱うことが多く、一般的なスーパーでは若鶏が中心です。
+    - 通常の鶏もも肉で代用できます。
+zh-CN:
+  name: 鸡肉，炖用（老母鸡），红肉（腿肉），仅瘦肉，生
+  aliases:
+    - 老母鸡腿肉
+    - 老鸡腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 老母鸡多在菜市场或专门的禽类摊位购买，普通超市通常只售肉鸡。
+    - 可用普通鸡腿肉替代。

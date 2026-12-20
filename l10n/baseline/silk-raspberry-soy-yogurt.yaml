@@ -1,0 +1,36 @@
+fdc_id: 173778
+slug: silk-raspberry-soy-yogurt
+description: SILK Raspberry soy yogurt
+category: Legumes and Legume Products
+brand: SILK
+en-US:
+  aliases:
+    - raspberry soy yogurt
+    - dairy-free raspberry yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near other plant-based yogurts.
+ja-JP:
+  name: SILK ラズベリー豆乳ヨーグルト
+  aliases:
+    - 豆乳ヨーグルト
+    - ラズベリー豆乳ヨーグルト
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店や一部の大型スーパーの植物性ヨーグルト売り場で探すとよい。
+    - 入手しにくい場合は国産の豆乳ヨーグルトで代用できる。
+zh-CN:
+  name: SILK 树莓味豆奶酸奶
+  aliases:
+    - 豆奶酸奶
+    - 植物酸奶
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该进口品牌一般通过跨境电商或进口超市购买。
+    - 可用国产豆乳/植物基酸奶替代。

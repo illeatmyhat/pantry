@@ -1,0 +1,39 @@
+fdc_id: 174254
+slug: lima-beans-large-mature-seeds-canned
+description: Lima beans, large, mature seeds, canned
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned lima beans
+    - canned butter beans
+    - large lima beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned beans aisle alongside other canned legumes.
+    - Dried large lima beans or canned butter beans are common substitutes.
+ja-JP:
+  name: ライマビーン（大粒）、完熟種、缶詰
+  aliases:
+    - ライマビーン缶詰
+    - バターピーン缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 国産の白いんげん豆の缶詰で代用できます。
+zh-CN:
+  name: 利马豆（大粒），成熟种子，罐装
+  aliases:
+    - 罐装利马豆
+    - 罐装白豆
+    - 罐装棉豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或网购平台购买。
+    - 可用国产白芸豆罐头替代。

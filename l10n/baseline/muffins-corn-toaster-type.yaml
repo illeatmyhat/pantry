@@ -1,0 +1,39 @@
+fdc_id: 175004
+slug: muffins-corn-toaster-type
+description: Muffins, corn, toaster-type
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - corn muffin
+    - toaster corn muffin
+    - corn toaster muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle near English muffins and toaster pastries.
+    - Less common than English muffins; check the toaster pastry section if not
+      with bread.
+ja-JP:
+  name: マフィン、コーン、トースター用タイプ
+  aliases:
+    - コーンマフィン
+    - トースターマフィン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 見つからない場合はオンラインショッピングをご利用ください。
+zh-CN:
+  name: 松饼，玉米，烤面包机款
+  aliases:
+    - 玉米马芬
+    - 烤箱玉米松饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般大型超市较难找到，可前往进口食品超市或山姆会员店查找。
+    - 也可在跨境电商平台购买。

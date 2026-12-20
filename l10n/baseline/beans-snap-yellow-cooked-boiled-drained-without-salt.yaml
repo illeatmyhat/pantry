@@ -1,0 +1,42 @@
+fdc_id: 169322
+slug: beans-snap-yellow-cooked-boiled-drained-without-salt
+description: Beans, snap, yellow, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow wax beans
+    - wax beans
+    - yellow snap beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh yellow wax beans are in the produce section; canned or frozen
+      versions are in the canned or frozen aisles.
+    - Green snap beans make a close substitute if yellow wax beans are
+      unavailable.
+ja-JP:
+  name: いんげんまめ、さやいんげん、黄色、調理済み、ゆで、水切り、食塩不使用
+  aliases:
+    - 黄いんげん
+    - ワックスビーンズ
+    - 黄さやいんげん
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで見かけることがあります。
+    - 手に入らない場合は通常の緑色のさやいんげんで代用できます。
+zh-CN:
+  name: 菜豆，嫩荚，黄色，熟，水煮，沥干，不加盐
+  aliases:
+    - 黄色四季豆
+    - 黄刀豆
+    - 蜡豆
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 黄色四季豆在普通超市较少见，可在进口超市或会员店的蔬菜区找到。
+    - 普通绿色四季豆可作为替代品。

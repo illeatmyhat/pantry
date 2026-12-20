@@ -1,0 +1,35 @@
+fdc_id: 169384
+slug: tomatoes-sun-dried-packed-in-oil-drained
+description: Tomatoes, sun-dried, packed in oil, drained
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sun-dried tomatoes in oil
+    - oil-packed sun-dried tomatoes
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or Italian foods aisle, usually in jars. Drain and
+      pat dry before use if the recipe calls for it.
+ja-JP:
+  name: トマト、天日干し、オイル漬け、液切り
+  aliases:
+    - セミドライトマトのオイル漬け
+    - サンドライトマト（オイル漬け）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・輸入食品コーナーで瓶詰めとして販売されています。開封後は冷蔵保存してください。
+zh-CN:
+  name: 番茄，日晒风干，油浸，沥油
+  aliases:
+    - 油浸风干番茄
+    - 油渍圣女果干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或网购平台购买，通常为瓶装。可用普通番茄干泡软后替代。

@@ -1,0 +1,39 @@
+fdc_id: 168485
+slug: sweet-potato-canned-vacuum-pack
+description: Sweet potato, canned, vacuum pack
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned sweet potatoes
+    - vacuum-packed sweet potatoes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Usually found in the canned vegetable aisle; look for vacuum-pack
+      varieties near other canned sweet potatoes or yams.
+    - Water-packed or syrup-packed canned sweet potatoes can substitute if
+      vacuum-pack is unavailable.
+ja-JP:
+  name: さつまいも、缶詰、真空パック
+  aliases:
+    - 缶詰さつまいも
+    - 真空パックさつまいも
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインで入手可能です。国内では真空パックの蒸しさつまいも（チルド品）がスーパーで購入できます。
+    - 代替品として、国産の真空パック蒸しさつまいもや水煮缶が利用できます。
+zh-CN:
+  name: 红薯，罐装，真空包装
+  aliases:
+    - 罐装红薯
+    - 真空装红薯
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区找到，部分大型超市或进口超市有售。
+    - 若找不到真空包装罐头，可用普通水煮罐装红薯代替。

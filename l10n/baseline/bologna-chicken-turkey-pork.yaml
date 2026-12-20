@@ -1,0 +1,35 @@
+fdc_id: 172970
+slug: bologna-chicken-turkey-pork
+description: Bologna, chicken, turkey, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - bologna
+    - chicken turkey pork bologna
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the lunch meat case or sliced fresh at the deli
+      counter.
+ja-JP:
+  name: ボロニアソーセージ、鶏肉・七面鳥・豚肉
+  aliases:
+    - ボロニアソーセージ
+    - ボローニャソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場で探せます。日本ではボロニアソーセージの取り扱いが少なく、代わりに普通のスライスハムで代用できます。
+zh-CN:
+  name: 博洛尼亚香肠，鸡肉、火鸡肉、猪肉
+  aliases:
+    - 博洛尼亚香肠
+    - 大红肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或熟食区可找到，国内可用大圆火腿肠代替。

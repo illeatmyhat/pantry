@@ -1,0 +1,39 @@
+fdc_id: 169678
+slug: snacks-potato-chips-made-from-dried-potatoes-cheese-flavor
+description: Snacks, potato chips, made from dried potatoes, cheese-flavor
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - cheese potato chips
+    - cheese-flavored chips
+    - dried potato chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle alongside regular potato chips.
+    - Pringles-style stackable chips are the most common variety made from dried
+      potatoes.
+ja-JP:
+  name: スナック、ポテトチップス（乾燥ポテト使用）、チーズ味
+  aliases:
+    - チーズ味ポテトチップス
+    - チーズポテチ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子コーナーで販売されています。
+    - 成形ポテトチップス（プリングルスタイプ）が乾燥ポテト使用の代表的な商品です。
+zh-CN:
+  name: 零食，薯片（以干燥马铃薯为原料），奶酪味
+  aliases:
+    - 奶酪味薯片
+    - 芝士薯片
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与普通薯片放在一起。
+    - 以干燥马铃薯为原料的薯片多为成型薯片（如品客类型）。

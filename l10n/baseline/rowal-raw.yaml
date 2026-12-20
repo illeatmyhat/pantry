@@ -1,0 +1,38 @@
+fdc_id: 167783
+slug: rowal-raw
+description: Rowal, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - rowal fruit
+    - rowal
+    - African rowan
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rowal (Ozoroa pulcherrima) is a wild African fruit rarely found outside
+      specialty African or international grocers; availability in the US is
+      extremely limited.
+    - If unavailable, there is no close commercial substitute.
+ja-JP:
+  name: ロワル、生
+  aliases:
+    - ロワル
+  errand:
+    store: online
+    section: international
+  notes:
+    - アフリカ原産の野生果実で、日本国内での流通はほとんどなく、入手は困難です。
+    - 輸入食材専門店やオンラインで探すことになりますが、代替品はありません。
+zh-CN:
+  name: 罗瓦尔果，生
+  aliases:
+    - 罗瓦尔
+  errand:
+    store: online
+    section: international
+  notes:
+    - 罗瓦尔果（Ozoroa pulcherrima）是非洲野生水果，在中国大陆市场几乎无商业流通。
+    - 如需购买，可尝试跨境电商，但代替品极难找到。

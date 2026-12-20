@@ -1,0 +1,40 @@
+fdc_id: 170571
+slug: nuts-cashew-nuts-dry-roasted-without-salt-added
+description: Nuts, cashew nuts, dry roasted, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted cashews
+    - unsalted cashews
+    - roasted cashews
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack or nut aisle; also sold in bulk at many stores.
+    - Unsalted versions are less common than salted — check the natural foods
+      section if not in the main snack aisle.
+ja-JP:
+  name: ナッツ、カシューナッツ、素焼き、食塩不使用
+  aliases:
+    - 素焼きカシューナッツ
+    - 無塩カシューナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ナッツコーナーで販売されています。
+    - 無塩タイプは健康食品コーナーに置かれていることもあります。
+zh-CN:
+  name: 坚果，腰果，干焙，未加盐
+  aliases:
+    - 干焙腰果
+    - 无盐腰果
+    - 原味腰果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果专区均有售。
+    - 无盐款相对较少，可在健康食品区或网购平台找到。

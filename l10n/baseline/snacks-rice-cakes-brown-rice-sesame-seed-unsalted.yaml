@@ -1,0 +1,41 @@
+fdc_id: 170652
+slug: snacks-rice-cakes-brown-rice-sesame-seed-unsalted
+description: Snacks, rice cakes, brown rice, sesame seed, unsalted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - sesame rice cakes
+    - brown rice cakes
+    - rice crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or natural foods aisle; look for unsalted varieties
+      near other rice cakes.
+    - A lightly salted version is far more common if unsalted is unavailable.
+ja-JP:
+  name: スナック、ライスケーキ、玄米、ごま入り、無塩
+  aliases:
+    - 玄米ライスケーキ
+    - ごまライスケーキ
+    - 玄米せんべい
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーやナチュラルフード売り場で見つかることが多いです。
+    - 無塩タイプは健康食品店や輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 零食，米饼，糙米，芝麻，无盐
+  aliases:
+    - 糙米饼
+    - 芝麻米饼
+    - 无盐米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区可以找到，部分品种也会出现在健康食品专区。
+    - 无盐款式较少见，可在进口超市或线上渠道购买。

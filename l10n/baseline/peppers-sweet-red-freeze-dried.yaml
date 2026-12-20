@@ -1,0 +1,41 @@
+fdc_id: 169373
+slug: peppers-sweet-red-freeze-dried
+description: Peppers, sweet, red, freeze-dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - freeze-dried red bell pepper
+    - dried red pepper flakes
+    - freeze-dried sweet red pepper
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Usually found in the spice or dried herb aisle, sometimes also in the
+      produce section near dried vegetables.
+    - Can substitute with sundried red peppers or dehydrated red bell pepper
+      flakes.
+ja-JP:
+  name: ピーマン（赤・甘味種）、フリーズドライ
+  aliases:
+    - フリーズドライ赤パプリカ
+    - 乾燥赤ピーマン
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイス・乾物コーナーで取り扱いがあります。
+    - 見つからない場合はオンライン購入か、輸入食品店でも入手できることがあります。
+zh-CN:
+  name: 甜椒（红色）、冻干
+  aliases:
+    - 冻干红甜椒
+    - 冻干红椒丁
+    - 脱水红椒
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在调味品或干货区可以找到冻干蔬菜类产品。
+    - 也可在电商平台购买，品类更为丰富。

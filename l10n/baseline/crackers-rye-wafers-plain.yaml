@@ -1,0 +1,42 @@
+fdc_id: 172744
+slug: crackers-rye-wafers-plain
+description: Crackers, rye, wafers, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rye crackers
+    - rye wafers
+    - crispbread
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the cracker/snack aisle alongside other crispbreads and
+      flatbreads.
+    - Common brands include Wasa and Ryvita; look for 'crispbread' or 'rye
+      wafer' on the label.
+ja-JP:
+  name: クラッカー、ライ麦、ウェーハ、プレーン
+  aliases:
+    - ライ麦クラッカー
+    - ライクリスプブレッド
+    - ライウェーハ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン・クラッカー売り場に置いてあることが多い。
+    - WasaやRyvitaなどの輸入クリスプブレッドとして扱われている場合もある。
+zh-CN:
+  name: 饼干，黑麦，薄脆饼，原味
+  aliases:
+    - 黑麦饼干
+    - 黑麦脆饼
+    - 黑麦薄饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 一般超市的饼干零食区可以找到，常见于进口食品货架。
+    - 也可在大型商超或进口超市的麦片/早餐区找到此类产品。

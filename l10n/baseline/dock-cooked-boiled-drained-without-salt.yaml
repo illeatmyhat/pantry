@@ -1,0 +1,39 @@
+fdc_id: 170077
+slug: dock-cooked-boiled-drained-without-salt
+description: Dock, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sorrel
+    - sour dock
+    - curly dock
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for dock or sorrel at farmers markets, natural food stores, or
+      specialty grocers; it is rarely stocked at mainstream supermarkets.
+    - Spinach or Swiss chard can substitute in cooked dishes.
+ja-JP:
+  name: ドック（スイバ類）、調理済み、茹で、水切り、塩なし
+  aliases:
+    - スイバ
+    - ギシギシ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 国内では入手が難しく、自然食品店や輸入食材店で見つかることがあります。
+    - ほうれん草やスイスチャードで代用できます。
+zh-CN:
+  name: 酸模，熟制，水煮，沥干，无盐
+  aliases:
+    - 酸模
+    - 土大黄
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 在中国大陆普通超市较难找到，可在部分进口食品店或网上购买。
+    - 可用菠菜或瑞士甜菜代替。

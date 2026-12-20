@@ -1,0 +1,37 @@
+fdc_id: 170607
+slug: beef-chopped-cured-smoked
+description: Beef, chopped, cured, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - chipped beef
+    - smoked beef
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the deli or near the lunch meats; jarred dried/chipped beef may be
+      near canned meats.
+ja-JP:
+  name: 牛肉、ひき肉状、塩漬け、燻製
+  aliases:
+    - スモークビーフ
+    - チップドビーフ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下の精肉・加工肉コーナーで探すとよい。
+    - 入手しにくい場合はパストラミやコンビーフで代用できる。
+zh-CN:
+  name: 牛肉，碎块状，腌制，烟熏
+  aliases:
+    - 烟熏牛肉
+    - 腌牛肉碎
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市的熟食或加工肉区寻找。
+    - 不易购得时可用咸牛肉或熏牛肉替代。

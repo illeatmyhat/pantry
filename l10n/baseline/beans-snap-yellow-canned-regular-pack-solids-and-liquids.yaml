@@ -1,0 +1,40 @@
+fdc_id: 168503
+slug: beans-snap-yellow-canned-regular-pack-solids-and-liquids
+description: Beans, snap, yellow, canned, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned yellow wax beans
+    - yellow snap beans
+    - wax beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned vegetable aisle alongside green beans.
+    - Yellow wax beans can be substituted with canned green snap beans in most
+      recipes.
+ja-JP:
+  name: インゲン豆、さやいんげん、黄色、缶詰、レギュラーパック、固形分と液汁込み
+  aliases:
+    - ワックスビーンズ缶詰
+    - 黄色さやいんげん缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - グリーンのさやいんげん缶詰で代用できます。
+zh-CN:
+  name: 豆角，荚用豆，黄色，罐装，普通装，固体和液体
+  aliases:
+    - 黄豆角罐头
+    - 蜡豆罐头
+    - 黄色四季豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，通常与绿豆角罐头放在一起。
+    - 可用绿色豆角罐头代替。

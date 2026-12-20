@@ -1,0 +1,37 @@
+fdc_id: 168777
+slug: desserts-mousse-chocolate-prepared-from-recipe
+description: Desserts, mousse, chocolate, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate mousse
+    - homemade chocolate mousse
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for prepared chocolate mousse cups in the refrigerated dairy or deli
+      section; dry mix packets are in the baking aisle.
+    - To make from scratch, you need heavy cream, chocolate, and eggs — all
+      available at any supermarket.
+ja-JP:
+  name: デザート、ムース、チョコレート、レシピから調製
+  aliases:
+    - チョコレートムース
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーの洋菓子コーナーやデリコーナーでカップ入りのチョコレートムースが見つかることがあります。
+    - 手作りする場合は生クリーム・チョコレート・卵をお使いください。
+zh-CN:
+  name: 甜点、慕斯、巧克力、自制食谱
+  aliases:
+    - 巧克力慕斯
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区或甜品区有时有成品杯装巧克力慕斯出售。
+    - 自制需用淡奶油、巧克力和鸡蛋，普通超市均可购得。

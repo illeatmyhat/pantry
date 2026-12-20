@@ -1,0 +1,39 @@
+fdc_id: 169634
+slug: candies-dark-chocolate-coated-coffee-beans
+description: Candies, dark chocolate coated coffee beans
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate covered coffee beans
+    - dark chocolate espresso beans
+    - dark chocolate coffee beans
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Usually found in the bulk candy or bagged candy aisle; also common at
+      coffee specialty shops.
+    - Look near the checkout impulse bins or in the gourmet chocolate section.
+ja-JP:
+  name: キャンディ、ダークチョコレートコーティングのコーヒービーンズ
+  aliases:
+    - チョコレートコーヒービーンズ
+    - ダークチョコがけコーヒー豆
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 製菓コーナーやチョコレート売り場で見かけることが多いです。
+    - 輸入食品店やカルディなどでも取り扱いがあります。
+zh-CN:
+  name: 糖果，黑巧克力包衣咖啡豆
+  aliases:
+    - 黑巧克力咖啡豆
+    - 巧克力裹咖啡豆
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或进口糖果货架可以找到。
+    - 进口超市或电商平台品种更丰富。

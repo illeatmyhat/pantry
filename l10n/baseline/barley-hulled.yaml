@@ -1,0 +1,42 @@
+fdc_id: 170283
+slug: barley-hulled
+description: Barley, hulled
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - hulled barley
+    - whole grain barley
+    - barley groats
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find it in the grains or pasta aisle, often sold in bags alongside rice
+      and dried legumes.
+    - Hulled barley retains the bran and is less processed than pearled barley;
+      the two are not interchangeable in recipes due to different cook times.
+ja-JP:
+  name: 大麦、外皮付き（ハルド大麦）
+  aliases:
+    - 丸麦
+    - 押麦（外皮付き）
+    - ホール大麦
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 国内のスーパーでは押麦や丸麦が一般的で、外皮付きのハルド大麦は自然食品店や輸入食材店で扱われることが多いです。
+    - もち麦や丸麦で代用できる場合もありますが、食感や調理時間が異なります。
+zh-CN:
+  name: 大麦，带壳（未精制）
+  aliases:
+    - 全麦大麦
+    - 带皮大麦
+    - 裸大麦
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 带壳大麦在普通超市较少见，可在有机食品店、进口超市或网购平台购买。
+    - 去壳大麦（珍珠大麦）在超市更易获取，可作为替代品，但烹饪时间和口感有所不同。

@@ -1,0 +1,29 @@
+fdc_id: 169850
+slug: restaurant-italian-lasagna-with-meat
+description: Restaurant, Italian, lasagna with meat
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - meat lasagna
+    - lasagna
+  errand: null
+  notes:
+    - This is a restaurant menu item. For a store version, look for frozen meat
+      lasagna in the freezer aisle.
+ja-JP:
+  name: レストラン、イタリア料理、ミートラザニア
+  aliases:
+    - ミートラザニア
+    - ラザニア
+  errand: null
+  notes:
+    - レストランのメニュー項目です。市販品なら冷凍食品売り場の冷凍ラザニアが近いです。
+zh-CN:
+  name: 餐厅，意大利菜，肉酱千层面
+  aliases:
+    - 肉酱千层面
+    - 千层面
+  errand: null
+  notes:
+    - 这是餐厅菜品。如需零售版本，可在冷冻区找冷冻千层面。

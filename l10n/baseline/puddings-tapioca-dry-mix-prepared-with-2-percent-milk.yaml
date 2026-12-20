@@ -1,0 +1,39 @@
+fdc_id: 169612
+slug: puddings-tapioca-dry-mix-prepared-with-2-percent-milk
+description: Puddings, tapioca, dry mix, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - tapioca pudding mix
+    - tapioca pudding
+    - instant tapioca pudding
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for dry tapioca pudding mix on the baking or dessert aisle near
+      gelatin and other pudding mixes.
+    - When made as directed with 2% milk, it sets into a creamy tapioca pudding.
+ja-JP:
+  name: プディング、タピオカ、ドライミックス、低脂肪牛乳（2%）で調製したもの
+  aliases:
+    - タピオカプリンミックス
+    - タピオカプディング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では手軽に入手しにくいため、コーンスターチや寒天を使った手作りプリンで代用することもできます。
+zh-CN:
+  name: 布丁，木薯粉，干粉混合料，用低脂牛奶（2%）调制
+  aliases:
+    - 木薯布丁粉
+    - 珍珠奶布丁粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台找到西式布丁粉。
+    - 国内超市通常有其他口味的布丁粉，木薯口味相对少见。

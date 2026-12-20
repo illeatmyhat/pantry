@@ -1,0 +1,38 @@
+fdc_id: 169212
+slug: bamboo-shoots-canned-drained-solids
+description: Bamboo shoots, canned, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned bamboo shoots
+    - bamboo shoots
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables or international aisle of most supermarkets.
+    - Drain and rinse before use; fresh or vacuum-packed bamboo shoots can
+      substitute if available.
+ja-JP:
+  name: タケノコ、缶詰、固形分のみ
+  aliases:
+    - たけのこ缶
+    - 缶詰たけのこ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで広く販売されています。
+    - 水煮パックのたけのこでも代用できます。
+zh-CN:
+  name: 竹笋，罐装，固形物（沥干）
+  aliases:
+    - 罐头竹笋
+    - 竹笋罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在各大超市的罐头区均可找到。
+    - 也可用真空包装的水煮竹笋代替。

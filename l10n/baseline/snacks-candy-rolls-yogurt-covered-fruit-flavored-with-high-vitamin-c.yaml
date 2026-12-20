@@ -1,0 +1,39 @@
+fdc_id: 174779
+slug: snacks-candy-rolls-yogurt-covered-fruit-flavored-with-high-vitamin-c
+description: Snacks, candy rolls, yogurt-covered, fruit flavored with high vitamin C
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - yogurt-covered candy rolls
+    - fruit-flavored yogurt rolls
+    - vitamin C candy rolls
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy or snack aisle; often shelved near other novelty fruit
+      candies and roll-type snacks.
+    - Common in peg-bag formats near checkout lanes or in the bulk candy section.
+ja-JP:
+  name: スナック、キャンディロール、ヨーグルトコーティング、フルーツ風味・高ビタミンC
+  aliases:
+    - ヨーグルトがけキャンディロール
+    - フルーツ味ヨーグルトロールキャンディ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食料品店やオンラインショップで見つかることが多いです。
+    - 国内では類似のヨーグルトコーティングキャンディが製菓コーナーで販売される場合があります。
+zh-CN:
+  name: 零食，糖果卷，酸奶涂层，水果味，高维生素C
+  aliases:
+    - 酸奶裹糖果卷
+    - 水果味酸奶糖卷
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或糖果区可找到此类产品。
+    - 进口超市或线上平台选择更丰富。

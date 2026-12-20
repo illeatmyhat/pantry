@@ -1,0 +1,38 @@
+fdc_id: 172965
+slug: macaroni-and-cheese-loaf-chicken-pork-and-beef
+description: Macaroni and cheese loaf, chicken, pork and beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - macaroni and cheese loaf
+    - mac and cheese lunch meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the refrigerated lunch meat case near bologna and
+      other loaf meats.
+    - Also available sliced at the deli counter.
+ja-JP:
+  name: マカロニ・アンド・チーズローフ、鶏肉・豚肉・牛肉
+  aliases:
+    - マカロニチーズローフ
+    - ランチョンミート
+  errand:
+    store: online
+    section: ham_sausage
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食品店か通販で探す必要があります。
+    - 代用としてボロニアソーセージなどのスライスハムが近いです。
+zh-CN:
+  name: 通心粉奶酪午餐肉卷，鸡肉、猪肉、牛肉
+  aliases:
+    - 通心粉奶酪午餐肉
+    - 午餐肉卷
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这种西式午餐肉卷在国内超市少见，建议在进口食品店或跨境电商购买。
+    - 可用波罗尼亚香肠等切片午餐肉替代。

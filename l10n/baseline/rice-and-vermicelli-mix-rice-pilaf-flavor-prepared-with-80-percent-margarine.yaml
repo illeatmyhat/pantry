@@ -1,0 +1,36 @@
+fdc_id: 168952
+slug: rice-and-vermicelli-mix-rice-pilaf-flavor-prepared-with-80-percent-margarine
+description: Rice and vermicelli mix, rice pilaf flavor, prepared with 80% margarine
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - rice pilaf mix
+    - rice and vermicelli pilaf
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold as a boxed rice mix; cook with margarine or butter as directed.
+ja-JP:
+  name: 米とバーミセリ（極細パスタ）のミックス、ライスピラフ風味、80％マーガリンで調理
+  aliases:
+    - ピラフの素
+    - ライスピラフミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 箱入りの米ミックスは輸入食品店で見つかることが多い。
+    - ピラフの素やバターライスの素で代用できる。
+zh-CN:
+  name: 大米与细面混合料，米饭抓饭口味，用80%人造黄油烹制
+  aliases:
+    - 抓饭调理包
+    - 米饭面条混合料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 盒装即煮米饭料多见于进口超市。
+    - 按包装说明加黄油或人造黄油烹煮。

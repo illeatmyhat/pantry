@@ -1,0 +1,42 @@
+fdc_id: 170189
+slug: seeds-sesame-butter-tahini-from-roasted-and-toasted-kernels-most-common-type
+description: Seeds, sesame butter, tahini, from roasted and toasted kernels
+  (most common type)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - tahini
+    - sesame paste
+    - sesame butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find tahini near nut butters or in the international/Middle Eastern aisle
+      at most supermarkets.
+    - Stir well before use as the oil separates on standing.
+ja-JP:
+  name: 種実類、ごまバター、タヒニ、焙煎・炒りごまから作ったもの（最も一般的なタイプ）
+  aliases:
+    - タヒニ
+    - 練りごま
+    - 胡麻ペースト
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや輸入食品コーナーで見つかることが多いです。
+    - 使用前によくかき混ぜてください（油分が分離しています）。
+zh-CN:
+  name: 种子类，芝麻酱，塔希尼，由烘焙炒制芝麻仁制成（最常见类型）
+  aliases:
+    - 芝麻酱
+    - 塔希尼
+    - 麻酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或进口食品区可以找到，中式芝麻酱在国内随处可见。
+    - 使用前需充分搅拌，因油脂会分层析出。

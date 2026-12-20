@@ -1,0 +1,37 @@
+fdc_id: 169738
+slug: pasta-whole-wheat-dry-includes-foods-for-usda-s-food-distribution-program
+description: Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole wheat pasta
+    - whole grain pasta
+    - whole-wheat dry pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta aisle alongside regular dried pasta. Look for labels
+      showing 100% whole wheat or whole grain as the first ingredient.
+ja-JP:
+  name: パスタ、全粒粉・乾燥（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - 全粒粉パスタ
+    - ホールウィートパスタ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - スーパーのパスタ・麺類コーナーで扱いが増えています。取り扱いが少ない場合は輸入食品店やオンラインでも入手できます。
+zh-CN:
+  name: 意大利面，全麦，干（包括美国农业部食品分发计划食品）
+  aliases:
+    - 全麦意面
+    - 全麦通心粉
+    - 全麦干意大利面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在大型超市的粮油区或进口食品区可以找到。全麦意面较普通意面更易在进口超市或电商平台购得。

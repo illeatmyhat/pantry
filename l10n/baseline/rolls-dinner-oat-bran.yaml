@@ -1,0 +1,39 @@
+fdc_id: 175028
+slug: rolls-dinner-oat-bran
+description: Rolls, dinner, oat bran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oat bran dinner rolls
+    - oat bran rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the bakery or bread aisle; many supermarkets carry oat bran rolls
+      in the bakery section.
+    - If not available fresh, check the freezer aisle for par-baked dinner roll
+      options.
+ja-JP:
+  name: ロールパン、ディナーロール、オートブラン
+  aliases:
+    - オートブランロールパン
+    - ふすまロールパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店や大型スーパーのベーカリーコーナーで見つかる場合があります。
+    - 国内では一般的なロールパンで代用できます。
+zh-CN:
+  name: 餐包，晚餐小面包，燕麦麸皮
+  aliases:
+    - 燕麦麸餐包
+    - 麦麸小餐包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般超市较少见，可在进口超市或烘焙专卖店寻找。
+    - 也可用普通全麦餐包替代。

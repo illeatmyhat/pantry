@@ -1,0 +1,38 @@
+fdc_id: 175193
+slug: beans-kidney-all-types-mature-seeds-raw
+description: Beans, kidney, all types, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - kidney beans
+    - red kidney beans
+    - dried kidney beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dried beans and lentils aisle, often near rice and pasta.
+      Canned kidney beans are a quick substitute if you don't want to soak and
+      cook from scratch.
+ja-JP:
+  name: インゲン豆、キドニー、全種類、完熟種子、生（乾燥）
+  aliases:
+    - キドニービーンズ
+    - 赤いんげん豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥豆コーナーや輸入食品コーナーで見つかります。水煮缶詰でも代用できます。
+zh-CN:
+  name: 菜豆，红腰豆，所有类型，成熟种子，生（干燥）
+  aliases:
+    - 红腰豆
+    - 腰豆
+    - 芸豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市干货或杂粮区可以找到。也可用罐装红腰豆代替，更省时方便。

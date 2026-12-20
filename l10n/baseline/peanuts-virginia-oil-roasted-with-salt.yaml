@@ -1,0 +1,42 @@
+fdc_id: 174264
+slug: peanuts-virginia-oil-roasted-with-salt
+description: Peanuts, virginia, oil-roasted, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - Virginia peanuts
+    - oil-roasted peanuts
+    - salted peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for Virginia-variety peanuts in the snack aisle; they are larger than
+      runner peanuts and prized for their crunch.
+    - If you can't find the Virginia variety specifically, any oil-roasted
+      salted peanuts make a reasonable substitute.
+ja-JP:
+  name: ピーナッツ、バージニア種、油で炒り、塩味付き
+  aliases:
+    - バージニアピーナッツ
+    - 塩付きロースト落花生
+    - 有塩ピーナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスナック菓子コーナーで有塩ピーナッツとして販売されています。
+    - バージニア種が見つからない場合は、一般的な油炒り有塩ピーナッツで代用できます。
+zh-CN:
+  name: 花生，弗吉尼亚种，油炸，加盐
+  aliases:
+    - 弗吉尼亚花生
+    - 油炸咸花生
+    - 盐焗花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区通常有袋装油炸咸花生出售，弗吉尼亚种颗粒较大，口感酥脆。
+    - 若找不到弗吉尼亚种，普通油炸咸花生可替代使用。

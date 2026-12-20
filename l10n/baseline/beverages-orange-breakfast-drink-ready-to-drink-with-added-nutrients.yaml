@@ -1,0 +1,38 @@
+fdc_id: 175105
+slug: beverages-orange-breakfast-drink-ready-to-drink-with-added-nutrients
+description: Beverages, orange breakfast drink, ready-to-drink, with added nutrients
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - orange breakfast drink
+    - morning OJ drink
+    - fortified orange drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and beverages aisle, often near orange juice; look for
+      shelf-stable cartons or bottles. Not 100% juice — contains added vitamins
+      and minerals.
+ja-JP:
+  name: 飲料、オレンジ朝食ドリンク、レディトゥドリンク、栄養素添加
+  aliases:
+    - オレンジ朝食ドリンク
+    - 栄養強化オレンジドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ジュースコーナーやソフトドリンク売り場に置かれていることがあります。100%果汁ではなくビタミン・ミネラルが添加された飲料です。
+zh-CN:
+  name: 饮料，橙味早餐饮品，即饮型，添加营养素
+  aliases:
+    - 橙味早餐饮料
+    - 营养强化橙汁饮料
+    - 橙味营养饮品
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在饮料区或果汁货架上可以找到。注意这不是100%果汁，而是添加了维生素和矿物质的橙味饮料。

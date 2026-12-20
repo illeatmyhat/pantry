@@ -1,0 +1,39 @@
+fdc_id: 172628
+slug: lamb-new-zealand-imported-netted-shoulder-rolled-boneless-separable-lean-only-raw
+description: Lamb, New Zealand, imported, netted shoulder, rolled, boneless,
+  separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - boneless lamb shoulder roast
+    - rolled lamb shoulder
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported New Zealand lamb shoulder is best found at a butcher or upscale
+      grocer; some larger supermarkets carry it.
+    - Ask the butcher to net and roll a boneless shoulder if not pre-packaged.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ネット巻き肩肉、ロール、骨なし、赤身のみ、生
+  aliases:
+    - ラム肩ロール
+    - 骨なしラム肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は精肉店や輸入食品スーパー、業務用スーパーで見つけやすい。
+    - 一般スーパーでは冷凍ラム肉として扱われることが多い。
+zh-CN:
+  name: 羊肉，新西兰，进口，网包肩肉，卷制，去骨，仅可分离瘦肉，生
+  aliases:
+    - 去骨羊肩肉
+    - 羊肩肉卷
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉多见于进口超市、会员店或线上生鲜平台。
+    - 普通超市常以冷冻羊肉形式售卖。

@@ -1,0 +1,42 @@
+fdc_id: 172183
+slug: egg-white-raw-fresh
+description: Egg, white, raw, fresh
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - egg whites
+    - raw egg whites
+    - fresh egg whites
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find fresh egg whites in the egg section of the dairy aisle; cartons of
+      liquid egg whites are also widely available as a convenient alternative.
+    - Whole eggs can substitute if yolks are acceptable; pasteurized liquid egg
+      whites are a shelf-stable option.
+ja-JP:
+  name: 卵、卵白、生、新鮮
+  aliases:
+    - 卵白
+    - 生卵白
+    - エッグホワイト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの卵売り場で殻付き卵を購入し、卵白のみ使用するか、液状卵白製品を探してください。
+    - 液状卵白はスーパーで取り扱いが少ない場合があり、製菓材料店やオンラインでも購入できます。
+zh-CN:
+  name: 鸡蛋、蛋清、生、新鲜
+  aliases:
+    - 蛋清
+    - 蛋白
+    - 鲜蛋清
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 超市蛋品区有售整鸡蛋，可自行分离蛋清；部分超市也有盒装液态蛋清出售。
+    - 液态蛋清在大型超市或进口超市更易找到，也可在电商平台购买。

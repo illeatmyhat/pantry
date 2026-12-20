@@ -1,0 +1,36 @@
+fdc_id: 170197
+slug: beef-cured-breakfast-strips-raw-or-unheated
+description: Beef, cured, breakfast strips, raw or unheated
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef breakfast strips
+    - beef bacon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A bacon-style cured beef product; check the bacon section or a butcher.
+    - Less common than pork bacon; halal or kosher grocers may stock it.
+ja-JP:
+  name: 牛肉、塩漬け、ブレックファストストリップ（ベーコン状）、生または未加熱
+  aliases:
+    - ビーフベーコン
+  errand:
+    store: online
+    section: ham_sausage
+  notes:
+    - 豚ベーコンに代わる牛肉製品で、一般の店ではほぼ扱いがない。
+    - 輸入食材店やハラルショップ、通販で探すのが確実。
+zh-CN:
+  name: 牛肉，腌制，早餐肉条（培根状），生或未加热
+  aliases:
+    - 牛肉培根
+    - 牛培根
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 类似培根的腌牛肉，普通超市少见。
+    - 可在进口超市、清真食品店或电商购买。

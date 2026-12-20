@@ -1,0 +1,39 @@
+fdc_id: 170054
+slug: tomato-products-canned-sauce
+description: Tomato products, canned, sauce
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tomato sauce
+    - canned tomato sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other tomato products such as
+      paste and crushed tomatoes.
+    - Plain tomato sauce is a versatile base; tomato purée or crushed tomatoes
+      can substitute in most recipes.
+ja-JP:
+  name: トマト加工品、缶詰、ソース
+  aliases:
+    - トマトソース缶
+    - 缶詰トマトソース
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーでトマト缶類と並んで販売されています。
+    - トマトピューレや裏ごしトマト缶でも代用できます。
+zh-CN:
+  name: 番茄制品，罐装，番茄酱汁
+  aliases:
+    - 番茄酱罐头
+    - 罐装番茄汁
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄制品货架上可以找到。
+    - 番茄泥或碎番茄罐头可作为替代品。

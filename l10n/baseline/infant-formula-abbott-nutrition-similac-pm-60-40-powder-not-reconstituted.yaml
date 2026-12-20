@@ -1,0 +1,36 @@
+fdc_id: 172307
+slug: infant-formula-abbott-nutrition-similac-pm-60-40-powder-not-reconstituted
+description: Infant formula, ABBOTT NUTRITION, SIMILAC, PM 60/40, powder not reconstituted
+category: Baby Foods
+brand: Abbott Similac
+en-US:
+  aliases:
+    - Similac PM 60/40 powder
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with other infant formulas; PM 60/40 is a
+      specialty low-mineral formula often kept behind the counter or ordered
+      through a pharmacy.
+ja-JP:
+  name: 乳児用調製粉乳、アボットニュートリション、シミラック、PM 60/40、粉末・未調乳
+  aliases:
+    - シミラック 粉ミルク
+    - 乳児用粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 日本の店頭ではほぼ流通しておらず、輸入品としてオンラインで取り寄せるのが現実的です。
+zh-CN:
+  name: 婴儿配方奶粉、雅培营养、美赞臣/雅培喜康宝、PM 60/40、未冲调粉末
+  aliases:
+    - 雅培喜康宝奶粉
+    - 婴儿配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这是低矿物质特殊配方，国内一般通过跨境电商购买。

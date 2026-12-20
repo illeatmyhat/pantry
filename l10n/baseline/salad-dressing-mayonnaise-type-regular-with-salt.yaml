@@ -1,0 +1,37 @@
+fdc_id: 171403
+slug: salad-dressing-mayonnaise-type-regular-with-salt
+description: Salad dressing, mayonnaise type, regular, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - mayo-style salad dressing
+    - Miracle Whip-style dressing
+    - salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near the mayonnaise and salad dressings aisle. Miracle Whip is the
+      most widely known brand of this style; it is tangier and slightly sweeter
+      than true mayonnaise.
+ja-JP:
+  name: サラダドレッシング、マヨネーズタイプ、レギュラー、食塩入り
+  aliases:
+    - マヨネーズタイプドレッシング
+    - サラダドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食料品店やインターナショナルコーナーで取り扱いがある場合があります。日本の一般的なマヨネーズとは異なり、酸味が強くやや甘めのタイプです。
+zh-CN:
+  name: 沙拉酱，蛋黄酱类型，普通，含盐
+  aliases:
+    - 蛋黄酱型沙拉酱
+    - 沙拉调味酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区与蛋黄酱、沙拉酱陈列在一起。口感比传统蛋黄酱更酸甜，可作为蛋黄酱的替代品使用。

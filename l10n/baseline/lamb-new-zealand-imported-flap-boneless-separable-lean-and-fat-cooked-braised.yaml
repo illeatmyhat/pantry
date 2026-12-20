@@ -1,0 +1,39 @@
+fdc_id: 172630
+slug: lamb-new-zealand-imported-flap-boneless-separable-lean-and-fat-cooked-braised
+description: Lamb, New Zealand, imported, flap, boneless, separable lean and
+  fat, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb flap
+    - lamb breast/flap
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb flap is uncommon in US supermarkets; try a butcher, halal market, or
+      order online.
+    - Lamb breast or belly can substitute.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入、バラ(フラップ)、骨なし、赤身と脂身、加熱調理済み、蒸し煮
+  aliases:
+    - ラムバラ
+    - ラムフラップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムのバラ肉は一般スーパーでは入手しにくく、輸入食材店や精肉専門店、通販が確実です。
+    - ラムチョップや肩肉で代用できます。
+zh-CN:
+  name: 羊肉、新西兰、进口、腹肋肉(flap)、去骨、瘦肉与肥肉、煮熟、焖
+  aliases:
+    - 羊腩
+    - 羊腹肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊腩在普通超市少见，可到进口超市、清真肉铺或网购购买。
+    - 可用羊胸肉或羊肩肉替代。

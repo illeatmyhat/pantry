@@ -1,0 +1,40 @@
+fdc_id: 175257
+slug: peas-split-mature-seeds-cooked-boiled-with-salt
+description: Peas, split, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - split peas
+    - cooked split peas
+    - boiled split peas
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in bags near lentils and dried beans; the cooked form is simply
+      the home-prepared result.
+    - Both green and yellow varieties are widely available.
+ja-JP:
+  name: エンドウ豆、乾燥割り豆、成熟種子、調理済み、塩ゆで
+  aliases:
+    - スプリットピー
+    - 割り豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥豆・レンズ豆コーナーで袋入りのスプリットピーが購入できます。
+    - スープや煮込み料理に使われ、緑・黄色の2種類があります。
+zh-CN:
+  name: 豌豆，去皮对半干豆，成熟种子，煮熟，加盐
+  aliases:
+    - 开边豌豆
+    - 裂豌豆
+    - 去皮干豌豆
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在大型超市杂粮区或干货区可购买到袋装干豌豆。
+    - 绿色和黄色两种均有售，常用于熬汤或煮粥。

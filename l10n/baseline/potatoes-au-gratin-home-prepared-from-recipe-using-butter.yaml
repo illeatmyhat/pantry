@@ -1,0 +1,40 @@
+fdc_id: 170442
+slug: potatoes-au-gratin-home-prepared-from-recipe-using-butter
+description: Potatoes, au gratin, home-prepared from recipe using butter
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - au gratin potatoes
+    - cheesy potatoes
+    - scalloped potatoes with cheese
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Yukon Gold potatoes in the produce section; pick up butter,
+      cheese, and cream in dairy.
+    - This is a home-cooked dish — buy the raw ingredients and prepare from
+      scratch.
+ja-JP:
+  name: ポテト、オーグラタン、バターを使った自家製レシピ
+  aliases:
+    - ポテトグラタン
+    - じゃがいものグラタン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - じゃがいもは青果コーナーで、バターや生クリームは乳製品コーナーで購入できます。
+    - 家庭で調理する料理のため、材料をそろえて手作りしてください。
+zh-CN:
+  name: 土豆，奶油焗烤，用黄油自制食谱
+  aliases:
+    - 奶油焗土豆
+    - 焗烤土豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 土豆在蔬菜区购买，黄油和奶酪在乳制品区选购。
+    - 这是一道家庭自制菜肴，需自行准备食材烹饪。

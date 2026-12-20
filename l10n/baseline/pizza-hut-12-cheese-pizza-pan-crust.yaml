@@ -1,0 +1,26 @@
+fdc_id: 172041
+slug: pizza-hut-12-cheese-pizza-pan-crust
+description: PIZZA HUT 12" Cheese Pizza, Pan Crust
+category: Fast Foods
+brand: PIZZA HUT
+en-US:
+  aliases:
+    - Pizza Hut pan cheese pizza
+  errand: null
+  notes:
+    - This is a restaurant menu item ordered directly from Pizza Hut, not a
+      retail product.
+ja-JP:
+  name: ピザハット 12インチ チーズピザ、パンクラスト
+  aliases:
+    - ピザハットのチーズピザ
+  errand: null
+  notes:
+    - ピザハットの店舗で注文するメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 必胜客 12英寸 芝士比萨，厚底（铁盘）饼底
+  aliases:
+    - 必胜客芝士比萨
+  errand: null
+  notes:
+    - 这是必胜客餐厅的菜单产品，需到店或外送下单，零售渠道不出售。

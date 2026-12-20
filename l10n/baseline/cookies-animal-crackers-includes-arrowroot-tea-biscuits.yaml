@@ -1,0 +1,41 @@
+fdc_id: 168014
+slug: cookies-animal-crackers-includes-arrowroot-tea-biscuits
+description: Cookies, animal crackers (includes arrowroot, tea biscuits)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - animal crackers
+    - arrowroot cookies
+    - tea biscuits
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cookie aisle of any supermarket.
+    - Arrowroot biscuits and tea biscuits are common varieties, often shelved
+      nearby.
+ja-JP:
+  name: クッキー、アニマルクラッカー（アロールート、ティービスケットを含む）
+  aliases:
+    - アニマルクラッカー
+    - 動物クッキー
+    - ティービスケット
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ビスケットコーナーで購入できます。
+    - アロールートビスケットは輸入食品店でも見つかることがあります。
+zh-CN:
+  name: 饼干，动物饼干（包括竹芋饼干、茶饼干）
+  aliases:
+    - 动物饼干
+    - 小动物饼干
+    - 茶饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干区可购买到动物饼干。
+    - 竹芋饼干在进口超市或线上平台更易找到。

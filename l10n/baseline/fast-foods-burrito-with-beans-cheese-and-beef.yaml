@@ -1,0 +1,32 @@
+fdc_id: 173278
+slug: fast-foods-burrito-with-beans-cheese-and-beef
+description: Fast foods, burrito, with beans, cheese, and beef
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - bean and cheese burrito
+    - beef burrito
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+    - Frozen burritos are a close store-bought substitute, found in the freezer
+      aisle.
+ja-JP:
+  name: ファストフード、ブリトー、豆・チーズ・牛肉入り
+  aliases:
+    - ビーフブリトー
+    - ブリトー
+  errand: null
+  notes:
+    - これはファストフードのメニュー品で、小売販売はされていません。
+    - 代わりに冷凍ブリトーが冷凍食品売り場で手に入る場合があります。
+zh-CN:
+  name: 快餐、墨西哥卷饼、含豆、奶酪和牛肉
+  aliases:
+    - 牛肉卷饼
+    - 墨西哥卷饼
+  errand: null
+  notes:
+    - 这是快餐店菜品，并非零售商品。
+    - 冷冻卷饼是较接近的替代品，可在冷冻食品区找到。

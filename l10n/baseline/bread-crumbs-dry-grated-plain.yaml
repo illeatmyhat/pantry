@@ -1,0 +1,41 @@
+fdc_id: 174928
+slug: bread-crumbs-dry-grated-plain
+description: Bread, crumbs, dry, grated, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - breadcrumbs
+    - plain breadcrumbs
+    - dry breadcrumbs
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or bread aisle near stuffing mixes and croutons.
+    - Italian-style seasoned breadcrumbs are a common alternative if plain are
+      unavailable.
+ja-JP:
+  name: パン粉、乾燥、すりおろし、プレーン
+  aliases:
+    - パン粉
+    - ドライパン粉
+    - 洋風パン粉
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物・パスタコーナーや製菓材料売り場で見つかります。
+    - 日本の生パン粉とは異なり、細かくサラサラした乾燥タイプです。
+zh-CN:
+  name: 面包糠，干燥，磨碎，原味
+  aliases:
+    - 面包糠
+    - 干面包糠
+    - 面包屑
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市的调味品或烘焙原料区可以找到。
+    - 也可用馒头晒干后研磨代替。

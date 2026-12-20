@@ -1,0 +1,41 @@
+fdc_id: 169137
+slug: mung-beans-mature-seeds-sprouted-cooked-boiled-drained-without-salt
+description: Mung beans, mature seeds, sprouted, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bean sprouts
+    - mung bean sprouts
+    - sprouted mung beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh mung bean sprouts are sold in the produce section; canned bean
+      sprouts are in the canned goods aisle.
+    - If you can't find fresh sprouts, canned mung bean sprouts make a
+      reasonable substitute.
+ja-JP:
+  name: 緑豆、成熟種子、もやし、加熱調理済み、ゆで、水切り、食塩不使用
+  aliases:
+    - 緑豆もやし
+    - もやし
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でほぼ通年手に入ります。
+    - 缶詰のもやしは缶詰コーナーで見つかることもあります。
+zh-CN:
+  name: 绿豆，成熟种子，发芽，熟制，水煮，沥干，不加盐
+  aliases:
+    - 绿豆芽
+    - 豆芽
+    - 豆芽菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜绿豆芽在超市蔬菜区即可购买，价格实惠，常年有售。
+    - 如买不到新鲜豆芽，可用黄豆芽代替，口感略有不同。

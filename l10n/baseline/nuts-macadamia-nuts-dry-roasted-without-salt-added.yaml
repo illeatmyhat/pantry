@@ -1,0 +1,41 @@
+fdc_id: 170179
+slug: nuts-macadamia-nuts-dry-roasted-without-salt-added
+description: Nuts, macadamia nuts, dry roasted, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - macadamia nuts
+    - dry roasted macadamias
+    - unsalted macadamia nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack nut aisle or bulk bins at most supermarkets.
+    - Unsalted varieties may have a smaller selection than salted; check health
+      food sections if not in the main snack aisle.
+ja-JP:
+  name: ナッツ、マカダミアナッツ、から炒り、食塩不使用
+  aliases:
+    - マカダミアナッツ
+    - ローストマカダミア
+    - 無塩マカダミアナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 製菓材料コーナーやスナックナッツコーナーで見つかることが多いです。
+    - 無塩タイプは取り扱いが限られる場合があり、輸入食品コーナーも確認してみてください。
+zh-CN:
+  name: 坚果，夏威夷果，干焙，不加盐
+  aliases:
+    - 夏威夷果
+    - 澳洲坚果
+    - 无盐夏威夷果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果货架上通常可以找到。
+    - 无盐款式选择相对较少，可在烘焙原料区或进口食品区查找。

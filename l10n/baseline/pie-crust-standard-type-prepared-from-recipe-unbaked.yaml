@@ -1,0 +1,41 @@
+fdc_id: 172814
+slug: pie-crust-standard-type-prepared-from-recipe-unbaked
+description: Pie crust, standard-type, prepared from recipe, unbaked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - homemade pie crust
+    - pie dough
+    - pie pastry
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - This is a made-from-scratch crust; purchase all-purpose flour, shortening
+      or butter, and salt in the baking aisle to make it yourself.
+    - Ready-made refrigerated pie crusts or frozen pie shells are widely
+      available as substitutes.
+ja-JP:
+  name: パイクラスト、標準タイプ、レシピから手作り、未焼成
+  aliases:
+    - パイ生地
+    - タルト生地
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 手作りのパイ生地は、薄力粉・バター・塩など製菓材料売り場の材料で作れます。
+    - 市販の冷凍パイシートで代用可能です。
+zh-CN:
+  name: 派皮，标准型，按食谱自制，未烘烤
+  aliases:
+    - 派皮
+    - 挞皮
+    - 油酥面团
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 此为自制派皮，需购买低筋面粉、黄油或起酥油、盐等材料自行制作。
+    - 超市烘焙区或冷冻区通常有现成的冷冻派皮可供替代。

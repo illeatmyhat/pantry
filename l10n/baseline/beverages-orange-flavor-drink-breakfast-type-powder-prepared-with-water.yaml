@@ -1,0 +1,41 @@
+fdc_id: 173236
+slug: beverages-orange-flavor-drink-breakfast-type-powder-prepared-with-water
+description: Beverages, orange-flavor drink, breakfast type, powder, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - orange drink mix
+    - powdered orange breakfast drink
+    - orange flavored drink powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find powdered drink mixes near the juice aisle or in the beverages section
+      alongside Kool-Aid and similar products.
+    - This is a flavored drink powder, not real orange juice; it is typically
+      mixed with water before serving.
+ja-JP:
+  name: 飲料、オレンジ風味ドリンク、朝食用、粉末、水で調製したもの
+  aliases:
+    - オレンジドリンクの素
+    - 粉末オレンジジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーでは取り扱いが少なく、輸入食品店やオンラインショップで見つかることが多いです。
+    - 粉末タイプのオレンジ風味飲料で、水に溶かして飲むものです。
+zh-CN:
+  name: 饮料，橙味饮品，早餐型，粉末，用水冲调
+  aliases:
+    - 橙味固体饮料
+    - 橙汁粉
+    - 冲调橙味饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市饮料区或冲调饮品货架可以找到此类粉末饮料。
+    - 这是一种人工橙味粉末饮料，并非真正的橙汁，按包装指示加水冲调即可饮用。

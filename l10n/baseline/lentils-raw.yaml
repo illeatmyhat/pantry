@@ -1,0 +1,40 @@
+fdc_id: 172420
+slug: lentils-raw
+description: Lentils, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - lentils
+    - dry lentils
+    - dried lentils
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dried beans and grains aisle, often near rice and dried pasta.
+    - Available in green, brown, red, and black varieties; all are
+      interchangeable in most recipes.
+ja-JP:
+  name: レンズ豆、乾燥
+  aliases:
+    - レンズ豆
+    - 乾燥レンズ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで取り扱いがあります。
+    - 赤レンズ豆・緑レンズ豆などの種類があります。
+zh-CN:
+  name: 扁豆，生（干）
+  aliases:
+    - 红扁豆
+    - 绿扁豆
+    - 干扁豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在杂粮区或干货区可以找到，常见红扁豆和绿扁豆两种。
+    - 大型超市和网购平台均有售。

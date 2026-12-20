@@ -1,0 +1,42 @@
+fdc_id: 168850
+slug: snacks-beef-sticks-smoked
+description: Snacks, beef sticks, smoked
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - beef sticks
+    - smoked beef sticks
+    - meat sticks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found near jerky and meat snacks in the snack aisle or near the checkout
+      area.
+    - Slim Jims and similar products are widely available; thicker artisan
+      versions may be at specialty or deli counters.
+ja-JP:
+  name: スナック、ビーフスティック、スモーク
+  aliases:
+    - ビーフスティック
+    - スモークビーフスティック
+    - 肉スティック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - ジャーキー売り場で見つかることもあります。
+zh-CN:
+  name: 零食，牛肉棒，烟熏
+  aliases:
+    - 牛肉棒
+    - 烟熏牛肉棒
+    - 肉棒零食
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市零食区或进口食品区可以找到。
+    - 也可在山姆会员店等会员制超市购买到多种口味。

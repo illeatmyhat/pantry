@@ -1,0 +1,39 @@
+fdc_id: 168593
+slug: seeds-sunflower-seed-kernels-oil-roasted-with-salt-added
+description: Seeds, sunflower seed kernels, oil roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - roasted salted sunflower seeds
+    - sunflower kernels
+    - sunflower seeds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find them in the snack or nut aisle, sold in bags or canisters.
+    - Also available in the bulk foods section at some stores.
+ja-JP:
+  name: ひまわりの種・むき実・油で炒り焼き・塩味
+  aliases:
+    - ひまわりの種
+    - サンフラワーシード
+    - ローストひまわりの種
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのおつまみ・ナッツコーナーで袋入りが見つかります。
+    - 輸入食品コーナーや製菓材料売り場にある場合もあります。
+zh-CN:
+  name: 葵花子仁，油烤，加盐
+  aliases:
+    - 烤葵花籽
+    - 盐焗瓜子仁
+    - 葵瓜子仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果炒货区均有销售，常见袋装或罐装。

@@ -1,0 +1,36 @@
+fdc_id: 171557
+slug: soup-tomato-rice-canned-condensed
+description: Soup, tomato rice, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato rice soup
+    - canned tomato rice soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; dilute with one can of water before
+      serving.
+    - Less common than plain tomato soup — check stores that carry a wide range
+      of canned soups.
+ja-JP:
+  name: スープ、トマトライス、缶詰、濃縮タイプ
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 日本では一般的なスーパーではほぼ流通していないため、代替としてトマトスープ缶を活用できます。
+zh-CN:
+  name: 汤，番茄米饭，罐装，浓缩型
+  aliases:
+    - 番茄米饭浓缩汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口食品超市或跨境电商平台购买。
+    - 可用普通番茄汤罐头加米饭自行调配替代。

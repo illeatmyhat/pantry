@@ -1,0 +1,41 @@
+fdc_id: 173568
+slug: shortening-confectionery-coconut-hydrogenated-and-or-palm-kernel-hydrogenated
+description: Shortening confectionery, coconut (hydrogenated) and or palm kernel
+  (hydrogenated)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - confectionery shortening
+    - coconut shortening
+    - palm kernel shortening
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Used primarily in candy-making and coating chocolates; typically sold in
+      bulk at restaurant supply or specialty baking shops.
+    - Refined coconut oil or palm kernel oil can substitute in confectionery
+      applications.
+ja-JP:
+  name: ショートニング（菓子用）、ココナッツ（硬化）および／またはパームカーネル（硬化）
+  aliases:
+    - 製菓用ショートニング
+    - ヤシ油ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や業務用食材店で取り扱われることが多いです。
+    - チョコレートコーティングやキャンディ製造に使用される特殊な油脂です。
+zh-CN:
+  name: 糖果用起酥油，椰子油（氢化）和/或棕榈仁油（氢化）
+  aliases:
+    - 糖果起酥油
+    - 氢化椰子油起酥油
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 主要用于糖果制作和巧克力涂层，通常在烘焙原料专卖店或进口商超有售。
+    - 可用精制椰子油或棕榈仁油在糖果工艺中替代。

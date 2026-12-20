@@ -1,0 +1,29 @@
+fdc_id: 173615
+slug: chicken-broilers-or-fryers-leg-meat-and-skin-cooked-fried-batter
+description: Chicken, broilers or fryers, leg, meat and skin, cooked, fried, batter
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - fried chicken leg
+    - battered fried chicken
+  errand: null
+  notes:
+    - Sold as prepared food at deli/fried-chicken counters; buy raw chicken legs
+      in the meat section if cooking at home.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、もも肉、肉と皮、加熱調理済み、フライ、衣付き
+  aliases:
+    - フライドチキン
+    - 鶏もも肉のフライ
+  errand: null
+  notes:
+    - 惣菜コーナーやフライドチキン店で買えます。自宅で作る場合は精肉コーナーの鶏もも肉を使います。
+zh-CN:
+  name: 鸡肉，肉用仔鸡或炸用鸡，腿，肉和皮，熟，油炸，裹糊
+  aliases:
+    - 炸鸡腿
+    - 裹糊炸鸡
+  errand: null
+  notes:
+    - 多为熟食或快餐，可在熟食区买到；在家自制可买生鸡腿（肉类区）。

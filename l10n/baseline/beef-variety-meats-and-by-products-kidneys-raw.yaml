@@ -1,0 +1,39 @@
+fdc_id: 169449
+slug: beef-variety-meats-and-by-products-kidneys-raw
+description: Beef, variety meats and by-products, kidneys, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef kidney
+    - beef kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most US supermarkets don't stock kidney; ask a butcher or check
+      ethnic/halal markets.
+    - Often must be special-ordered.
+ja-JP:
+  name: 牛肉、内臓および副生物、腎臓、生
+  aliases:
+    - 牛の腎臓
+    - ビーフキドニー
+    - マメ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱わないため、精肉専門店やホルモン専門店で探す。
+    - 「マメ」と呼ばれることもある。
+zh-CN:
+  name: 牛肉，杂碎及副产品，肾，生
+  aliases:
+    - 牛腰子
+    - 牛肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可到农贸市场或肉铺购买。
+    - 也常用于爆炒等菜肴。

@@ -1,0 +1,39 @@
+fdc_id: 169626
+slug: frostings-white-fluffy-dry-mix-prepared-with-water
+description: Frostings, white, fluffy, dry mix, prepared with water
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fluffy white frosting
+    - white frosting mix
+    - meringue-style frosting
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside cake mixes and other frosting mixes.
+    - Makes a marshmallow-like frosting; just-add-water packets are widely
+      available.
+ja-JP:
+  name: フロスティング、ホワイト、ふわふわタイプ、ドライミックス、水で調製済み
+  aliases:
+    - ホワイトフロスティング
+    - ふわふわアイシング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで見つかることがあります。
+    - 国内ではマシュマロクリームや市販のホイップフロスティングで代用できます。
+zh-CN:
+  name: 糖霜，白色，蓬松型，干粉混合料，加水调制
+  aliases:
+    - 白色蓬松糖霜
+    - 奶油霜粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在烘焙专业店或进口超市的烘焙原料区可以找到此类干粉糖霜。
+    - 可用打发蛋白霜或市售裱花奶油代替。

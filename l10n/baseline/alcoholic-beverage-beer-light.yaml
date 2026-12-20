@@ -1,0 +1,40 @@
+fdc_id: 168749
+slug: alcoholic-beverage-beer-light
+description: Alcoholic beverage, beer, light
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light beer
+    - lite beer
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer aisle or dedicated alcohol section of most supermarkets
+      and convenience stores.
+    - Widely available in cans, bottles, and on draft.
+ja-JP:
+  name: アルコール飲料、ビール、ライト
+  aliases:
+    - ライトビール
+    - 糖質オフビール
+    - 発泡酒（ライト）
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニのビール・発泡酒コーナーで購入できます。
+    - 日本では「糖質オフ」「カロリーオフ」表示の缶ビールや発泡酒が相当します。
+zh-CN:
+  name: 酒精饮料，啤酒，淡啤酒
+  aliases:
+    - 淡啤酒
+    - 低卡啤酒
+    - 清爽啤酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市饮料区或酒水专区均可找到。
+    - 国内常见的低度或低热量啤酒即为此类产品。

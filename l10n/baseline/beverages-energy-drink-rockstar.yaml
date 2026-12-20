@@ -1,0 +1,37 @@
+fdc_id: 171937
+slug: beverages-energy-drink-rockstar
+description: Beverages, Energy drink, ROCKSTAR
+category: Beverages
+brand: ROCKSTAR
+en-US:
+  aliases:
+    - Rockstar energy drink
+    - energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found with sports and energy drinks; widely stocked at convenience stores
+      too.
+ja-JP:
+  name: 飲料、エナジードリンク、ROCKSTAR
+  aliases:
+    - ロックスター
+    - エナジードリンク
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本では取扱いが限られるため輸入店や通販で探すのが確実。
+    - モンスターやレッドブルが一般的な代替品。
+zh-CN:
+  name: 饮料、能量饮料、ROCKSTAR
+  aliases:
+    - Rockstar能量饮料
+    - 能量饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内零售较少见，建议通过进口超市或跨境电商购买。
+    - 可用红牛、魔爪等能量饮料替代。

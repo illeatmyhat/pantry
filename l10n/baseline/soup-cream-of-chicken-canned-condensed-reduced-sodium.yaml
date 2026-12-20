@@ -1,0 +1,39 @@
+fdc_id: 171602
+slug: soup-cream-of-chicken-canned-condensed-reduced-sodium
+description: Soup, cream of chicken, canned, condensed, reduced sodium
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of chicken soup
+    - condensed cream of chicken soup
+    - cream of chicken condensed soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; look for reduced-sodium or lower-sodium
+      labeling on the can.
+    - Can be used as-is or diluted with water or milk; often used as a cooking
+      base in casseroles and sauces.
+ja-JP:
+  name: スープ、クリームオブチキン、缶詰、濃縮タイプ、低ナトリウム
+  aliases:
+    - クリームオブチキンスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで入手できます。
+    - シチューやグラタンのベースとして使われることが多い缶詰濃縮スープです。
+zh-CN:
+  name: 汤，鸡肉奶油浓汤，罐装，浓缩型，低钠
+  aliases:
+    - 奶油鸡汤罐头
+    - 浓缩奶油鸡汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员制超市（如山姆会员店）的进口食品区找到。
+    - 常用作炖菜或焗烤的汤底，使用时按比例加水或牛奶稀释。

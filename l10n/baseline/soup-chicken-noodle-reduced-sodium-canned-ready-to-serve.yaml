@@ -1,0 +1,40 @@
+fdc_id: 174064
+slug: soup-chicken-noodle-reduced-sodium-canned-ready-to-serve
+description: Soup, chicken noodle, reduced sodium, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken noodle soup
+    - low-sodium chicken noodle soup
+    - reduced sodium canned soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside regular chicken noodle soups;
+      look for 'reduced sodium' or 'lower sodium' labeling.
+    - Regular canned chicken noodle soup can substitute if sodium content is not
+      a concern.
+ja-JP:
+  name: スープ、チキンヌードル、減塩、缶詰、そのまま飲めるタイプ
+  aliases:
+    - チキンヌードルスープ缶
+    - 減塩チキンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では一般的な缶詰スープとして類似品が少ないため、自作や和風のチキンスープで代用することも一案です。
+zh-CN:
+  name: 汤，鸡肉面条，低钠，罐装，即食
+  aliases:
+    - 低钠鸡肉面条汤罐头
+    - 减盐鸡汤面罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市进口食品区或山姆会员店可能有售，也可通过跨境电商购买。
+    - 国内较难找到同类产品，可用国产鸡汤罐头或自制鸡汤面条代替。

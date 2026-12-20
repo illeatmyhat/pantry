@@ -1,0 +1,30 @@
+fdc_id: 169021
+slug: cracker-barrel-onion-rings-thick-cut
+description: CRACKER BARREL, onion rings, thick-cut
+category: Restaurant Foods
+brand: CRACKER BARREL
+en-US:
+  aliases:
+    - onion rings
+  errand: null
+  notes:
+    - This is a restaurant menu item from Cracker Barrel and is not sold at
+      retail.
+    - For a home version, look for breaded onion rings in the supermarket frozen
+      section.
+ja-JP:
+  name: クラッカーバレル、オニオンリング、厚切り
+  aliases:
+    - オニオンリング
+  errand: null
+  notes:
+    - これはクラッカーバレルのレストランメニュー商品で、小売販売はされていません。
+    - 家庭向けには冷凍食品売り場の冷凍オニオンリングが代用できます。
+zh-CN:
+  name: 克拉克巴雷尔（Cracker Barrel），洋葱圈，厚切
+  aliases:
+    - 洋葱圈
+  errand: null
+  notes:
+    - 这是Cracker Barrel餐厅的菜单食品，零售渠道不出售。
+    - 如想在家制作，可在超市冷冻区找到裹粉洋葱圈替代。

@@ -1,0 +1,41 @@
+fdc_id: 172370
+slug: oil-vegetable-soybean-refined
+description: Oil, vegetable, soybean, refined
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - soybean oil
+    - vegetable oil
+    - soy oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Sold as both 'soybean oil' and generic 'vegetable oil' in most
+      supermarkets.
+    - Found in the cooking oils aisle near other vegetable and canola oils.
+ja-JP:
+  name: 油、植物性、大豆油、精製
+  aliases:
+    - 大豆油
+    - サラダ油
+    - 植物油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場でサラダ油や大豆油として販売されています。
+    - キャノーラ油や調合サラダ油で代用可能です。
+zh-CN:
+  name: 油脂，植物油，大豆油，精炼
+  aliases:
+    - 大豆油
+    - 豆油
+    - 色拉油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市粮油区均有销售，通常以5L或10L桶装为主。
+    - 可用玉米油或调和油代替。

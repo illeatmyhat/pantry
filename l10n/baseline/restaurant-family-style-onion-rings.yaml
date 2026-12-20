@@ -1,0 +1,26 @@
+fdc_id: 169027
+slug: restaurant-family-style-onion-rings
+description: Restaurant, family style, onion rings
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - onion rings
+  errand: null
+  notes:
+    - This is a restaurant menu item. For home cooking, look for frozen onion
+      rings in the freezer aisle.
+ja-JP:
+  name: レストラン、ファミリースタイル、オニオンリング
+  aliases:
+    - オニオンリング
+  errand: null
+  notes:
+    - これはレストランのメニュー品です。家庭用には冷凍のオニオンリングが冷凍食品売り場にあります。
+zh-CN:
+  name: 餐厅、家庭式、洋葱圈
+  aliases:
+    - 洋葱圈
+  errand: null
+  notes:
+    - 这是餐厅菜品。家庭食用可在冷冻食品区找到速冻洋葱圈。

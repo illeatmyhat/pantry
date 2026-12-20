@@ -1,0 +1,42 @@
+fdc_id: 171890
+slug: beverages-coffee-brewed-prepared-with-tap-water
+description: Beverages, coffee, brewed, prepared with tap water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - brewed coffee
+    - drip coffee
+    - black coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Buy whole-bean or ground coffee in the coffee aisle and brew at home with
+      tap water.
+    - Alternatively available ready-to-drink in the refrigerated section at many
+      stores.
+ja-JP:
+  name: 飲料、コーヒー、ブリュー（抽出）、水道水で調製
+  aliases:
+    - ドリップコーヒー
+    - ブラックコーヒー
+    - レギュラーコーヒー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - 豆または粉タイプのレギュラーコーヒーをコーヒー売り場で購入し、自宅で抽出します。
+    - 缶コーヒーやパックコーヒーとして飲料コーナーでも入手可能です。
+zh-CN:
+  name: 饮料，咖啡，冲泡，用自来水调制
+  aliases:
+    - 黑咖啡
+    - 美式咖啡
+    - 滴滤咖啡
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 可在超市咖啡/茶叶区购买咖啡豆或咖啡粉，用自来水在家冲泡。
+    - 即饮黑咖啡也可在饮料区或便利店找到。

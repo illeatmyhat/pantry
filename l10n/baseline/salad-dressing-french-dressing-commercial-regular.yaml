@@ -1,0 +1,38 @@
+fdc_id: 171414
+slug: salad-dressing-french-dressing-commercial-regular
+description: Salad dressing, french dressing, commercial, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - French dressing
+    - red French dressing
+    - classic French dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - The 'regular' version is the full-fat, classic style — look for low-fat if
+      you need a lighter option.
+ja-JP:
+  name: サラダドレッシング、フレンチドレッシング、市販品、レギュラー
+  aliases:
+    - フレンチドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で市販瓶入りが見つかります。
+    - 日本ではフレンチドレッシングの市販品は比較的少ないため、洋風ドレッシングコーナーを確認してください。
+zh-CN:
+  name: 沙拉酱，法式沙拉酱，商业成品，普通型
+  aliases:
+    - 法式沙拉酱
+    - 法式调味汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型进口超市或会员制超市（如山姆、麦德龙）的进口食品区可能有售。
+    - 也可通过跨境电商平台购买，国内普通超市较少见。

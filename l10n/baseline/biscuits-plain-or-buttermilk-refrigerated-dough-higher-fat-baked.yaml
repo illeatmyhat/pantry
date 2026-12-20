@@ -1,0 +1,38 @@
+fdc_id: 172669
+slug: biscuits-plain-or-buttermilk-refrigerated-dough-higher-fat-baked
+description: Biscuits, plain or buttermilk, refrigerated dough, higher fat, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - refrigerated biscuits
+    - canned biscuits
+    - pop-can biscuits
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or dough section near crescent rolls and
+      cinnamon rolls.
+    - Look for tubes of ready-to-bake biscuit dough; bake according to package
+      directions.
+ja-JP:
+  name: ビスケット（プレーンまたはバターミルク）、冷蔵生地、高脂肪、焼き上げ済み
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食品店やコストコなどで冷蔵の缶入り生地が見つかることがあります。
+    - 日本では入手困難なため、スコーンやパンケーキで代用するか、オンラインで輸入品を探してください。
+zh-CN:
+  name: 饼干（原味或白脱牛奶味），冷藏面团，高脂肪，烘焙成品
+  aliases:
+    - 美式罐装饼干
+    - 冷藏面团饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类冷藏生面团在国内普通超市较难找到，可在进口超市或山姆会员店的冷藏区寻找。
+    - 也可通过跨境电商购买，或自行用低筋面粉和黄油制作。

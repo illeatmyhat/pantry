@@ -1,0 +1,39 @@
+fdc_id: 172667
+slug: biscuits-plain-or-buttermilk-frozen-baked
+description: Biscuits, plain or buttermilk, frozen, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen biscuits
+    - buttermilk biscuits
+    - ready-to-eat biscuits
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen bread or frozen breakfast section of most
+      supermarkets.
+    - They bake straight from frozen; no thawing needed.
+ja-JP:
+  name: ビスケット（プレーンまたはバターミルク）、冷凍、焼き済み
+  aliases:
+    - 冷凍ビスケット
+    - アメリカンビスケット
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - アメリカ式の層状ビスケットで、日本のビスケット（クッキー類）とは異なります。
+zh-CN:
+  name: 饼干（原味或白脱牛奶味），冷冻，已烤制
+  aliases:
+    - 冷冻美式饼干
+    - 冷冻黄油奶油饼干
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 美式松饼饼干（Biscuit）与中国常见饼干不同，是一种松软的烤面包类食品。
+    - 可在进口超市或山姆会员店的冷冻区找到。

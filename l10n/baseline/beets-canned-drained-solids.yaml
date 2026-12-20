@@ -1,0 +1,38 @@
+fdc_id: 169966
+slug: beets-canned-drained-solids
+description: Beets, canned, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned beets
+    - beets in a can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle; look for sliced, diced, or whole
+      options.
+    - No rinsing is needed as drained solids are ready to use.
+ja-JP:
+  name: ビーツ、缶詰、固形分のみ
+  aliases:
+    - 缶詰ビーツ
+    - ビーツ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 生のビーツを茹でて代用することもできます。
+zh-CN:
+  name: 甜菜根，罐装，固形物（沥干）
+  aliases:
+    - 罐装甜菜根
+    - 甜菜头罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市或进口超市的国际食品区可能有售。
+    - 也可用新鲜甜菜根煮熟后代替。

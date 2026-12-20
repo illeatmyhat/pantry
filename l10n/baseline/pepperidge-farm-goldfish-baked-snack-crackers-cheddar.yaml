@@ -1,0 +1,38 @@
+fdc_id: 168005
+slug: pepperidge-farm-goldfish-baked-snack-crackers-cheddar
+description: Pepperidge Farm, Goldfish, Baked Snack Crackers, Cheddar
+category: Baked Products
+brand: Pepperidge Farm
+en-US:
+  aliases:
+    - Goldfish crackers
+    - cheddar Goldfish
+    - Goldfish cheddar crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack cracker aisle of any major supermarket.
+    - Available in a wide range of bag and carton sizes.
+ja-JP:
+  name: ペパリッジファーム、ゴールドフィッシュ、焼きスナッククラッカー、チェダー
+  aliases:
+    - ゴールドフィッシュ
+    - チェダーゴールドフィッシュ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - アメリカのお菓子専門の輸入菓子コーナーで見つかることもあります。
+zh-CN:
+  name: 百盛农场，金鱼，烘焙薄脆饼干，切达奶酪味
+  aliases:
+    - 金鱼饼干
+    - 芝士金鱼饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到。
+    - 也可通过跨境电商购买。

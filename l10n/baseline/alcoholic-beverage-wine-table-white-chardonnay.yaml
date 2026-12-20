@@ -1,0 +1,42 @@
+fdc_id: 174110
+slug: alcoholic-beverage-wine-table-white-chardonnay
+description: Alcoholic beverage, wine, table, white, Chardonnay
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Chardonnay
+    - white wine
+    - Chardonnay wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets; also available at wine shops
+      and liquor stores.
+    - Ranges from unoaked and crisp to heavily oaked and buttery — check the
+      label for style cues.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、白、シャルドネ
+  aliases:
+    - シャルドネ
+    - 白ワイン
+    - シャルドネワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワイン売り場や酒専門店で購入できます。
+    - 樽熟成の有無でスタイルが大きく異なるため、ラベルを確認すると良いでしょう。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、白葡萄酒、霞多丽
+  aliases:
+    - 霞多丽
+    - 白葡萄酒
+    - 夏多内
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市、进口商品超市及专业葡萄酒门店均有售。
+    - 风格从清爽无橡木桶到浓郁奶油感不等，购买时可参考酒标说明。

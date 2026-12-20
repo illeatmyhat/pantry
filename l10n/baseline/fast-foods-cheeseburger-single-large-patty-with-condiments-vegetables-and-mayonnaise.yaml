@@ -1,0 +1,28 @@
+fdc_id: 172081
+slug: fast-foods-cheeseburger-single-large-patty-with-condiments-vegetables-and-mayonnaise
+description: Fast foods, cheeseburger; single, large patty; with condiments,
+  vegetables and mayonnaise
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - cheeseburger
+    - fast food cheeseburger
+  errand: null
+  notes:
+    - This is a prepared fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、チーズバーガー、シングル(大きめのパティ)、調味料・野菜・マヨネーズ入り
+  aliases:
+    - チーズバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，芝士汉堡，单层（大块肉饼），含调味料、蔬菜和蛋黄酱
+  aliases:
+    - 芝士汉堡
+    - 起司汉堡
+  errand: null
+  notes:
+    - 这是快餐店现做的菜品，零售商店不出售。

@@ -1,0 +1,40 @@
+fdc_id: 168799
+slug: puddings-chocolate-ready-to-eat-fat-free
+description: Puddings, chocolate, ready-to-eat, fat free
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate pudding cup
+    - fat-free chocolate pudding
+    - ready-to-eat chocolate pudding
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or shelf-stable dessert aisle, usually in multi-packs
+      of individual cups.
+    - Refrigerated versions are also available in the dairy section.
+ja-JP:
+  name: プディング、チョコレート、食べ切りタイプ、無脂肪
+  aliases:
+    - チョコプリン（ノンファット）
+    - チョコレートプリン（カップ）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではカップ入りの既製品チョコレートプリンは輸入食品店やオンラインで入手しやすいです。
+    - 国内のチョコレートプリンは乳脂肪分を含むものが一般的です。
+zh-CN:
+  name: 布丁，巧克力，即食，无脂
+  aliases:
+    - 巧克力布丁杯
+    - 即食巧克力布丁
+    - 无脂巧克力布丁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或烘焙甜点区可找到独立包装的即食布丁杯。
+    - 无脂款式在部分大型超市有售，选择少于普通款。

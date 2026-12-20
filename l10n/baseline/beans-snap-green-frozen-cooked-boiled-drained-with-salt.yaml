@@ -1,0 +1,36 @@
+fdc_id: 169325
+slug: beans-snap-green-frozen-cooked-boiled-drained-with-salt
+description: Beans, snap, green, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen green beans
+    - frozen snap beans
+    - French-style green beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle. Usually sold plain or French-cut;
+      drain and season after cooking.
+ja-JP:
+  name: インゲン豆（さやいんげん）、冷凍、茹で・加熱済み、水切り、塩味
+  aliases:
+    - 冷凍いんげん
+    - さやいんげん（冷凍）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで購入できます。塩ゆで済みの状態を再現したものです。
+zh-CN:
+  name: 四季豆（荷兰豆角），冷冻，煮熟，沥水，加盐
+  aliases:
+    - 冷冻四季豆
+    - 冷冻豆角
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。即煮即用，方便快捷。

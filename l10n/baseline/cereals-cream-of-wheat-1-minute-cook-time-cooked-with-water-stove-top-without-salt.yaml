@@ -1,0 +1,38 @@
+fdc_id: 173011
+slug: cereals-cream-of-wheat-1-minute-cook-time-cooked-with-water-stove-top-without-salt
+description: Cereals, CREAM OF WHEAT, 1 minute cook time, cooked with water,
+  stove-top, without salt
+category: Breakfast Cereals
+brand: Cream of Wheat
+en-US:
+  aliases:
+    - Cream of Wheat
+    - farina
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold as a dry box of farina in the hot cereal/oatmeal aisle; cook with
+      water on the stove.
+ja-JP:
+  name: シリアル、CREAM OF WHEAT（クリーム・オブ・ウィート）、調理時間1分、水で調理、コンロ使用、食塩無添加
+  aliases:
+    - ファリナ
+    - クリームオブウィート
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 日本の一般スーパーでは入手しにくく、輸入食品店やオンラインでの購入が現実的です。
+    - セモリナ粉やオートミールで代用できます。
+zh-CN:
+  name: 麦片，CREAM OF WHEAT（小麦糊），1分钟煮制，加水煮，炉灶煮，未加盐
+  aliases:
+    - 小麦糊
+    - 麦糊粉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市少见，多通过进口商品渠道或电商购买。
+    - 可用麦片或小麦胚芽糊等热麦糊替代。

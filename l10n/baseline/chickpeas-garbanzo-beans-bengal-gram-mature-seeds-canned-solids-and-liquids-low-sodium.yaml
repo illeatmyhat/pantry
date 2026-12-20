@@ -1,0 +1,41 @@
+fdc_id: 175250
+slug: chickpeas-garbanzo-beans-bengal-gram-mature-seeds-canned-solids-and-liquids-low-sodium
+description: Chickpeas (garbanzo beans, bengal gram), mature seeds, canned,
+  solids and liquids, low sodium
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned chickpeas
+    - canned garbanzo beans
+    - low sodium canned chickpeas
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans aisle; look for 'low sodium' or 'no salt added'
+      on the label.
+    - Regular canned chickpeas can substitute if you rinse them thoroughly to
+      reduce sodium.
+ja-JP:
+  name: ひよこ豆（ガルバンゾービーン、ベンガルグラム）、成熟した種子、缶詰、固形分と液汁込み、低ナトリウム
+  aliases:
+    - ひよこ豆缶詰
+    - ガルバンゾービーン缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できますが、低ナトリウムタイプは輸入食品店やオンラインの方が種類が豊富な場合があります。
+    - 通常の塩味付き缶詰ひよこ豆を水洗いして代用することもできます。
+zh-CN:
+  name: 鹰嘴豆（加尔班佐豆、孟加拉豆），成熟种子，罐装，含固形物和液体，低钠
+  aliases:
+    - 罐装鹰嘴豆
+    - 低钠鹰嘴豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区找到，低钠款在进口超市或线上购物平台更易购得。
+    - 若找不到低钠款，可用普通鹰嘴豆罐头冲洗后代替。

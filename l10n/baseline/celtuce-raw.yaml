@@ -1,0 +1,39 @@
+fdc_id: 169990
+slug: celtuce-raw
+description: Celtuce, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - stem lettuce
+    - asparagus lettuce
+    - Chinese lettuce
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for celtuce at Asian grocery stores, typically in the fresh produce
+      section. Kohlrabi or broccoli stems can serve as a mild substitute for the
+      crunchy stalk.
+ja-JP:
+  name: ステムレタス（茎チシャ）、生
+  aliases:
+    - 茎レタス
+    - ウォータサン
+    - チシャ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 中国系食材店や一部の大型スーパーで取り扱いがある場合があります。見つからない場合はコールラビで代用できます。
+zh-CN:
+  name: 莴笋，生
+  aliases:
+    - 莴苣
+    - 莴笋
+    - 青笋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区可轻松买到，全国各大超市及菜市场均有售。

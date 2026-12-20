@@ -1,0 +1,42 @@
+fdc_id: 173727
+slug: beans-adzuki-mature-seeds-raw
+description: Beans, adzuki, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - adzuki beans
+    - red beans
+    - azuki beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Usually found in the bulk bins or dry goods aisle alongside other dried
+      beans and lentils.
+    - Can substitute small red kidney beans in savory dishes, though flavor and
+      texture will differ.
+ja-JP:
+  name: 小豆、成熟種子、生（乾燥）
+  aliases:
+    - 小豆
+    - あずき
+    - 乾燥小豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーで袋入りの乾燥小豆として販売されています。
+    - 製菓材料売り場に置かれていることもあります。
+zh-CN:
+  name: 红小豆，成熟种子，生（干燥）
+  aliases:
+    - 红小豆
+    - 小红豆
+    - 赤豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区通常有袋装干红小豆出售。
+    - 也可在杂粮专柜找到，常与绿豆、黑豆等杂粮并排陈列。

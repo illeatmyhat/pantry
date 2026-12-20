@@ -1,0 +1,42 @@
+fdc_id: 173809
+slug: peanuts-virginia-oil-roasted-without-salt
+description: Peanuts, virginia, oil-roasted, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - Virginia peanuts
+    - oil-roasted peanuts
+    - roasted peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for Virginia-variety peanuts in the snack or nut aisle; they are
+      larger than runner peanuts and often sold in tins or bags.
+    - If you can't find Virginia-specific peanuts, any unsalted oil-roasted
+      peanut is a close substitute.
+ja-JP:
+  name: ピーナッツ、バージニア種、油で炒り、無塩
+  aliases:
+    - バージニアピーナッツ
+    - ロースト落花生
+    - 素焼きピーナッツ（油炒り）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - バージニア種の大粒ピーナッツは輸入食品店やオンラインショップで見つかることが多いです。
+    - 国産の油炒り落花生（無塩）はスーパーのお菓子・ナッツコーナーで代用品として購入できます。
+zh-CN:
+  name: 花生，弗吉尼亚种，油炸，无盐
+  aliases:
+    - 弗吉尼亚花生
+    - 油炸花生
+    - 烤花生（无盐）
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 无盐油炸花生在超市零食或坚果区通常有售，弗吉尼亚种花生颗粒较大。
+    - 若找不到弗吉尼亚种，普通无盐油炸花生可作替代。

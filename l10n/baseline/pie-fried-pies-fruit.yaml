@@ -1,0 +1,40 @@
+fdc_id: 172784
+slug: pie-fried-pies-fruit
+description: Pie, fried pies, fruit
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fried fruit pie
+    - hand pie
+    - fruit turnover
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found near snack cakes and pastries in the snack aisle, or fresh in the
+      bakery section.
+    - Varieties include peach, apple, cherry, and other fruit fillings.
+ja-JP:
+  name: パイ、揚げパイ、フルーツ
+  aliases:
+    - フライドパイ
+    - 揚げフルーツパイ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本では一般的なスーパーではあまり見かけないため、輸入菓子店やデパートの洋菓子売り場をご確認ください。
+    - アップルパイやアップルターンオーバーが代替品として近い商品です。
+zh-CN:
+  name: 派，炸派，水果馅
+  aliases:
+    - 炸果馅饼
+    - 炸水果派
+    - 手持派
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 通常在超市烘焙区或零食区可以找到类似的炸派或酥皮点心。
+    - 苹果、桃子、樱桃等口味较为常见。

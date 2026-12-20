@@ -1,0 +1,42 @@
+fdc_id: 172350
+slug: margarine-like-vegetable-oil-spread-60-percent-fat-stick-tub-bottle-without-salt
+description: Margarine-like, vegetable oil spread, 60% fat, stick/tub/bottle, without salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable oil spread
+    - dairy-free spread
+    - margarine spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found near butter and margarine in the dairy or refrigerated section; look
+      for tubs or sticks labeled around 60% fat or "light."
+    - Salt-free versions may be limited — check health food aisles or stores
+      with a wider natural-foods selection.
+ja-JP:
+  name: マーガリン様植物油スプレッド、脂肪分60%、スティック／チューブ／ボトル入り、無塩
+  aliases:
+    - ベジタブルオイルスプレッド
+    - 植物性スプレッド
+    - 低脂肪マーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - バターやマーガリン売り場の冷蔵コーナーに置いてあります。
+    - 無塩タイプは品揃えが少ない場合があり、輸入食品店やオンラインでの購入が必要なこともあります。
+zh-CN:
+  name: 类人造黄油植物油涂抹酱，脂肪含量60%，条状／桶装／瓶装，无盐
+  aliases:
+    - 植物油涂抹酱
+    - 植物黄油
+    - 无盐人造黄油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市冷藏区的黄油/人造黄油货架附近可以找到。
+    - 无盐款式较少见，可在进口超市或大型连锁超市的健康食品区寻找。

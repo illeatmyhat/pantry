@@ -1,0 +1,40 @@
+fdc_id: 171254
+slug: cheese-spread-pasteurized-process-american
+description: Cheese spread, pasteurized process, American
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - American cheese spread
+    - processed cheese spread
+    - Cheez Whiz-style spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near processed cheese slices and blocks, often
+      in jars or tubs.
+    - Common forms include jarred shelf-stable spreads or refrigerated tubs.
+ja-JP:
+  name: チーズスプレッド、パストライズドプロセス、アメリカン
+  aliases:
+    - プロセスチーズスプレッド
+    - チーズスプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあることが多いです。
+    - 国産のプロセスチーズスプレッドで代用できる場合があります。
+zh-CN:
+  name: 奶酪酱，巴氏杀菌加工，美式
+  aliases:
+    - 美式奶酪酱
+    - 芝士酱
+    - 融化奶酪酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的乳制品/进口食品区找到。
+    - 国内超市偶尔也有罐装或瓶装芝士酱出售。

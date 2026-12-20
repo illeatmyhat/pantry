@@ -1,0 +1,36 @@
+fdc_id: 173253
+slug: archway-home-style-cookies-raspberry-filled
+description: Archway Home Style Cookies, Raspberry Filled
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - Archway raspberry filled cookies
+    - raspberry filled cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the cookie aisle alongside other packaged soft cookies.
+    - Availability may vary by region; check the brand's website if not stocked
+      locally.
+ja-JP:
+  name: アーチウェイ ホームスタイル クッキー、ラズベリーフィルド
+  aliases:
+    - ラズベリー入りクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では類似のラズベリージャム入りクッキーで代用できます。
+zh-CN:
+  name: Archway 家常风味饼干，覆盆子夹心
+  aliases:
+    - 覆盆子夹心饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内超市的夹心饼干区可找到类似的果酱夹心饼干作为替代。

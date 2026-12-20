@@ -1,0 +1,40 @@
+fdc_id: 167968
+slug: snacks-trail-mix-tropical
+description: Snacks, trail mix, tropical
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - tropical trail mix
+    - fruit and nut mix
+    - tropical snack mix
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle near other trail mixes and mixed nuts.
+    - Often contains dried tropical fruits like mango, pineapple, papaya,
+      coconut, and macadamia nuts.
+ja-JP:
+  name: スナック、トレイルミックス、トロピカル
+  aliases:
+    - トロピカルトレイルミックス
+    - フルーツ＆ナッツミックス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかることが多いです。
+    - マンゴー、パイナップル、ココナッツ、マカダミアナッツなどが入った商品が一般的です。
+zh-CN:
+  name: 零食，什锦果仁，热带风味
+  aliases:
+    - 热带什锦果仁
+    - 热带坚果干果混合
+    - 热带trail mix
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或坚果干果货架上可以找到。
+    - 常含芒果干、菠萝干、椰子片和夏威夷果等热带食材。

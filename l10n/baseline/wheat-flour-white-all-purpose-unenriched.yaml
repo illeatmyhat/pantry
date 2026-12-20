@@ -1,0 +1,41 @@
+fdc_id: 169761
+slug: wheat-flour-white-all-purpose-unenriched
+description: Wheat flour, white, all-purpose, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - all-purpose flour
+    - white flour
+    - AP flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other flours and sugars.
+    - Unenriched versions are less common; most supermarket AP flour is
+      enriched, so check the label.
+ja-JP:
+  name: 小麦粉、白、中力粉（薄力粉・強力粉兼用）、無強化（栄養素無添加）
+  aliases:
+    - 薄力粉
+    - 中力粉
+    - 小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーで販売されています。
+    - 日本では強化（栄養添加）されていない小麦粉が一般的なため、通常の薄力粉・中力粉で代用可能です。
+zh-CN:
+  name: 小麦粉、白色、多用途、未强化
+  aliases:
+    - 中筋面粉
+    - 普通面粉
+    - 白面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙专区均可购买。
+    - 中国市场销售的面粉通常未经强化添加，普通中筋面粉即可对应此品类。

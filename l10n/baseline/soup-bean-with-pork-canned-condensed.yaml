@@ -1,0 +1,39 @@
+fdc_id: 171142
+slug: soup-bean-with-pork-canned-condensed
+description: Soup, bean with pork, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - bean and pork soup
+    - bean with pork soup
+    - condensed bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with one can of water before
+      serving.
+    - A close substitute is canned navy bean or Senate bean soup, which may be
+      ready-to-serve rather than condensed.
+ja-JP:
+  name: スープ、豆と豚肉入り、缶詰、濃縮タイプ
+  aliases:
+    - ポーク入りビーンスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では類似品がほぼ流通していないため、オンライン購入が確実です。
+zh-CN:
+  name: 汤，猪肉豆子汤，罐装，浓缩型
+  aliases:
+    - 猪肉豆汤罐头
+    - 浓缩豆汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类浓缩罐装汤在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 国内无直接替代品，可自行用猪肉和白芸豆熬制类似汤品。

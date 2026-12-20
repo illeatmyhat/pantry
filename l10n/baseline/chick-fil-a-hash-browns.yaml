@@ -1,0 +1,30 @@
+fdc_id: 170304
+slug: chick-fil-a-hash-browns
+description: CHICK-FIL-A, hash browns
+category: Fast Foods
+brand: CHICK-FIL-A
+en-US:
+  aliases:
+    - hash browns
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at Chick-fil-A restaurants.
+    - For a home version, buy frozen hash browns in a supermarket freezer aisle.
+ja-JP:
+  name: チックフィレイ、ハッシュブラウン
+  aliases:
+    - ハッシュブラウン
+    - ハッシュポテト
+  errand: null
+  notes:
+    - これはチックフィレイの店舗でのみ提供されるファストフードメニューです。
+    - 自宅で作るなら冷凍ハッシュポテトがスーパーの冷凍食品売り場にあります。
+zh-CN:
+  name: 福来鸡，土豆饼（薯饼）
+  aliases:
+    - 薯饼
+    - 土豆饼
+  errand: null
+  notes:
+    - 这是福来鸡（Chick-fil-A）餐厅的快餐菜品，仅在门店供应。
+    - 若想在家做，可在超市冷冻区购买冷冻薯饼。

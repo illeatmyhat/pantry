@@ -1,0 +1,35 @@
+fdc_id: 169996
+slug: collards-frozen-chopped-cooked-boiled-drained-without-salt
+description: Collards, frozen, chopped, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen collard greens
+    - collards
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, usually pre-chopped in bags.
+    - Fresh collards can substitute; simply chop and boil until tender.
+ja-JP:
+  name: コラード（青汁菜）、冷凍、刻み、調理済み、茹で、水切り、塩なし
+  aliases:
+    - コラードグリーン
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やコストコなどで冷凍野菜として入手できることがあります。
+    - ケールや青梗菜で代用することも可能です。
+zh-CN:
+  name: 羽衣甘蓝，冷冻，切碎，熟制，水煮，沥干，不加盐
+  aliases:
+    - 冷冻羽衣甘蓝
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内大型超市较少见，可在进口超市或跨境电商平台购买冷冻款。
+    - 可用普通甘蓝或菠菜代替。

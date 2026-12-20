@@ -1,0 +1,26 @@
+fdc_id: 170725
+slug: wendy-s-chicken-nuggets
+description: WENDY'S, Chicken Nuggets
+category: Fast Foods
+brand: Wendy's
+en-US:
+  aliases:
+    - chicken nuggets
+  errand: null
+  notes:
+    - Menu item sold at Wendy's restaurants, not a retail product.
+ja-JP:
+  name: ウェンディーズ、チキンナゲット
+  aliases:
+    - チキンナゲット
+  errand: null
+  notes:
+    - ウェンディーズの店舗で提供されるメニューで、小売販売はされていません。
+zh-CN:
+  name: 温迪、鸡块
+  aliases:
+    - 鸡块
+    - 炸鸡块
+  errand: null
+  notes:
+    - 这是温迪餐厅的菜单餐品，并非零售商品。

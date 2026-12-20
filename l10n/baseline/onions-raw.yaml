@@ -1,0 +1,37 @@
+fdc_id: 170000
+slug: onions-raw
+description: Onions, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - onion
+    - raw onion
+    - yellow onion
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found loose or in mesh bags in the produce section; yellow, white, and red
+      varieties are widely available.
+ja-JP:
+  name: タマネギ、生
+  aliases:
+    - 玉ねぎ
+    - たまねぎ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でネット袋入りや単品で販売されています。
+zh-CN:
+  name: 洋葱，生
+  aliases:
+    - 洋葱
+    - 圆葱
+    - 葱头
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区常见，黄皮、白皮和紫皮品种均有销售。

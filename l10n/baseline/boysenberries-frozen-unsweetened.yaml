@@ -1,0 +1,35 @@
+fdc_id: 171713
+slug: boysenberries-frozen-unsweetened
+description: Boysenberries, frozen, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen boysenberries
+    - boysenberries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find them in the frozen fruit section, often near other mixed berries.
+    - Fresh boysenberries are rare; blackberries or marionberries can substitute.
+ja-JP:
+  name: ボイズンベリー、冷凍、無糖
+  aliases:
+    - 冷凍ボイズンベリー
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 代替品としてブラックベリーが使えます。
+zh-CN:
+  name: 博伊森莓，冷冻，无糖
+  aliases:
+    - 冷冻博伊森莓
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 博伊森莓在国内较为少见，可通过跨境电商购买冷冻产品。
+    - 可用黑莓代替。

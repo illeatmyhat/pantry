@@ -1,0 +1,36 @@
+fdc_id: 170278
+slug: candies-nestle-butterfinger-crisp
+description: Candies, NESTLE, BUTTERFINGER Crisp
+category: Sweets
+brand: NESTLE
+en-US:
+  aliases:
+    - Butterfinger Crisp
+    - Butterfinger candy bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle or near checkout.
+ja-JP:
+  name: キャンディー、ネスレ、バターフィンガー・クリスプ
+  aliases:
+    - バターフィンガー
+    - チョコレートバー
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入菓子を扱う店やオンラインで入手できる。
+    - 一般的なスーパーでは取り扱いが少ない。
+zh-CN:
+  name: 糖果，雀巢，Butterfinger 脆酥
+  aliases:
+    - Butterfinger 巧克力棒
+    - 花生酥巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口商品超市或跨境电商购买。
+    - 普通超市一般不售。

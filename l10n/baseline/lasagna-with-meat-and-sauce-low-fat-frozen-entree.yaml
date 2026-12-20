@@ -1,0 +1,33 @@
+fdc_id: 172101
+slug: lasagna-with-meat-and-sauce-low-fat-frozen-entree
+description: Lasagna with meat & sauce, low-fat, frozen entree
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen lasagna
+    - low-fat lasagna
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen meals aisle alongside other single-serve entrees.
+ja-JP:
+  name: ラザニア、肉・ソース入り、低脂肪、冷凍調理済み
+  aliases:
+    - 冷凍ラザニア
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍食品コーナーで探すとよい。
+zh-CN:
+  name: 千层面，含肉和酱汁，低脂，冷冻成品餐
+  aliases:
+    - 冷冻千层面
+    - 低脂千层面
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 多见于进口超市或大型超市的冷冻食品区。

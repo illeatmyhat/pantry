@@ -1,0 +1,36 @@
+fdc_id: 171179
+slug: soup-swanson-beef-broth-lower-sodium
+description: Soup, SWANSON, beef broth, lower sodium
+category: Soups, Sauces, and Gravies
+brand: SWANSON
+en-US:
+  aliases:
+    - lower sodium beef broth
+    - beef stock
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the soup aisle alongside other broths and stocks, often in
+      cartons or cans.
+ja-JP:
+  name: スープ、SWANSON、ビーフブロス（ビーフだし）、減塩
+  aliases:
+    - ビーフブイヨン
+    - ビーフストック
+    - 牛だし
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店で取り扱いがある。一般のスーパーでは固形・顆粒のコンソメで代用できる。
+zh-CN:
+  name: 汤，SWANSON（斯旺森），牛肉清汤，低钠
+  aliases:
+    - 牛肉高汤
+    - 牛肉汤底
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口超市或电商购买；可用牛肉浓汤宝或牛肉味高汤块替代。

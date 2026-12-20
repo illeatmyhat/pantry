@@ -1,0 +1,41 @@
+fdc_id: 169353
+slug: gourd-white-flowered-calabash-cooked-boiled-drained-with-salt
+description: Gourd, white-flowered (calabash), cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - calabash
+    - bottle gourd
+    - opo squash
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at Asian or Indian grocery stores, sometimes labeled opo
+      squash or bottle gourd.
+    - Zucchini or chayote can substitute in most cooked dishes.
+ja-JP:
+  name: ヒョウタン（カラバッシュ）、調理済み、茹でて水切り、塩味
+  aliases:
+    - 夕顔
+    - ふくべ
+    - ヒョウタン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏場はスーパーの青果コーナーで「夕顔」として販売されることがあります。
+    - 見つからない場合はズッキーニやチャヨテで代用できます。
+zh-CN:
+  name: 葫芦（瓢葫芦），熟制，水煮后沥干，加盐
+  aliases:
+    - 瓠瓜
+    - 葫芦瓜
+    - 蒲瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 普通超市和农贸市场的蔬菜区通常有售，夏秋季节更易找到。
+    - 如买不到可用西葫芦或丝瓜代替。

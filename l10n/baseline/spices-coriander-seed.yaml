@@ -1,0 +1,38 @@
+fdc_id: 170922
+slug: spices-coriander-seed
+description: Spices, coriander seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - coriander seeds
+    - whole coriander
+    - coriander spice
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle, sold whole or ground. Whole seeds are easy to
+      toast and grind fresh at home.
+ja-JP:
+  name: スパイス、コリアンダーシード
+  aliases:
+    - コリアンダーシード
+    - コエンドロの種
+    - パクチーの種
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで購入できます。ホール（粒）とパウダーの両方が流通しています。
+zh-CN:
+  name: 香料，芫荽籽
+  aliases:
+    - 香菜籽
+    - 芫荽子
+    - 胡荽籽
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或香料区可购得，通常有整粒和粉末两种形式。

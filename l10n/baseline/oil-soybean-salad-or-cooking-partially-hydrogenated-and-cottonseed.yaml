@@ -1,0 +1,41 @@
+fdc_id: 173565
+slug: oil-soybean-salad-or-cooking-partially-hydrogenated-and-cottonseed
+description: Oil, soybean, salad or cooking, (partially hydrogenated) and cottonseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - partially hydrogenated soybean and cottonseed oil
+    - vegetable shortening oil
+    - blended cooking oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or cooking oils aisle; often sold as a blended
+      vegetable shortening or liquid oil.
+    - Fully hydrogenated or non-hydrogenated vegetable oils are now more common
+      as trans-fat regulations have reduced partially hydrogenated oil
+      availability.
+ja-JP:
+  name: 油、大豆、サラダ用または調理用（部分水素添加）およびコットンシード（綿実）
+  aliases:
+    - 部分水素添加植物油
+    - 大豆・綿実ブレンド油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 部分水素添加油はトランス脂肪酸規制により国内での流通が少なく、輸入食材店やオンラインでの入手が現実的です。
+    - 代替品として国内で流通している非水素添加の大豆油やキャノーラ油が使えます。
+zh-CN:
+  name: 油，大豆，色拉或烹饪用（部分氢化）与棉籽油
+  aliases:
+    - 部分氢化大豆棉籽调和油
+    - 氢化植物油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在粮油区可找到大豆与棉籽调和油，但部分氢化品种因反式脂肪限制已逐渐减少。
+    - 可用普通大豆油或玉米油替代。

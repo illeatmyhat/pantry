@@ -1,0 +1,38 @@
+fdc_id: 170129
+slug: squash-winter-acorn-cooked-boiled-mashed-with-salt
+description: Squash, winter, acorn, cooked, boiled, mashed, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - acorn squash
+    - winter squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole acorn squash in the produce section and boil or steam at home;
+      no prepared mashed version is typically sold.
+    - Butternut squash is a common substitute if acorn is unavailable.
+ja-JP:
+  name: かぼちゃ（冬かぼちゃ）、どんぐりかぼちゃ（エーコーンスクワッシュ）、調理済み、ゆでてつぶしたもの、塩味
+  aliases:
+    - エーコーンスクワッシュ
+    - どんぐりかぼちゃ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 日本のスーパーではエーコーンスクワッシュはほとんど流通していないため、輸入食材店や一部の大型スーパーを探すとよいでしょう。
+    - 代替品として、日本で広く手に入る西洋かぼちゃ（バターナッツスクワッシュなど）が使えます。
+zh-CN:
+  name: 冬南瓜（橡果南瓜），煮熟，捣泥，加盐
+  aliases:
+    - 橡果南瓜
+    - 橡子南瓜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 橡果南瓜在中国大陆普通超市较少见，可在进口超市或网购平台寻找。
+    - 可用普通南瓜或板栗南瓜代替。

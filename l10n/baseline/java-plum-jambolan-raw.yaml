@@ -1,0 +1,38 @@
+fdc_id: 168150
+slug: java-plum-jambolan-raw
+description: Java-plum, (jambolan), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - jambolan
+    - jamun
+    - black plum
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely found outside South Asian or Caribbean specialty grocery stores in
+      the US. No widely available substitute, though black grapes can mimic the
+      color in a pinch.
+ja-JP:
+  name: ジャワプラム（ジャンボラン）、生
+  aliases:
+    - ジャンボラン
+    - ジャムン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - インド・東南アジア系の輸入食材店やアジア系スーパーで稀に入手可能です。見つからない場合はオンライン購入も検討してください。
+zh-CN:
+  name: 爪哇李（蒲桃/乌墨），新鲜
+  aliases:
+    - 黑玫瑰果
+    - 蒲桃
+    - 乌墨
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 国内较难见到，偶尔可在东南亚食品专营店或进口超市找到。如无法购得，可在网上跨境电商平台尝试搜索。

@@ -1,0 +1,39 @@
+fdc_id: 173184
+slug: beverages-chocolate-malt-powder-prepared-with-fat-free-milk
+description: Beverages, chocolate malt, powder, prepared with fat free milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate malt drink
+    - malted chocolate milk
+    - chocolate malt mix with skim milk
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find the dry powder mix in the beverage aisle or baking section; mix with
+      fat-free milk at home.
+    - Ovaltine and similar malted chocolate drink mixes are common shelf options.
+ja-JP:
+  name: 飲料、チョコレートモルト、粉末、無脂肪乳で調製したもの
+  aliases:
+    - チョコレートモルト飲料
+    - 麦芽チョコレートドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 粉末タイプはスーパーの飲料コーナーや輸入食品コーナーで見つかることがあります。
+    - 国内では類似品としてココア粉末が代替になることがあります。
+zh-CN:
+  name: 饮料，巧克力麦芽，粉末，用脱脂牛奶冲调
+  aliases:
+    - 巧克力麦芽饮料
+    - 麦芽巧克力冲调粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 粉末冲调品通常在超市饮料冲调区可以找到。
+    - 可用普通可可粉加麦芽精代替。

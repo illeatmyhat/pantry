@@ -1,0 +1,35 @@
+fdc_id: 171627
+slug: ham-chopped-not-canned
+description: Ham, chopped, not canned
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - chopped ham
+    - deli ham loaf
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the deli case, often sold sliced to order or pre-packaged near
+      other lunch meats.
+ja-JP:
+  name: ハム、チョップドハム、缶詰でないもの
+  aliases:
+    - チョップドハム
+    - ハムソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場の食肉加工品コーナーにあります。
+zh-CN:
+  name: 火腿，碎肉压制（非罐装）
+  aliases:
+    - 碎火腿
+    - 压缩火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在熟食或火腿肠冷藏区可找到，多为切片或整块包装。

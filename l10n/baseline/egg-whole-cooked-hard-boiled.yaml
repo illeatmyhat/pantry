@@ -1,0 +1,40 @@
+fdc_id: 173424
+slug: egg-whole-cooked-hard-boiled
+description: Egg, whole, cooked, hard-boiled
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - hard-boiled egg
+    - hard-cooked egg
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find pre-peeled or unpeeled hard-boiled eggs in the dairy or deli section
+      of most supermarkets, or boil your own from the egg aisle.
+    - Soft-boiled eggs can substitute in many recipes if a fully set yolk isn't
+      required.
+ja-JP:
+  name: 卵（全卵）、加熱調理、固ゆで
+  aliases:
+    - ゆで卵
+    - 固ゆで卵
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのデリコーナーやコンビニでゆで卵が販売されています。
+    - 殻付きのものと殻なしのものがあり、用途に合わせて選べます。
+zh-CN:
+  name: 鸡蛋（全蛋），煮熟，白煮蛋
+  aliases:
+    - 白煮蛋
+    - 煮鸡蛋
+    - 水煮蛋
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 大多数超市的蛋品区有售，部分超市和便利店也有即食的卤蛋或白煮蛋出售。
+    - 卤蛋可作为常见替代品，风味略有不同。

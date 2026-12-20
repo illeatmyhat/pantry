@@ -1,0 +1,37 @@
+fdc_id: 172666
+slug: bagels-oat-bran
+description: Bagels, oat bran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oat bran bagel
+    - oat bran bagels
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find these in the bread aisle or bakery section of most supermarkets.
+    - Less common than plain or sesame bagels; if not stocked, a whole wheat
+      bagel is a reasonable substitute.
+ja-JP:
+  name: ベーグル、オートブラン
+  aliases:
+    - オートブランベーグル
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーのベーカリーコーナーで見つかることがあります。
+    - 一般的なスーパーでは取り扱いが少ないため、オンラインショップも検討してください。
+zh-CN:
+  name: 百吉饼，燕麦麸
+  aliases:
+    - 燕麦麸贝果
+    - 麦麸百吉饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 在进口超市或大型烘焙区偶尔可以找到，普通超市较少见。
+    - 可用全麦百吉饼或普通百吉饼替代。

@@ -1,0 +1,41 @@
+fdc_id: 170285
+slug: barley-pearled-cooked
+description: Barley, pearled, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - pearl barley
+    - pearled barley
+    - cooked barley
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the pasta and grains aisle; cook at home as needed.
+    - Also available in some stores as a pre-cooked pouch in the grain or rice
+      section.
+ja-JP:
+  name: 大麦、精白（丸麦）、調理済み
+  aliases:
+    - 押し麦
+    - 丸麦
+    - もち麦（精白）
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 乾燥の押し麦・丸麦として米売り場や雑穀コーナーで購入できます。
+    - 炊飯器で白米と混ぜて炊くのが一般的な使い方です。
+zh-CN:
+  name: 大麦，去壳精制（珍珠麦），熟制
+  aliases:
+    - 珍珠大麦
+    - 薏仁大麦
+    - 精制大麦
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区或杂粮区通常有售干燥珍珠大麦，购回自行蒸煮即可。
+    - 也可在网上购买预煮即食装。

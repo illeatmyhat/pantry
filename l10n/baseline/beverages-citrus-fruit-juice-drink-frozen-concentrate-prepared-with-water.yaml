@@ -1,0 +1,40 @@
+fdc_id: 171913
+slug: beverages-citrus-fruit-juice-drink-frozen-concentrate-prepared-with-water
+description: Beverages, citrus fruit juice drink, frozen concentrate, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - citrus juice drink
+    - frozen citrus punch
+    - citrus fruit drink
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find frozen concentrate cans in the frozen juice aisle; mix with water per
+      package directions.
+    - Similar to orange juice from concentrate but typically a blend with added
+      sweeteners.
+ja-JP:
+  name: 飲料、柑橘系果汁飲料、冷凍濃縮、水で希釈したもの
+  aliases:
+    - 柑橘系ジュース飲料
+    - シトラスドリンク
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで冷凍ジュース濃縮が手に入ることがあります。
+    - 国内スーパーでは紙パック入りの柑橘系飲料で代用できます。
+zh-CN:
+  name: 饮料，柑橘类果汁饮料，冷冻浓缩，加水调制
+  aliases:
+    - 柑橘果汁饮料
+    - 冷冻浓缩柑橘汁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 冷冻浓缩果汁在国内普通超市较少见，可在进口超市或山姆会员店的冷冻区找到。
+    - 也可用瓶装柑橘汁饮料代替。

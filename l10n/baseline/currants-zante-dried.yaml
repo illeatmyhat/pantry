@@ -1,0 +1,41 @@
+fdc_id: 171724
+slug: currants-zante-dried
+description: Currants, zante, dried
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried currants
+    - Zante currants
+    - dried Zante currants
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the dried fruit section near raisins; sometimes stocked
+      in the baking aisle.
+    - Can substitute raisins or chopped dried cranberries in most recipes.
+ja-JP:
+  name: カラント（ザンテ）、乾燥
+  aliases:
+    - 干しカラント
+    - ザンテカラント
+    - ドライカラント
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - レーズンで代用できることが多いです。
+zh-CN:
+  name: 无核小葡萄干（赞特无花果葡萄），干制
+  aliases:
+    - 小葡萄干
+    - 科林斯葡萄干
+    - 无核葡萄干
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 在进口超市或跨境电商平台上较易找到，普通超市较少售卖。
+    - 可用普通葡萄干或切碎的蔓越莓干代替。

@@ -1,0 +1,37 @@
+fdc_id: 170866
+slug: dessert-topping-powdered-1-5-ounce-prepared-with-1-2-cup-milk
+description: Dessert topping, powdered, 1.5 ounce prepared with 1/2 cup milk
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whipped topping mix
+    - powdered whipped topping
+    - dream whip
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near pudding mixes and gelatin. Just add milk
+      and whip to prepare.
+ja-JP:
+  name: デザートトッピング、粉末、1.5オンス、牛乳1/2カップで調製
+  aliases:
+    - ホイップクリームミックス
+    - 粉末ホイップトッピング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインで入手可能。日本では生クリームや市販のホイップクリームが一般的な代替品です。
+zh-CN:
+  name: 甜点裱花料，粉末状，1.5盎司，加1/2杯牛奶调制
+  aliases:
+    - 奶油顶料粉
+    - 鲜奶油粉
+    - 打发奶油粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 可在进口超市或大型商超的烘焙原料区找到。也可用淡奶油代替自行打发。

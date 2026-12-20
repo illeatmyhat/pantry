@@ -1,0 +1,36 @@
+fdc_id: 168487
+slug: taro-leaves-raw
+description: Taro leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro leaves
+    - luau leaves
+    - dasheen leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh taro leaves at Asian or Pacific Islander markets. Must be
+      cooked before eating — raw taro leaves contain calcium oxalate crystals.
+ja-JP:
+  name: タロイモの葉、生
+  aliases:
+    - タロの葉
+    - サトイモの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店やエスニック系スーパーで入手可能なことがあります。アクが強いため、必ず加熱調理してから食べてください。
+zh-CN:
+  name: 芋头叶，生
+  aliases:
+    - 芋叶
+    - 芋头叶子
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 可在东南亚食材店或大型农贸市场找到。含草酸钙结晶，须充分加热后方可食用。

@@ -1,0 +1,39 @@
+fdc_id: 170461
+slug: tomato-powder
+description: Tomato powder
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tomato powder
+    - dried tomato powder
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle or bulk foods section; also sold online in
+      larger quantities.
+    - Can substitute with tomato paste (use less) or sun-dried tomatoes blended
+      to a powder.
+ja-JP:
+  name: トマトパウダー
+  aliases:
+    - トマトパウダー
+    - 乾燥トマト粉末
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 製菓材料店や輸入食材店、またはオンラインで入手できます。
+    - トマトペーストや乾燥トマトをミルで粉砕したもので代用できます。
+zh-CN:
+  name: 番茄粉
+  aliases:
+    - 番茄粉
+    - 西红柿粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区或烘焙原料区找到，网购选择更多。
+    - 可用番茄膏（减量使用）或将晒干番茄研磨成粉代替。

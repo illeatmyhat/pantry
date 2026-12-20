@@ -1,0 +1,36 @@
+fdc_id: 167640
+slug: blueberries-wild-raw-alaska-native
+description: Blueberries, wild, raw (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - wild blueberries
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh wild blueberries are foraged in Alaska and rarely sold fresh; look
+      for frozen wild blueberries in ordinary supermarkets as the practical
+      substitute.
+ja-JP:
+  name: ブルーベリー、野生種、生（アラスカ先住民）
+  aliases:
+    - 野生ブルーベリー
+    - ワイルドブルーベリー
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 生の野生種は入手困難で、冷凍のワイルドブルーベリーが現実的な代替品です。
+    - 通常のブルーベリーは生鮮野菜・果物売り場で手に入ります。
+zh-CN:
+  name: 蓝莓，野生，生（阿拉斯加原住民）
+  aliases:
+    - 野生蓝莓
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 新鲜野生蓝莓基本买不到，可用冷冻野生蓝莓替代。
+    - 普通蓝莓在水果区即可买到。

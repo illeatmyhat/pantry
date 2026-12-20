@@ -1,0 +1,39 @@
+fdc_id: 169964
+slug: beans-snap-green-frozen-all-styles-microwaved
+description: Beans, snap, green, frozen, all styles, microwaved
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen green beans
+    - frozen snap beans
+    - frozen string beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle in bags or boxes; all cuts (whole,
+      cut, french-style) are widely available.
+    - Fresh or canned green beans can substitute if frozen is unavailable.
+ja-JP:
+  name: いんげん豆（さやいんげん）、冷凍、全スタイル、電子レンジ調理済み
+  aliases:
+    - 冷凍いんげん
+    - 冷凍さやいんげん
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで購入できます。
+    - 生のさやいんげんや缶詰で代用も可能です。
+zh-CN:
+  name: 菜豆（四季豆），冷冻，各种形态，微波炉加热
+  aliases:
+    - 冷冻四季豆
+    - 冷冻豆角
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，通常有整条、切段等不同规格。
+    - 新鲜四季豆或罐装四季豆均可替代。

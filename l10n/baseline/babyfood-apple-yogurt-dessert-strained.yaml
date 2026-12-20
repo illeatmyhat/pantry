@@ -1,0 +1,32 @@
+fdc_id: 167690
+slug: babyfood-apple-yogurt-dessert-strained
+description: Babyfood, apple yogurt dessert, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - apple yogurt baby food
+    - strained apple yogurt dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、りんごヨーグルトデザート、裏ごし
+  aliases:
+    - りんごヨーグルトの離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の瓶詰め・パウチ離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、苹果酸奶甜点、过滤
+  aliases:
+    - 苹果酸奶泥婴儿食品
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装或袋装辅食货架查找。

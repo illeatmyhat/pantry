@@ -1,0 +1,41 @@
+fdc_id: 167570
+slug: candies-confectioner-s-coating-peanut-butter
+description: Candies, confectioner's coating, peanut butter
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - peanut butter coating
+    - peanut butter melts
+    - peanut butter candy coating
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near chocolate chips and candy melts, often
+      labeled as peanut butter melts or coating wafers.
+    - Can be used in place of white or chocolate confectioner's coating when a
+      peanut butter flavor is desired.
+ja-JP:
+  name: キャンディ、コンフェクショナーズコーティング、ピーナッツバター
+  aliases:
+    - ピーナッツバターコーティングチョコ
+    - ピーナッツバターメルツ
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食品店のコーティングチョコレートコーナーで見つかることがあります。
+    - オンラインの製菓材料サイトでも購入可能です。
+zh-CN:
+  name: 糖果，糖果涂层，花生酱口味
+  aliases:
+    - 花生酱巧克力涂层
+    - 花生酱融化片
+    - 花生酱裱花料
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 通常在烘焙专卖店或进口超市的烘焙原料区可以找到，也可在网上购买。
+    - 可用白巧克力涂层加入花生酱风味替代。

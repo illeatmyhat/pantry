@@ -1,0 +1,40 @@
+fdc_id: 174679
+slug: grapefruit-juice-white-canned-sweetened
+description: Grapefruit juice, white, canned, sweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned grapefruit juice
+    - sweetened grapefruit juice
+    - white grapefruit juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look in the juice aisle alongside other canned or bottled citrus juices.
+    - Unsweetened white grapefruit juice is more common; check labels carefully
+      if you need the sweetened variety.
+ja-JP:
+  name: グレープフルーツジュース、ホワイト、缶詰、加糖
+  aliases:
+    - グレープフルーツジュース缶
+    - 加糖グレープフルーツジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュース・飲料コーナーで缶ジュースとして販売されています。
+    - 加糖タイプは種類が少ない場合があるため、ラベルをよく確認してください。
+zh-CN:
+  name: 葡萄柚汁，白色，罐装，加糖
+  aliases:
+    - 罐装西柚汁
+    - 加糖葡萄柚汁
+    - 西柚汁罐头
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁货架上可以找到罐装葡萄柚汁。
+    - 加糖款较少见，购买时注意查看标签区分加糖与无糖款。

@@ -1,0 +1,41 @@
+fdc_id: 169385
+slug: fennel-bulb-raw
+description: Fennel, bulb, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fennel bulb
+    - fresh fennel
+    - anise bulb
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for it in the produce section near other specialty vegetables like
+      celery root or leeks.
+    - The fronds are edible too; store the whole bulb in the fridge and use
+      within a few days.
+ja-JP:
+  name: フェンネル、球根部、生
+  aliases:
+    - フェンネル
+    - フィノッキオ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや自然食品店の青果コーナーで見つかることがあります。
+    - セロリで代用できますが、風味は異なります。
+zh-CN:
+  name: 茴香，球茎，生
+  aliases:
+    - 球茎茴香
+    - 甜茴香
+    - 佛罗伦萨茴香
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或大型生鲜超市的蔬菜区寻找。
+    - 可用普通茴香（莳萝）或芹菜在风味上做部分替代。

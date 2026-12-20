@@ -1,0 +1,35 @@
+fdc_id: 168313
+slug: pork-fresh-loin-tenderloin-separable-lean-only-cooked-broiled
+description: Pork, fresh, loin, tenderloin, separable lean only, cooked, broiled
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork tenderloin
+    - pork loin tenderloin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as a whole tenderloin in the fresh pork case; trim any silverskin
+      before cooking.
+ja-JP:
+  name: 豚肉、生鮮、ロース、ヒレ、赤身のみ、加熱調理、直火焼き
+  aliases:
+    - 豚ヒレ肉
+    - ヒレ肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生のヒレ肉として購入できます。
+zh-CN:
+  name: 猪肉，鲜，里脊（大排部位），仅瘦肉部分，烹制，炙烤
+  aliases:
+    - 猪里脊
+    - 里脊肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可买到整条生里脊。

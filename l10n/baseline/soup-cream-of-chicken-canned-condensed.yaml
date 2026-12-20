@@ -1,0 +1,39 @@
+fdc_id: 171146
+slug: soup-cream-of-chicken-canned-condensed
+description: Soup, cream of chicken, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of chicken soup
+    - condensed cream of chicken soup
+    - canned cream of chicken
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with one can of water or milk
+      before serving.
+    - Also commonly used as a cooking ingredient in casseroles and sauces.
+ja-JP:
+  name: スープ、クリームオブチキン、缶詰、濃縮
+  aliases:
+    - クリームオブチキンスープ（缶詰）
+    - 濃縮チキンクリームスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手可能です。
+    - チキンクリームソースやグラタンの素材としても使われます。
+zh-CN:
+  name: 汤，奶油鸡汤，罐装，浓缩
+  aliases:
+    - 奶油鸡汤罐头
+    - 浓缩奶油鸡汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台上可以找到。
+    - 常用于烹饪焗饭或炖菜，加水或牛奶稀释后食用。

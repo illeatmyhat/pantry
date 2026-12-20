@@ -1,0 +1,35 @@
+fdc_id: 171804
+slug: beef-top-sirloin-steak-separable-lean-only-trimmed-to-1-8-fat-select-raw
+description: Beef, top sirloin, steak, separable lean only, trimmed to 1/8" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin steak
+    - sirloin steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher to trim fat if you want lean
+      only.
+ja-JP:
+  name: 牛肉、トップサーロイン、ステーキ、赤身のみ、脂肪を1/8インチに整形、セレクト等級、生
+  aliases:
+    - サーロインステーキ
+    - 牛サーロイン
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーにあります。輸入牛のステーキ用が手に入りやすいです。
+zh-CN:
+  name: 牛肉、上后腰脊肉（西冷）、牛排、仅瘦肉、修整至1/8英寸脂肪、Select等级、生
+  aliases:
+    - 西冷牛排
+    - 沙朗牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区或冷冻进口牛排区可找到。

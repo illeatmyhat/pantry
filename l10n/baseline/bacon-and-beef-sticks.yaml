@@ -1,0 +1,35 @@
+fdc_id: 174602
+slug: bacon-and-beef-sticks
+description: Bacon and beef sticks
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - beef sticks
+    - meat sticks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found with jerky and shelf-stable meat snacks.
+ja-JP:
+  name: ベーコン入りビーフスティック
+  aliases:
+    - ビーフジャーキー風スティック
+    - おつまみ肉スティック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やおつまみコーナーで見かけることがある。
+    - ビーフジャーキーで代用できる。
+zh-CN:
+  name: 培根牛肉条
+  aliases:
+    - 牛肉棒
+    - 肉条零食
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在零食区肉干、牛肉棒附近可找到。

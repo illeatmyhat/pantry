@@ -1,0 +1,40 @@
+fdc_id: 171275
+slug: milk-canned-condensed-sweetened
+description: Milk, canned, condensed, sweetened
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - sweetened condensed milk
+    - condensed milk
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near evaporated milk and pie fillings.
+    - Evaporated milk is unsweetened and not a direct substitute for most
+      recipes.
+ja-JP:
+  name: ミルク、缶詰、コンデンスミルク（加糖）
+  aliases:
+    - コンデンスミルク
+    - 練乳
+    - 加糖練乳
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや缶詰コーナーで見つかります。
+    - 無糖の缶詰牛乳（エバミルク）とは異なるため、レシピに応じて使い分けてください。
+zh-CN:
+  name: 牛奶，罐装，炼乳，加糖
+  aliases:
+    - 甜炼乳
+    - 炼奶
+    - 加糖炼乳
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常陈列在烘焙原料区或罐头区，与淡炼乳相邻。
+    - 淡炼乳不含糖，不可直接替代加糖炼乳使用。

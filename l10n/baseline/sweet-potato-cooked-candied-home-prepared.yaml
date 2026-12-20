@@ -1,0 +1,39 @@
+fdc_id: 170088
+slug: sweet-potato-cooked-candied-home-prepared
+description: Sweet potato, cooked, candied, home-prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - candied sweet potatoes
+    - candied yams
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy raw sweet potatoes in the produce section and prepare them at home
+      with butter, brown sugar, and spices.
+    - Canned candied yams are a shortcut available in the canned goods aisle.
+ja-JP:
+  name: さつまいも、加熱調理済み、砂糖煮、家庭調理
+  aliases:
+    - 大学芋
+    - スイートポテト煮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のさつまいもは青果コーナーで購入し、砂糖やバターで家庭で調理します。
+    - 缶詰の甘煮タイプはスーパーの缶詰コーナーで見つかることもあります。
+zh-CN:
+  name: 红薯，熟制，蜜汁，家庭自制
+  aliases:
+    - 蜜汁红薯
+    - 糖煮红薯
+    - 拔丝红薯
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜红薯，回家用糖和黄油自行烹制即可。
+    - 超市熟食区偶尔也能买到现成的蜜汁红薯。

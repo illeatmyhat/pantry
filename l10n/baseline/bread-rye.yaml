@@ -1,0 +1,38 @@
+fdc_id: 172684
+slug: bread-rye
+description: Bread, rye
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rye bread
+    - dark rye bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; look for loaves labeled light, medium, or dark
+      rye.
+    - Pumpernickel is a denser, darker variety sometimes used as a substitute.
+ja-JP:
+  name: パン、ライ麦
+  aliases:
+    - ライ麦パン
+    - ライブレッド
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやベーカリーで購入できます。
+    - ドイツ系食材店やデパ地下でより種類豊富に見つかります。
+zh-CN:
+  name: 面包，黑麦
+  aliases:
+    - 黑麦面包
+    - 裸麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包区通常有售，进口超市品种更多。
+    - 可用全麦面包代替。

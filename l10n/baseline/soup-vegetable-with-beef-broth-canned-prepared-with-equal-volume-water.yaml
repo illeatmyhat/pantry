@@ -1,0 +1,40 @@
+fdc_id: 172921
+slug: soup-vegetable-with-beef-broth-canned-prepared-with-equal-volume-water
+description: Soup, vegetable with beef broth, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - vegetable beef broth soup
+    - canned vegetable soup with beef broth
+    - vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with an equal volume of water
+      before serving.
+    - Look for varieties labeled 'vegetable with beef broth' — a common
+      shelf-stable staple.
+ja-JP:
+  name: スープ、野菜入りビーフブロス、缶詰、同量の水で調製したもの
+  aliases:
+    - 野菜入りビーフスープ缶
+    - ビーフブロスと野菜のスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの洋風缶詰コーナーで取り扱いがある場合があります。
+    - 国内では類似した洋風野菜スープ缶で代用可能です。
+zh-CN:
+  name: 汤，蔬菜配牛肉清汤，罐装，加等量水冲调
+  aliases:
+    - 蔬菜牛肉汤罐头
+    - 牛肉清汤蔬菜汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市罐头食品区可找到类似产品，开罐后加等量水加热即可食用。
+    - 国内常见西式蔬菜汤罐头可作为替代选择。

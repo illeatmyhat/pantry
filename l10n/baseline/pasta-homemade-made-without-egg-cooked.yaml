@@ -1,0 +1,40 @@
+fdc_id: 168902
+slug: pasta-homemade-made-without-egg-cooked
+description: Pasta, homemade, made without egg, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - homemade pasta
+    - eggless pasta
+    - fresh pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Dried egg-free pasta is widely available in the pasta aisle; fresh
+      egg-free varieties can sometimes be found refrigerated or in the
+      international section.
+    - Common substitutes include any dried semolina pasta or rice noodles.
+ja-JP:
+  name: パスタ、手作り、卵なし、調理済み
+  aliases:
+    - 自家製パスタ
+    - 手打ちパスタ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾燥タイプの卵不使用パスタはスーパーの乾麺コーナーで購入できます。
+    - 生パスタタイプは輸入食品店やデパ地下で見つかることがあります。
+zh-CN:
+  name: 意大利面，自制，不含蛋，熟制
+  aliases:
+    - 自制意面
+    - 无蛋意大利面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市意面货架上有多种不含鸡蛋的干制意大利面可供选择。
+    - 新鲜生意面可在进口超市或大型商超的冷藏区找到。

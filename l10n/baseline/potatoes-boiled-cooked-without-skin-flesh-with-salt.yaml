@@ -1,0 +1,37 @@
+fdc_id: 170520
+slug: potatoes-boiled-cooked-without-skin-flesh-with-salt
+description: Potatoes, boiled, cooked without skin, flesh, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled potatoes
+    - plain boiled potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy raw potatoes and boil them yourself; look for Russet, Yukon Gold, or
+      red potatoes in the produce section.
+    - No retail product matches this exactly — it is a home-cooked preparation.
+ja-JP:
+  name: ジャガイモ、茹でたもの、皮なしで加熱、果肉のみ、塩使用
+  aliases:
+    - ゆでじゃがいも
+    - 塩ゆでじゃがいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のじゃがいもを購入して自宅で塩茹でする形が一般的です。スーパーの青果コーナーで販売されています。
+zh-CN:
+  name: 马铃薯，煮熟，去皮烹制，果肉，加盐
+  aliases:
+    - 水煮土豆
+    - 盐水煮土豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区可购买生土豆，自行去皮加盐水煮即可。
+    - 此为家庭自制食品，零售市场无对应成品销售。

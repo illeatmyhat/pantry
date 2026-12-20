@@ -1,0 +1,37 @@
+fdc_id: 173205
+slug: beverages-carbonated-lemon-lime-soda-no-caffeine
+description: Beverages, carbonated, lemon-lime soda, no caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - lemon-lime soda
+    - Sprite
+    - 7UP
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside other carbonated soft drinks.
+    - Common caffeine-free options include clear lemon-lime sodas widely
+      available at any supermarket.
+ja-JP:
+  name: 飲料、炭酸、レモンライムソーダ、カフェインなし
+  aliases:
+    - レモンライムソーダ
+    - 炭酸飲料（レモンライム）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで炭酸飲料として販売されています。
+zh-CN:
+  name: 饮料，碳酸，柠檬青柠苏打水，不含咖啡因
+  aliases:
+    - 柠檬味汽水
+    - 雪碧
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的碳酸饮料货架上即可找到。

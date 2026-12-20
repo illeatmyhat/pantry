@@ -1,0 +1,40 @@
+fdc_id: 169309
+slug: taro-shoots-cooked-without-salt
+description: Taro shoots, cooked, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro stems
+    - taro stalks
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for taro shoots at Asian grocery stores, particularly those
+      specializing in Southeast Asian or Pacific Island ingredients.
+    - Fresh taro leaves and stems can sometimes substitute, or look for
+      canned/frozen versions online.
+ja-JP:
+  name: タロイモの茎・芽、加熱調理済み、塩なし
+  aliases:
+    - タロの茎
+    - 里芋の茎
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店や沖縄・東南アジア食材を扱う専門店で取り扱いがある場合があります。
+    - 国内では入手が難しいため、代替品として里芋の茎（ずいき）が使われることもあります。
+zh-CN:
+  name: 芋头嫩茎，熟制，不加盐
+  aliases:
+    - 芋茎
+    - 芋荷
+    - 芋梗
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜芋茎在部分南方农贸市场或东南亚食材专卖店可以找到，普通超市较少见。
+    - 可用芋头叶柄或莲藕茎等作为替代食材。

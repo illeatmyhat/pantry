@@ -1,0 +1,29 @@
+fdc_id: 169847
+slug: restaurant-family-style-chicken-tenders
+description: Restaurant, family style, chicken tenders
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - chicken tenders
+    - chicken strips
+  errand: null
+  notes:
+    - This is a restaurant menu item. For a similar food at home, look for
+      frozen breaded chicken tenders in the freezer aisle.
+ja-JP:
+  name: レストラン、ファミリースタイル、チキンテンダー
+  aliases:
+    - チキンテンダー
+    - チキンストリップ
+  errand: null
+  notes:
+    - これはレストランのメニュー品です。家庭向けには冷凍の衣付きチキンテンダーが代用になります。
+zh-CN:
+  name: 餐厅、家庭式、鸡柳
+  aliases:
+    - 鸡柳
+    - 炸鸡条
+  errand: null
+  notes:
+    - 这是餐厅菜品。家庭可用冷冻裹粉鸡柳代替，在冷冻区可找到。

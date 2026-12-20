@@ -1,0 +1,41 @@
+fdc_id: 170530
+slug: soybeans-green-cooked-boiled-drained-with-salt
+description: Soybeans, green, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - edamame
+    - boiled edamame
+    - salted edamame
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh or frozen edamame is widely available in most supermarkets; look in
+      the produce or frozen vegetable section.
+    - Sold shelled or in the pod; frozen versions are a convenient substitute.
+ja-JP:
+  name: 大豆（枝豆）、緑色、調理済み、ゆで、水切り、塩味
+  aliases:
+    - 枝豆
+    - 塩枝豆
+    - ゆで枝豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮コーナーや冷凍食品コーナーで枝豆として広く販売されています。
+    - 塩ゆで済みのパック商品もスーパーで手軽に入手できます。
+zh-CN:
+  name: 大豆（毛豆），绿色，已烹饪，水煮，沥水，加盐
+  aliases:
+    - 毛豆
+    - 盐水毛豆
+    - 煮毛豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜或冷冻毛豆在各大超市蔬菜区或冷冻区均有销售。
+    - 也可购买真空包装的即食盐水毛豆，方便食用。

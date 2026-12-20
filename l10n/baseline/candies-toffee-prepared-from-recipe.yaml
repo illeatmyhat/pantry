@@ -1,0 +1,39 @@
+fdc_id: 169671
+slug: candies-toffee-prepared-from-recipe
+description: Candies, toffee, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - toffee
+    - homemade toffee
+    - butter toffee
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Pre-made toffee is widely available in the candy aisle; for homemade,
+      ingredients like butter and sugar are in the baking aisle.
+    - English-style toffee and almond toffee are common shelf varieties.
+ja-JP:
+  name: キャンディ、トフィー、手作りレシピによる調製品
+  aliases:
+    - トフィー
+    - バタートフィー
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入菓子店やデパ地下の洋菓子売り場で見つかることがあります。
+    - 国内では手作りするか、製菓材料店でレシピ用材料を揃えるとよいでしょう。
+zh-CN:
+  name: 糖果，太妃糖，家庭自制配方
+  aliases:
+    - 太妃糖
+    - 奶油太妃糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 大型超市糖果零食区通常有袋装太妃糖出售。
+    - 进口超市或网购平台可找到更多品种的英式太妃糖。

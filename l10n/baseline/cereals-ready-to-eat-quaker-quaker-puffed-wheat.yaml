@@ -1,0 +1,35 @@
+fdc_id: 171669
+slug: cereals-ready-to-eat-quaker-quaker-puffed-wheat
+description: Cereals ready-to-eat, QUAKER, QUAKER Puffed Wheat
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - puffed wheat cereal
+    - puffed wheat
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられる）、クエーカー、クエーカー パフドウィート
+  aliases:
+    - パフ小麦シリアル
+    - パフウィート
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この銘柄は輸入食品店やオンラインで探すのが確実です。
+    - 国産のシリアル売り場では同種の小麦パフが見つかる場合があります。
+zh-CN:
+  name: 即食谷物，桂格，桂格 麦泡（膨化小麦）
+  aliases:
+    - 膨化小麦麦圈
+    - 桂格麦泡
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌多见于进口商品超市或跨境电商。

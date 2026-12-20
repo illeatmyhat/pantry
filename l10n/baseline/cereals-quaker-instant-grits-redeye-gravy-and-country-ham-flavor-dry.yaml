@@ -1,0 +1,38 @@
+fdc_id: 172992
+slug: cereals-quaker-instant-grits-redeye-gravy-and-country-ham-flavor-dry
+description: Cereals, QUAKER, Instant Grits, Redeye Gravy & Country Ham flavor, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - instant grits
+    - redeye gravy grits
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle near instant oatmeal and other grits.
+    - Plain instant grits are a common substitute if the flavored version is
+      unavailable.
+ja-JP:
+  name: シリアル、QUAKER、インスタントグリッツ、レッドアイグレービー＆カントリーハム風味、乾燥
+  aliases:
+    - グリッツ
+    - インスタントグリッツ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本の一般スーパーではほぼ扱いがなく、輸入食品店やオンラインでの購入が現実的です。
+    - とうもろこし挽き割りのため、コーングリッツやポレンタが代用になります。
+zh-CN:
+  name: 麦片、QUAKER（桂格）、即食玉米粗粉、红眼肉汁与乡村火腿风味、干
+  aliases:
+    - 玉米粗粉
+    - 即食粗玉米粉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本没有，多通过进口商品渠道或跨境电商购买。
+    - 可用玉米糁或意式玉米糊原料替代。

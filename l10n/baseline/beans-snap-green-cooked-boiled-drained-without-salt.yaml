@@ -1,0 +1,39 @@
+fdc_id: 169141
+slug: beans-snap-green-cooked-boiled-drained-without-salt
+description: Beans, snap, green, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green beans
+    - string beans
+    - snap beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh green beans in the produce section or frozen/canned versions in
+      the freezer or canned goods aisle.
+    - Fresh beans cook quickly by boiling or steaming; frozen are a convenient
+      substitute.
+ja-JP:
+  name: いんげん豆（さやいんげん）、ゆで、塩なし
+  aliases:
+    - さやいんげん
+    - いんげん
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のさやいんげんが購入できます。冷凍品は冷凍食品コーナーにもあります。
+zh-CN:
+  name: 四季豆（嫩荚），煮熟，沥水，不加盐
+  aliases:
+    - 四季豆
+    - 刀豆
+    - 豆角
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜四季豆在超市蔬菜区常年有售，冷冻四季豆可在冷冻区找到。

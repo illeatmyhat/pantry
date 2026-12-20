@@ -1,0 +1,39 @@
+fdc_id: 174741
+slug: beef-new-zealand-imported-brisket-point-end-separable-lean-and-fat-cooked-braised
+description: Beef, New Zealand, imported, brisket point end, separable lean and
+  fat, cooked, braised
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brisket
+    - brisket point
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold raw at butcher counters; New Zealand imported brisket may need a
+      specialty or online butcher.
+    - Regular domestic brisket is an easy substitute at most supermarkets.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ブリスケット（肩ばら先端）、赤身と脂身、加熱調理済み、蒸し煮
+  aliases:
+    - ブリスケット
+    - 牛バラ肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入の塊肉は精肉専門店や輸入食材店で扱う。
+    - 国産の牛バラ・ブリスケットで代用できる。
+zh-CN:
+  name: 牛肉，新西兰，进口，牛胸肉尖端，瘦肉与肥肉，熟制，炖焖
+  aliases:
+    - 牛胸肉
+    - 牛腩
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口大块牛胸肉多见于进口超市或会员店的生鲜区。
+    - 可用普通牛腩或牛胸肉替代。

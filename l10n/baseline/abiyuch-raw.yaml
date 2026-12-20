@@ -1,0 +1,23 @@
+fdc_id: 167782
+slug: abiyuch-raw
+description: Abiyuch, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases: []
+  errand: null
+  notes:
+    - Abiyuch is a wild prickly pear-like fruit from Central America; it is not
+      commercially available in U.S. retail markets.
+ja-JP:
+  name: アビユチ、生
+  aliases: []
+  errand: null
+  notes:
+    - アビユチは中米原産の野生果実で、日本の市場では流通していません。
+zh-CN:
+  name: 阿比尤奇，生
+  aliases: []
+  errand: null
+  notes:
+    - 阿比尤奇是中美洲的野生水果，在中国大陆市场上无法购得。

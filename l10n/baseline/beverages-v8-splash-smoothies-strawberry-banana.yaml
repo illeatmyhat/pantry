@@ -1,0 +1,37 @@
+fdc_id: 174829
+slug: beverages-v8-splash-smoothies-strawberry-banana
+description: Beverages, V8 SPLASH Smoothies, Strawberry Banana
+category: Beverages
+brand: V8
+en-US:
+  aliases:
+    - V8 Splash Smoothie
+    - strawberry banana smoothie drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and fruit-drink aisle alongside other V8 Splash
+      products.
+ja-JP:
+  name: 飲料、V8 SPLASH スムージー、ストロベリーバナナ
+  aliases:
+    - スムージー飲料
+    - フルーツジュース飲料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食品店か通販でないと手に入りにくい。
+    - 代わりに市販のフルーツスムージー飲料で代用できる。
+zh-CN:
+  name: 饮料、V8 SPLASH 思慕雪、草莓香蕉味
+  aliases:
+    - 草莓香蕉果汁饮料
+    - 思慕雪饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内商超基本不售，需通过进口超市或跨境电商购买。
+    - 可用市售草莓香蕉口味果汁饮料替代。

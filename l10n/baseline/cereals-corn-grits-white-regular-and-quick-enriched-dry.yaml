@@ -1,0 +1,41 @@
+fdc_id: 171654
+slug: cereals-corn-grits-white-regular-and-quick-enriched-dry
+description: Cereals, corn grits, white, regular and quick, enriched, dry
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - white corn grits
+    - hominy grits
+    - quick grits
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal or hot cereal aisle, often near oatmeal and cream of
+      wheat.
+    - Quick and regular varieties are widely available; stone-ground or coarse
+      grits may require a specialty store.
+ja-JP:
+  name: コーングリッツ（白）、レギュラー・クイックタイプ、栄養強化、乾燥
+  aliases:
+    - 白コーングリッツ
+    - グリッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 代替品としてポレンタ用粗挽きコーンミールが使える場合があります。
+zh-CN:
+  name: 玉米糁，白色，普通及速熟型，强化营养，干燥
+  aliases:
+    - 白玉米糁
+    - 粗玉米粉
+    - 玉米糊粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，可在进口食品超市或电商平台购买。
+    - 粗磨玉米粉或玉米面可作为近似替代品。

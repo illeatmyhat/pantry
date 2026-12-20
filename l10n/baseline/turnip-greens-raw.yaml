@@ -1,0 +1,39 @@
+fdc_id: 170061
+slug: turnip-greens-raw
+description: Turnip greens, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - turnip tops
+    - turnip leaves
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the leafy greens section near collards and mustard greens,
+      typically more available in fall and winter.
+    - Collard greens or mustard greens are the closest substitutes if
+      unavailable.
+ja-JP:
+  name: カブの葉、生
+  aliases:
+    - かぶの葉
+    - かぶの青菜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でかぶの葉付きを購入するか、葉だけ売られていることもあります。
+    - 小松菜や水菜で代用できます。
+zh-CN:
+  name: 芜菁叶，生
+  aliases:
+    - 蔓菁叶
+    - 芜菁菜叶
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区或农贸市场可找到，常与带叶芜菁一起出售。
+    - 可用油菜叶或菠菜代替。

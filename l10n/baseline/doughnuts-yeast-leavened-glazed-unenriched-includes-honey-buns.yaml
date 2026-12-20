@@ -1,0 +1,40 @@
+fdc_id: 175062
+slug: doughnuts-yeast-leavened-glazed-unenriched-includes-honey-buns
+description: Doughnuts, yeast-leavened, glazed, unenriched (includes honey buns)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - glazed doughnut
+    - yeast doughnut
+    - honey bun
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or near the checkout at most
+      supermarkets, convenience stores, and gas stations.
+    - Honey buns are often packaged individually in the snack aisle as well.
+ja-JP:
+  name: ドーナツ、イースト発酵、グレーズがけ、非強化（ハニーバン含む）
+  aliases:
+    - グレーズドドーナツ
+    - イーストドーナツ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン・洋菓子コーナーやコンビニで購入できます。
+    - ミスタードーナツなどの専門店でも広く販売されています。
+zh-CN:
+  name: 甜甜圈，酵母发酵，糖霜，非强化（含蜂蜜面包）
+  aliases:
+    - 釉面甜甜圈
+    - 酵母甜甜圈
+    - 蜂蜜包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的烘焙区或便利店均可找到。
+    - 蜂蜜包在部分超市的零食区也有独立包装出售。

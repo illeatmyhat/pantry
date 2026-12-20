@@ -1,0 +1,40 @@
+fdc_id: 173752
+slug: beans-yellow-mature-seeds-cooked-boiled-without-salt
+description: Beans, yellow, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - yellow beans
+    - yellow dry beans
+    - wax beans (dried)
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find dried yellow beans in the dry beans/legumes aisle or canned bean
+      section of most supermarkets.
+    - Cannellini or navy beans are close substitutes if yellow mature beans are
+      unavailable.
+ja-JP:
+  name: インゲン豆（黄色）、完熟種子、調理済み、茹で、塩なし
+  aliases:
+    - 黄色インゲン豆
+    - イエローbean
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では一般的なスーパーでの取り扱いは少なく、輸入食品店や通販での購入が現実的です。
+    - 白インゲン豆（大福豆など）で代用できます。
+zh-CN:
+  name: 菜豆（黄色），成熟种子，熟制，水煮，不加盐
+  aliases:
+    - 黄豆角（干）
+    - 黄色菜豆
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 黄色成熟菜豆在普通超市较少见，建议在进口超市或网购平台购买。
+    - 可用白芸豆或鹰嘴豆代替。

@@ -1,0 +1,26 @@
+fdc_id: 168073
+slug: cracker-barrel-chicken-tenderloin-platter-fried-from-kid-s-menu
+description: CRACKER BARREL, chicken tenderloin platter, fried, from kid's menu
+category: Restaurant Foods
+brand: CRACKER BARREL
+en-US:
+  aliases:
+    - kids fried chicken tenders
+    - kids chicken tenderloin platter
+  errand: null
+  notes:
+    - This is a restaurant menu item available only at Cracker Barrel locations.
+ja-JP:
+  name: クラッカーバレル、チキンテンダーロインプレート、フライ、キッズメニュー
+  aliases:
+    - キッズフライドチキンテンダー
+  errand: null
+  notes:
+    - クラッカーバレル店舗限定のレストランメニュー品です。
+zh-CN:
+  name: 克拉克巴雷尔（Cracker Barrel），炸鸡柳套餐，儿童菜单
+  aliases:
+    - 儿童炸鸡柳餐
+  errand: null
+  notes:
+    - 这是仅在Cracker Barrel餐厅供应的菜单食品。

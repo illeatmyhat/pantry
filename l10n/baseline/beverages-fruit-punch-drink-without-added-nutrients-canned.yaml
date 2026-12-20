@@ -1,0 +1,41 @@
+fdc_id: 171914
+slug: beverages-fruit-punch-drink-without-added-nutrients-canned
+description: Beverages, fruit punch drink, without added nutrients, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit punch
+    - canned fruit punch drink
+    - fruit punch beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for canned fruit punch in the juice and beverages aisle alongside
+      other canned or bottled drinks.
+    - Check the label to confirm no added vitamins or minerals if the recipe
+      requires the plain version.
+ja-JP:
+  name: 飲料、フルーツパンチドリンク、栄養素無添加、缶入り
+  aliases:
+    - フルーツパンチ
+    - 缶入りフルーツパンチ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般スーパーではあまり見かけないため、輸入食品店やコストコなどで探すのが確実です。
+    - 国内では紙パック入りの果汁ミックスドリンクが代替品になります。
+zh-CN:
+  name: 饮料，果味宾治饮料，未添加营养素，罐装
+  aliases:
+    - 果汁宾治
+    - 水果宾治饮料
+    - 罐装果味饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区找到罐装果汁饮料，国产品牌通常标注为混合果汁饮料。
+    - 注意查看配料表，确认无额外添加维生素或矿物质。

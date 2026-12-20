@@ -1,0 +1,41 @@
+fdc_id: 168407
+slug: cress-garden-raw
+description: Cress, garden, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - garden cress
+    - peppergrass
+    - curly cress
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for garden cress at farmers markets, natural food stores, or
+      specialty grocers; it is rarely stocked at mainstream supermarkets.
+    - Watercress or arugula can substitute if garden cress is unavailable.
+ja-JP:
+  name: クレス（ガーデンクレス）、生
+  aliases:
+    - コショウソウ
+    - ガーデンクレス
+    - クレソンの仲間
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - スーパーではほとんど見かけず、オーガニック系専門店や一部の輸入食材店で入手できます。
+    - クレソンやルッコラで代用することができます。
+zh-CN:
+  name: 庭院水田芥（garden cress），生
+  aliases:
+    - 独行菜
+    - 胡椒草
+    - 庭院豆瓣菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内普通超市较少见，可在进口超市或有机食材店寻找。
+    - 可用豆瓣菜（西洋菜）或芝麻菜代替。

@@ -1,0 +1,40 @@
+fdc_id: 167700
+slug: salad-dressing-mayonnaise-like-fat-free
+description: Salad Dressing, mayonnaise-like, fat-free
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free mayo
+    - fat-free mayonnaise dressing
+    - fat-free salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near regular mayonnaise and salad dressings in the condiments aisle.
+    - Standard light or fat-free mayo works as a direct substitute if
+      unavailable.
+ja-JP:
+  name: サラダドレッシング、マヨネーズ風、無脂肪
+  aliases:
+    - ノンファットマヨネーズ
+    - 脂肪ゼロマヨネーズ風ドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - マヨネーズ売り場またはドレッシング売り場で見つかります。
+    - 日本ではカロリーハーフのマヨネーズが代替品として一般的です。
+zh-CN:
+  name: 沙拉酱，仿蛋黄酱型，无脂
+  aliases:
+    - 无脂沙拉酱
+    - 无脂蛋黄酱风味酱
+    - 脱脂蛋黄酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的蛋黄酱货架附近可找到。
+    - 若无货，可用低脂蛋黄酱代替。

@@ -1,0 +1,35 @@
+fdc_id: 169579
+slug: candies-hershey-s-pot-of-gold-almond-bar
+description: Candies, HERSHEY'S POT OF GOLD Almond Bar
+category: Sweets
+brand: HERSHEY'S
+en-US:
+  aliases:
+    - almond chocolate bar
+    - Pot of Gold almond bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+ja-JP:
+  name: キャンディー、HERSHEY'S POT OF GOLD アーモンドバー
+  aliases:
+    - アーモンドチョコレートバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 輸入菓子なので通販か輸入食品店で探すのが現実的。
+    - 一般的なアーモンド入り板チョコで代用できる。
+zh-CN:
+  name: 糖果，HERSHEY'S（好时）POT OF GOLD 杏仁巧克力棒
+  aliases:
+    - 好时杏仁巧克力
+    - 杏仁巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口商品，多通过跨境电商或进口超市购买。
+    - 可用普通杏仁夹心巧克力替代。

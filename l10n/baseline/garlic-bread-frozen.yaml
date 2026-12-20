@@ -1,0 +1,35 @@
+fdc_id: 167939
+slug: garlic-bread-frozen
+description: Garlic bread, frozen
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen garlic bread
+    - garlic bread loaf
+    - garlic Texas toast
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen bread/appetizer section of most supermarkets.
+ja-JP:
+  name: ガーリックブレッド、冷凍
+  aliases:
+    - 冷凍ガーリックブレッド
+    - ガーリックトースト
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの大型店で見つかることがあります。国内スーパーでは取り扱いが少ない場合があります。
+zh-CN:
+  name: 蒜香面包，冷冻
+  aliases:
+    - 冷冻蒜蓉面包
+    - 蒜香吐司
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 大型超市的冷冻烘焙区通常有售，部分进口超市也有更多品种可选。

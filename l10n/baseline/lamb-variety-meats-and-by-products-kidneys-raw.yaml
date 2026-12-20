@@ -1,0 +1,33 @@
+fdc_id: 174354
+slug: lamb-variety-meats-and-by-products-kidneys-raw
+description: Lamb, variety meats and by-products, kidneys, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Order from a butcher; rarely stocked in ordinary supermarket meat cases.
+ja-JP:
+  name: ラム肉、内臓および副生物、腎臓、生
+  aliases:
+    - ラムのマメ
+    - 羊の腎臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入系の肉店で取り寄せが必要。一般スーパーではほぼ扱いがない。
+zh-CN:
+  name: 羔羊肉，杂碎及副产品，肾，生
+  aliases:
+    - 羊腰子
+    - 羊肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在清真肉铺或专门肉店购买，普通超市少见。

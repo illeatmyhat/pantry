@@ -1,0 +1,42 @@
+fdc_id: 174557
+slug: soup-beef-broth-bouillon-consomme-prepared-with-equal-volume-water
+description: Soup, beef broth, bouillon, consomme, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef broth
+    - beef bouillon
+    - beef consommé
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or carton beef broth and bouillon cubes in the soup/canned
+      goods aisle; dilute with equal water per package directions.
+    - Canned beef consommé or liquid broth are good substitutes for
+      reconstituted bouillon.
+ja-JP:
+  name: スープ、ビーフブロス・ブイヨン・コンソメ、同量の水で調製したもの
+  aliases:
+    - ビーフコンソメスープ
+    - 牛肉スープ
+    - ビーフブイヨン
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 固形・顆粒コンソメはスーパーの調味料・インスタントスープコーナーで購入できます。規定量の水で溶かして使用します。
+    - 缶入りビーフブロスはやや入手しにくく、輸入食品店で見つかることがあります。
+zh-CN:
+  name: 汤，牛肉清汤、牛肉高汤块、清炖牛肉汤，用等量水调制
+  aliases:
+    - 牛肉清汤
+    - 牛肉高汤
+    - 牛肉浓汤宝
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 牛肉高汤块（浓汤宝）在各大超市调味品区均有销售，按包装指示加等量水溶解即可。
+    - 也可在进口超市购买盒装牛肉清汤，风味更接近原汁。

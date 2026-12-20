@@ -1,0 +1,40 @@
+fdc_id: 173913
+slug: cereals-ready-to-eat-wheat-puffed-fortified
+description: Cereals ready-to-eat, wheat, puffed, fortified
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - puffed wheat cereal
+    - puffed wheat
+    - fortified puffed wheat
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal aisle alongside other whole-grain and simple cereals.
+    - Often sold in large bags rather than boxes; check both bagged and boxed
+      cereal sections.
+ja-JP:
+  name: シリアル・即食タイプ、小麦、パフ状、栄養強化
+  aliases:
+    - パフウィート
+    - ぱふぱふ小麦シリアル
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのシリアル・コーナーで取り扱いがあります。
+    - 袋入りで販売されることが多いです。
+zh-CN:
+  name: 即食谷物，小麦，膨化，强化营养
+  aliases:
+    - 膨化小麦麦片
+    - 爆米花小麦麦片
+    - 强化膨化小麦谷物
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市谷物或早餐食品区可找到。
+    - 部分超市也可能在进口食品区有售。

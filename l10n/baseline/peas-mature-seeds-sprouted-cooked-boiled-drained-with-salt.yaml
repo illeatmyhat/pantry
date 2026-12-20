@@ -1,0 +1,39 @@
+fdc_id: 170511
+slug: peas-mature-seeds-sprouted-cooked-boiled-drained-with-salt
+description: Peas, mature seeds, sprouted, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled pea sprouts
+    - cooked sprouted peas
+    - pea sprout
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Sprouted mature peas are uncommon in mainstream supermarkets; look in
+      natural food stores or Asian markets in the fresh produce section.
+    - You can sprout dried peas at home as a substitute.
+ja-JP:
+  name: エンドウ豆、完熟種子、発芽、加熱調理、茹で、水切り、塩あり
+  aliases:
+    - えんどう豆もやし
+    - 豆スプラウト
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではあまり見かけず、自然食品店やアジア系食料品店のスプラウトコーナーで取り扱いがある場合があります。
+    - 乾燥えんどう豆を自宅で発芽させることも可能です。
+zh-CN:
+  name: 豌豆、成熟种子、发芽、烹饪、水煮、沥干、加盐
+  aliases:
+    - 豌豆芽
+    - 豆芽
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 豌豆苗/豌豆芽在大型超市的蔬菜区通常有售，也可在菜市场购买。
+    - 普通绿豆芽可作为替代品。

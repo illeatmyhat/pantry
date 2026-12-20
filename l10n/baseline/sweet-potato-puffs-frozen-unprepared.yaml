@@ -1,0 +1,40 @@
+fdc_id: 168016
+slug: sweet-potato-puffs-frozen-unprepared
+description: Sweet Potato puffs, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet potato puffs
+    - frozen sweet potato bites
+    - sweet potato tots
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables or frozen appetizers/snacks aisle alongside
+      similar potato puff products.
+    - Often used as a side dish; regular tater tots can substitute if sweet
+      potato variety is unavailable.
+ja-JP:
+  name: さつまいもパフ、冷凍、未調理
+  aliases:
+    - さつまいもパフ
+    - 冷凍さつまいもボール
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで見つかることがあります。
+    - 国内では類似品として冷凍コロッケやさつまいもコロッケで代用できます。
+zh-CN:
+  name: 红薯泡芙球，冷冻，未经烹制
+  aliases:
+    - 冷冻红薯球
+    - 红薯小丸子
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或会员制商店的冷冻区找到。
+    - 国内超市中可用冷冻红薯饼或自制红薯丸子代替。

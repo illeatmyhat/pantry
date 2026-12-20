@@ -1,0 +1,38 @@
+fdc_id: 169452
+slug: beef-variety-meats-and-by-products-pancreas-raw
+description: Beef, variety meats and by-products, pancreas, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef sweetbreads
+    - sweetbreads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold at butcher shops as sweetbreads; rarely stocked at ordinary
+      supermarkets.
+    - Ask a butcher to special-order if not on display.
+ja-JP:
+  name: 牛肉、内臓および副生物、膵臓、生
+  aliases:
+    - 牛のシビレ
+    - シビレ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店やホルモンを扱う店で「シビレ」として手に入ることがある。
+    - 一般的なスーパーではほとんど扱っていない。
+zh-CN:
+  name: 牛肉、杂碎及副产品、胰脏、生
+  aliases:
+    - 牛胰脏
+    - 牛胰子
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在专门售卖牛杂的肉摊或市场寻找。
+    - 普通超市一般不售，建议到农贸市场或专门店购买。

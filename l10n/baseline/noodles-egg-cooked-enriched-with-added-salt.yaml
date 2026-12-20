@@ -1,0 +1,37 @@
+fdc_id: 168919
+slug: noodles-egg-cooked-enriched-with-added-salt
+description: Noodles, egg, cooked, enriched, with added salt
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - egg noodles
+    - cooked egg noodles
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the pasta aisle; cook at home before serving.
+    - Wide, medium, and fine widths are commonly available.
+ja-JP:
+  name: 卵麺、加熱調理済み、強化、食塩添加
+  aliases:
+    - エッグヌードル
+    - 卵入りパスタ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾燥エッグヌードルとして製麺・パスタコーナーで販売されています。
+    - 幅広タイプと細タイプがあります。
+zh-CN:
+  name: 鸡蛋面条，煮熟，强化，加盐
+  aliases:
+    - 鸡蛋面
+    - 蛋面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市面条区有售，通常以干面条形式出售，购买后自行烹煮。
+    - 也可在冷藏区找到新鲜鸡蛋面。

@@ -1,0 +1,40 @@
+fdc_id: 171027
+slug: oil-safflower-salad-or-cooking-high-oleic-primary-safflower-oil-of-commerce
+description: Oil, safflower, salad or cooking, high oleic (primary safflower oil
+  of commerce)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - safflower oil
+    - high-oleic safflower oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the cooking oils aisle alongside other vegetable oils.
+    - High-oleic variety is more stable for high-heat cooking than standard
+      safflower oil.
+ja-JP:
+  name: 油、サフラワー油、サラダ用または調理用、ハイオレイック（主要流通サフラワー油）
+  aliases:
+    - サフラワーオイル
+    - ハイオレイックサフラワー油
+    - べにばな油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油コーナーで取り扱いがあります。
+    - 一般的なべにばな油より酸化安定性が高く、高温調理に向いています。
+zh-CN:
+  name: 油，红花油，色拉或烹饪用，高油酸型（主要商业红花油）
+  aliases:
+    - 红花油
+    - 高油酸红花油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市食用油区可以找到。
+    - 高油酸型比普通红花油更耐高温，适合煎炒烹饪。

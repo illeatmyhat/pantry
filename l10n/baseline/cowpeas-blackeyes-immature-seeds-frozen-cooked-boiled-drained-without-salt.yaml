@@ -1,0 +1,41 @@
+fdc_id: 168404
+slug: cowpeas-blackeyes-immature-seeds-frozen-cooked-boiled-drained-without-salt
+description: Cowpeas (blackeyes), immature seeds, frozen, cooked, boiled,
+  drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - black-eyed peas
+    - blackeye peas
+    - frozen black-eyed peas
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find frozen black-eyed peas in the frozen vegetables aisle; canned
+      black-eyed peas are a convenient shelf-stable substitute.
+    - Common in Southern US cooking; widely available at most major supermarkets.
+ja-JP:
+  name: ササゲ（ブラックアイドピー）、未熟種子、冷凍、加熱済み、ゆで、水切り、食塩不使用
+  aliases:
+    - ブラックアイドピー
+    - ささげ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。乾燥豆として購入し自分でゆでることもできます。
+    - 国内スーパーでの取り扱いは少ないため、アメリカ系食材店などを探すとよいでしょう。
+zh-CN:
+  name: 豇豆（黑眼豆），未成熟种子，冷冻，熟制，水煮，沥干，不加盐
+  aliases:
+    - 黑眼豆
+    - 眉豆
+    - 黑眼豇豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 大型超市冷冻蔬菜区或进口超市可找到冷冻黑眼豆，也可在干货区购买干豆自行烹煮。
+    - 新鲜或冷冻品在南方部分地区较易找到，北方城市可考虑网购。

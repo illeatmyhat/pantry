@@ -1,0 +1,38 @@
+fdc_id: 172462
+slug: mori-nu-tofu-silken-extra-firm
+description: MORI-NU, Tofu, silken, extra firm
+category: Legumes and Legume Products
+brand: MORI-NU
+en-US:
+  aliases:
+    - silken tofu
+    - extra firm silken tofu
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Shelf-stable silken tofu is often in the Asian foods aisle rather than the
+      refrigerated case.
+    - Refrigerated tofu near the produce or dairy section is a common substitute.
+ja-JP:
+  name: 森永、豆腐、絹ごし、超かため
+  aliases:
+    - 絹ごし豆腐
+    - 充填豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 冷蔵の豆腐売り場にあります。
+    - 常温保存できる充填タイプもあります。
+zh-CN:
+  name: 森永、豆腐、嫩豆腐（绢豆腐）、超硬
+  aliases:
+    - 绢豆腐
+    - 内酯豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在冷藏豆制品区可找到。
+    - 盒装常温内酯豆腐也是常见替代品。

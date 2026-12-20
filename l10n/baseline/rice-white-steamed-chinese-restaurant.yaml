@@ -1,0 +1,35 @@
+fdc_id: 169712
+slug: rice-white-steamed-chinese-restaurant
+description: Rice, white, steamed, Chinese restaurant
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - steamed white rice
+    - white rice
+    - plain rice
+  errand: null
+  notes:
+    - This is a Chinese restaurant menu item and cannot be purchased at retail.
+    - To make at home, buy long-grain or medium-grain white rice in the rice or
+      grains aisle of any supermarket.
+ja-JP:
+  name: 米、白米、蒸し米、中華レストラン
+  aliases:
+    - 蒸し白米
+    - 白米
+    - ライス
+  errand: null
+  notes:
+    - これは中華レストランのメニュー品目であり、店頭では販売されていません。
+    - 自宅で作る場合は、スーパーの米売り場で白米をお求めください。
+zh-CN:
+  name: 大米，白米，蒸米饭，中餐馆
+  aliases:
+    - 蒸白米饭
+    - 白米饭
+    - 米饭
+  errand: null
+  notes:
+    - 这是中餐馆的菜单品项，无法在零售店购买。
+    - 如需自制，可在超市粮油区购买普通白米。

@@ -1,0 +1,38 @@
+fdc_id: 171280
+slug: milk-indian-buffalo-fluid
+description: Milk, indian buffalo, fluid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - buffalo milk
+    - water buffalo milk
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Not commonly stocked in US supermarkets; look for it at South Asian or
+      specialty grocery stores, or order online.
+    - Whole cow's milk is the closest widely available substitute.
+ja-JP:
+  name: ミルク、インドスイギュウ、液状
+  aliases:
+    - 水牛のミルク
+    - バッファローミルク
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - インド・パキスタン系の輸入食材店や一部のデパ地下で取り扱いがある場合があります。
+    - 見つからない場合は牛乳で代用できます。
+zh-CN:
+  name: 奶，印度水牛，液态
+  aliases:
+    - 水牛奶
+    - 牛奶（水牛）
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 国内普通超市较难买到，可在进口超市或跨境电商平台上搜索。
+    - 普通全脂牛奶可作为替代品。

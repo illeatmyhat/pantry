@@ -1,0 +1,35 @@
+fdc_id: 173335
+slug: burrito-beef-and-bean-frozen
+description: Burrito, beef and bean, frozen
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen beef and bean burrito
+    - frozen burrito
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen meals aisle alongside other handheld burritos and
+      breakfast items.
+ja-JP:
+  name: ブリトー、牛肉と豆入り、冷凍
+  aliases:
+    - 冷凍ブリトー
+    - ビーフ&ビーンズブリトー
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般的なスーパーでは扱いが少なく、輸入食品店やコストコなどの冷凍コーナーで見つかりやすい。
+zh-CN:
+  name: 墨西哥卷饼，牛肉豆馅，冷冻
+  aliases:
+    - 冷冻牛肉豆卷饼
+    - 墨西哥卷饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 普通超市少见，可在进口超市或山姆、麦德龙等会员店的冷冻区找到，也可网购。

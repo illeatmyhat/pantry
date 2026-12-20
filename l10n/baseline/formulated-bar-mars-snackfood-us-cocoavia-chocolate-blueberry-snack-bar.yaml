@@ -1,0 +1,32 @@
+fdc_id: 173138
+slug: formulated-bar-mars-snackfood-us-cocoavia-chocolate-blueberry-snack-bar
+description: Formulated bar, MARS SNACKFOOD US, COCOAVIA, Chocolate Blueberry Snack Bar
+category: Snacks
+brand: CocoaVia
+en-US:
+  aliases:
+    - chocolate blueberry snack bar
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - This was a discontinued specialty cocoa-flavanol snack bar; look for it
+      through online retailers if available.
+ja-JP:
+  name: 調合バー、MARS SNACKFOOD US、COCOAVIA、チョコレートブルーベリースナックバー
+  aliases:
+    - チョコレートブルーベリーバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - アメリカの専門的なカカオフラバノール入りスナックバーで、入手は通販に限られます。
+zh-CN:
+  name: 配方棒、MARS SNACKFOOD US、COCOAVIA、巧克力蓝莓零食棒
+  aliases:
+    - 巧克力蓝莓能量棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 这是美国的可可黄烷醇专门零食棒，需通过跨境电商购买。

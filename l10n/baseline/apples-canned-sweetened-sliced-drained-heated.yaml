@@ -1,0 +1,40 @@
+fdc_id: 173930
+slug: apples-canned-sweetened-sliced-drained-heated
+description: Apples, canned, sweetened, sliced, drained, heated
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned apple slices
+    - sweetened canned apples
+    - cooked canned apples
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find in the canned fruit aisle; look for sliced apples in syrup or
+      sweetened varieties.
+    - Fresh or frozen apple slices can substitute if you cook them down with a
+      little sugar.
+ja-JP:
+  name: リンゴ、缶詰、加糖、スライス、固形分のみ、加熱済み
+  aliases:
+    - 缶詰りんご
+    - スライスりんご缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで加糖スライスりんご缶を探してください。
+    - 国内スーパーでは取り扱いが少ない場合があり、輸入食品店やオンラインでも入手できます。
+zh-CN:
+  name: 苹果，罐装，加糖，切片，沥干，加热
+  aliases:
+    - 糖水苹果罐头
+    - 罐装苹果片
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到糖水苹果片罐头。
+    - 也可用新鲜苹果加糖煮制替代。

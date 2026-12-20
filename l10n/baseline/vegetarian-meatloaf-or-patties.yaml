@@ -1,0 +1,42 @@
+fdc_id: 169888
+slug: vegetarian-meatloaf-or-patties
+description: Vegetarian meatloaf or patties
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie meatloaf
+    - vegetarian patties
+    - meatless loaf
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Usually found in the frozen vegetarian/meatless section alongside other
+      plant-based proteins.
+    - Fresh refrigerated versions may appear in the natural foods or deli
+      section of larger supermarkets.
+ja-JP:
+  name: ベジタリアン用ミートローフまたはパティ
+  aliases:
+    - ベジミートローフ
+    - 大豆ミートパティ
+    - ベジタリアンパティ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 自然食品店や輸入食材店の冷凍コーナーで取り扱いがあることが多いです。
+    - 国内メーカーの大豆ミート製品が代替品として利用できます。
+zh-CN:
+  name: 素食肉饼或素肉排
+  aliases:
+    - 素肉饼
+    - 素肉排
+    - 植物基肉饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市的冷冻素食或植物基食品区可以找到。
+    - 也可在素食专卖店或线上平台购买到更多种类。

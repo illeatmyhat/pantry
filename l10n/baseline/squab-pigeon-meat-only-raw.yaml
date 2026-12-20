@@ -1,0 +1,38 @@
+fdc_id: 171079
+slug: squab-pigeon-meat-only-raw
+description: Squab, (pigeon), meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - squab
+    - pigeon meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely in ordinary supermarkets; look at butcher shops, game purveyors, or
+      some Asian markets.
+    - May need to be special-ordered from a butcher.
+ja-JP:
+  name: スクワブ（鳩）、肉のみ、生
+  aliases:
+    - 鳩肉
+    - ハト肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わず、精肉専門店やジビエ取扱店、業務用食材店で探す。
+    - 入手は予約・取り寄せになることが多い。
+zh-CN:
+  name: 乳鸽（鸽子），仅瘦肉，生
+  aliases:
+    - 乳鸽
+    - 鸽子肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可在活禽市场、菜市场禽类摊位或专门店购买。
+    - 部分大型生鲜超市偶有冷冻乳鸽。

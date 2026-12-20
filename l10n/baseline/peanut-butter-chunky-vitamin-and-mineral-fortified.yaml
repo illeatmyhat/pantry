@@ -1,0 +1,39 @@
+fdc_id: 172460
+slug: peanut-butter-chunky-vitamin-and-mineral-fortified
+description: Peanut butter, chunky, vitamin and mineral fortified
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - chunky peanut butter
+    - crunchy peanut butter
+    - extra crunchy peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the peanut butter and jelly aisle of any supermarket; look for
+      labels indicating added vitamins and minerals.
+    - Smooth peanut butter is an easy substitute if texture is not a concern.
+ja-JP:
+  name: ピーナッツバター、粒入り、ビタミン・ミネラル強化
+  aliases:
+    - チャンキーピーナッツバター
+    - 粒ありピーナッツバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで入手できます。
+    - ビタミン・ミネラル強化タイプは国内では少なく、通常の粒入りピーナッツバターで代用可能です。
+zh-CN:
+  name: 花生酱，颗粒型，添加维生素和矿物质
+  aliases:
+    - 粗粒花生酱
+    - 脆粒花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 大型超市的调味品区或进口食品区可找到花生酱，但添加维生素矿物质的强化型较少见。
+    - 普通颗粒花生酱可作为替代品。

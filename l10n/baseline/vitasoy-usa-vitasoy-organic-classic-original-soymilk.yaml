@@ -1,0 +1,42 @@
+fdc_id: 175213
+slug: vitasoy-usa-vitasoy-organic-classic-original-soymilk
+description: Vitasoy USA, Vitasoy Organic Classic Original Soymilk
+category: Legumes and Legume Products
+brand: Vitasoy
+en-US:
+  aliases:
+    - organic soymilk
+    - soy milk
+    - organic soy beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Usually found in the shelf-stable natural/organic beverages aisle or
+      refrigerated dairy alternatives section.
+    - Look for it in the organic or plant-based milk area alongside other soy
+      and nut milks.
+ja-JP:
+  name: ビタソイUSA、ビタソイ オーガニック クラシック オリジナル 豆乳
+  aliases:
+    - 豆乳
+    - 無調整豆乳
+    - オーガニック豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳・大豆製品コーナーで見つかることが多いです。
+    - 輸入品のため、取り扱いのない店舗ではオンラインや輸入食品店での購入を検討してください。
+zh-CN:
+  name: 维他奶美国，维他奶有机经典原味豆奶
+  aliases:
+    - 有机豆奶
+    - 豆浆
+    - 有机豆浆
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 常温豆奶一般陈列于饮料区或豆制品区，冷藏款则在乳品替代品区。
+    - 该品牌为进口产品，部分超市可能无货，可在进口超市或线上渠道购买。

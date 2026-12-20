@@ -1,0 +1,42 @@
+fdc_id: 167730
+slug: milk-imitation-non-soy
+description: Milk, imitation, non-soy
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - imitation milk
+    - non-dairy milk alternative
+    - non-soy milk substitute
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for non-soy varieties such as oat, almond, rice, or coconut milk in
+      the dairy or natural foods aisle.
+    - Soy-based alternatives are also widely available if a non-soy option is
+      unavailable.
+ja-JP:
+  name: 模造乳（大豆不使用）
+  aliases:
+    - 代替ミルク
+    - 植物性ミルク（大豆不使用）
+    - ノンソイミルク
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - オーツ麦・アーモンド・ライス・ココナッツなど大豆不使用の植物性ミルクはスーパーの乳製品コーナーや自然食品コーナーで入手できます。
+    - 豆乳は広く流通していますが、大豆不使用の商品は品揃えが限られる場合があります。
+zh-CN:
+  name: 仿制乳（非大豆基）
+  aliases:
+    - 植物奶（非豆奶）
+    - 非豆类代替乳
+    - 仿制牛奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 可在超市乳品区或健康食品区找到燕麦奶、杏仁奶、米浆、椰奶等非大豆类植物奶。
+    - 进口超市或大型商超选择更丰富，豆奶在国内更为普遍，非大豆品类相对较少。

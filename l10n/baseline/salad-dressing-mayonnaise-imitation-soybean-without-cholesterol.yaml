@@ -1,0 +1,41 @@
+fdc_id: 171408
+slug: salad-dressing-mayonnaise-imitation-soybean-without-cholesterol
+description: Salad dressing, mayonnaise, imitation, soybean without cholesterol
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cholesterol-free mayo
+    - eggless mayo
+    - vegan mayonnaise
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it near regular mayonnaise in the condiments aisle, often labeled
+      'vegan' or 'egg-free'.
+    - Common in natural/health food sections of mainstream supermarkets.
+ja-JP:
+  name: サラダドレッシング、マヨネーズ、模造品、大豆使用・コレステロールなし
+  aliases:
+    - 豆乳マヨネーズ
+    - ヴィーガンマヨネーズ
+    - コレステロールフリーマヨネーズ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 健康食品コーナーや調味料売り場で豆乳マヨネーズとして販売されていることが多いです。
+    - 通常のマヨネーズの代替品として使用できます。
+zh-CN:
+  name: 沙拉酱、蛋黄酱、仿制品、大豆制、无胆固醇
+  aliases:
+    - 无蛋蛋黄酱
+    - 纯素蛋黄酱
+    - 大豆蛋黄酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或健康食品店的调味品区可能找到无胆固醇仿制蛋黄酱。
+    - 普通超市较难找到，可考虑网购或在大型进口商超选购。

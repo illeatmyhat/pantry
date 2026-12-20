@@ -1,0 +1,39 @@
+fdc_id: 170049
+slug: potatoes-frozen-whole-cooked-boiled-drained-without-salt
+description: Potatoes, frozen, whole, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen whole potatoes
+    - boiled frozen potatoes
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle; look for bags labeled 'whole
+      potatoes' or 'baby potatoes'.
+    - Fresh boiled potatoes are an easy substitute if frozen whole potatoes are
+      unavailable.
+ja-JP:
+  name: じゃがいも、冷凍、丸ごと、調理済み、ゆで、湯切り、塩なし
+  aliases:
+    - 冷凍ポテト（丸ごと）
+    - 冷凍じゃがいも
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで取り扱いがあります。
+    - 見つからない場合は生のじゃがいもを茹でて代用できます。
+zh-CN:
+  name: 土豆，冷冻，整个，熟制，水煮，沥水，无盐
+  aliases:
+    - 冷冻整土豆
+    - 冷冻水煮土豆
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 如买不到，可用新鲜土豆煮熟代替。

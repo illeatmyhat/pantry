@@ -1,0 +1,42 @@
+fdc_id: 169302
+slug: water-convolvulus-cooked-boiled-drained-without-salt
+description: Water convolvulus, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - water spinach
+    - morning glory
+    - ong choy
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for water spinach (ong choy) in Asian grocery stores, typically in
+      the fresh produce section.
+    - No close Western substitute; regular spinach or watercress can stand in
+      texture-wise.
+ja-JP:
+  name: ヨウサイ（エンサイ）、調理済み、茹でて水を切ったもの、塩なし
+  aliases:
+    - 空心菜
+    - エンサイ
+    - ヨウサイ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏場はスーパーの野菜売り場でも見かけることが多い。
+    - 見つからない場合はほうれん草やコマツナで代用できる。
+zh-CN:
+  name: 空心菜，熟制，水煮后沥水，不加盐
+  aliases:
+    - 空心菜
+    - 通菜
+    - 蕹菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市及农贸市场蔬菜区均有售，夏季尤为常见。
+    - 口感近似可用菠菜或苋菜代替。

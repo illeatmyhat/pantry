@@ -1,0 +1,42 @@
+fdc_id: 167953
+slug: fruit-syrup
+description: Fruit syrup
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fruit syrup
+    - flavored syrup
+    - fruit-flavored syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near pancake syrups, ice cream toppings, or coffee syrups
+      depending on the variety.
+    - Can substitute flavored simple syrups made at home with fruit juice and
+      sugar.
+ja-JP:
+  name: フルーツシロップ
+  aliases:
+    - フルーツシロップ
+    - 果実シロップ
+    - かき氷シロップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - かき氷シロップやかき氷材料コーナー、またはスーパーの調味料売り場で見つかります。
+    - 砂糖と果汁で自家製シロップの代用も可能です。
+zh-CN:
+  name: 水果糖浆
+  aliases:
+    - 果味糖浆
+    - 水果风味糖浆
+    - 果汁糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般在超市的调味品区或烘焙原料区可以找到。
+    - 可用果汁加糖熬制自制糖浆代替。

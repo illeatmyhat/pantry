@@ -1,0 +1,41 @@
+fdc_id: 169243
+slug: mushrooms-portabella-grilled
+description: Mushrooms, portabella, grilled
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - grilled portobello mushrooms
+    - portabella mushrooms
+    - portobello caps
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh portobello caps in the produce section; grill at home.
+      Pre-grilled versions may appear in the deli.
+    - Cremini mushrooms are the same variety harvested younger and can
+      substitute.
+ja-JP:
+  name: マッシュルーム、ポータベラ、グリル済み
+  aliases:
+    - ポータベラマッシュルーム
+    - ポルタベロきのこ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のポータベラマッシュルームはスーパーの青果コーナーで購入し、自宅でグリルしてください。
+    - クレミニマッシュルームで代用可能です。
+zh-CN:
+  name: 蘑菇，波特贝勒菇，烤制
+  aliases:
+    - 大褐菇
+    - 波特菇
+    - 巨型蘑菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区可购买新鲜波特贝勒菇，购回后自行烤制。
+    - 也可用普通棕色蘑菇（褐蘑菇）代替。

@@ -1,0 +1,39 @@
+fdc_id: 169606
+slug: puddings-tapioca-dry-mix
+description: Puddings, tapioca, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - tapioca pudding mix
+    - instant tapioca mix
+    - tapioca dessert mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near other pudding and gelatin mixes.
+    - Jell-O and similar brands commonly carry both cook-and-serve and instant
+      versions.
+ja-JP:
+  name: プディング、タピオカ、粉末ミックス
+  aliases:
+    - タピオカプリンの素
+    - タピオカプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - タピオカパールを使った手作りレシピで代用することもできます。
+zh-CN:
+  name: 布丁，木薯粉，干混合粉
+  aliases:
+    - 木薯布丁粉
+    - 珍珠布丁预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在超市烘焙原料区可以找到布丁预拌粉。
+    - 也可用新鲜木薯粉加糖自制。

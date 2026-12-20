@@ -1,0 +1,40 @@
+fdc_id: 169577
+slug: syrups-table-blends-pancake-reduced-calorie
+description: Syrups, table blends, pancake, reduced-calorie
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - light pancake syrup
+    - reduced-calorie syrup
+    - sugar-free pancake syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near regular pancake syrups and maple syrup in the condiments or
+      breakfast aisle.
+    - Often sweetened with sugar alcohols or artificial sweeteners; check labels
+      for specific sweetener types.
+ja-JP:
+  name: シロップ、テーブルブレンド、パンケーキ用、カロリー控えめ
+  aliases:
+    - ライトパンケーキシロップ
+    - カロリーオフシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内ではパンケーキ用シロップ自体の流通が少ないため、オンラインショップも選択肢のひとつです。
+zh-CN:
+  name: 糖浆，餐桌调配型，煎饼用，低卡路里
+  aliases:
+    - 低卡煎饼糖浆
+    - 减卡糖浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类低卡煎饼糖浆在国内普通超市较少见，可在进口超市或网上平台购买。
+    - 可用低糖蜂蜜或无糖果酱作为替代品。

@@ -1,0 +1,39 @@
+fdc_id: 172749
+slug: crackers-whole-wheat
+description: Crackers, whole-wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat crackers
+    - whole grain crackers
+    - wheat crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle alongside other crackers and cookies.
+    - Common varieties include thin, crisp styles as well as heartier multigrain
+      options.
+ja-JP:
+  name: クラッカー、全粒小麦
+  aliases:
+    - 全粒粉クラッカー
+    - ホールウィートクラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - 輸入食品コーナーにも置いてある場合があります。
+zh-CN:
+  name: 饼干，全麦
+  aliases:
+    - 全麦饼干
+    - 全谷物饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或饼干区可以找到。
+    - 常见于健康食品专区。

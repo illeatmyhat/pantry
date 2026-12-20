@@ -1,0 +1,38 @@
+fdc_id: 169903
+slug: pheasant-cooked-total-edible
+description: Pheasant, cooked, total edible
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - pheasant
+    - pheasant meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole pheasant or pheasant breast at game butchers or specialty
+      meat counters.
+    - Often sold frozen; may need to order online during off-season.
+ja-JP:
+  name: キジ、調理済み、可食部全体
+  aliases:
+    - キジ肉
+    - 雉肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わず、ジビエ専門店や通販での取り寄せが現実的です。
+    - 冷凍品として販売されることが多いです。
+zh-CN:
+  name: 野鸡，熟制，全部可食部分
+  aliases:
+    - 野鸡肉
+    - 雉鸡肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市少见，多通过电商或野味专卖渠道购买。
+    - 常以冷冻形式出售。

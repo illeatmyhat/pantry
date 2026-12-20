@@ -1,0 +1,40 @@
+fdc_id: 171869
+slug: beverages-carbonated-tonic-water
+description: Beverages, carbonated, tonic water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - tonic water
+    - sparkling tonic
+    - quinine water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda and sparkling water aisle alongside other mixers.
+    - Club soda or sparkling water can substitute in cocktails where quinine
+      flavor isn't essential.
+ja-JP:
+  name: 飲料、炭酸入り、トニックウォーター
+  aliases:
+    - トニックウォーター
+    - トニック
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 炭酸飲料・ミキサーコーナーに置かれていることが多いです。
+    - 一部のスーパーでは取り扱いが少ない場合があり、輸入食品店でも購入できます。
+zh-CN:
+  name: 饮料、碳酸、汤力水
+  aliases:
+    - 汤力水
+    - 奎宁水
+    - 苏打调酒水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在碳酸饮料或调酒饮料区可以找到。
+    - 部分超市供应有限，进口超市或电商平台选择更丰富。

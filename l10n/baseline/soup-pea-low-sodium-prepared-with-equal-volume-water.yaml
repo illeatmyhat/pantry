@@ -1,0 +1,40 @@
+fdc_id: 171592
+slug: soup-pea-low-sodium-prepared-with-equal-volume-water
+description: Soup, pea, low sodium, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - low sodium pea soup
+    - split pea soup low sodium
+    - low-salt pea soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; look for low-sodium or reduced-sodium
+      labels.
+    - Regular canned pea soup is an easy substitute if sodium content is not a
+      concern.
+ja-JP:
+  name: スープ、エンドウ豆、低ナトリウム、同量の水で調製済み
+  aliases:
+    - 低塩えんどう豆スープ
+    - ローソディウム ピースープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では低ナトリウム缶詰スープの入手が難しいため、通常のグリーンピーススープで代用することも可能です。
+zh-CN:
+  name: 汤，豌豆，低钠，用等量水调制
+  aliases:
+    - 低钠豌豆汤
+    - 低盐豌豆汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低钠罐装豌豆汤在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 普通罐装豌豆汤可作为替代品，但需注意钠含量较高。

@@ -1,0 +1,39 @@
+fdc_id: 174839
+slug: alcoholic-beverage-wine-table-red-sangiovese
+description: Alcoholic Beverage, wine, table, red, Sangiovese
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Sangiovese wine
+    - red wine
+    - Italian red wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle, typically shelved with Italian or Old World reds.
+      Chianti and Brunello di Montalcino are common bottlings made from this
+      grape.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、サンジョヴェーゼ
+  aliases:
+    - サンジョヴェーゼ
+    - 赤ワイン
+    - イタリアワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - ワイン売り場のイタリアワインコーナーで見つかることが多い。キアンティなどサンジョヴェーゼ主体のワインが代表的。
+zh-CN:
+  name: 酒精饮料、葡萄酒、餐酒、红葡萄酒、桑娇维塞
+  aliases:
+    - 桑娇维塞红葡萄酒
+    - 意大利红葡萄酒
+    - 红酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市红葡萄酒货架或进口葡萄酒区可找到，基安帝（Chianti）是常见的桑娇维塞葡萄酒品牌。

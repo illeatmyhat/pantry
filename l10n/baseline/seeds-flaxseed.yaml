@@ -1,0 +1,42 @@
+fdc_id: 169414
+slug: seeds-flaxseed
+description: Seeds, flaxseed
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - flaxseed
+    - flax seeds
+    - linseed
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find flaxseed in the baking or natural foods aisle, often sold whole or
+      ground (as flaxseed meal).
+    - Ground flaxseed (flax meal) is more digestible; whole seeds can be stored
+      longer.
+ja-JP:
+  name: 種子、亜麻仁
+  aliases:
+    - 亜麻仁
+    - フラックスシード
+    - リンシード
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・健康食品コーナーや自然食品店で取り扱いがあります。
+    - ホール（粒のまま）と粉末タイプがあり、粉末の方が栄養を吸収しやすいです。
+zh-CN:
+  name: 种子，亚麻籽
+  aliases:
+    - 亚麻籽
+    - 胡麻籽
+    - 亚麻子
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的粮油区或健康食品区可找到亚麻籽，通常有整粒和磨粉两种形式。
+    - 整粒亚麻籽保质期较长，磨成粉后营养更易被人体吸收。

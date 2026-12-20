@@ -1,0 +1,32 @@
+fdc_id: 171439
+slug: oil-industrial-soy-ultra-low-linolenic
+description: Oil, industrial, soy, ultra low linolenic
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - ultra low linolenic soybean oil
+    - low-lin soy oil
+    - industrial soy oil
+  errand: null
+  notes:
+    - This is an industrial/food-service grade oil not sold in consumer retail
+      packaging; it is used by food manufacturers and processors.
+    - Home cooks can substitute regular soybean oil or another neutral cooking
+      oil found in any supermarket.
+ja-JP:
+  name: 油脂、業務用、大豆、超低リノレン酸
+  aliases: []
+  errand: null
+  notes:
+    - 業務用・食品加工向けの大豆油であり、一般の小売店では販売されていません。
+    - 家庭での代替品として、スーパーで購入できる通常の大豆油や植物油が使用できます。
+zh-CN:
+  name: 油脂，工业用，大豆油，超低亚麻酸型
+  aliases:
+    - 超低亚麻酸大豆油
+    - 工业大豆油
+  errand: null
+  notes:
+    - 该产品为工业/食品加工级别用油，不在普通零售渠道销售，主要供食品生产企业使用。
+    - 家庭烹饪可用普通大豆油或其他中性植物油替代，在各大超市均可购买。

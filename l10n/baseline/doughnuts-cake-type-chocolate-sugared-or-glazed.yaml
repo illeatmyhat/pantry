@@ -1,0 +1,39 @@
+fdc_id: 174993
+slug: doughnuts-cake-type-chocolate-sugared-or-glazed
+description: Doughnuts, cake-type, chocolate, sugared or glazed
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate cake donut
+    - chocolate glazed donut
+    - chocolate sugared donut
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or packaged snack aisle of most
+      supermarkets.
+    - Available fresh at donut shops or pre-packaged from several brands.
+ja-JP:
+  name: ドーナツ、ケーキタイプ、チョコレート、砂糖がけまたはグレーズ
+  aliases:
+    - チョコレートドーナツ
+    - チョコグレーズドーナツ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やスイーツコーナーで販売されていることが多いです。
+    - ミスタードーナツなどのドーナツ専門店でも購入できます。
+zh-CN:
+  name: 甜甜圈，蛋糕型，巧克力，撒糖或上釉
+  aliases:
+    - 巧克力甜甜圈
+    - 巧克力糖霜甜甜圈
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 一般超市烘焙区或零食区可购买到袋装产品。
+    - 也可在甜甜圈专卖店或西式烘焙店购得新鲜产品。

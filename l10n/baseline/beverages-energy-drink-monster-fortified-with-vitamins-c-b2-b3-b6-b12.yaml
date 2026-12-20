@@ -1,0 +1,36 @@
+fdc_id: 171935
+slug: beverages-energy-drink-monster-fortified-with-vitamins-c-b2-b3-b6-b12
+description: Beverages, Energy Drink, Monster, fortified with vitamins C, B2, B3, B6, B12
+category: Beverages
+brand: Monster
+en-US:
+  aliases:
+    - Monster Energy
+    - Monster Energy Drink
+    - Monster
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle or refrigerated section near sports drinks.
+    - Widely available at convenience stores, gas stations, and supermarkets.
+ja-JP:
+  name: 飲料、エナジードリンク、Monster、ビタミンC・B2・B3・B6・B12強化
+  aliases:
+    - モンスターエナジー
+    - モンスター
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナーで購入できます。
+zh-CN:
+  name: 饮料，功能饮料，Monster，添加维生素C、B2、B3、B6、B12
+  aliases:
+    - 魔爪能量饮料
+    - Monster能量饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或便利店均可购买。

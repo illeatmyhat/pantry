@@ -1,0 +1,37 @@
+fdc_id: 168414
+slug: gourd-dishcloth-towelgourd-raw
+description: Gourd, dishcloth (towelgourd), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - luffa
+    - loofah squash
+    - sponge gourd
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh luffa at Asian grocery stores, especially Chinese or Southeast
+      Asian markets. It resembles a large zucchini and can sometimes be
+      substituted with zucchini in cooked dishes.
+ja-JP:
+  name: ヘチマ（糸瓜）、生
+  aliases:
+    - ヘチマ
+    - 糸瓜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏から秋にかけてスーパーの青果コーナーや沖縄料理食材店で見かけることが多いです。沖縄では一般的な野菜ですが、本州では取り扱いが少ない場合があります。
+zh-CN:
+  name: 丝瓜，生
+  aliases:
+    - 丝瓜
+    - 毛瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 普通超市蔬菜区常见，尤其夏季大量上市。可用西葫芦或冬瓜替代。

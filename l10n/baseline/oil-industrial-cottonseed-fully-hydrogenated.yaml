@@ -1,0 +1,39 @@
+fdc_id: 171441
+slug: oil-industrial-cottonseed-fully-hydrogenated
+description: Oil, industrial, cottonseed, fully hydrogenated
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hydrogenated cottonseed oil
+    - fully hydrogenated cottonseed oil
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is an industrial/food-service fat not commonly sold in consumer
+      retail; it may be found through restaurant supply or specialty online
+      retailers.
+    - Fully hydrogenated (not partially) cottonseed oil is solid at room
+      temperature and used as a hard fat in commercial baking and confectionery.
+ja-JP:
+  name: 油脂、業務用、綿実油、完全水素添加
+  aliases:
+    - 完全硬化綿実油
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用・食品加工向けの硬化油脂であり、一般のスーパーでは販売されていません。業務用食材専門店やオンラインで入手可能です。
+    - 部分水素添加ではなく完全水素添加のため、トランス脂肪酸はほぼ含まれず、常温で固体の硬質脂として製菓・製パン業界で使われます。
+zh-CN:
+  name: 油脂，工业用，棉籽油，完全氢化
+  aliases:
+    - 全氢化棉籽油
+    - 硬化棉籽油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业/食品加工级硬化油脂，普通超市不售，需通过食品原料供应商或跨境电商渠道购买。
+    - 完全氢化后呈固态，常用于糕点、代可可脂等工业食品生产中。

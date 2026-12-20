@@ -1,0 +1,34 @@
+fdc_id: 171826
+slug: sauce-tartar-ready-to-serve
+description: Sauce, tartar, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tartar sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near ketchup and other seafood sauces.
+    - Easy to make at home with mayonnaise, pickles, and lemon juice.
+ja-JP:
+  name: ソース、タルタル、すぐに使えるタイプ
+  aliases:
+    - タルタルソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのソース・ドレッシング売り場で購入できます。
+    - マヨネーズにピクルスやレモン汁を混ぜれば自家製でも作れます。
+zh-CN:
+  name: 塔塔酱，即食型
+  aliases:
+    - 塔塔酱
+    - 鞑靼酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可以找到，通常与番茄酱等瓶装酱料摆放在一起。

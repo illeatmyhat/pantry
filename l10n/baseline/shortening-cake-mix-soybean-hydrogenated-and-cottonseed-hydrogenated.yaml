@@ -1,0 +1,41 @@
+fdc_id: 172330
+slug: shortening-cake-mix-soybean-hydrogenated-and-cottonseed-hydrogenated
+description: Shortening cake mix, soybean (hydrogenated) and cottonseed (hydrogenated)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cake shortening
+    - baking shortening
+    - vegetable shortening
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other shortenings and oils; this blend
+      is formulated specifically for cake mixes and baked goods.
+    - Standard all-vegetable shortening is a common substitute if this specific
+      cake-mix blend is unavailable.
+ja-JP:
+  name: ショートニング・ケーキミックス用、大豆（硬化）およびコットンシード（硬化）
+  aliases:
+    - ケーキ用ショートニング
+    - 植物性ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食材店のベーキングコーナーで取り扱いがある場合があります。
+    - 代替品として、国内で入手しやすい植物性ショートニングが使用できます。
+zh-CN:
+  name: 蛋糕预拌粉用起酥油，大豆（氢化）和棉籽（氢化）
+  aliases:
+    - 蛋糕起酥油
+    - 氢化植物起酥油
+    - 烘焙起酥油
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 国内大型超市烘焙区或进口商品区偶有销售，烘焙专卖店更易找到。
+    - 可用国内常见的植物起酥油或黄油代替。

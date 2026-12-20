@@ -1,0 +1,39 @@
+fdc_id: 169045
+slug: gums-seed-gums-includes-locust-bean-guar
+description: Gums, seed gums (includes locust bean, guar)
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - guar gum
+    - locust bean gum
+    - carob bean gum
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Found at natural foods stores or specialty baking shops, often in the
+      gluten-free baking section. Guar gum and locust bean gum are sometimes
+      interchangeable as thickeners and stabilizers.
+ja-JP:
+  name: ガム類、種子ガム（ローカストビーン、グアーを含む）
+  aliases:
+    - グアーガム
+    - ローカストビーンガム
+    - カロブビーンガム
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食材店で取り扱いがあります。グルテンフリー製品の増粘剤・安定剤として使われます。
+zh-CN:
+  name: 胶质，种子胶（包括刺槐豆胶、瓜尔豆胶）
+  aliases:
+    - 瓜尔胶
+    - 刺槐豆胶
+    - 角豆胶
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内实体超市较难购得，建议通过电商平台购买食品级产品。常用于无麸质烘焙及食品增稠稳定。

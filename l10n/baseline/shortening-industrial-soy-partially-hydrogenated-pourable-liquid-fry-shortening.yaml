@@ -1,0 +1,41 @@
+fdc_id: 173597
+slug: shortening-industrial-soy-partially-hydrogenated-pourable-liquid-fry-shortening
+description: Shortening, industrial, soy (partially hydrogenated), pourable
+  liquid fry shortening
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - liquid fry shortening
+    - pourable shortening
+    - industrial soy shortening
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is a food-service/industrial product not sold in consumer retail
+      sizes; look for it through restaurant supply or wholesale distributors.
+    - Consumer-grade vegetable shortening (solid or liquid) from a supermarket
+      baking aisle is the closest retail substitute.
+ja-JP:
+  name: ショートニング、業務用、大豆（部分水素添加）、注ぎやすい液状フライ用ショートニング
+  aliases:
+    - 液状ショートニング
+    - フライ用液体ショートニング
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用製品のため、一般のスーパーでは販売されておらず、業務用食材の通販や卸売業者を通じて入手するのが現実的です。
+    - 家庭用の代替品としては、スーパーの製菓材料コーナーで販売されている固形または液状のショートニングが近い選択肢です。
+zh-CN:
+  name: 起酥油，工业用，大豆（部分氢化），可倾倒液态炸制起酥油
+  aliases:
+    - 液态起酥油
+    - 炸制用液态起酥油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业/餐饮业专用产品，普通超市不销售，需通过餐饮食材批发商或线上工业食品渠道采购。
+    - 家庭替代品可选用超市粮油区出售的普通植物起酥油或色拉油。

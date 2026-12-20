@@ -1,0 +1,39 @@
+fdc_id: 168229
+slug: pork-fresh-leg-ham-shank-half-separable-lean-only-cooked-roasted
+description: Pork, fresh, leg (ham), shank half, separable lean only, cooked, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - fresh ham shank
+    - pork leg shank
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This is uncured (fresh) pork leg, not the cured pink ham; ask a butcher
+      for a fresh ham shank.
+    - Larger supermarkets may carry whole or half fresh ham, especially around
+      holidays.
+ja-JP:
+  name: 豚肉、生鮮（非加工）、もも（ハム）、すね側半分、赤身のみ、加熱調理、ロースト
+  aliases:
+    - 豚もも肉
+    - 豚すね肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 塩漬けハムではなく未加工の豚もも肉です。
+    - スーパーの精肉コーナーでもも肉やすね肉として手に入ります。
+zh-CN:
+  name: 猪肉，鲜（未腌制），后腿（火腿部位），小腿半段，仅瘦肉，熟制，烤
+  aliases:
+    - 猪后腿肉
+    - 猪腿肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 这是未腌制的新鲜猪后腿肉，不是粉色的腌制火腿。
+    - 在超市鲜肉区按后腿肉或腿肉购买即可。

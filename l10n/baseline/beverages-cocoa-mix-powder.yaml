@@ -1,0 +1,40 @@
+fdc_id: 174122
+slug: beverages-cocoa-mix-powder
+description: Beverages, Cocoa mix, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - hot cocoa mix
+    - hot chocolate mix
+    - cocoa powder mix
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the coffee and tea aisle near other hot drink mixes.
+    - Look for it in both regular and sugar-free varieties.
+ja-JP:
+  name: 飲料、ココアミックス、粉末
+  aliases:
+    - ココアパウダー
+    - インスタントココア
+    - ミルクココア
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーの紅茶・コーヒー売り場に置かれていることが多いです。
+    - 森永やバンホーテンなどのブランドが一般的です。
+zh-CN:
+  name: 饮料，可可粉冲调粉
+  aliases:
+    - 热可可粉
+    - 速溶可可粉
+    - 冲调可可粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在超市的冲调饮品区可以找到，通常与麦片、奶茶粉等摆放在一起。
+    - 也可在进口超市找到更多品类选择。

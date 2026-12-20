@@ -1,0 +1,40 @@
+fdc_id: 169941
+slug: persimmons-japanese-raw
+description: Persimmons, japanese, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Japanese persimmon
+    - fuyu persimmon
+    - hachiya persimmon
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fuyu (flat, firm) or hachiya (acorn-shaped, must be fully soft)
+      varieties in the produce section, especially in autumn.
+    - Asian grocery stores often carry a wider selection when out of season at
+      mainstream supermarkets.
+ja-JP:
+  name: 柿、日本産、生
+  aliases:
+    - 柿
+    - 甘柿
+    - 渋柿
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋が旬で、スーパーの青果コーナーに多く並びます。富有柿や次郎柿など品種も豊富です。
+zh-CN:
+  name: 柿子，日本柿，生
+  aliases:
+    - 柿子
+    - 甜柿
+    - 磨盘柿
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 秋季为盛产期，各大超市生鲜区均有销售。日本品种柿子可在进口超市或大型生鲜市场找到。

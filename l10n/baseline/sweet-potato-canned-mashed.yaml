@@ -1,0 +1,37 @@
+fdc_id: 169305
+slug: sweet-potato-canned-mashed
+description: Sweet potato, canned, mashed
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned mashed sweet potato
+    - sweet potato puree
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetable aisle, often near yams and pumpkin puree.
+    - Can substitute with canned pumpkin puree in most recipes.
+ja-JP:
+  name: サツマイモ、缶詰、マッシュ状
+  aliases:
+    - さつまいもピューレ（缶詰）
+    - マッシュさつまいも缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。
+    - 代替品として国産のさつまいもペーストや裏ごしさつまいもが使えます。
+zh-CN:
+  name: 甘薯，罐装，捣泥
+  aliases:
+    - 红薯泥罐头
+    - 甘薯泥罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在大型超市的罐头食品区找到，通常与其他蔬菜罐头放在一起。
+    - 也可用新鲜红薯蒸熟捣泥代替。

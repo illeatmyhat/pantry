@@ -1,0 +1,40 @@
+fdc_id: 169904
+slug: eggs-scrambled-frozen-mixture
+description: Eggs, scrambled, frozen mixture
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - frozen scrambled eggs
+    - scrambled egg mix
+    - frozen egg mixture
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen breakfast section, often near frozen burritos and
+      breakfast sandwiches.
+    - Fresh liquid egg products (carton eggs) are a common refrigerated
+      alternative.
+ja-JP:
+  name: 卵、スクランブルエッグ、冷凍ミックス
+  aliases:
+    - 冷凍スクランブルエッグ
+    - 冷凍卵ミックス
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店や大型スーパーの冷凍コーナーで見つかることがあります。
+    - 国内では液卵や通常の生卵で代用するのが一般的です。
+zh-CN:
+  name: 鸡蛋、炒蛋、冷冻混合物
+  aliases:
+    - 冷冻炒蛋
+    - 冷冻蛋液混合物
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 普通超市较少见，可在进口超市或大型会员店的冷冻区查找。
+    - 可用新鲜鸡蛋或冷藏液态蛋液代替。

@@ -1,0 +1,37 @@
+fdc_id: 174105
+slug: waffles-gluten-free-frozen-ready-to-heat
+description: Waffles, gluten-free, frozen, ready-to-heat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free frozen waffles
+    - GF waffles
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast section alongside regular frozen waffles.
+    - Check labels carefully as formulations vary; most are also dairy-free or
+      nut-free.
+ja-JP:
+  name: ワッフル、グルテンフリー、冷凍、加熱調理済み
+  aliases:
+    - グルテンフリー冷凍ワッフル
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで取り扱いがある場合があります。
+    - 国内では流通が限られているため、オンライン購入も検討してください。
+zh-CN:
+  name: 华夫饼，无麸质，冷冻，即热型
+  aliases:
+    - 无麸质冷冻华夫饼
+    - 无谷蛋白冷冻华夫饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或山姆会员店等大型会员仓储超市的冷冻区找到。
+    - 国内普通超市较少见，建议通过跨境电商平台购买。

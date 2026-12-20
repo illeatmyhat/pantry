@@ -1,0 +1,41 @@
+fdc_id: 170002
+slug: onions-dehydrated-flakes
+description: Onions, dehydrated flakes
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried onion flakes
+    - minced dried onions
+    - onion flakes
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle alongside other dried herbs and seasonings.
+    - Can substitute for fresh onion in cooked dishes; use about 1 tablespoon
+      flakes per small fresh onion.
+ja-JP:
+  name: 玉ねぎ、乾燥フレーク
+  aliases:
+    - 乾燥玉ねぎ
+    - オニオンフレーク
+    - フライドオニオン（乾燥）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイス・調味料コーナーに置かれていることが多いです。
+    - 生玉ねぎの代わりに煮込み料理などに使えます。
+zh-CN:
+  name: 洋葱，脱水片
+  aliases:
+    - 洋葱干
+    - 洋葱碎干
+    - 脱水洋葱片
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调料区或香料货架上可以找到。
+    - 可代替新鲜洋葱用于炖煮类菜肴，约1汤匙干片相当于半个小洋葱。

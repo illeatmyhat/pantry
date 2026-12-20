@@ -1,0 +1,34 @@
+fdc_id: 174884
+slug: veal-seam-fat-only-raw
+description: Veal, seam fat only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal fat
+    - veal seam fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Trimmed veal fat is not a standard retail item; ask a butcher to save
+      trimmings when buying veal.
+ja-JP:
+  name: 仔牛肉、シーム脂肪（筋間脂肪）のみ、生
+  aliases:
+    - 仔牛の脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛の脂身単体は通常販売されていないため、精肉店で仔牛肉購入時に分けてもらう必要があります。
+zh-CN:
+  name: 小牛肉，仅肌间脂肪（缝脂），生
+  aliases:
+    - 小牛脂肪
+    - 小牛肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛脂肪很少单独零售，可在肉铺购买小牛肉时请求保留修下的肥膘。

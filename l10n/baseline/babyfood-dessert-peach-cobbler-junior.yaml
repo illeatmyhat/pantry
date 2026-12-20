@@ -1,0 +1,37 @@
+fdc_id: 171376
+slug: babyfood-dessert-peach-cobbler-junior
+description: Babyfood, dessert, peach cobbler, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food peach cobbler
+    - peach cobbler baby dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+    - Junior-stage products are thicker than stage 1/2 purees.
+ja-JP:
+  name: ベビーフード、デザート、ピーチコブラー、ジュニア向け
+  aliases:
+    - ベビーフード デザート
+    - 離乳食 ピーチ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の瓶詰め・パウチ離乳食コーナーにあります。
+    - フルーツ系のデザート離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品、甜点、桃子酥派、较大婴儿用
+  aliases:
+    - 婴儿桃子泥甜点
+    - 宝宝辅食 桃子
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装或袋装辅食货架查找。
+    - 可用其他水果泥辅食替代。

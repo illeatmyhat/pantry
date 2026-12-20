@@ -1,0 +1,42 @@
+fdc_id: 169071
+slug: alcoholic-beverage-wine-light
+description: Alcoholic beverage, wine, light
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light wine
+    - low-calorie wine
+    - low-alcohol wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets or liquor stores; look for
+      labels marked 'light' or noting reduced calories/alcohol.
+    - Sparkling wines or certain off-dry whites may serve as a lower-calorie
+      alternative.
+ja-JP:
+  name: アルコール飲料、ワイン、ライト
+  aliases:
+    - ライトワイン
+    - 低カロリーワイン
+    - 低アルコールワイン
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 日本では輸入食品専門店やデパ地下のワイン売り場で取り扱いがある場合があります。
+    - 一般的なスーパーでは通常のワインが手に入りますが、「ライト」表示のものは少ないです。
+zh-CN:
+  name: 酒精饮料，葡萄酒，低度（淡型）
+  aliases:
+    - 低度葡萄酒
+    - 低卡路里葡萄酒
+    - 淡葡萄酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 国内普通超市葡萄酒区较少见专门标注'低卡'或'低度'的葡萄酒，可在进口超市或会员制商店找到。
+    - 普通干红或干白葡萄酒可作为替代选择。

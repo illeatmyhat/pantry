@@ -1,0 +1,41 @@
+fdc_id: 170865
+slug: dessert-topping-powdered
+description: Dessert topping, powdered
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - powdered whipped topping
+    - non-dairy topping powder
+    - dessert topping mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle alongside pudding mixes and gelatin;
+      just add milk and whip.
+    - "Common substitute: canned whipped cream or frozen whipped topping
+      (thawed)."
+ja-JP:
+  name: デザートトッピング、粉末状
+  aliases:
+    - ホイップクリームの素
+    - 粉末デザートトッピング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 代替品として、市販のホイップクリーム缶や生クリームをご利用いただけます。
+zh-CN:
+  name: 甜点裱花顶料，粉状
+  aliases:
+    - 植脂末裱花粉
+    - 奶油顶料粉
+    - 装饰奶油粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 大型进口超市或烘焙专门店的烘焙原料区可能有售，也可通过跨境电商购买。
+    - 可用市售植物奶油（打发鲜奶油）代替。

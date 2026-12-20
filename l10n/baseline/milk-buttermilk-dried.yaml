@@ -1,0 +1,38 @@
+fdc_id: 171274
+slug: milk-buttermilk-dried
+description: Milk, buttermilk, dried
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried buttermilk
+    - powdered buttermilk
+    - buttermilk powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near other dry milk products. Can
+      substitute liquid buttermilk by reconstituting with water per package
+      directions.
+ja-JP:
+  name: ミルク、バターミルク、乾燥
+  aliases:
+    - バターミルクパウダー
+    - 粉末バターミルク
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店で取り扱いがあります。オンラインでも購入可能です。
+zh-CN:
+  name: 牛奶、酪乳、干燥（脱水酪乳粉）
+  aliases:
+    - 酪乳粉
+    - 白脱牛奶粉
+    - 干酪乳粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 在进口超市或烘焙原料店可能有售，也可通过跨境电商购买。

@@ -1,0 +1,37 @@
+fdc_id: 174563
+slug: soup-turkey-vegetable-canned-prepared-with-equal-volume-water
+description: Soup, turkey vegetable, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - turkey vegetable soup
+    - canned turkey soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with an equal volume of water
+      before serving.
+    - Chicken vegetable soup is an easy substitute if turkey variety is
+      unavailable.
+ja-JP:
+  name: スープ、ターキー野菜、缶詰、同量の水で調理済み
+  aliases:
+    - ターキー野菜スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食料品店やコストコなどで取り扱いがある場合があります。
+    - 鶏肉の野菜スープ缶で代用できます。
+zh-CN:
+  name: 汤，火鸡蔬菜汤，罐装，加等量水调制
+  aliases:
+    - 火鸡蔬菜汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 可用鸡肉蔬菜汤罐头代替。

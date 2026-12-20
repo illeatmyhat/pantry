@@ -1,0 +1,24 @@
+fdc_id: 171453
+slug: chicken-broilers-or-fryers-skin-only-cooked-fried-batter
+description: Chicken, broilers or fryers, skin only, cooked, fried, batter
+category: Poultry Products
+brand: null
+en-US:
+  aliases: []
+  errand: null
+  notes:
+    - This is fried battered chicken skin only, an analytical lab portion, not
+      sold as such; buy whole fryer chickens or chicken skin from the meat
+      section to make it.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、皮のみ、加熱調理済み、フライ、衣付き
+  aliases: []
+  errand: null
+  notes:
+    - これは衣付きで揚げた鶏皮のみという分析用の区分で、そのままでは市販されていません。鶏肉や鶏皮を精肉売り場で購入して調理します。
+zh-CN:
+  name: 鸡肉，肉鸡或炸用仔鸡，仅鸡皮，已烹制，油炸，裹糊
+  aliases: []
+  errand: null
+  notes:
+    - 这是裹糊油炸的鸡皮分析样本，市面上不单独出售；可在肉类区购买整鸡或鸡皮自行制作。

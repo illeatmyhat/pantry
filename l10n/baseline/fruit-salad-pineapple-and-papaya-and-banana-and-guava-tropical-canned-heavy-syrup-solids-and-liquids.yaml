@@ -1,0 +1,43 @@
+fdc_id: 167764
+slug: fruit-salad-pineapple-and-papaya-and-banana-and-guava-tropical-canned-heavy-syrup-solids-and-liquids
+description: Fruit salad, (pineapple and papaya and banana and guava), tropical,
+  canned, heavy syrup, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned tropical fruit salad
+    - tropical fruit cocktail
+    - canned fruit salad in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it in the canned fruit aisle alongside other canned fruit
+      cocktails and mixed fruits.
+    - If unavailable, individual cans of tropical fruit chunks can be mixed as a
+      substitute.
+ja-JP:
+  name: フルーツサラダ（パイナップル・パパイヤ・バナナ・グアバ）、トロピカル、缶詰、ヘビーシロップ、固形分と液汁
+  aliases:
+    - トロピカルフルーツサラダ缶
+    - 熱帯フルーツ缶詰
+    - トロピカルフルーツカクテル缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの大型倉庫型スーパーで見つかることがあります。
+    - 国内のフルーツ缶詰コーナーにあるミックスフルーツ缶でも代用できます。
+zh-CN:
+  name: 水果沙拉（菠萝、木瓜、香蕉、番石榴），热带风味，罐装，重糖浆，固体与液体
+  aliases:
+    - 热带水果罐头
+    - 杂果罐头
+    - 热带混合水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市罐头食品区可找到类似的热带水果罐头。
+    - 如找不到此款，可用菠萝罐头或什锦水果罐头代替。

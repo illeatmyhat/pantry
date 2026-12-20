@@ -1,0 +1,41 @@
+fdc_id: 174278
+slug: soy-sauce-made-from-soy-tamari
+description: Soy sauce made from soy (tamari)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - tamari
+    - tamari soy sauce
+    - gluten-free soy sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find tamari near regular soy sauce in the condiments or Asian foods aisle
+      of most supermarkets.
+    - Tamari is a wheat-free alternative to regular soy sauce, making it
+      suitable for gluten-free diets.
+ja-JP:
+  name: 大豆から作られた醤油（たまり）
+  aliases:
+    - たまり醤油
+    - たまり
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - たまり醤油はスーパーの醤油売り場で購入できます。
+    - 濃厚な旨みが特徴で、刺身や照り焼きのタレにも使われます。
+zh-CN:
+  name: 以大豆制成的酱油（溜酱油）
+  aliases:
+    - 溜酱油
+    - 浓口酱油
+    - 无麦酱油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的酱油货架上可以找到溜酱油。
+    - 溜酱油不含小麦，适合对麸质敏感的人群，风味比普通酱油更浓郁。

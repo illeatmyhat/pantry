@@ -1,0 +1,39 @@
+fdc_id: 174534
+slug: split-pea-soup-canned-reduced-sodium-prepared-with-water-or-ready-to-serve
+description: Split pea soup, canned, reduced sodium, prepared with water or ready-to serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - split pea soup
+    - canned split pea soup
+    - low sodium split pea soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; look for labels marked 'reduced sodium'
+      or 'low sodium'.
+    - Most varieties are ready-to-serve or can be diluted with water per label
+      instructions.
+ja-JP:
+  name: スプリットピースープ、缶詰、減塩、水で希釈または調理済み
+  aliases:
+    - えんどう豆スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国内では入手しにくいため、オンラインショップも検討してください。
+zh-CN:
+  name: 豌豆汤，罐装，低钠，加水冲调或即食
+  aliases:
+    - 豌豆浓汤罐头
+    - 低钠豌豆汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，可在进口超市或山姆会员店等找到。
+    - 国内不常见，也可考虑通过跨境电商购买。

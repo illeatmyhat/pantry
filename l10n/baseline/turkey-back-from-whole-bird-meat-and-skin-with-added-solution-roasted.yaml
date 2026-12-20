@@ -1,0 +1,35 @@
+fdc_id: 171139
+slug: turkey-back-from-whole-bird-meat-and-skin-with-added-solution-roasted
+description: Turkey, back, from whole bird, meat and skin, with added solution, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey back
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Turkey backs are sold mainly around the holidays or at butcher counters;
+      often saved for stock or gravy.
+    - Ask the butcher, or buy a whole turkey and reserve the back.
+ja-JP:
+  name: 七面鳥、背肉、丸鳥由来、肉と皮、加塩液注入、ロースト
+  aliases:
+    - ターキーの背肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 七面鳥自体が日本では一般的でなく、背肉のみの販売はほぼなく、輸入肉の通販で丸鳥を購入する形になります。
+    - だしやスープ用に使われる部位です。
+zh-CN:
+  name: 火鸡，背部，取自整鸡，带肉带皮，注入盐水溶液，烤制
+  aliases:
+    - 火鸡背
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内火鸡本就少见，单独的火鸡背几乎买不到，多需网购整只火鸡自行分割。
+    - 该部位常用于熬汤或做肉汁。

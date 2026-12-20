@@ -1,0 +1,36 @@
+fdc_id: 172371
+slug: margarine-like-spread-smart-balance-regular-buttery-spread-with-flax-oil
+description: Margarine-like spread, SMART BALANCE Regular Buttery Spread with flax oil
+category: Fats and Oils
+brand: Smart Balance
+en-US:
+  aliases:
+    - buttery spread
+    - margarine spread with flax oil
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near the butter and margarine tubs.
+ja-JP:
+  name: マーガリン様スプレッド、SMART BALANCE レギュラー バタリースプレッド、亜麻仁油入り
+  aliases:
+    - バター風スプレッド
+    - マーガリン
+  errand:
+    store: online
+    section: dairy_eggs
+  notes:
+    - この銘柄は日本ではほぼ流通しておらず、輸入食品店か通販での取り寄せになります。
+    - 代わりに一般的なマーガリンやバター風スプレッドで代用できます。
+zh-CN:
+  name: 人造黄油类涂抹酱，SMART BALANCE 普通黄油风味涂抹酱（含亚麻籽油）
+  aliases:
+    - 黄油涂抹酱
+    - 人造黄油
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌在国内基本通过进口超市或跨境电商购买。
+    - 可用普通人造黄油（麦淇淋）或黄油代替。

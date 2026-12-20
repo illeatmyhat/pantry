@@ -1,0 +1,40 @@
+fdc_id: 174982
+slug: crackers-standard-snack-type-regular
+description: Crackers, standard snack-type, regular
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - snack crackers
+    - butter crackers
+    - table crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle alongside chips and cookies.
+    - Common examples include round or square butter-style crackers sold in
+      boxes.
+ja-JP:
+  name: クラッカー、標準スナック型、レギュラー
+  aliases:
+    - スナッククラッカー
+    - クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - 輸入食品コーナーや製菓材料売り場でも取り扱いがある場合があります。
+zh-CN:
+  name: 饼干，标准零食型，普通
+  aliases:
+    - 苏打饼干
+    - 零食饼干
+    - 薄脆饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或饼干专区可购买到。
+    - 常见为方形或圆形薄脆型饼干，通常盒装销售。

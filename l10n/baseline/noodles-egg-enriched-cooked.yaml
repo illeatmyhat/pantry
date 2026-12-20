@@ -1,0 +1,41 @@
+fdc_id: 169732
+slug: noodles-egg-enriched-cooked
+description: Noodles, egg, enriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - egg noodles
+    - cooked egg noodles
+    - wide egg noodles
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the pasta aisle; cook before serving. Look for both wide and
+      extra-wide varieties.
+    - A good substitute is any flat wheat pasta such as fettuccine or
+      tagliatelle.
+ja-JP:
+  name: 卵麺、強化（エンリッチ）、調理済み
+  aliases:
+    - エッグヌードル
+    - 卵入り中華麺
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾麺タイプは乾物・パスタ売り場で購入できます。ゆで麺タイプはチルド麺コーナーにある場合もあります。
+    - 代替品として中華麺や平打ちパスタが使えます。
+zh-CN:
+  name: 鸡蛋面条，强化型，熟制
+  aliases:
+    - 鸡蛋面
+    - 蛋面
+    - 宽蛋面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干制鸡蛋面条通常在超市粮油区或面条区销售，熟制或新鲜面条可在冷藏区找到。
+    - 可用普通小麦面条或意大利宽面（tagliatelle）代替。

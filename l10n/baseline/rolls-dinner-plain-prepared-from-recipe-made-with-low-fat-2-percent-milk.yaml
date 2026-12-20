@@ -1,0 +1,42 @@
+fdc_id: 172810
+slug: rolls-dinner-plain-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: Rolls, dinner, plain, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - dinner rolls
+    - homemade dinner rolls
+    - plain dinner rolls
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section as fresh-baked rolls, or in the bread aisle as
+      packaged rolls.
+    - Store-bought dinner rolls are a convenient substitute if not baking from
+      scratch.
+ja-JP:
+  name: ロールパン、ディナーロール、プレーン、レシピから手作り、低脂肪乳（2%）使用
+  aliases:
+    - ディナーロール
+    - テーブルロール
+    - ロールパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで販売されているディナーロールで代用できます。
+    - 手作りレシピに相当する市販品はテーブルロールやバターロールが近いです。
+zh-CN:
+  name: 晚餐小面包，原味，自制配方，使用低脂（2%）牛奶
+  aliases:
+    - 餐包
+    - 小圆面包
+    - 晚餐面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区通常有现成的餐包出售，可直接替代自制款。
+    - 也可在面包货架找到袋装小餐包作为便捷替代品。

@@ -1,0 +1,40 @@
+fdc_id: 175094
+slug: beverages-fruit-punch-juice-drink-frozen-concentrate
+description: Beverages, fruit punch juice drink, frozen concentrate
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit punch concentrate
+    - frozen fruit punch concentrate
+    - frozen punch mix
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen juice concentrate section alongside OJ and lemonade
+      concentrates.
+    - Mix with water per package directions; also sold ready-to-drink if
+      concentrate is unavailable.
+ja-JP:
+  name: 飲料、フルーツパンチジュースドリンク、冷凍濃縮
+  aliases:
+    - フルーツパンチ濃縮液
+    - 冷凍フルーツパンチ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの会員制倉庫型店の冷凍コーナーで見つかることがあります。
+    - 国内では一般的でないため、オンラインショップでも取り扱いを確認してみてください。
+zh-CN:
+  name: 饮料，水果宾治果汁饮料，冷冻浓缩
+  aliases:
+    - 冷冻果汁浓缩液
+    - 水果宾治浓缩汁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内超市较少见，可在山姆会员店、进口超市冷冻区或跨境电商平台购买。
+    - 也可用市售果汁饮料代替自行调配。

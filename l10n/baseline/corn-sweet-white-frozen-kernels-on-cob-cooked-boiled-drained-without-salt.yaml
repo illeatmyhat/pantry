@@ -1,0 +1,43 @@
+fdc_id: 169366
+slug: corn-sweet-white-frozen-kernels-on-cob-cooked-boiled-drained-without-salt
+description: Corn, sweet, white, frozen, kernels on cob, cooked, boiled,
+  drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen corn on the cob
+    - white sweet corn
+    - corn on the cob
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle; look for white sweet corn varieties
+      such as silver queen.
+    - Yellow sweet corn is more common; white variety may be seasonal or limited
+      in some stores.
+ja-JP:
+  name: とうもろこし（スイートコーン）、白、冷凍、穂付き粒、調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - 冷凍とうもろこし
+    - ホワイトコーン
+    - コーンオンザコブ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されています。白いスイートコーンは黄色に比べて取り扱いが少ない場合があります。
+    - 見つからない場合は輸入食材店やオンラインショップをご利用ください。
+zh-CN:
+  name: 玉米，甜，白色，冷冻，带芯粒，熟制，水煮，沥水，不加盐
+  aliases:
+    - 冷冻玉米棒
+    - 白糯玉米
+    - 甜玉米
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，白色甜玉米品种相对较少，黄色甜玉米更为常见。
+    - 如当地超市无货，可在电商平台购买。

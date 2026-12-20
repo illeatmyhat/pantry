@@ -1,0 +1,35 @@
+fdc_id: 167900
+slug: pork-fresh-loin-sirloin-roasts-boneless-separable-lean-and-fat-cooked-roasted
+description: Pork, fresh, loin, sirloin (roasts), boneless, separable lean and
+  fat, cooked, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - boneless pork sirloin roast
+    - pork loin sirloin roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found fresh in the pork case; sold raw to roast at home.
+ja-JP:
+  name: 豚肉、生鮮(非加工)、ロース、サーロイン(ロースト用)、骨なし、赤身と脂身、加熱調理済み、ロースト
+  aliases:
+    - 豚ロース塊肉
+    - 豚肩ロースブロック
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場でブロック肉として販売。ロースト用やとんかつ用の豚ロースで代用できます。
+zh-CN:
+  name: 猪肉、鲜(未腌制)、里脊、西冷(烤用块肉)、去骨、瘦肉带肥、熟、烤制
+  aliases:
+    - 猪里脊块
+    - 去骨猪大排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜猪肉区购买整块生肉回家烤制即可。

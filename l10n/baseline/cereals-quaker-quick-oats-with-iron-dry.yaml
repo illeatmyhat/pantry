@@ -1,0 +1,40 @@
+fdc_id: 174640
+slug: cereals-quaker-quick-oats-with-iron-dry
+description: Cereals, QUAKER, Quick Oats with Iron, Dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - quick oats
+    - quick oatmeal
+    - rolled oats
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal or hot cereal aisle near oatmeal.
+    - Regular rolled oats are an easy substitute.
+ja-JP:
+  name: シリアル、クエーカー、鉄分入りクイックオーツ、乾燥
+  aliases:
+    - オートミール
+    - クイックオーツ
+    - ロールドオーツ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - シリアルやオートミールの棚で見つかります。
+    - 普通のロールドオーツで代用できます。
+zh-CN:
+  name: 谷物，桂格，含铁快熟燕麦片，干
+  aliases:
+    - 燕麦片
+    - 快熟燕麦
+    - 桂格燕麦
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在麦片或早餐谷物货架可以找到。
+    - 可用普通燕麦片替代。

@@ -1,0 +1,38 @@
+fdc_id: 169056
+slug: salad-dressing-coleslaw
+description: Salad dressing, coleslaw
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - coleslaw dressing
+    - creamy coleslaw dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near other salad dressings and mayonnaise.
+    - Can substitute with a homemade mix of mayonnaise, vinegar, and a little
+      sugar.
+ja-JP:
+  name: サラダドレッシング、コールスロー用
+  aliases:
+    - コールスロードレッシング
+    - コールスローソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング・マヨネーズ売り場で見つかります。
+    - マヨネーズに酢と砂糖を混ぜて代用することもできます。
+zh-CN:
+  name: 沙拉酱，凉拌卷心菜用
+  aliases:
+    - 凉拌卷心菜酱
+    - 卷心菜沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市的调味品区沙拉酱货架上可以找到。
+    - 可用蛋黄酱加醋和少量糖调配代替。

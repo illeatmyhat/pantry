@@ -1,0 +1,35 @@
+fdc_id: 173692
+slug: fish-salmon-sockeye-cooked-dry-heat
+description: Fish, salmon, sockeye, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - sockeye salmon
+    - red salmon
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold fresh or frozen at the seafood counter; canned sockeye is in the
+      canned aisle.
+ja-JP:
+  name: 魚、サケ、ベニザケ、調理済み、乾熱加熱
+  aliases:
+    - 紅鮭
+    - ベニザケ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 生の切り身か冷凍で鮮魚コーナーにある。塩鮭として売られていることも多い。
+zh-CN:
+  name: 鱼，鲑鱼，红鲑，烹制，干热
+  aliases:
+    - 红鲑
+    - 三文鱼
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 可在生鲜区买到鲜切或冷冻鱼块，进口超市选择更多。

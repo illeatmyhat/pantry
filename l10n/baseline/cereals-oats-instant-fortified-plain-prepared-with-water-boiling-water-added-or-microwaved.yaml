@@ -1,0 +1,42 @@
+fdc_id: 171662
+slug: cereals-oats-instant-fortified-plain-prepared-with-water-boiling-water-added-or-microwaved
+description: Cereals, oats, instant, fortified, plain, prepared with water
+  (boiling water added or microwaved)
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - instant oatmeal
+    - instant oats
+    - microwaved oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Find plain instant oat packets in the hot cereal aisle alongside rolled
+      oats and other oatmeal varieties.
+    - Quick-cook or old-fashioned rolled oats are a close substitute with
+      slightly more texture.
+ja-JP:
+  name: シリアル、オーツ麦、インスタント、栄養強化、プレーン、湯を加えるか電子レンジで調理済み
+  aliases:
+    - インスタントオートミール
+    - オートミール
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのシリアル・朝食コーナーでインスタントオートミールを探してください。
+    - ロールドオーツで代用する場合は調理時間が少し長くなります。
+zh-CN:
+  name: 谷物，燕麦，速食，强化营养，原味，用水冲泡（加沸水或微波炉加热）
+  aliases:
+    - 即食燕麦片
+    - 速溶燕麦
+    - 冲泡燕麦
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的粮油或早餐麦片货架上可找到速食燕麦片。
+    - 普通免煮燕麦片（免煮型）可作为替代品，口感略有不同。

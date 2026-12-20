@@ -1,0 +1,36 @@
+fdc_id: 168488
+slug: taro-leaves-cooked-steamed-without-salt
+description: Taro leaves, cooked, steamed, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro leaves
+    - luau leaves
+    - dasheen leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen taro leaves at Asian or Pacific Island grocery
+      stores. Frozen taro leaves are the most widely available form in the US.
+ja-JP:
+  name: タロイモの葉、調理済み、蒸し、塩なし
+  aliases:
+    - タロの葉
+    - サトイモの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系やハワイ・太平洋系の食材店で取り扱いがあります。冷凍品が入手しやすいです。
+zh-CN:
+  name: 芋头叶，熟制，清蒸，不加盐
+  aliases:
+    - 芋叶
+    - 芋头叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在东南亚食材店或大型农贸市场寻找。部分地区也可在网上购买冷冻芋叶。

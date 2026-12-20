@@ -1,0 +1,40 @@
+fdc_id: 167959
+slug: snacks-popcorn-air-popped
+description: Snacks, popcorn, air-popped
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - air-popped popcorn
+    - plain popcorn
+    - popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle alongside bagged popcorn varieties; look for
+      plain or lightly salted options.
+    - Can also be made at home with a hot-air popcorn maker and plain popcorn
+      kernels from the same aisle.
+ja-JP:
+  name: スナック、ポップコーン、エアポップ（熱風調理）
+  aliases:
+    - ポップコーン
+    - プレーンポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで袋入りのプレーンポップコーンとして販売されています。
+    - 自宅でポップコーンメーカーとポップコーン用コーンを使って作ることもできます。
+zh-CN:
+  name: 零食，爆米花，热风爆制
+  aliases:
+    - 爆米花
+    - 原味爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到袋装原味爆米花。
+    - 也可在家用热风爆米花机和玉米粒自制。

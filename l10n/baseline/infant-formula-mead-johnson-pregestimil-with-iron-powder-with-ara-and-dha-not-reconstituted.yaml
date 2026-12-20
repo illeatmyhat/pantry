@@ -1,0 +1,36 @@
+fdc_id: 173538
+slug: infant-formula-mead-johnson-pregestimil-with-iron-powder-with-ara-and-dha-not-reconstituted
+description: Infant formula, MEAD JOHNSON, PREGESTIMIL, with iron, powder, with
+  ARA and DHA, not reconstituted
+category: Baby Foods
+brand: Mead Johnson
+en-US:
+  aliases:
+    - Pregestimil infant formula
+    - hypoallergenic baby formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle near other specialty formulas; some hypoallergenic
+      formulas may require a pharmacy.
+ja-JP:
+  name: 乳児用調製粉乳、MEAD JOHNSON、PREGESTIMIL、鉄分添加、粉末、ARA・DHA添加、調乳前
+  aliases:
+    - プレゲスチミル
+    - アレルギー対応粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この特殊な加水分解ミルクは日本の店頭ではほぼ扱いがなく、輸入通販での入手となります。
+zh-CN:
+  name: 婴儿配方奶粉，美赞臣（MEAD JOHNSON），PREGESTIMIL（深度水解），含铁，粉状，添加ARA和DHA，未冲调
+  aliases:
+    - 美赞臣深度水解奶粉
+    - 防过敏婴儿配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这类深度水解特殊配方奶粉一般通过跨境电商或药店购买，普通超市少见。

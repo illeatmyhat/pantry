@@ -1,0 +1,41 @@
+fdc_id: 169975
+slug: cabbage-raw
+description: Cabbage, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cabbage
+    - green cabbage
+    - head cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section year-round; green cabbage is the most common
+      variety.
+    - Red/purple and savoy cabbage are common substitutes available at the same
+      location.
+ja-JP:
+  name: キャベツ、生
+  aliases:
+    - キャベツ
+    - 生キャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで年中購入できます。
+    - 春キャベツや紫キャベツなど季節や用途に応じた種類も同じ売り場に並んでいます。
+zh-CN:
+  name: 卷心菜，生
+  aliases:
+    - 包菜
+    - 卷心菜
+    - 圆白菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区常年有售，绿色卷心菜最为常见。
+    - 紫甘蓝和皱叶甘蓝可作替代品，通常在同一区域出售。

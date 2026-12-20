@@ -1,0 +1,41 @@
+fdc_id: 172198
+slug: cheese-substitute-mozzarella
+description: Cheese substitute, mozzarella
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - mozzarella cheese alternative
+    - vegan mozzarella
+    - dairy-free mozzarella
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it near regular shredded cheeses in the dairy aisle, often
+      labeled 'dairy-free' or 'plant-based.'
+    - Common varieties are made from soy, cashew, or coconut oil.
+ja-JP:
+  name: チーズ代替品、モッツァレラ
+  aliases:
+    - モッツァレラ風チーズ
+    - ヴィーガンモッツァレラ
+    - 乳製品不使用モッツァレラ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店で取り扱いがあることが多いです。
+    - 大豆やナッツベースのものはオンラインでも購入できます。
+zh-CN:
+  name: 奶酪替代品，马苏里拉风味
+  aliases:
+    - 植物马苏里拉奶酪
+    - 无乳马苏里拉
+    - 素食马苏里拉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员制超市（如山姆会员店）的乳制品替代品区找到。
+    - 也可通过跨境电商购买。

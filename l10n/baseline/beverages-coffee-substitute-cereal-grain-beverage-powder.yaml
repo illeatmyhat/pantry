@@ -1,0 +1,42 @@
+fdc_id: 174138
+slug: beverages-coffee-substitute-cereal-grain-beverage-powder
+description: Beverages, coffee substitute, cereal grain beverage, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - grain coffee
+    - coffee substitute powder
+    - cereal beverage
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for it in the coffee and tea aisle alongside herbal and chicory-based
+      substitutes.
+    - Common grain-based options include barley or rye blends; also sold in
+      natural food stores.
+ja-JP:
+  name: 飲料、コーヒー代替品、穀物系飲料、粉末
+  aliases:
+    - グレインコーヒー
+    - コーヒー代替飲料
+    - 穀物コーヒー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - 自然食品コーナーやコーヒー・お茶売り場で取り扱いがあります。
+    - 大麦やライ麦を原料としたものが一般的です。
+zh-CN:
+  name: 饮料、咖啡替代品、谷物饮料、粉末
+  aliases:
+    - 谷物咖啡粉
+    - 代咖啡饮料
+    - 谷物冲饮粉
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 可在超市茶饮或冲调饮料区找到，部分健康食品店也有销售。
+    - 常见原料为大麦或黑麦，适合不喝咖啡因的消费者。

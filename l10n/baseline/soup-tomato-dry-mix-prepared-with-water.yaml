@@ -1,0 +1,41 @@
+fdc_id: 174569
+slug: soup-tomato-dry-mix-prepared-with-water
+description: Soup, tomato, dry, mix, prepared with water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato soup mix
+    - dry tomato soup
+    - instant tomato soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for dry soup mix packets in the soup aisle alongside canned soups.
+      Simply add hot water to prepare.
+    - Canned condensed tomato soup is a widely available substitute if dry mix
+      is unavailable.
+ja-JP:
+  name: スープ、トマト、乾燥、ミックス、水で調製済み
+  aliases:
+    - トマトスープの素
+    - インスタントトマトスープ
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタントスープのコーナーで粉末・顆粒タイプのトマトスープの素として販売されています。
+    - 缶入りトマトスープで代用することもできます。
+zh-CN:
+  name: 汤，番茄，干燥，混合粉，用水冲调
+  aliases:
+    - 番茄汤料包
+    - 速溶番茄汤
+    - 番茄汤粉
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 在超市速食/冲调食品区可找到袋装速溶番茄汤粉，加热水即可食用。
+    - 也可用罐装番茄汤代替。

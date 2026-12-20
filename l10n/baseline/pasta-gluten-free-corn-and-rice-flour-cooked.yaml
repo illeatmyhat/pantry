@@ -1,0 +1,40 @@
+fdc_id: 173265
+slug: pasta-gluten-free-corn-and-rice-flour-cooked
+description: Pasta, gluten-free, corn and rice flour, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - gluten-free pasta
+    - corn and rice pasta
+    - GF pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for it in the pasta aisle, often in a dedicated gluten-free section
+      or shelf tag.
+    - Widely available at most supermarkets; rice-only or chickpea pasta are
+      common substitutes.
+ja-JP:
+  name: パスタ、グルテンフリー、コーン・米粉使用、調理済み
+  aliases:
+    - グルテンフリーパスタ
+    - コーン＆ライスパスタ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - スーパーのパスタ・麺類コーナーや健康食品コーナーで取り扱いが増えています。
+    - 米粉パスタや豆類パスタが代替品として使えます。
+zh-CN:
+  name: 意大利面，无麸质，玉米粉和大米粉制，熟制
+  aliases:
+    - 无麸质意面
+    - 玉米米粉意大利面
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，建议在进口超市或大型会员店的健康食品区寻找。
+    - 国内可用普通米粉面条作为替代品。

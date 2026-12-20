@@ -1,0 +1,39 @@
+fdc_id: 170415
+slug: onion-rings-breaded-par-fried-frozen-prepared-heated-in-oven
+description: Onion rings, breaded, par fried, frozen, prepared, heated in oven
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - onion rings
+    - frozen onion rings
+    - baked onion rings
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen appetizers or frozen sides aisle of most supermarkets.
+    - Par-fried frozen rings can also be finished in an air fryer for a crispier
+      result.
+ja-JP:
+  name: オニオンリング、衣付き、半揚げ、冷凍、調理済み、オーブン加熱
+  aliases:
+    - オニオンリング
+    - 冷凍オニオンリング
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで購入できます。
+    - エアフライヤーで仕上げるとよりサクサクに仕上がります。
+zh-CN:
+  name: 洋葱圈，裹粉，半炸，冷冻，即食，烤箱加热
+  aliases:
+    - 洋葱圈
+    - 冷冻洋葱圈
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到。
+    - 也可用空气炸锅加热，口感更酥脆。

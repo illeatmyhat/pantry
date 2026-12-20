@@ -1,0 +1,37 @@
+fdc_id: 167937
+slug: cake-pound-bimbo-bakeries-usa-panque-casero-home-baked-style
+description: Cake, pound, Bimbo Bakeries USA, Panque Casero, home baked style
+category: Baked Products
+brand: Bimbo Bakeries USA
+en-US:
+  aliases:
+    - pound cake
+    - Panque Casero
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread or snack cake aisle alongside other packaged pastries.
+    - This is a Mexican-style packaged pound cake; look in stores with a
+      Hispanic foods section if not in the main bread aisle.
+ja-JP:
+  name: ケーキ、パウンドケーキ、Bimbo Bakeries USA、Panque Casero、家庭焼き風
+  aliases:
+    - パウンドケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - メキシコ系食料品店や輸入食材店で取り扱いがある場合があります。
+    - 一般的なパウンドケーキはスーパーのパン売り場でも購入できます。
+zh-CN:
+  name: 蛋糕，磅蛋糕，Bimbo Bakeries USA，Panque Casero，家庭烘焙风格
+  aliases:
+    - 磅蛋糕
+    - 家庭风味磅蛋糕
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 该产品为墨西哥品牌包装磅蛋糕，可在进口超市或跨境电商平台寻找。
+    - 普通磅蛋糕可在大型超市烘焙区或面包区购买。

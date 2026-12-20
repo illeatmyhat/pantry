@@ -1,0 +1,36 @@
+fdc_id: 168816
+slug: fruit-butters-apple
+description: Fruit butters, apple
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - apple butter
+    - apple spread
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near jams and jellies in the condiments or spreads aisle.
+    - Can substitute apple jam or applesauce in many recipes.
+ja-JP:
+  name: フルーツバター、アップル
+  aliases:
+    - アップルバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - ジャムコーナーに置かれることもあります。
+zh-CN:
+  name: 果酱黄油，苹果味
+  aliases:
+    - 苹果黄油
+    - 苹果果酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或网购平台找到。
+    - 也可用普通苹果酱代替。

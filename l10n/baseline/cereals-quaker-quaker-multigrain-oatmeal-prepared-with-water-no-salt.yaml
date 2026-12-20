@@ -1,0 +1,37 @@
+fdc_id: 172979
+slug: cereals-quaker-quaker-multigrain-oatmeal-prepared-with-water-no-salt
+description: Cereals, QUAKER, QUAKER MultiGrain Oatmeal, prepared with water, no salt
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Quaker multigrain oatmeal
+    - instant oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold as dry oatmeal packets or canisters in the cereal/breakfast aisle.
+    - Buy the dry oats; the description is just prepared with water.
+ja-JP:
+  name: シリアル、QUAKER、クエーカー マルチグレイン オートミール、水で調理、食塩無添加
+  aliases:
+    - オートミール
+    - クエーカー オートミール
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - 乾燥状態のオートミールとしてシリアル売り場で販売されています。
+    - 水やお湯で調理して食べます。
+zh-CN:
+  name: 麦片，桂格（QUAKER），桂格多谷物燕麦片，用水冲调，无添加盐
+  aliases:
+    - 桂格燕麦片
+    - 即食燕麦片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市麦片或早餐谷物货架购买干燕麦片。
+    - 用热水或牛奶冲泡即可食用。

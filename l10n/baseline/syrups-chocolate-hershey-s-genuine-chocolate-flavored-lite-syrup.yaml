@@ -1,0 +1,33 @@
+fdc_id: 168834
+slug: syrups-chocolate-hershey-s-genuine-chocolate-flavored-lite-syrup
+description: Syrups, chocolate, HERSHEY'S Genuine Chocolate Flavored Lite Syrup
+category: Sweets
+brand: HERSHEY'S
+en-US:
+  aliases:
+    - chocolate syrup
+    - lite chocolate syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the ice cream toppings or syrup aisle near pancake syrups.
+ja-JP:
+  name: シロップ、チョコレート、ハーシー 本格チョコレート風味 ライトシロップ
+  aliases:
+    - チョコレートシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手しやすい。製菓材料やジャムの棚で見つかることもある。
+zh-CN:
+  name: 糖浆，巧克力，好时（HERSHEY'S）正宗巧克力味轻怡糖浆
+  aliases:
+    - 巧克力酱
+    - 巧克力糖浆
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口超市或跨境电商较易买到，常用于淋在冰淇淋或饮品上。

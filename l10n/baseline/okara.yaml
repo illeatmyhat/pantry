@@ -1,0 +1,37 @@
+fdc_id: 172452
+slug: okara
+description: Okara
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - okara
+    - soy pulp
+    - tofu lees
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find okara at Asian grocery stores or tofu shops, often sold fresh or
+      frozen. It is the fiber-rich pulp left over from making soy milk or tofu.
+ja-JP:
+  name: おから
+  aliases:
+    - おから
+    - 卯の花
+    - きらず
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 豆腐売り場や大豆加工品コーナーで販売されています。スーパーの豆腐店でも手に入ることがあります。
+zh-CN:
+  name: 豆渣
+  aliases:
+    - 豆渣
+    - 豆腐渣
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在豆腐专柜或豆制品区可以买到新鲜豆渣，部分超市也有袋装产品。

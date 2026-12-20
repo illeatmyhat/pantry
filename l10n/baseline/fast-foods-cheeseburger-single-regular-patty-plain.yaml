@@ -1,0 +1,27 @@
+fdc_id: 170690
+slug: fast-foods-cheeseburger-single-regular-patty-plain
+description: Fast foods, cheeseburger; single, regular patty; plain
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - plain cheeseburger
+    - cheeseburger
+  errand: null
+  notes:
+    - Fast-food menu item, not sold at retail.
+ja-JP:
+  name: ファストフード、チーズバーガー、シングル・レギュラーパティ、プレーン
+  aliases:
+    - チーズバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐、芝士汉堡、单层普通肉饼、原味
+  aliases:
+    - 芝士汉堡
+    - 起司汉堡
+  errand: null
+  notes:
+    - 属于快餐店餐品，零售商店不出售。

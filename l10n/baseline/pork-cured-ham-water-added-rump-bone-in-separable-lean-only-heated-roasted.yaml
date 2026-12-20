@@ -1,0 +1,38 @@
+fdc_id: 167915
+slug: pork-cured-ham-water-added-rump-bone-in-separable-lean-only-heated-roasted
+description: Pork, cured, ham -- water added, rump, bone-in, separable lean
+  only, heated, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - bone-in ham
+    - ham roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for bone-in cured ham in the refrigerated meat case; spiral-cut and
+      butt or shank portions are common.
+ja-JP:
+  name: 豚肉、塩漬け、ハム――加水、ランプ（もも上部）、骨付き、赤身のみ、加熱、ロースト
+  aliases:
+    - 骨付きハム
+    - ボンレスでない骨付きハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 大きな骨付きハムは取り扱いが少なく、輸入食材店やネット通販が確実。
+    - スライスのロースハムやブロックハムで代用できる。
+zh-CN:
+  name: 猪肉，腌制，火腿——加水，臀部（后腿上部），带骨，仅瘦肉部分，加热，烤制
+  aliases:
+    - 带骨火腿
+    - 西式火腿
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 整块带骨西式火腿在普通超市少见，可在进口超市或电商购买。
+    - 可用切片火腿或火腿块替代。

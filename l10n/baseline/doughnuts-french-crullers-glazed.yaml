@@ -1,0 +1,42 @@
+fdc_id: 172756
+slug: doughnuts-french-crullers-glazed
+description: Doughnuts, french crullers, glazed
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - French cruller
+    - glazed cruller
+    - cruller doughnut
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find French crullers in the bakery section or doughnut case; they are less
+      common than ring doughnuts and may not be available at every store.
+    - Specialty doughnut shops are a reliable source if your supermarket bakery
+      doesn't carry them.
+ja-JP:
+  name: ドーナツ、フレンチクルーラー、グレーズがけ
+  aliases:
+    - クルーラー
+    - フレンチクルーラー
+    - グレーズドクルーラー
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大手スーパーのパン売り場やドーナツチェーン店で購入できます。
+    - フレンチクルーラーはミスタードーナツなどで定番商品として取り扱いがあります。
+zh-CN:
+  name: 甜甜圈，法式扭花圈，糖霜
+  aliases:
+    - 法式扭花圈
+    - 糖霜甜甜圈
+    - 克鲁勒
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或甜品区通常有售，也可在甜甜圈专卖店购买。
+    - 法式扭花圈在国内不如普通甜甜圈常见，部分门店可能需提前确认。

@@ -1,0 +1,38 @@
+fdc_id: 172495
+slug: lamb-rib-separable-lean-only-trimmed-to-1-4-fat-choice-cooked-roasted
+description: Lamb, rib, separable lean only, trimmed to 1/4" fat, choice, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb rib roast
+    - rack of lamb
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as a rib roast or rack of lamb; larger supermarkets and butcher
+      shops carry it.
+    - Trim the fat cap to about 1/4 inch before roasting.
+ja-JP:
+  name: ラム肉、リブ、赤身のみ、脂肪を1/4インチに整形、チョイス等級、加熱、ロースト
+  aliases:
+    - ラムラック
+    - 仔羊リブ肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムラックは輸入食材店や精肉専門店で扱われることが多い。
+    - 一般的なスーパーでは冷凍の仔羊肉として置かれている場合がある。
+zh-CN:
+  name: 羊肉，肋排，仅瘦肉部分，脂肪修剪至1/4英寸，精选级，烹制，烤制
+  aliases:
+    - 羊排
+    - 羊肋排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在进口超市或专门肉铺购买生羊排回家烤制。
+    - 普通超市多见冷冻羊排。

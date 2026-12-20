@@ -1,0 +1,41 @@
+fdc_id: 172796
+slug: rolls-hamburger-or-hotdog-plain
+description: Rolls, hamburger or hotdog, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - hamburger buns
+    - hot dog buns
+    - sandwich rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; stores also often carry them in the bakery
+      section.
+    - Sold in packs of 8 or 12; slider buns are a smaller variant.
+ja-JP:
+  name: ロールパン、ハンバーガー用またはホットドッグ用、プレーン
+  aliases:
+    - バンズ
+    - ハンバーガーバンズ
+    - ホットドッグバンズ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パンやロールパンのコーナーに置かれていることが多いです。
+    - 大型スーパーやコストコなどで入手できます。
+zh-CN:
+  name: 面包卷，汉堡或热狗用，原味
+  aliases:
+    - 汉堡胚
+    - 热狗面包
+    - 汉堡面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包区均可找到。
+    - 部分门店也在进口食品区有售。

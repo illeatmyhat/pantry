@@ -1,0 +1,38 @@
+fdc_id: 174939
+slug: cake-fruitcake-commercially-prepared
+description: Cake, fruitcake, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fruitcake
+    - fruit cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Widely available at supermarkets year-round but most prominently stocked
+      in the bakery or seasonal section during the holiday season.
+    - Individual slices or whole loaves are typically sold in the bakery aisle
+      or as shelf-stable packaged goods near other baked snacks.
+ja-JP:
+  name: ケーキ、フルーツケーキ、市販品
+  aliases:
+    - フルーツケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツ売り場や輸入食品コーナーで見つかることがあります。
+    - クリスマス時期に特に多く出回ります。
+zh-CN:
+  name: 蛋糕，水果蛋糕，商业制品
+  aliases:
+    - 水果蛋糕
+    - 什锦果脯蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区或进口食品区可购买到，圣诞节前后更为常见。
+    - 部分品牌以礼盒装形式在节日期间售卖。

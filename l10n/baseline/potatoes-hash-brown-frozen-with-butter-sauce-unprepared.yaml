@@ -1,0 +1,39 @@
+fdc_id: 170045
+slug: potatoes-hash-brown-frozen-with-butter-sauce-unprepared
+description: Potatoes, hash brown, frozen, with butter sauce, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen hash browns
+    - hash brown potatoes with butter sauce
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other hash brown and potato
+      side dish products.
+    - Look for varieties labeled 'with butter sauce' or 'seasoned' if a plain
+      version is all that's available.
+ja-JP:
+  name: ポテト、ハッシュブラウン、冷凍、バターソース付き、未調理
+  aliases:
+    - 冷凍ハッシュブラウン
+    - 冷凍ポテト（バターソース付き）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - バターソース付きの冷凍ハッシュブラウンは一般スーパーではあまり見かけないため、輸入食品店や大型外資系スーパーの冷凍コーナーをご確認ください。
+    - バターソースなしの冷凍ハッシュブラウンであれば、一般スーパーでも入手できる場合があります。
+zh-CN:
+  name: 土豆，薯饼（哈希布朗），冷冻，含黄油酱，未烹制
+  aliases:
+    - 冷冻薯饼
+    - 冷冻哈希布朗
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 含黄油酱的冷冻薯饼在普通超市较少见，可前往山姆会员店、盒马等进口商品区或冷冻食品区查找。
+    - 如找不到带黄油酱的款式，可购买普通冷冻薯饼，另行添加黄油调味。

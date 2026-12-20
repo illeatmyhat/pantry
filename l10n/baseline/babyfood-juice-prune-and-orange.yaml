@@ -1,0 +1,35 @@
+fdc_id: 171356
+slug: babyfood-juice-prune-and-orange
+description: Babyfood, juice, prune and orange
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby prune-orange juice
+    - prune and orange baby juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near jarred purees and infant juices.
+ja-JP:
+  name: ベビーフード、ジュース、プルーンとオレンジ
+  aliases:
+    - ベビー用プルーンオレンジジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーで探してください。
+    - 取り扱いが少ない場合はネット通販が確実です。
+zh-CN:
+  name: 婴儿食品、果汁、西梅与橙子
+  aliases:
+    - 婴儿西梅橙汁
+    - 宝宝果汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架查找。
+    - 若超市无货可在母婴电商购买。

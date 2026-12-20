@@ -1,0 +1,42 @@
+fdc_id: 170588
+slug: nuts-mixed-nuts-oil-roasted-without-peanuts-without-salt-added
+description: Nuts, mixed nuts, oil roasted, without peanuts, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - mixed nuts
+    - roasted mixed nuts
+    - salted-free mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for unsalted mixed nut blends in the snack or nut aisle; common
+      varieties include cashews, almonds, Brazil nuts, and pecans.
+    - If the specific no-peanut, no-salt blend is unavailable, check bulk bins
+      at natural food stores.
+ja-JP:
+  name: ナッツ類、ミックスナッツ、油で炒り焼き、ピーナッツなし、食塩不使用
+  aliases:
+    - ミックスナッツ（無塩）
+    - 素焼きミックスナッツ
+    - 無塩ナッツミックス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ナッツ売り場で「無塩ミックスナッツ」として販売されていることが多いです。
+    - ピーナッツ不使用の商品はナチュラルフード系の店やオンラインで選びやすいです。
+zh-CN:
+  name: 坚果，混合坚果，油炸烤制，不含花生，未加盐
+  aliases:
+    - 混合坚果（无盐）
+    - 什锦坚果
+    - 无盐坚果混合
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或坚果专柜通常有无盐混合坚果出售，注意查看配料表确认不含花生。
+    - 如普通超市选择有限，可在进口超市或网购平台找到更多无花生无盐款式。

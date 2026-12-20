@@ -1,0 +1,41 @@
+fdc_id: 172806
+slug: bread-crumbs-dry-grated-seasoned
+description: Bread, crumbs, dry, grated, seasoned
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - seasoned breadcrumbs
+    - Italian breadcrumbs
+    - dry breadcrumbs
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Usually found in the bread aisle near croutons and stuffing mixes,
+      sometimes also in the baking aisle.
+    - Plain dry breadcrumbs or panko can substitute if you add your own
+      seasoning.
+ja-JP:
+  name: パン粉、乾燥、細粒、味付き
+  aliases:
+    - 味付きパン粉
+    - シーズニングパン粉
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのパン粉コーナーまたは輸入食品コーナーに並んでいることが多いです。
+    - 国内の乾燥パン粉にイタリアンハーブや塩・コショウを加えることで代用できます。
+zh-CN:
+  name: 面包屑，干，细磨，调味
+  aliases:
+    - 调味面包糠
+    - 意式面包糠
+    - 干面包糠
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市烘焙原料区或面包区可以找到。
+    - 可用普通干面包糠加入意式香料和盐代替。

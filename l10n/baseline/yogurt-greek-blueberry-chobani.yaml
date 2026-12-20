@@ -1,0 +1,34 @@
+fdc_id: 170914
+slug: yogurt-greek-blueberry-chobani
+description: Yogurt, Greek, Blueberry, CHOBANI
+category: Dairy and Egg Products
+brand: CHOBANI
+en-US:
+  aliases:
+    - Greek blueberry yogurt
+    - blueberry Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated yogurt section.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、ブルーベリー、CHOBANI
+  aliases:
+    - ギリシャヨーグルト
+    - ブルーベリーヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 冷蔵のヨーグルト売り場にあります。
+zh-CN:
+  name: 酸奶，希腊式，蓝莓味，CHOBANI
+  aliases:
+    - 希腊酸奶
+    - 蓝莓希腊酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在冷藏酸奶区可以找到。

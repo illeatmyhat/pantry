@@ -1,0 +1,40 @@
+fdc_id: 169143
+slug: beans-snap-green-canned-regular-pack-drained-solids
+description: Beans, snap, green, canned, regular pack, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned green beans
+    - cut green beans
+    - string beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle alongside other canned legumes and
+      vegetables.
+    - Drain and rinse before use; fresh or frozen green beans are easy
+      substitutes.
+ja-JP:
+  name: インゲン豆、さやいんげん、緑色、缶詰、レギュラーパック、固形分のみ
+  aliases:
+    - さやいんげん缶詰
+    - グリーンビーンズ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや缶詰売り場で見つかります。
+    - 国内では生や冷凍のさやいんげんが代替品として手軽に入手できます。
+zh-CN:
+  name: 豆角，荷兰豆（嫩荚），绿色，罐装，普通装，固形物沥干
+  aliases:
+    - 罐装青豆角
+    - 四季豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，进口超市更常见。
+    - 新鲜或冷冻四季豆可作为替代品，口感更佳。

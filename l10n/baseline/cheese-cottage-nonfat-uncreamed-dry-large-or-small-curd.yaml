@@ -1,0 +1,39 @@
+fdc_id: 172181
+slug: cheese-cottage-nonfat-uncreamed-dry-large-or-small-curd
+description: Cheese, cottage, nonfat, uncreamed, dry, large or small curd
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dry cottage cheese
+    - nonfat cottage cheese
+    - dry curd cottage cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it labeled 'dry curd' or 'dry cottage cheese' near regular
+      cottage cheese; it has no added cream dressing.
+    - A drained regular low-fat cottage cheese can approximate it in a pinch.
+ja-JP:
+  name: カッテージチーズ、無脂肪、クリームなし、ドライタイプ、大カードまたは小カード
+  aliases:
+    - ドライカッテージチーズ
+    - 脱脂カッテージチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食材店や大型スーパーの輸入乳製品コーナーで取り扱いがある場合があります。
+    - 見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 奶酪，农家干酪，无脂，无奶油，干型，大凝乳或小凝乳
+  aliases:
+    - 干型农家奶酪
+    - 无脂干凝乳奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 国内普通超市较少见，可在进口超市或山姆会员店等的乳制品区寻找。
+    - 也可通过跨境电商购买。

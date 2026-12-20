@@ -1,0 +1,39 @@
+fdc_id: 171609
+slug: soup-chicken-broth-low-sodium-canned
+description: Soup, chicken broth, low sodium, canned
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - low sodium chicken broth
+    - reduced sodium chicken broth
+    - low salt chicken broth
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the soup and broth aisle alongside regular chicken broth.
+    - Look for labels marked 'low sodium' or 'reduced sodium'; shelf-stable
+      cartons are also available.
+ja-JP:
+  name: スープ、チキンブロス、低ナトリウム、缶詰
+  aliases:
+    - 低塩チキンスープ
+    - 減塩チキンブイヨン
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで「低塩」や「減塩」と表示された製品を探してください。
+    - 輸入食品コーナーや大型スーパーで取り扱いがある場合があります。
+zh-CN:
+  name: 汤，鸡肉清汤，低钠，罐装
+  aliases:
+    - 低钠鸡汤
+    - 低盐鸡清汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与普通鸡汤摆放在一起。
+    - 注意选购标注

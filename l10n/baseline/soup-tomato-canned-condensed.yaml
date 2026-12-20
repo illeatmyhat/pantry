@@ -1,0 +1,39 @@
+fdc_id: 172882
+slug: soup-tomato-canned-condensed
+description: Soup, tomato, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato soup
+    - condensed tomato soup
+    - canned tomato soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle; mix with one can of water or milk before
+      serving.
+    - A dry pantry staple in most American households.
+ja-JP:
+  name: スープ、トマト、缶詰、濃縮タイプ
+  aliases:
+    - トマトスープ缶
+    - 濃縮トマトスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内では通常タイプ（希釈不要）のトマトスープ缶がスーパーで入手できます。
+zh-CN:
+  name: 汤，番茄，罐装，浓缩型
+  aliases:
+    - 浓缩番茄汤罐头
+    - 番茄浓汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 浓缩型番茄汤罐头在国内普通超市较少见，可在进口超市或跨境电商购买。
+    - 食用前需加等量水或牛奶稀释。

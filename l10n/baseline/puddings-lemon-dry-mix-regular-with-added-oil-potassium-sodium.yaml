@@ -1,0 +1,40 @@
+fdc_id: 170242
+slug: puddings-lemon-dry-mix-regular-with-added-oil-potassium-sodium
+description: Puddings, lemon, dry mix, regular, with added oil, potassium, sodium
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - lemon pudding mix
+    - lemon pudding powder
+    - dry lemon pudding
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or dessert mixes aisle near other dry pudding and
+      gelatin mixes.
+    - This is a regular (cook-and-serve) style with oil added to the dry mix
+      formula.
+ja-JP:
+  name: プディング、レモン、ドライミックス、レギュラー（加熱調理タイプ）、油・カリウム・ナトリウム添加
+  aliases:
+    - レモンプリンの素
+    - レモンプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 国内では同等の粉末プリンミックスがスーパーの製菓材料コーナーで入手できる場合があります。
+zh-CN:
+  name: 布丁，柠檬味，干混合粉，普通型，添加油脂、钾、钠
+  aliases:
+    - 柠檬布丁粉
+    - 柠檬布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型超市或进口食品店的烘焙/冲调区偶有销售。
+    - 可用国产柠檬味布丁粉或果冻粉代替。

@@ -1,0 +1,43 @@
+fdc_id: 168437
+slug: mushrooms-shiitake-cooked-without-salt
+description: Mushrooms, shiitake, cooked, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - shiitake mushrooms
+    - cooked shiitake
+    - shiitake
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh shiitake in the produce section or dried shiitake in the
+      international or dry goods aisle; both are widely available at most
+      supermarkets.
+    - Dried shiitake must be rehydrated before use and can substitute in most
+      cooked dishes.
+ja-JP:
+  name: きのこ、椎茸、調理済み、塩なし
+  aliases:
+    - 椎茸
+    - しいたけ
+    - シイタケ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生椎茸はスーパーの青果コーナー、乾燥椎茸は乾物コーナーで購入できます。
+    - どちらも全国のスーパーで手軽に入手可能です。
+zh-CN:
+  name: 蘑菇，香菇，熟制，不加盐
+  aliases:
+    - 香菇
+    - 熟香菇
+    - 椎茸
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜香菇在蔬菜区，干香菇在干货区，各大超市均有销售。
+    - 干香菇泡发后可代替鲜香菇用于烹饪。

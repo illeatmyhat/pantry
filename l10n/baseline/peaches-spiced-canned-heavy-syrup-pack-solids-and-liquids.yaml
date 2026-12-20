@@ -1,0 +1,37 @@
+fdc_id: 169114
+slug: peaches-spiced-canned-heavy-syrup-pack-solids-and-liquids
+description: Peaches, spiced, canned, heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - spiced canned peaches
+    - canned spiced peaches in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fruit aisle alongside other canned peaches.
+    - A rarer specialty item; plain canned peaches in heavy syrup are a common
+      substitute if spiced versions are unavailable.
+ja-JP:
+  name: モモ、スパイス入り、缶詰、シロップ漬け（ヘビーシロップ）、固形分および液汁含む
+  aliases:
+    - スパイス入り缶詰もも
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内スーパーでは取り扱いが少なく、輸入食品店やオンラインショップでの購入が現実的です。
+    - 見つからない場合は、プレーンの缶詰モモで代用できます。
+zh-CN:
+  name: 桃子，加香料，罐装，重糖浆，固液全量
+  aliases:
+    - 香料糖水桃罐头
+    - 香料桃罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见此类香料糖水桃罐头，可在进口超市或跨境电商平台购买。
+    - 普通糖水桃罐头可作为替代品。

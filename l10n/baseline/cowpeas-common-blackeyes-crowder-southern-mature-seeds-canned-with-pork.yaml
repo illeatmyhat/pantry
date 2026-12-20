@@ -1,0 +1,38 @@
+fdc_id: 173761
+slug: cowpeas-common-blackeyes-crowder-southern-mature-seeds-canned-with-pork
+description: Cowpeas, common (blackeyes, crowder, southern), mature seeds, canned with pork
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned black-eyed peas with pork
+    - canned crowder peas with pork
+    - southern peas with pork
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans aisle, often near other Southern-style canned
+      vegetables.
+    - Dried black-eyed peas are a widely available substitute if you prefer to
+      cook with pork yourself.
+ja-JP:
+  name: ササゲ（ブラックアイドピー・クロウダーピー・サザンピー）、完熟種子、豚肉入り缶詰
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系食材を扱う輸入食品店やオンラインショップで入手できます。
+    - 乾燥ササゲ（ブラックアイドピー）は一部の輸入食材店でも販売されています。
+zh-CN:
+  name: 豇豆（黑眼豆、克劳德豆、南方豆），成熟种子，猪肉罐头
+  aliases:
+    - 猪肉黑眼豆罐头
+    - 南方豌豆猪肉罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类美式南方风味猪肉豆罐头在普通超市较难找到，可在进口超市或跨境电商购买。
+    - 可用国内常见的红豆或白芸豆加猪肉自行烹制替代。

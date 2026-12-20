@@ -1,0 +1,38 @@
+fdc_id: 175127
+slug: fish-pike-northern-cooked-dry-heat
+description: Fish, pike, northern, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - northern pike
+    - pike fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Northern pike is rarely sold at ordinary supermarkets; check a specialty
+      fish market or anglers' sources.
+    - Substitute with walleye or other freshwater whitefish.
+ja-JP:
+  name: 魚、パイク（ノーザンパイク）、加熱調理、乾式加熱
+  aliases:
+    - ノーザンパイク
+    - カワカマス
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本ではほとんど流通しておらず、入手は困難です。
+    - 川魚の白身魚（スズキやタラなど）で代用できます。
+zh-CN:
+  name: 鱼，狗鱼（北方狗鱼），熟，干热法烹制
+  aliases:
+    - 北方狗鱼
+    - 狗鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内市场极少销售，通常需网购或在专门水产渠道购买。
+    - 可用鳜鱼、鲈鱼等淡水白肉鱼替代。

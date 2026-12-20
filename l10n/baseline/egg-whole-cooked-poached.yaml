@@ -1,0 +1,36 @@
+fdc_id: 172186
+slug: egg-whole-cooked-poached
+description: Egg, whole, cooked, poached
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - poached egg
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Buy whole shell eggs from the dairy or refrigerated section and poach at
+      home.
+    - No special equipment needed — a shallow pan of simmering water works fine.
+ja-JP:
+  name: 鶏卵・全卵・調理済み・ポーチド
+  aliases:
+    - ポーチドエッグ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの卵売り場で生の鶏卵を購入し、家庭でポーチします。
+    - 調理済みのポーチドエッグは総菜コーナーで見かけることはほとんどありません。
+zh-CN:
+  name: 鸡蛋・全蛋・熟制・水波蛋
+  aliases:
+    - 水波蛋
+    - 荷包蛋
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 在超市蛋品区购买鲜鸡蛋，在家用沸水制作水波蛋。
+    - 熟制水波蛋一般不在超市出售，需自行烹饪。

@@ -1,0 +1,38 @@
+fdc_id: 172565
+slug: game-meat-bison-ribeye-separable-lean-only-trimmed-to-0-fat-raw
+description: Game meat, bison, ribeye, separable lean only, trimmed to 0" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - bison ribeye
+    - buffalo ribeye steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Bison is rarely in ordinary supermarkets; check butcher shops, specialty
+      grocers, or order frozen online.
+    - Beef ribeye is the closest common substitute.
+ja-JP:
+  name: ジビエ肉、バイソン、リブアイ、赤身のみ、脂肪0インチにトリミング、生
+  aliases:
+    - バイソン肉
+    - アメリカバイソンのリブロース
+  errand:
+    store: online
+    section: meat
+  notes:
+    - バイソン肉は一般スーパーではほぼ扱わず、輸入肉専門店やオンラインで冷凍を購入するのが現実的です。
+    - 牛のリブロースが最も近い代用品です。
+zh-CN:
+  name: 野味肉，野牛（美洲野牛），肋眼，仅瘦肉，修去0英寸脂肪，生
+  aliases:
+    - 野牛肋眼
+    - 美洲野牛肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 野牛肉普通超市基本买不到，多通过进口生鲜电商或专营店购买冷冻品。
+    - 可用牛肋眼作为最接近的替代。

@@ -1,0 +1,27 @@
+fdc_id: 173290
+slug: pizza-hut-14-cheese-pizza-hand-tossed-crust
+description: PIZZA HUT 14" Cheese Pizza, Hand-Tossed Crust
+category: Fast Foods
+brand: Pizza Hut
+en-US:
+  aliases:
+    - cheese pizza
+    - hand-tossed cheese pizza
+  errand: null
+  notes:
+    - This is a restaurant menu item ordered directly from Pizza Hut.
+ja-JP:
+  name: ピザハット 14インチ チーズピザ、ハンドトス生地
+  aliases:
+    - チーズピザ
+  errand: null
+  notes:
+    - ピザハットの店舗で注文する商品です。
+zh-CN:
+  name: 必胜客 14英寸 芝士披萨，手拍饼底
+  aliases:
+    - 芝士披萨
+    - 奶酪披萨
+  errand: null
+  notes:
+    - 这是必胜客餐厅的菜单产品，需直接点单。

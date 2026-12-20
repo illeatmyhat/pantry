@@ -1,0 +1,39 @@
+fdc_id: 167706
+slug: jams-preserves-marmalade-reduced-sugar
+description: Jams, preserves, marmalade, reduced sugar
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - reduced sugar jam
+    - low-sugar jam
+    - light preserves
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find these next to regular jams and jellies in the condiments or breakfast
+      aisle.
+    - Look for labels saying 'reduced sugar,' 'light,' or 'no sugar added.'
+ja-JP:
+  name: ジャム・プリザーブ・マーマレード、砂糖控えめ
+  aliases:
+    - 減糖ジャム
+    - ローシュガージャム
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム売り場に置かれていることが多く、「砂糖控えめ」や「ローカロリー」と表示された商品を探してください。
+    - 輸入品が多いため、輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 果酱、果冻、橘皮酱，低糖型
+  aliases:
+    - 低糖果酱
+    - 减糖果酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常陈列在超市调味品区或早餐食品区的果酱货架上。
+    - 注意查找标注

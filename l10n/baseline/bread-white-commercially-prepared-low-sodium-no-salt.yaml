@@ -1,0 +1,40 @@
+fdc_id: 172818
+slug: bread-white-commercially-prepared-low-sodium-no-salt
+description: Bread, white, commercially prepared, low sodium, no salt
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low sodium white bread
+    - no salt white bread
+    - salt-free white bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the bread aisle alongside specialty diet breads; may also be
+      stocked near gluten-free or low-sodium products.
+    - If unavailable locally, it can be ordered online or found at health food
+      stores.
+ja-JP:
+  name: 食パン（白）、市販品、低ナトリウム、食塩不使用
+  aliases:
+    - 減塩食パン
+    - 無塩食パン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 健康食品店や輸入食品店で取り扱いがある場合があります。
+    - 一般のスーパーでは見つけにくいため、オンライン通販も検討してください。
+zh-CN:
+  name: 面包，白面包，市售，低钠，无盐
+  aliases:
+    - 低钠白面包
+    - 无盐白面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般超市较少见，可在进口超市或健康食品专卖店寻找。
+    - 也可通过跨境电商平台购买。

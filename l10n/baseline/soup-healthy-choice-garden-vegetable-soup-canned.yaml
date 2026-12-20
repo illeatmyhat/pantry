@@ -1,0 +1,36 @@
+fdc_id: 172900
+slug: soup-healthy-choice-garden-vegetable-soup-canned
+description: Soup, HEALTHY CHOICE Garden Vegetable Soup, canned
+category: Soups, Sauces, and Gravies
+brand: Healthy Choice
+en-US:
+  aliases:
+    - garden vegetable soup
+    - canned vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket.
+ja-JP:
+  name: スープ、HEALTHY CHOICE ガーデンベジタブルスープ、缶詰
+  aliases:
+    - 野菜スープ缶
+    - ベジタブルスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系の缶スープは輸入食品店やオンラインで入手しやすい。
+    - 国産の野菜スープ缶やレトルトで代用可能。
+zh-CN:
+  name: 汤，HEALTHY CHOICE 田园蔬菜汤，罐装
+  aliases:
+    - 蔬菜汤罐头
+    - 田园蔬菜汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 进口品牌罐装汤多见于进口超市或电商。
+    - 可用国产蔬菜汤罐头或浓汤代替。

@@ -1,0 +1,38 @@
+fdc_id: 167724
+slug: millet-puffed
+description: Millet, puffed
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - puffed millet
+    - millet puffs
+  errand:
+    store: specialty
+    section: cereal
+  notes:
+    - Look for puffed millet at natural food stores or health food shops; it is
+      less common in mainstream supermarkets.
+    - Puffed rice or puffed amaranth can serve as substitutes in most recipes.
+ja-JP:
+  name: キビ（ひえ）、パフ状
+  aliases:
+    - パフミレット
+    - ポン菓子（きび）
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあることが多いです。
+    - 見つからない場合は、ポン菓子（米）や玄米パフで代用できます。
+zh-CN:
+  name: 黍米，膨化
+  aliases:
+    - 膨化黍米
+    - 黍米泡芙
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 膨化黍米在普通超市较难找到，建议在健康食品店或进口超市购买。
+    - 可用膨化大米或膨化藜麦代替。

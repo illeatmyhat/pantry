@@ -1,0 +1,38 @@
+fdc_id: 172849
+slug: turkey-ground-fat-free-patties-broiled
+description: Turkey, ground, fat free, patties, broiled
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - fat free ground turkey patties
+    - lean turkey burgers
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look in the fresh poultry case; fat-free or 99% lean ground turkey is sold
+      as a tube or tray near other ground meats.
+    - Pre-formed turkey patties may also appear in the frozen aisle.
+ja-JP:
+  name: 七面鳥、挽き肉、無脂肪、パティ、直火焼き
+  aliases:
+    - ターキー挽き肉
+    - 七面鳥のひき肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥の挽き肉は一般的なスーパーでは扱いが少なく、輸入食材店や業務用・コストコ等で探すのが現実的です。
+    - 入手困難な場合は鶏むね肉の脂肪なし挽き肉で代用できます。
+zh-CN:
+  name: 火鸡，绞碎，无脂肪，肉饼，炙烤
+  aliases:
+    - 火鸡肉馅
+    - 火鸡绞肉饼
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 火鸡绞肉在普通超市少见，可在进口超市或会员制商超的冷冻/冷藏肉区寻找。
+    - 买不到时可用去皮鸡胸绞肉代替。

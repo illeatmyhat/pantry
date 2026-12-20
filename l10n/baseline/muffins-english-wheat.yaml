@@ -1,0 +1,38 @@
+fdc_id: 172761
+slug: muffins-english-wheat
+description: Muffins, English, wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat English muffins
+    - whole wheat English muffins
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find these in the bread aisle alongside regular English muffins.
+    - Look for 'whole wheat' or 'wheat' on the label; some stores also carry
+      them in the bakery section.
+ja-JP:
+  name: マフィン、イングリッシュ、小麦
+  aliases:
+    - イングリッシュマフィン（小麦）
+    - ホールウィートイングリッシュマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーのパンコーナーで取り扱いがある場合があります。
+    - 見つからない場合はオンラインショップでも購入可能です。
+zh-CN:
+  name: 松饼，英式，小麦
+  aliases:
+    - 全麦英式松饼
+    - 小麦英式马芬
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 通常在进口超市或大型商超的烘焙/面包区可以找到。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 167647
+slug: fish-salmon-king-with-skin-kippered-alaska-native
+description: Fish, salmon, king, with skin, kippered, (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - kippered king salmon
+    - smoked king salmon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Kippered (hot-smoked) salmon is sold at seafood counters and specialty
+      smokehouses; traditional Alaska Native preparations are not commercially
+      available.
+    - Look for vacuum-packed hot-smoked salmon as the closest substitute.
+ja-JP:
+  name: 魚、サーモン、キングサーモン、皮付き、燻製（キッパード）、（アラスカ先住民）
+  aliases:
+    - スモークサーモン
+    - キングサーモンの燻製
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 温燻したキングサーモンは輸入食材店やデパ地下の魚売り場で入手可能。
+    - アラスカ先住民の伝統的な調理品は市販されていない。
+zh-CN:
+  name: 鱼、鲑鱼、大鳞鲑（帝王鲑）、带皮、熏制（基珀式）、（阿拉斯加原住民）
+  aliases:
+    - 烟熏三文鱼
+    - 熏帝王鲑
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 热熏帝王鲑可在进口超市或精品超市的海鲜区找到。
+    - 阿拉斯加原住民的传统做法在市面上买不到，可用烟熏三文鱼替代。

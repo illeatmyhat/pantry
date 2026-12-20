@@ -1,0 +1,41 @@
+fdc_id: 172686
+slug: bread-wheat
+description: Bread, wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wheat bread
+    - whole wheat bread
+    - wheat sandwich bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; look for '100% whole wheat' on the label for
+      whole grain versions.
+    - White wheat and soft wheat varieties are also widely available.
+ja-JP:
+  name: パン、小麦
+  aliases:
+    - 食パン（小麦）
+    - 小麦パン
+    - ウィートブレッド
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで広く販売されています。
+    - 全粒粉タイプは「全粒粉パン」として取り扱われていることが多いです。
+zh-CN:
+  name: 面包，小麦
+  aliases:
+    - 小麦面包
+    - 全麦面包
+    - 麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 各大超市烘焙区或面包货架均有销售。
+    - 全麦面包可在健康食品区找到。

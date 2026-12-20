@@ -1,0 +1,35 @@
+fdc_id: 169625
+slug: frostings-chocolate-creamy-dry-mix
+description: Frostings, chocolate, creamy, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate frosting mix
+    - chocolate icing mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near cake mixes. Just add butter and/or
+      milk to prepare.
+ja-JP:
+  name: フロスティング（アイシング）、チョコレート、クリーミータイプ、粉末ミックス
+  aliases:
+    - チョコレートフロスティングミックス
+    - チョコレートアイシングの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で入手可能です。国内ではチョコレートクリームやガナッシュで代用できます。
+zh-CN:
+  name: 糖霜，巧克力，奶油型，干粉混合料
+  aliases:
+    - 巧克力糖霜粉
+    - 巧克力裱花粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在进口超市或烘焙专营店的烘焙原料区可以找到。也可用可可粉加糖粉自制代替。

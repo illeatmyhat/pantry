@@ -1,0 +1,37 @@
+fdc_id: 171181
+slug: smart-soup-indian-bean-masala
+description: SMART SOUP, Indian Bean Masala
+category: Soups, Sauces, and Gravies
+brand: SMART SOUP
+en-US:
+  aliases:
+    - Indian bean masala soup
+    - ready-to-eat bean masala soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned soup aisle or the natural/organic section.
+    - Shelf-stable boxed and canned soups are often grouped together.
+ja-JP:
+  name: スマートスープ、インディアン・ビーン・マサラ
+  aliases:
+    - インド風豆のマサラスープ
+    - レトルトスープ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 輸入食品店やオンラインで探すのが確実です。
+    - 一般のスーパーでは見つかりにくい商品です。
+zh-CN:
+  name: 思玛特汤，印度豆咖喱汤
+  aliases:
+    - 印度豆咖喱即食汤
+    - 即食汤
+  errand:
+    store: online
+    section: international
+  notes:
+    - 可在进口食品超市或跨境电商购买。
+    - 普通超市一般不售此类进口即食汤。

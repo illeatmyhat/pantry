@@ -1,0 +1,30 @@
+fdc_id: 173868
+slug: lebanon-bologna-beef
+description: Lebanon bologna, beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - Lebanon bologna
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - A tangy, fermented semi-dry beef sausage from Pennsylvania Dutch country;
+      look at the deli counter or in packaged lunchmeat.
+    - Easiest to find in the mid-Atlantic region; elsewhere it may require a
+      specialty deli or online order.
+ja-JP:
+  name: レバノンボロニアソーセージ、牛肉
+  aliases: []
+  errand: null
+  notes:
+    - 米国ペンシルベニア発祥の発酵セミドライ牛肉ソーセージで、日本ではほぼ流通していません。
+    - 代用には燻製のサラミやパストラミが近いです。
+zh-CN:
+  name: 黎巴嫩波伦亚香肠，牛肉
+  aliases: []
+  errand: null
+  notes:
+    - 这是美国宾州的发酵半干牛肉香肠，中国基本无售。
+    - 可用萨拉米或烟熏牛肉等发酵肉肠替代。

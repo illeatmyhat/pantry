@@ -1,0 +1,39 @@
+fdc_id: 174176
+slug: beverages-fruit-juice-drink-reduced-sugar-with-vitamin-e-added
+description: Beverages, fruit juice drink, reduced sugar, with vitamin E added
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - reduced sugar fruit juice drink
+    - light fruit drink
+    - vitamin E juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find in the juice or beverage aisle alongside other bottled juice drinks
+      and fruit beverages.
+    - Look for 'light' or 'reduced sugar' labeling; often comes in individual
+      bottles or multi-packs.
+ja-JP:
+  name: 飲料、果汁飲料、低糖、ビタミンE添加
+  aliases:
+    - 低糖果汁飲料
+    - ビタミンE入りフルーツドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで果汁飲料・低糖タイプとして販売されています。
+    - ビタミンE強化の果汁飲料は輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 饮料，果汁饮料，低糖，添加维生素E
+  aliases:
+    - 低糖果汁饮料
+    - 低糖维生素E果味饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁饮料货架上可以找到，通常标注

@@ -1,0 +1,38 @@
+fdc_id: 174283
+slug: winged-beans-mature-seeds-raw
+description: Winged beans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - winged bean seeds
+    - goa bean seeds
+    - asparagus pea seeds
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Look for dried winged bean seeds at Asian or Indian grocery stores. Split
+      peas or black-eyed peas can substitute in most recipes.
+ja-JP:
+  name: シクワサーマメ（ウィングドビーン）、完熟種子、生
+  aliases:
+    - ウィングドビーン
+    - 四角豆の種
+    - シカクマメの乾燥種子
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - アジア系食材店や輸入食品店で乾燥豆として入手できます。入手困難な場合はひよこ豆や白いんげん豆で代用できます。
+zh-CN:
+  name: 四棱豆，成熟种子，生
+  aliases:
+    - 四角豆
+    - 翼豆
+    - 杨桃豆
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 干燥四棱豆可在东南亚食材店或大型进口超市找到。不易购得时可用黄豆或豇豆代替。

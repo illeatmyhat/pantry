@@ -1,0 +1,40 @@
+fdc_id: 169995
+slug: chrysanthemum-garland-raw
+description: Chrysanthemum, garland, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - garland chrysanthemum
+    - crown daisy greens
+    - shungiku
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find this at Asian grocery stores, typically in the fresh produce section
+      alongside other leafy greens.
+    - Watercress or spinach can substitute in cooked dishes, though the flavor
+      differs.
+ja-JP:
+  name: 春菊（しゅんぎく）、生
+  aliases:
+    - 春菊
+    - キク菜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で年間を通じて販売されています。鍋物や和え物に幅広く使われます。
+zh-CN:
+  name: 茼蒿，生
+  aliases:
+    - 茼蒿
+    - 蒿菜
+    - 菊花菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，火锅季节尤为常见。
+    - 也可在农贸市场购买到新鲜茼蒿。

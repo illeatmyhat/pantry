@@ -1,0 +1,42 @@
+fdc_id: 171561
+slug: soup-beef-broth-cubed-dry
+description: Soup, beef broth, cubed, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef bouillon cubes
+    - beef broth cubes
+    - beef stock cubes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these near the canned broths and soups, often in the same aisle as
+      dry gravy mixes.
+    - A good substitute is powdered beef bouillon or liquid beef broth adjusted
+      for volume.
+ja-JP:
+  name: スープ、ビーフブロス、キューブ型、乾燥
+  aliases:
+    - ビーフブイヨン
+    - 牛肉ブイヨンキューブ
+    - コンソメキューブ（牛肉）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スープの素コーナーに置かれていることが多いです。
+    - 顆粒タイプのビーフコンソメで代用できます。
+zh-CN:
+  name: 汤，牛肉清汤，块状，干燥
+  aliases:
+    - 牛肉高汤块
+    - 牛肉浓汤宝
+    - 牛肉汤块
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或汤料货架上可以找到。
+    - 可用牛肉粉或颗粒牛肉清汤代替。

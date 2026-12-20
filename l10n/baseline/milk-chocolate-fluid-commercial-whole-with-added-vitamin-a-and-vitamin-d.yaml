@@ -1,0 +1,39 @@
+fdc_id: 170879
+slug: milk-chocolate-fluid-commercial-whole-with-added-vitamin-a-and-vitamin-d
+description: Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole chocolate milk
+    - chocolate milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case alongside regular milk, typically in half-pint,
+      pint, and half-gallon sizes.
+    - Low-fat and reduced-fat versions are more common; look for 'whole' on the
+      label if the fat content matters.
+ja-JP:
+  name: 牛乳、チョコレート、液状、市販品、全脂肪、ビタミンAおよびビタミンD添加
+  aliases:
+    - チョコレートミルク
+    - ココアミルク
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されています。
+    - 低脂肪タイプが多いため、全脂肪（全乳）タイプは輸入食品店やオンラインでの購入が必要な場合があります。
+zh-CN:
+  name: 牛奶、巧克力口味、液态、商业产品、全脂、添加维生素A和维生素D
+  aliases:
+    - 巧克力牛奶
+    - 全脂巧克力奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区可以找到，通常与普通牛奶摆放在一起。
+    - 全脂版本在国内市场相对少见，大型超市或进口超市更易购得。

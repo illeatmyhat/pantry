@@ -1,0 +1,42 @@
+fdc_id: 174842
+slug: beverages-carbonated-club-soda
+description: Beverages, carbonated, club soda
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - club soda
+    - sparkling water
+    - soda water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled water and carbonated beverages aisle alongside
+      sparkling and tonic water.
+    - Club soda is interchangeable with soda water for most uses; tonic water is
+      a different product with added quinine.
+ja-JP:
+  name: 飲料、炭酸入り、クラブソーダ
+  aliases:
+    - クラブソーダ
+    - 炭酸水
+    - ソーダ水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで炭酸水として販売されています。
+    - ソーダ水・炭酸水と同等品として代用できます。
+zh-CN:
+  name: 饮料，碳酸饮料，苏打水
+  aliases:
+    - 苏打水
+    - 气泡水
+    - 碳酸水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的碳酸饮料货架上可以找到。
+    - 与无味气泡水基本可以互换使用。

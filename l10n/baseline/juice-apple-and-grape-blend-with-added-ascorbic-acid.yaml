@@ -1,0 +1,37 @@
+fdc_id: 168197
+slug: juice-apple-and-grape-blend-with-added-ascorbic-acid
+description: Juice, apple and grape blend, with added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apple grape juice
+    - apple grape juice blend
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other shelf-stable fruit juices;
+      refrigerated versions are in the dairy or produce section.
+    - Often sold in small juice boxes marketed for children.
+ja-JP:
+  name: ジュース、りんごとぶどうのブレンド、アスコルビン酸添加
+  aliases:
+    - アップルグレープジュース
+    - りんごぶどうミックスジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで見つかります。子ども向けのパック飲料として販売されていることが多いです。
+zh-CN:
+  name: 果汁，苹果和葡萄混合，添加抗坏血酸
+  aliases:
+    - 苹果葡萄混合果汁
+    - 苹果葡萄汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，常温或冷藏版本均有销售。
+    - 常见于儿童果汁饮品系列。

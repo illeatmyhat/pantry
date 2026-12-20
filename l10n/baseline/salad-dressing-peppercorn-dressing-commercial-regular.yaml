@@ -1,0 +1,38 @@
+fdc_id: 168093
+slug: salad-dressing-peppercorn-dressing-commercial-regular
+description: Salad dressing, peppercorn dressing, commercial, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - peppercorn ranch dressing
+    - black pepper dressing
+    - creamy peppercorn dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Ranch-style or creamy Italian with cracked pepper are close substitutes.
+ja-JP:
+  name: サラダドレッシング、ペッパーコーンドレッシング、市販品、レギュラー
+  aliases:
+    - ペッパーコーンドレッシング
+    - 粗挽きこしょうドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で瓶入り製品として販売されています。
+    - クリーミー系のシーザードレッシングで代用できる場合があります。
+zh-CN:
+  name: 沙拉酱，胡椒粒沙拉酱，商业成品，普通型
+  aliases:
+    - 胡椒粒沙拉酱
+    - 黑胡椒沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的瓶装沙拉酱货架上可找到。
+    - 可用奶油凯撒沙拉酱或黑胡椒酱代替。

@@ -1,0 +1,37 @@
+fdc_id: 172314
+slug: infant-formula-mead-johnson-next-step-prosobee-lipil-powder-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, NEXT STEP, PROSOBEE LIPIL, powder,
+  with ARA and DHA
+category: Baby Foods
+brand: Mead Johnson
+en-US:
+  aliases:
+    - soy infant formula
+    - ProSobee toddler formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with other infant formulas.
+    - Soy-based formula is an alternative for milk-protein-sensitive infants.
+ja-JP:
+  name: 乳児用調製粉乳、MEAD JOHNSON、NEXT STEP、PROSOBEE LIPIL、粉末、ARAおよびDHA配合
+  aliases:
+    - 大豆ベース粉ミルク
+    - ソイミルク調製粉乳
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆ベースの輸入粉ミルクは国内の一般スーパーでは扱われず、輸入品の通販が現実的です。
+zh-CN:
+  name: 婴儿配方奶粉、MEAD JOHNSON（美赞臣）、NEXT STEP、PROSOBEE LIPIL、粉状、含ARA和DHA
+  aliases:
+    - 大豆配方奶粉
+    - 美赞臣安婴宝大豆奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 此款大豆基进口奶粉一般通过跨境电商购买。
+    - 适合对牛奶蛋白敏感的婴儿，可作为牛奶配方的替代。

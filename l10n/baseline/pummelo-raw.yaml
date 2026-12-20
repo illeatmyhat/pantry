@@ -1,0 +1,41 @@
+fdc_id: 167754
+slug: pummelo-raw
+description: Pummelo, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pomelo
+    - Chinese grapefruit
+    - shaddock
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for pomelos in the produce section, especially at Asian grocery
+      stores where they are more reliably stocked year-round.
+    - A large grapefruit can substitute in most recipes.
+ja-JP:
+  name: ザボン（文旦）、生
+  aliases:
+    - ぶんたん
+    - 文旦
+    - ザボン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで購入できますが、冬から春にかけてが旬で入手しやすい時期です。
+    - グレープフルーツで代用することもできます。
+zh-CN:
+  name: 柚子，生
+  aliases:
+    - 柚子
+    - 文旦
+    - 沙田柚
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市的水果区通常有售，中秋节前后为上市旺季，品种丰富。
+    - 蜜柚、沙田柚等品种在各地超市较为常见。

@@ -1,0 +1,35 @@
+fdc_id: 175124
+slug: fish-mullet-striped-cooked-dry-heat
+description: Fish, mullet, striped, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - striped mullet
+    - mullet fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh mullet at coastal or specialty fish markets; it's uncommon
+      in inland supermarkets.
+ja-JP:
+  name: 魚、ボラ、ストライプドミュレット、調理済み、乾式加熱
+  aliases:
+    - ボラ
+    - 鯔
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場で扱う店は限られる。鮮魚専門店や産地のスーパーで探すとよい。
+zh-CN:
+  name: 鱼，鲻鱼，条纹鲻鱼，烹制，干热法
+  aliases:
+    - 鲻鱼
+    - 乌鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 沿海地区菜市场或水产摊位较易买到，内陆超市少见。

@@ -1,0 +1,37 @@
+fdc_id: 173452
+slug: cheese-parmesan-dry-grated-reduced-fat
+description: Cheese, parmesan, dry grated, reduced fat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat parmesan
+    - low-fat grated parmesan
+    - dry grated parmesan reduced fat
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it in the refrigerated dairy aisle near shredded cheeses, or in
+      the shelf-stable cheese section near pasta. Regular dry grated parmesan is
+      a common substitute if reduced fat is unavailable.
+ja-JP:
+  name: チーズ、パルメザン、乾燥すりおろし、低脂肪
+  aliases:
+    - 低脂肪パルメザンチーズ
+    - 減脂粉チーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。通常の粉チーズで代用可能です。
+zh-CN:
+  name: 奶酪，帕玛森，干磨碎，减脂
+  aliases:
+    - 低脂帕玛森粉芝士
+    - 减脂干磨帕玛森奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型会员制商店的奶酪区找到。普通干磨帕玛森奶酪可作替代品。

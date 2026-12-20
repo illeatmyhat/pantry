@@ -1,0 +1,31 @@
+fdc_id: 169853
+slug: carrabba-s-italian-grill-spaghetti-with-pomodoro-sauce
+description: CARRABBA'S ITALIAN GRILL, spaghetti with pomodoro sauce
+category: Restaurant Foods
+brand: CARRABBA'S ITALIAN GRILL
+en-US:
+  aliases:
+    - spaghetti pomodoro
+  errand: null
+  notes:
+    - This is a restaurant menu item from Carrabba's Italian Grill, not sold at
+      retail.
+    - To make at home, buy dry spaghetti and tomato-based pasta sauce at any
+      supermarket.
+ja-JP:
+  name: カラバズ・イタリアン・グリル、ポモドーロソースのスパゲッティ
+  aliases:
+    - スパゲッティ・ポモドーロ
+  errand: null
+  notes:
+    - これはカラバズ・イタリアン・グリルのレストランメニューで、店頭販売はされていません。
+    - 自宅で作る場合は、乾燥スパゲッティとトマト系パスタソースをスーパーで購入できます。
+zh-CN:
+  name: 卡拉巴意大利餐厅，番茄酱意面
+  aliases:
+    - 番茄意面
+    - 波莫多罗意面
+  errand: null
+  notes:
+    - 这是卡拉巴意大利餐厅的菜单菜品，零售渠道不出售。
+    - 若想在家制作，可在超市购买意大利面和番茄面酱。

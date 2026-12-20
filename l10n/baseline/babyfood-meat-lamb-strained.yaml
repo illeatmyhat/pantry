@@ -1,0 +1,35 @@
+fdc_id: 173481
+slug: babyfood-meat-lamb-strained
+description: Babyfood, meat, lamb, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - strained lamb baby food
+    - pureed lamb baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Find it in the baby food aisle among single-ingredient meat purees; this
+      variety is less common than chicken or turkey.
+ja-JP:
+  name: ベビーフード、肉、ラム(羊肉)、裏ごし
+  aliases:
+    - ラムのベビーフード
+    - 羊肉の裏ごし離乳食
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 日本の店頭では肉の単品ベビーフードは少なく、特にラムは入手困難なため通販が現実的です。
+zh-CN:
+  name: 婴儿食品、肉类、羔羊肉、过滤泥
+  aliases:
+    - 羊肉泥婴儿辅食
+    - 羔羊肉泥
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内超市的肉泥辅食品种少,羊肉口味基本需网购或进口渠道。

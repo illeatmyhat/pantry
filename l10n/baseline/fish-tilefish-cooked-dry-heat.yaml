@@ -1,0 +1,38 @@
+fdc_id: 175152
+slug: fish-tilefish-cooked-dry-heat
+description: Fish, tilefish, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - tilefish
+    - tilefish fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for tilefish at a fishmonger or well-stocked seafood counter; it is
+      not always stocked.
+    - White-fleshed mild fish like cod or halibut can substitute.
+ja-JP:
+  name: 魚、アマダイ、調理済み、乾熱加熱
+  aliases:
+    - アマダイ
+    - 甘鯛
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚店や品揃えの良いスーパーの鮮魚コーナーで探してください。
+    - 手に入らない場合はタラやヒラメなど淡白な白身魚で代用できます。
+zh-CN:
+  name: 鱼，方头鱼，烹制，干热法
+  aliases:
+    - 方头鱼
+    - 马头鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在海鲜市场或较大超市的鲜鱼区寻找，普通超市不一定有货。
+    - 可用鳕鱼、比目鱼等清淡白肉鱼替代。

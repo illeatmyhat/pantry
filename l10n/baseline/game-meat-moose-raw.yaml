@@ -1,0 +1,38 @@
+fdc_id: 174344
+slug: game-meat-moose-raw
+description: Game meat, moose, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - moose meat
+    - moose
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Not sold in ordinary supermarkets; available from specialty game-meat
+      suppliers or by mail order.
+    - In some northern regions it may come from hunters rather than retail.
+ja-JP:
+  name: ジビエ肉、ヘラジカ（ムース）、生
+  aliases:
+    - ヘラジカ肉
+    - ムース肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーでは扱っておらず、ジビエ専門の通販などで購入する必要があります。
+    - 入手困難な場合は鹿肉（ベニソン）で代用できます。
+zh-CN:
+  name: 野味肉，驼鹿，生
+  aliases:
+    - 驼鹿肉
+    - 堪达罕肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市不售，需通过专营野味或进口肉类的网店订购。
+    - 难以购得时可用鹿肉替代。

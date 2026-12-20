@@ -1,0 +1,37 @@
+fdc_id: 169249
+slug: lettuce-green-leaf-raw
+description: Lettuce, green leaf, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green leaf lettuce
+    - leaf lettuce
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the salad greens section of the produce aisle.
+    - Red leaf lettuce is a close substitute with similar texture and flavor.
+ja-JP:
+  name: レタス、グリーンリーフ、生
+  aliases:
+    - グリーンリーフレタス
+    - リーフレタス
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年販売されています。
+    - サニーレタスでも代用できます。
+zh-CN:
+  name: 生菜，绿叶生菜，生
+  aliases:
+    - 绿叶生菜
+    - 散叶生菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可轻松找到。
+    - 红叶生菜或罗马生菜可作为替代品。

@@ -1,0 +1,38 @@
+fdc_id: 172219
+slug: yogurt-vanilla-low-fat-fortified-with-vitamin-d
+description: Yogurt, vanilla, low fat, fortified with vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - vanilla low-fat yogurt
+    - vanilla yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy aisle alongside other yogurts.
+    - Look for varieties labeled 'vitamin D fortified' or check the nutrition
+      panel.
+ja-JP:
+  name: ヨーグルト、バニラ風味、低脂肪、ビタミンD強化
+  aliases:
+    - バニラヨーグルト
+    - 低脂肪ヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されています。
+    - ビタミンD強化タイプは輸入品コーナーや大型スーパーで見つかることが多いです。
+zh-CN:
+  name: 酸奶，香草味，低脂，强化维生素D
+  aliases:
+    - 香草低脂酸奶
+    - 香草酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市冷藏乳制品区可以找到。
+    - 强化维生素D的品种可在大型超市或进口超市选购。

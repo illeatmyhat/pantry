@@ -1,0 +1,40 @@
+fdc_id: 173455
+slug: cheese-product-pasteurized-process-american-reduced-fat-fortified-with-vitamin-d
+description: Cheese product, pasteurized process, American, reduced fat,
+  fortified with vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat American cheese
+    - low-fat American cheese slices
+    - diet American cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near standard American cheese slices and processed
+      cheese products.
+    - Look for 'reduced fat' or '2% milk' labeling on the package.
+ja-JP:
+  name: チーズ製品、パスチャライズドプロセス、アメリカンチーズ、低脂肪、ビタミンD強化
+  aliases:
+    - 低脂肪アメリカンチーズ
+    - スライスチーズ（低脂肪）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどの会員制スーパーで見つかることがあります。
+    - 通常のプロセスチーズスライスで代用可能です。
+zh-CN:
+  name: 奶酪制品，巴氏杀菌加工，美式，低脂，强化维生素D
+  aliases:
+    - 低脂美式奶酪
+    - 低脂芝士片
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型会员制超市（如山姆会员店）的乳制品区找到。
+    - 普通巴氏杀菌美式加工奶酪片可作为替代品。

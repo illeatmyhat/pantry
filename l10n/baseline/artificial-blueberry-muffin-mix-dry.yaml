@@ -1,0 +1,38 @@
+fdc_id: 175078
+slug: artificial-blueberry-muffin-mix-dry
+description: Artificial Blueberry Muffin Mix, dry
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - blueberry muffin mix
+    - muffin mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other boxed muffin and quick bread
+      mixes.
+    - Contains artificial blueberry flavoring rather than real blueberries.
+ja-JP:
+  name: 人工ブルーベリーマフィンミックス、乾燥
+  aliases:
+    - マフィンミックス
+    - ブルーベリーマフィンの素
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーのホットケーキミックスや焼き菓子ミックスの近くに置かれています。
+    - ブルーベリー風味は人工香料によるものです。
+zh-CN:
+  name: 人工蓝莓松饼预拌粉，干燥
+  aliases:
+    - 蓝莓马芬粉
+    - 松饼预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常陈列在烘焙原料区，与其他预拌粉产品放在一起。
+    - 所含蓝莓风味为人工香精，非真实蓝莓果粒。

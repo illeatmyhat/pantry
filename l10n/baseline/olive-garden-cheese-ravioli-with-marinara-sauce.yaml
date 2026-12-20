@@ -1,0 +1,29 @@
+fdc_id: 169037
+slug: olive-garden-cheese-ravioli-with-marinara-sauce
+description: OLIVE GARDEN, cheese ravioli with marinara sauce
+category: Restaurant Foods
+brand: Olive Garden
+en-US:
+  aliases:
+    - cheese ravioli with marinara
+  errand: null
+  notes:
+    - This is a restaurant menu item from Olive Garden, not a retail product.
+    - For a similar dish at home, buy refrigerated or frozen cheese ravioli and
+      jarred marinara at a supermarket.
+ja-JP:
+  name: オリーブガーデン、チーズラビオリ、マリナラソース添え
+  aliases:
+    - チーズラビオリ
+  errand: null
+  notes:
+    - これはオリーブガーデンのレストランメニュー商品で、小売販売はされていません。
+    - 家庭で再現するなら、冷蔵・冷凍のチーズラビオリと瓶入りマリナラソースで代用できます。
+zh-CN:
+  name: 橄榄园（Olive Garden），奶酪意式方饺配马里纳拉番茄酱
+  aliases:
+    - 奶酪方饺
+  errand: null
+  notes:
+    - 这是橄榄园餐厅的菜品，并非零售商品。
+    - 若想在家制作，可购买冷藏或冷冻奶酪方饺和瓶装番茄酱替代。

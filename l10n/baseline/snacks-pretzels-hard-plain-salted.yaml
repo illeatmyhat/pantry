@@ -1,0 +1,39 @@
+fdc_id: 167555
+slug: snacks-pretzels-hard-plain-salted
+description: Snacks, pretzels, hard, plain, salted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - hard pretzels
+    - salted pretzels
+    - pretzel snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and crackers.
+    - Available in a wide range of sizes from snack bags to large party bags.
+ja-JP:
+  name: スナック、プレッツェル、ハードタイプ、プレーン、塩味
+  aliases:
+    - プレッツェル
+    - ハードプレッツェル
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - 輸入食品店でも取り扱いがあります。
+zh-CN:
+  name: 零食，椒盐卷饼，硬质，原味，加盐
+  aliases:
+    - 椒盐脆饼
+    - 硬椒盐卷饼
+    - 脆饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与薯片、饼干等摆放在一起。
+    - 进口超市或大型商超的进口零食区也有销售。

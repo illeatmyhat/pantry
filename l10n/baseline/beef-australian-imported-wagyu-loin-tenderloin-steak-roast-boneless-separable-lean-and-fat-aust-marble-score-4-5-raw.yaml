@@ -1,0 +1,40 @@
+fdc_id: 171732
+slug: beef-australian-imported-wagyu-loin-tenderloin-steak-roast-boneless-separable-lean-and-fat-aust-marble-score-4-5-raw
+description: Beef, Australian, imported, Wagyu, loin, tenderloin steak/roast,
+  boneless, separable lean and fat, Aust. marble score 4/5, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Wagyu beef tenderloin
+    - Australian Wagyu filet mignon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported Australian Wagyu tenderloin is usually found at high-end butcher
+      shops or gourmet grocers, or ordered online.
+    - Regular beef tenderloin (filet mignon) from a supermarket is a more
+      affordable substitute.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、和牛、ロイン、テンダーロイン（ステーキ／ロースト用）、骨なし、赤身と脂身、豪州マーブルスコア4/5、生
+  aliases:
+    - オージーワギュウのヒレ
+    - オーストラリア産和牛ヒレ肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入オーストラリア産和牛のヒレは高級スーパーや精肉専門店、または通販で扱われることが多いです。
+    - 普通の牛ヒレ肉でも代用できます。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，和牛，里脊部位，菲力牛排/烤肉块，去骨，瘦肉与肥肉，澳洲雪花评分4/5，生
+  aliases:
+    - 澳洲和牛菲力
+    - 进口和牛里脊
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口澳洲和牛菲力多见于高端超市、进口精品超市或电商平台。
+    - 普通牛里脊（菲力）可作平价替代。

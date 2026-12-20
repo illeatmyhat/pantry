@@ -1,0 +1,38 @@
+fdc_id: 172906
+slug: soup-beef-noodle-canned-prepared-with-equal-volume-water
+description: Soup, beef noodle, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef noodle soup
+    - canned beef noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other condensed and
+      ready-to-serve soups.
+    - Prepare by mixing one can of soup with one can of water and heating on the
+      stovetop or microwave.
+ja-JP:
+  name: スープ、ビーフヌードル、缶詰、同量の水で調製済み
+  aliases:
+    - ビーフヌードルスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品としてカップ麺や即席スープが代替品になります。
+zh-CN:
+  name: 汤，牛肉面条汤，罐装，加等量水调制
+  aliases:
+    - 牛肉面条汤罐头
+    - 罐装牛肉面汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在大型超市的罐头食品区找到。
+    - 按1:1比例加水加热即可食用。

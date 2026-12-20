@@ -1,0 +1,36 @@
+fdc_id: 172367
+slug: oil-industrial-coconut-hydrogenated-used-for-whipped-toppings-and-coffee-whiteners
+description: Oil, industrial, coconut (hydrogenated), used for whipped toppings
+  and coffee whiteners
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hydrogenated coconut oil
+    - industrial coconut oil
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is a food-service/industrial ingredient not sold in consumer retail.
+      Home bakers can substitute refined coconut oil or palm kernel oil.
+    - Look for it through food-service suppliers or specialty baking ingredient
+      websites.
+ja-JP:
+  name: 油脂、業務用、ココナッツ油（水素添加）、ホイップトッピングおよびコーヒーホワイトナー用
+  aliases:
+    - 硬化ヤシ油
+    - 水素添加ココナッツオイル
+  errand: null
+  notes:
+    - 業務用・食品製造向け原料のため、一般小売店では購入困難です。
+    - 家庭用代替品としては精製ココナッツオイルやパーム核油が近い性質を持ちます。
+zh-CN:
+  name: 油脂，工业用，椰子油（氢化），用于搅打奶油和咖啡伴侣
+  aliases:
+    - 氢化椰子油
+    - 硬化椰子油
+  errand: null
+  notes:
+    - 此为工业/食品加工专用原料，普通零售渠道不售卖。
+    - 如需家用替代，可考虑精炼椰子油或棕榈仁油。

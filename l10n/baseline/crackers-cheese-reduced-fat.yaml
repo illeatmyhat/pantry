@@ -1,0 +1,39 @@
+fdc_id: 167941
+slug: crackers-cheese-reduced-fat
+description: Crackers, cheese, reduced fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat cheese crackers
+    - low-fat cheese crackers
+    - cheese snack crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack cracker aisle alongside regular cheese crackers.
+    - Look for labels marked 'reduced fat' — most major cracker brands offer
+      this variety.
+ja-JP:
+  name: クラッカー、チーズ味、脂質低減タイプ
+  aliases:
+    - チーズクラッカー（低脂肪）
+    - 減脂肪チーズクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内スーパーのお菓子売り場では類似品が限られるため、オンライン購入も選択肢です。
+zh-CN:
+  name: 饼干，奶酪味，低脂
+  aliases:
+    - 低脂奶酪饼干
+    - 减脂芝士饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到奶酪口味饼干，低脂版本可在进口超市或大型连锁超市选购。
+    - 山姆会员店等大型会员店通常有此类产品。

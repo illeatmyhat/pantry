@@ -1,0 +1,38 @@
+fdc_id: 167916
+slug: pork-cured-ham-water-added-rump-bone-in-separable-lean-only-unheated
+description: Pork, cured, ham -- water added, rump, bone-in, separable lean only, unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - bone-in ham
+    - rump ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look for whole or half bone-in cured ham in the refrigerated meat or deli
+      case.
+    - Water-added hams are the standard cured ham sold in most supermarkets.
+ja-JP:
+  name: 豚肉、塩漬け（ハム）、加水あり、もも（ランプ）、骨付き、赤身のみ、未加熱
+  aliases:
+    - 骨付きハム
+    - ボンレスでない塩漬けハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉・ハムソーセージ売り場の冷蔵コーナーで探してください。
+    - 骨付きの大きなハムは取り扱いが少なく、輸入食材店や通販の方が見つけやすい場合があります。
+zh-CN:
+  name: 猪肉，腌制（火腿），加水，后腿（臀部），带骨，仅瘦肉部分，未加热
+  aliases:
+    - 带骨火腿
+    - 腌火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市冷藏的火腿肠或熟食区可以找到加水腌制火腿。
+    - 带骨整只火腿在普通超市较少，可到进口超市或网购选购。

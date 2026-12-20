@@ -1,0 +1,41 @@
+fdc_id: 169616
+slug: desserts-rennin-chocolate-dry-mix
+description: Desserts, rennin, chocolate, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate rennet dessert mix
+    - junket chocolate mix
+    - rennet pudding mix
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Rennin-based dessert mixes (sometimes called junket mixes) have largely
+      disappeared from mainstream supermarkets; check specialty baking shops or
+      order online.
+    - Gelatin-based or cornstarch pudding mixes are widely available substitutes
+      at any grocery store.
+ja-JP:
+  name: デザート、レンニン、チョコレート、乾燥ミックス
+  aliases:
+    - ジャンケットチョコレートミックス
+    - レンネットデザートミックス
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本ではレンニン系デザートミックスはほぼ流通しておらず、輸入食品の通販での入手が現実的です。
+    - 代替品としてコーンスターチ系のチョコレートプリンの素がスーパーで入手できます。
+zh-CN:
+  name: 甜点，凝乳酶，巧克力，干混合粉
+  aliases:
+    - 巧克力凝乳酶甜点粉
+    - 朱古力布丁粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 凝乳酶甜点粉在中国大陆市场基本无销售，可通过跨境电商购买。
+    - 可用普通玉米淀粉巧克力布丁粉代替，大型超市烘焙区有售。

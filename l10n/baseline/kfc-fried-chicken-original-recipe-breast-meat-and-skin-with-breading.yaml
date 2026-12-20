@@ -1,0 +1,25 @@
+fdc_id: 170744
+slug: kfc-fried-chicken-original-recipe-breast-meat-and-skin-with-breading
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Breast, meat and skin with breading
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC fried chicken breast
+    - Original Recipe chicken breast
+  errand: null
+  notes: []
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、胸肉、衣付きの肉と皮
+  aliases:
+    - ケンタッキー
+    - フライドチキン
+  errand: null
+  notes: []
+zh-CN:
+  name: 肯德基、炸鸡、原味（招牌）、鸡胸、带裹粉的鸡肉和鸡皮
+  aliases:
+    - 肯德基炸鸡
+    - 原味鸡
+  errand: null
+  notes: []

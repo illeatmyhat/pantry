@@ -1,0 +1,40 @@
+fdc_id: 170454
+slug: potatoes-o-brien-frozen-prepared
+description: Potatoes, o'brien, frozen, prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - O'Brien potatoes
+    - frozen O'Brien potatoes
+    - diced potatoes with peppers and onions
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside hash browns and diced
+      potatoes.
+    - If unavailable, diced frozen hash browns with fresh bell pepper and onion
+      is a common substitute.
+ja-JP:
+  name: ポテト、オブライエン風、冷凍、調理済み
+  aliases:
+    - オブライエンポテト
+    - 冷凍ダイスポテト（ピーマン・玉ねぎ入り）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで取り扱いがある場合があります。
+    - 代替品として、冷凍ダイスポテトにピーマンと玉ねぎを加えて調理することができます。
+zh-CN:
+  name: 土豆，欧布莱恩风味，冷冻，已制备
+  aliases:
+    - 欧布莱恩炒土豆
+    - 冷冻杂蔬土豆丁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 此类美式冷冻土豆制品在国内普通超市较难找到，可在进口超市或会员店冷冻区寻找。
+    - 可用普通冷冻土豆丁搭配青椒和洋葱自行炒制代替。

@@ -1,0 +1,39 @@
+fdc_id: 172743
+slug: crackers-rye-sandwich-type-with-cheese-filling
+description: Crackers, rye, sandwich-type with cheese filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rye crackers with cheese
+    - cheese sandwich crackers
+    - rye cracker sandwiches
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other cracker sandwich varieties.
+    - Similar to wheat-based cheese cracker sandwiches if rye-specific varieties
+      are unavailable.
+ja-JP:
+  name: クラッカー、ライ麦、サンドイッチタイプ・チーズフィリング入り
+  aliases:
+    - ライ麦チーズサンドクラッカー
+    - チーズ入りライクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では入手困難なため、オンライン購入も選択肢のひとつです。
+zh-CN:
+  name: 饼干，黑麦，三明治型夹奶酪馅
+  aliases:
+    - 黑麦奶酪夹心饼干
+    - 黑麦芝士夹心饼干
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 进口超市或大型会员店（如山姆会员店）的零食区可能有售。
+    - 普通超市较少见，可考虑线上跨境电商购买。

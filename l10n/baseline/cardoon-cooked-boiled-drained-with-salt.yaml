@@ -1,0 +1,37 @@
+fdc_id: 169338
+slug: cardoon-cooked-boiled-drained-with-salt
+description: Cardoon, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cardoon
+    - cooked cardoon
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Cardoon is rarely stocked even at specialty grocers; look for it at
+      Italian markets or farmers' markets in late fall and winter.
+    - Artichoke hearts are the closest widely available substitute.
+ja-JP:
+  name: カルドン、調理済み、茹で、水切り、塩味
+  aliases:
+    - カルドン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やイタリア食材専門店で取り扱いがある場合があります。
+    - アーティチョークの缶詰で代用できることがあります。
+zh-CN:
+  name: 刺菜蓟，熟，水煮，沥干，加盐
+  aliases:
+    - 刺菜蓟
+    - 朝鲜蓟茎
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内大多数超市不售此品，可在进口超市或特色农贸市场寻找。
+    - 可用朝鲜蓟心（罐头或新鲜）代替。

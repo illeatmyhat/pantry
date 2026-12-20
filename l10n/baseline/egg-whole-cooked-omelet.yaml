@@ -1,0 +1,40 @@
+fdc_id: 172185
+slug: egg-whole-cooked-omelet
+description: Egg, whole, cooked, omelet
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - omelet
+    - omelette
+    - whole egg omelet
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Buy whole eggs in the dairy section and cook at home; no pre-made omelet
+      is needed as a retail purchase.
+    - Liquid whole eggs are a convenient alternative found in the dairy case.
+ja-JP:
+  name: 鶏卵、全卵、調理済み、オムレツ
+  aliases:
+    - オムレツ
+    - 卵料理
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 卵売り場で全卵を購入し、自宅で調理します。
+    - 液卵（全卵タイプ）も乳製品・卵売り場で入手できます。
+zh-CN:
+  name: 鸡蛋，全蛋，熟制，煎蛋卷
+  aliases:
+    - 煎蛋卷
+    - 炒蛋卷
+    - 鸡蛋卷
+  errand:
+    store: primary
+    section: eggs
+  notes:
+    - 在超市蛋品区购买新鲜鸡蛋，自行制作煎蛋卷。
+    - 也可选购液态全蛋产品，方便快捷。

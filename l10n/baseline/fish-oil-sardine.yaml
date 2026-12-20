@@ -1,0 +1,38 @@
+fdc_id: 173578
+slug: fish-oil-sardine
+description: Fish oil, sardine
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sardine oil
+    - sardine fish oil
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the cooking oils or health supplements aisle; it is sold
+      both as a culinary oil and as a dietary supplement softgel.
+    - Mackerel or anchovy oil can serve as a substitute in recipes.
+ja-JP:
+  name: 魚油、イワシ
+  aliases:
+    - いわし油
+    - サーディンオイル
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料・油脂コーナーまたはサプリメントコーナーで販売されていることが多いです。
+    - サバ油やアンチョビオイルで代用できます。
+zh-CN:
+  name: 鱼油，沙丁鱼
+  aliases:
+    - 沙丁鱼油
+    - 鱼油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的食用油区或保健品区可以找到。
+    - 也可用鲭鱼油或凤尾鱼油代替。

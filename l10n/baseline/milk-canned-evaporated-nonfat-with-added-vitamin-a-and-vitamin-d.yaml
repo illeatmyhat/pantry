@@ -1,0 +1,42 @@
+fdc_id: 170878
+slug: milk-canned-evaporated-nonfat-with-added-vitamin-a-and-vitamin-d
+description: Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - evaporated skim milk
+    - canned evaporated nonfat milk
+    - fat-free evaporated milk
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside condensed milk and other
+      shelf-stable dairy products.
+    - Not interchangeable with sweetened condensed milk, which contains added
+      sugar.
+ja-JP:
+  name: ミルク、缶詰、エバポレート（無脂肪）、ビタミンAおよびビタミンD添加
+  aliases:
+    - エバミルク（無脂肪）
+    - スキムエバミルク
+    - 脱脂無糖練乳
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 加糖練乳（コンデンスミルク）とは異なり砂糖は入っていません。
+zh-CN:
+  name: 牛奶，罐装，淡奶（蒸发乳），脱脂，添加维生素A和维生素D
+  aliases:
+    - 脱脂淡奶
+    - 脱脂蒸发奶
+    - 脱脂奶罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，可在进口超市或山姆会员店等找到。
+    - 与加糖炼乳不同，本品不含额外添加的糖分。

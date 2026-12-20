@@ -1,0 +1,38 @@
+fdc_id: 170677
+slug: syrups-chocolate-hershey-s-sugar-free-genuine-chocolate-flavored-lite-syrup
+description: Syrups, chocolate, HERSHEY'S Sugar free, Genuine Chocolate Flavored, Lite Syrup
+category: Sweets
+brand: HERSHEY'S
+en-US:
+  aliases:
+    - sugar-free chocolate syrup
+    - lite chocolate syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the ice cream toppings or syrup aisle near pancake syrups.
+    - Sugar-free versions may be limited; regular chocolate syrup is easier to
+      find.
+ja-JP:
+  name: シロップ、チョコレート、ハーシー シュガーフリー、本格チョコレート風味、ライトシロップ
+  aliases:
+    - チョコレートシロップ
+    - シュガーフリーチョコシロップ
+  errand:
+    store: online
+    section: baking
+  notes:
+    - ハーシーのシロップは輸入食品店やネット通販で入手しやすい。
+    - シュガーフリー版は特に入手困難なので通販が確実。
+zh-CN:
+  name: 糖浆，巧克力，好时无糖，正宗巧克力味，低卡糖浆
+  aliases:
+    - 无糖巧克力糖浆
+    - 好时巧克力酱
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口超市或跨境电商可购，国产超市少见。
+    - 无糖款较难找，普通巧克力糖浆更易获得。

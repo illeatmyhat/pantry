@@ -1,0 +1,38 @@
+fdc_id: 175158
+slug: fish-tuna-white-canned-in-water-drained-solids
+description: Fish, tuna, white, canned in water, drained solids
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned white tuna
+    - albacore tuna in water
+    - canned tuna
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fish aisle; white (albacore) is labeled separately from
+      light tuna.
+ja-JP:
+  name: 魚、マグロ、白身（ビンナガ）、水煮缶詰、固形分のみ
+  aliases:
+    - ツナ缶
+    - 水煮ツナ缶
+    - シーチキン
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーにあります。水煮タイプを選んでください。
+zh-CN:
+  name: 鱼，金枪鱼，白肉（长鳍金枪鱼），水浸罐头，沥干固形物
+  aliases:
+    - 水浸金枪鱼罐头
+    - 白肉金枪鱼罐头
+    - 吞拿鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区可找到，注意选水浸（非油浸）款。

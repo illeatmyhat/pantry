@@ -1,0 +1,36 @@
+fdc_id: 170970
+slug: babyfood-cereal-rice-with-applesauce-and-bananas-strained
+description: Babyfood, cereal, rice, with applesauce and bananas, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby rice cereal with applesauce and banana
+    - strained rice cereal baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, often near jarred and pouch baby foods.
+ja-JP:
+  name: ベビーフード、シリアル、米、アップルソースとバナナ入り、裏ごし
+  aliases:
+    - ベビーフード
+    - 離乳食 ライスシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品・離乳食コーナーにあります。
+    - この種の米シリアルは日本では取扱いが少なく、おかゆ系の離乳食が一般的な代替です。
+zh-CN:
+  name: 婴儿食品、谷物、大米、加苹果泥和香蕉、过滤
+  aliases:
+    - 婴儿米粉
+    - 宝宝辅食 苹果香蕉米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品/婴儿辅食区可找到。
+    - 国内常见的是袋装婴儿米粉，可作为类似替代。

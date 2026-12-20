@@ -1,0 +1,37 @@
+fdc_id: 173447
+slug: kraft-free-singles-american-nonfat-pasteurized-process-cheese-product
+description: KRAFT FREE Singles American Nonfat Pasteurized Process Cheese Product
+category: Dairy and Egg Products
+brand: KRAFT
+en-US:
+  aliases:
+    - fat free American cheese slices
+    - nonfat cheese singles
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near other sliced and processed
+      cheeses.
+ja-JP:
+  name: クラフト フリー シングルズ、アメリカン、無脂肪、低温殺菌プロセスチーズ食品
+  aliases:
+    - 無脂肪スライスチーズ
+    - ノンファットチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店や大型スーパーの冷蔵チーズ売り場で見かけることがあります。
+    - 普通のスライスチーズで代用できます。
+zh-CN:
+  name: 卡夫 FREE 单片装 美式 脱脂 巴氏杀菌再制干酪制品
+  aliases:
+    - 脱脂芝士片
+    - 脱脂奶酪片
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 多见于进口超市或大型超市的冷藏奶酪柜。
+    - 可用普通芝士片替代。

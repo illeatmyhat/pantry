@@ -1,0 +1,41 @@
+fdc_id: 168412
+slug: endive-raw
+description: Endive, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - endive
+    - Belgian endive
+    - chicory
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for curly endive or Belgian endive (witloof) in the salad greens area
+      of the produce section.
+    - Frisée or radicchio can substitute in salads.
+ja-JP:
+  name: エンダイブ、生
+  aliases:
+    - エンダイブ
+    - チコリ
+    - アンディーブ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや百貨店の地下食品売り場で見つかることがあります。
+    - チコリやラディッキオで代用できます。
+zh-CN:
+  name: 菊苣，生
+  aliases:
+    - 菊苣
+    - 苦苣
+    - 比利时菊苣
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般大型进口超市或精品蔬果店可能有售，普通超市较少见。
+    - 可用苦菊或生菜代替。

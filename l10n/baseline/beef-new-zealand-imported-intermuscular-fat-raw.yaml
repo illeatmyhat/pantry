@@ -1,0 +1,31 @@
+fdc_id: 173083
+slug: beef-new-zealand-imported-intermuscular-fat-raw
+description: Beef, New Zealand, imported, intermuscular fat, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef fat
+    - beef trimming fat
+  errand: null
+  notes:
+    - This is a separated intermuscular fat fraction used in food analysis, not
+      sold as a retail cut.
+    - For cooking, ask a butcher for beef fat trimmings or suet.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、筋間脂肪、生
+  aliases:
+    - 牛脂
+  errand: null
+  notes:
+    - これは分析用に分離した筋間脂肪で、小売では販売されていません。
+    - 料理用には精肉店で牛脂を分けてもらえます。
+zh-CN:
+  name: 牛肉，新西兰，进口，肌间脂肪，生
+  aliases:
+    - 牛脂
+    - 牛油
+  errand: null
+  notes:
+    - 这是分析用的分离肌间脂肪，零售并不单独售卖。
+    - 做菜用的牛油可向肉摊或超市肉档索取牛脂边角料。

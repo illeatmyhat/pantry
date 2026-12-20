@@ -1,0 +1,39 @@
+fdc_id: 170169
+slug: nuts-coconut-meat-raw
+description: Nuts, coconut meat, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - fresh coconut
+    - coconut meat
+    - young coconut flesh
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for whole coconuts or pre-cut coconut meat chunks in the produce
+      section. Frozen shredded coconut is a convenient substitute for baking and
+      cooking.
+ja-JP:
+  name: ナッツ類、ココナッツの果肉、生
+  aliases:
+    - ココナッツの実
+    - 生ココナッツ
+    - ココナッツミート
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーで丸ごとのココナッツや果肉が購入できます。冷凍のシュレッドココナッツは一般的なスーパーの冷凍コーナーでも見つかることがあります。
+zh-CN:
+  name: 坚果，椰子果肉，生
+  aliases:
+    - 椰肉
+    - 新鲜椰肉
+    - 椰子肉
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市的水果区通常有整只椰子或切好的椰肉出售。椰丝或椰蓉可在干货区找到，适合用于烘焙替代。

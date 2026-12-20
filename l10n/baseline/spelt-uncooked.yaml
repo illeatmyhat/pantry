@@ -1,0 +1,42 @@
+fdc_id: 169745
+slug: spelt-uncooked
+description: Spelt, uncooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - spelt berries
+    - whole spelt grain
+    - dinkel wheat
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for spelt berries in the bulk bins or natural/health food aisle of
+      most supermarkets.
+    - Farro (emmer wheat) is a close relative and can substitute in many grain
+      dishes.
+ja-JP:
+  name: スペルト小麦、未調理
+  aliases:
+    - スペルト
+    - ディンケル小麦
+    - スペルト小麦の粒
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあることが多いです。
+    - 全粒の古代小麦として、ファッロ（エンマー小麦）が代替品として使えます。
+zh-CN:
+  name: 斯佩耳特小麦，未烹饪
+  aliases:
+    - 斯佩尔特小麦
+    - 古老小麦
+    - 二粒小麦近亲
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或有机食品店的谷物区可以找到。
+    - 可用法罗麦（二粒小麦）或普通全麦浆果作为替代品。

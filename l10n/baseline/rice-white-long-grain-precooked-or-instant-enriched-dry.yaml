@@ -1,0 +1,37 @@
+fdc_id: 169709
+slug: rice-white-long-grain-precooked-or-instant-enriched-dry
+description: Rice, white, long-grain, precooked or instant, enriched, dry
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - instant white rice
+    - minute rice
+    - quick-cook white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and pasta aisle alongside regular white rice. Just
+      follow package directions — it cooks in minutes with boiling water.
+ja-JP:
+  name: 米、白米、長粒種、調理済みまたはインスタント、強化、乾燥
+  aliases:
+    - インスタント白米
+    - 即席ライス
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの米・乾物売り場で購入できます。通常の長粒種白米より国内での流通は少なめです。
+zh-CN:
+  name: 大米，白米，长粒，预熟或即食，强化，干燥
+  aliases:
+    - 免煮米
+    - 速食白米
+    - 即食米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可找到，通常与普通大米摆放在一起。国内较少见，可在进口超市或电商平台选购。

@@ -1,0 +1,36 @@
+fdc_id: 168763
+slug: candies-reese-s-peanut-butter-cups
+description: Candies, REESE'S Peanut Butter Cups
+category: Sweets
+brand: REESE'S
+en-US:
+  aliases:
+    - Reese's Peanut Butter Cups
+    - peanut butter cups
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle and near checkout displays.
+ja-JP:
+  name: キャンディー、リーシーズ・ピーナッツバターカップ
+  aliases:
+    - リーシーズ ピーナッツバターカップ
+    - ピーナッツバターカップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子を扱う店やカルディなどの輸入食品店で見つかります。
+    - 一般のスーパーでは扱いが少ないため、輸入食品コーナーを確認してください。
+zh-CN:
+  name: 糖果，REESE'S（好时瑞森）花生酱杯
+  aliases:
+    - 瑞森花生酱杯
+    - 花生酱巧克力杯
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或跨境电商。
+    - 普通超市的进口零食区有时也能找到。

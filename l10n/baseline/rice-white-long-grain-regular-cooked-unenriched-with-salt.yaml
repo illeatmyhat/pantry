@@ -1,0 +1,42 @@
+fdc_id: 168935
+slug: rice-white-long-grain-regular-cooked-unenriched-with-salt
+description: Rice, white, long-grain, regular, cooked, unenriched, with salt
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white rice
+    - long-grain white rice
+    - cooked white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Buy as dry long-grain white rice in the rice and grains aisle; cook at
+      home with salted water.
+    - A staple found in every supermarket; jasmine and basmati are common
+      long-grain varieties.
+ja-JP:
+  name: 米、白米、長粒種、通常、調理済み、無強化、塩入り
+  aliases:
+    - 白米
+    - 長粒米
+    - インディカ米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 乾燥した長粒白米として米・穀物コーナーで購入できます。
+    - ジャスミンライスやバスマティライスが代表的な長粒種です。
+zh-CN:
+  name: 大米、白米、长粒、普通、熟制、未强化、加盐
+  aliases:
+    - 白米饭
+    - 长粒白米
+    - 大米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区均有干燥长粒白米出售，按需在家蒸煮加盐即可。
+    - 泰国香米和印度香米是常见的长粒品种，可在大型超市找到。

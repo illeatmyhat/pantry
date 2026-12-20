@@ -1,0 +1,39 @@
+fdc_id: 169636
+slug: snacks-fruit-leather-pieces-with-vitamin-c
+description: Snacks, fruit leather, pieces, with vitamin C
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - fruit snacks
+    - fruit leather pieces
+    - fruit roll-ups pieces
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle near fruit roll-ups and gummy snacks.
+    - Often sold in resealable pouches or multi-pack boxes.
+ja-JP:
+  name: スナック、フルーツレザー、ピース、ビタミンC添加
+  aliases:
+    - フルーツスナック
+    - フルーツグミ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあることがあります。
+    - 国内ではフルーツグミや果汁グミが代替品として一般的です。
+zh-CN:
+  name: 零食，水果卷，块状，含维生素C
+  aliases:
+    - 水果卷
+    - 果丹皮片
+    - 果味卷
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与果冻、软糖等儿童零食放在一起。
+    - 国产果丹皮或水果条可作为类似替代品。

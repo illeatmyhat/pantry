@@ -1,0 +1,37 @@
+fdc_id: 172347
+slug: margarine-regular-80-percent-fat-composite-tub-with-salt
+description: Margarine, regular, 80% fat, composite, tub, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - margarine
+    - tub margarine
+    - soft margarine
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter. Look for tubs labeled 80% fat or
+      'regular' to distinguish from light or reduced-fat spreads.
+ja-JP:
+  name: マーガリン、レギュラー、脂肪分80%、複合油脂、タブ入り、加塩
+  aliases:
+    - マーガリン
+    - ソフトマーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・卵コーナーで販売されています。バターの代替として使用可能です。
+zh-CN:
+  name: 人造黄油，普通型，脂肪含量80%，混合油脂，桶装，含盐
+  aliases:
+    - 人造黄油
+    - 植物黄油
+    - 麦淇淋
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区可以找到，通常与黄油陈列在一起。注意区分普通型（80%脂肪）与低脂涂抹酱。

@@ -1,0 +1,42 @@
+fdc_id: 174268
+slug: meat-extender
+description: Meat extender
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - textured vegetable protein
+    - TVP
+    - soy protein extender
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually sold as dried granules or chunks in the baking or natural foods
+      aisle; also found in bulk bins at health food stores.
+    - Common substitutes include cooked lentils or crumbled tofu for
+      texture-matching purposes.
+ja-JP:
+  name: ミートエクステンダー（大豆たんぱく）
+  aliases:
+    - 大豆ミート
+    - テクスチャード大豆たんぱく
+    - TVP
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾物コーナーや健康食品コーナーで「大豆ミート」として販売されていることが多いです。
+    - ひき肉の増量材として使われる乾燥顆粒タイプが一般的です。
+zh-CN:
+  name: 肉类增量剂（大豆蛋白）
+  aliases:
+    - 大豆蛋白
+    - 组织化大豆蛋白
+    - 素肉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常以干燥颗粒或块状形式在粮油区或健康食品区销售，也可在网上购买。
+    - 可用煮熟的扁豆或豆腐碎代替，用于调节口感。

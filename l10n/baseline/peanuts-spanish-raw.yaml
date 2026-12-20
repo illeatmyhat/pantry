@@ -1,0 +1,39 @@
+fdc_id: 174263
+slug: peanuts-spanish-raw
+description: Peanuts, spanish, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - Spanish peanuts
+    - raw peanuts
+    - raw Spanish peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the bulk bins, baking aisle, or snack aisle; Spanish peanuts are
+      smaller and rounder than Virginia-type peanuts.
+    - "Common substitute: any raw shelled peanuts of another variety."
+ja-JP:
+  name: ピーナッツ、スパニッシュ種、生
+  aliases:
+    - 落花生（生）
+    - スパニッシュピーナッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 生のスパニッシュ種ピーナッツは輸入食材店や製菓材料店で取り扱われることがあります。
+    - 代替品として、国産の生落花生（千葉産など）がスーパーの製菓材料コーナーや農産物直売所で入手できます。
+zh-CN:
+  name: 花生，西班牙种，生
+  aliases:
+    - 生花生
+    - 小粒花生
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 生花生在超市粮油区或散装干货区均可找到，西班牙种花生粒小皮薄，适合炒制或油炸。
+    - 也可在农贸市场购买散装生花生。

@@ -1,0 +1,39 @@
+fdc_id: 172885
+slug: soup-stock-fish-home-prepared
+description: Soup, stock, fish, home-prepared
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - fish stock
+    - fish broth
+    - fish fumet
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Store-bought fish stock or broth is available in the soup/broth aisle of
+      most supermarkets as a substitute for home-prepared. Alternatively, fish
+      bouillon cubes can be found in the broth section.
+ja-JP:
+  name: スープ、出汁、魚、家庭調理
+  aliases:
+    - 魚の出汁
+    - 魚だし
+    - フィッシュストック
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 市販の魚だし（顆粒や液体タイプ）はスーパーの調味料コーナーで入手できます。昆布とかつお節の合わせ出汁で代用することも可能です。
+zh-CN:
+  name: 汤，高汤，鱼，家庭自制
+  aliases:
+    - 鱼高汤
+    - 鱼骨汤
+    - 鱼汤底
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 大型超市的调味品区可找到浓缩鱼高汤或鱼骨汤底料，也可用鱼骨自行熬制。

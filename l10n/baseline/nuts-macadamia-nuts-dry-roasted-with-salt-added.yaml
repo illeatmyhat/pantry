@@ -1,0 +1,39 @@
+fdc_id: 168598
+slug: nuts-macadamia-nuts-dry-roasted-with-salt-added
+description: Nuts, macadamia nuts, dry roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted macadamia nuts
+    - salted macadamia nuts
+    - roasted macadamias
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nuts aisle alongside almonds and cashews.
+    - Also available in bulk bins at natural food stores.
+ja-JP:
+  name: ナッツ、マカダミアナッツ、乾燥ロースト、食塩添加
+  aliases:
+    - マカダミアナッツ（塩味）
+    - ロースト マカダミア
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで袋入りが見つかります。
+    - ハワイ土産としても知られ、輸入食品コーナーにも置いてあることがあります。
+zh-CN:
+  name: 坚果，夏威夷果，干烤，加盐
+  aliases:
+    - 夏威夷果（烤盐味）
+    - 烤夏威夷果
+    - 澳洲坚果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专柜均可找到。
+    - 也常见于进口食品区或线上零食店铺。

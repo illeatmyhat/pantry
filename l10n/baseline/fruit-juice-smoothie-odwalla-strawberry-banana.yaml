@@ -1,0 +1,35 @@
+fdc_id: 168213
+slug: fruit-juice-smoothie-odwalla-strawberry-banana
+description: Fruit juice smoothie, ODWALLA, strawberry banana
+category: Fruits and Fruit Juices
+brand: ODWALLA
+en-US:
+  aliases:
+    - strawberry banana smoothie
+    - Odwalla smoothie
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look in the refrigerated juice/smoothie case, often near fresh produce or
+      dairy.
+ja-JP:
+  name: フルーツジュース・スムージー、ODWALLA、ストロベリーバナナ
+  aliases:
+    - スムージー
+    - ストロベリーバナナスムージー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - この銘柄は日本では一般的でなく、輸入品や類似のチルドスムージーで代用するとよい。
+zh-CN:
+  name: 果汁冰沙，ODWALLA，草莓香蕉味
+  aliases:
+    - 草莓香蕉冰沙
+    - 思慕雪
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 该品牌在国内不常见，可在进口超市冷藏饮料区或电商寻找类似冷藏果昔。

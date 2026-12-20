@@ -1,0 +1,39 @@
+fdc_id: 175207
+slug: chili-with-beans-canned
+description: Chili with beans, canned
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned chili with beans
+    - chili beans
+    - chili con carne with beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned goods aisle, often near canned soups or beans.
+    - Also sold in pouches; look for both beef and vegetarian varieties.
+ja-JP:
+  name: チリ（豆入り）、缶詰
+  aliases:
+    - チリビーンズ缶
+    - チリコンカン缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 豆入りのチリコンカン缶として販売されていることが多いです。
+zh-CN:
+  name: 辣椒豆罐头（含豆）
+  aliases:
+    - 辣豆罐头
+    - 墨西哥辣豆罐头
+    - chili豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型会员超市（如山姆会员店）的进口食品区可找到。
+    - 部分电商平台也有售，可在线购买。

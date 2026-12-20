@@ -1,0 +1,38 @@
+fdc_id: 173709
+slug: fish-tuna-light-canned-in-water-drained-solids-includes-foods-for-usda-s-food-distribution-program
+description: Fish, tuna, light, canned in water, drained solids (Includes foods
+  for USDA's Food Distribution Program)
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned tuna
+    - tuna in water
+    - chunk light tuna
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle alongside salmon and sardines.
+ja-JP:
+  name: 魚、マグロ、ライト、水煮缶詰、固形分のみ(USDA食料配給プログラム向け食品を含む)
+  aliases:
+    - ツナ缶
+    - ノンオイルツナ
+    - ツナ水煮
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーにオイル漬けと並んで置かれている。
+zh-CN:
+  name: 鱼、金枪鱼、淡金枪鱼、水浸罐头、沥干固形物(含美国农业部食品分配计划用食品)
+  aliases:
+    - 金枪鱼罐头
+    - 水浸金枪鱼
+    - 吞拿鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区可找到,有水浸和油浸两种。

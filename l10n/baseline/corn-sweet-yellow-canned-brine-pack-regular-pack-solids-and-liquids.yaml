@@ -1,0 +1,40 @@
+fdc_id: 170409
+slug: corn-sweet-yellow-canned-brine-pack-regular-pack-solids-and-liquids
+description: Corn, sweet, yellow, canned, brine pack, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned corn
+    - canned sweet corn
+    - yellow corn in brine
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle; look for whole kernel corn packed in
+      water and salt.
+    - Drain and rinse to reduce sodium, or use as-is when a recipe calls for
+      solids and liquid.
+ja-JP:
+  name: スイートコーン（黄）、缶詰、塩水漬け、レギュラーパック、固形分と液汁込み
+  aliases:
+    - コーンの缶詰
+    - スイートコーン缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで入手できます。塩水漬けのため、塩分が気になる場合は水洗いして使用してください。
+zh-CN:
+  name: 甜玉米（黄色）、罐装、盐水浸泡、普通装、固形物和液体
+  aliases:
+    - 罐装甜玉米
+    - 盐水玉米罐头
+    - 玉米罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与其他蔬菜罐头放在一起。
+    - 含盐水，如需低钠可沥干冲洗后使用。

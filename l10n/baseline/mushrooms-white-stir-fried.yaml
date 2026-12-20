@@ -1,0 +1,42 @@
+fdc_id: 169253
+slug: mushrooms-white-stir-fried
+description: Mushrooms, white, stir-fried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - white mushrooms
+    - button mushrooms
+    - stir-fried mushrooms
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh white (button) mushrooms in the produce section; they cook down
+      quickly in a hot pan with oil.
+    - No substitute needed — cremini or baby bella mushrooms are nearly
+      identical and interchangeable.
+ja-JP:
+  name: マッシュルーム（ホワイト）、炒め調理済み
+  aliases:
+    - マッシュルーム
+    - ホワイトマッシュルーム
+    - 炒めマッシュルーム
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のホワイトマッシュルームは野菜売り場で購入できます。
+    - ブラウンマッシュルーム（クリミニ）でも代用可能です。
+zh-CN:
+  name: 蘑菇（白色），翻炒
+  aliases:
+    - 白蘑菇
+    - 口蘑
+    - 炒蘑菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜白蘑菇在蔬菜区即可购买，用大火快炒即可还原此做法。
+    - 双孢蘑菇或口蘑均可作为替代品。

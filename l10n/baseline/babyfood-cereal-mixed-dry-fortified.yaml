@@ -1,0 +1,36 @@
+fdc_id: 170964
+slug: babyfood-cereal-mixed-dry-fortified
+description: Babyfood, cereal, mixed, dry fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby mixed cereal
+    - infant multigrain cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near jarred purees.
+    - Mix the dry flakes with breast milk, formula, or water before serving.
+ja-JP:
+  name: ベビーフード、シリアル、ミックス（混合穀物）、乾燥、栄養強化
+  aliases:
+    - 乳児用シリアル
+    - ベビーシリアル
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - 国産品は離乳食コーナーで米がゆやおかゆの素が一般的で、ミックス穀物のドライシリアルは輸入店や通販が中心です。
+zh-CN:
+  name: 婴儿食品，谷物糊，混合谷物，干粉，强化
+  aliases:
+    - 婴儿混合米粉
+    - 婴儿营养米糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区或商超婴儿食品货架可找到。
+    - 用温水、母乳或配方奶冲调成糊状后喂食。

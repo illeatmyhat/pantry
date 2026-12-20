@@ -1,0 +1,40 @@
+fdc_id: 174383
+slug: lamb-shoulder-arm-separable-lean-and-fat-trimmed-to-1-8-fat-choice-roasted
+description: Lamb, shoulder, arm, separable lean and fat, trimmed to 1/8" fat,
+  choice, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shoulder
+    - lamb arm chops
+    - lamb shoulder roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for lamb shoulder or arm chops in the fresh meat case; larger stores
+      carry it more reliably.
+    - A butcher shop can cut it to order if your supermarket lacks lamb.
+ja-JP:
+  name: ラム肉、肩肉、腕部、赤身と脂身、脂身を1/8インチに整形、チョイス等級、ロースト
+  aliases:
+    - ラム肩肉
+    - 仔羊の肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではラム肉の取り扱いが少なく、輸入食材店や精肉専門店、業務スーパーで見つかりやすい。
+    - 冷凍のラム肉で代用できる。
+zh-CN:
+  name: 羊肉、肩部、前腿、可分离的瘦肉和肥肉、修整至1/8英寸脂肪、Choice等级、烤制
+  aliases:
+    - 羊肩肉
+    - 羔羊肩肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 大型超市或清真肉摊有售羊肩肉，北方市场更常见。
+    - 可用羊腿肉替代。

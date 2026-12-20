@@ -1,0 +1,39 @@
+fdc_id: 174667
+slug: fruit-cocktail-peach-and-pineapple-and-pear-and-grape-and-cherry-canned-water-pack-solids-and-liquids
+description: Fruit cocktail, (peach and pineapple and pear and grape and
+  cherry), canned, water pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in water
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned peaches and pears.
+    - Look for "water pack" or "in water" on the label for a lower-sugar option
+      versus syrup-packed varieties.
+ja-JP:
+  name: フルーツカクテル（桃・パイナップル・洋梨・ぶどう・チェリー）、缶詰、水煮、固形分および液汁含む
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで「フルーツカクテル」または「ミックスフルーツ」として販売されています。
+    - シロップ漬けではなく水煮タイプをお求めの場合はラベルをご確認ください。
+zh-CN:
+  name: 水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃），罐装，水浸，固液混合
+  aliases:
+    - 什锦水果罐头
+    - 水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到，通常与其他水果罐头摆放在一起。
+    - 购买时注意标签上注明

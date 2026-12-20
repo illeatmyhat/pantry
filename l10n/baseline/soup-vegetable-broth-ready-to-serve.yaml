@@ -1,0 +1,42 @@
+fdc_id: 171583
+slug: soup-vegetable-broth-ready-to-serve
+description: Soup, vegetable broth, ready to serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - vegetable broth
+    - veggie broth
+    - vegetable stock
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the soup and broth aisle, usually in cartons or cans alongside
+      chicken and beef broth.
+    - Also sold in concentrated or powdered forms; the ready-to-serve variety
+      needs no dilution.
+ja-JP:
+  name: スープ、野菜ブロス、そのまま使用可能
+  aliases:
+    - 野菜ブロス
+    - ベジタブルブロス
+    - 野菜スープストック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで紙パック入りが見つかることがあります。
+    - 国内では顆粒や固形の野菜コンソメで代用できます。
+zh-CN:
+  name: 汤，蔬菜高汤，即用型
+  aliases:
+    - 蔬菜高汤
+    - 素高汤
+    - 蔬菜清汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头或调味品区可以找到利乐包或罐装蔬菜高汤。
+    - 也可用蔬菜汤块或蔬菜粉调配替代。

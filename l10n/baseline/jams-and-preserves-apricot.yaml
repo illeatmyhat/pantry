@@ -1,0 +1,40 @@
+fdc_id: 170645
+slug: jams-and-preserves-apricot
+description: Jams and preserves, apricot
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - apricot jam
+    - apricot preserves
+    - apricot spread
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the jam and jelly aisle alongside other fruit spreads.
+    - Can substitute any stone-fruit jam such as peach or plum.
+ja-JP:
+  name: ジャム・プリザーブ、アプリコット
+  aliases:
+    - アプリコットジャム
+    - あんずジャム
+    - 杏ジャム
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム売り場で販売されています。
+    - 桃やプラムのジャムで代用できます。
+zh-CN:
+  name: 果酱与蜜饯，杏
+  aliases:
+    - 杏子果酱
+    - 杏酱
+    - 杏脯酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市的果酱区可以找到。
+    - 可用桃子酱或李子酱代替。

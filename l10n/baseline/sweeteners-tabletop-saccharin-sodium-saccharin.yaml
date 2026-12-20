@@ -1,0 +1,41 @@
+fdc_id: 169072
+slug: sweeteners-tabletop-saccharin-sodium-saccharin
+description: Sweeteners, tabletop, saccharin (sodium saccharin)
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - saccharin
+    - Sweet'N Low
+    - sodium saccharin
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it near sugar and other sweeteners in the baking aisle, or sometimes
+      by the coffee and tea supplies.
+    - Common substitutes include other zero-calorie tabletop sweeteners such as
+      aspartame or sucralose packets.
+ja-JP:
+  name: 甘味料、テーブルトップ用、サッカリン（サッカリンナトリウム）
+  aliases:
+    - サッカリン
+    - 人工甘味料
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 砂糖・甘味料コーナーや製菓材料売り場で見つかることが多いです。
+    - アスパルテームやスクラロースなどの低カロリー甘味料で代用できます。
+zh-CN:
+  name: 甜味剂，桌面用，糖精（糖精钠）
+  aliases:
+    - 糖精
+    - 糖精钠
+    - 人工甜味剂
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或烘焙原料区可以找到。
+    - 可用阿斯巴甜、三氯蔗糖等其他代糖产品替代。

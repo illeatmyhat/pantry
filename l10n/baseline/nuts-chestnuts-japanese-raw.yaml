@@ -1,0 +1,38 @@
+fdc_id: 169413
+slug: nuts-chestnuts-japanese-raw
+description: Nuts, chestnuts, japanese, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - Japanese chestnuts
+    - chestnuts
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh Japanese chestnuts are available seasonally (fall) at Asian grocery
+      stores or specialty produce markets.
+    - Chinese chestnuts or European chestnuts can substitute if Japanese variety
+      is unavailable.
+ja-JP:
+  name: ナッツ類、クリ、日本栗、生
+  aliases:
+    - 栗
+    - 和栗
+    - 生栗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋（9〜11月）が旬で、スーパーの青果コーナーや農産物直売所で手に入ります。
+zh-CN:
+  name: 坚果，栗子，日本栗，生
+  aliases:
+    - 日本栗
+    - 栗子
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 日本栗在国内较为少见，可在进口超市或网购平台购买；国产板栗可作为替代品。

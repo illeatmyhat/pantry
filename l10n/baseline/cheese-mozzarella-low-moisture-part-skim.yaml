@@ -1,0 +1,40 @@
+fdc_id: 171244
+slug: cheese-mozzarella-low-moisture-part-skim
+description: Cheese, mozzarella, low moisture, part-skim
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low-moisture part-skim mozzarella
+    - part-skim mozzarella
+    - shredded mozzarella
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle, often pre-shredded or in block form.
+    - Whole-milk mozzarella can substitute but adds more fat; fresh mozzarella
+      has much higher moisture and won't behave the same way in baked dishes.
+ja-JP:
+  name: チーズ、モッツァレラ、低水分、部分脱脂
+  aliases:
+    - モッツァレラチーズ（低水分）
+    - ピザ用モッツァレラ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでシュレッドタイプまたはブロックタイプが購入できます。
+    - フレッシュモッツァレラは水分が多く、加熱調理時の仕上がりが異なるため代替には注意が必要です。
+zh-CN:
+  name: 奶酪，马苏里拉，低水分，部分脱脂
+  aliases:
+    - 低水分马苏里拉奶酪
+    - 披萨奶酪
+    - 马苏里拉芝士
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区可找到，常见有丝状或块状包装。
+    - 全脂马苏里拉可替代，但脂肪含量更高；新鲜马苏里拉水分多，烘烤效果不同，不宜直接替换。

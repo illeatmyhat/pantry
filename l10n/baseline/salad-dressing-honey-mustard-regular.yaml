@@ -1,0 +1,36 @@
+fdc_id: 171043
+slug: salad-dressing-honey-mustard-regular
+description: Salad dressing, honey mustard, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - honey mustard dressing
+    - honey mustard salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Can also be used as a dipping sauce for chicken tenders and sandwiches.
+ja-JP:
+  name: サラダドレッシング、ハニーマスタード、レギュラー
+  aliases:
+    - ハニーマスタードドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で瓶入りタイプが見つかります。
+    - ディップソースとしても使えます。
+zh-CN:
+  name: 沙拉酱，蜂蜜芥末味，普通型
+  aliases:
+    - 蜂蜜芥末沙拉酱
+    - 蜂蜜芥末酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或进口食品区可以找到瓶装产品。
+    - 也可用作鸡块或三明治的蘸酱。

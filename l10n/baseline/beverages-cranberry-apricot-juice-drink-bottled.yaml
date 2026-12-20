@@ -1,0 +1,38 @@
+fdc_id: 174142
+slug: beverages-cranberry-apricot-juice-drink-bottled
+description: Beverages, cranberry-apricot juice drink, bottled
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cranberry apricot juice drink
+    - cranberry apricot cocktail
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice aisle alongside other cranberry blends and fruit
+      cocktails.
+    - If unavailable, mixing cranberry juice with apricot nectar is a common
+      substitute.
+ja-JP:
+  name: 飲料、クランベリー・アプリコットジュースドリンク、瓶入り
+  aliases:
+    - クランベリーアプリコットジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では入手困難な場合は、クランベリージュースとアプリコットネクターを混ぜて代用できます。
+zh-CN:
+  name: 饮料，蔓越莓杏子果汁饮料，瓶装
+  aliases:
+    - 蔓越莓杏子混合果汁
+    - 小红莓杏子果汁饮料
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 可在进口超市或大型会员店的饮料区找到。
+    - 若购买不便，可用蔓越莓汁与杏子汁（杏子花蜜）自行混合代替。

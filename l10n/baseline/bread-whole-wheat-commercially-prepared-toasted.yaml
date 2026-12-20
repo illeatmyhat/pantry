@@ -1,0 +1,39 @@
+fdc_id: 172689
+slug: bread-whole-wheat-commercially-prepared-toasted
+description: Bread, whole-wheat, commercially prepared, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat toast
+    - whole wheat bread
+    - whole grain bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other sliced sandwich breads.
+    - Whole wheat and whole grain labels are used interchangeably; look for
+      '100% whole wheat' for the closest match.
+ja-JP:
+  name: パン、全粒粉、市販品、トースト済み
+  aliases:
+    - 全粒粉食パン
+    - ホールウィートパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで販売されている食パンを購入し、トーストして使用します。
+    - 全粒粉100%のものは品揃えが限られる場合があり、輸入食品店や自然食品店でも取り扱いがあります。
+zh-CN:
+  name: 面包，全麦，市售，烤制
+  aliases:
+    - 全麦吐司
+    - 全麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区或面包货架上通常有售，部分门店也可在进口食品区找到全麦切片面包。
+    - 如找不到100%全麦品种，可用含全麦成分的杂粮面包代替。

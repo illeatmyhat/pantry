@@ -1,0 +1,38 @@
+fdc_id: 171443
+slug: mayonnaise-reduced-fat-with-olive-oil
+description: Mayonnaise, reduced fat, with olive oil
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light mayo with olive oil
+    - reduced fat olive oil mayonnaise
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near regular mayonnaise in the condiments aisle.
+    - A full-fat olive oil mayonnaise can substitute if fat content is not a
+      concern.
+ja-JP:
+  name: マヨネーズ、低脂肪、オリーブオイル使用
+  aliases:
+    - カロリーオフマヨネーズ
+    - ライトマヨネーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - オリーブオイル使用の低脂肪マヨネーズは輸入食品店やオンラインで入手可能です。
+    - 国産の低カロリーマヨネーズで代用できる場合があります。
+zh-CN:
+  name: 蛋黄酱，低脂，含橄榄油
+  aliases:
+    - 低脂橄榄油蛋黄酱
+    - 轻怡蛋黄酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类低脂橄榄油蛋黄酱在进口超市或跨境电商平台较易找到。
+    - 可用普通低脂蛋黄酱代替。

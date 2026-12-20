@@ -1,0 +1,38 @@
+fdc_id: 170438
+slug: potatoes-boiled-cooked-in-skin-flesh-without-salt
+description: Potatoes, boiled, cooked in skin, flesh, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled potatoes
+    - skin-on boiled potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy any thin-skinned variety such as Yukon Gold or red potatoes; boil them
+      in their skins and peel before serving if desired.
+    - Russets work too but their skin can toughen during boiling.
+ja-JP:
+  name: ジャガイモ、茹で、皮付きで加熱、果肉のみ、塩なし
+  aliases:
+    - ゆでじゃがいも
+    - ボイルポテト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで男爵やメークインなどが手軽に入手できます。
+    - 皮付きのまま茹でることで風味と栄養素が保たれます。
+zh-CN:
+  name: 马铃薯，水煮，带皮烹饪，薯肉，不加盐
+  aliases:
+    - 水煮土豆
+    - 煮马铃薯
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，黄皮或红皮品种口感较好。
+    - 带皮煮可以更好地保留营养和风味，煮熟后再去皮即可。

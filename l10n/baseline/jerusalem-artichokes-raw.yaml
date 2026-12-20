@@ -1,0 +1,40 @@
+fdc_id: 169236
+slug: jerusalem-artichokes-raw
+description: Jerusalem-artichokes, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sunchoke
+    - Jerusalem artichoke
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for them in the produce section, often near specialty root vegetables
+      or tubers.
+    - They resemble knobby ginger root; can substitute for water chestnuts or
+      jicama in many dishes.
+ja-JP:
+  name: キクイモ、生
+  aliases:
+    - 菊芋
+    - キクイモ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場や道の駅などで秋から冬にかけて入手できます。
+    - 見つからない場合は自然食品店やネット通販でも購入可能です。
+zh-CN:
+  name: 菊芋，生
+  aliases:
+    - 菊芋
+    - 洋姜
+    - 鬼子姜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区或农贸市场可以找到，秋冬季节较为常见。
+    - 口感脆爽，可替代荸荠或莴笋使用。

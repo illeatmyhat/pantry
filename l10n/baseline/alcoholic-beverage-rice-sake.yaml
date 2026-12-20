@@ -1,0 +1,39 @@
+fdc_id: 167723
+slug: alcoholic-beverage-rice-sake
+description: Alcoholic beverage, rice (sake)
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sake
+    - rice wine
+    - nihonshu
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer and wine aisle or international section of most
+      supermarkets; larger selections at liquor stores.
+    - Dry sake can substitute in recipes calling for rice wine or dry sherry.
+ja-JP:
+  name: アルコール飲料、米（日本酒）
+  aliases:
+    - 日本酒
+    - 清酒
+    - お酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーや酒屋の酒類コーナーで広く販売されています。
+zh-CN:
+  name: 酒精饮料，米酒（清酒）
+  aliases:
+    - 日本清酒
+    - 清酒
+    - sake
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市的进口酒区或酒类专柜一般有售，品种更丰富的可在进口商品超市或线上购买。

@@ -1,0 +1,39 @@
+fdc_id: 168185
+slug: peach-nectar-canned-with-added-ascorbic-acid
+description: Peach nectar, canned, with added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - peach nectar
+    - canned peach nectar
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice aisle near other canned or bottled fruit nectars.
+    - If unavailable, blended peach juice or apricot nectar can substitute in
+      most recipes.
+ja-JP:
+  name: 桃ネクター、缶入り、アスコルビン酸添加
+  aliases:
+    - ピーチネクター
+    - 桃ジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの果汁飲料コーナーで缶入りまたはペットボトル入りのネクター類を探してください。
+    - 見つからない場合は杏ネクターや桃果汁飲料で代用できます。
+zh-CN:
+  name: 桃子花蜜饮料，罐装，添加抗坏血酸
+  aliases:
+    - 桃汁
+    - 水蜜桃果汁饮料
+    - 桃子nectar
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁货架上可以找到罐装桃汁饮料。
+    - 若不易购得，可用杏子汁或桃子果汁饮料代替。

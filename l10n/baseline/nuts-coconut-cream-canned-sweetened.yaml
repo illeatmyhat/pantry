@@ -1,0 +1,41 @@
+fdc_id: 170171
+slug: nuts-coconut-cream-canned-sweetened
+description: Nuts, coconut cream, canned, sweetened
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sweetened coconut cream
+    - canned coconut cream
+    - cream of coconut
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Look for it in the international or baking aisle, often labeled 'cream of
+      coconut' (a sweetened product distinct from unsweetened coconut cream).
+    - Common in tropical cocktails and desserts; not interchangeable with
+      unsweetened coconut cream or coconut milk.
+ja-JP:
+  name: ナッツ類、ココナッツクリーム、缶詰、加糖
+  aliases:
+    - 加糖ココナッツクリーム
+    - クリームオブココナッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーの輸入食品コーナーで見つかることが多いです。
+    - 無糖のココナッツクリームとは別物なので、購入時にラベルをご確認ください。
+zh-CN:
+  name: 坚果，椰子奶油，罐装，加糖
+  aliases:
+    - 加糖椰浆
+    - 甜椰奶油
+    - 椰子奶油罐头
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 通常在大型超市的进口食品区或东南亚食品货架上可以找到。
+    - 注意区分加糖椰浆与无糖椰浆，两者不可直接替换。

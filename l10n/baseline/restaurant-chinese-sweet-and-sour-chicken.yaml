@@ -1,0 +1,28 @@
+fdc_id: 168081
+slug: restaurant-chinese-sweet-and-sour-chicken
+description: Restaurant, Chinese, sweet and sour chicken
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - sweet and sour chicken
+  errand: null
+  notes:
+    - This is a restaurant menu item, typically ordered from a Chinese takeout
+      or sit-down restaurant.
+ja-JP:
+  name: レストラン、中華料理、酢豚風チキン（甘酢あんかけ鶏肉）
+  aliases:
+    - 酢鶏
+    - 甘酢あんかけ鶏肉
+  errand: null
+  notes:
+    - 中華料理店やテイクアウトで注文するメニューです。
+zh-CN:
+  name: 餐厅、中餐、咕咾鸡（糖醋鸡）
+  aliases:
+    - 咕咾鸡
+    - 糖醋鸡
+  errand: null
+  notes:
+    - 这是餐厅菜品，通常在中餐馆或外卖点单。

@@ -1,0 +1,39 @@
+fdc_id: 169621
+slug: flan-caramel-custard-dry-mix-prepared-with-2-percent-milk
+description: Flan, caramel custard, dry mix, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - caramel flan
+    - flan mix
+    - caramel custard
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for dry flan mix packets in the baking or international aisle; many
+      stores stock them near pudding and gelatin mixes.
+    - Prepared with 2% milk as directed; whole milk will yield a richer result.
+ja-JP:
+  name: フラン（カラメルカスタード）、粉末ミックス、低脂肪乳（乳脂肪2%）で調理済み
+  aliases:
+    - カスタードプリンの素
+    - フランミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やラテン系食材店で粉末ミックスが見つかることがあります。
+    - 日本では市販のプリンミックスで代用することも可能です。
+zh-CN:
+  name: 焦糖布丁（卡仕达布丁），干粉预拌粉，用2%脂肪牛奶调制
+  aliases:
+    - 焦糖布丁粉
+    - 法兰布丁粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买焦糖布丁预拌粉。
+    - 国内可用普通布丁粉或自制焦糖卡仕达替代。

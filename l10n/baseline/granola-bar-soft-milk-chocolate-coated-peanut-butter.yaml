@@ -1,0 +1,41 @@
+fdc_id: 168095
+slug: granola-bar-soft-milk-chocolate-coated-peanut-butter
+description: Granola bar, soft, milk chocolate coated, peanut butter
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - peanut butter granola bar
+    - chocolate-covered granola bar
+    - soft granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack bar or granola bar aisle of any supermarket.
+    - Common substitutes include chewy peanut butter granola bars without the
+      chocolate coating.
+ja-JP:
+  name: グラノーラバー、ソフト、ミルクチョコレートコーティング、ピーナッツバター味
+  aliases:
+    - グラノーラバー
+    - チョコがけグラノーラバー
+    - ピーナッツバターグラノーラ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で見つかることが多いです。
+    - 輸入菓子コーナーに置いてある場合もあります。
+zh-CN:
+  name: 格兰诺拉棒，软质，牛奶巧克力涂层，花生酱味
+  aliases:
+    - 花生酱巧克力燕麦棒
+    - 软质格兰诺拉棒
+    - 燕麦能量棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或进口食品区可以找到。
+    - 也可在线上平台购买进口品牌产品。

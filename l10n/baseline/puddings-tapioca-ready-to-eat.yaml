@@ -1,0 +1,40 @@
+fdc_id: 169614
+slug: puddings-tapioca-ready-to-eat
+description: Puddings, tapioca, ready-to-eat
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - tapioca pudding
+    - ready-to-eat tapioca
+    - tapioca snack cup
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or shelf-stable pudding aisle alongside gelatin and
+      other single-serve pudding cups.
+    - Refrigerated versions may also appear in the dairy section.
+ja-JP:
+  name: プディング、タピオカ、そのまま食べられるタイプ
+  aliases:
+    - タピオカプリン
+    - タピオカプディング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本ではタピオカドリンク用の素材は一般的ですが、欧米式のタピオカプディング（カップ入り）は輸入食品店や大型スーパーのインターナショナルコーナーで見つかることがあります。
+    - 見つからない場合はタピオカパールと牛乳・砂糖で手作りするのが一般的です。
+zh-CN:
+  name: 布丁，木薯珍珠，即食
+  aliases:
+    - 即食木薯布丁
+    - 木薯珍珠布丁
+    - 珍珠布丁杯
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或常温布丁货架上可以找到，通常以小杯装形式出售。
+    - 部分大型超市的进口食品区也可能有售。

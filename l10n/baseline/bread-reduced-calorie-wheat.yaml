@@ -1,0 +1,41 @@
+fdc_id: 174921
+slug: bread-reduced-calorie-wheat
+description: Bread, reduced-calorie, wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - light wheat bread
+    - low-calorie wheat bread
+    - diet wheat bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside regular sliced bread; often labeled
+      'light' with smaller or thinner slices.
+    - Regular whole wheat bread is an easy substitute if calorie reduction isn't
+      a priority.
+ja-JP:
+  name: パン、カロリー控えめ、小麦
+  aliases:
+    - ライト食パン
+    - 低カロリー小麦パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで「ライト」や「カロリーオフ」と表示された食パンを探してください。
+    - 日本では低カロリーパンの種類が少ない場合があります。通常の全粒粉パンで代用できます。
+zh-CN:
+  name: 面包，减卡路里，小麦
+  aliases:
+    - 低卡小麦面包
+    - 轻食麦片面包
+    - 减脂面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在大型超市的面包区寻找标注
+    - 若找不到低卡款，可用全麦面包代替。

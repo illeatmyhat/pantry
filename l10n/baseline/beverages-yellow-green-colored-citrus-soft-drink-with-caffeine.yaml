@@ -1,0 +1,39 @@
+fdc_id: 174828
+slug: beverages-yellow-green-colored-citrus-soft-drink-with-caffeine
+description: Beverages, yellow green colored citrus soft drink with caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - citrus soda
+    - yellow-green citrus soft drink
+    - caffeinated citrus soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside other soft drinks; common examples
+      include Mountain Dew-style beverages.
+    - Available in cans, bottles, and multipacks.
+ja-JP:
+  name: 飲料、黄緑色着色柑橘系ソフトドリンク（カフェイン入り）
+  aliases:
+    - シトラスソーダ
+    - 炭酸飲料（柑橘系）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料コーナーの炭酸飲料売り場で購入できます。
+    - マウンテンデュー系の黄緑色柑橘フレーバーソーダに相当します。
+zh-CN:
+  name: 饮料，黄绿色柑橘风味含咖啡因软饮料
+  aliases:
+    - 柑橘味碳酸饮料
+    - 含咖啡因柠檬味汽水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的碳酸饮料货架上可以找到此类产品。
+    - 国内常见类似产品为柑橘风味含气饮料。

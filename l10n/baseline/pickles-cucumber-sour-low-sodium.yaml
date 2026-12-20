@@ -1,0 +1,39 @@
+fdc_id: 168562
+slug: pickles-cucumber-sour-low-sodium
+description: Pickles, cucumber, sour, low sodium
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sour pickles
+    - low sodium sour pickles
+    - low-salt pickles
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look in the condiment or pickle aisle; low-sodium sour pickles may have a
+      limited selection — check refrigerated deli sections too.
+    - Regular sour pickles can substitute if sodium isn't a concern.
+ja-JP:
+  name: ピクルス、きゅうり、サワー（低ナトリウム）
+  aliases:
+    - サワーピクルス
+    - 低塩きゅうりピクルス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることが多いです。
+    - 低ナトリウムタイプは国内スーパーではほぼ見かけないため、通常のサワーピクルスで代用することもできます。
+zh-CN:
+  name: 腌黄瓜，酸味，低钠
+  aliases:
+    - 酸黄瓜（低盐）
+    - 低钠酸腌黄瓜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低钠版酸黄瓜在国内超市较难找到，可在进口超市或跨境电商平台购买。
+    - 普通酸黄瓜可作为替代，但注意钠含量较高。

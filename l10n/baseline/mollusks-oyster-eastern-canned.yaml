@@ -1,0 +1,35 @@
+fdc_id: 171981
+slug: mollusks-oyster-eastern-canned
+description: Mollusks, oyster, eastern, canned
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned oysters
+    - smoked oysters
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned seafood aisle near tuna and clams.
+ja-JP:
+  name: 貝類、カキ（イースタンオイスター）、缶詰
+  aliases:
+    - カキの缶詰
+    - オイスター缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰のツナやアサリの近くにあります。
+    - 取り扱いがない場合は生牡蠣で代用できます。
+zh-CN:
+  name: 软体动物、牡蛎、东方牡蛎、罐头
+  aliases:
+    - 牡蛎罐头
+    - 生蚝罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头水产区，靠近金枪鱼和蛤蜊罐头。

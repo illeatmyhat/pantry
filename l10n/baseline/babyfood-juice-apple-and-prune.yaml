@@ -1,0 +1,32 @@
+fdc_id: 171353
+slug: babyfood-juice-apple-and-prune
+description: Babyfood, juice, apple and prune
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - apple prune baby juice
+    - baby apple-prune juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other infant juices and purees.
+ja-JP:
+  name: ベビーフード、ジュース、りんご・プルーン
+  aliases:
+    - ベビー用りんごプルーンジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、果汁、苹果和西梅
+  aliases:
+    - 婴儿苹果西梅汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可以找到。

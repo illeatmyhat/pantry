@@ -1,0 +1,40 @@
+fdc_id: 170400
+slug: celeriac-raw
+description: Celeriac, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - celery root
+    - turnip-rooted celery
+    - knob celery
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at farmers markets, natural food stores, or well-stocked
+      supermarkets in autumn and winter — not all mainstream grocers carry it.
+    - Kohlrabi or parsley root can substitute in some recipes.
+ja-JP:
+  name: セロリアック、生
+  aliases:
+    - セロリルート
+    - 根セロリ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや百貨店の食品売り場で取り扱いがあることがあります。
+    - 見つからない場合はカブや根パセリで代用できることがあります。
+zh-CN:
+  name: 块根芹，生
+  aliases:
+    - 根芹菜
+    - 芹菜根
+    - 球茎芹
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 在普通超市较难找到，可前往进口食品超市或大型生鲜市场寻找。
+    - 烹饪中可用普通芹菜茎或芜菁部分替代。

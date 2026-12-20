@@ -1,0 +1,40 @@
+fdc_id: 171671
+slug: cereals-corn-grits-white-regular-and-quick-enriched-cooked-with-water-with-salt
+description: Cereals, corn grits, white, regular and quick, enriched, cooked
+  with water, with salt
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - grits
+    - white grits
+    - hominy grits
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Look for dry grits in the cereal or hot cereal aisle; the cooked form is
+      prepared at home from the dry product.
+    - Quick and regular grits are widely available; stone-ground or instant
+      varieties may also be nearby.
+ja-JP:
+  name: コーングリッツ、白、レギュラーおよびクイック、強化、塩入り水で調理済み
+  aliases:
+    - グリッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥グリッツを探すと良いでしょう。
+    - ポレンタ（コーングリッツと類似）がイタリア食材店で代替品として入手できる場合があります。
+zh-CN:
+  name: 玉米糁，白色，普通及快熟型，强化，加盐水煮熟
+  aliases:
+    - 玉米糁
+    - 玉米碎
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口食品超市或跨境电商平台购买干燥玉米糁。
+    - 粗玉米粉（波伦塔粉）可在部分大型超市的进口食品区找到，可作为替代品。

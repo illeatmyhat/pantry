@@ -1,0 +1,39 @@
+fdc_id: 175055
+slug: cake-yellow-unenriched-dry-mix
+description: Cake, yellow, unenriched, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - yellow cake mix
+    - vanilla cake mix
+    - butter cake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other boxed cake mixes.
+    - Unenriched means no added vitamins/minerals; most store brands are
+      enriched, so check the label if this matters.
+ja-JP:
+  name: ケーキ、イエロー、非強化、ドライミックス
+  aliases:
+    - イエローケーキミックス
+    - バターケーキミックス
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店で取り扱いがある場合があります。
+    - 日本では強化タイプのケーキミックスが主流のため、非強化品はオンラインでの購入が確実です。
+zh-CN:
+  name: 蛋糕，黄色，未强化，干混合粉
+  aliases:
+    - 黄色蛋糕预拌粉
+    - 黄蛋糕混合粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 在超市烘焙原料区可找到各类蛋糕预拌粉。
+    - 未强化即不添加维生素矿物质，购买时注意查看配料表。

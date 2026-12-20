@@ -1,0 +1,39 @@
+fdc_id: 168831
+slug: puddings-lemon-dry-mix-regular
+description: Puddings, lemon, dry mix, regular
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - lemon pudding mix
+    - lemon pudding powder
+    - dry lemon pudding
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry pudding and gelatin mixes.
+    - Both instant and cook-and-serve (regular) varieties are available; this is
+      the cook-and-serve type.
+ja-JP:
+  name: プディング、レモン、粉末ミックス、レギュラー（加熱調理タイプ）
+  aliases:
+    - レモンプリンミックス
+    - レモンプディングの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食料品店やオンラインショップで取り扱いがあります。
+    - 日本ではプリンミックス（森永など）が代替品として使えますが、レモン風味の粉末タイプは限られます。
+zh-CN:
+  name: 布丁粉，柠檬味，干混合粉，普通型（需加热调制）
+  aliases:
+    - 柠檬布丁粉
+    - 柠檬布丁预混粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 国内大型超市烘焙区偶有销售，进口超市或网购更容易找到。
+    - 可用国产果冻粉或慕斯粉代替，但风味略有差异。

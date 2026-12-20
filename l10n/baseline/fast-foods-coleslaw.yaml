@@ -1,0 +1,29 @@
+fdc_id: 170300
+slug: fast-foods-coleslaw
+description: Fast foods, coleslaw
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - coleslaw
+    - cole slaw
+  errand: null
+  notes:
+    - This is a fast-food menu side; the deli counter or refrigerated salads
+      section sells equivalent prepared coleslaw, or make it from shredded
+      cabbage and dressing.
+ja-JP:
+  name: ファストフード、コールスロー
+  aliases:
+    - コールスロー
+  errand: null
+  notes:
+    - ファストフード店のサイドメニューです。デリの惣菜コーナーで類似のコールスローが、千切りキャベツとドレッシングで手作りも可能です。
+zh-CN:
+  name: 快餐、凉拌卷心菜丝（科尔斯劳）
+  aliases:
+    - 凉拌卷心菜
+    - 卷心菜沙拉
+  errand: null
+  notes:
+    - 这是快餐店配菜；超市熟食区有类似的现成凉拌菜，也可用卷心菜丝加沙拉酱自制。

@@ -1,0 +1,28 @@
+fdc_id: 167659
+slug: restaurant-latino-chicken-and-rice-entree-prepared
+description: Restaurant, Latino, chicken and rice, entree, prepared
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - arroz con pollo
+    - chicken and rice plate
+  errand: null
+  notes:
+    - This is a prepared restaurant entree, not a retail product.
+ja-JP:
+  name: レストラン、ラテン系、チキンとライス、メイン料理、調理済み
+  aliases:
+    - アロス・コン・ポージョ
+    - チキンライス（ラテン系）
+  errand: null
+  notes:
+    - レストランの調理済みメイン料理であり、小売販売されていません。
+zh-CN:
+  name: 餐厅、拉美风味、鸡肉饭、主菜、即食
+  aliases:
+    - 鸡肉焖饭
+    - 拉美风味鸡肉饭
+  errand: null
+  notes:
+    - 这是餐厅现做的主菜，并非零售商品。

@@ -1,0 +1,39 @@
+fdc_id: 174099
+slug: bread-gluten-free-white-made-with-potato-extract-rice-starch-and-rice-flour
+description: Bread, gluten-free, white, made with potato extract, rice starch,
+  and rice flour
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free white bread
+    - GF white bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the gluten-free or health food aisle of most major supermarkets,
+      often near or in the bread section.
+    - Regular white bread can substitute if gluten tolerance is not a concern.
+ja-JP:
+  name: パン、グルテンフリー、白パン、ポテトエキス・米デンプン・米粉使用
+  aliases:
+    - グルテンフリー食パン
+    - グルテンフリー白パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大型スーパーの健康食品コーナーやパン売り場のグルテンフリー専用棚に置かれていることが多いです。
+    - セリアック病や小麦アレルギーがない場合は、通常の食パンで代用できます。
+zh-CN:
+  name: 面包，无麸质，白面包，以土豆提取物、大米淀粉和大米粉制成
+  aliases:
+    - 无麸质白面包
+    - 无谷蛋白白面包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型超市较少见，建议前往进口超市或通过跨境电商购买。
+    - 对麸质不敏感者可用普通白面包代替。

@@ -1,0 +1,41 @@
+fdc_id: 174141
+slug: alcoholic-beverage-malt-beer-hard-lemonade
+description: Alcoholic beverage, malt beer, hard lemonade
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - hard lemonade
+    - malt hard lemonade
+    - spiked lemonade
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer and malt beverage aisle or refrigerated alcohol section
+      of most supermarkets and liquor stores.
+    - Mike's Hard Lemonade is the most widely recognized example, but many
+      brands are available.
+ja-JP:
+  name: アルコール飲料、モルトビール、ハードレモネード
+  aliases:
+    - ハードレモネード
+    - アルコールレモネード
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入食品店やコスコなどの会員制スーパーで取り扱いがある場合があります。
+    - 国内では缶チューハイ（レモン味）が近い代替品として広く販売されています。
+zh-CN:
+  name: 酒精饮料、麦芽啤酒、硬柠檬水
+  aliases:
+    - 硬柠檬水
+    - 含酒精柠檬饮料
+    - 麦芽柠檬酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 国内大型超市较少见，可在进口超市或跨境电商平台购买。
+    - 国产柠檬味预调鸡尾酒（如RIO）可作为替代品，在普通超市有售。

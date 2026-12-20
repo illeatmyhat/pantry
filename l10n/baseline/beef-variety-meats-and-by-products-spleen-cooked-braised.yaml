@@ -1,0 +1,35 @@
+fdc_id: 170597
+slug: beef-variety-meats-and-by-products-spleen-cooked-braised
+description: Beef, variety meats and by-products, spleen, cooked, braised
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef spleen
+    - ox spleen
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked; ask a butcher or look at Hispanic, halal, or ethnic
+      markets that sell offal.
+ja-JP:
+  name: 牛肉、内臓類および副生物、脾臓（ひぞう）、調理済み、蒸し煮
+  aliases:
+    - 牛の脾臓
+    - 牛のスペレダ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わない。精肉専門店やホルモンを扱う店、業務系の食肉店で取り寄せが必要。
+zh-CN:
+  name: 牛肉，杂碎及副产品，脾，熟，焖
+  aliases:
+    - 牛脾
+    - 牛横脷
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可到菜市场的牛杂摊或专门卖下水的肉档询问。

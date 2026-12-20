@@ -1,0 +1,31 @@
+fdc_id: 169026
+slug: restaurant-family-style-coleslaw
+description: Restaurant, family style, coleslaw
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - coleslaw
+    - cole slaw
+  errand: null
+  notes:
+    - This is a restaurant menu item.
+    - For store-bought coleslaw, check the deli or produce section for prepared
+      salads.
+ja-JP:
+  name: レストラン、ファミリースタイル、コールスロー
+  aliases:
+    - コールスロー
+  errand: null
+  notes:
+    - これはレストランのメニュー品です。
+    - 市販品ならスーパーの惣菜コーナーで似たサラダが手に入ります。
+zh-CN:
+  name: 餐厅，家庭式，凉拌卷心菜（科尔斯劳）
+  aliases:
+    - 凉拌卷心菜
+    - 卷心菜沙拉
+  errand: null
+  notes:
+    - 这是餐厅菜品。
+    - 若想购买成品，可在超市熟食或沙拉区找到类似产品。

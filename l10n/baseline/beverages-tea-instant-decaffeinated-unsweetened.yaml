@@ -1,0 +1,42 @@
+fdc_id: 174872
+slug: beverages-tea-instant-decaffeinated-unsweetened
+description: Beverages, tea, instant, decaffeinated, unsweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant decaf tea
+    - decaffeinated instant tea
+    - unsweetened instant decaf tea
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Usually found in the coffee and tea aisle near other instant teas and
+      drink mixes.
+    - Look for it in powder or granule form; steep in hot or cold water with no
+      sugar added.
+ja-JP:
+  name: 飲料、紅茶・緑茶、インスタント、デカフェ（カフェイン抜き）、無糖
+  aliases:
+    - インスタントデカフェティー
+    - カフェインレスインスタント茶
+    - 無糖デカフェティー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インスタントデカフェティーは国内スーパーではほぼ扱いがなく、輸入食品店やオンラインでの購入が現実的です。
+    - カフェインレスの緑茶ティーバッグ（粉末タイプ）が代替として使える場合があります。
+zh-CN:
+  name: 饮料、茶、速溶、脱咖啡因、无糖
+  aliases:
+    - 速溶脱咖啡因茶
+    - 无咖啡因速溶茶
+    - 脱咖啡因即溶茶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，建议在进口超市或跨境电商平台购买。
+    - 无糖速溶绿茶粉在部分大型超市有售，可作为替代选择。

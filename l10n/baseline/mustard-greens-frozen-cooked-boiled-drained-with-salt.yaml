@@ -1,0 +1,37 @@
+fdc_id: 170504
+slug: mustard-greens-frozen-cooked-boiled-drained-with-salt
+description: Mustard greens, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen mustard greens
+    - boiled mustard greens
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find frozen mustard greens in the frozen vegetables aisle; thaw and drain
+      before use as described.
+    - Fresh mustard greens can be substituted by blanching and salting yourself.
+ja-JP:
+  name: カラシナ、冷凍、加熱済み、ゆで、水切り済み、塩あり
+  aliases:
+    - からし菜（冷凍）
+    - マスタードグリーン
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やアジア系スーパーの冷凍野菜コーナーで取り扱いがある場合があります。
+    - 代替品として、生のからし菜や小松菜を塩ゆでして水切りしたものが使えます。
+zh-CN:
+  name: 芥菜，冷冻，熟制，水煮，沥干，加盐
+  aliases:
+    - 冷冻芥菜
+    - 芥菜（熟冻）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 大型超市冷冻蔬菜区一般有售，也可用新鲜芥菜焯水后代替。

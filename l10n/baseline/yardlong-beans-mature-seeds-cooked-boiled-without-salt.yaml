@@ -1,0 +1,37 @@
+fdc_id: 174282
+slug: yardlong-beans-mature-seeds-cooked-boiled-without-salt
+description: Yardlong beans, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - yard-long bean seeds
+    - asparagus bean seeds
+    - Chinese long bean seeds
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for dried yardlong bean seeds at Asian grocery stores or well-stocked
+      Latin markets. Black-eyed peas are a reasonable substitute in most
+      recipes.
+ja-JP:
+  name: ささげ（じゅうろく豆）、完熟種子、調理済み、塩なしで茹でたもの
+  aliases:
+    - ささげ豆
+    - じゅうろく豆
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 乾燥ささげ豆はアジア系食材店や輸入食材店で見つかることがあります。あずきや黒目豆で代用可能です。
+zh-CN:
+  name: 豇豆，成熟种子，煮熟，无盐水煮
+  aliases:
+    - 豇豆
+    - 饭豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干豇豆在超市杂粮区或农贸市场均可购得，也可在网上购买。红豆或绿豆可作为替代品。

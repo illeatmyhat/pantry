@@ -1,0 +1,39 @@
+fdc_id: 171590
+slug: gravy-instant-turkey-dry
+description: Gravy, instant turkey, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - instant turkey gravy mix
+    - turkey gravy packet
+    - dry turkey gravy mix
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments or dry soup/sauce aisle near other gravy mixes
+      and seasoning packets.
+    - Just add water or drippings per package directions.
+ja-JP:
+  name: グレービー、インスタントターキー、乾燥
+  aliases:
+    - ターキーグレービーミックス
+    - インスタントグレービー（七面鳥）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やインターナショナルスーパーの洋食ソースコーナーで見つかることがあります。
+    - 見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 速溶火鸡肉汁粉（干燥）
+  aliases:
+    - 火鸡肉汁调味粉
+    - 速溶火鸡汁粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或会员制商店的西式调味品区可以找到。
+    - 也可通过跨境电商平台购买。

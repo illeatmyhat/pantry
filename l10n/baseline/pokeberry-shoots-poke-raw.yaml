@@ -1,0 +1,31 @@
+fdc_id: 170432
+slug: pokeberry-shoots-poke-raw
+description: Pokeberry shoots, (poke), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - poke shoots
+    - pokeweed shoots
+    - poke sallet
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely sold commercially; usually foraged in the wild or grown by home
+      gardeners. Handle with care — roots and mature parts are toxic; only young
+      shoots are edible when properly prepared.
+ja-JP:
+  name: ヨウシュヤマゴボウの新芽（ポーク）、生
+  aliases: []
+  errand: null
+  notes:
+    - 日本では一般に流通しておらず、店舗での購入は困難です。植物全体に毒性があるため、取り扱いには注意が必要です。
+zh-CN:
+  name: 美洲商陆嫩芽（垂序商陆），生
+  aliases:
+    - 商陆芽
+    - 野商陆苗
+  errand: null
+  notes:
+    - 在中国大陆市场极少见到销售，通常为野外采集。该植物有毒，仅嫩芽经正确处理后方可食用，请谨慎对待。

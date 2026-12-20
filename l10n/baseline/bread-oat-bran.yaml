@@ -1,0 +1,37 @@
+fdc_id: 172676
+slug: bread-oat-bran
+description: Bread, oat bran
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oat bran bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle alongside whole grain and multigrain loaves.
+    - If unavailable, any high-fiber whole grain bread makes a reasonable
+      substitute.
+ja-JP:
+  name: パン、オートブランパン
+  aliases:
+    - オートブラン食パン
+    - ふすまパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで全粒粉パンや食物繊維系パンの近くに置かれていることが多いです。
+    - 見つからない場合は全粒粉食パンで代用できます。
+zh-CN:
+  name: 面包，燕麦麸皮面包
+  aliases:
+    - 燕麦麸面包
+    - 麦麸面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在超市烘焙区或面包货架的杂粮面包区域找到。
+    - 若购买不到，可用全麦面包代替。

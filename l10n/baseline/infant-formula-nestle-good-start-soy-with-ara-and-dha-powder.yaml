@@ -1,0 +1,37 @@
+fdc_id: 172316
+slug: infant-formula-nestle-good-start-soy-with-ara-and-dha-powder
+description: Infant formula, NESTLE, GOOD START SOY, with ARA and DHA, powder
+category: Baby Foods
+brand: NESTLE
+en-US:
+  aliases:
+    - soy baby formula
+    - Good Start Soy formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other infant formulas.
+    - Soy-based formula is an option for milk-protein-sensitive infants.
+ja-JP:
+  name: 乳児用調製粉乳、ネスレ、グッドスタート ソイ、ARA・DHA配合、粉末
+  aliases:
+    - 大豆乳児用ミルク
+    - ソイベースの粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆ベースの輸入粉ミルクは国内の店頭ではほぼ扱いがなく、通販が現実的です。
+    - 国内で一般的なのは牛乳ベースの粉ミルクです。
+zh-CN:
+  name: 婴儿配方奶粉、雀巢、Good Start Soy（大豆基）、添加ARA和DHA、粉状
+  aliases:
+    - 雀巢大豆配方奶粉
+    - 豆基婴儿奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这款进口大豆基配方奶粉一般需通过跨境电商购买。
+    - 适合对牛奶蛋白敏感的婴儿，可咨询医生后选用。

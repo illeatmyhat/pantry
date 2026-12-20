@@ -1,0 +1,39 @@
+fdc_id: 174063
+slug: soup-clam-chowder-new-england-reduced-sodium-canned-ready-to-serve
+description: Soup, clam chowder, new england, reduced sodium, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - New England clam chowder
+    - clam chowder
+    - canned clam chowder
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it in the canned soups aisle alongside regular clam chowder; the
+      reduced-sodium version may have fewer options than the standard variety.
+    - If you can't find reduced-sodium, standard canned clam chowder is a common
+      substitute — just watch the salt when seasoning.
+ja-JP:
+  name: スープ、クラムチャウダー、ニューイングランド風、減塩、缶詰、調理済み即食
+  aliases:
+    - クラムチャウダー缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品を扱うスーパーや輸入食料品店の缶詰コーナーで見つかることがあります。
+    - 国内では一般的な商品ではないため、オンラインショップでの購入も選択肢の一つです。
+zh-CN:
+  name: 汤，蛤蜊浓汤，新英格兰风味，低钠，罐装，即食
+  aliases:
+    - 新英格兰蛤蜊浓汤罐头
+    - 忌廉蛤蜊汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的进口罐头区寻找。
+    - 国内普通超市较少见，也可通过跨境电商购买。

@@ -1,0 +1,35 @@
+fdc_id: 173918
+slug: cereals-ready-to-eat-post-shredded-wheat-lightly-frosted-spoon-size
+description: Cereals ready-to-eat, POST, Shredded Wheat, lightly frosted, spoon-size
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - frosted shredded wheat
+    - frosted mini-wheats
+    - spoon-size frosted wheat
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: そのまま食べられるシリアル、POST、シュレッデッドウィート、軽く砂糖がけ、スプーンサイズ
+  aliases:
+    - フロスト小麦シリアル
+    - シュレッドウィート
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで入手しやすい。
+zh-CN:
+  name: 即食谷物，POST，碎麦丝，轻微糖霜，勺状小块
+  aliases:
+    - 糖霜碎麦
+    - 小麦谷物片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口品牌，建议通过跨境电商或进口超市购买。

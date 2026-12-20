@@ -1,0 +1,38 @@
+fdc_id: 169351
+slug: dandelion-greens-cooked-boiled-drained-with-salt
+description: Dandelion greens, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked dandelion greens
+    - dandelion greens
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh dandelion greens in the produce section; they're sold raw and
+      you cook them at home.
+    - Chicory, escarole, or mustard greens make reasonable substitutes.
+ja-JP:
+  name: タンポポの葉、調理済み、茹で、水切り、塩味
+  aliases:
+    - タンポポの葉
+    - たんぽぽ菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではあまり見かけないため、自然食品店や輸入食材店で探すとよいでしょう。
+    - 代替品としてチコリや春菊が使えます。
+zh-CN:
+  name: 蒲公英嫩叶，熟，水煮，沥干，加盐
+  aliases:
+    - 蒲公英菜
+    - 蒲公英苗
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在农贸市场或有机食品店寻找，春季应季时较易购得。
+    - 可用苦菊、菊苣或其他苦味叶菜代替。

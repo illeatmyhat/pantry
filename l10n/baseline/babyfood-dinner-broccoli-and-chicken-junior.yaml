@@ -1,0 +1,35 @@
+fdc_id: 172288
+slug: babyfood-dinner-broccoli-and-chicken-junior
+description: Babyfood, dinner, broccoli and chicken, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food broccoli and chicken dinner
+    - junior chicken & broccoli baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle; junior-stage jars or pouches for older
+      babies.
+ja-JP:
+  name: ベビーフード、ディナー、ブロッコリーとチキン、ジュニア向け
+  aliases:
+    - ブロッコリーとチキンの離乳食
+    - 幼児食 チキン・ブロッコリー
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。後期・完了期向けの商品です。
+zh-CN:
+  name: 婴儿食品，正餐，西兰花鸡肉，较大婴儿装
+  aliases:
+    - 西兰花鸡肉婴儿辅食
+    - 大龄婴儿鸡肉蔬菜泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市母婴用品区的辅食货架可找到，适合较大月龄宝宝。

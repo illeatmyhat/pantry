@@ -1,0 +1,40 @@
+fdc_id: 169882
+slug: chewing-gum-sugarless
+description: Chewing gum, sugarless
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free gum
+    - sugarless gum
+    - diet gum
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found near the checkout lanes or in the candy aisle at most supermarkets
+      and convenience stores.
+    - Common sugar substitutes used include xylitol, sorbitol, and aspartame.
+ja-JP:
+  name: チューインガム、シュガーレス
+  aliases:
+    - シュガーレスガム
+    - 無糖ガム
+    - キシリトールガム
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーやコンビニのお菓子コーナーやレジ近くで購入できます。
+    - キシリトール配合のものが多く流通しています。
+zh-CN:
+  name: 口香糖，无糖
+  aliases:
+    - 无糖口香糖
+    - 木糖醇口香糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或收银台附近均可找到。
+    - 多数产品使用木糖醇或山梨糖醇作为甜味剂。

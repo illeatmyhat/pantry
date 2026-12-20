@@ -1,0 +1,41 @@
+fdc_id: 174131
+slug: beverages-aloe-vera-juice-drink-fortified-with-vitamin-c
+description: Beverages, aloe vera juice drink, fortified with Vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - aloe vera juice
+    - aloe juice drink
+    - aloe vera beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Typically found in the juice or natural beverages aisle; also common in
+      Asian grocery stores.
+    - Look for versions labeled 'with pulp' or 'no pulp' depending on preference.
+ja-JP:
+  name: 飲料、アロエベラジュース飲料、ビタミンC強化
+  aliases:
+    - アロエジュース
+    - アロエベラドリンク
+    - アロエ飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーやコンビニで販売されていることが多いです。
+    - 果肉入りタイプと果肉なしタイプがあります。
+zh-CN:
+  name: 饮料，芦荟汁饮料，添加维生素C强化
+  aliases:
+    - 芦荟汁
+    - 芦荟饮料
+    - 芦荟果粒饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区常见，部分产品含有芦荟果肉颗粒。
+    - 也可在便利店或网上购买到多种品牌。

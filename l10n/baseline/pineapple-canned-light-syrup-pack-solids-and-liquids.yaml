@@ -1,0 +1,38 @@
+fdc_id: 169127
+slug: pineapple-canned-light-syrup-pack-solids-and-liquids
+description: Pineapple, canned, light syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned pineapple in light syrup
+    - pineapple in light syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned tropical fruits.
+    - Look for 'light syrup' on the label to distinguish from juice-packed or
+      heavy-syrup varieties.
+ja-JP:
+  name: パイナップル、缶詰、ライトシロップ漬け、固形分と液汁を含む
+  aliases:
+    - パイン缶
+    - 缶詰パイナップル
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰フルーツコーナーで入手できます。
+    - 「ライトシロップ」と表示された商品を選んでください。ジュース漬けや濃いシロップ漬けとは異なります。
+zh-CN:
+  name: 菠萝，罐装，淡糖浆，固体和液体
+  aliases:
+    - 菠萝罐头
+    - 淡糖水菠萝罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的水果罐头货架上即可找到。
+    - 购买时注意标签上标注

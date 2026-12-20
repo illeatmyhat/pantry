@@ -1,0 +1,37 @@
+fdc_id: 174606
+slug: sausage-turkey-hot-smoked
+description: Sausage, turkey, hot, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - hot smoked turkey sausage
+    - spicy turkey sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the refrigerated case near other smoked sausages and hot dogs.
+    - Mild smoked turkey sausage is an easy substitute if you want less heat.
+ja-JP:
+  name: ソーセージ、七面鳥、辛口、燻製
+  aliases:
+    - ターキーソーセージ
+    - スモークターキーソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 七面鳥のソーセージは輸入食材店や大型スーパーの精肉・ソーセージ売り場で扱われることが多いです。
+    - 入手が難しい場合は普通の燻製ソーセージで代用できます。
+zh-CN:
+  name: 香肠，火鸡肉，辣味，烟熏
+  aliases:
+    - 火鸡香肠
+    - 烟熏火鸡肠
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 火鸡香肠多见于进口超市或大型超市的冷藏肉肠区。
+    - 买不到时可用普通烟熏香肠替代。

@@ -1,0 +1,30 @@
+fdc_id: 169843
+slug: cracker-barrel-coleslaw
+description: CRACKER BARREL, coleslaw
+category: Restaurant Foods
+brand: CRACKER BARREL
+en-US:
+  aliases:
+    - coleslaw
+  errand: null
+  notes:
+    - This is a restaurant menu item served at Cracker Barrel.
+    - For a store version, buy a bag of coleslaw mix and dressing in the produce
+      section.
+ja-JP:
+  name: クラッカーバレル、コールスロー
+  aliases:
+    - コールスロー
+  errand: null
+  notes:
+    - クラッカーバレル（米国のレストランチェーン）のメニュー品です。
+    - 自作する場合はキャベツの千切りとドレッシングで代用できます。
+zh-CN:
+  name: Cracker Barrel（餐厅），凉拌卷心菜沙拉
+  aliases:
+    - 凉拌卷心菜
+    - 卷心菜沙拉
+  errand: null
+  notes:
+    - 这是美国Cracker Barrel连锁餐厅的菜品。
+    - 若想自制，可购买卷心菜丝和沙拉酱。

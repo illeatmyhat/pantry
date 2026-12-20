@@ -1,0 +1,26 @@
+fdc_id: 172085
+slug: light-ice-cream-soft-serve-blended-with-cookie-pieces
+description: Light Ice Cream, soft serve, blended with cookie pieces
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - cookie blended soft serve
+    - soft serve with cookie pieces
+  errand: null
+  notes:
+    - This is a fast-food/restaurant menu item, not sold at retail.
+ja-JP:
+  name: ライトアイスクリーム、ソフトクリーム、クッキー片を混ぜ込んだもの
+  aliases:
+    - クッキー入りソフトクリーム
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 低脂冰淇淋，软冰淇淋，混入饼干碎
+  aliases:
+    - 饼干碎软冰淇淋
+  errand: null
+  notes:
+    - 这是快餐店现制甜品，零售渠道不出售。

@@ -1,0 +1,40 @@
+fdc_id: 171604
+slug: sauce-peppers-hot-chili-mature-red-canned
+description: Sauce, peppers, hot, chili, mature red, canned
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - hot pepper sauce
+    - chili sauce
+    - red chili sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments aisle near hot sauces and salsas.
+    - Can substitute with sriracha or any red chili garlic sauce.
+ja-JP:
+  name: ソース、ペッパー、ホット、チリ、熟した赤唐辛子、缶詰
+  aliases:
+    - チリソース
+    - レッドチリソース
+    - ホットペッパーソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや輸入食品コーナーで見つかることがあります。
+    - スリラチャソースや豆板醤で代用できます。
+zh-CN:
+  name: 酱汁，辣椒，辣，红辣椒，成熟红色，罐装
+  aliases:
+    - 辣椒酱
+    - 红辣椒酱
+    - 辣酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区找到，通常与辣椒酱、番茄酱等放在一起。
+    - 可用豆瓣酱或市售红辣椒酱代替。

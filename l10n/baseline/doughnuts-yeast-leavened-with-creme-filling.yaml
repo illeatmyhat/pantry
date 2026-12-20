@@ -1,0 +1,38 @@
+fdc_id: 172757
+slug: doughnuts-yeast-leavened-with-creme-filling
+description: Doughnuts, yeast-leavened, with creme filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cream-filled donut
+    - Bismarck
+    - filled yeast donut
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section or packaged snack aisle of most supermarkets.
+    - Also available at dedicated donut shops.
+ja-JP:
+  name: ドーナツ、イースト発酵、クリーム入り
+  aliases:
+    - クリームドーナツ
+    - カスタードドーナツ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やベーカリーコーナーで購入できます。
+    - コンビニでも類似商品が手に入ることがあります。
+zh-CN:
+  name: 甜甜圈，酵母发酵，奶油夹心
+  aliases:
+    - 奶油甜甜圈
+    - 夹心甜甜圈
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在超市烘焙区或面包区找到。
+    - 也可在专门的甜甜圈店或西式糕点店购买。

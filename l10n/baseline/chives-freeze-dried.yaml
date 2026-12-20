@@ -1,0 +1,38 @@
+fdc_id: 170075
+slug: chives-freeze-dried
+description: Chives, freeze-dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried chives
+    - freeze-dried chives
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find freeze-dried chives in the spice aisle alongside other dried herbs.
+    - Fresh chives from the produce section can substitute; use about three
+      times more fresh.
+ja-JP:
+  name: チャイブ、フリーズドライ
+  aliases:
+    - フリーズドライチャイブ
+    - 乾燥チャイブ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイス・乾燥ハーブのコーナーで見つかります。
+    - 生のチャイブや乾燥あさつきで代用できます。
+zh-CN:
+  name: 细香葱，冻干
+  aliases:
+    - 冻干细香葱
+    - 干细香葱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味料或干货香料区可找到冻干细香葱。
+    - 可用新鲜细香葱或干葱替代，用量按需调整。

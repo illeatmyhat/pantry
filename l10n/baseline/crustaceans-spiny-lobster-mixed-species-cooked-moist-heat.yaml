@@ -1,0 +1,39 @@
+fdc_id: 172009
+slug: crustaceans-spiny-lobster-mixed-species-cooked-moist-heat
+description: Crustaceans, spiny lobster, mixed species, cooked, moist heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - spiny lobster
+    - rock lobster
+    - lobster tail
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter; often sold frozen as rock lobster tails.
+    - A good fishmonger or Asian/Latin market is the most reliable source.
+ja-JP:
+  name: 甲殻類、イセエビ、混合種、加熱調理済み、湿熱調理
+  aliases:
+    - イセエビ
+    - ロブスター
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場や冷凍コーナーで尾の部分が売られていることが多い。
+    - 品揃えの良い鮮魚店やデパ地下が確実。
+zh-CN:
+  name: 甲壳类、龙虾（多种混合）、煮熟、湿热烹饪
+  aliases:
+    - 龙虾
+    - 大龙虾
+    - 龙虾尾
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在海鲜柜台或冷冻区可找到，常以冷冻龙虾尾出售。
+    - 大型超市海鲜区或专门海鲜市场更可靠。

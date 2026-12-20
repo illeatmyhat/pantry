@@ -1,0 +1,40 @@
+fdc_id: 170856
+slug: cheese-food-cold-pack-american
+description: Cheese food, cold pack, American
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - cold pack cheese food
+    - club cheese
+    - crock cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Usually found near specialty cheeses or processed cheese in the dairy
+      section, often sold in crocks or tubs.
+    - It spreads easily at room temperature and is sometimes labeled 'cheese
+      ball' or 'cold pack club cheese.'
+ja-JP:
+  name: チーズフード、コールドパック、アメリカンチーズ
+  aliases:
+    - コールドパックチーズ
+    - クラブチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - プロセスチーズや国産のスプレッドチーズで代用できることがあります。
+zh-CN:
+  name: 奶酪食品，冷压型，美式
+  aliases:
+    - 冷压奶酪
+    - 美式奶酪酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等大型会员店的进口奶酪区找到。
+    - 国内市场较少见，可用普通奶油奶酪或加工奶酪片代替。

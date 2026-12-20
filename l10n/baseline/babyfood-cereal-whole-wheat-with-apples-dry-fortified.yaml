@@ -1,0 +1,36 @@
+fdc_id: 171359
+slug: babyfood-cereal-whole-wheat-with-apples-dry-fortified
+description: Babyfood, cereal, whole wheat, with apples, dry fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby whole wheat cereal with apples
+    - whole wheat baby cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near the infant cereals and jarred purees.
+ja-JP:
+  name: ベビーフード、シリアル、全粒小麦、りんご入り、乾燥・栄養強化
+  aliases:
+    - 全粒小麦ベビーシリアル
+    - りんご入り離乳食シリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 国産の米由来の乳児用シリアルが代替になります。
+zh-CN:
+  name: 婴儿食品、米糊（谷物）、全麦、加苹果、干燥强化
+  aliases:
+    - 全麦苹果婴儿米糊
+    - 婴儿全麦米粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的母婴用品区婴儿辅食货架可以找到。
+    - 可用常见的婴儿米粉替代。

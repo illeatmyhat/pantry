@@ -1,0 +1,37 @@
+fdc_id: 175079
+slug: kraft-stove-top-stuffing-mix-chicken-flavor
+description: Kraft, Stove Top Stuffing Mix Chicken Flavor
+category: Baked Products
+brand: Kraft Stove Top
+en-US:
+  aliases:
+    - chicken stuffing mix
+    - Stove Top stuffing
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the boxed dinner or baking aisle near instant potatoes and
+      dressing mixes.
+ja-JP:
+  name: クラフト、ストーブトップ スタッフィングミックス チキン風味
+  aliases:
+    - スタッフィングミックス
+    - 詰め物ミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やカルディなどの欧米食材コーナーで探すとよい。
+    - 一般的なスーパーではほとんど扱われていない。
+zh-CN:
+  name: 卡夫，炉顶填料混合料 鸡肉味
+  aliases:
+    - 填料混合料
+    - 火鸡填料
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内主要通过进口食品电商或跨境平台购买。
+    - 可用面包丁加鸡汤和香料自制替代。

@@ -1,0 +1,38 @@
+fdc_id: 170164
+slug: nuts-chestnuts-chinese-raw
+description: Nuts, chestnuts, chinese, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - Chinese chestnuts
+    - fresh chestnuts
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for Chinese chestnuts at Asian grocery stores in the fall and winter
+      season; they may also appear at farmers markets.
+    - Japanese or European chestnuts are reasonable substitutes.
+ja-JP:
+  name: ナッツ、クリ、中国栗、生
+  aliases:
+    - 中国栗
+    - チャイニーズチェストナッツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋から冬にかけてスーパーの青果コーナーに並ぶことが多いです。
+    - 日本栗でも代用できます。
+zh-CN:
+  name: 坚果，板栗，中国板栗，生
+  aliases:
+    - 板栗
+    - 栗子
+    - 毛栗
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 秋冬季节各大超市及农贸市场均有销售，是常见的时令坚果。

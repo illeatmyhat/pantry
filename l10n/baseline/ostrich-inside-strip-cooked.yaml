@@ -1,0 +1,36 @@
+fdc_id: 172842
+slug: ostrich-inside-strip-cooked
+description: Ostrich, inside strip, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ostrich steak
+    - ostrich fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; try a specialty butcher or
+      game-meat supplier.
+    - Often easier to order online frozen.
+ja-JP:
+  name: ダチョウ肉、インサイドストリップ（内ももの細切り部位）、調理済み
+  aliases:
+    - オーストリッチ肉
+    - ダチョウのステーキ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱いがなく、精肉専門店やジビエ取扱店、通販での入手が現実的です。
+zh-CN:
+  name: 鸵鸟肉、内里条肉、熟制
+  aliases:
+    - 鸵鸟肉
+    - 鸵鸟里脊
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，多通过专门肉店或电商冷冻配送购买。

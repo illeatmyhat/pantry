@@ -1,0 +1,39 @@
+fdc_id: 171965
+slug: fish-halibut-greenland-raw
+description: Fish, halibut, Greenland, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Greenland halibut
+    - Greenland turbot
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter; Greenland halibut is sold as fillets or
+      steaks, often frozen.
+    - Atlantic or Pacific halibut can substitute if unavailable.
+ja-JP:
+  name: 魚、オヒョウ、グリーンランドオヒョウ、生
+  aliases:
+    - カラスガレイ
+    - おひょう
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーや冷凍売り場で切り身として売られていることが多い。
+    - カラスガレイの名で流通することが多い。
+zh-CN:
+  name: 鱼、大比目鱼、格陵兰大比目鱼、生
+  aliases:
+    - 格陵兰庸鲽
+    - 马舌鲽
+    - 比目鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 多以冷冻切片形式在进口超市或大型水产柜台出售。
+    - 可用其他庸鲽或大型鲽鱼替代。

@@ -1,0 +1,40 @@
+fdc_id: 170474
+slug: vinespinach-basella-raw
+description: Vinespinach, (basella), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Malabar spinach
+    - Ceylon spinach
+    - basella
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at Asian or Indian grocery stores, often labeled Malabar
+      spinach or basella.
+    - Regular spinach or water spinach can substitute in cooked dishes.
+ja-JP:
+  name: ツルムラサキ（バセラ）、生
+  aliases:
+    - ツルムラサキ
+    - 落葵
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで夏場を中心に見かけることが多い。
+    - ほうれん草や空芯菜で代用できる。
+zh-CN:
+  name: 落葵（木耳菜），生
+  aliases:
+    - 木耳菜
+    - 落葵
+    - 豆腐菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 菜市场和大型超市蔬菜区均可找到，夏秋季节较为常见。
+    - 可用菠菜或空心菜代替。

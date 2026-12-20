@@ -1,0 +1,39 @@
+fdc_id: 173951
+slug: blueberries-frozen-sweetened
+description: Blueberries, frozen, sweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen sweetened blueberries
+    - sweetened blueberries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit aisle; check the label as some bags are
+      unsweetened.
+    - Unsweetened frozen blueberries or fresh blueberries can substitute if you
+      adjust sugar in the recipe.
+ja-JP:
+  name: ブルーベリー、冷凍、加糖
+  aliases:
+    - 冷凍ブルーベリー（加糖）
+    - 甘味付き冷凍ブルーベリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍フルーツコーナーで見つかりますが、加糖タイプは種類が少ない場合があります。
+    - 無糖の冷凍ブルーベリーで代用し、砂糖を加減して使うことができます。
+zh-CN:
+  name: 蓝莓，冷冻，加糖
+  aliases:
+    - 冷冻甜蓝莓
+    - 加糖冷冻蓝莓
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻水果区可以找到，注意区分加糖和不加糖款。
+    - 可用不加糖冷冻蓝莓或新鲜蓝莓代替，使用时适当调整糖量。

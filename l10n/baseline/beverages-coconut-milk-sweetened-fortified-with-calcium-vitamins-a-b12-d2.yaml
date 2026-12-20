@@ -1,0 +1,38 @@
+fdc_id: 174116
+slug: beverages-coconut-milk-sweetened-fortified-with-calcium-vitamins-a-b12-d2
+description: Beverages, coconut milk, sweetened, fortified with calcium, vitamins A, B12, D2
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sweetened coconut milk beverage
+    - coconut milk drink
+    - fortified coconut milk
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the refrigerated dairy alternatives section or shelf-stable
+      beverage aisle depending on packaging. Often shelved near other
+      plant-based milks like almond and oat milk.
+ja-JP:
+  name: 飲料、ココナッツミルク、加糖、カルシウム・ビタミンA・B12・D2強化
+  aliases:
+    - ココナッツミルク飲料
+    - ココナッツミルクドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの植物性ミルクコーナーまたは飲料売り場で見つかります。豆乳やアーモンドミルクの近くに陳列されていることが多いです。
+zh-CN:
+  name: 饮料，椰奶，加糖，强化钙、维生素A、B12、D2
+  aliases:
+    - 椰奶饮料
+    - 甜椰奶
+    - 椰子奶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区或植物基牛奶替代品货架找到，常与杏仁奶、燕麦奶等植物奶摆放在一起。

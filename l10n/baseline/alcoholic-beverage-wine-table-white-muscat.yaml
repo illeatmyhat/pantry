@@ -1,0 +1,38 @@
+fdc_id: 174849
+slug: alcoholic-beverage-wine-table-white-muscat
+description: Alcoholic beverage, wine, table, white, Muscat
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Muscat wine
+    - Moscato wine
+    - Muscat table wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle; look for bottles labeled Muscat or Moscato.
+      Ranges from dry to sweet depending on producer and region.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、白、マスカット
+  aliases:
+    - マスカットワイン
+    - モスカート
+    - 白ワイン（マスカット）
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワイン売り場やリカーショップで購入できます。モスカートやMuscat Blancの表記が目印です。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、白葡萄酒、麝香葡萄
+  aliases:
+    - 麝香葡萄酒
+    - 莫斯卡托
+    - 白麝香酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市葡萄酒区或专卖店均可购得，常见标注为Moscato或Muscat。口味从干型到甜型均有，购买时注意标签说明。

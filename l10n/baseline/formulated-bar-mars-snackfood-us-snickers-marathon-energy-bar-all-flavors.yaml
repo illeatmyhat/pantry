@@ -1,0 +1,37 @@
+fdc_id: 173136
+slug: formulated-bar-mars-snackfood-us-snickers-marathon-energy-bar-all-flavors
+description: Formulated bar, MARS SNACKFOOD US, SNICKERS MARATHON Energy Bar, all flavors
+category: Snacks
+brand: SNICKERS MARATHON
+en-US:
+  aliases:
+    - energy bar
+    - protein bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or nutrition bar aisle.
+    - Discontinued under this name; any energy/protein bar is a substitute.
+ja-JP:
+  name: 成形バー、MARS SNACKFOOD US、SNICKERS MARATHON エナジーバー、全フレーバー
+  aliases:
+    - エナジーバー
+    - プロテインバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - この商品は日本未発売のため輸入品か通販での入手となる。
+    - 一般的なエナジーバーやプロテインバーで代用可能。
+zh-CN:
+  name: 配方棒、MARS SNACKFOOD US、SNICKERS MARATHON 能量棒、所有口味
+  aliases:
+    - 能量棒
+    - 蛋白棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 该品牌国内难觅，多需海淘或代购。
+    - 可用普通能量棒或蛋白棒替代。

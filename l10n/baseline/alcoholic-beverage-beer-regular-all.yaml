@@ -1,0 +1,41 @@
+fdc_id: 168746
+slug: alcoholic-beverage-beer-regular-all
+description: Alcoholic beverage, beer, regular, all
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - beer
+    - regular beer
+    - lager
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the beer and wine aisle or a dedicated cold case at most
+      supermarkets and grocery stores.
+    - Available in cans, bottles, and occasionally draft in some retail formats.
+ja-JP:
+  name: アルコール飲料、ビール、レギュラー、全種
+  aliases:
+    - ビール
+    - 缶ビール
+    - 瓶ビール
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニのアルコール飲料コーナーで広く販売されています。
+    - 缶・瓶・樽生など多様な形態が入手可能です。
+zh-CN:
+  name: 酒精饮料，啤酒，普通型，综合
+  aliases:
+    - 啤酒
+    - 普通啤酒
+    - 拉格啤酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在各大超市和便利店的酒水区均可购买，罐装和瓶装均有销售。
+    - 国产品牌和进口品牌均有较多选择。

@@ -1,0 +1,39 @@
+fdc_id: 174067
+slug: sauce-cocktail-ready-to-serve
+description: Sauce, cocktail, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cocktail sauce
+    - shrimp sauce
+    - seafood cocktail sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiment aisle near ketchup and tartar sauce.
+    - Horseradish mixed with ketchup makes a quick substitute.
+ja-JP:
+  name: ソース、カクテルソース、そのまま使えるタイプ
+  aliases:
+    - カクテルソース
+    - シュリンプカクテルソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋食材コーナーで取り扱いがあることがあります。
+    - ケチャップと西洋わさびを混ぜて代用できます。
+zh-CN:
+  name: 调味汁，鸡尾酱，即食型
+  aliases:
+    - 鸡尾酱
+    - 海鲜酱汁
+    - 虾仁鸡尾酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员制商店的调味品区找到。
+    - 可用番茄酱加辣根酱混合自制替代。

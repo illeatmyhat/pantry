@@ -1,0 +1,39 @@
+fdc_id: 172428
+slug: peas-green-split-mature-seeds-raw
+description: Peas, green, split, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - split peas
+    - green split peas
+    - dried split peas
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Find them in the dry beans and lentils aisle, often near the soup mixes.
+    - Yellow split peas are a close substitute with a milder flavor.
+ja-JP:
+  name: グリーンピース、乾燥・スプリット（半割り）、成熟種子、乾燥（生）
+  aliases:
+    - グリーンスプリットピー
+    - 半割り乾燥えんどう豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥豆・レンズ豆コーナーで取り扱いがあるスーパーもありますが、見つからない場合は輸入食材店やオンラインショップをご利用ください。
+    - イエロースプリットピーで代用できます。
+zh-CN:
+  name: 豌豆，绿色，去皮对半干豌豆，成熟种子，生
+  aliases:
+    - 绿色裂豌豆
+    - 青豌豆瓣
+    - 去皮绿豌豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的杂粮/干货区可以找到，部分超市也在豆制品区销售。
+    - 黄色裂豌豆风味相近，可作替代。

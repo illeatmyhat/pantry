@@ -1,0 +1,32 @@
+fdc_id: 174812
+slug: alcoholic-beverage-whiskey-sour-prepared-from-item-14028
+description: Alcoholic beverage, whiskey sour, prepared from item 14028
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - whiskey sour
+    - whiskey sour cocktail
+  errand: null
+  notes:
+    - A whiskey sour is a mixed cocktail made from whiskey, lemon juice, and
+      sugar; prepare at home or order at a bar.
+    - To make one, combine whiskey, fresh lemon juice, and simple syrup; whiskey
+      and sour mix are available at liquor stores.
+ja-JP:
+  name: アルコール飲料、ウイスキーサワー、アイテム14028から調製
+  aliases:
+    - ウイスキーサワー
+  errand: null
+  notes:
+    - ウイスキーサワーはカクテルであり、市販品としては販売されていません。
+    - ウイスキーとレモン果汁、シュガーシロップを合わせて自宅で作るか、バーでオーダーしてください。
+zh-CN:
+  name: 酒精饮料，威士忌酸，由第14028项调制
+  aliases:
+    - 威士忌酸鸡尾酒
+    - 威士忌沙瓦
+  errand: null
+  notes:
+    - 威士忌酸是一种鸡尾酒，由威士忌、柠檬汁和糖浆调制而成，市面上无成品出售。
+    - 可自行在家调制，或在酒吧点单饮用。

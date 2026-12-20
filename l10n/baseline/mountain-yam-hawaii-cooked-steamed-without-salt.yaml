@@ -1,0 +1,37 @@
+fdc_id: 168433
+slug: mountain-yam-hawaii-cooked-steamed-without-salt
+description: Mountain yam, hawaii, cooked, steamed, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - mountain yam
+    - Hawaiian yam
+    - steamed mountain yam
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for mountain yam (also labeled ube or name) at Asian or Hawaiian
+      specialty markets. Not widely stocked at mainstream supermarkets.
+ja-JP:
+  name: ヤマイモ（ハワイ産）、蒸し調理、塩なし
+  aliases:
+    - 山芋
+    - 自然薯
+    - 蒸し山芋
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年入手可能。長芋や大和芋で代用できます。
+zh-CN:
+  name: 山药（夏威夷产），熟制，蒸，不加盐
+  aliases:
+    - 山药
+    - 蒸山药
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 普通超市蔬菜区即可购买到山药，夏威夷品种可在进口超市或网购寻找，国产山药可替代。

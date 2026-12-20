@@ -1,0 +1,37 @@
+fdc_id: 172026
+slug: pasta-gluten-free-brown-rice-flour-cooked-tinkyada
+description: Pasta, gluten-free, brown rice flour, cooked, TINKYADA
+category: Cereal Grains and Pasta
+brand: TINKYADA
+en-US:
+  aliases:
+    - gluten-free brown rice pasta
+    - brown rice pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta aisle, often near the natural/gluten-free foods section.
+    - Larger supermarkets and natural grocers stock it; smaller stores may not.
+ja-JP:
+  name: パスタ、グルテンフリー、玄米粉、調理済み、TINKYADA
+  aliases:
+    - グルテンフリーパスタ
+    - 玄米パスタ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やグルテンフリー対応の店、ネット通販で入手しやすいです。
+    - 一般的なスーパーでは取り扱いが少ない場合があります。
+zh-CN:
+  name: 意大利面，无麸质，糙米粉，煮熟，TINKYADA
+  aliases:
+    - 无麸质糙米意面
+    - 糙米意大利面
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口超市或跨境电商购买。
+    - 可用普通米粉或其他无麸质面食替代。

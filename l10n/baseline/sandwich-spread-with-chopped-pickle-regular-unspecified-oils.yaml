@@ -1,0 +1,38 @@
+fdc_id: 171409
+slug: sandwich-spread-with-chopped-pickle-regular-unspecified-oils
+description: Sandwich spread, with chopped pickle, regular, unspecified oils
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sandwich spread
+    - pickle sandwich spread
+    - Miracle Whip-style spread
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near mayonnaise and salad dressings in the condiments aisle.
+    - Similar to mayo blended with relish; you can DIY by mixing the two.
+ja-JP:
+  name: サンドイッチスプレッド、刻みピクルス入り、レギュラー、油脂種類不明
+  aliases:
+    - サンドイッチスプレッド
+    - ピクルス入りスプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - マヨネーズにピクルスのみじん切りを混ぜて代用できます。
+zh-CN:
+  name: 三明治酱，含碎腌黄瓜，普通型，油脂种类未指定
+  aliases:
+    - 三明治酱
+    - 夹心酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 也可用蛋黄酱加剁碎的酸黄瓜自制替代。

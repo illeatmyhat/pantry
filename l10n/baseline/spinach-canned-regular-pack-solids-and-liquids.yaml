@@ -1,0 +1,37 @@
+fdc_id: 169285
+slug: spinach-canned-regular-pack-solids-and-liquids
+description: Spinach, canned, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned spinach
+    - tinned spinach
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle alongside other canned greens.
+    - Fresh or frozen spinach can substitute in most cooked recipes.
+ja-JP:
+  name: ほうれん草、缶詰、レギュラーパック、固形分および液汁
+  aliases:
+    - 缶詰ほうれん草
+    - ほうれん草の缶詰
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 日本のスーパーでは缶詰ほうれん草はあまり見かけないため、輸入食材店やオンラインでの購入が確実です。
+    - 生のほうれん草や冷凍ほうれん草で代用できます。
+zh-CN:
+  name: 菠菜，罐头，普通装，固体和液体
+  aliases:
+    - 罐头菠菜
+    - 菠菜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头蔬菜区可以找到。
+    - 新鲜菠菜或冷冻菠菜均可在大多数熟食食谱中替代使用。

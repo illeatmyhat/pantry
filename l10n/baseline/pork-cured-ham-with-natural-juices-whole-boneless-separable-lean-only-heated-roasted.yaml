@@ -1,0 +1,36 @@
+fdc_id: 168334
+slug: pork-cured-ham-with-natural-juices-whole-boneless-separable-lean-only-heated-roasted
+description: Pork, cured, ham with natural juices, whole, boneless, separable
+  lean only, heated, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - boneless ham
+    - whole ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged near the deli or with refrigerated cured meats.
+    - Sold whole or sliced; choose the lean portion by trimming fat.
+ja-JP:
+  name: 豚肉、塩漬け加工、天然肉汁入りハム、ホール、骨なし、赤身のみ分離、加熱、ロースト
+  aliases:
+    - ボンレスハム
+    - ロースハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場にブロックまたはスライスで並ぶ。
+zh-CN:
+  name: 猪肉，腌制，含天然肉汁火腿，整块，去骨，仅可分离瘦肉，加热，烤制
+  aliases:
+    - 去骨火腿
+    - 西式火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏熟食或火腿肠区可找到，整块或切片售卖。

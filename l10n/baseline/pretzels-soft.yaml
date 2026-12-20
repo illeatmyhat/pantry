@@ -1,0 +1,37 @@
+fdc_id: 169064
+slug: pretzels-soft
+description: Pretzels, soft
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - soft pretzel
+    - soft pretzels
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find fresh soft pretzels in the bakery section; frozen versions are
+      stocked in the frozen aisle.
+    - Frozen soft pretzels are a convenient substitute if fresh is unavailable.
+ja-JP:
+  name: プレッツェル、ソフトタイプ
+  aliases:
+    - ソフトプレッツェル
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やデパ地下のベーカリーで見つかることがあります。
+    - 冷凍品はコストコなどの大型店で取り扱いがある場合があります。
+zh-CN:
+  name: 椒盐卷饼，软式
+  aliases:
+    - 软椒盐卷饼
+    - 软蝴蝶饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 通常在进口超市或大型会员超市的烘焙区可以找到。
+    - 冷冻软椒盐卷饼在部分大型超市也有售。

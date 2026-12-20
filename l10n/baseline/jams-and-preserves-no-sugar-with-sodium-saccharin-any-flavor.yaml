@@ -1,0 +1,39 @@
+fdc_id: 169058
+slug: jams-and-preserves-no-sugar-with-sodium-saccharin-any-flavor
+description: Jams and preserves, no sugar (with sodium saccharin), any flavor
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free jam
+    - no-sugar jam
+    - saccharin jam
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it near regular jams and jellies in the condiments or breakfast
+      aisle.
+    - A natural sugar-free alternative sweetened with fruit juice or stevia can
+      substitute if saccharin versions are unavailable.
+ja-JP:
+  name: ジャム・プレザーブ類、砂糖不使用（サッカリンナトリウム使用）、任意のフレーバー
+  aliases:
+    - 無糖ジャム
+    - シュガーフリージャム
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム売り場で「砂糖不使用」や「シュガーフリー」と表示されたものを探してください。
+    - サッカリン使用品が見当たらない場合、ステビアや果汁で甘味をつけた無糖ジャムで代用できます。
+zh-CN:
+  name: 果酱与蜜饯，无糖（含糖精钠），任意口味
+  aliases:
+    - 无糖果酱
+    - 代糖果酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市果酱货架上寻找标注

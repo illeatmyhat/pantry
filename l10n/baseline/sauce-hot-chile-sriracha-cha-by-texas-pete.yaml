@@ -1,0 +1,39 @@
+fdc_id: 171187
+slug: sauce-hot-chile-sriracha-cha-by-texas-pete
+description: Sauce, hot chile, sriracha, CHA! BY TEXAS PETE
+category: Soups, Sauces, and Gravies
+brand: CHA! BY TEXAS PETE
+en-US:
+  aliases:
+    - sriracha
+    - sriracha sauce
+    - hot chili sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the hot sauce or Asian condiment aisle.
+    - Any sriracha brand works as a substitute.
+ja-JP:
+  name: ソース、ホットチリ、シラチャー（CHA! BY TEXAS PETE）
+  aliases:
+    - シラチャーソース
+    - チリソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料売り場やアジア食材コーナーにあります。
+    - 他社のシラチャーソースで代用できます。
+zh-CN:
+  name: 酱料，辣椒酱，是拉差（CHA! BY TEXAS PETE）
+  aliases:
+    - 是拉差
+    - 是拉差辣椒酱
+    - 蒜蓉辣椒酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在调味品货架或进口食品区可找到。
+    - 可用其他品牌的是拉差辣椒酱替代。

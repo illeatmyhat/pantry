@@ -1,0 +1,38 @@
+fdc_id: 171318
+slug: spices-chervil-dried
+description: Spices, chervil, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried chervil
+    - chervil
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle; availability can be spotty, so check online if
+      your store doesn't carry it.
+    - Fresh tarragon or parsley can substitute in a pinch.
+ja-JP:
+  name: スパイス、チャービル、乾燥
+  aliases:
+    - チャービル（乾燥）
+    - セルフィーユ（乾燥）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やネット通販で入手可能です。
+    - 生のイタリアンパセリやタラゴンで代用できます。
+zh-CN:
+  name: 香料，细叶芹，干燥
+  aliases:
+    - 干细叶芹
+    - 干山萝卜叶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口食品店或跨境电商购买。
+    - 可用干龙蒿或欧芹代替。

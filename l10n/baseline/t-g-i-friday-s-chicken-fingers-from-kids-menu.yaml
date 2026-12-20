@@ -1,0 +1,34 @@
+fdc_id: 169013
+slug: t-g-i-friday-s-chicken-fingers-from-kids-menu
+description: T.G.I. FRIDAY'S, chicken fingers, from kids' menu
+category: Restaurant Foods
+brand: T.G.I. FRIDAY'S
+en-US:
+  aliases:
+    - chicken fingers
+    - chicken tenders
+    - kids' chicken fingers
+  errand: null
+  notes:
+    - This is a restaurant menu item, not sold in stores.
+    - For a homemade equivalent, look for breaded chicken tenders in the frozen
+      aisle.
+ja-JP:
+  name: T.G.I.フライデーズ、チキンフィンガー、キッズメニュー
+  aliases:
+    - チキンフィンガー
+    - チキンテンダー
+  errand: null
+  notes:
+    - これはレストランのメニュー商品で、店頭では販売されていません。
+    - 似たものは冷凍食品売り場のチキンナゲットやチキンテンダーで代用できます。
+zh-CN:
+  name: 星期五餐厅（T.G.I. FRIDAY'S）、炸鸡柳、儿童菜单
+  aliases:
+    - 炸鸡柳
+    - 鸡条
+    - 鸡柳
+  errand: null
+  notes:
+    - 这是餐厅菜单食品，商店不出售。
+    - 想自制可在冷冻区购买裹粉鸡柳或鸡块替代。

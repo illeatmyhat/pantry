@@ -1,0 +1,42 @@
+fdc_id: 167719
+slug: chicken-meatless-breaded-fried
+description: Chicken, meatless, breaded, fried
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie chicken nuggets
+    - meatless chicken patties
+    - breaded vegetarian chicken
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetarian/plant-based section alongside other meat
+      alternatives.
+    - Common substitutes include any breaded plant-based nugget or patty made
+      from soy or pea protein.
+ja-JP:
+  name: チキン（肉不使用）、衣付き、フライ
+  aliases:
+    - 大豆ミートチキン
+    - ベジチキン
+    - 植物性チキンナゲット
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーの大豆ミート・植物性代替肉売り場で見つかります。
+    - 大豆や豆類を原料とした衣付き植物性フライ製品が代替品として使えます。
+zh-CN:
+  name: 鸡肉（无肉），裹粉，油炸
+  aliases:
+    - 素炸鸡
+    - 素鸡块
+    - 植物蛋白炸鸡
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的植物蛋白/素食制品货架可以找到。
+    - 常见替代品为大豆蛋白或豌豆蛋白制成的裹粉素肉制品。

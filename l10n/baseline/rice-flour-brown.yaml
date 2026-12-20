@@ -1,0 +1,39 @@
+fdc_id: 168898
+slug: rice-flour-brown
+description: Rice flour, brown
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - brown rice flour
+    - whole grain rice flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle alongside specialty flours; also common in the
+      gluten-free flour section.
+    - Can substitute white rice flour, though it adds a slightly nuttier flavor
+      and denser texture.
+ja-JP:
+  name: 米粉、玄米
+  aliases:
+    - 玄米粉
+    - 玄米米粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや米粉専用棚に置かれていることが多い。
+    - 白米粉で代用可能だが、風味や食感がやや異なる。
+zh-CN:
+  name: 米粉，糙米
+  aliases:
+    - 糙米粉
+    - 全谷物米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的粮油区或烘焙原料区可以找到。
+    - 可用普通白米粉代替，但口感和风味略有不同。

@@ -1,0 +1,39 @@
+fdc_id: 168568
+slug: carrots-baby-raw
+description: Carrots, baby, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baby carrots
+    - mini carrots
+    - peeled baby carrots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found pre-washed and bagged in the produce section.
+    - Regular carrots cut into sticks are a common substitute.
+ja-JP:
+  name: にんじん、ベビー（ミニにんじん）、生
+  aliases:
+    - ベビーキャロット
+    - ミニキャロット
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で袋入りのものが購入できます。
+    - 見つからない場合は通常のにんじんで代用できます。
+zh-CN:
+  name: 胡萝卜，迷你胡萝卜，生
+  aliases:
+    - 迷你胡萝卜
+    - 小胡萝卜
+    - 手指胡萝卜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区通常有袋装迷你胡萝卜出售。
+    - 普通胡萝卜切条可作为替代品。

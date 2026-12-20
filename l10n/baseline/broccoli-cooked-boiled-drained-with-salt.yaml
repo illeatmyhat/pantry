@@ -1,0 +1,38 @@
+fdc_id: 168510
+slug: broccoli-cooked-boiled-drained-with-salt
+description: Broccoli, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled broccoli
+    - cooked broccoli
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh broccoli in the produce section or frozen florets in the freezer
+      aisle and boil at home.
+    - Fresh heads and pre-cut florets are widely available year-round.
+ja-JP:
+  name: ブロッコリー、調理済み、茹で、水切り、塩味
+  aliases:
+    - 茹でブロッコリー
+    - ブロッコリーの塩茹で
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のブロッコリーを購入し、塩茹でにして使います。
+    - 冷凍ブロッコリーも冷凍食品コーナーで手軽に入手できます。
+zh-CN:
+  name: 西兰花，熟，水煮，沥水，加盐
+  aliases:
+    - 煮西兰花
+    - 盐水煮西兰花
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可购买新鲜西兰花，回家焯水加盐即可。
+    - 冷冻西兰花在冷冻区也有售，方便快捷。

@@ -1,0 +1,40 @@
+fdc_id: 168883
+slug: rice-white-glutinous-unenriched-uncooked
+description: Rice, white, glutinous, unenriched, uncooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - sticky rice
+    - sweet rice
+    - glutinous rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Often found in the rice or international aisle; widely available at most
+      supermarkets.
+    - Also sold in larger bags at Asian grocery stores.
+ja-JP:
+  name: 米、白米、もち米、無強化、生
+  aliases:
+    - もち米
+    - 餅米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの米売り場で購入できます。
+    - 単独または「もち米」として売られています。
+zh-CN:
+  name: 大米、白米、糯米、未强化、生
+  aliases:
+    - 糯米
+    - 江米
+    - 粘米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或大米专区均可购买。
+    - 常见于袋装大米货架，各大超市均有售。

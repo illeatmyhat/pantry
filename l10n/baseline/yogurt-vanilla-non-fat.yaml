@@ -1,0 +1,40 @@
+fdc_id: 170906
+slug: yogurt-vanilla-non-fat
+description: Yogurt, vanilla, non-fat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - non-fat vanilla yogurt
+    - fat-free vanilla yogurt
+    - vanilla yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section of the dairy aisle; widely available in cups
+      and multipack formats.
+    - Plain non-fat yogurt with a splash of vanilla extract is an easy
+      substitute if this variety is unavailable.
+ja-JP:
+  name: ヨーグルト、バニラ風味、無脂肪
+  aliases:
+    - バニラヨーグルト
+    - 無脂肪バニラヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・卵コーナーで販売されている。国内ではフレーバーヨーグルトの種類が限られる場合があるため、輸入食品店でも確認を。
+    - 無脂肪プレーンヨーグルトにバニラエッセンスを少量加えることで代用できる。
+zh-CN:
+  name: 酸奶，香草味，脱脂
+  aliases:
+    - 香草味脱脂酸奶
+    - 无脂香草酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区可以找到，部分大型商超有售。
+    - 若找不到香草口味，可用原味脱脂酸奶加少量香草精代替。

@@ -1,0 +1,41 @@
+fdc_id: 170596
+slug: seeds-cottonseed-kernels-roasted-glandless
+description: Seeds, cottonseed kernels, roasted (glandless)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - roasted cottonseed kernels
+    - cottonseed nuts
+    - glandless cottonseed
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - Glandless (gossypol-free) roasted cottonseed kernels are a niche product
+      rarely found even in specialty stores; order online from health food or
+      specialty seed suppliers.
+    - No widely available direct substitute, but roasted sunflower seeds or
+      pumpkin seeds are nutritionally similar snacking alternatives.
+ja-JP:
+  name: 種子、綿実仁、ロースト（グランドレス）
+  aliases:
+    - ローストコットンシードカーネル
+    - 綿実の種
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - グランドレス（ゴシポール除去済み）の綿実仁は日本国内ではほとんど流通しておらず、海外通販での入手が現実的です。
+    - 代替品としては、ローストひまわりの種やかぼちゃの種が栄養的に近い選択肢です。
+zh-CN:
+  name: 种子，棉籽仁，烘烤（无腺体）
+  aliases:
+    - 烤棉籽仁
+    - 无棉酚棉籽仁
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 无腺体（去棉酚）烤棉籽仁在国内超市极少见，建议通过跨境电商或专业食品供应商购买。
+    - 如需替代，烤葵花籽或南瓜籽在营养上较为接近。

@@ -1,0 +1,38 @@
+fdc_id: 172929
+slug: pate-goose-liver-smoked-canned
+description: Pate, goose liver, smoked, canned
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - foie gras pate
+    - goose liver pate
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Look at gourmet grocers or the gourmet/imported foods section; often near
+      pâtés and charcuterie.
+    - Canned versions may also be found online.
+ja-JP:
+  name: パテ、ガチョウのレバー、燻製、缶詰
+  aliases:
+    - フォアグラパテ
+    - ガチョウのレバーパテ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の高級食材売り場で探すとよい。
+    - 缶詰タイプはオンラインでも入手しやすい。
+zh-CN:
+  name: 肉酱，鹅肝，烟熏，罐装
+  aliases:
+    - 鹅肝酱
+    - 烟熏鹅肝酱罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或高端食品区的进口罐头区查找。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,41 @@
+fdc_id: 172715
+slug: cookies-chocolate-chip-commercially-prepared-regular-lower-fat
+description: Cookies, chocolate chip, commercially prepared, regular, lower fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate chip cookies
+    - reduced fat chocolate chip cookies
+    - lower fat chocolate chip cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle; look for packaging labeled 'reduced
+      fat' or 'lower fat'.
+    - Most major supermarkets carry lower-fat versions of popular chocolate chip
+      cookie brands.
+ja-JP:
+  name: クッキー、チョコレートチップ、市販品、レギュラー、低脂肪
+  aliases:
+    - チョコチップクッキー
+    - 低脂肪クッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキー売り場で購入できます。
+    - 低脂肪タイプは輸入食品コーナーや製菓売り場で見つかることもあります。
+zh-CN:
+  name: 饼干，巧克力豆，商业预制，普通型，低脂
+  aliases:
+    - 巧克力豆饼干
+    - 低脂曲奇
+    - 巧克力曲奇
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市零食区或饼干货架找到，部分品牌有低脂版本。
+    - 进口超市或大型连锁超市选择更多。

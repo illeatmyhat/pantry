@@ -1,0 +1,39 @@
+fdc_id: 169292
+slug: squash-summer-zucchini-includes-skin-cooked-boiled-drained-without-salt
+description: Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - zucchini
+    - cooked zucchini
+    - boiled zucchini
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh zucchini in the produce section and boil at home; no salt added
+      per this description.
+    - Frozen zucchini is available if fresh is out of season.
+ja-JP:
+  name: 夏カボチャ、ズッキーニ、皮つき、調理済み、茹で、水切り、塩なし
+  aliases:
+    - ズッキーニ
+    - 茹でズッキーニ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で生のズッキーニを購入し、自宅で塩なしで茹でてください。
+    - 冷凍ズッキーニが冷凍食品コーナーで見つかることもあります。
+zh-CN:
+  name: 夏南瓜，西葫芦，带皮，熟制，水煮，沥干，不加盐
+  aliases:
+    - 西葫芦
+    - 煮西葫芦
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜西葫芦，回家水煮沥干即可，无需加盐。
+    - 部分超市冷冻区也有速冻西葫芦可选。

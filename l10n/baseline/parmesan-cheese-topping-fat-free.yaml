@@ -1,0 +1,38 @@
+fdc_id: 172206
+slug: parmesan-cheese-topping-fat-free
+description: Parmesan cheese topping, fat free
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free parmesan topping
+    - nonfat parmesan cheese topping
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Usually found in the grated/shredded cheese section of the dairy aisle,
+      often near powdered parmesan toppings.
+    - A standard full-fat grated parmesan can substitute if fat content is not a
+      concern.
+ja-JP:
+  name: パルメザンチーズトッピング、無脂肪
+  aliases:
+    - 無脂肪パルメザントッピング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国内では通常の粉チーズ（パルメザン）で代用できます。
+zh-CN:
+  name: 帕尔玛干酪调味料，脱脂
+  aliases:
+    - 脱脂帕玛森芝士粉
+    - 无脂帕尔玛干酪碎
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或会员制超市（如山姆会员店）的奶酪区可以找到类似产品。
+    - 普通超市较难购得脱脂款，可用普通帕玛森芝士粉代替。

@@ -1,0 +1,35 @@
+fdc_id: 175087
+slug: game-meat-horse-cooked-roasted
+description: Game meat, horse, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - horse meat
+    - horsemeat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Horse meat is not sold in ordinary US supermarkets; it must be sourced
+      from specialty butchers or imported online where legal.
+ja-JP:
+  name: ジビエ肉、馬肉、調理済み、ロースト
+  aliases:
+    - 馬肉
+    - 桜肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 馬肉は一般スーパーでは扱いが少なく、専門店や精肉店、産地直送の通販で入手しやすい。
+    - 刺身用（馬刺し）として冷凍で売られることも多い。
+zh-CN:
+  name: 野味肉，马肉，熟制，烤
+  aliases:
+    - 马肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市一般不售马肉，需到专门肉铺或通过网购购买。

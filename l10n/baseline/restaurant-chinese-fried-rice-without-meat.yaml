@@ -1,0 +1,29 @@
+fdc_id: 167668
+slug: restaurant-chinese-fried-rice-without-meat
+description: Restaurant, Chinese, fried rice, without meat
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - vegetable fried rice
+    - veggie fried rice
+  errand: null
+  notes:
+    - This is a restaurant menu item; order from a Chinese restaurant or make it
+      at home with day-old rice.
+ja-JP:
+  name: レストラン、中華、チャーハン、肉なし
+  aliases:
+    - 野菜チャーハン
+    - レタスチャーハン
+  errand: null
+  notes:
+    - 中華料理店のメニュー。家庭で作る場合は冷やご飯を使用。
+zh-CN:
+  name: 餐厅、中式、炒饭、不含肉
+  aliases:
+    - 素炒饭
+    - 蛋炒饭
+  errand: null
+  notes:
+    - 这是餐厅菜品，可在中餐馆点餐或在家用隔夜米饭自制。

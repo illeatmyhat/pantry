@@ -1,0 +1,28 @@
+fdc_id: 173270
+slug: fast-foods-croissant-with-egg-cheese-and-ham
+description: Fast foods, croissant, with egg, cheese, and ham
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - ham egg and cheese croissant
+    - croissant breakfast sandwich
+  errand: null
+  notes:
+    - This is a fast-food menu item ordered at a counter, not sold at retail.
+ja-JP:
+  name: ファストフード、クロワッサン、卵・チーズ・ハム入り
+  aliases:
+    - クロワッサンサンド
+    - ハムエッグチーズクロワッサン
+  errand: null
+  notes:
+    - ファストフード店で注文するメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 快餐、牛角面包、加蛋、奶酪和火腿
+  aliases:
+    - 火腿芝士蛋可颂
+    - 早餐牛角包
+  errand: null
+  notes:
+    - 这是快餐店现做的菜单食品，零售商店不出售。

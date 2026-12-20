@@ -1,0 +1,39 @@
+fdc_id: 170100
+slug: onions-cooked-boiled-drained-with-salt
+description: Onions, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled onions
+    - cooked onions
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh onions and boil at home; look for yellow, white, or sweet onions
+      in the produce section.
+    - No retail equivalent is sold pre-boiled with salt; pearl onions in jars
+      are the closest packaged substitute.
+ja-JP:
+  name: タマネギ、加熱調理済み、茹で・水切り・塩味
+  aliases:
+    - 茹でたまねぎ
+    - ボイルオニオン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のたまねぎを購入して自宅で茹でるのが一般的です。
+    - 瓶詰めのパールオニオンが最も近い代替品として輸入食材店で見つかることがあります。
+zh-CN:
+  name: 洋葱，熟制，水煮，沥干，加盐
+  aliases:
+    - 煮洋葱
+    - 水煮洋葱
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区购买新鲜洋葱回家水煮即可，黄皮或白皮洋葱均适用。
+    - 暂无市售即食水煮洋葱产品，可用腌制洋葱或罐装珍珠洋葱替代。

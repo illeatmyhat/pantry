@@ -1,0 +1,36 @@
+fdc_id: 174477
+slug: emu-fan-fillet-cooked-broiled
+description: Emu, fan fillet, cooked, broiled
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - emu fan fillet
+    - emu steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Emu meat is rare in ordinary supermarkets; look at specialty game/exotic
+      meat butchers or order online frozen.
+    - Sold as a lean red meat steak despite being classified as poultry.
+ja-JP:
+  name: エミュー、ファンフィレ（扇形ヒレ肉）、調理済み、焼き
+  aliases:
+    - エミュー肉
+    - エミューのヒレ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - エミュー肉は一般のスーパーではほぼ扱いがなく、ジビエ・輸入肉の専門店や通販で冷凍品を入手するのが現実的です。
+zh-CN:
+  name: 鸸鹋，扇形里脊，烹制，炙烤
+  aliases:
+    - 鸸鹋肉
+    - 鸵鸟科肉排
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 鸸鹋肉在普通超市几乎买不到，需通过专营野味/进口肉的店或电商订购冷冻品。

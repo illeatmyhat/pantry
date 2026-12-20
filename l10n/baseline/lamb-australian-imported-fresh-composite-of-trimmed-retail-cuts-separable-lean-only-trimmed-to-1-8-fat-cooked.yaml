@@ -1,0 +1,41 @@
+fdc_id: 174400
+slug: lamb-australian-imported-fresh-composite-of-trimmed-retail-cuts-separable-lean-only-trimmed-to-1-8-fat-cooked
+description: Lamb, Australian, imported, fresh, composite of trimmed retail
+  cuts, separable lean only, trimmed to 1/8" fat, cooked
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - Australian lamb
+    - imported lamb
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Imported Australian lamb cuts are sold in the meat case at most
+      supermarkets.
+    - Buy fresh trimmed cuts; cooking and trimming happen at home.
+ja-JP:
+  name: ラム肉、オーストラリア産、輸入、生鮮（非加熱加工）、整形済み小売部位の総合、赤身のみ、脂身を1/8インチに整形、調理済み
+  aliases:
+    - ラム肉
+    - オーストラリア産ラム
+    - 仔羊肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - スーパーの精肉コーナーでオーストラリア産ラムが入手できます。
+    - 薄切りやブロックの生肉を購入し、自宅で調理します。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（非腌制），修整零售分割肉综合，仅瘦肉，脂肪修整至1/8英寸，熟
+  aliases:
+    - 澳洲羊肉
+    - 进口羊肉
+    - 羔羊肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 大型超市的冷鲜肉区常有进口澳洲羊肉。
+    - 购买生鲜分割肉，回家自行烹饪。

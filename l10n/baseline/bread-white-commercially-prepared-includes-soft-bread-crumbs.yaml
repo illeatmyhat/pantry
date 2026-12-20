@@ -1,0 +1,42 @@
+fdc_id: 174924
+slug: bread-white-commercially-prepared-includes-soft-bread-crumbs
+description: Bread, white, commercially prepared (includes soft bread crumbs)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white bread
+    - soft white bread
+    - sandwich bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; standard sliced loaves are widely available at
+      any supermarket.
+    - Soft bread crumbs can be made at home from this bread or purchased
+      pre-made in the baking aisle.
+ja-JP:
+  name: 食パン（白）、市販品（ソフトパン粉を含む）
+  aliases:
+    - 白食パン
+    - サンドイッチ用食パン
+    - パン粉
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場で販売されています。
+    - パン粉として使う場合は、製パン・乾物コーナーにも既製品があります。
+zh-CN:
+  name: 白面包，市售品（含软面包屑）
+  aliases:
+    - 白吐司
+    - 白面包
+    - 吐司面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架上可购买到。
+    - 软面包屑可用白面包在家自制，也可在烘焙原料区购买现成面包糠。

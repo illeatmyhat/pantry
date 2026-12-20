@@ -1,0 +1,39 @@
+fdc_id: 173942
+slug: apricots-dried-sulfured-stewed-without-added-sugar
+description: Apricots, dried, sulfured, stewed, without added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried apricots
+    - cooked dried apricots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy sulfured dried apricots in the dried fruit aisle and stew them at
+      home; look for bright orange color indicating sulfur dioxide treatment.
+    - Unsulfured dried apricots are a natural substitute but will be darker and
+      have a slightly different flavor.
+ja-JP:
+  name: アプリコット、乾燥、硫黄処理、煮込み、砂糖不使用
+  aliases:
+    - ドライアプリコットの煮物
+    - あんずの甘煮（砂糖なし）
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 硫黄処理済みのドライアプリコットはスーパーのドライフルーツ売り場で購入できます。
+    - 購入後、自宅で砂糖を加えずに煮て使います。
+zh-CN:
+  name: 杏，干制，硫磺熏制，炖煮，不加糖
+  aliases:
+    - 炖杏干
+    - 煮杏干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 硫磺熏制杏干在超市干果区可以找到，颜色鲜橙即为含二氧化硫处理的产品。
+    - 购买后在家不加糖炖煮即可；无硫杏干可作替代，但颜色较深。

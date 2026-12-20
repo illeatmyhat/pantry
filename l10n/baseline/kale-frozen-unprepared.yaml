@@ -1,0 +1,36 @@
+fdc_id: 169239
+slug: kale-frozen-unprepared
+description: Kale, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen kale
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, often sold chopped.
+    - Fresh kale can substitute; blanch and squeeze out excess water before
+      using.
+ja-JP:
+  name: ケール、冷凍、未調理
+  aliases:
+    - 冷凍ケール
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍野菜コーナーで取り扱いがある場合があります。
+    - 国内では生のケールも入手しにくいため、ほうれん草や小松菜で代用できます。
+zh-CN:
+  name: 羽衣甘蓝，冷冻，未经烹制
+  aliases:
+    - 冷冻羽衣甘蓝
+    - 冷冻卷叶甘蓝
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般超市较少见，可在进口超市或大型会员店的冷冻蔬菜区寻找。
+    - 可用新鲜菠菜或西兰花代替。

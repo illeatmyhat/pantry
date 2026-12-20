@@ -1,0 +1,42 @@
+fdc_id: 174180
+slug: beverages-fruit-flavored-drink-containing-less-than-3-percent-fruit-juice-with-high-vitamin-c
+description: Beverages, Fruit flavored drink containing less than 3% fruit
+  juice, with high vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit drink
+    - fruit punch
+    - vitamin C fortified fruit drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle; often sold as shelf-stable bottles,
+      pouches, or cans.
+    - Contains less than 3% real fruit juice despite fruit flavoring — check
+      label if juice content matters.
+ja-JP:
+  name: 飲料、果実風味飲料（果汁3%未満）、ビタミンC高含有
+  aliases:
+    - フルーツドリンク
+    - フルーツパンチ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで購入できます。果汁飲料ではなく清涼飲料水として分類されることが多いです。
+    - 果汁含有量が3%未満のため、果汁飲料と混同しないようご注意ください。
+zh-CN:
+  name: 饮料，含果汁量低于3%的果味饮料，高维生素C
+  aliases:
+    - 果味饮料
+    - 维C果味饮料
+    - 果汁饮料（低果汁）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可购买，通常以瓶装或袋装形式出售。
+    - 果汁含量低于3%，与纯果汁或高果汁含量饮料有所不同，购买时请注意标签。

@@ -1,0 +1,34 @@
+fdc_id: 171678
+slug: cereals-ready-to-eat-malt-o-meal-blueberry-mini-spooners
+description: Cereals, ready-to-eat, MALT-O-MEAL, Blueberry Mini SPOONERS
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - blueberry mini wheats cereal
+    - blueberry shredded wheat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle, often in a bagged value format.
+ja-JP:
+  name: シリアル、そのまま食べられる、MALT-O-MEAL、ブルーベリー・ミニ・スプーナーズ
+  aliases:
+    - ブルーベリーミニウィートシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この銘柄は日本では一般的でなく、輸入食品店か通販での入手となる。
+    - 似た商品としてミニサイズのシュレッデッドウィートで代用できる。
+zh-CN:
+  name: 谷物早餐、即食、MALT-O-MEAL、蓝莓迷你麦丝卷
+  aliases:
+    - 蓝莓迷你麦片
+    - 蓝莓小麦丝早餐
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌在国内不常见，多通过进口超市或跨境电商购买。

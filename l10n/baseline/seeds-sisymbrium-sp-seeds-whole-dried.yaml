@@ -1,0 +1,35 @@
+fdc_id: 168587
+slug: seeds-sisymbrium-sp-seeds-whole-dried
+description: Seeds, sisymbrium sp. seeds, whole, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sisymbrium seeds
+    - khaksi seeds
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Found in Middle Eastern or South Asian specialty grocery stores, sometimes
+      labeled as 'khaksi' or 'tukhm-e-khaksi'. Can be ordered online if not
+      available locally.
+ja-JP:
+  name: シード、シシンブリウム属の種子、ホール、乾燥
+  aliases:
+    - カクスィーシード
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本では一般的に流通しておらず、中東・南アジア系の食材を扱うオンラインショップで入手できる場合があります。
+zh-CN:
+  name: 种子，西西姆草属种子，整粒，干燥
+  aliases:
+    - 卡克西种子
+    - 大蒜芥种子
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在中东或南亚风味的进口食品店找到，也可通过跨境电商购买。

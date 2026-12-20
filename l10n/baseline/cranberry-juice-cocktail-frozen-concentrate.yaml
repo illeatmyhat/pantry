@@ -1,0 +1,39 @@
+fdc_id: 173653
+slug: cranberry-juice-cocktail-frozen-concentrate
+description: Cranberry juice cocktail, frozen concentrate
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cranberry juice cocktail concentrate
+    - frozen cranberry concentrate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen juice concentrate section alongside orange juice and
+      lemonade concentrates.
+    - Shelf-stable cranberry juice cocktail is a ready-to-drink alternative if
+      you can't find the frozen version.
+ja-JP:
+  name: クランベリージュースカクテル、冷凍濃縮
+  aliases:
+    - クランベリージュース濃縮還元
+    - 冷凍クランベリー濃縮果汁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの会員制スーパーの冷凍コーナーで見つかることがあります。
+    - 見つからない場合は、既製品のクランベリージュース（紙パック）で代用できます。
+zh-CN:
+  name: 蔓越莓果汁鸡尾酒，冷冻浓缩
+  aliases:
+    - 冷冻蔓越莓浓缩汁
+    - 蔓越莓浓缩果汁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般在进口超市或山姆会员店的冷冻饮品区可以找到。
+    - 如找不到冷冻浓缩版，可用瓶装蔓越莓果汁代替。

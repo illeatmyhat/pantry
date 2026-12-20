@@ -1,0 +1,39 @@
+fdc_id: 168205
+slug: pineapple-juice-canned-not-from-concentrate-unsweetened-with-added-vitamins-a-c-and-e
+description: Pineapple juice, canned, not from concentrate, unsweetened, with
+  added vitamins A, C and E
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pineapple juice
+    - canned pineapple juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other canned or bottled fruit juices.
+    - Look for labels specifying 'not from concentrate' and 'unsweetened' with
+      added vitamins A, C, and E.
+ja-JP:
+  name: パイナップルジュース、缶入り、濃縮還元でない、無糖、ビタミンA・C・E添加
+  aliases:
+    - パイナップルジュース
+    - 缶ジュース（パイナップル）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュース売り場で缶入りパイナップルジュースとして販売されています。
+    - 「ストレート果汁」「無糖」「ビタミン添加」の表示を確認してください。
+zh-CN:
+  name: 菠萝汁，罐装，非浓缩还原，无糖，添加维生素A、C和E
+  aliases:
+    - 菠萝汁
+    - 罐装菠萝汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到罐装菠萝汁，注意查看标签上的'非浓缩还原'及'无糖'字样。
+    - 部分超市可能仅有浓缩还原型菠萝汁，非浓缩还原款可在进口食品区或线上购买。

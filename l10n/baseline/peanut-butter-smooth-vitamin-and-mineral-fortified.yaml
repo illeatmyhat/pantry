@@ -1,0 +1,38 @@
+fdc_id: 172459
+slug: peanut-butter-smooth-vitamin-and-mineral-fortified
+description: Peanut butter, smooth, vitamin and mineral fortified
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - smooth peanut butter
+    - creamy peanut butter
+    - fortified peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the peanut butter and jelly aisle of any supermarket.
+    - Fortified varieties are common; check the label for added vitamins and
+      minerals.
+ja-JP:
+  name: ピーナッツバター、なめらか、ビタミン・ミネラル強化
+  aliases:
+    - クリーミーピーナッツバター
+    - ピーナッツバター（なめらか）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのジャム・スプレッド売り場で購入できます。
+    - ビタミン・ミネラル強化タイプは輸入食品コーナーで見つかることもあります。
+zh-CN:
+  name: 花生酱，细滑型，添加维生素和矿物质
+  aliases:
+    - 细滑花生酱
+    - 顺滑花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品/酱料区可找到花生酱，强化型通常在进口食品区或大型超市有售。

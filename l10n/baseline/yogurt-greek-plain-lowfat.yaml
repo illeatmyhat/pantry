@@ -1,0 +1,41 @@
+fdc_id: 170903
+slug: yogurt-greek-plain-lowfat
+description: Yogurt, Greek, plain, lowfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Greek yogurt
+    - plain Greek yogurt
+    - low-fat Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle alongside regular yogurt, typically in individual
+      cups or larger tubs.
+    - Look for "lowfat" or "2%" on the label to match this style.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、プレーン、低脂肪
+  aliases:
+    - ギリシャヨーグルト
+    - 水切りヨーグルト
+    - プレーンギリシャヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されています。低脂肪タイプは「低脂肪」または「ライト」と表示されたものを選んでください。
+    - 水切りヨーグルトとも呼ばれ、近年は一般的なスーパーでも入手しやすくなっています。
+zh-CN:
+  name: 酸奶，希腊式，原味，低脂
+  aliases:
+    - 希腊酸奶
+    - 低脂希腊酸奶
+    - 浓缩酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在大型超市的乳制品区可以找到，通常与普通酸奶摆放在一起。
+    - 部分超市可能种类有限，选购时注意包装上的

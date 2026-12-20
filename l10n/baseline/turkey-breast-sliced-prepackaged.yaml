@@ -1,0 +1,38 @@
+fdc_id: 172941
+slug: turkey-breast-sliced-prepackaged
+description: Turkey breast, sliced, prepackaged
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - sliced turkey breast
+    - turkey deli meat
+    - turkey lunch meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found prepackaged in the refrigerated deli/lunch meat case.
+    - Fresh-sliced versions are available at the deli counter.
+ja-JP:
+  name: 七面鳥の胸肉、スライス、包装済み
+  aliases:
+    - ターキーブレストスライス
+    - ターキーハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのハム・ソーセージ売り場で見つかることがあります。
+    - 入手しにくい場合はチキンハムやロースハムで代用できます。
+zh-CN:
+  name: 火鸡胸肉，切片，预包装
+  aliases:
+    - 火鸡胸切片
+    - 火鸡火腿片
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市或精品超市的冷藏熟食/火腿区。
+    - 不易购买时可用鸡胸火腿片或火腿片替代。

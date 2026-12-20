@@ -1,0 +1,40 @@
+fdc_id: 172451
+slug: tofu-fried
+description: Tofu, fried
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - fried tofu
+    - aburage
+    - age tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for pre-fried tofu in the refrigerated section near fresh tofu, often
+      in the produce or Asian foods aisle.
+    - It can also be found in Asian grocery stores if your local supermarket
+      does not carry it.
+ja-JP:
+  name: 豆腐、油揚げ
+  aliases:
+    - 油揚げ
+    - 厚揚げ
+    - 揚げ出し豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーに油揚げや厚揚げとして販売されています。
+zh-CN:
+  name: 豆腐，油炸
+  aliases:
+    - 油豆腐
+    - 炸豆腐
+    - 豆泡
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市的豆制品区可找到油豆腐或豆泡，通常与豆腐、豆干等摆放在一起。

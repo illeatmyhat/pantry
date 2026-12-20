@@ -1,0 +1,41 @@
+fdc_id: 169423
+slug: nuts-mixed-nuts-oil-roasted-without-peanuts-with-salt-added
+description: Nuts, mixed nuts, oil roasted, without peanuts, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - mixed nuts
+    - salted mixed nuts
+    - oil roasted mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack or nut aisle; typically a blend of cashews,
+      almonds, Brazil nuts, and pecans.
+    - Check labels for specific nut mix composition if you need to avoid a
+      particular variety.
+ja-JP:
+  name: ナッツ類、ミックスナッツ、油で煎ったもの、ピーナッツなし、塩添加
+  aliases:
+    - ミックスナッツ（塩味）
+    - 塩付きミックスナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場やナッツコーナーで販売されています。
+    - ピーナッツ不使用のため、アレルギーをお持ちの方に適しています。
+zh-CN:
+  name: 坚果，什锦坚果，油炸，不含花生，加盐
+  aliases:
+    - 混合坚果（加盐）
+    - 什锦坚果
+    - 盐焗混合坚果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专柜可以找到。
+    - 通常包含腰果、杏仁、巴西坚果等，购买前可查看配料表确认具体种类。

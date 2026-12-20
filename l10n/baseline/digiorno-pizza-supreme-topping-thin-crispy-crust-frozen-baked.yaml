@@ -1,0 +1,35 @@
+fdc_id: 170364
+slug: digiorno-pizza-supreme-topping-thin-crispy-crust-frozen-baked
+description: DIGIORNO Pizza, supreme topping, thin crispy crust, frozen, baked
+category: Fast Foods
+brand: DiGiorno
+en-US:
+  aliases:
+    - frozen supreme pizza
+    - thin crust supreme pizza
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen pizza aisle.
+ja-JP:
+  name: ピザ、スプリーム（具だくさん）トッピング、薄いクリスピークラスト、冷凍、加熱調理済み
+  aliases:
+    - 冷凍ピザ
+    - 薄焼きピザ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場のピザコーナーにあります。
+    - このブランドは輸入食品店で見つかる場合があります。
+zh-CN:
+  name: 比萨，至尊（综合）配料，薄脆饼底，冷冻，烤制
+  aliases:
+    - 冷冻比萨
+    - 薄底比萨
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国产冷冻比萨在普通超市冷冻区有售，此进口品牌多见于进口超市或电商。

@@ -1,0 +1,42 @@
+fdc_id: 168152
+slug: jujube-chinese-fresh-dried
+description: Jujube, Chinese, fresh, dried
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried jujube
+    - dried Chinese date
+    - red date
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find dried jujubes at Asian grocery stores, often near dried fruits or
+      herbal ingredients.
+    - Fresh Chinese jujubes are rarely available in the US; the dried form is
+      the common retail option.
+ja-JP:
+  name: ナツメ（中国産）、生、乾燥
+  aliases:
+    - 乾燥ナツメ
+    - 干しなつめ
+    - 赤棗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの乾物コーナーや中華食材店で購入できます。
+    - 生のナツメは季節限定で中華系スーパーに出回ることがあります。
+zh-CN:
+  name: 枣，中国枣，新鲜，干制
+  aliases:
+    - 红枣
+    - 干枣
+    - 大枣
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 各大超市干货区均有销售，品种丰富。
+    - 可在超市或网购平台购买袋装干红枣。

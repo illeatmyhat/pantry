@@ -1,0 +1,40 @@
+fdc_id: 169967
+slug: broccoli-cooked-boiled-drained-without-salt
+description: Broccoli, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked broccoli
+    - boiled broccoli
+    - steamed broccoli
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh broccoli in the produce section or frozen florets in the freezer
+      aisle and boil or steam at home.
+    - Frozen broccoli is a convenient substitute and nutritionally comparable.
+ja-JP:
+  name: ブロッコリー、調理済み、ゆで、水切り、塩なし
+  aliases:
+    - ゆでブロッコリー
+    - ブロッコリー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮ブロッコリーは野菜売り場で購入し、塩なしでゆでて水を切ってください。
+    - 冷凍ブロッコリーも冷凍食品コーナーで手軽に入手できます。
+zh-CN:
+  name: 西兰花，熟，煮沸，沥水，不加盐
+  aliases:
+    - 白灼西兰花
+    - 煮西兰花
+    - 西兰花
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜西兰花，回家后不加盐煮熟沥水即可。
+    - 冷冻西兰花可在冷冻区找到，营养价值相近，可作替代。

@@ -1,0 +1,32 @@
+fdc_id: 172838
+slug: emu-oyster-raw
+description: Emu, oyster, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - emu oyster
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Emu meat is a specialty game item; the oyster cut is rarely stocked and
+      usually must be ordered from a game meat supplier.
+ja-JP:
+  name: エミュー、オイスター（モモ付け根の肉）、生
+  aliases:
+    - エミュー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - エミュー肉は専門のジビエ・食肉通販で取り寄せるのが現実的です。
+zh-CN:
+  name: 鸸鹋，蚝肉（腿根处嫩肉），生
+  aliases:
+    - 鸸鹋肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 鸸鹋肉属于特种禽肉，普通超市没有，需通过电商或专门供应商订购。

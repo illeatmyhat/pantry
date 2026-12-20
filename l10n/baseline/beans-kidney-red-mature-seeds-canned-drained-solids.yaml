@@ -1,0 +1,39 @@
+fdc_id: 174285
+slug: beans-kidney-red-mature-seeds-canned-drained-solids
+description: Beans, kidney, red, mature seeds, canned, drained solids
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned kidney beans
+    - red kidney beans
+    - canned red kidney beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans aisle alongside other canned legumes.
+    - Rinse before use to reduce sodium; dried kidney beans are a common
+      substitute if you cook your own.
+ja-JP:
+  name: インゲン豆、レッドキドニー、完熟種、缶詰、固形分のみ
+  aliases:
+    - レッドキドニービーンズ
+    - キドニービーン缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - 乾燥キドニービーンズで代用可能ですが、事前に十分な水煮が必要です。
+zh-CN:
+  name: 菜豆，红腰豆，成熟种子，罐装，固形物沥干
+  aliases:
+    - 红腰豆罐头
+    - 红芸豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可购买到。
+    - 可用干红腰豆自行浸泡煮制代替，注意需充分煮熟以去除毒素。

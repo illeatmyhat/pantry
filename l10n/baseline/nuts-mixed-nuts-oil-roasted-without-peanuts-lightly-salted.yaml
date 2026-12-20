@@ -1,0 +1,38 @@
+fdc_id: 169428
+slug: nuts-mixed-nuts-oil-roasted-without-peanuts-lightly-salted
+description: Nuts, mixed nuts, oil roasted, without peanuts, lightly salted
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - mixed nuts
+    - oil roasted mixed nuts
+    - lightly salted mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle near other nuts and trail mixes. Look for
+      varieties labeled 'without peanuts' if allergen concerns apply.
+ja-JP:
+  name: ナッツ、ミックスナッツ、油で炒り、ピーナッツ不使用、少量塩味
+  aliases:
+    - ミックスナッツ
+    - 素揚げミックスナッツ
+    - 塩控えめミックスナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場やナッツコーナーで販売されています。ピーナッツアレルギーの方はパッケージの表示をご確認ください。
+zh-CN:
+  name: 坚果，什锦坚果，油炸，不含花生，少盐
+  aliases:
+    - 什锦坚果
+    - 混合坚果
+    - 油炸混合坚果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专柜可找到。购买时注意包装上是否标注'不含花生'，适合花生过敏人群。

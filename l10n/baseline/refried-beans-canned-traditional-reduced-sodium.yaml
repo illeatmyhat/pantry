@@ -1,0 +1,39 @@
+fdc_id: 174298
+slug: refried-beans-canned-traditional-reduced-sodium
+description: Refried beans, canned, traditional, reduced sodium
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned refried beans
+    - refried beans
+    - low-sodium refried beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans or Mexican food aisle of most supermarkets.
+    - Regular canned refried beans can substitute; simply rinse or reduce added
+      salt elsewhere in the recipe.
+ja-JP:
+  name: フライドビーンズ（缶詰）、トラディショナル、減塩
+  aliases:
+    - リフライドビーンズ缶
+    - メキシカンビーンズ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やスーパーの輸入食品コーナーで取り扱いがあります。
+    - 一般的なリフライドビーンズ缶詰で代用可能です。
+zh-CN:
+  name: 墨西哥炒豆泥，罐装，传统，低钠
+  aliases:
+    - 罐装炒豆泥
+    - 墨西哥豆泥罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或大型连锁超市的进口食品区可以找到。
+    - 普通版罐装炒豆泥可作为替代，注意相应减少菜肴中其他含盐调料的用量。

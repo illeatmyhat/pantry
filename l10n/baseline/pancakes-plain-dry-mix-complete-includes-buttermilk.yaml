@@ -1,0 +1,37 @@
+fdc_id: 172772
+slug: pancakes-plain-dry-mix-complete-includes-buttermilk
+description: Pancakes, plain, dry mix, complete (includes buttermilk)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pancake mix
+    - buttermilk pancake mix
+    - complete pancake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry baking mixes. 'Complete'
+      means you only need to add water.
+ja-JP:
+  name: パンケーキ、プレーン、ドライミックス、コンプリート（バターミルク含む）
+  aliases:
+    - ホットケーキミックス
+    - パンケーキミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - スーパーのお菓子・製菓材料コーナーで販売されています。水を加えるだけで作れるタイプです。
+zh-CN:
+  name: 煎饼，原味，干混合粉，全料型（含酪乳）
+  aliases:
+    - 松饼预拌粉
+    - 煎饼粉
+    - 热香饼混合粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市烘焙原料区或进口食品区可找到。全料型只需加水即可使用。

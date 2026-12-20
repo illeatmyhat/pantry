@@ -1,0 +1,36 @@
+fdc_id: 169587
+slug: candies-nestle-raisinets-chocolate-covered-raisins
+description: Candies, NESTLE, RAISINETS Chocolate Covered Raisins
+category: Sweets
+brand: NESTLE
+en-US:
+  aliases:
+    - Raisinets
+    - chocolate covered raisins
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle, often near movie-theater boxed candy.
+ja-JP:
+  name: キャンディー、ネスレ、レーズネット チョコレートがけレーズン
+  aliases:
+    - チョコレーズン
+    - レーズンチョコ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - この特定ブランドは輸入食品店やオンラインで探すのが確実。
+    - チョコレーズン自体は国産品が一般的なスーパーの菓子売り場にあります。
+zh-CN:
+  name: 糖果，雀巢，Raisinets 巧克力裹葡萄干
+  aliases:
+    - 巧克力葡萄干
+    - 葡萄干夹心巧克力
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 该品牌多通过进口商品渠道或电商购买。
+    - 普通巧克力葡萄干在大型超市零食区也能找到。

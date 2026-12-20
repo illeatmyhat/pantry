@@ -1,0 +1,42 @@
+fdc_id: 168013
+slug: bread-multi-grain-includes-whole-grain
+description: Bread, multi-grain (includes whole-grain)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - multigrain bread
+    - whole grain bread
+    - multi-grain loaf
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle; look for loaves labeled '100% whole grain' or
+      'multigrain' — these are not always the same thing.
+    - Check that whole grains appear early in the ingredient list if whole-grain
+      nutrition is your goal.
+ja-JP:
+  name: パン、マルチグレイン（全粒穀物を含む）
+  aliases:
+    - マルチグレインパン
+    - 雑穀パン
+    - 全粒粉パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場で「雑穀パン」や「マルチグレイン」として販売されている。
+    - 全粒粉100%ではない場合もあるため、原材料表示を確認するとよい。
+zh-CN:
+  name: 面包，多谷物（含全谷物）
+  aliases:
+    - 杂粮面包
+    - 多谷物面包
+    - 全谷物面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架可找到，常见标注
+    - 注意区分'多谷物'与'全谷物'，配料表中全谷物排列靠前的营养价值更高。

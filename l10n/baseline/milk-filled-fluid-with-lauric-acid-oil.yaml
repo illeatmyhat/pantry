@@ -1,0 +1,33 @@
+fdc_id: 170862
+slug: milk-filled-fluid-with-lauric-acid-oil
+description: Milk, filled, fluid, with lauric acid oil
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - filled milk
+    - lauric acid filled milk
+  errand: null
+  notes:
+    - Filled milk (dairy fat replaced with vegetable oil) is largely banned or
+      restricted in the US under the Filled Milk Act of 1923; it is not
+      available at retail.
+    - If seeking a dairy-fat alternative, evaporated filled milk sold in some
+      international markets may be found online.
+ja-JP:
+  name: フィルドミルク（液状）・ラウリン酸油脂使用
+  aliases:
+    - フィルドミルク
+  errand: null
+  notes:
+    - 乳脂肪分を植物性油脂（ラウリン酸系）で置き換えた「フィルドミルク」は日本の一般市場ではほぼ流通していません。
+    - 代替品としては植物性ミルクや調製豆乳などが検討できます。
+zh-CN:
+  name: 填充乳（液态），含月桂酸油脂
+  aliases:
+    - 填充奶
+    - 植脂奶
+  errand: null
+  notes:
+    - 以月桂酸类植物油脂替代乳脂肪的填充乳在中国大陆零售市场基本不以此形式销售。
+    - 如有需求，可关注进口超市或跨境电商渠道中的类似调制乳产品。

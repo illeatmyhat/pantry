@@ -1,0 +1,41 @@
+fdc_id: 173435
+slug: cheese-goat-soft-type
+description: Cheese, goat, soft type
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - goat cheese
+    - chèvre
+    - soft goat cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the specialty cheese section of most supermarkets, often near
+      other soft cheeses and charcuterie accompaniments.
+    - Fresh chèvre logs are the most common form; feta or cream cheese can
+      substitute in some recipes but flavor will differ.
+ja-JP:
+  name: チーズ、山羊乳製、ソフトタイプ
+  aliases:
+    - シェーブルチーズ
+    - ゴートチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下のチーズ売り場で取り扱いがあります。
+    - 一般のスーパーでは見つかりにくいため、成城石井などの輸入食品スーパーをご利用ください。
+zh-CN:
+  name: 奶酪，山羊奶，软质类型
+  aliases:
+    - 山羊奶酪
+    - 软质羊奶干酪
+    - 夏布鲁
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 一般超市较少见，可在进口超市或会员制仓储超市的奶酪专区找到。
+    - 如找不到，软质奶油奶酪可在部分食谱中替代，但风味有所不同。

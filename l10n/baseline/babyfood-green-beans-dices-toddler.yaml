@@ -1,0 +1,36 @@
+fdc_id: 172273
+slug: babyfood-green-beans-dices-toddler
+description: Babyfood, green beans, dices, toddler
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - toddler diced green beans
+    - baby food green beans
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouched toddler meals.
+ja-JP:
+  name: ベビーフード、いんげん豆、角切り、幼児用
+  aliases:
+    - ベビーフード（いんげん豆）
+    - 幼児用いんげん豆
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食・幼児食コーナーにあります。
+    - 角切り野菜の市販品が少ない場合は、ゆでたさやいんげんを刻んで代用できます。
+zh-CN:
+  name: 婴儿食品，青刀豆，切丁，幼儿用
+  aliases:
+    - 幼儿青豆角丁
+    - 婴儿食品四季豆
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架可以找到。
+    - 若买不到现成切丁产品，可用煮熟的四季豆切碎代替。

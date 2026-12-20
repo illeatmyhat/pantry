@@ -1,0 +1,36 @@
+fdc_id: 173772
+slug: silk-light-vanilla-soymilk
+description: SILK Light Vanilla, soymilk
+category: Legumes and Legume Products
+brand: Silk
+en-US:
+  aliases:
+    - light vanilla soy milk
+    - vanilla soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case or in the shelf-stable plant-milk
+      aisle alongside other soy and almond milks.
+ja-JP:
+  name: シルク ライト・バニラ、豆乳
+  aliases:
+    - バニラ豆乳
+    - 調整豆乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 一般的なバニラ風味の調整豆乳で代用できます。
+    - 常温の紙パック豆乳コーナーまたは冷蔵の乳製品売り場にあります。
+zh-CN:
+  name: Silk 轻盈香草味豆奶
+  aliases:
+    - 香草味豆奶
+    - 香草豆浆
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在常温饮品或乳制品冷藏区可找到，可用普通香草味豆奶替代。

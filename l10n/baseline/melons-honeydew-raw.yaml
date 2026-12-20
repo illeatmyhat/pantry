@@ -1,0 +1,39 @@
+fdc_id: 169911
+slug: melons-honeydew-raw
+description: Melons, honeydew, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - honeydew melon
+    - honeydew
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets, with peak season in summer and
+      early fall.
+    - Look for a creamy yellow-white rind and a slightly waxy feel for best
+      ripeness.
+ja-JP:
+  name: メロン、ハニーデュー、生
+  aliases:
+    - ハニーデューメロン
+    - ハニーデュー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 大型スーパーや輸入食品店で取り扱いがあります。国産メロンより手頃な価格で購入できることが多いです。
+zh-CN:
+  name: 甜瓜，白兰瓜（蜜露瓜），生
+  aliases:
+    - 蜜露瓜
+    - 白兰瓜
+    - 哈密瓜（近似）
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市水果区一般有售，夏秋季节更为常见。
+    - 挑选时注意瓜皮呈乳黄色、略带蜡质感为佳。

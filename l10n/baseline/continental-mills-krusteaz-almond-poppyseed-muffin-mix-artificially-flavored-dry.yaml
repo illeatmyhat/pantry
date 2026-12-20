@@ -1,0 +1,39 @@
+fdc_id: 173256
+slug: continental-mills-krusteaz-almond-poppyseed-muffin-mix-artificially-flavored-dry
+description: Continental Mills, Krusteaz Almond Poppyseed Muffin Mix,
+  Artificially Flavored, dry
+category: Baked Products
+brand: Krusteaz
+en-US:
+  aliases:
+    - almond poppyseed muffin mix
+    - Krusteaz muffin mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle alongside other boxed muffin and quick-bread
+      mixes.
+    - Just add water or eggs and oil per package directions.
+ja-JP:
+  name: コンチネンタルミルズ、クルーステアズ アーモンドポピーシードマフィンミックス、人工香料使用、乾燥
+  aliases:
+    - マフィンミックス
+    - アーモンドポピーシードマフィンの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国産のマフィンミックスで代用可能です。
+zh-CN:
+  name: 大陆磨坊，Krusteaz杏仁罂粟籽马芬预拌粉，人工调味，干燥
+  aliases:
+    - 马芬预拌粉
+    - 松饼粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内烘焙预拌粉可作为替代品。

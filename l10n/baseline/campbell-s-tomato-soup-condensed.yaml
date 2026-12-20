@@ -1,0 +1,37 @@
+fdc_id: 174547
+slug: campbell-s-tomato-soup-condensed
+description: CAMPBELL'S, Tomato Soup, condensed
+category: Soups, Sauces, and Gravies
+brand: CAMPBELL'S
+en-US:
+  aliases:
+    - condensed tomato soup
+    - tomato soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle.
+    - Dilute with water or milk before serving.
+ja-JP:
+  name: キャンベル、トマトスープ、濃縮
+  aliases:
+    - 濃縮トマトスープ
+    - キャンベルトマトスープ
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 大型スーパーや輸入食品店の缶詰・スープ売り場で見つかります。
+    - 調理時は水や牛乳で薄めます。
+zh-CN:
+  name: 金宝、番茄汤、浓缩
+  aliases:
+    - 浓缩番茄汤
+    - 金宝番茄汤
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 在进口超市的罐头汤区可找到。
+    - 食用前需用水或牛奶稀释。

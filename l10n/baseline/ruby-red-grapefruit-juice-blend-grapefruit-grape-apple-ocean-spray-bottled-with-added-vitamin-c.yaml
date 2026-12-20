@@ -1,0 +1,37 @@
+fdc_id: 167805
+slug: ruby-red-grapefruit-juice-blend-grapefruit-grape-apple-ocean-spray-bottled-with-added-vitamin-c
+description: Ruby Red grapefruit juice blend (grapefruit, grape, apple), OCEAN
+  SPRAY, bottled, with added vitamin C
+category: Fruits and Fruit Juices
+brand: OCEAN SPRAY
+en-US:
+  aliases:
+    - Ruby Red grapefruit juice
+    - grapefruit juice blend
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled juice aisle alongside other fruit juices.
+ja-JP:
+  name: ルビーレッドグレープフルーツジュースブレンド（グレープフルーツ・ブドウ・リンゴ）、OCEAN SPRAY、瓶詰め、ビタミンC添加
+  aliases:
+    - グレープフルーツジュース
+    - ルビーレッドジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネット通販で扱われることが多い。
+    - 一般的なグレープフルーツジュースで代用可能。
+zh-CN:
+  name: 红宝石西柚汁混合饮料（西柚、葡萄、苹果），OCEAN SPRAY，瓶装，添加维生素C
+  aliases:
+    - 西柚汁
+    - 葡萄柚汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或跨境电商。
+    - 可用普通西柚汁替代。

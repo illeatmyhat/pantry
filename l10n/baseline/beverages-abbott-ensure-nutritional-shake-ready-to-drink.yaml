@@ -1,0 +1,37 @@
+fdc_id: 174823
+slug: beverages-abbott-ensure-nutritional-shake-ready-to-drink
+description: Beverages, ABBOTT, ENSURE, Nutritional Shake, Ready-to-Drink
+category: Beverages
+brand: ABBOTT, ENSURE
+en-US:
+  aliases:
+    - Ensure nutrition shake
+    - Ensure drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the pharmacy or nutrition/health drink aisle of most supermarkets
+      and drugstores.
+ja-JP:
+  name: 飲料、アボット、エンシュア、栄養補助シェイク、そのまま飲めるタイプ
+  aliases:
+    - エンシュア
+    - 栄養補助飲料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本では薬局や通販で入手するのが一般的で、一般のスーパーでは扱いが少ない。
+    - 類似品として明治メイバランスなどの栄養補助飲料がある。
+zh-CN:
+  name: 饮料、雅培、安素、营养奶昔、即饮型
+  aliases:
+    - 安素
+    - 营养奶昔
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过药店、跨境电商或进口超市购买。
+    - 类似产品有雅培全安素等营养补充饮品。

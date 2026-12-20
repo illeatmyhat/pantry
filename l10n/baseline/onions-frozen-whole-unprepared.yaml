@@ -1,0 +1,37 @@
+fdc_id: 170412
+slug: onions-frozen-whole-unprepared
+description: Onions, frozen, whole, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen whole onions
+    - frozen onions
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle alongside other frozen vegetables.
+    - Less common than frozen diced onions; check larger supermarkets or
+      warehouse stores.
+ja-JP:
+  name: タマネギ、冷凍、丸ごと、未調理
+  aliases:
+    - 冷凍玉ねぎ（丸ごと）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 冷凍の丸ごと玉ねぎは一般スーパーではあまり見かけないため、輸入食品店や大型食品売り場で探すとよいでしょう。
+    - カットされた冷凍玉ねぎは一般スーパーでも入手可能です。
+zh-CN:
+  name: 洋葱，冷冻，整颗，未加工
+  aliases:
+    - 冷冻整颗洋葱
+    - 冷冻洋葱
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市的冷冻蔬菜区可以找到，部分超市可能只有切丁款式。
+    - 如买不到整颗冷冻洋葱，可用新鲜洋葱替代。

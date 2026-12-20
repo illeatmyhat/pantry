@@ -1,0 +1,35 @@
+fdc_id: 171366
+slug: babyfood-cereal-egg-yolks-and-bacon-junior
+description: Babyfood, cereal, egg yolks and bacon, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food egg yolks and bacon
+    - junior cereal with egg and bacon
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle among jarred and pouched meals.
+ja-JP:
+  name: ベビーフード、シリアル、卵黄とベーコン入り、ジュニア向け
+  aliases:
+    - 離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食売り場にあります。
+    - この特定の組み合わせは日本では入手しにくく、輸入品扱いになる場合があります。
+zh-CN:
+  name: 婴儿食品，谷物、蛋黄和培根，较大婴儿装
+  aliases:
+    - 婴儿辅食
+    - 宝宝泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架查找。
+    - 此类蛋黄培根组合在国内不常见，可能需通过进口超市或跨境电商购买。

@@ -1,0 +1,42 @@
+fdc_id: 173026
+slug: fruit-cocktail-peach-and-pineapple-and-pear-and-grape-and-cherry-canned-extra-light-syrup-solids-and-liquids
+description: Fruit cocktail, (peach and pineapple and pear and grape and
+  cherry), canned, extra light syrup, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit cocktail
+    - fruit cocktail in light syrup
+    - mixed fruit can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned peaches and pears.
+    - Extra light syrup has less sugar than regular syrup; look for "extra
+      light" on the label if you want the lighter version.
+ja-JP:
+  name: フルーツカクテル（桃・パイナップル・洋梨・ぶどう・チェリー）、缶詰、エクストラライトシロップ、固形分および液汁含む
+  aliases:
+    - 缶詰フルーツカクテル
+    - ミックスフルーツ缶
+    - フルーツミックス缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナー（果物・フルーツ缶詰売場）で購入できます。
+    - エクストラライトシロップはシロップの糖分が少なめのタイプで、ライトシロップ缶や水煮缶で代用できます。
+zh-CN:
+  name: 水果鸡尾酒（桃子、菠萝、梨、葡萄和樱桃），罐装，超淡糖水，固体和液体
+  aliases:
+    - 什锦水果罐头
+    - 水果杂锦罐头
+    - 混合水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区的水果罐头货架上可以找到。
+    - 超淡糖水含糖量低于普通糖水，购买时注意查看标签说明。

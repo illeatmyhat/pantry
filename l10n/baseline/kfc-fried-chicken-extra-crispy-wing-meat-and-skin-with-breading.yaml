@@ -1,0 +1,25 @@
+fdc_id: 170747
+slug: kfc-fried-chicken-extra-crispy-wing-meat-and-skin-with-breading
+description: KFC, Fried Chicken, EXTRA CRISPY, Wing, meat and skin with breading
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Extra Crispy chicken wing
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at KFC restaurants.
+ja-JP:
+  name: KFC、フライドチキン、エクストラクリスピー、手羽、衣付きの肉と皮
+  aliases:
+    - ケンタッキー エクストラクリスピー 手羽
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）店舗でのみ購入できるファストフードメニューです。
+zh-CN:
+  name: 肯德基，炸鸡，特脆，鸡翅，带裹粉的鸡肉和鸡皮
+  aliases:
+    - 肯德基特脆鸡翅
+  errand: null
+  notes:
+    - 这是仅在肯德基餐厅供应的快餐菜品。

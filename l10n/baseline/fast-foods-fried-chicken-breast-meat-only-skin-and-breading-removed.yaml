@@ -1,0 +1,25 @@
+fdc_id: 170356
+slug: fast-foods-fried-chicken-breast-meat-only-skin-and-breading-removed
+description: Fast Foods, Fried Chicken, Breast, meat only, skin and breading removed
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fried chicken breast (meat only)
+  errand: null
+  notes:
+    - This is a fast-food menu item; no retail form is sold.
+ja-JP:
+  name: ファストフード、フライドチキン、胸肉、肉のみ、皮と衣を除く
+  aliases:
+    - フライドチキン(胸肉)
+  errand: null
+  notes:
+    - ファストフードのメニュー品で小売販売はされていません。
+zh-CN:
+  name: 快餐、炸鸡、鸡胸、仅肉、去皮去裹粉
+  aliases:
+    - 炸鸡胸（仅肉）
+  errand: null
+  notes:
+    - 这是快餐店出品，无零售形式出售。

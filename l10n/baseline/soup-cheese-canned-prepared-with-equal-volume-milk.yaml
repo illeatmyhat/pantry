@@ -1,0 +1,39 @@
+fdc_id: 172894
+slug: soup-cheese-canned-prepared-with-equal-volume-milk
+description: Soup, cheese, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cheese soup
+    - canned cheese soup
+    - cream of cheese soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; prepare by mixing one can of milk with the
+      condensed soup.
+    - Works as a base for mac and cheese or casseroles if you can't find it on
+      shelves.
+ja-JP:
+  name: スープ、チーズ、缶詰、同量の牛乳で調製したもの
+  aliases:
+    - チーズスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やネットショップで見つかることがあります。
+    - クリームシチューのルウや市販のチーズソースで代用できます。
+zh-CN:
+  name: 汤，奶酪，罐装，用等量牛奶调制
+  aliases:
+    - 奶酪汤
+    - 芝士汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买罐装奶酪浓汤。
+    - 也可用奶油蘑菇汤加奶酪碎自制代替。

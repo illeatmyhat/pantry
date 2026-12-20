@@ -1,0 +1,40 @@
+fdc_id: 170033
+slug: potatoes-baked-flesh-without-salt
+description: Potatoes, baked, flesh, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato
+    - baked potato flesh
+    - plain baked potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole russet or Idaho potatoes and bake at home; the flesh is the
+      interior after removing the skin.
+    - Russet potatoes are the standard choice for baking due to their fluffy
+      texture.
+ja-JP:
+  name: じゃがいも、ベイクド（皮なし）、塩なし
+  aliases:
+    - ベイクドポテト（中身）
+    - 焼きじゃがいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを購入し、家庭でオーブン焼きにします。
+    - 男爵いもやメークインが代用として使えますが、ほくほく感はメークインより男爵いもが近いです。
+zh-CN:
+  name: 土豆，烤制，薯肉，不加盐
+  aliases:
+    - 烤土豆肉
+    - 烤马铃薯（去皮）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区购买土豆，在家烤熟后取出薯肉即可。
+    - 建议选用粉质土豆（如黄心土豆），烤后口感更松软。

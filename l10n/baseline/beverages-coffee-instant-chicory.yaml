@@ -1,0 +1,38 @@
+fdc_id: 174134
+slug: beverages-coffee-instant-chicory
+description: Beverages, coffee, instant, chicory
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chicory instant coffee
+    - instant chicory coffee blend
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for it in the coffee aisle alongside other instant coffees; it may be
+      labeled as a coffee-chicory blend.
+    - If unavailable locally, it is widely available online.
+ja-JP:
+  name: 飲料、コーヒー、インスタント、チコリ入り
+  aliases:
+    - チコリコーヒー（インスタント）
+    - インスタントチコリブレンドコーヒー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内のスーパーでは見かけにくいため、輸入食品店やオンラインショップでの購入が確実です。
+    - チコリ入りインスタントコーヒーはフランスやインドの食料品店で扱われていることがあります。
+zh-CN:
+  name: 饮料、咖啡、速溶、菊苣
+  aliases:
+    - 菊苣速溶咖啡
+    - 速溶菊苣咖啡
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 也可在部分精品咖啡店或网购平台找到菊苣混合速溶咖啡。

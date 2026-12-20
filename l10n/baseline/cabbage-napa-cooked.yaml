@@ -1,0 +1,38 @@
+fdc_id: 168572
+slug: cabbage-napa-cooked
+description: Cabbage, napa, cooked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - napa cabbage
+    - Chinese cabbage
+    - wombok
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Sold fresh in the produce section; buy raw and cook at home.
+    - Also available pre-cut or shredded in bags near the bagged salads.
+ja-JP:
+  name: 白菜、調理済み
+  aliases:
+    - 白菜
+    - ハクサイ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮売り場で生の白菜として販売されており、購入後に調理します。
+    - カット白菜やカット野菜セットとして販売されていることもあります。
+zh-CN:
+  name: 大白菜，熟制
+  aliases:
+    - 大白菜
+    - 白菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜大白菜在蔬菜区普遍有售，购回后自行烹饪即可。
+    - 部分超市也有切好的净菜白菜出售，方便直接使用。

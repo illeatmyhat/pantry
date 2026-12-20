@@ -1,0 +1,41 @@
+fdc_id: 168890
+slug: wheat-hard-red-winter
+description: Wheat, hard red winter
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - hard red winter wheat
+    - wheat berries
+    - whole wheat berries
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find whole wheat berries in the bulk bins, natural foods, or baking aisle
+      of most supermarkets.
+    - Can substitute hard white wheat or spelt berries if unavailable.
+ja-JP:
+  name: 小麦、硬質赤色冬小麦
+  aliases:
+    - ハードレッドウィンター小麦
+    - 小麦の粒（ハード系）
+    - ウィートベリー
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあることが多いです。
+    - 国内産の小麦粒（ホクシン等）で代用できる場合があります。
+zh-CN:
+  name: 小麦，硬质红色冬小麦
+  aliases:
+    - 硬红冬小麦
+    - 冬小麦粒
+    - 小麦仁
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般超市较少见整粒硬红冬小麦，可在进口超市或网购平台购买。
+    - 可用普通小麦粒或斯佩尔特小麦代替。

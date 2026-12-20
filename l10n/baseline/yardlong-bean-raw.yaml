@@ -1,0 +1,42 @@
+fdc_id: 169222
+slug: yardlong-bean-raw
+description: Yardlong bean, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yard-long bean
+    - long bean
+    - asparagus bean
+    - Chinese long bean
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for these in Asian grocery stores, usually in the produce section
+      bundled in long clusters.
+    - Green beans are a common substitute if yardlong beans are unavailable.
+ja-JP:
+  name: ジュウロクササゲ（十六ささげ）、生
+  aliases:
+    - 十六ささげ
+    - ジュウロクインゲン
+    - 長豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーや、アジア系食材店で取り扱いがあります。
+    - 旬は夏から秋で、インゲンマメで代用できます。
+zh-CN:
+  name: 豇豆，生
+  aliases:
+    - 豇豆
+    - 长豆角
+    - 角豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市及农贸市场的蔬菜区均有销售，夏秋季节最为常见。
+    - 可用四季豆（菜豆）代替。

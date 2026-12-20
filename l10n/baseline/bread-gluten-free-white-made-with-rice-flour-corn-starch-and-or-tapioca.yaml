@@ -1,0 +1,42 @@
+fdc_id: 174100
+slug: bread-gluten-free-white-made-with-rice-flour-corn-starch-and-or-tapioca
+description: Bread, gluten-free, white, made with rice flour, corn starch, and/or tapioca
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - gluten-free white bread
+    - GF white bread
+    - rice flour bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the dedicated gluten-free or health food aisle; some stores also
+      stock it in the bread section near specialty loaves.
+    - Check labels carefully as formulations vary between rice flour, corn
+      starch, and tapioca bases.
+ja-JP:
+  name: パン、グルテンフリー、白パン、米粉・コーンスターチ・タピオカ使用
+  aliases:
+    - グルテンフリー食パン
+    - 米粉パン
+    - グルテンフリーパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やグルテンフリーコーナーで見つかることが多いです。
+    - 自然食品店や輸入食品店でも取り扱いがある場合があります。
+zh-CN:
+  name: 面包，无麸质，白面包，以米粉、玉米淀粉和/或木薯粉制成
+  aliases:
+    - 无麸质白面包
+    - 米粉面包
+    - 无麸质面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内普通超市较少见，可在进口超市或健康食品店的烘焙区找到。
+    - 也可通过跨境电商购买，选择时注意核对成分标签。

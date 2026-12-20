@@ -1,0 +1,42 @@
+fdc_id: 169416
+slug: seeds-sesame-seed-kernels-toasted-with-salt-added-decorticated
+description: Seeds, sesame seed kernels, toasted, with salt added (decorticated)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - toasted sesame seeds
+    - hulled sesame seeds
+    - decorticated sesame seeds
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle or spice section; some stores also stock them in
+      the international foods aisle.
+    - Unhulled (natural) toasted sesame seeds can substitute, though they have a
+      slightly more bitter flavor.
+ja-JP:
+  name: ごまの種、ごまの実（皮むき）、炒り、食塩添加
+  aliases:
+    - 炒りごま
+    - 白炒りごま
+    - いりごま
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・乾物コーナーに幅広く販売されています。
+    - 皮付きの炒りごまで代用可能ですが、風味がやや異なります。
+zh-CN:
+  name: 芝麻仁，烤制，加盐（去皮）
+  aliases:
+    - 熟芝麻
+    - 烤芝麻
+    - 白芝麻（熟）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品或干货区可以找到。
+    - 可用未去皮的熟芝麻替代，风味略有差异。

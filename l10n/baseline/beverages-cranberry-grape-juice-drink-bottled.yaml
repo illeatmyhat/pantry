@@ -1,0 +1,38 @@
+fdc_id: 171902
+slug: beverages-cranberry-grape-juice-drink-bottled
+description: Beverages, cranberry-grape juice drink, bottled
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cranberry grape juice drink
+    - cran-grape juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled fruit drinks and
+      cocktails.
+    - This is a sweetened juice drink, not 100% juice — check the label if you
+      need pure juice.
+ja-JP:
+  name: 飲料、クランベリー・グレープジュース飲料、ボトル入り
+  aliases:
+    - クランベリーグレープジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 輸入食品コーナーや大型スーパーのジュース売り場で見つかることがあります。
+    - 果汁100%ではなく、甘味料が加えられたジュース飲料です。
+zh-CN:
+  name: 饮料，蔓越莓葡萄汁饮料，瓶装
+  aliases:
+    - 蔓越莓葡萄汁饮料
+    - 蔓越莓葡萄饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区找到，通常与其他果汁饮料放在一起。
+    - 此产品为含糖果汁饮料，非纯果汁，购买时请注意标签说明。

@@ -1,0 +1,39 @@
+fdc_id: 170126
+slug: squash-summer-crookneck-and-straightneck-cooked-boiled-drained-with-salt
+description: Squash, summer, crookneck and straightneck, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow squash
+    - crookneck squash
+    - summer squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found fresh in the produce section; also available frozen year-round.
+    - Straightneck and crookneck varieties are interchangeable in most recipes.
+ja-JP:
+  name: サマースクワッシュ（クルックネック・ストレートネック）、調理済み、塩茹で・水切り
+  aliases:
+    - 黄色ズッキーニ
+    - サマースクワッシュ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで見つかることがあります。
+    - ズッキーニで代用可能です。
+zh-CN:
+  name: 夏南瓜（弯颈南瓜和直颈南瓜），煮熟、沥水、加盐
+  aliases:
+    - 黄南瓜
+    - 弯颈南瓜
+    - 夏南瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可购买到新鲜的黄南瓜，部分大型超市也有冷冻品。
+    - 弯颈与直颈品种可互相替代使用。

@@ -1,0 +1,37 @@
+fdc_id: 174235
+slug: fish-lingcod-cooked-dry-heat
+description: Fish, lingcod, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - lingcod
+    - lingcod fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A Pacific coast fish found mainly at West Coast fish markets or seafood
+      counters.
+    - Cod, halibut, or other firm white fish make good substitutes.
+ja-JP:
+  name: 魚、リングコッド(アイナメ類)、加熱調理、乾式加熱
+  aliases:
+    - リングコッド
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 太平洋産の魚で日本ではほとんど流通していないため、輸入品を通販で探すことになる。
+    - タラやオヒョウなど白身魚で代用できる。
+zh-CN:
+  name: 鱼，长身鳕（六线鱼/lingcod），熟，干热法烹制
+  aliases:
+    - 六线鱼
+    - 长身鳕
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 这是太平洋沿岸鱼种，国内基本无售，需通过进口或跨境渠道购买。
+    - 可用鳕鱼、比目鱼等紧实白肉鱼替代。

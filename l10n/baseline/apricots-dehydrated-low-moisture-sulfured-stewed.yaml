@@ -1,0 +1,38 @@
+fdc_id: 173940
+slug: apricots-dehydrated-low-moisture-sulfured-stewed
+description: Apricots, dehydrated (low-moisture), sulfured, stewed
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried apricots
+    - cooked dehydrated apricots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy low-moisture dried apricots in the dried fruit aisle, then stew at
+      home; sulfured varieties have a bright orange color and longer shelf life.
+    - Look in the bulk bins or packaged dried fruit section of most supermarkets.
+ja-JP:
+  name: アプリコット、乾燥（低水分）、硫黄処理、煮込み
+  aliases:
+    - ドライアプリコット（煮戻し）
+    - 杏の乾燥煮
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツコーナーで低水分タイプの乾燥あんずを購入し、自宅で煮戻して使用します。
+    - 硫黄処理品は鮮やかなオレンジ色が特徴で、保存性が高いです。
+zh-CN:
+  name: 杏，脱水（低水分），硫熏，炖煮
+  aliases:
+    - 炖干杏
+    - 煮干杏脯
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或零食区可购买低水分脱水杏干，回家后加水炖煮即可。
+    - 硫熏杏干颜色鲜橙，保质期较长，是常见的市售品种。

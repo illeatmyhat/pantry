@@ -1,0 +1,29 @@
+fdc_id: 175294
+slug: game-meat-beaver-raw
+description: Game meat, beaver, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - beaver meat
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Beaver meat is rarely sold at ordinary stores; look to specialty wild-game
+      suppliers or online game-meat vendors.
+ja-JP:
+  name: ジビエ肉、ビーバー、生
+  aliases:
+    - ビーバー肉
+  errand: null
+  notes:
+    - ビーバー肉は日本ではほぼ流通しておらず、一般的に入手できません。
+zh-CN:
+  name: 野味肉、河狸、生
+  aliases:
+    - 河狸肉
+    - 海狸肉
+  errand: null
+  notes:
+    - 河狸肉在中国基本无零售渠道，一般无法购买。

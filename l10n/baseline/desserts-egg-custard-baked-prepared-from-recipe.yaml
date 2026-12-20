@@ -1,0 +1,42 @@
+fdc_id: 169595
+slug: desserts-egg-custard-baked-prepared-from-recipe
+description: Desserts, egg custard, baked, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - baked egg custard
+    - custard
+    - baked custard
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for ready-made versions in the dairy or deli refrigerated section;
+      eggs, milk, and sugar are all you need to make it from scratch.
+    - No close packaged substitute, but refrigerated pudding cups are a
+      convenient stand-in.
+ja-JP:
+  name: デザート、エッグカスタード、焼き、手作りレシピ使用
+  aliases:
+    - 焼きカスタード
+    - プリン（焼き）
+    - カスタードプディング
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 市販の焼きプリンはスーパーのスイーツ・デザートコーナーで見つかります。
+    - 手作りの場合は卵・牛乳・砂糖があれば再現できます。
+zh-CN:
+  name: 甜点、烤蛋奶冻、烘烤、自制食谱
+  aliases:
+    - 烤焦糖布丁
+    - 烤蛋奶冻
+    - 焗蛋挞
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 超市冷藏甜点区可找到类似的即食布丁产品。
+    - 自制只需鸡蛋、牛奶和糖，也可用果冻布丁粉代替。

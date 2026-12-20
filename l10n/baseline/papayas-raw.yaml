@@ -1,0 +1,40 @@
+fdc_id: 169926
+slug: papayas-raw
+description: Papayas, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - papaya
+    - fresh papaya
+    - pawpaw
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find ripe papayas in the produce section; look for skin that is mostly
+      yellow-orange with slight give when pressed.
+    - Unripe green papaya can substitute in savory dishes and is often found at
+      Asian grocery stores.
+ja-JP:
+  name: パパイア、生
+  aliases:
+    - パパイヤ
+    - パパイア
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで見かけることが増えています。熟したものは皮が黄色くなり、軽く押すと弾力があります。
+    - 未熟の青パパイアはアジア系食材店で入手しやすく、和え物やサラダに使われます。
+zh-CN:
+  name: 木瓜，生
+  aliases:
+    - 木瓜
+    - 番木瓜
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区可找到，挑选表皮泛黄、按压略有弹性的木瓜，说明已成熟。
+    - 未熟的青木瓜可在部分菜市场或东南亚食材店购得，常用于凉拌菜。

@@ -1,0 +1,37 @@
+fdc_id: 173609
+slug: margarine-like-spread-smart-beat-smart-squeeze
+description: Margarine-like spread, SMART BEAT Smart Squeeze
+category: Fats and Oils
+brand: Smart Beat
+en-US:
+  aliases:
+    - squeeze margarine
+    - fat-free spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case near butter and margarine.
+    - If unavailable, any tub or squeeze margarine spread works as a substitute.
+ja-JP:
+  name: マーガリン様スプレッド、SMART BEAT スマートスクイーズ
+  aliases:
+    - マーガリン
+    - スプレッド
+  errand:
+    store: online
+    section: international
+  notes:
+    - この種の無脂肪スクイーズタイプのスプレッドは日本ではほとんど流通しておらず、輸入食品店やオンラインで探す必要があります。
+    - 代用には通常のマーガリンが使えます。
+zh-CN:
+  name: 植物黄油类涂抹酱，SMART BEAT 易挤型
+  aliases:
+    - 人造黄油
+    - 涂抹酱
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这种挤压式无脂涂抹酱在国内基本买不到，需通过进口超市或跨境电商购买。
+    - 可用普通人造黄油（麦淇淋）替代。

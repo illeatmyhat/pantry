@@ -1,0 +1,31 @@
+fdc_id: 174659
+slug: cereals-ready-to-eat-quaker-maple-brown-sugar-life-cereal
+description: Cereals ready-to-eat, QUAKER, Maple Brown Sugar LIFE Cereal
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Maple Brown Sugar Life cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: そのまま食べられるシリアル、QUAKER、メープルブラウンシュガー LIFE シリアル
+  aliases:
+    - ライフシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 国内のスーパーではほぼ扱いがなく、輸入食品店か通販での入手となる。
+zh-CN:
+  name: 即食谷物麦片，QUAKER（桂格），枫糖红糖 LIFE 麦片
+  aliases:
+    - 桂格麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内超市少见，多通过进口食品店或跨境电商购买。

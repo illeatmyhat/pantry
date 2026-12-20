@@ -1,0 +1,40 @@
+fdc_id: 167589
+slug: puddings-banana-dry-mix-regular-prepared-with-2-percent-milk
+description: Puddings, banana, dry mix, regular, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - banana pudding mix
+    - banana pudding
+    - instant banana pudding
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find dry pudding mixes in the baking aisle near Jell-O and similar dessert
+      mixes.
+    - The mix is typically prepared at home with milk; the USDA entry reflects
+      the finished pudding made with 2% milk.
+ja-JP:
+  name: プリン（バナナ味）、粉末ミックス、レギュラータイプ、低脂肪乳（2%）で調製済み
+  aliases:
+    - バナナプリンの素
+    - バナナプリンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーでは取り扱いが少なく、輸入食品店やオンラインショップで見つかることが多いです。
+    - 国内では「プリンの素」として販売されている類似商品がありますが、バナナ風味のレギュラータイプは限られます。
+zh-CN:
+  name: 布丁，香蕉味，干粉预拌粉，普通型，用2%低脂牛奶调制
+  aliases:
+    - 香蕉布丁粉
+    - 香蕉布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类西式布丁干粉在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 也可用国内常见的布丁粉代替，但口味和质地可能略有不同。

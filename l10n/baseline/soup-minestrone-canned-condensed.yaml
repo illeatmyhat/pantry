@@ -1,0 +1,39 @@
+fdc_id: 171153
+slug: soup-minestrone-canned-condensed
+description: Soup, minestrone, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - minestrone soup
+    - canned minestrone
+    - condensed minestrone
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with an equal part water or broth
+      before serving.
+    - Hearty vegetable and pasta soup; ready-to-serve (non-condensed) varieties
+      are also widely available.
+ja-JP:
+  name: スープ、ミネストローネ、缶詰、濃縮タイプ
+  aliases:
+    - ミネストローネ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下のインターナショナルコーナーで見つかることがあります。
+    - 水やブロスで同量に薄めてから使用する濃縮タイプです。
+zh-CN:
+  name: 汤，意式蔬菜汤，罐装，浓缩型
+  aliases:
+    - 浓缩蔬菜汤罐头
+    - 意式杂蔬汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员店的国际食品区找到。
+    - 食用前需加等量清水或高汤稀释。

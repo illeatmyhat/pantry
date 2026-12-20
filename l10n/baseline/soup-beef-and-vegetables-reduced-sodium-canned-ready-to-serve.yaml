@@ -1,0 +1,37 @@
+fdc_id: 174065
+slug: soup-beef-and-vegetables-reduced-sodium-canned-ready-to-serve
+description: Soup, beef and vegetables, reduced sodium, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef vegetable soup
+    - beef and veggie soup
+    - canned beef soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups. Look
+      for labels marked 'reduced sodium' or 'low sodium' to distinguish from
+      regular varieties.
+ja-JP:
+  name: スープ、ビーフと野菜、減塩、缶詰、そのまま飲めるタイプ
+  aliases:
+    - ビーフ野菜スープ缶
+    - 牛肉と野菜のスープ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや缶詰コーナーで見つかることがあります。国内では減塩タイプの缶スープの取り扱いは限られるため、大型スーパーや輸入食品店での確認をおすすめします。
+zh-CN:
+  name: 汤，牛肉蔬菜，低钠，罐装，即食
+  aliases:
+    - 牛肉蔬菜汤罐头
+    - 低钠牛肉汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到即食牛肉蔬菜汤，低钠款式可留意罐身上的'低钠'或'减盐'标注。

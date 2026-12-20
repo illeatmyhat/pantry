@@ -1,0 +1,41 @@
+fdc_id: 169694
+slug: corn-flour-masa-enriched-white
+description: Corn flour, masa, enriched, white
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - masa harina
+    - white masa flour
+    - corn masa flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking or international aisle; sometimes shelved with
+      Latin American products.
+    - Can substitute yellow masa harina in most recipes with minimal flavor
+      difference.
+ja-JP:
+  name: コーンフラワー、マサ、強化、白
+  aliases:
+    - マサハリーナ
+    - ニシュタマル粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やラテン系食材を扱うスーパーの国際食品コーナーで見つかることがあります。
+    - 見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 玉米粉，马萨，强化，白色
+  aliases:
+    - 马萨粉
+    - 玉米马萨粉
+    - 墨西哥玉米粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，可在进口超市或跨境电商平台购买。
+    - 用于制作玉米饼（tortilla）和塔马利（tamale），无直接替代品。

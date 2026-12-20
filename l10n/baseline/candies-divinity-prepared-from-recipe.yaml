@@ -1,0 +1,38 @@
+fdc_id: 168846
+slug: candies-divinity-prepared-from-recipe
+description: Candies, divinity, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - divinity candy
+    - divinity fudge
+    - divinity
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Divinity is a homemade candy; find the ingredients (corn syrup, sugar, egg
+      whites) in the baking aisle.
+    - Pre-made divinity may appear seasonally at specialty candy shops or
+      Southern grocery stores.
+ja-JP:
+  name: キャンディ、ディヴィニティ、レシピから手作り
+  aliases: []
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本ではほとんど流通しておらず、輸入菓子店やオンラインで見つかることがあります。
+    - 材料（コーンシロップ・砂糖・卵白）はスーパーの製菓コーナーで揃えて手作りするのが現実的です。
+zh-CN:
+  name: 糖果，蛋白糖（divinity），自制配方
+  aliases:
+    - 蛋白糖
+    - 棉花糖糖果
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 国内超市较少见成品，可在进口食品店或网上购买。
+    - 也可自行制作，所需材料（玉米糖浆、砂糖、蛋白）在大型超市烘焙区均有售。

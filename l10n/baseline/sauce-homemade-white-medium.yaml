@@ -1,0 +1,35 @@
+fdc_id: 174525
+slug: sauce-homemade-white-medium
+description: Sauce, homemade, white, medium
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - béchamel sauce
+    - white sauce
+    - cream sauce
+  errand: null
+  notes:
+    - This is a homemade preparation (butter, flour, milk); no retail packaged
+      equivalent exists as described.
+    - You can find dry white sauce mixes or jarred béchamel at the supermarket
+      if a shortcut is needed.
+ja-JP:
+  name: ソース、手作り、ホワイトソース、ミディアム（中濃度）
+  aliases:
+    - ホワイトソース
+    - ベシャメルソース
+  errand: null
+  notes:
+    - これは手作りの調理品であり、そのままの形で市販はされていません。
+    - 市販のホワイトソース缶や粉末ルウで代用できます。
+zh-CN:
+  name: 酱汁，自制，白酱，中等浓度
+  aliases:
+    - 白酱
+    - 白汁
+    - 贝夏梅尔酱
+  errand: null
+  notes:
+    - 此为自制烹饪成品，市面上无对应零售产品。
+    - 超市烘焙或调味品区可找到白酱罐头或白酱粉作为替代品。

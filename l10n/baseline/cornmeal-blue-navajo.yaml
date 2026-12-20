@@ -1,0 +1,36 @@
+fdc_id: 167628
+slug: cornmeal-blue-navajo
+description: Cornmeal, blue (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - blue cornmeal
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Found at Southwestern, Native American, or natural-foods grocers;
+      specialty markets and online stock it more reliably than ordinary
+      supermarkets.
+    - Yellow or white cornmeal can substitute in most recipes.
+ja-JP:
+  name: コーンミール、青色（ナバホ）
+  aliases:
+    - ブルーコーンミール
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内ではほぼ流通しておらず、輸入食材店やオンラインでの購入が現実的です。
+    - 通常の黄色や白色のコーンミールで代用できます。
+zh-CN:
+  name: 玉米粉，蓝色（纳瓦霍）
+  aliases:
+    - 蓝玉米粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内基本买不到，建议通过进口商品或跨境电商购买。
+    - 可用普通黄色或白色玉米粉替代。

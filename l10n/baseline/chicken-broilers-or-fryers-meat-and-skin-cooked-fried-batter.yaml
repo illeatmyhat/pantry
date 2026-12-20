@@ -1,0 +1,29 @@
+fdc_id: 171448
+slug: chicken-broilers-or-fryers-meat-and-skin-cooked-fried-batter
+description: Chicken, broilers or fryers, meat and skin, cooked, fried, batter
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - fried chicken
+    - battered fried chicken
+  errand: null
+  notes:
+    - This is prepared fried chicken; buy raw whole chicken or parts in the meat
+      section, or pick up ready-made fried chicken at a deli counter.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、肉と皮、調理済み、揚げ、衣付き
+  aliases:
+    - フライドチキン
+    - 唐揚げ
+  errand: null
+  notes:
+    - 調理済みのフライドチキン。生の鶏肉は精肉売り場、揚げ物は総菜売り場で入手できる。
+zh-CN:
+  name: 鸡肉，肉鸡或炸用鸡，肉与皮，熟，油炸，裹面糊
+  aliases:
+    - 炸鸡
+    - 裹粉炸鸡
+  errand: null
+  notes:
+    - 这是做好的炸鸡；生鸡肉在生鲜肉类区，现成炸鸡可在熟食区购买。

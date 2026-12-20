@@ -1,0 +1,33 @@
+fdc_id: 174856
+slug: beverages-ocean-spray-ruby-red-cranberry
+description: Beverages, OCEAN SPRAY, Ruby Red cranberry
+category: Beverages
+brand: OCEAN SPRAY
+en-US:
+  aliases:
+    - Ruby Red cranberry juice
+    - cranberry juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle with other shelf-stable juices.
+ja-JP:
+  name: 飲料、オーシャンスプレー、ルビーレッド クランベリー
+  aliases:
+    - クランベリージュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入飲料コーナーで見つかることがあります。
+zh-CN:
+  name: 饮料、优鲜沛（Ocean Spray）、红宝石红蔓越莓
+  aliases:
+    - 蔓越莓汁
+    - 蔓越莓果汁饮料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或电商平台的进口饮料区。

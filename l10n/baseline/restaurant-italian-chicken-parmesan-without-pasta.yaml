@@ -1,0 +1,27 @@
+fdc_id: 168062
+slug: restaurant-italian-chicken-parmesan-without-pasta
+description: Restaurant, Italian, chicken parmesan without pasta
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - chicken parmesan
+    - chicken parm
+  errand: null
+  notes:
+    - This is a restaurant menu item served without pasta.
+ja-JP:
+  name: レストラン、イタリアン、チキンパルメザン（パスタなし）
+  aliases:
+    - チキンパルメザン
+  errand: null
+  notes:
+    - レストランのメニュー料理です。
+zh-CN:
+  name: 餐厅，意大利菜，帕尔马干酪鸡排（不含意面）
+  aliases:
+    - 芝士鸡排
+    - 帕尔马鸡排
+  errand: null
+  notes:
+    - 这是餐厅菜品，零售无法购买。

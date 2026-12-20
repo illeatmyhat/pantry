@@ -1,0 +1,40 @@
+fdc_id: 172216
+slug: cheese-mexican-blend-reduced-fat
+description: Cheese, Mexican, blend, reduced fat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat Mexican cheese blend
+    - lite Mexican blend cheese
+    - low-fat Mexican shredded cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the shredded cheese section of the dairy aisle, often near
+      other Mexican-style blends.
+    - A full-fat Mexican cheese blend can substitute if reduced fat is
+      unavailable.
+ja-JP:
+  name: チーズ、メキシカンブレンド、低脂肪
+  aliases:
+    - 低脂肪メキシカンブレンドチーズ
+    - ライトメキシカンチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 通常のメキシカンブレンドチーズや低脂肪シュレッドチーズで代用可能です。
+zh-CN:
+  name: 奶酪，墨西哥混合，低脂
+  aliases:
+    - 低脂墨西哥混合芝士
+    - 低脂墨西哥奶酪丝
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或会员制仓储超市的乳制品区找到。
+    - 普通墨西哥混合奶酪或低脂马苏里拉奶酪可作为替代品。

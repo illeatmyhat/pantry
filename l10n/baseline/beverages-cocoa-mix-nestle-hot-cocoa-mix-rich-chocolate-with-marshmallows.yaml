@@ -1,0 +1,37 @@
+fdc_id: 174124
+slug: beverages-cocoa-mix-nestle-hot-cocoa-mix-rich-chocolate-with-marshmallows
+description: Beverages, Cocoa mix, NESTLE, Hot Cocoa Mix Rich Chocolate With Marshmallows
+category: Beverages
+brand: NESTLE
+en-US:
+  aliases:
+    - hot cocoa mix
+    - hot chocolate mix with marshmallows
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the coffee and hot beverage aisle, often near instant coffee and
+      tea.
+ja-JP:
+  name: 飲料、ココアミックス、ネスレ、ホットココアミックス リッチチョコレート マシュマロ入り
+  aliases:
+    - ホットココアミックス
+    - ミルクココア
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - コーヒーや紅茶と同じ飲料・嗜好品の棚にあります。
+    - マシュマロ入りの輸入タイプは輸入食品店で見つかりやすいです。
+zh-CN:
+  name: 饮料、可可粉冲调、雀巢、浓巧克力棉花糖热可可冲调粉
+  aliases:
+    - 热可可粉
+    - 巧克力冲饮粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在冲调饮品货架，通常与速溶咖啡、麦片相邻。
+    - 带棉花糖的进口款多见于进口超市或网购。

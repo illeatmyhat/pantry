@@ -1,0 +1,37 @@
+fdc_id: 174587
+slug: luncheon-sausage-pork-and-beef
+description: Luncheon sausage, pork and beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - luncheon meat
+    - cold cuts
+    - sandwich meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced in the deli or refrigerated lunchmeat case.
+ja-JP:
+  name: ランチョンソーセージ、豚肉と牛肉
+  aliases:
+    - ランチョンミート
+    - ハム
+    - スライスソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージの冷蔵コーナーにあります。
+zh-CN:
+  name: 午餐肠，猪肉和牛肉
+  aliases:
+    - 午餐肉
+    - 午餐肠
+    - 三明治肉
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠或熟食区可找到切片产品。

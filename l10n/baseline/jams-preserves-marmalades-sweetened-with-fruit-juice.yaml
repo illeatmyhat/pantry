@@ -1,0 +1,36 @@
+fdc_id: 170280
+slug: jams-preserves-marmalades-sweetened-with-fruit-juice
+description: Jams, preserves, marmalades, sweetened with fruit juice
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fruit juice sweetened jam
+    - fruit juice jam
+    - fruit-sweetened preserves
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look in the jam and jelly aisle alongside regular preserves; often labeled
+      'no sugar added' or 'sweetened with fruit juice'.
+ja-JP:
+  name: ジャム・プレザーブ・マーマレード、果汁で甘みをつけたもの
+  aliases:
+    - 果汁甘味ジャム
+    - 砂糖不使用ジャム
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム売り場で「砂糖不使用」や「果汁甘味」と表示された商品として見つかることがあります。取り扱いが少ない場合は輸入食品店やオンラインでも購入できます。
+zh-CN:
+  name: 果酱、蜜饯、柑橘果酱，以果汁增甜
+  aliases:
+    - 果汁甜味果酱
+    - 无添加糖果酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市果酱货架上可找到标注

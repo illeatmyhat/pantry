@@ -1,0 +1,40 @@
+fdc_id: 172323
+slug: infant-formula-abbott-nutrition-similac-neosure-ready-to-feed-with-ara-and-dha
+description: Infant formula, ABBOTT NUTRITION, SIMILAC NEOSURE, ready-to-feed,
+  with ARA and DHA
+category: Baby Foods
+brand: Similac
+en-US:
+  aliases:
+    - Similac NeoSure ready-to-feed
+    - NeoSure formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with other infant formulas; ready-to-feed bottles
+      sit alongside the powder cans.
+    - NeoSure is a specialty preemie/post-discharge formula and may be easier to
+      find online or at a pharmacy.
+ja-JP:
+  name: 乳児用調製乳、アボット・ニュートリション、シミラック ニオシュア、そのまま飲めるタイプ、ARA・DHA配合
+  aliases:
+    - シミラック ニオシュア
+    - 液体ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - アメリカ系の特殊用途ミルクのため、国内の店頭ではほぼ扱いがなく輸入・通販が現実的です。
+    - 国産の液体ミルクは一般的なスーパーやドラッグストアのベビー用品売り場にあります。
+zh-CN:
+  name: 婴儿配方奶、雅培营养、Similac NeoSure（恩美力早产/出院后配方）、即食型、添加ARA和DHA
+  aliases:
+    - 雅培即食液态奶
+    - NeoSure液态奶
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这是美版特殊配方（早产儿/出院后），国内一般通过跨境电商购买。
+    - 普通超市母婴区有国行雅培及其他品牌的常规配方奶粉可作替代。

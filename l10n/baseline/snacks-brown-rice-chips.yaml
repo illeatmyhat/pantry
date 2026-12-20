@@ -1,0 +1,39 @@
+fdc_id: 173155
+slug: snacks-brown-rice-chips
+description: Snacks, brown rice chips
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - brown rice chips
+    - rice chips
+    - brown rice crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle, often near rice cakes and gluten-free snacks.
+    - Also commonly available in natural/health food sections of larger
+      supermarkets.
+ja-JP:
+  name: スナック、玄米チップス
+  aliases:
+    - 玄米チップス
+    - 玄米せんべい
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーや健康食品コーナーで見つかることが多いです。
+zh-CN:
+  name: 小吃，糙米片
+  aliases:
+    - 糙米片
+    - 糙米薯片
+    - 糙米脆片
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或健康食品区可以找到。
+    - 部分大型超市也会在进口食品区售卖。

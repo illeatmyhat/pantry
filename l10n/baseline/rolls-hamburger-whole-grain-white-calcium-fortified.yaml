@@ -1,0 +1,39 @@
+fdc_id: 174094
+slug: rolls-hamburger-whole-grain-white-calcium-fortified
+description: Rolls, hamburger, whole grain white, calcium-fortified
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole grain white hamburger buns
+    - calcium-fortified burger buns
+    - whole grain white burger rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for these in the bread aisle alongside standard hamburger buns; they
+      are labeled 'whole grain white' and may also note calcium fortification on
+      the packaging.
+    - If unavailable locally, check online grocery retailers for a wider
+      selection of specialty buns.
+ja-JP:
+  name: ロールパン、ハンバーガー用、ホールグレインホワイト、カルシウム強化
+  aliases: []
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 日本の一般的なスーパーでは取り扱いが少ないため、輸入食品店や大型食品スーパーのパン売り場をご確認ください。
+    - 見つからない場合はオンラインショッピングでの購入も検討できます。
+zh-CN:
+  name: 面包卷，汉堡用，全谷物白面包，强化钙
+  aliases:
+    - 全谷物白汉堡胚
+    - 强化钙汉堡面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 此类产品在国内普通超市较少见，可前往进口超市或大型会员制超市的烘焙区查找。
+    - 也可通过跨境电商平台购买。

@@ -1,0 +1,34 @@
+fdc_id: 173919
+slug: cereals-ready-to-eat-post-selects-blueberry-morning
+description: Cereals ready-to-eat, POST SELECTS Blueberry Morning
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - Blueberry Morning cereal
+    - blueberry granola cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: そのまま食べられるシリアル、ポスト・セレクツ ブルーベリー・モーニング
+  aliases:
+    - ブルーベリーシリアル
+    - グラノーラ
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - この銘柄は輸入食品店か通販で探すのが確実。一般的なシリアルなら普通のスーパーのシリアル売り場にある。
+zh-CN:
+  name: 即食谷物麦片，POST SELECTS 蓝莓清晨
+  aliases:
+    - 蓝莓麦片
+    - 什锦燕麦片
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 该品牌多通过进口超市或跨境电商购买；普通早餐麦片在大超市谷物货架可找到替代品。

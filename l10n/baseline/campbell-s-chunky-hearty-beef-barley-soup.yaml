@@ -1,0 +1,35 @@
+fdc_id: 174552
+slug: campbell-s-chunky-hearty-beef-barley-soup
+description: CAMPBELL'S CHUNKY, Hearty Beef Barley Soup
+category: Soups, Sauces, and Gravies
+brand: CAMPBELL'S
+en-US:
+  aliases:
+    - chunky beef barley soup
+    - canned beef barley soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket.
+ja-JP:
+  name: キャンベル チャンキー、具だくさんビーフ・大麦スープ
+  aliases:
+    - 缶詰スープ
+    - ビーフバーリースープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで見かけます。
+    - 入手できない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 金宝 浓味系列，浓郁牛肉大麦汤
+  aliases:
+    - 罐头牛肉汤
+    - 金宝汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的进口食品货架，或通过电商购买。

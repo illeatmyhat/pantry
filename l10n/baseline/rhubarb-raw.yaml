@@ -1,0 +1,39 @@
+fdc_id: 167758
+slug: rhubarb-raw
+description: Rhubarb, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - rhubarb
+    - garden rhubarb
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in the produce section, typically in spring and early summer;
+      stalks only — discard the leaves, which are toxic.
+    - Frozen rhubarb is a good year-round substitute and is usually in the
+      frozen fruit section.
+ja-JP:
+  name: ルバーブ、生
+  aliases:
+    - ルバーブ
+    - 食用大黄
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般のスーパーではほとんど見かけないため、輸入食材店や大型デパ地下で探すと見つかりやすいです。
+    - 冷凍ルバーブがオンラインや輸入食材店で手に入ることもあります。
+zh-CN:
+  name: 大黄，生
+  aliases:
+    - 大黄茎
+    - 食用大黄
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或部分农贸市场找到。
+    - 冷冻大黄茎可在进口超市或跨境电商平台购买，可作为替代品。

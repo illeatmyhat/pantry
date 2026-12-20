@@ -1,0 +1,40 @@
+fdc_id: 168904
+slug: macaroni-vegetable-enriched-cooked
+description: Macaroni, vegetable, enriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - vegetable macaroni
+    - veggie pasta
+    - vegetable pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for it in the pasta aisle alongside regular macaroni; it is typically
+      made with added vegetable powders (spinach, tomato, carrot) for color.
+    - Plain enriched macaroni or other short pasta shapes are good substitutes.
+ja-JP:
+  name: マカロニ、野菜入り、強化、調理済み
+  aliases:
+    - 野菜マカロニ
+    - ベジタブルマカロニ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - スーパーのパスタ・乾麺コーナーで野菜パウダー入りマカロニとして販売されていることがあります。
+    - 見つからない場合は通常のマカロニで代用できます。
+zh-CN:
+  name: 通心粉，蔬菜味，强化，熟制
+  aliases:
+    - 蔬菜通心粉
+    - 彩色通心粉
+    - 蔬菜意面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市面食或意大利面货架上寻找，通常含有菠菜、番茄或胡萝卜等蔬菜粉制成。
+    - 普通富强粉通心粉可作为替代品。

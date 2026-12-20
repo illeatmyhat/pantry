@@ -1,0 +1,41 @@
+fdc_id: 171266
+slug: milk-producer-fluid-3-7-percent-milkfat
+description: Milk, producer, fluid, 3.7% milkfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - whole milk
+    - raw milk
+    - farm milk
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Producer milk (raw, unprocessed) is not sold in regular supermarkets; look
+      for licensed raw milk dairies or specialty natural food stores where
+      permitted by state law.
+    - Pasteurized whole milk (3.25% milkfat) is the closest widely available
+      substitute.
+ja-JP:
+  name: 牛乳、生産者段階、液状、乳脂肪分3.7%
+  aliases:
+    - 生乳
+    - ノンホモ牛乳
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 未殺菌の生乳は一般のスーパーでは販売されておらず、農場直売や特定の自然食品店での入手となります。
+    - 市販の成分無調整牛乳（乳脂肪分3.5〜3.8%）が最も近い代替品です。
+zh-CN:
+  name: 牛奶，生产者级，液态，乳脂肪含量3.7%
+  aliases:
+    - 生牛乳
+    - 原奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 未经巴氏杀菌的生鲜奶在普通超市不销售，需通过农场直供渠道或特定生鲜平台购买。
+    - 市售全脂牛奶（脂肪含量3.0%–3.6%）是最接近的替代品。

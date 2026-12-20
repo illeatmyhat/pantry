@@ -1,0 +1,39 @@
+fdc_id: 173249
+slug: archway-home-style-cookies-iced-molasses
+description: Archway Home Style Cookies, Iced Molasses
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - iced molasses cookies
+    - molasses cookies with icing
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for Archway brand cookies in the cookie and snack aisle of most
+      supermarkets.
+    - These soft molasses cookies are topped with white icing and sold in bags
+      or trays.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、アイシング入りモラセスクッキー
+  aliases:
+    - モラセスクッキー
+    - 糖蜜クッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食品店やオンラインショップで入手できる場合があります。
+    - 国内では類似の軟らかいアイシングクッキーをお菓子コーナーで代用できます。
+zh-CN:
+  name: Archway 家庭风格曲奇，糖霜糖蜜饼干
+  aliases:
+    - 糖霜糖蜜曲奇
+    - 糖蜜饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 该产品为美国进口品牌，可在进口超市或跨境电商平台购买。
+    - 国内烘焙店或超市饼干区可寻找类似的软质糖霜饼干作为替代。

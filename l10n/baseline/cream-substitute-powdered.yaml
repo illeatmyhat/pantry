@@ -1,0 +1,41 @@
+fdc_id: 171263
+slug: cream-substitute-powdered
+description: Cream substitute, powdered
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - powdered coffee creamer
+    - non-dairy creamer
+    - coffee whitener
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found near the coffee and tea aisle, often alongside creamers and
+      sweeteners.
+    - Can substitute liquid non-dairy creamer or evaporated milk in most recipes.
+ja-JP:
+  name: クリーム代替品、粉末
+  aliases:
+    - 粉末コーヒークリーマー
+    - クリーミングパウダー
+    - コーヒーフレッシュ（粉末）
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - コーヒー・紅茶コーナーに砂糖や甘味料と並んで置かれていることが多いです。
+    - 液体タイプのコーヒークリーマーや無糖コンデンスミルクで代用できます。
+zh-CN:
+  name: 奶油替代品，粉末状
+  aliases:
+    - 植脂末
+    - 奶精粉
+    - 咖啡伴侣
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 通常在超市的咖啡/茶叶区或冲调饮品区可以找到。
+    - 可用淡奶油或液态咖啡伴侣代替。

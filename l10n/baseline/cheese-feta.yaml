@@ -1,0 +1,40 @@
+fdc_id: 173420
+slug: cheese-feta
+description: Cheese, feta
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - feta cheese
+    - feta
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the specialty cheese or dairy section of most supermarkets, often
+      sold in blocks packed in brine or pre-crumbled.
+    - Greek feta (PDO) and domestic-style feta are both widely available;
+      brine-packed blocks tend to have better flavor and texture.
+ja-JP:
+  name: チーズ、フェタ
+  aliases:
+    - フェタチーズ
+    - フェタ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入チーズコーナーで取り扱いがあることが多い。
+    - 見つからない場合はオンラインショップでも購入可能。
+zh-CN:
+  name: 奶酪，菲达
+  aliases:
+    - 菲达奶酪
+    - 费塔奶酪
+    - 羊奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 一般在进口超市或大型商超的进口奶酪区可以找到，通常以盐水浸泡的块状或碎屑状出售。
+    - 也可通过跨境电商购买。

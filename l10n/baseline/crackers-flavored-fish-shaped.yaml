@@ -1,0 +1,39 @@
+fdc_id: 174098
+slug: crackers-flavored-fish-shaped
+description: Crackers, flavored, fish-shaped
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fish crackers
+    - goldfish crackers
+    - fish-shaped snack crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and pretzels.
+    - Many brands and flavors are available at most supermarkets.
+ja-JP:
+  name: クラッカー、フレーバー付き、魚型
+  aliases:
+    - フィッシュクラッカー
+    - 魚型スナッククラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では類似の魚型スナックも代替として使えます。
+zh-CN:
+  name: 饼干，调味，鱼形
+  aliases:
+    - 鱼形饼干
+    - 鱼饼干
+    - 小鱼饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或进口食品区可以找到。
+    - 部分大型超市或会员店有售。

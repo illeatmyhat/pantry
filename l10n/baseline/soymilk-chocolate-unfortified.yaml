@@ -1,0 +1,38 @@
+fdc_id: 174293
+slug: soymilk-chocolate-unfortified
+description: Soymilk, chocolate, unfortified
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - chocolate soy milk
+    - chocolate soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Usually found in the refrigerated dairy alternative section or on the
+      shelf in shelf-stable cartons.
+    - Can substitute with other plant-based chocolate milks such as oat or
+      almond milk.
+ja-JP:
+  name: 豆乳、チョコレート、無強化
+  aliases:
+    - チョコレート豆乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの豆乳コーナーまたは飲料売り場で見つかります。
+    - 無強化タイプは一般的な強化豆乳より入手しにくい場合があります。
+zh-CN:
+  name: 豆浆，巧克力味，未强化
+  aliases:
+    - 巧克力豆浆
+    - 巧克力口味豆乳
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市饮料区或豆制品区可以找到。
+    - 未强化版本相对少见，可用普通强化巧克力豆浆代替。

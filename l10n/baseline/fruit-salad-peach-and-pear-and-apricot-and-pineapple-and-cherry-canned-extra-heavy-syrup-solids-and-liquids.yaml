@@ -1,0 +1,40 @@
+fdc_id: 174672
+slug: fruit-salad-peach-and-pear-and-apricot-and-pineapple-and-cherry-canned-extra-heavy-syrup-solids-and-liquids
+description: Fruit salad, (peach and pear and apricot and pineapple and cherry),
+  canned, extra heavy syrup, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit salad
+    - fruit cocktail
+    - mixed fruit in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle, typically near canned peaches and pears.
+      Look for 'extra heavy syrup' on the label if you want the sweetest
+      version.
+ja-JP:
+  name: フルーツサラダ（桃・洋梨・アプリコット・パイナップル・チェリー）、缶詰、エクストラヘビーシロップ漬け、固形分と液汁含む
+  aliases:
+    - 缶詰フルーツサラダ
+    - みつ豆用フルーツ缶
+    - シロップ漬け缶詰フルーツ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。「エクストラヘビーシロップ」は日本では「重糖液」に相当し、甘みが強いタイプです。
+zh-CN:
+  name: 水果沙拉（桃、梨、杏、菠萝、樱桃），罐装，超浓糖浆，固液混合
+  aliases:
+    - 罐头水果沙拉
+    - 什锦水果罐头
+    - 糖水杂果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可购得，通常与糖水桃子、糖水梨等罐头摆放在一起。超浓糖浆版含糖量较高，注意查看标签。

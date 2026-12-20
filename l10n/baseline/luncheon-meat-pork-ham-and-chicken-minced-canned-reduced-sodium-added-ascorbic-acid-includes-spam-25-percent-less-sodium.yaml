@@ -1,0 +1,40 @@
+fdc_id: 172950
+slug: luncheon-meat-pork-ham-and-chicken-minced-canned-reduced-sodium-added-ascorbic-acid-includes-spam-25-percent-less-sodium
+description: Luncheon meat, pork, ham, and chicken, minced, canned, reduced
+  sodium, added ascorbic acid, includes SPAM, 25% less sodium
+category: Sausages and Luncheon Meats
+brand: SPAM
+en-US:
+  aliases:
+    - reduced sodium Spam
+    - 25% less sodium Spam
+    - luncheon meat
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned meat aisle near the regular canned luncheon meat.
+ja-JP:
+  name: ランチョンミート、豚肉・ハム・鶏肉、ミンチ、缶詰、減塩、アスコルビン酸添加、SPAM（スパム）25%減塩を含む
+  aliases:
+    - スパム
+    - 減塩スパム
+    - ランチョンミート
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーの加工肉・缶詰肉の棚にあります。
+    - 沖縄系の食材コーナーで見つかることもあります。
+zh-CN:
+  name: 午餐肉，猪肉、火腿和鸡肉，绞碎，罐装，减钠，添加抗坏血酸，含SPAM（世棒）减钠25%
+  aliases:
+    - 午餐肉
+    - 世棒午餐肉
+    - 减盐午餐肉
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区的罐装肉类货架可以找到。
+    - 减钠款可能不如普通款常见，必要时可在进口超市或网购。

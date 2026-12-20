@@ -1,0 +1,41 @@
+fdc_id: 172795
+slug: rolls-french
+description: Rolls, french
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - French rolls
+    - dinner rolls
+    - crusty rolls
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section, either fresh-baked or packaged in the
+      bread aisle.
+    - Hoagie rolls or ciabatta rolls can substitute in most uses.
+ja-JP:
+  name: ロール、フランスパン風
+  aliases:
+    - フランスパンロール
+    - バゲットロール
+    - ハードロール
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのベーカリーコーナーまたはパン売り場で購入できます。
+    - バゲットを短く切って代用することもできます。
+zh-CN:
+  name: 餐包，法式
+  aliases:
+    - 法式小餐包
+    - 法棍小圆包
+    - 脆皮面包卷
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在超市烘焙区或面包货架找到，部分门店有现烤款。
+    - 也可用普通小餐包或切段的法棍代替。

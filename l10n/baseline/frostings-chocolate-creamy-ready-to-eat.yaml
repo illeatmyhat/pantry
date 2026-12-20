@@ -1,0 +1,39 @@
+fdc_id: 168795
+slug: frostings-chocolate-creamy-ready-to-eat
+description: Frostings, chocolate, creamy, ready-to-eat
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate frosting
+    - chocolate icing
+    - ready-to-eat chocolate frosting
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near cake mixes and decorating supplies.
+    - Can substitute homemade ganache or buttercream if a richer flavor is
+      desired.
+ja-JP:
+  name: フロスティング、チョコレート、クリーミー、そのまま使えるタイプ
+  aliases:
+    - チョコレートフロスティング
+    - チョコレートアイシング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店で取り扱いがあることが多いです。
+    - 国内では手作りのガナッシュやバタークリームで代用できます。
+zh-CN:
+  name: 糖霜，巧克力味，奶油型，即用型
+  aliases:
+    - 巧克力糖霜
+    - 巧克力裱花膏
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在进口超市或烘焙专卖店的烘焙原料区可以找到。
+    - 也可用自制巧克力奶油霜代替。

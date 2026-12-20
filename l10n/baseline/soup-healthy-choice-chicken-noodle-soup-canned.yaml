@@ -1,0 +1,36 @@
+fdc_id: 174545
+slug: soup-healthy-choice-chicken-noodle-soup-canned
+description: Soup, HEALTHY CHOICE Chicken Noodle Soup, canned
+category: Soups, Sauces, and Gravies
+brand: Healthy Choice
+en-US:
+  aliases:
+    - canned chicken noodle soup
+    - chicken noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket.
+ja-JP:
+  name: スープ、HEALTHY CHOICE チキンヌードルスープ、缶詰
+  aliases:
+    - チキンヌードルスープ
+    - 缶詰チキンスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系の缶スープは輸入食品店やカルディなどで扱う場合があります。
+    - 一般的な日本のスーパーでは入手しにくいです。
+zh-CN:
+  name: 汤，HEALTHY CHOICE 鸡肉面条汤，罐装
+  aliases:
+    - 罐装鸡肉面汤
+    - 鸡汤面罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 美式罐装汤多见于进口超市或跨境电商。
+    - 普通超市较少销售此类产品。

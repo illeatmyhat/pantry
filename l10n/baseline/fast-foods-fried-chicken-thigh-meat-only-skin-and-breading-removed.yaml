@@ -1,0 +1,25 @@
+fdc_id: 170358
+slug: fast-foods-fried-chicken-thigh-meat-only-skin-and-breading-removed
+description: Fast Foods, Fried Chicken, Thigh, meat only, skin and breading removed
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fried chicken thigh (meat only)
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、フライドチキン、もも肉、肉のみ、皮と衣を除いたもの
+  aliases:
+    - フライドチキン（もも肉、肉のみ）
+  errand: null
+  notes:
+    - ファストフード店のメニュー品であり、小売では販売されていません。
+zh-CN:
+  name: 快餐，炸鸡，鸡腿，仅肉，去皮去裹粉
+  aliases:
+    - 炸鸡腿（仅鸡肉）
+  errand: null
+  notes:
+    - 这是快餐店菜单食品，零售渠道不出售。

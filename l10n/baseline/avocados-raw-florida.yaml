@@ -1,0 +1,39 @@
+fdc_id: 171707
+slug: avocados-raw-florida
+description: Avocados, raw, Florida
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Florida avocado
+    - green avocado
+    - Slimcado
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for large, smooth-skinned green avocados; they stay green even when
+      ripe, unlike Hass.
+    - Florida avocados are lower in fat and larger than Hass; not a perfect
+      substitute in guacamole but work well sliced.
+ja-JP:
+  name: アボカド、生、フロリダ産
+  aliases:
+    - フロリダアボカド
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やデパ地下の青果コーナーで見かけることがあります。
+    - 一般的なハスアボカドより大きく、皮が滑らかで緑色のままです。
+zh-CN:
+  name: 牛油果，生，佛罗里达州产
+  aliases:
+    - 佛罗里达牛油果
+    - 绿皮牛油果
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 佛罗里达牛油果皮光滑、颜色翠绿，体型较大，脂肪含量低于哈斯品种。
+    - 在进口超市或高端生鲜超市的水果区偶尔可见，普通超市较少见。

@@ -1,0 +1,41 @@
+fdc_id: 169898
+slug: yogurt-fruit-variety-nonfat
+description: Yogurt, fruit variety, nonfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - nonfat fruit yogurt
+    - fat-free fruit yogurt
+    - 0% fruit yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section of the dairy aisle, typically alongside other
+      flavored yogurts.
+    - Often labeled as 0% fat or fat-free; widely available in single-serve cups
+      and multipacks.
+ja-JP:
+  name: ヨーグルト、フルーツ入り、無脂肪
+  aliases:
+    - フルーツヨーグルト
+    - 無脂肪フルーツヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーにあるヨーグルト売り場でご確認ください。
+    - 低脂肪タイプや加糖タイプと隣接して陳列されていることが多いです。
+zh-CN:
+  name: 酸奶，水果口味，脱脂
+  aliases:
+    - 脱脂水果酸奶
+    - 无脂水果酸奶
+    - 果味脱脂酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的酸奶货架上可以找到，通常与其他口味酸奶放在一起。
+    - 常见于杯装或桶装，标注为脱脂或零脂肪。

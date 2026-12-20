@@ -1,0 +1,41 @@
+fdc_id: 174297
+slug: vitasoy-usa-organic-nasoya-super-firm-cubed-tofu
+description: Vitasoy USA, Organic Nasoya Super Firm Cubed Tofu
+category: Legumes and Legume Products
+brand: Nasoya
+en-US:
+  aliases:
+    - super firm cubed tofu
+    - extra firm tofu cubes
+    - organic firm tofu
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Find it refrigerated near other tofu and plant-based proteins, often in
+      the produce or natural foods section.
+    - Works as a direct swap for any extra-firm or firm tofu in stir-fries,
+      salads, or grain bowls.
+ja-JP:
+  name: Vitasoy USA、オーガニック Nasoya スーパーファーム 角切り豆腐
+  aliases:
+    - カット豆腐
+    - 有機角切り豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食品を扱う輸入食品店やオンラインショップで入手可能です。
+    - 国内の木綿豆腐（水切り済み）で代用できます。
+zh-CN:
+  name: Vitasoy USA，有机 Nasoya 超硬豆腐丁
+  aliases:
+    - 有机豆腐块
+    - 超硬豆腐
+    - 老豆腐丁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 该品牌为美国产品，可在进口超市或跨境电商平台购买。
+    - 可用国内市售老豆腐（北豆腐）切块代替。

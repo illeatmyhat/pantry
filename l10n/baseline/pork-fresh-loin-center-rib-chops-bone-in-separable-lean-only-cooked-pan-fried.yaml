@@ -1,0 +1,41 @@
+fdc_id: 167883
+slug: pork-fresh-loin-center-rib-chops-bone-in-separable-lean-only-cooked-pan-fried
+description: Pork, fresh, loin, center rib (chops), bone-in, separable lean
+  only, cooked, pan-fried
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork rib chops
+    - bone-in pork chops
+    - center cut pork chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter as bone-in center-cut or rib pork chops.
+    - Boneless loin chops are an easy substitute.
+ja-JP:
+  name: 豚肉、生鮮、ロース、リブ寄り（チョップ）、骨付き、赤身のみ、加熱調理済み、フライパン焼き
+  aliases:
+    - 豚ロース骨付き
+    - ポークチョップ用
+    - 骨付き豚ロース
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で骨付き豚ロース肉として販売されています。
+    - 骨付きが見つからない場合は豚ロース厚切りで代用できます。
+zh-CN:
+  name: 猪肉，鲜，里脊（外脊），靠肋部位（排骨块），带骨，仅瘦肉部分，熟，煎
+  aliases:
+    - 带骨猪排
+    - 猪大排
+    - 猪肋排块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区购买带骨猪大排或猪排即可。
+    - 买不到带骨的可用去骨猪里脊厚切代替。

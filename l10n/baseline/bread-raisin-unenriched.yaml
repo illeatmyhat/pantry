@@ -1,0 +1,36 @@
+fdc_id: 172817
+slug: bread-raisin-unenriched
+description: Bread, raisin, unenriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - raisin bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other sliced loaves.
+    - Most supermarkets carry both sliced and unsliced varieties.
+ja-JP:
+  name: パン、レーズン入り、非強化
+  aliases:
+    - レーズンブレッド
+    - レーズン食パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パン・菓子パンコーナーで見つかることが多いです。
+    - スーパーのベーカリーコーナーや製パンコーナーを確認してください。
+zh-CN:
+  name: 面包，葡萄干，未强化
+  aliases:
+    - 葡萄干面包
+    - 提子面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架上可找到。
+    - 普通超市通常有袋装切片葡萄干面包出售。

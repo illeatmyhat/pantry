@@ -1,0 +1,39 @@
+fdc_id: 173649
+slug: beverages-dairy-drink-mix-chocolate-reduced-calorie-with-low-calorie-sweeteners-powder
+description: Beverages, Dairy drink mix, chocolate, reduced calorie, with
+  low-calorie sweeteners, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sugar-free chocolate milk mix
+    - diet hot cocoa mix
+    - low-calorie chocolate drink powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find this near hot cocoa mixes and powdered drink mixes in the beverage
+      aisle. Look for labels indicating 'reduced calorie' or 'sugar-free' to
+      match this product.
+ja-JP:
+  name: 飲料、乳製品ドリンクミックス、チョコレート、カロリー低減、低カロリー甘味料使用、粉末
+  aliases:
+    - シュガーフリーチョコレートドリンクパウダー
+    - 低カロリーココアミックス
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのドリンクミックスや粉末飲料コーナーで探してください。輸入食品コーナーで見つかる場合もあります。
+zh-CN:
+  name: 饮料、乳制品饮料混合粉、巧克力口味、减卡路里、含低卡甜味剂、粉末
+  aliases:
+    - 无糖巧克力冲调粉
+    - 低卡可可粉
+    - 减卡巧克力饮料粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在超市冲调饮料或奶茶粉区域可以找到此类产品。也可在进口超市或电商平台选购。

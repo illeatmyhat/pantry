@@ -1,0 +1,37 @@
+fdc_id: 167531
+slug: crackers-cream-la-moderna-rikis-cream-crackers
+description: Crackers, cream, La Moderna Rikis Cream Crackers
+category: Baked Products
+brand: La Moderna
+en-US:
+  aliases:
+    - cream crackers
+    - Rikis cream crackers
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - A Mexican brand of cream crackers; look in Latin American grocery stores
+      in the international or snack aisle.
+    - Plain water crackers or butter crackers are common substitutes.
+ja-JP:
+  name: クラッカー、クリーム、ラ・モデルナ リキス クリームクラッカー
+  aliases:
+    - クリームクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - メキシコのブランドのクリームクラッカーで、輸入食品店や大型スーパーのインターナショナルコーナーで見つかることがあります。
+    - 一般的なクリームクラッカーで代用できます。
+zh-CN:
+  name: 饼干，奶油饼干，La Moderna Rikis奶油饼干
+  aliases:
+    - 奶油饼干
+    - 苏打饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这是墨西哥品牌的奶油饼干，可在进口超市或跨境电商平台购买。
+    - 可用普通奶油饼干或苏打饼干代替。

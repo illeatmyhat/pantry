@@ -1,0 +1,28 @@
+fdc_id: 170757
+slug: fast-foods-fried-chicken-drumstick-meat-and-skin-with-breading
+description: Fast Foods, Fried Chicken, Drumstick, meat and skin with breading
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fried chicken drumstick
+    - fried chicken leg
+  errand: null
+  notes:
+    - Sold as a fast-food menu item, not a packaged grocery product.
+ja-JP:
+  name: ファストフード、フライドチキン、ドラムスティック（骨付きもも下）、衣付きの肉と皮
+  aliases:
+    - フライドチキン
+    - 骨付きフライドチキン
+  errand: null
+  notes:
+    - ファストフード店のメニュー商品で、小売では購入できません。
+zh-CN:
+  name: 快餐、炸鸡、鸡腿（小腿）、带裹粉的肉与皮
+  aliases:
+    - 炸鸡腿
+    - 炸鸡小腿
+  errand: null
+  notes:
+    - 这是快餐店的菜品，超市不出售此即食成品。

@@ -1,0 +1,42 @@
+fdc_id: 175023
+slug: pie-crust-standard-type-dry-mix-prepared-baked
+description: Pie crust, standard-type, dry mix, prepared, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pie crust
+    - pie shell
+    - pastry crust
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Dry mix is found in the baking aisle; pre-baked shells are also available
+      in the bakery or freezer section.
+    - "Common substitute: refrigerated rolled pie dough found in the
+      dairy/refrigerated section."
+ja-JP:
+  name: パイクラスト、スタンダードタイプ、ドライミックス、調製済み、焼き上げ
+  aliases:
+    - パイ生地
+    - パイクラスト
+    - パイシェル
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで乾燥ミックスが見つかることがあります。
+    - 国内スーパーでは冷凍パイシートが代替品として入手しやすいです。
+zh-CN:
+  name: 派皮，标准型，干混合粉，已调制，烘烤
+  aliases:
+    - 派皮
+    - 馅饼皮
+    - 挞皮
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 干混合粉在进口超市或烘焙专卖店的烘焙原料区可以找到。
+    - 国内常见替代品为冷冻酥皮或现成挞皮，大型超市冷冻区有售。

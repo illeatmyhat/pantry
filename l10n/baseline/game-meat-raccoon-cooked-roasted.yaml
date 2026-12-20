@@ -1,0 +1,30 @@
+fdc_id: 174349
+slug: game-meat-raccoon-cooked-roasted
+description: Game meat, raccoon, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - raccoon meat
+    - coon meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Not sold in ordinary supermarkets; obtained from hunting or
+      specialty/wild-game butchers.
+    - Some online game-meat vendors may stock it occasionally.
+ja-JP:
+  name: ジビエ肉、アライグマ、調理済み、ロースト
+  aliases:
+    - アライグマ肉
+  errand: null
+  notes:
+    - 日本の小売店ではほぼ流通しておらず、入手は困難です。
+zh-CN:
+  name: 野味肉，浣熊，熟，烤制
+  aliases:
+    - 浣熊肉
+  errand: null
+  notes:
+    - 中国市场基本无零售，通常来自狩猎，难以购买。

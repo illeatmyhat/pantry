@@ -1,0 +1,41 @@
+fdc_id: 170281
+slug: candies-tamarind
+description: Candies, Tamarind
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - tamarind candy
+    - tamarind chews
+    - tamarind sweets
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Often found in the international or Latin foods aisle; also widely
+      available at Mexican and Asian grocery stores.
+    - Common forms include hard candies, chews, and pulp-coated pellets,
+      sometimes salted or chili-dusted.
+ja-JP:
+  name: キャンディー、タマリンド
+  aliases:
+    - タマリンドキャンディー
+    - タマリンド菓子
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - タマリンドキャンディーはアジア系・中南米系の輸入食品店や輸入菓子を扱う専門店で見つかることが多いです。
+    - オンラインでも購入可能です。
+zh-CN:
+  name: 糖果，罗望子味
+  aliases:
+    - 罗望子糖
+    - 酸角糖
+    - tamarind糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的进口零食区或东南亚食品区可以找到，也可在东南亚食品专卖店购买。
+    - 常见形态有硬糖、软糖和裹粉颗粒糖，有时带辣椒或盐味。

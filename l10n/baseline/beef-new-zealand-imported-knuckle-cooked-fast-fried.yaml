@@ -1,0 +1,39 @@
+fdc_id: 173085
+slug: beef-new-zealand-imported-knuckle-cooked-fast-fried
+description: Beef, New Zealand, imported, knuckle, cooked, fast fried
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef knuckle
+    - sirloin tip
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Beef knuckle (sirloin tip) is a lean cut often found at butcher shops;
+      ordinary supermarkets may carry it as 'sirloin tip roast' or 'round tip'.
+    - New Zealand grass-fed beef may require a specialty or gourmet grocer.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、シンタマ（ナックル）、調理済み、強火で短時間焼き
+  aliases:
+    - シンタマ
+    - 牛もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - シンタマ（ナックル）は精肉店や輸入肉を扱う店で入手しやすい赤身の部位です。
+    - 一般のスーパーではもも肉として売られていることがあります。
+zh-CN:
+  name: 牛肉，新西兰，进口，膝圆（和尚头），熟制，快速煎
+  aliases:
+    - 和尚头
+    - 牛霖
+    - 牛膝圆
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 膝圆（牛霖）是较瘦的部位，可在进口超市或专门肉铺购买。
+    - 普通超市可用牛后腿肉替代。

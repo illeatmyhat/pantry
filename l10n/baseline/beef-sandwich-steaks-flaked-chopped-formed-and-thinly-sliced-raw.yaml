@@ -1,0 +1,38 @@
+fdc_id: 170600
+slug: beef-sandwich-steaks-flaked-chopped-formed-and-thinly-sliced-raw
+description: Beef, sandwich steaks, flaked, chopped, formed and thinly sliced, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - sandwich steaks
+    - steak-umms
+    - thinly sliced sandwich steak
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Usually sold frozen in boxes in the frozen meat aisle.
+    - Used for cheesesteaks; look near other frozen burger patties and steaks.
+ja-JP:
+  name: 牛肉、サンドイッチ用ステーキ、ほぐし・刻み・成形して薄切りにしたもの、生
+  aliases:
+    - 薄切りステーキ肉
+    - サンドイッチ用牛肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - この成形薄切り牛肉は日本では一般的でなく、輸入食材店や通販が現実的です。
+    - 代用には薄切りの牛肩ロースやしゃぶしゃぶ用肉が使えます。
+zh-CN:
+  name: 牛肉，三明治牛排，碎肉重组薄切片，生
+  aliases:
+    - 重组薄切牛排
+    - 三明治牛排片
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 这种碎肉重组的薄切牛排在国内超市少见，多靠进口超市或网购。
+    - 可用涮锅用的牛肉薄片替代。

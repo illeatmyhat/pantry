@@ -1,0 +1,37 @@
+fdc_id: 174111
+slug: beverages-kiwi-strawberry-juice-drink
+description: Beverages, Kiwi Strawberry Juice Drink
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - kiwi strawberry juice drink
+    - kiwi strawberry drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle alongside other flavored juice drinks.
+    - Often sold in single-serve bottles or multi-packs near sports drinks and
+      juice boxes.
+ja-JP:
+  name: 飲料、キウイストロベリージュースドリンク
+  aliases:
+    - キウイストロベリードリンク
+    - キウイいちごジュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では類似フレーバーのジュースドリンクが一般スーパーでも販売されています。
+zh-CN:
+  name: 饮料，猕猴桃草莓果汁饮料
+  aliases:
+    - 猕猴桃草莓饮料
+    - 奇异果草莓汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常与其他果汁饮料摆放在一起。

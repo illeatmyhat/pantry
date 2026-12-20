@@ -1,0 +1,39 @@
+fdc_id: 168647
+slug: beef-round-tip-round-roast-separable-lean-and-fat-trimmed-to-0-fat-select-raw
+description: Beef, round, tip round, roast, separable lean and fat, trimmed to
+  0" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - tip roast
+    - sirloin tip roast
+    - round tip roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher if not pre-cut.
+    - Bottom round or eye of round roast work as substitutes.
+ja-JP:
+  name: 牛肉、もも、ランプ（ティップ）、ロースト用、赤身と脂身、脂身を0インチに整形、セレクト、生
+  aliases:
+    - 牛もも肉ブロック
+    - ローストビーフ用牛もも肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場のブロック肉コーナーにあります。
+    - かたまり肉が見当たらない場合は精肉店で相談するとよいです。
+zh-CN:
+  name: 牛肉、后腿、米龙（臀尖）、烤用、瘦肉带肥肉、修去0英寸肥膘、Select级、生
+  aliases:
+    - 牛后腿肉块
+    - 烤牛肉用后腿肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区的牛肉块区域可找到。
+    - 也可用牛腱子或其他后腿整块肉替代。

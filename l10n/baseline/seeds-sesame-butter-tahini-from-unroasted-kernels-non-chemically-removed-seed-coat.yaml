@@ -1,0 +1,44 @@
+fdc_id: 169406
+slug: seeds-sesame-butter-tahini-from-unroasted-kernels-non-chemically-removed-seed-coat
+description: Seeds, sesame butter, tahini, from unroasted kernels
+  (non-chemically removed seed coat)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - tahini
+    - sesame paste
+    - sesame butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for tahini made from unroasted sesame seeds, sometimes labeled 'raw
+      tahini' or 'unhulled tahini,' near nut butters or in the international
+      aisle.
+    - Hulled (roasted) tahini is far more common; check Middle Eastern or
+      natural food stores for raw, unhulled versions.
+ja-JP:
+  name: 種子、ごまバター、タヒニ、未焙煎の実から（非化学的除皮）
+  aliases:
+    - タヒニ
+    - 生ねりごま
+    - ごまペースト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 未焙煎・非化学処理のタヒニは輸入食材店や中東食材専門店で取り扱いがあります。
+    - 一般的な焙煎済みのねりごまはスーパーの調味料コーナーで購入できます。
+zh-CN:
+  name: 种子，芝麻酱，塔希尼，由未烘焙的仁制成（非化学去皮）
+  aliases:
+    - 芝麻酱
+    - 塔希尼
+    - 生芝麻酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 普通超市调味品区常有芝麻酱出售，但未烘焙、非化学去皮的版本较少见，可在进口超市或网购平台寻找。
+    - 国内常见芝麻酱多为烘焙制品，与此描述的生芝麻酱口味略有不同。

@@ -1,0 +1,38 @@
+fdc_id: 169390
+slug: cauliflower-green-cooked-no-salt-added
+description: Cauliflower, green, cooked, no salt added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green cauliflower
+    - broccoflower
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for green cauliflower or broccoflower in the produce section, often
+      near regular cauliflower and broccoli.
+    - If unavailable fresh, try farmers markets or specialty grocers.
+ja-JP:
+  name: カリフラワー、グリーン、加熱調理済み、食塩不使用
+  aliases:
+    - グリーンカリフラワー
+    - ブロッコフラワー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - グリーンカリフラワーは一般スーパーではあまり見かけず、輸入食材店や大型食品専門店で入手できることがあります。
+    - 通常の白いカリフラワーやブロッコリーで代用できます。
+zh-CN:
+  name: 花椰菜，绿色，熟制，未加盐
+  aliases:
+    - 绿花椰菜
+    - 绿菜花
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 绿色花椰菜在普通超市较少见，可在进口超市或大型生鲜市场寻找。
+    - 普通白色花椰菜或西兰花可作替代。

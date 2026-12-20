@@ -1,0 +1,40 @@
+fdc_id: 173181
+slug: beverages-protein-powder-soy-based
+description: Beverages, Protein powder soy based
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - soy protein powder
+    - soy protein shake mix
+    - plant-based protein powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the health/nutrition aisle alongside other protein powders and
+      supplements.
+    - Whey-based or pea protein powders can substitute if soy is not a concern.
+ja-JP:
+  name: 飲料、プロテインパウダー・大豆ベース
+  aliases:
+    - ソイプロテイン
+    - 大豆プロテインパウダー
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スポーツ用品店やドラッグストア、スーパーのサプリメントコーナーで取り扱いがあります。
+    - ホエイプロテインや他の植物性プロテインで代用可能です。
+zh-CN:
+  name: 饮品，大豆基蛋白粉
+  aliases:
+    - 大豆蛋白粉
+    - 植物蛋白粉
+    - 豆蛋白粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市保健品或冲调饮品区可以找到。
+    - 乳清蛋白粉或豌豆蛋白粉可作为替代品。

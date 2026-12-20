@@ -1,0 +1,27 @@
+fdc_id: 173269
+slug: fast-foods-croissant-with-egg-cheese-and-bacon
+description: Fast foods, croissant, with egg, cheese, and bacon
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - bacon egg and cheese croissant
+  errand: null
+  notes:
+    - This is a fast-food breakfast sandwich, ordered from a counter rather than
+      bought packaged.
+ja-JP:
+  name: ファストフード、クロワッサン、卵・チーズ・ベーコン入り
+  aliases:
+    - ベーコンエッグチーズクロワッサン
+  errand: null
+  notes:
+    - ファストフード店の朝食メニューで、店頭で注文する商品です。
+zh-CN:
+  name: 快餐，牛角面包，加蛋、奶酪和培根
+  aliases:
+    - 培根蛋奶酪牛角包
+    - 早餐牛角包三明治
+  errand: null
+  notes:
+    - 这是快餐店的早餐三明治，需在店内点餐，超市不出售。

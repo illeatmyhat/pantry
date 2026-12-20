@@ -1,0 +1,37 @@
+fdc_id: 172097
+slug: chili-con-carne-with-beans-canned-entree
+description: Chili con carne with beans, canned entree
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - canned chili
+    - chili con carne
+    - chili with beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups and chili aisle.
+ja-JP:
+  name: チリコンカン、豆入り、缶詰の主菜
+  aliases:
+    - チリコンカン缶
+    - チリビーンズ缶
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食品店や大型スーパーの缶詰・輸入食品コーナーで見つかる。
+    - 取り扱いが少ない場合はネット通販が確実。
+zh-CN:
+  name: 辣味肉酱配豆，罐装主菜
+  aliases:
+    - 辣肉酱罐头
+    - 墨西哥辣豆酱罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 多在进口超市的罐头区出售。
+    - 普通超市少见，可在跨境电商购买。

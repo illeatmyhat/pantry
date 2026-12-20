@@ -1,0 +1,39 @@
+fdc_id: 172636
+slug: lamb-new-zealand-imported-neck-chops-separable-lean-and-fat-cooked-braised
+description: Lamb, New Zealand, imported, neck chops, separable lean and fat,
+  cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb neck chops
+    - New Zealand lamb neck chops
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Neck chops are a less common cut; ask the butcher counter or look for
+      imported New Zealand lamb.
+    - Lamb shoulder chops or stewing lamb are good substitutes for braising.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ネックチョップ、赤身と脂身、調理済み、蒸し煮
+  aliases:
+    - ラムネック
+    - ラム肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラム肉は輸入食品店や大型スーパーの精肉コーナーで扱うことが多いです。
+    - ネック部位は入手しにくいため、ラム肩肉やシチュー用ラムで代用できます。
+zh-CN:
+  name: 羊肉，新西兰，进口，颈部排，瘦肉与肥肉，已烹制，焖
+  aliases:
+    - 羊颈肉
+    - 新西兰羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉多见于大型超市或进口食品店的肉类区。
+    - 羊颈不易购得，可用羊肩肉或炖煮用羊肉替代。

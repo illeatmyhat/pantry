@@ -1,0 +1,37 @@
+fdc_id: 170113
+slug: potatoes-baked-skin-only-with-salt
+description: Potatoes, baked, skin only, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato skin
+    - potato skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet potatoes in the produce section and bake them yourself; the
+      skin is not sold separately at retail.
+    - Leftover skins from baked potatoes can be crisped in the oven or air fryer
+      as a snack.
+ja-JP:
+  name: じゃがいも、ベイクド、皮のみ、塩味
+  aliases:
+    - ベイクドポテトの皮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 皮だけを単体で販売する店はほぼないため、じゃがいもを購入して自宅で焼いてください。
+    - ホクホク系のじゃがいも（男爵など）を使うとベイクドポテトに適しています。
+zh-CN:
+  name: 土豆，烤制，仅皮，加盐
+  aliases:
+    - 烤土豆皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 市场上通常不单独出售烤土豆皮，需购买土豆自行烤制后取皮食用。
+    - 可选用淀粉含量较高的土豆品种，烤出的皮更酥脆。

@@ -1,0 +1,39 @@
+fdc_id: 170120
+slug: pumpkin-leaves-cooked-boiled-drained-with-salt
+description: Pumpkin leaves, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pumpkin greens
+    - pumpkin vine leaves
+    - squash leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for pumpkin or squash leaves at farmers markets, African or Caribbean
+      grocery stores, or Asian markets in season.
+    - Young zucchini or sweet potato leaves can substitute.
+ja-JP:
+  name: カボチャの葉、調理済み、塩茹で、水切り
+  aliases:
+    - かぼちゃの葉
+    - カボチャの若葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系や中南米系の食材店で入手できることがあります。国内での流通は少なく、家庭菜園からの入手が一般的です。
+    - ズッキーニの葉やサツマイモの葉で代用できます。
+zh-CN:
+  name: 南瓜叶，煮熟，沸水煮，沥干，加盐
+  aliases:
+    - 南瓜叶
+    - 南瓜苗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在农贸市场或超市蔬菜区的时令蔬菜区域可以找到，多见于夏秋季节。
+    - 可用红薯叶或空心菜叶代替。

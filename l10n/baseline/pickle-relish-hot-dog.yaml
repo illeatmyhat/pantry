@@ -1,0 +1,39 @@
+fdc_id: 168560
+slug: pickle-relish-hot-dog
+description: Pickle relish, hot dog
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - hot dog relish
+    - sweet pickle relish
+    - relish
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near ketchup and mustard in the condiments aisle.
+    - Labeled as 'hot dog relish' or 'sweet relish' depending on the brand.
+ja-JP:
+  name: ピクルスレリッシュ、ホットドッグ用
+  aliases:
+    - ホットドッグレリッシュ
+    - ピクルスレリッシュ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - スイートピクルスレリッシュとも呼ばれます。
+zh-CN:
+  name: 泡菜调味酱，热狗用
+  aliases:
+    - 热狗酱
+    - 甜泡菜酱
+    - 酸黄瓜调味酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或山姆会员店的调味品区可以找到。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,42 @@
+fdc_id: 174415
+slug: lamb-australian-imported-fresh-rib-chop-frenched-bone-in-separable-lean-and-fat-trimmed-to-1-8-fat-cooked-grilled
+description: Lamb, Australian, imported, fresh, rib chop, frenched, bone-in,
+  separable lean and fat, trimmed to 1/8" fat, cooked, grilled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb rib chops
+    - frenched lamb chops
+    - lamb rack chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look in the fresh lamb case; frenched rib chops are sometimes sold as a
+      whole rack you can cut.
+    - Imported Australian lamb is common in US supermarkets.
+ja-JP:
+  name: ラム肉、オーストラリア産、輸入、フレッシュ（非塩漬け）、リブチョップ、フレンチド（骨先処理）、骨付き、赤身と脂身、脂身を1/8インチに整形、加熱調理、グリル
+  aliases:
+    - ラムチョップ
+    - 骨付きラム
+    - ラムラックチョップ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーの輸入ラム肉売り場で探してください。
+    - スーパーによっては冷凍コーナーに置かれることもあります。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，新鲜（未腌制），肋排，剔骨修整（露骨），带骨，可分离瘦肉和脂肪，脂肪修整至1/8英寸，烹制，烤
+  aliases:
+    - 羊排
+    - 法式羊排
+    - 带骨羊肋排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区或进口肉类专柜可找到，常见冷冻包装。
+    - 进口澳洲羊排在大型超市和会员店较常见。

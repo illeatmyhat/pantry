@@ -1,0 +1,41 @@
+fdc_id: 172477
+slug: winged-beans-mature-seeds-cooked-boiled-with-salt
+description: Winged beans, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - winged beans
+    - goa beans
+    - four-angled beans
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Dried winged beans are rarely stocked even in specialty stores; look in
+      Southeast Asian or South Asian grocery stores.
+    - Canned or dried chickpeas or black-eyed peas can substitute in most
+      recipes.
+ja-JP:
+  name: ウィングドビーン、完熟種子、調理済み、塩茹で
+  aliases:
+    - シカクマメ
+    - 四角豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - シカクマメの乾燥豆はアジア系輸入食材店で取り扱いがある場合があります。
+    - 見つからない場合は大豆や黒目豆で代用できます。
+zh-CN:
+  name: 翼豆，成熟种子，煮熟，加盐水煮
+  aliases:
+    - 四棱豆
+    - 翼豆
+    - 四角豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 四棱豆干豆在东南亚食品店或进口超市偶有销售。
+    - 不易购得时可用鹰嘴豆或黑眼豆代替。

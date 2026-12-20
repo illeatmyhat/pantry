@@ -1,0 +1,39 @@
+fdc_id: 170672
+slug: sweeteners-for-baking-brown-contains-sugar-and-sucralose
+description: Sweeteners, for baking, brown, contains sugar and sucralose
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - brown sugar blend
+    - baking sweetener brown
+    - sucralose brown sugar mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near sugar and sugar substitutes.
+    - Use half the amount called for in recipes compared to regular brown sugar,
+      as directed on the package.
+ja-JP:
+  name: 甘味料、製菓用、ブラウン、砂糖とスクラロース含有
+  aliases:
+    - ブラウンシュガーブレンド
+    - 焼き菓子用甘味料（ブラウン）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 通常のブラウンシュガーを代替として使用できますが、甘さの調整が必要です。
+zh-CN:
+  name: 甜味剂，烘焙用，红糖型，含糖和三氯蔗糖
+  aliases:
+    - 红糖甜味剂
+    - 烘焙用代糖红糖
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 可用普通红糖代替，但需注意用量和甜度差异。

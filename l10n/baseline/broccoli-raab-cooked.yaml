@@ -1,0 +1,41 @@
+fdc_id: 170382
+slug: broccoli-raab-cooked
+description: Broccoli raab, cooked
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - rapini
+    - broccoli rabe
+    - broccoli raab
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for it in the produce section near other leafy greens or specialty
+      vegetables; more reliably stocked at Italian markets.
+    - Broccolini or regular broccoli can substitute in a pinch, though the
+      flavor will be milder.
+ja-JP:
+  name: ブロッコリー・ラーブ、加熱調理済み
+  aliases:
+    - ラピーニ
+    - ブロッコリーラーブ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - イタリア食材店や輸入食品を扱うスーパーの野菜売り場で見つかることがあります。
+    - 入手が難しい場合は、菜の花や小松菜で代用できます。
+zh-CN:
+  name: 西兰花苔（broccoli raab），熟制
+  aliases:
+    - 意大利芥蓝
+    - 嫩茎西兰花
+    - 芸薹
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少见，可在进口超市或精品食材店的蔬菜区找到。
+    - 可用菜薹或芥蓝代替，风味略有不同。

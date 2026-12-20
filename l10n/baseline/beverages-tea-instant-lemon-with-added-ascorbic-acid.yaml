@@ -1,0 +1,40 @@
+fdc_id: 171918
+slug: beverages-tea-instant-lemon-with-added-ascorbic-acid
+description: Beverages, tea, instant, lemon, with added ascorbic acid
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant lemon tea
+    - lemon iced tea mix
+    - lemon tea powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for powdered drink mixes near the Kool-Aid and Crystal Light in the
+      beverage aisle.
+    - Often sold in canisters or individual stick packets.
+ja-JP:
+  name: 飲料、紅茶、インスタント、レモン、アスコルビン酸添加
+  aliases:
+    - インスタントレモンティー
+    - 粉末レモンティー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 粉末飲料コーナーやインスタントティーのコーナーで見つかります。
+    - 個包装のスティックタイプやボトル入りが一般的です。
+zh-CN:
+  name: 饮料，茶，速溶，柠檬味，添加抗坏血酸
+  aliases:
+    - 速溶柠檬茶
+    - 柠檬茶粉
+    - 冲泡柠檬茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市饮料冲调区或固体饮料货架上可以找到。
+    - 常见罐装或小袋独立包装形式。

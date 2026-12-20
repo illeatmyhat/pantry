@@ -1,0 +1,40 @@
+fdc_id: 171582
+slug: sauce-pesto-classico-basil-pesto-ready-to-serve
+description: Sauce, pesto, CLASSICO, basil pesto, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: CLASSICO
+en-US:
+  aliases:
+    - basil pesto
+    - pesto sauce
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find jarred pesto on the pasta sauce aisle near marinara and Alfredo
+      sauces.
+    - Refrigerated fresh pesto is sometimes sold in the deli or dairy case.
+ja-JP:
+  name: ソース、ペスト、CLASSICO、バジルペスト、そのまま使用可
+  aliases:
+    - バジルソース
+    - ジェノベーゼソース
+    - ペスト
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - パスタソースの棚で瓶詰めが見つかります。
+    - ジェノベーゼソースとして売られていることも多いです。
+zh-CN:
+  name: 酱料、香蒜酱（青酱）、CLASSICO、罗勒青酱、即食
+  aliases:
+    - 青酱
+    - 罗勒青酱
+    - 香蒜酱
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 进口超市的意面酱料区可找到瓶装青酱。
+    - 普通超市较少见，可在跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 172226
+slug: ice-cream-sandwich
+description: Ice cream sandwich
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - ice cream sandwich
+    - ice cream bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside other ice cream bars and
+      treats.
+    - Many varieties available; rectangular sandwich with chocolate wafers is
+      the classic form.
+ja-JP:
+  name: アイスクリームサンドイッチ
+  aliases:
+    - アイスサンド
+    - アイスクリームサンド
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで販売されています。
+    - 国内では「アイスサンド」の名称で販売されていることが多いです。
+zh-CN:
+  name: 冰淇淋三明治
+  aliases:
+    - 冰淇淋夹心饼
+    - 雪糕夹心饼干
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋/雪糕专柜可以找到。
+    - 通常为巧克力饼干夹冰淇淋的形式，也有其他口味可选。

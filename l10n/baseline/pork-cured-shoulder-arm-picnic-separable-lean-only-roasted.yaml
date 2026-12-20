@@ -1,0 +1,38 @@
+fdc_id: 167880
+slug: pork-cured-shoulder-arm-picnic-separable-lean-only-roasted
+description: Pork, cured, shoulder, arm picnic, separable lean only, roasted
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - smoked picnic shoulder
+    - picnic ham
+    - cured pork shoulder
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold as a cured/smoked picnic shoulder in the fresh pork or ham case; the
+      lean-only figure refers to the meat after trimming fat.
+ja-JP:
+  name: 豚肉、塩漬け、肩、腕（ピクニック）、赤身のみ、ロースト
+  aliases:
+    - 豚肩肉（塩漬け）
+    - ピクニックハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 塩漬け・燻製の豚肩肉は一般的なスーパーでは入手しにくく、輸入食材店や精肉店、通販が確実。
+    - 代用として塊のロースハムやベーコンブロックが使える。
+zh-CN:
+  name: 猪肉、腌制、肩部、前腿（野餐肩）、仅瘦肉、烤制
+  aliases:
+    - 腌猪肩肉
+    - 猪前腿火腿
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 腌制烟熏的猪肩肉在普通超市少见，可在进口超市或线上购买。
+    - 可用整块西式火腿或培根块替代。

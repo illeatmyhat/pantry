@@ -1,0 +1,26 @@
+fdc_id: 170736
+slug: taco-bell-taco-salad
+description: TACO BELL, Taco Salad
+category: Fast Foods
+brand: TACO BELL
+en-US:
+  aliases:
+    - Taco Bell Taco Salad
+    - Fiesta Taco Salad
+  errand: null
+  notes:
+    - This is a fast-food menu item ordered at Taco Bell, not a retail product.
+ja-JP:
+  name: タコベル、タコサラダ
+  aliases:
+    - タコサラダ
+  errand: null
+  notes:
+    - タコベル店舗で注文するファストフードメニューであり、小売販売はされていません。
+zh-CN:
+  name: 塔可贝尔、墨西哥塔可沙拉
+  aliases:
+    - 塔可沙拉
+  errand: null
+  notes:
+    - 这是塔可贝尔餐厅的快餐菜品，无法在零售店购买。

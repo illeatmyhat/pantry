@@ -1,0 +1,39 @@
+fdc_id: 171736
+slug: beef-australian-imported-wagyu-loin-top-loin-steak-roast-boneless-separable-lean-only-aust-marble-score-9-raw
+description: Beef, Australian, imported, Wagyu, loin, top loin steak/roast,
+  boneless, separable lean only, Aust. marble score 9, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Wagyu strip steak
+    - Australian Wagyu top loin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported A9 Wagyu is sold by butcher shops and gourmet/online meat
+      retailers, not ordinary supermarkets.
+    - Domestic prime strip steak is a cheaper everyday substitute.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、和牛、ロイン、トップロイン（ストリップロイン）ステーキ／ロースト、骨なし、赤身のみ、オーストラリア霜降りスコア9、生
+  aliases:
+    - オージーワーグー
+    - ストリップロインステーキ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入の高級和牛は精肉専門店や百貨店の食品売場、通販で扱われます。
+    - 国産和牛のサーロインで代用できます。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，和牛，里脊部，上腰肉（西冷）牛排/烤肉块，去骨，仅瘦肉部分，澳大利亚雪花评分9，生
+  aliases:
+    - 澳洲和牛西冷
+    - 和牛上腰牛排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口高分和牛通常在高端超市、进口食品店或电商生鲜渠道购买。
+    - 可用普通西冷牛排替代以降低成本。

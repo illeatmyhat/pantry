@@ -1,0 +1,38 @@
+fdc_id: 174469
+slug: duck-wild-breast-meat-only-raw
+description: Duck, wild, breast, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - wild duck breast
+    - duck breast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Wild game is rarely in ordinary supermarkets; check a butcher, game
+      dealer, or order online.
+    - Farm-raised duck breast is the common substitute.
+ja-JP:
+  name: 鴨肉、野生、胸肉、赤身のみ、生
+  aliases:
+    - 野鴨の胸肉
+    - 鴨むね肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 天然のジビエは一般のスーパーにはほぼなく、専門店やネット通販で入手します。
+    - 代用には養殖の鴨むね肉や合鴨が使えます。
+zh-CN:
+  name: 鸭肉，野生，胸肉，仅瘦肉，生
+  aliases:
+    - 野鸭胸肉
+    - 鸭胸肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 野味在普通超市很难买到，可到专营店或网购。
+    - 可用养殖鸭胸肉代替。

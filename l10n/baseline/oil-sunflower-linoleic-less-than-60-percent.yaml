@@ -1,0 +1,39 @@
+fdc_id: 171017
+slug: oil-sunflower-linoleic-less-than-60-percent
+description: Oil, sunflower, linoleic (less than 60%)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sunflower oil
+    - sunflower cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for bottles labeled 'sunflower oil' in the cooking oils aisle;
+      standard linoleic (mid-oleic) varieties are widely available.
+    - High-oleic sunflower oil is a different product — check the label if the
+      fatty acid ratio matters for your recipe.
+ja-JP:
+  name: 油、ひまわり油、リノール酸型（60%未満）
+  aliases:
+    - ひまわり油
+    - サンフラワーオイル
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油売り場で「ひまわり油」として販売されています。
+    - 高オレイン酸タイプとは異なるため、用途に応じてラベルで脂肪酸組成を確認してください。
+zh-CN:
+  name: 油，葵花籽油，亚油酸型（低于60%）
+  aliases:
+    - 葵花籽油
+    - 葵花油
+    - 向日葵油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市食用油货架上可直接购买，标注

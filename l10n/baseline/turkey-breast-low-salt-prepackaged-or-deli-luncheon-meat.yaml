@@ -1,0 +1,36 @@
+fdc_id: 174572
+slug: turkey-breast-low-salt-prepackaged-or-deli-luncheon-meat
+description: Turkey breast, low salt, prepackaged or deli, luncheon meat
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - deli turkey
+    - sliced turkey breast
+    - low-sodium turkey
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look at the deli counter or in the refrigerated prepackaged lunch meat
+      section.
+ja-JP:
+  name: 七面鳥胸肉、減塩、プレパッケージまたはデリ、ランチョンミート
+  aliases:
+    - ターキーブレストハム
+    - スライスターキー
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 七面鳥のスライスハムは輸入食材店や大型スーパーの一部で扱う。鶏胸肉のハムやスモークチキンで代用できる。
+zh-CN:
+  name: 火鸡胸肉，低盐，预包装或熟食店，午餐肉
+  aliases:
+    - 火鸡胸肉切片
+    - 火鸡火腿
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 火鸡切片火腿多在进口超市或精品超市冷藏区有售，普通超市少见。可用鸡胸火腿或烟熏鸡肉替代。

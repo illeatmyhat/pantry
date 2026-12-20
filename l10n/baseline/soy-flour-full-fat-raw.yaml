@@ -1,0 +1,39 @@
+fdc_id: 174273
+slug: soy-flour-full-fat-raw
+description: Soy flour, full-fat, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - full-fat soy flour
+    - whole soy flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or natural foods aisle; also common at health food
+      stores.
+    - Full-fat soy flour retains its natural oils — do not substitute defatted
+      soy flour without adjusting fat in the recipe.
+ja-JP:
+  name: 大豆粉、全脂肪、生
+  aliases:
+    - 大豆粉
+    - フルファット大豆粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや自然食品売り場で見つかることが多いです。
+    - 脱脂大豆粉とは油脂分が異なるため、レシピによって使い分けてください。
+zh-CN:
+  name: 大豆粉，全脂，生
+  aliases:
+    - 全脂大豆粉
+    - 豆粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 一般大型超市的粮油区或烘焙原料区可找到。
+    - 全脂大豆粉含天然油脂，不可直接替代脱脂大豆粉，需相应调整配方中的油脂用量。

@@ -1,0 +1,37 @@
+fdc_id: 174231
+slug: fish-butterfish-cooked-dry-heat
+description: Fish, butterfish, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - butterfish
+    - Pacific pompano
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole or filleted butterfish at a fish market or the seafood
+      counter; availability is limited and seasonal.
+    - Pompano or black cod can substitute.
+ja-JP:
+  name: 魚、バターフィッシュ、調理済み、乾熱調理
+  aliases:
+    - バターフィッシュ
+    - マナガツオ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場や魚屋で扱われることがあるが入荷は限られる。
+    - マナガツオやギンダラで代用できる。
+zh-CN:
+  name: 鱼，鲳鱼，烹制，干热法
+  aliases:
+    - 鲳鱼
+    - 平鱼
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在水产区可买到新鲜或冷冻鲳鱼。

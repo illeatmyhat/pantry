@@ -1,0 +1,40 @@
+fdc_id: 168580
+slug: mushrooms-oyster-raw
+description: Mushrooms, oyster, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - oyster mushrooms
+    - pleurotus mushrooms
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find them loose or in small packs in the produce section, often near other
+      specialty mushrooms.
+    - Shiitake or cremini mushrooms can substitute in most recipes.
+ja-JP:
+  name: マッシュルーム、ヒラタケ、生
+  aliases:
+    - ヒラタケ
+    - 平茸
+    - エリンギの代替きのこ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場でパック売りされています。
+    - しいたけやエリンギで代用できます。
+zh-CN:
+  name: 蘑菇，平菇，生
+  aliases:
+    - 平菇
+    - 蚝菇
+    - 秀珍菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区通常有散装或袋装平菇出售。
+    - 可用香菇或金针菇代替。

@@ -1,0 +1,38 @@
+fdc_id: 175076
+slug: archway-home-style-cookies-strawberry-filled
+description: Archway Home Style Cookies, Strawberry Filled
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - strawberry filled cookies
+    - Archway strawberry cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie aisle of most supermarkets alongside other packaged
+      cookies.
+    - If unavailable locally, can be ordered online.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、ストロベリーフィルド
+  aliases:
+    - ストロベリークッキー
+    - いちごクリームクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食品店やオンラインで入手可能です。
+    - 国内の類似品としては、いちごジャム入りクッキーで代用できます。
+zh-CN:
+  name: Archway家常饼干，草莓夹心
+  aliases:
+    - 草莓夹心饼干
+    - 草莓馅饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内可用草莓果酱夹心饼干代替。

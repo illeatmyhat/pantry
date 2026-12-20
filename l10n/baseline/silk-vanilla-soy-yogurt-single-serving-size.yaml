@@ -1,0 +1,35 @@
+fdc_id: 175226
+slug: silk-vanilla-soy-yogurt-single-serving-size
+description: SILK Vanilla soy yogurt (single serving size)
+category: Legumes and Legume Products
+brand: SILK
+en-US:
+  aliases:
+    - soy yogurt
+    - vanilla soy yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or plant-based section alongside other
+      non-dairy yogurts.
+ja-JP:
+  name: SILK バニラ豆乳ヨーグルト（一人分サイズ）
+  aliases:
+    - 豆乳ヨーグルト
+    - ソイヨーグルト
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 国産の豆乳ヨーグルトは一部のスーパーの乳製品売り場にあるが、このブランドは輸入食品店や通販が中心。
+zh-CN:
+  name: SILK 香草味豆奶酸奶（单份装）
+  aliases:
+    - 豆奶酸奶
+    - 植物酸奶
+  errand:
+    store: online
+    section: dairy
+  notes:
+    - 国内普通超市少见，多通过进口超市或跨境电商购买。

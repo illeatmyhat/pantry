@@ -1,0 +1,37 @@
+fdc_id: 167602
+slug: seaweed-canadian-cultivated-emi-tsunomata-dry
+description: Seaweed, Canadian Cultivated EMI-TSUNOMATA, dry
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried seaweed
+    - tsunomata seaweed
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look in the Japanese/Asian grocery dried seaweed section.
+    - Often sold dried in packets near nori and wakame.
+ja-JP:
+  name: 海藻、カナダ産養殖エミツノマタ、乾燥
+  aliases:
+    - 乾燥ツノマタ
+    - ツノマタ
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 乾物コーナーで海藻類として扱われます。
+    - 入手しにくい場合は通販も利用できます。
+zh-CN:
+  name: 海藻，加拿大养殖EMI-TSUNOMATA（角叉菜），干
+  aliases:
+    - 干角叉菜
+    - 干海藻
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 这种特定品种较少见，多通过网购获得。
+    - 可在干货海产区寻找类似的干海藻替代。

@@ -1,0 +1,43 @@
+fdc_id: 173601
+slug: oil-industrial-palm-kernel-hydrogenated-confection-fat-uses-similar-to-95-degree-hard-butter
+description: Oil, industrial, palm kernel (hydrogenated), confection fat, uses
+  similar to 95 degree hard butter
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hydrogenated palm kernel oil
+    - confectionery fat
+    - palm kernel confection fat
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is an industrial confectionery fat not sold at retail; home bakers
+      cannot easily source it in consumer packaging.
+    - Cocoa butter or refined coconut oil can serve as partial substitutes in
+      chocolate and candy applications.
+ja-JP:
+  name: 油脂、業務用、パーム核油（水素添加）、菓子用脂肪、95度ハードバター類似用途
+  aliases:
+    - 水添パーム核油
+    - 菓子用油脂
+    - コンフェクションファット
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用原料のため一般小売店では販売されておらず、製菓材料の専門業者やオンラインで入手するのが現実的です。
+    - 家庭での代替品としては精製ココナッツオイルやカカオバターが近い用途で使用できます。
+zh-CN:
+  name: 油脂，工业用，棕榈仁油（氢化），糖果用脂肪，用途类似95度硬质黄油
+  aliases:
+    - 氢化棕榈仁油
+    - 糖果专用油脂
+    - 代可可脂
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为工业级糖果用油脂，普通超市不售，需通过食品原料专业渠道或线上采购。
+    - 家庭制作中可用精炼椰子油或可可脂作为部分替代品。

@@ -1,0 +1,40 @@
+fdc_id: 170885
+slug: whey-acid-fluid
+description: Whey, acid, fluid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - acid whey
+    - liquid whey
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Fluid acid whey is a byproduct of yogurt or cottage cheese production and
+      is rarely sold at retail; look at local dairy farms or specialty food
+      co-ops.
+    - Powdered whey is far more commonly available; fluid acid whey may need to
+      be sourced directly from a dairy producer.
+ja-JP:
+  name: ホエイ（乳清）、酸性、液状
+  aliases:
+    - 酸性ホエイ
+    - 液体乳清
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 酸性の液状ホエイはヨーグルトやカッテージチーズの副産物で、一般のスーパーではほとんど流通していません。
+    - 乳製品専門店や直販農場で入手できる場合があります。
+zh-CN:
+  name: 乳清，酸性，液态
+  aliases:
+    - 酸性乳清
+    - 液态乳清
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 液态酸性乳清是酸奶或农家奶酪生产的副产品，零售渠道极为少见，通常需向乳品加工厂直接购买。
+    - 粉状乳清蛋白粉在进口超市或电商平台上更容易购得，可作为替代选择。

@@ -1,0 +1,32 @@
+fdc_id: 169627
+slug: candies-hershey-s-almond-joy-bites
+description: Candies, HERSHEY'S, ALMOND JOY BITES
+category: Sweets
+brand: HERSHEY'S
+en-US:
+  aliases:
+    - Almond Joy Bites
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle near other chocolate bars and bagged candy.
+ja-JP:
+  name: キャンディ、HERSHEY'S、アーモンド・ジョイ・バイツ
+  aliases:
+    - アーモンドジョイ
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 輸入菓子店や輸入食品コーナーで見かけることがあるが、通常はオンライン購入が確実。
+zh-CN:
+  name: 糖果，好时（HERSHEY'S），杏仁乐巧克力粒（ALMOND JOY BITES）
+  aliases:
+    - 杏仁乐
+    - 好时杏仁椰子巧克力
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口食品店或跨境电商购买，普通超市较少见。

@@ -1,0 +1,38 @@
+fdc_id: 174687
+slug: jackfruit-raw
+description: Jackfruit, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - jackfruit
+    - raw jackfruit
+    - fresh jackfruit
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for whole or pre-cut jackfruit at Asian grocery stores or
+      well-stocked international supermarkets. Canned young jackfruit is widely
+      available at many mainstream grocery stores.
+ja-JP:
+  name: ジャックフルーツ、生
+  aliases:
+    - ジャックフルーツ
+    - パラミツ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店や大型スーパーの輸入青果コーナーで取り扱いがある場合があります。缶詰のヤングジャックフルーツはネット通販でも入手しやすいです。
+zh-CN:
+  name: 菠萝蜜，生
+  aliases:
+    - 菠萝蜜
+    - 木菠萝
+    - 树菠萝
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在华南地区超市水果区较常见，北方城市可在大型超市或进口超市找到。也可购买整颗或切开售卖的鲜果。

@@ -1,0 +1,39 @@
+fdc_id: 167960
+slug: snacks-popcorn-cheese-flavor
+description: Snacks, popcorn, cheese-flavor
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - cheese popcorn
+    - cheddar popcorn
+    - cheese-flavored popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle alongside other bagged popcorn varieties.
+    - Common in both large bags and single-serve sizes.
+ja-JP:
+  name: スナック、ポップコーン、チーズ味
+  aliases:
+    - チーズポップコーン
+    - チーズ味ポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - 輸入菓子コーナーに置かれている場合もあります。
+zh-CN:
+  name: 零食，爆米花，芝士味
+  aliases:
+    - 芝士爆米花
+    - 奶酪味爆米花
+    - 起司爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到袋装芝士味爆米花。
+    - 也常见于影院零食专柜或便利店。

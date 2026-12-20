@@ -1,0 +1,38 @@
+fdc_id: 169673
+slug: snacks-crisped-rice-bar-almond
+description: Snacks, crisped rice bar, almond
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - almond rice crispy bar
+    - rice krispie treat with almonds
+    - almond rice bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snacks or granola bar aisle alongside other
+      cereal-based bars.
+    - Check the nut-free labeling if allergens are a concern.
+ja-JP:
+  name: スナック、クリスプドライスバー、アーモンド
+  aliases:
+    - アーモンドライスバー
+    - ライスクリスピーバー（アーモンド）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかることが多いです。
+    - シリアルバーやグラノーラバーのコーナーも確認してみてください。
+zh-CN:
+  name: 零食，酥脆米棒，杏仁
+  aliases:
+    - 杏仁米花棒
+    - 杏仁脆米条
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区的谷物棒或能量棒货架上可以找到。

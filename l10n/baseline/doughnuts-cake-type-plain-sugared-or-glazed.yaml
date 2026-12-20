@@ -1,0 +1,40 @@
+fdc_id: 174992
+slug: doughnuts-cake-type-plain-sugared-or-glazed
+description: Doughnuts, cake-type, plain, sugared or glazed
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cake donut
+    - glazed cake donut
+    - sugared donut
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section or packaged snack aisle of most supermarkets.
+    - Distinct from yeast-raised doughnuts; cake doughnuts are denser and more
+      crumbly.
+ja-JP:
+  name: ドーナツ、ケーキタイプ、プレーン、砂糖がけまたはグレーズ
+  aliases:
+    - ケーキドーナツ
+    - シュガードーナツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツ売り場やパン売り場で袋入り商品として販売されていることが多いです。
+    - ミスタードーナツなどのドーナツ専門店でも同様のタイプが購入できます。
+zh-CN:
+  name: 甜甜圈，蛋糕型，原味，裹糖或糖釉
+  aliases:
+    - 蛋糕甜甜圈
+    - 糖霜甜甜圈
+    - 糖粉甜甜圈
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的烘焙区或零食区可以找到袋装产品。
+    - 与酵母发酵型甜甜圈相比，蛋糕型口感更扎实。

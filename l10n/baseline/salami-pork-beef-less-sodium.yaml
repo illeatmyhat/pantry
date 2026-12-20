@@ -1,0 +1,35 @@
+fdc_id: 174598
+slug: salami-pork-beef-less-sodium
+description: Salami, pork, beef, less sodium
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - low sodium salami
+    - reduced sodium salami
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the deli or packaged lunch meat case; check the label for 'less
+      sodium' or 'reduced sodium' varieties.
+ja-JP:
+  name: サラミ、豚肉・牛肉、減塩
+  aliases:
+    - 減塩サラミ
+    - サラミソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場で探す。減塩タイプは品揃えが限られるため輸入食品店の方が見つかりやすい場合がある。
+zh-CN:
+  name: 萨拉米香肠，猪肉、牛肉，低钠
+  aliases:
+    - 低盐萨拉米
+    - 萨拉米香肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 普通超市少见，建议到进口超市或线上购买；低钠款式选择更有限。

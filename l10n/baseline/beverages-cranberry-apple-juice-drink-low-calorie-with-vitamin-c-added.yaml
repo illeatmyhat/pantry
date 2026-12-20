@@ -1,0 +1,39 @@
+fdc_id: 168123
+slug: beverages-cranberry-apple-juice-drink-low-calorie-with-vitamin-c-added
+description: Beverages, cranberry-apple juice drink, low calorie, with vitamin C added
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - cranberry apple juice drink
+    - low calorie cranberry apple juice
+    - light cranberry apple drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the juice aisle alongside other juice cocktails and drinks.
+    - Look for labels marked 'light' or 'low calorie' — often made with
+      artificial sweeteners or reduced sugar.
+ja-JP:
+  name: 飲料、クランベリー・アップルジュースドリンク、低カロリー、ビタミンC添加
+  aliases:
+    - クランベリーアップルジュース
+    - 低カロリークランベリードリンク
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食品店やコストコなどで取り扱われることがあります。
+    - 国内スーパーでは類似品がほとんど見当たらないため、ネット通販も選択肢です。
+zh-CN:
+  name: 饮料，蔓越莓苹果汁饮料，低卡路里，添加维生素C
+  aliases:
+    - 蔓越莓苹果汁
+    - 低卡蔓越莓苹果饮料
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 此类低卡蔓越莓苹果饮料在普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 国内市场有蔓越莓汁产品，但低卡专属款多为进口品。

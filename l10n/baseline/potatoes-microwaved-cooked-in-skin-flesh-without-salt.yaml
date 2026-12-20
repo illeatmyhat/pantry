@@ -1,0 +1,40 @@
+fdc_id: 170441
+slug: potatoes-microwaved-cooked-in-skin-flesh-without-salt
+description: Potatoes, microwaved, cooked in skin, flesh, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - microwaved potato
+    - baked potato flesh
+    - potato without skin
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole potatoes (russet or Yukon Gold work best) and microwave them at
+      home; the flesh is scooped from the skin before eating.
+    - No salt added — season to taste after cooking.
+ja-JP:
+  name: ジャガイモ、電子レンジ調理、皮付きで加熱、果肉のみ、塩なし
+  aliases:
+    - 電子レンジポテト
+    - レンチンじゃがいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを購入し、皮付きのまま電子レンジで加熱後、果肉を取り出して使用します。
+    - 塩は使用していないため、食べる際にお好みで調味してください。
+zh-CN:
+  name: 土豆，微波炉烹调，带皮加热，果肉，不加盐
+  aliases:
+    - 微波炉土豆
+    - 微波薯
+    - 土豆泥原料
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜土豆，带皮放入微波炉加热后挖出果肉食用。
+    - 未加盐，食用时可按个人口味调味。

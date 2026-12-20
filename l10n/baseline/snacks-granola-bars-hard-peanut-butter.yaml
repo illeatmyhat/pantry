@@ -1,0 +1,41 @@
+fdc_id: 169681
+slug: snacks-granola-bars-hard-peanut-butter
+description: Snacks, granola bars, hard, peanut butter
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - peanut butter granola bar
+    - hard granola bar
+    - crunchy granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or cereal aisle alongside other granola bars and
+      energy bars.
+    - Look for bars labeled 'crunchy' or 'hard' to distinguish from soft/chewy
+      varieties.
+ja-JP:
+  name: スナック、グラノーラバー、ハード、ピーナッツバター
+  aliases:
+    - ピーナッツバターグラノーラバー
+    - 硬いグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで輸入菓子や健康食品コーナーに置いてあることが多いです。
+    - 見当たらない場合は輸入食品店やオンラインでも購入できます。
+zh-CN:
+  name: 零食，格兰诺拉棒，硬质，花生酱口味
+  aliases:
+    - 花生酱麦片棒
+    - 硬质燕麦棒
+    - 花生酱格兰诺拉棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或进口食品区可以找到。
+    - 硬质款口感酥脆，注意与软糯型麦片棒区分。

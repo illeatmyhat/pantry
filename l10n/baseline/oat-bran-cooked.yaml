@@ -1,0 +1,41 @@
+fdc_id: 168873
+slug: oat-bran-cooked
+description: Oat bran, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cooked oat bran
+    - oat bran porridge
+    - oat bran cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold dry in the cereal or hot cereal aisle; cook at home with water or
+      milk.
+    - Often shelved near rolled oats and other hot cereals.
+ja-JP:
+  name: オートブラン（燕麦ふすま）、調理済み
+  aliases:
+    - オートブラン
+    - オーツブラン
+    - 麦ふすま
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や自然食品店で乾燥タイプが購入できます。
+    - オンラインでも入手しやすいです。
+zh-CN:
+  name: 燕麦麸皮，熟制
+  aliases:
+    - 燕麦麸
+    - 燕麦皮
+    - 麦麸
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或谷物健康食品区可找到干燕麦麸，回家自行煮熟即可。
+    - 部分大型超市也可能在进口食品区找到。

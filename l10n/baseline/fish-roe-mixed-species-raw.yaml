@@ -1,0 +1,35 @@
+fdc_id: 175132
+slug: fish-roe-mixed-species-raw
+description: Fish, roe, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - fish roe
+    - fish eggs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at a fishmonger or the seafood counter; specialty roes like salmon or
+      cod roe may be easier to find at a specialty market.
+ja-JP:
+  name: 魚、魚卵、混合種、生
+  aliases:
+    - 魚卵
+    - 魚の卵
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚コーナーで、たらこ・いくら・数の子などの形で売られています。
+zh-CN:
+  name: 鱼，鱼子，混合品种，生
+  aliases:
+    - 鱼籽
+    - 鱼子
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在海鲜市场或大型超市的海鲜区可见，常以三文鱼籽、鳕鱼籽等具体品种出售。

@@ -1,0 +1,41 @@
+fdc_id: 171560
+slug: soup-beef-broth-or-bouillon-powder-dry
+description: Soup, beef broth or bouillon, powder, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef bouillon powder
+    - beef broth powder
+    - beef stock powder
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found in the soup aisle or near bouillon cubes and gravy mixes.
+    - Can substitute with beef bouillon cubes, crushed, or liquid beef broth
+      concentrate.
+ja-JP:
+  name: スープ、ビーフブロスまたはブイヨン、粉末、乾燥
+  aliases:
+    - ビーフブイヨンパウダー
+    - 牛肉スープの素
+    - ビーフコンソメ顆粒
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スープの素・コンソメのコーナーに顆粒や粉末タイプが並んでいます。
+    - 固形ブイヨンを砕いて代用することもできます。
+zh-CN:
+  name: 汤，牛肉清汤或清炖牛肉汤，粉末，干制
+  aliases:
+    - 牛肉汤粉
+    - 牛肉高汤粉
+    - 牛肉浓汤宝粉末
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在调味品或汤料区可以找到，与鸡精、浓汤宝等产品摆放在一起。
+    - 可用牛肉味固体浓汤宝碾碎或液态牛肉高汤浓缩液代替。

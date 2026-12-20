@@ -1,0 +1,31 @@
+fdc_id: 169915
+slug: oheloberries-raw
+description: Oheloberries, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - ohelo berry
+    - ohelo
+  errand: null
+  notes:
+    - Ohelo berries are a wild Hawaiian shrub berry not sold commercially; they
+      cannot be purchased at retail stores.
+    - No common substitute exists, though cranberries or lingonberries share a
+      similar tart flavor.
+ja-JP:
+  name: オヘロベリー、生
+  aliases:
+    - オヘロ
+  errand: null
+  notes:
+    - オヘロベリーはハワイ固有の野生果実で、一般の店舗では販売されていません。
+    - 酸味の近い代替品としてはクランベリーやリンゴンベリーがあります。
+zh-CN:
+  name: 欧黑洛浆果，新鲜
+  aliases:
+    - 夏威夷欧黑洛果
+  errand: null
+  notes:
+    - 欧黑洛浆果是夏威夷特有的野生浆果，不在市场上销售。
+    - 若需替代，可用蔓越莓或越橘代替，风味接近。

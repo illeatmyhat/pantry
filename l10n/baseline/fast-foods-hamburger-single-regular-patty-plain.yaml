@@ -1,0 +1,27 @@
+fdc_id: 170693
+slug: fast-foods-hamburger-single-regular-patty-plain
+description: Fast foods, hamburger; single, regular patty; plain
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - plain hamburger
+    - hamburger no toppings
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ハンバーガー、シングル、レギュラーパティ、プレーン
+  aliases:
+    - ハンバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売では販売されていません。
+zh-CN:
+  name: 快餐，汉堡包；单层，普通肉饼；原味
+  aliases:
+    - 汉堡
+    - 汉堡包
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，零售商店不出售。

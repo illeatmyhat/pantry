@@ -1,0 +1,38 @@
+fdc_id: 172243
+slug: seasoning-mix-dry-taco-original
+description: Seasoning mix, dry, taco, original
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - taco seasoning
+    - taco spice mix
+    - taco seasoning packet
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle, usually in small packets or jars.
+    - Easy to make at home with chili powder, cumin, garlic powder, and oregano.
+ja-JP:
+  name: シーズニングミックス、乾燥、タコス用、オリジナル
+  aliases:
+    - タコスシーズニング
+    - タコスの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やネットショップで入手可能です。
+    - チリパウダー、クミン、ガーリックパウダーなどで代用できます。
+zh-CN:
+  name: 调味料混合物，干，塔可，原味
+  aliases:
+    - 塔可调味料
+    - 墨西哥卷饼调味粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 也可用辣椒粉、孜然、大蒜粉等香料自行调配。

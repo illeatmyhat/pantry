@@ -1,0 +1,39 @@
+fdc_id: 168204
+slug: apples-raw-gala-with-skin-includes-foods-for-usda-s-food-distribution-program
+description: Apples, raw, gala, with skin (Includes foods for USDA's Food
+  Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Gala apple
+    - Gala
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the fresh fruit section; widely available year-round at most
+      supermarkets.
+    - Honeycrisp or Fuji apples are common substitutes if Gala is unavailable.
+ja-JP:
+  name: リンゴ、生、ガラ種、皮つき
+  aliases:
+    - ガラりんご
+    - ガラ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年入手できます。
+    - ふじや王林などで代用できます。
+zh-CN:
+  name: 苹果，生，嘎啦种，带皮
+  aliases:
+    - 嘎啦苹果
+    - 皇家嘎啦
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区可常年购买到。
+    - 可用富士苹果或红星苹果代替。

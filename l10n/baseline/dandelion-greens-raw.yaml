@@ -1,0 +1,38 @@
+fdc_id: 169226
+slug: dandelion-greens-raw
+description: Dandelion greens, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dandelion greens
+    - dandelion leaves
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the leafy greens section near other bitter greens like chicory or
+      arugula.
+    - Can substitute with arugula, escarole, or mustard greens in most recipes.
+ja-JP:
+  name: タンポポの葉、生
+  aliases:
+    - たんぽぽの葉
+    - タンポポ菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 自然食品店や一部のデパ地下の野菜売り場で見つかることがあります。
+    - 春の旬の時期に道の駅や農産物直売所で入手しやすい場合があります。
+zh-CN:
+  name: 蒲公英嫩叶，生
+  aliases:
+    - 蒲公英菜
+    - 蒲公英叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少见，可在有机食品店或农贸市场找到。
+    - 可用苦菊、菊苣等苦味叶菜代替。

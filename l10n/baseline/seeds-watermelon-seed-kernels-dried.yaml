@@ -1,0 +1,39 @@
+fdc_id: 169407
+slug: seeds-watermelon-seed-kernels-dried
+description: Seeds, watermelon seed kernels, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - watermelon seeds
+    - dried watermelon seed kernels
+    - roasted watermelon seeds
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Look for shelled, dried watermelon seed kernels at Asian grocery stores or
+      health food shops. They are also widely available online if not found
+      locally.
+ja-JP:
+  name: 種子、スイカの種の仁、乾燥
+  aliases:
+    - スイカの種
+    - すいかの種
+    - 西瓜の種
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アジア系食材店や輸入食品店で取り扱いがある場合があります。見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 籽类，西瓜子仁，干制
+  aliases:
+    - 西瓜子仁
+    - 瓜子仁
+    - 西瓜籽
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 各大超市零食区或散装干货区通常有售，也可在网上购买。

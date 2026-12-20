@@ -1,0 +1,39 @@
+fdc_id: 167686
+slug: milk-dessert-frozen-milk-fat-free-chocolate
+description: Milk dessert, frozen, milk-fat free, chocolate
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fat-free frozen chocolate dessert
+    - nonfat chocolate frozen dairy dessert
+    - fat-free chocolate ice milk
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside ice cream and frozen yogurt.
+    - Look for labels reading 'fat-free frozen dairy dessert' or 'nonfat frozen
+      dessert' since the fat content disqualifies it from the 'ice cream' name.
+ja-JP:
+  name: ミルクデザート、冷凍、乳脂肪ゼロ、チョコレート
+  aliases:
+    - 脂肪ゼロチョコレートアイスデザート
+    - ノンファットチョコレートフローズンデザート
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリーム売り場で、低脂肪・無脂肪の冷凍デザートコーナーをご確認ください。
+    - アイスミルクやラクトアイスが代替品になります。
+zh-CN:
+  name: 冷冻牛奶甜点，无乳脂，巧克力味
+  aliases:
+    - 无脂冷冻巧克力甜点
+    - 脱脂冷冻乳制甜品
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市冷冻甜品区可找到，通常与冰淇淋和雪糕摆放在一起。
+    - 国内较少见专门标注'无乳脂'的同类产品，可以低脂冰淇淋或雪糕代替。

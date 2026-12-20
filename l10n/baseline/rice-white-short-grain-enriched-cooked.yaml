@@ -1,0 +1,38 @@
+fdc_id: 168882
+slug: rice-white-short-grain-enriched-cooked
+description: Rice, white, short-grain, enriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - short-grain white rice
+    - sushi rice
+    - sticky rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the rice aisle; cook before serving. Look for labels marked
+      'short-grain' or 'sushi rice'.
+ja-JP:
+  name: 米、白米、短粒種、強化米、炊飯済み
+  aliases:
+    - 短粒米
+    - すし飯用米
+    - うるち米（短粒）
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 精白された短粒米はスーパーの米売り場で広く購入できます。炊飯済みのパック御飯としても販売されています。
+zh-CN:
+  name: 大米、白米、短粒米、强化米、熟制
+  aliases:
+    - 短粒白米
+    - 寿司米
+    - 珍珠米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区有售，通常以干米形式出售，烹饪后食用。也可购买即食包装米饭。

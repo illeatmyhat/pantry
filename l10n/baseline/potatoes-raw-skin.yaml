@@ -1,0 +1,36 @@
+fdc_id: 170032
+slug: potatoes-raw-skin
+description: Potatoes, raw, skin
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - potato skins
+    - potato peels
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - The skin comes from whole raw potatoes sold in the produce section — buy
+      whole potatoes and peel or scrub as needed.
+    - Russet, Yukon Gold, or red potatoes all have edible skins.
+ja-JP:
+  name: じゃがいも、生、皮
+  aliases:
+    - じゃがいもの皮
+    - ポテトの皮
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを丸ごと購入し、皮をむくか洗って使用してください。
+zh-CN:
+  name: 马铃薯，生，皮
+  aliases:
+    - 土豆皮
+    - 马铃薯皮
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买整个土豆，削皮或刷洗后即可使用。

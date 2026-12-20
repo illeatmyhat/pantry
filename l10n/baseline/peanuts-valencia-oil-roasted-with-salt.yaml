@@ -1,0 +1,42 @@
+fdc_id: 172433
+slug: peanuts-valencia-oil-roasted-with-salt
+description: Peanuts, valencia, oil-roasted, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - Valencia peanuts
+    - oil-roasted peanuts
+    - salted peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the snack nuts aisle; Valencia peanuts may be less common than
+      Virginia or Runner types but most large supermarkets carry them.
+    - Raw Valencia peanuts are a common substitute if you prefer to roast your
+      own.
+ja-JP:
+  name: ピーナッツ、バレンシア種、油で炒り、塩味
+  aliases:
+    - バレンシアピーナッツ
+    - 揚げピーナッツ（塩味）
+    - 塩付きロースト落花生
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - バレンシア種のピーナッツは日本では一般的でなく、輸入食材店やオンラインでの購入が現実的です。
+    - 一般的な塩味ロースト落花生はスーパーのお菓子・おつまみコーナーで入手可能です。
+zh-CN:
+  name: 花生，瓦伦西亚种，油炸，加盐
+  aliases:
+    - 油炸花生
+    - 盐焗花生
+    - 油炒花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区通常有袋装油炸花生，但瓦伦西亚种不常见，普通炒花生可替代。
+    - 也可在干货区找到原味花生自行油炸加盐。

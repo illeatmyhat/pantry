@@ -1,0 +1,39 @@
+fdc_id: 169601
+slug: desserts-apple-crisp-prepared-from-recipe
+description: Desserts, apple crisp, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - apple crisp
+    - apple crumble
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Often found pre-made in the bakery section; alternatively, all ingredients
+      to make it from scratch are available in the baking and produce aisles.
+    - A cobbler or apple pie can serve as a similar baked apple dessert
+      substitute.
+ja-JP:
+  name: デザート、アップルクリスプ、レシピから手作り
+  aliases:
+    - アップルクリスプ
+    - アップルクランブル
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本のスーパーではあまり見かけないため、製菓材料店や輸入食品店で材料を揃えて手作りするのが一般的です。
+    - アップルパイやフルーツクランブルで代用できます。
+zh-CN:
+  name: 甜点、苹果酥（脆皮苹果派）、按食谱自制
+  aliases:
+    - 苹果酥
+    - 苹果脆
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内超市较少有成品出售，可在烘焙材料店购买原料自制。
+    - 可用苹果派或苹果塔作为类似的替代甜点。

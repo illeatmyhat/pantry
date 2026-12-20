@@ -1,0 +1,37 @@
+fdc_id: 170491
+slug: carrot-juice-canned
+description: Carrot juice, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - carrot juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Usually found in the juice or health beverages aisle; also sometimes in
+      the natural/organic section.
+    - Fresh refrigerated carrot juice can substitute for a brighter flavor.
+ja-JP:
+  name: にんじんジュース、缶詰
+  aliases:
+    - にんじんジュース
+    - キャロットジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 野菜ジュースコーナーや健康飲料コーナーで見つかります。
+    - 冷蔵の生搾りにんじんジュースで代用することもできます。
+zh-CN:
+  name: 胡萝卜汁，罐装
+  aliases:
+    - 胡萝卜汁
+    - 红萝卜汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常在超市饮料区或果蔬汁货架上可以找到。
+    - 也可用鲜榨胡萝卜汁代替，风味更清新。

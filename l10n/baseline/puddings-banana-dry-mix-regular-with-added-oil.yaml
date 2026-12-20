@@ -1,0 +1,38 @@
+fdc_id: 170241
+slug: puddings-banana-dry-mix-regular-with-added-oil
+description: Puddings, banana, dry mix, regular, with added oil
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - banana pudding mix
+    - banana pudding powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or dessert aisle near other pudding and gelatin mixes.
+    - Look for the 'regular' (cook-and-serve) version, as most shelf pudding
+      mixes are instant.
+ja-JP:
+  name: プディング、バナナ、乾燥ミックス、レギュラー（要加熱タイプ）、油脂添加
+  aliases:
+    - バナナプリンの素
+    - バナナプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 日本ではプリンの素（市販品）で代用できますが、バナナ風味のレギュラータイプは一般スーパーではほぼ見かけません。
+zh-CN:
+  name: 布丁粉，香蕉味，干粉混合，普通型（需加热），含添加油脂
+  aliases:
+    - 香蕉布丁粉
+    - 香蕉布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口食品超市或跨境电商平台购买。
+    - 国内常见速溶布丁粉可部分替代，但需注意普通型（需加热）与速溶型的区别。

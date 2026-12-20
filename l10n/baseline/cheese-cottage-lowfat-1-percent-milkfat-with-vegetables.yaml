@@ -1,0 +1,38 @@
+fdc_id: 167716
+slug: cheese-cottage-lowfat-1-percent-milkfat-with-vegetables
+description: Cheese, cottage, lowfat, 1% milkfat, with vegetables
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low-fat cottage cheese with vegetables
+    - 1% cottage cheese with veggies
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle alongside other cottage cheeses.
+    - Diced cucumber, chives, or bell pepper are common add-ins if making your
+      own.
+ja-JP:
+  name: チーズ、カッテージ、低脂肪、乳脂肪分1%、野菜入り
+  aliases:
+    - 野菜入りカッテージチーズ
+    - 低脂肪カッテージチーズ（野菜入り）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 野菜入りタイプは国内では珍しく、プレーンタイプで代用し自分で野菜を加えるのが一般的です。
+zh-CN:
+  name: 奶酪，农家干酪，低脂，乳脂含量1%，含蔬菜
+  aliases:
+    - 蔬菜农家奶酪
+    - 低脂蔬菜卡特基奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 含蔬菜的低脂农家干酪在国内较少见，可在进口超市或山姆会员店的乳制品区寻找。
+    - 也可购买普通农家干酪，自行加入蔬菜丁代替。

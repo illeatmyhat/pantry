@@ -1,0 +1,42 @@
+fdc_id: 169280
+slug: seaweed-agar-raw
+description: Seaweed, agar, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - agar
+    - agar seaweed
+    - raw agar
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Fresh raw agar seaweed is rarely found in US stores; look at Asian grocery
+      markets or well-stocked specialty food shops.
+    - Dried agar (powder, flakes, or bars) is far more common and available in
+      the international or baking aisle.
+ja-JP:
+  name: 海藻、寒天（テングサ）、生
+  aliases:
+    - テングサ
+    - 寒天草
+    - 生テングサ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生のテングサは一般的なスーパーではほとんど見かけず、鮮魚店や産地の直売所で入手できることがあります。
+    - 乾燥した糸寒天・粉寒天・角寒天であれば、スーパーの乾物コーナーで広く販売されています。
+zh-CN:
+  name: 海藻，琼脂（石花菜），生
+  aliases:
+    - 石花菜
+    - 大菜
+    - 龙须菜
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜生石花菜在普通超市较难找到，可前往沿海城市的水产市场或大型海鲜市场购买。
+    - 干制琼脂条或琼脂粉在超市干货区或烘焙原料区较为常见，可作为替代选购形式。

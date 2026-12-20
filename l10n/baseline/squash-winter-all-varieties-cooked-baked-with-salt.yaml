@@ -1,0 +1,43 @@
+fdc_id: 170127
+slug: squash-winter-all-varieties-cooked-baked-with-salt
+description: Squash, winter, all varieties, cooked, baked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winter squash
+    - baked squash
+    - acorn squash
+    - butternut squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for whole winter squash (butternut, acorn, delicata, kabocha) in the
+      produce section year-round, with peak availability in fall and winter.
+    - Common varieties are interchangeable in most recipes; kabocha tends to be
+      sweeter and drier.
+ja-JP:
+  name: 冬カボチャ、全品種、加熱調理済み、焼き、塩味
+  aliases:
+    - かぼちゃ
+    - 冬かぼちゃ
+    - ウィンタースクワッシュ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果売り場でかぼちゃ（日本かぼちゃ・西洋かぼちゃ）が通年販売されています。
+    - バターナッツスクワッシュやアコーンスクワッシュは輸入食材店で見つかることがあります。
+zh-CN:
+  name: 冬南瓜，所有品种，烹饪，烤制，加盐
+  aliases:
+    - 南瓜
+    - 冬南瓜
+    - 烤南瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有整只南瓜出售，贝贝南瓜、奶油南瓜等品种在秋冬季节更为常见。
+    - 不同品种风味略有差异，可按需互相替代。

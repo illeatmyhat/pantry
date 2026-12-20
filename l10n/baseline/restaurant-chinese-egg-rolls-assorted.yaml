@@ -1,0 +1,29 @@
+fdc_id: 167667
+slug: restaurant-chinese-egg-rolls-assorted
+description: Restaurant, Chinese, egg rolls, assorted
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - egg rolls
+    - Chinese egg rolls
+  errand: null
+  notes:
+    - This is a restaurant menu item; frozen egg rolls sold in stores are a
+      different database entry.
+ja-JP:
+  name: レストラン、中華料理、エッグロール、各種
+  aliases:
+    - 春巻き
+    - エッグロール
+  errand: null
+  notes:
+    - これは中華料理店のメニュー品目です。冷凍春巻きは別の項目になります。
+zh-CN:
+  name: 餐厅、中餐、蛋卷（炸春卷）、什锦
+  aliases:
+    - 炸春卷
+    - 春卷
+  errand: null
+  notes:
+    - 这是餐厅菜品；超市冷冻春卷属于另一条目。

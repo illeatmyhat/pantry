@@ -1,0 +1,33 @@
+fdc_id: 169865
+slug: babyfood-peas-and-brown-rice
+description: Babyfood, peas and brown rice
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food peas and brown rice
+    - pea & brown rice baby puree
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Find it in the baby food aisle among the jarred or pouch purees.
+ja-JP:
+  name: ベビーフード、グリーンピースと玄米
+  aliases:
+    - 離乳食 グリーンピースと玄米
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食売り場にあります。
+zh-CN:
+  name: 婴儿食品，豌豆糙米泥
+  aliases:
+    - 豌豆糙米婴儿泥
+    - 婴儿辅食 豌豆糙米
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可以找到，多为瓶装或袋装泥状。

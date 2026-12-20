@@ -1,0 +1,39 @@
+fdc_id: 171168
+slug: gravy-au-jus-canned
+description: Gravy, au jus, canned
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - au jus gravy
+    - canned au jus
+    - beef au jus
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle near other gravies and sauces; also check
+      near dry gravy packets.
+    - Packaged au jus mix packets are a common substitute if canned is
+      unavailable.
+ja-JP:
+  name: グレービー、オージュ、缶詰
+  aliases:
+    - オージュソース缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 代替品として市販のビーフブロスや缶詰コンソメが使えます。
+zh-CN:
+  name: 肉汁，原汁（au jus），罐装
+  aliases:
+    - 罐装原汁肉汁
+    - 原汁酱罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 可用市售牛肉清汤或浓缩牛肉汁代替。

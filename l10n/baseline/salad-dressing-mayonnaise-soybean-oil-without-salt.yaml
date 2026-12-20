@@ -1,0 +1,40 @@
+fdc_id: 171418
+slug: salad-dressing-mayonnaise-soybean-oil-without-salt
+description: Salad dressing, mayonnaise, soybean oil, without salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - unsalted mayonnaise
+    - no-salt mayo
+    - salt-free mayonnaise
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - Salt-free mayonnaise is uncommon in regular supermarkets; check health
+      food stores or specialty grocers.
+    - Regular mayo can substitute if sodium is not a concern; low-sodium
+      versions are occasionally found in the diet/health aisle.
+ja-JP:
+  name: サラダドレッシング、マヨネーズ、大豆油使用、無塩
+  aliases:
+    - 無塩マヨネーズ
+    - 塩分無添加マヨネーズ
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 無塩マヨネーズは一般的なスーパーではほぼ取り扱いがなく、輸入食品店や健康食品専門店での取り扱いが中心です。
+    - 塩分制限がなければ通常のマヨネーズで代用可能です。
+zh-CN:
+  name: 沙拉酱、蛋黄酱、大豆油、无盐
+  aliases:
+    - 无盐蛋黄酱
+    - 无盐沙拉酱
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 无盐蛋黄酱在普通超市较难找到，建议前往进口食品超市或健康食品专营店购买。
+    - 如对钠摄入无严格限制，可用普通蛋黄酱代替。

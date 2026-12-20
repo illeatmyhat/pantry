@@ -1,0 +1,39 @@
+fdc_id: 168455
+slug: rutabagas-cooked-boiled-drained-without-salt
+description: Rutabagas, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - rutabaga
+    - yellow turnip
+    - swede
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for rutabagas in the root vegetable section of the produce aisle,
+      often sold waxed whole.
+    - Turnips or parsnips can substitute in most cooked dishes.
+ja-JP:
+  name: ルタバガ、調理済み、茹でて水切り、塩なし
+  aliases:
+    - ルタバガ
+    - スウェーデンカブ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの野菜売り場で取り扱いがある場合があります。
+    - カブや大根で代用できます。
+zh-CN:
+  name: 芜菁甘蓝，熟，煮熟沥水，不加盐
+  aliases:
+    - 芜菁甘蓝
+    - 洋大头菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在进口超市或会员制商店的蔬菜区找到。
+    - 可用芜菁（大头菜）或萝卜代替。

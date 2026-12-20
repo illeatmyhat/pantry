@@ -1,0 +1,28 @@
+fdc_id: 170699
+slug: fast-foods-potato-mashed
+description: Fast foods, potato, mashed
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fast food mashed potatoes
+  errand: null
+  notes:
+    - This is a fast-food menu side; buy potatoes and milk to make mashed
+      potatoes at home, or get instant mashed potato flakes in the
+      baking/dry-goods aisle.
+ja-JP:
+  name: ファストフード、ポテト、マッシュ
+  aliases:
+    - マッシュポテト
+  errand: null
+  notes:
+    - これはファストフードのサイドメニューです。家庭で作るならじゃがいもと牛乳、または乾燥マッシュポテトの素を利用してください。
+zh-CN:
+  name: 快餐，土豆，土豆泥
+  aliases:
+    - 薯泥
+    - 土豆泥
+  errand: null
+  notes:
+    - 这是快餐店的配餐。在家自制可购买土豆和牛奶，或选购速食土豆泥粉。

@@ -1,0 +1,40 @@
+fdc_id: 170289
+slug: corn-bran-crude
+description: Corn bran, crude
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - corn bran
+    - crude corn bran
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Look for it at natural food stores or specialty baking shops; it is not
+      commonly stocked in mainstream supermarkets.
+    - Oat bran or wheat bran can serve as a substitute for added fiber in
+      recipes.
+ja-JP:
+  name: コーンブラン（とうもろこし糠）、未加工
+  aliases:
+    - コーンブラン
+    - とうもろこし糠
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 自然食品店や輸入食材店で取り扱われることがありますが、一般的なスーパーではほぼ見かけません。
+    - オーツブランや小麦ブランで代用できます。
+zh-CN:
+  name: 玉米麸皮，粗制
+  aliases:
+    - 玉米麸
+    - 玉米糠
+    - 粗玉米麸皮
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般超市较难找到，可前往进口超市或健康食品店购买。
+    - 可用燕麦麸或小麦麸皮代替，作为膳食纤维的来源。

@@ -1,0 +1,38 @@
+fdc_id: 172898
+slug: soup-cream-of-shrimp-canned-prepared-with-equal-volume-low-fat-2-percent-milk
+description: Soup, cream of shrimp, canned, prepared with equal volume low fat (2%) milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of shrimp soup
+    - shrimp bisque soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for condensed cream of shrimp soup in the canned soup aisle; mix with
+      equal parts 2% milk to prepare.
+    - Less common than other cream soups — larger supermarkets stock it, but
+      smaller stores may not carry it.
+ja-JP:
+  name: スープ、クリームオブシュリンプ、缶詰、低脂肪（2%）牛乳と同量で調製済み
+  aliases:
+    - エビのクリームスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ製の濃縮缶スープで、輸入食品店やオンラインで入手可能です。
+    - 国内では同様のエビクリームスープの缶詰はほとんど流通していません。
+zh-CN:
+  name: 汤，奶油虾汤，罐装，用等量低脂（2%）牛奶调制
+  aliases:
+    - 奶油虾汤
+    - 虾蓉奶油汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 该产品为美式浓缩奶油虾汤罐头，国内普通超市较难找到，可在进口超市或跨境电商平台购买。
+    - 国内可用自制虾仁奶油汤代替。

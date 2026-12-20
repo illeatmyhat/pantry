@@ -1,0 +1,40 @@
+fdc_id: 174091
+slug: bread-french-or-vienna-whole-wheat
+description: Bread, french or vienna, whole wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat French bread
+    - whole wheat Vienna bread
+    - whole wheat baguette
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the bakery or packaged bread aisle; many supermarkets carry whole
+      wheat French-style loaves.
+    - If unavailable, a whole wheat Italian loaf or whole wheat sandwich bread
+      makes a reasonable substitute.
+ja-JP:
+  name: パン、フランスパン・ウィーンパン、全粒粉
+  aliases:
+    - 全粒粉バゲット
+    - 全粒粉フランスパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 全粒粉のフランスパンは一般スーパーでは見かけにくく、専門のベーカリーや輸入食品店で取り扱いがあることが多いです。
+    - 見つからない場合は、全粒粉食パンや全粒粉ロールパンで代用できます。
+zh-CN:
+  name: 面包，法式或维也纳式，全麦
+  aliases:
+    - 全麦法棍
+    - 全麦法式面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 全麦法式面包在普通超市较少见，可前往进口超市、精品面包店或大型商超的烘焙区寻找。
+    - 如不易购得，可用全麦吐司或全麦欧式面包代替。

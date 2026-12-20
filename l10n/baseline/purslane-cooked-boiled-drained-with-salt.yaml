@@ -1,0 +1,40 @@
+fdc_id: 170121
+slug: purslane-cooked-boiled-drained-with-salt
+description: Purslane, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked purslane
+    - purslane
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh purslane is rarely found in mainstream supermarkets; look at farmers
+      markets, Middle Eastern or Mexican grocery stores, or specialty produce
+      shops.
+    - Can substitute spinach or watercress in cooked dishes.
+ja-JP:
+  name: ポースレン（スベリヒユ）、調理済み、茹で、水切り、塩使用
+  aliases:
+    - スベリヒユ
+    - ポースレン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般のスーパーではほとんど見かけず、中東系や自然食品の専門店で入手できることがあります。
+    - ほうれん草や空心菜で代用できます。
+zh-CN:
+  name: 马齿苋，熟制，水煮，沥干，加盐
+  aliases:
+    - 马齿苋
+    - 马齿草
+    - 五行草
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在中国各大超市及农贸市场的蔬菜区较易找到，夏季上市较多。
+    - 口感与菠菜相近，可互相替代。

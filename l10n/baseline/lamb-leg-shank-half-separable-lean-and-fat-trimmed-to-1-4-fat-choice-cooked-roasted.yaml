@@ -1,0 +1,40 @@
+fdc_id: 172485
+slug: lamb-leg-shank-half-separable-lean-and-fat-trimmed-to-1-4-fat-choice-cooked-roasted
+description: Lamb, leg, shank half, separable lean and fat, trimmed to 1/4" fat,
+  choice, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb leg shank half
+    - leg of lamb
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found with fresh lamb in the meat case; larger supermarkets stock it more
+      reliably around holidays.
+    - A butcher shop can cut a shank-half leg to order if your store doesn't
+      carry it.
+ja-JP:
+  name: ラム、脚（レッグ）、シャンク側半分、赤身と脂身、脂肪を1/4インチに整形、チョイス等級、調理済み、ロースト
+  aliases:
+    - ラム肉 もも
+    - ラムレッグ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 大型スーパーや輸入食材店、精肉店で扱われることが多いです。
+    - 骨付きのラムもも肉は入手しにくく、ネット通販も選択肢になります。
+zh-CN:
+  name: 羊肉，腿，小腿端半只，瘦肉与肥肉，修整至1/4英寸脂肪，特选级，烹饪，烤
+  aliases:
+    - 羊腿肉
+    - 羊后腿
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在大型超市进口肉区、清真肉铺或牛羊肉专卖店购买。
+    - 整只带骨羊腿不常见时可在生鲜电商上选购。

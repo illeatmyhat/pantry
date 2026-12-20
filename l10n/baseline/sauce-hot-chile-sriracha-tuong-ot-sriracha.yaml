@@ -1,0 +1,37 @@
+fdc_id: 171188
+slug: sauce-hot-chile-sriracha-tuong-ot-sriracha
+description: Sauce, hot chile, sriracha, TUONG OT SRIRACHA
+category: Soups, Sauces, and Gravies
+brand: Huy Fong
+en-US:
+  aliases:
+    - sriracha sauce
+    - sriracha
+    - rooster sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or international/Asian aisle of most supermarkets.
+ja-JP:
+  name: ソース、ホットチリ、スリラチャ、トゥオン・オット・スリラチャ
+  aliases:
+    - スリラチャソース
+    - スリラチャ
+    - チリソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料売り場やアジア食材コーナーにあります。
+zh-CN:
+  name: 酱，辣椒酱，是拉差，TUONG OT SRIRACHA
+  aliases:
+    - 是拉差辣椒酱
+    - 是拉差
+    - 鸡仔牌辣椒酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在调味品区或进口食品区可以找到。

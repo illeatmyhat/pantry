@@ -1,0 +1,37 @@
+fdc_id: 170535
+slug: squash-summer-zucchini-includes-skin-frozen-cooked-boiled-drained-with-salt
+description: Squash, summer, zucchini, includes skin, frozen, cooked, boiled,
+  drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen zucchini
+    - zucchini squash
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen vegetables aisle, usually in bags or mixed vegetable
+      blends.
+    - Fresh zucchini is an easy substitute if frozen is unavailable.
+ja-JP:
+  name: ズッキーニ（夏カボチャ）、皮付き、冷凍、茹でて水を切ったもの、塩あり
+  aliases:
+    - 冷凍ズッキーニ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで見つかります。
+    - 生のズッキーニで代用可能です。
+zh-CN:
+  name: 夏南瓜（西葫芦），带皮，冷冻，煮熟，沥水，加盐
+  aliases:
+    - 冷冻西葫芦
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 也可用新鲜西葫芦代替。

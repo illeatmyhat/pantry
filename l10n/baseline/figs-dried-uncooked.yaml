@@ -1,0 +1,38 @@
+fdc_id: 174665
+slug: figs-dried-uncooked
+description: Figs, dried, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried figs
+    - dry figs
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the produce section near other dried fruits and nuts, or
+      sometimes in the baking aisle.
+    - Medjool or Calimyrna varieties are most common in US supermarkets.
+ja-JP:
+  name: イチジク、乾燥、未調理
+  aliases:
+    - ドライイチジク
+    - 干しいちじく
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツ売り場やナッツコーナーで見つかります。
+    - 輸入食材店や自然食品店にも取り扱いがあります。
+zh-CN:
+  name: 无花果，干，未烹饪
+  aliases:
+    - 干无花果
+    - 无花果干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市的干果区或休闲零食区可以找到。
+    - 也可在网上购物平台购买，品种选择更多。

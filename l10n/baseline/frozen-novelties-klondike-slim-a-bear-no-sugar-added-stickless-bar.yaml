@@ -1,0 +1,36 @@
+fdc_id: 170667
+slug: frozen-novelties-klondike-slim-a-bear-no-sugar-added-stickless-bar
+description: Frozen novelties, KLONDIKE, SLIM-A-BEAR, No Sugar Added, Stickless Bar
+category: Sweets
+brand: KLONDIKE
+en-US:
+  aliases:
+    - no sugar added ice cream bar
+    - Slim-A-Bear bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the supermarket freezer aisle with the ice cream novelties.
+ja-JP:
+  name: 冷菓、KLONDIKE、SLIM-A-BEAR、砂糖無添加、スティックなしバー
+  aliases:
+    - アイスバー
+    - 砂糖不使用アイスバー
+  errand:
+    store: online
+    section: ice_cream
+  notes:
+    - この米国ブランドは日本ではほとんど流通しておらず、輸入品として通販で探す必要があります。
+    - 代わりに国内の砂糖不使用アイスバーで代用できます。
+zh-CN:
+  name: 冷冻甜食、KLONDIKE、SLIM-A-BEAR、无添加糖、无棒冰激凌条
+  aliases:
+    - 无糖冰激凌条
+    - 雪糕
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 该美国品牌在国内基本不销售，需通过跨境电商购买。
+    - 可用国产无糖冰激凌产品替代。

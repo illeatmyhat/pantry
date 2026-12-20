@@ -1,0 +1,35 @@
+fdc_id: 174205
+slug: crustaceans-crab-blue-cooked-moist-heat
+description: Crustaceans, crab, blue, cooked, moist heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - blue crab
+    - steamed crab
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter for live or pre-cooked blue crab; lump crab
+      meat in tubs is also sold there or canned.
+ja-JP:
+  name: 甲殻類、カニ、ブルークラブ、加熱調理済み（湿熱）
+  aliases:
+    - ワタリガニ
+    - ブルークラブ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚売り場で生または茹でたワタリガニが入手できる。カニ缶やほぐし身でも代用可。
+zh-CN:
+  name: 甲壳类，蟹，蓝蟹，煮熟（湿热法）
+  aliases:
+    - 蓝蟹
+    - 梭子蟹
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区可买到活蟹或熟蟹，蟹肉罐头也可替代。

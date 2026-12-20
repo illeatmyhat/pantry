@@ -1,0 +1,36 @@
+fdc_id: 168624
+slug: beef-variety-meats-and-by-products-brain-cooked-simmered
+description: Beef, variety meats and by-products, brain, cooked, simmered
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brain
+    - calf brain
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary US supermarkets; ask a butcher or ethnic market
+      to order it.
+    - BSE regulations limit sale of beef brain in many areas.
+ja-JP:
+  name: 牛肉、内臓および副生物、脳、調理済み、煮込み
+  aliases:
+    - 牛の脳
+    - ビーフブレイン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱わず、精肉専門店や食肉問屋での取り寄せが必要。
+zh-CN:
+  name: 牛肉，杂碎及副产品，脑，熟，炖煮
+  aliases:
+    - 牛脑
+    - 牛脑花
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，多在专门的肉铺或菜市场鲜肉摊预订。

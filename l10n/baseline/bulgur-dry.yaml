@@ -1,0 +1,41 @@
+fdc_id: 170688
+slug: bulgur-dry
+description: Bulgur, dry
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bulgur wheat
+    - cracked wheat
+    - bulgur
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find it near rice, quinoa, and other grains in the bulk or packaged grains
+      aisle.
+    - A common substitute is cracked wheat, though bulgur is pre-cooked and will
+      cook faster.
+ja-JP:
+  name: ブルグア、乾燥
+  aliases:
+    - ブルグア
+    - ひき割り小麦
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店で取り扱いがあります。
+    - クスクスや押し麦で代用できる場合があります。
+zh-CN:
+  name: 布尔格麦，干燥
+  aliases:
+    - 布格麦
+    - 碾碎小麦
+    - 粗麦粒
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或中东食品专卖店可以找到。
+    - 可用全麦粒或粗粒小麦粉在一定程度上替代。

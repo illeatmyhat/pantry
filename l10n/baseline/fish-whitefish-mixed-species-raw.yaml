@@ -1,0 +1,35 @@
+fdc_id: 173711
+slug: fish-whitefish-mixed-species-raw
+description: Fish, whitefish, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - whitefish fillet
+    - fresh whitefish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the fresh fish counter; lake whitefish is common in the Great
+      Lakes region but may need a good fishmonger elsewhere.
+ja-JP:
+  name: 魚、ホワイトフィッシュ、混合種、生
+  aliases:
+    - ホワイトフィッシュ
+    - シロマス
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 日本では一般的でなく、輸入食材店や専門の鮮魚店での取り扱いとなる。
+zh-CN:
+  name: 鱼，白鲑（混合品种），生
+  aliases:
+    - 白鲑
+    - 白鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 国内不常见，多见于进口超市或专业鱼档，可用其他白肉淡水鱼替代。

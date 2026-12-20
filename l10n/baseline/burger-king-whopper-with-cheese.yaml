@@ -1,0 +1,25 @@
+fdc_id: 170728
+slug: burger-king-whopper-with-cheese
+description: BURGER KING, WHOPPER, with cheese
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Whopper with Cheese
+  errand: null
+  notes:
+    - Order from Burger King; not sold at retail.
+ja-JP:
+  name: バーガーキング、ワッパー、チーズ入り
+  aliases:
+    - チーズワッパー
+  errand: null
+  notes:
+    - バーガーキングの店舗で注文する商品で、小売販売はされていません。
+zh-CN:
+  name: 汉堡王，皇堡，加奶酪
+  aliases:
+    - 芝士皇堡
+  errand: null
+  notes:
+    - 需在汉堡王门店点餐，无零售销售。

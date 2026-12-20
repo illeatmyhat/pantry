@@ -1,0 +1,36 @@
+fdc_id: 171960
+slug: fish-drum-freshwater-raw
+description: Fish, drum, freshwater, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - freshwater drum
+    - sheepshead fish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Freshwater drum is rarely sold in supermarkets; check a fishmonger or fish
+      market.
+    - Catfish or other freshwater whitefish make reasonable substitutes.
+ja-JP:
+  name: 魚、ニベ、淡水産、生
+  aliases:
+    - 淡水ニベ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 日本ではほとんど流通していないため、入手は困難です。
+    - 白身の淡水魚や海産のニベ類で代用できます。
+zh-CN:
+  name: 鱼，石首鱼，淡水，生
+  aliases:
+    - 淡水石首鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 普通超市少见，需到水产市场寻找。
+    - 可用鲶鱼等其他淡水白肉鱼替代。

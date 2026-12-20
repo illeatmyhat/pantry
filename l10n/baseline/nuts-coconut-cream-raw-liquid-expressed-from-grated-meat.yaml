@@ -1,0 +1,41 @@
+fdc_id: 170580
+slug: nuts-coconut-cream-raw-liquid-expressed-from-grated-meat
+description: Nuts, coconut cream, raw (liquid expressed from grated meat)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - coconut cream
+    - fresh coconut cream
+    - raw coconut cream
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Look for canned or carton coconut cream in the international or Asian
+      foods aisle; fresh-pressed versions may appear in specialty or Asian
+      markets.
+    - Not the same as cream of coconut, which is sweetened.
+ja-JP:
+  name: ナッツ類、ココナッツクリーム、生（すりおろした果肉から搾った液）
+  aliases:
+    - ココナッツクリーム
+    - 生ココナッツクリーム
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 缶詰またはパック入りのものがスーパーの輸入食品コーナーで入手できます。
+    - 甘みを加えたクリームオブココナッツとは別物です。
+zh-CN:
+  name: 坚果，椰奶油，生（由椰肉碎榨取的液体）
+  aliases:
+    - 椰奶油
+    - 鲜椰奶油
+    - 浓椰浆
+  errand:
+    store: primary
+    section: international
+  notes:
+    - 大型超市的进口食品区或东南亚食品货架通常有罐装或利乐包装的椰奶油。
+    - 注意与加糖的椰子奶油（cream of coconut）区分，二者用途不同。

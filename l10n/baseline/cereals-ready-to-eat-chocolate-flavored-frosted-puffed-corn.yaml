@@ -1,0 +1,39 @@
+fdc_id: 172973
+slug: cereals-ready-to-eat-chocolate-flavored-frosted-puffed-corn
+description: Cereals ready-to-eat, chocolate-flavored frosted puffed corn
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - chocolate puffed corn cereal
+    - frosted chocolate corn puffs
+    - chocolate corn puff cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle alongside other sweetened cereals.
+    - Similar to nationally available chocolate-flavored puffed corn cereals.
+ja-JP:
+  name: 即食シリアル、チョコレート風味のフロステッドパフドコーン
+  aliases:
+    - チョコレートコーンパフシリアル
+    - チョコパフシリアル
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのシリアルコーナーで販売されています。
+    - 輸入菓子コーナーで見つかることもあります。
+zh-CN:
+  name: 即食谷物，巧克力味糖霜玉米泡芙
+  aliases:
+    - 巧克力玉米球麦片
+    - 巧克力泡芙麦片
+    - 巧克力脆球
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的早餐麦片区可以找到。
+    - 部分进口超市也有更多品种可选。

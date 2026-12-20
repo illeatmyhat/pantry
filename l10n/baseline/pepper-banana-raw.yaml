@@ -1,0 +1,39 @@
+fdc_id: 169394
+slug: pepper-banana-raw
+description: Pepper, banana, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - banana pepper
+    - yellow wax pepper
+    - Hungarian wax pepper
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for them near the bell peppers and jalapeños in the produce section.
+    - Pepperoncini are a close substitute if banana peppers are unavailable.
+ja-JP:
+  name: ペッパー、バナナ、生
+  aliases:
+    - バナナペッパー
+    - イエローワックスペッパー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで見つかることがあります。
+    - ピーマンや万願寺唐辛子で代用できる場合があります。
+zh-CN:
+  name: 辣椒，香蕉椒，生
+  aliases:
+    - 香蕉椒
+    - 黄蜡椒
+    - 甜椒
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在大型超市的蔬菜区或进口食品区可以找到。
+    - 若买不到，可用普通彩椒或青椒代替。

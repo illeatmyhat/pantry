@@ -1,0 +1,39 @@
+fdc_id: 167615
+slug: fish-salmon-king-chinook-smoked-brined-alaska-native
+description: Fish, salmon, king, chinook, smoked, brined (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - smoked king salmon
+    - smoked chinook salmon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for smoked salmon at the seafood counter or a smokehouse; the
+      traditional Alaska Native brined-and-smoked version is hard to find
+      outside Alaska.
+    - Cold-smoked lox or hot-smoked salmon are common substitutes.
+ja-JP:
+  name: 魚、鮭、キングサーモン（チヌーク）、燻製、塩水漬け（アラスカ先住民）
+  aliases:
+    - スモークサーモン
+    - 燻製鮭
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - スモークサーモンは輸入食材店やデパ地下の鮮魚・惣菜コーナーで入手できます。
+    - アラスカ先住民の伝統的な塩水漬け燻製は入手困難なので、一般的なスモークサーモンが代替になります。
+zh-CN:
+  name: 鱼、鲑鱼、大鳞鲑（奇努克鲑）、烟熏、盐渍（阿拉斯加原住民）
+  aliases:
+    - 烟熏三文鱼
+    - 熏鲑鱼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 烟熏三文鱼可在进口超市或精品超市的冷藏区找到。
+    - 阿拉斯加原住民传统盐渍烟熏鲑鱼很难买到，可用普通烟熏三文鱼替代。

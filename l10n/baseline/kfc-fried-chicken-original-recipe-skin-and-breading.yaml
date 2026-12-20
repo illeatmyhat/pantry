@@ -1,0 +1,25 @@
+fdc_id: 170738
+slug: kfc-fried-chicken-original-recipe-skin-and-breading
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Skin and Breading
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Original Recipe chicken skin and breading
+  errand: null
+  notes:
+    - This is a menu item available only at KFC restaurants.
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、皮と衣
+  aliases:
+    - ケンタッキーのフライドチキンの皮と衣
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）店舗でのみ提供されるメニュー商品です。
+zh-CN:
+  name: 肯德基、炸鸡、原味配方、鸡皮和裹粉
+  aliases:
+    - 肯德基炸鸡的皮和面衣
+  errand: null
+  notes:
+    - 这是仅在肯德基餐厅提供的菜单食品。

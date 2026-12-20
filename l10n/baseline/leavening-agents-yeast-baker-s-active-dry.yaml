@@ -1,0 +1,40 @@
+fdc_id: 175043
+slug: leavening-agents-yeast-baker-s-active-dry
+description: Leavening agents, yeast, baker's, active dry
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - active dry yeast
+    - baker's yeast
+    - dry yeast
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle in small foil packets or jars.
+    - Instant yeast can be substituted at about 25% less volume.
+ja-JP:
+  name: 膨張剤、イースト、製パン用、活性乾燥酵母
+  aliases:
+    - ドライイースト
+    - 活性乾燥酵母
+    - パン用イースト
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーに小袋または瓶入りで販売されています。
+    - インスタントドライイーストで代用する場合は量を約2割減らしてください。
+zh-CN:
+  name: 膨松剂，酵母，面包用，活性干酵母
+  aliases:
+    - 活性干酵母
+    - 干酵母
+    - 面包酵母
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在超市烘焙原料区有售，以小袋或罐装形式出售。
+    - 可用即发酵母（快速酵母）代替，用量约减少25%。

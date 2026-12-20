@@ -1,0 +1,33 @@
+fdc_id: 168324
+slug: pork-bacon-rendered-fat-cooked
+description: Pork, bacon, rendered fat, cooked
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - bacon grease
+    - bacon drippings
+    - rendered bacon fat
+  errand: null
+  notes:
+    - This is the fat rendered from cooking bacon at home; it isn't sold at
+      retail.
+    - Buy bacon and save the drippings, or substitute lard.
+ja-JP:
+  name: 豚肉、ベーコン、精製脂、調理済み
+  aliases:
+    - ベーコンの脂
+    - ベーコングリース
+  errand: null
+  notes:
+    - ベーコンを焼いた際に出る脂であり、店頭では販売されていません。
+    - ベーコンを購入して脂を取るか、ラードで代用してください。
+zh-CN:
+  name: 猪肉、培根、炼出的油脂、熟
+  aliases:
+    - 培根油
+    - 熏肉油
+  errand: null
+  notes:
+    - 这是煎培根时炼出的油脂，零售店不出售。
+    - 可买培根自己炼油，或用猪油代替。

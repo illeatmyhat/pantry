@@ -1,0 +1,39 @@
+fdc_id: 172708
+slug: cake-pudding-type-white-enriched-dry-mix
+description: Cake, pudding-type, white, enriched, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white cake mix
+    - pudding-in-the-mix cake mix
+    - white pudding cake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry cake mixes.
+    - Pudding-type mixes include pudding in the mix for extra moisture; standard
+      white cake mix is a common substitute.
+ja-JP:
+  name: ケーキ、プディングタイプ、ホワイト、強化、ドライミックス
+  aliases:
+    - ホワイトケーキミックス
+    - プディング入りケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 国内のホットケーキミックスで代用できる場合があります。
+zh-CN:
+  name: 蛋糕，布丁型，白色，强化，干混合粉
+  aliases:
+    - 白色蛋糕预拌粉
+    - 布丁蛋糕粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般大型超市烘焙区较少见，可在进口超市或网购平台找到。
+    - 普通白色蛋糕预拌粉可作为替代品。

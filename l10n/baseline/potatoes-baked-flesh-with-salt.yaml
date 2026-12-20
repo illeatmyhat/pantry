@@ -1,0 +1,38 @@
+fdc_id: 170112
+slug: potatoes-baked-flesh-with-salt
+description: Potatoes, baked, flesh, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - baked potato
+    - baked potato flesh
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Idaho potatoes from the produce section and bake at home;
+      the flesh is the interior after removing the skin.
+    - Yukon Gold potatoes are a common alternative with a creamier texture.
+ja-JP:
+  name: ジャガイモ、焼き・塩味、果肉部分
+  aliases:
+    - ベイクドポテトの中身
+    - 焼きじゃがいもの中身
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーでじゃがいもを購入し、塩をふってオーブンで焼いて調理します。
+    - 男爵やメークインが代替として使えます。
+zh-CN:
+  name: 土豆，烤制，果肉，加盐
+  aliases:
+    - 烤土豆内芯
+    - 烤马铃薯肉
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买土豆，加盐烤制后取出果肉食用。
+    - 黄心土豆或红皮土豆均可作为替代品。

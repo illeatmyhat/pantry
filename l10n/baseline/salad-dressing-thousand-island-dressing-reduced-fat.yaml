@@ -1,0 +1,39 @@
+fdc_id: 171008
+slug: salad-dressing-thousand-island-dressing-reduced-fat
+description: Salad dressing, thousand island dressing, reduced fat
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - Thousand Island dressing
+    - light Thousand Island dressing
+    - reduced fat Thousand Island
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Look for 'light' or 'reduced fat' labeling on the bottle.
+ja-JP:
+  name: サラダドレッシング、サウザンアイランドドレッシング、低脂肪
+  aliases:
+    - サウザンアイランドドレッシング
+    - 低脂肪サウザンアイランド
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で販売されています。
+    - 「低脂肪」や「カロリーオフ」と表示された商品をお選びください。
+zh-CN:
+  name: 沙拉酱，千岛酱，低脂
+  aliases:
+    - 千岛酱
+    - 低脂千岛酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的沙拉酱货架上可以找到。
+    - 购买时注意选择标注
+    - 低脂

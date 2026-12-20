@@ -1,0 +1,38 @@
+fdc_id: 173786
+slug: vitasoy-usa-azumaya-silken-tofu
+description: Vitasoy USA Azumaya, Silken Tofu
+category: Legumes and Legume Products
+brand: Vitasoy USA Azumaya
+en-US:
+  aliases:
+    - silken tofu
+    - soft tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Often shelved in the produce section near other tofu and refrigerated soy
+      products.
+    - Firm and extra-firm silken varieties are also widely available at the same
+      stores.
+ja-JP:
+  name: Vitasoy USA Azumaya、絹ごし豆腐
+  aliases:
+    - 絹豆腐
+    - 絹ごし豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐コーナーで広く販売されています。
+zh-CN:
+  name: Vitasoy USA Azumaya，嫩豆腐（绢豆腐）
+  aliases:
+    - 绢豆腐
+    - 嫩豆腐
+    - 内酯豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 大型超市豆制品区通常有售，冷藏保存。

@@ -1,0 +1,39 @@
+fdc_id: 172674
+slug: bread-egg-toasted
+description: Bread, egg, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - egg bread
+    - egg loaf
+    - challah-style bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the bakery or bread aisle; egg bread is often sold as a soft
+      sandwich loaf or braided loaf.
+    - Challah is the most common variety found in supermarkets.
+ja-JP:
+  name: パン、卵入り、トースト済み
+  aliases:
+    - エッグブレッド
+    - 卵パン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場で販売されていることが多い。
+    - チャラ（ユダヤ系パン）として売られている場合もある。
+zh-CN:
+  name: 面包，鸡蛋面包，烤制
+  aliases:
+    - 鸡蛋面包
+    - 蛋奶面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包货架上可以找到鸡蛋面包。
+    - 常见替代品为牛奶面包或哈拉面包。

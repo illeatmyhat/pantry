@@ -1,0 +1,39 @@
+fdc_id: 174832
+slug: beverages-almond-milk-unsweetened-shelf-stable
+description: Beverages, almond milk, unsweetened, shelf stable
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - unsweetened almond milk
+    - plain almond milk
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the shelf-stable beverage aisle, typically near soy and oat milks
+      — not in the refrigerated dairy section.
+    - Refrigerated unsweetened almond milk is a direct substitute found in the
+      dairy aisle.
+ja-JP:
+  name: 飲料、アーモンドミルク、無糖、常温保存可能
+  aliases:
+    - アーモンドミルク（無糖）
+    - 無糖アーモンドミルク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの常温飲料コーナー（豆乳・植物性ミルク売り場付近）に置かれていることが多いです。
+    - 豆乳（無調整）で代用できる場合があります。
+zh-CN:
+  name: 饮料、杏仁奶、无糖、常温保存型
+  aliases:
+    - 无糖杏仁奶
+    - 杏仁露（无糖）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常陈列在常温饮料区的植物奶货架，与豆奶、燕麦奶等摆放在一起。
+    - 可用无糖豆浆作为替代品。

@@ -1,0 +1,36 @@
+fdc_id: 170996
+slug: infant-formula-gerber-good-start-protect-plus-ready-to-feed
+description: Infant formula, GERBER, GOOD START, PROTECT PLUS, ready-to-feed
+category: Baby Foods
+brand: Gerber
+en-US:
+  aliases:
+    - ready-to-feed baby formula
+    - liquid infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside powdered formula and baby food.
+ja-JP:
+  name: 乳児用調製乳、GERBER（ガーバー）、GOOD START、PROTECT PLUS、そのまま飲めるタイプ（液体）
+  aliases:
+    - 液体ミルク
+    - 乳児用液体ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 海外ブランドの液体ミルクは輸入品扱いで、通販での入手が現実的です。
+    - 国産の液体ミルクなら大型スーパーやドラッグストアのベビー用品売り場にあります。
+zh-CN:
+  name: 婴儿配方奶，GERBER（嘉宝），GOOD START，PROTECT PLUS，即食型（液态）
+  aliases:
+    - 液态婴儿配方奶
+    - 即食婴儿奶
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 该进口品牌液态奶通常通过跨境电商购买。
+    - 本土超市母婴区多为罐装奶粉，液态即食型较少见。

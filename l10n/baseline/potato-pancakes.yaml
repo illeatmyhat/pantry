@@ -1,0 +1,42 @@
+fdc_id: 170092
+slug: potato-pancakes
+description: Potato pancakes
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - latkes
+    - potato fritters
+    - hash brown patties
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find ready-made potato pancakes in the frozen section; fresh versions are
+      available in the deli at some supermarkets.
+    - Homemade versions use shredded raw potatoes, egg, and flour — simple to
+      make from scratch.
+ja-JP:
+  name: ポテトパンケーキ
+  aliases:
+    - ポテトパンケーキ
+    - ポテトレーキ
+    - ハッシュブラウン
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーでハッシュブラウンや冷凍ポテトパンケーキとして見つかります。
+    - 自家製の場合はすりおろしたじゃがいも、卵、小麦粉で簡単に作れます。
+zh-CN:
+  name: 土豆煎饼
+  aliases:
+    - 土豆饼
+    - 薯饼
+    - 洋芋饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 超市冷冻区通常有速冻薯饼出售，部分超市熟食区也有现成品。
+    - 也可用擦丝的生土豆加鸡蛋、面粉自制。

@@ -1,0 +1,41 @@
+fdc_id: 168689
+slug: beef-rib-small-end-ribs-10-12-separable-lean-and-fat-trimmed-to-1-8-fat-choice-cooked-roasted
+description: Beef, rib, small end (ribs 10-12), separable lean and fat, trimmed
+  to 1/8" fat, choice, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - rib roast
+    - prime rib roast
+    - ribeye roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter; ask the butcher for ribs 10-12 small-end rib
+      roast.
+    - Choice grade is standard supermarket quality.
+ja-JP:
+  name: 牛肉、リブ、小端側（第10〜12肋骨）、赤身と脂肪、脂肪を1/8インチに整形、チョイス等級、調理済み、ロースト
+  aliases:
+    - 牛リブロース
+    - リブロースかたまり肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生のかたまり肉として販売。
+    - スーパーでは「リブロースブロック」を探すとよい。
+zh-CN:
+  name: 牛肉、肋部、小端（第10-12肋）、瘦肉与肥肉、修剪至1/8英寸脂肪、特选级、熟制、烤
+  aliases:
+    - 肋眼牛排
+    - 牛肋排肉块
+    - 眼肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生肉块在生鲜肉区出售。
+    - 可向肉档要带骨或去骨的肋眼大块肉。

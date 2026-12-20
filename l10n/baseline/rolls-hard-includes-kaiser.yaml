@@ -1,0 +1,40 @@
+fdc_id: 175031
+slug: rolls-hard-includes-kaiser
+description: Rolls, hard (includes kaiser)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - hard roll
+    - kaiser roll
+    - crusty roll
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section, often sold individually or in multipacks.
+    - Kaiser rolls are a common variety; also sometimes found in the bread aisle
+      pre-packaged.
+ja-JP:
+  name: ロール（ハード系、カイザーロール含む）
+  aliases:
+    - ハードロール
+    - カイザーロール
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大手スーパーのベーカリーコーナーまたはパン売り場で取り扱いがあります。
+    - カイザーロールは輸入食品店やベーカリー専門店でも見つかることがあります。
+zh-CN:
+  name: 硬面包卷（含凯撒面包卷）
+  aliases:
+    - 硬餐包
+    - 凯撒面包卷
+    - 脆皮小面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包区通常有售，部分门店有现烤供应。
+    - 凯撒面包卷在进口超市或西式烘焙店更容易找到。

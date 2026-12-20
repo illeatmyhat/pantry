@@ -1,0 +1,36 @@
+fdc_id: 172279
+slug: babyfood-fruit-apricot-with-tapioca-strained
+description: Babyfood, fruit, apricot with tapioca, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - apricot baby food
+    - stage 1 apricot puree
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、果物、アプリコット・タピオカ入り、裏ごし
+  aliases:
+    - アプリコットの離乳食
+    - あんずのベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 日本ではあんず単品の市販離乳食は少なく、果物ミックスで代用することもあります。
+zh-CN:
+  name: 婴儿食品，水果，杏加木薯，过滤泥状
+  aliases:
+    - 杏泥婴儿辅食
+    - 杏果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装/袋装果泥处可以找到。
+    - 国内单一杏口味较少，可用混合水果泥替代。

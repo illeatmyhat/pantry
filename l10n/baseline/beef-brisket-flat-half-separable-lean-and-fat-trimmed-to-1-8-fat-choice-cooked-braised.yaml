@@ -1,0 +1,37 @@
+fdc_id: 173130
+slug: beef-brisket-flat-half-separable-lean-and-fat-trimmed-to-1-8-fat-choice-cooked-braised
+description: Beef, brisket, flat half, separable lean and fat, trimmed to 1/8"
+  fat, choice, cooked, braised
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brisket flat
+    - brisket flat cut
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the beef section; ask the butcher for the flat (first) cut if
+      not displayed.
+ja-JP:
+  name: 牛肉、ブリスケット（肩バラ）、フラットハーフ、赤身と脂身、脂身8分の1インチにトリミング、チョイス等級、加熱調理（蒸し煮）
+  aliases:
+    - 牛バラ肉
+    - ブリスケット
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通のスーパーでは塊のブリスケットは入手しにくく、精肉店や輸入食材店で扱うことが多い。
+    - 代用として牛バラ肉や肩肉のブロックが使える。
+zh-CN:
+  name: 牛肉，牛胸肉（前胸），前半部（平切），瘦肉与肥肉，修整至1/8英寸脂肪，特选级（choice），熟制，焖
+  aliases:
+    - 牛胸肉
+    - 牛腩前胸
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 大型超市生鲜区可买到牛胸肉块，也可在肉摊请师傅切前胸部位。

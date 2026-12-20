@@ -1,0 +1,39 @@
+fdc_id: 172967
+slug: pate-truffle-flavor
+description: Pate, truffle flavor
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - truffle pâté
+    - truffle pate
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Look in the deli or gourmet/charcuterie case, or canned in the specialty
+      foods aisle.
+    - Plain liver pâté is a common substitute if the truffle version is
+      unavailable.
+ja-JP:
+  name: パテ、トリュフ風味
+  aliases:
+    - トリュフパテ
+    - パテ・ド・トリュフ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の食料品売り場、または瓶詰・缶詰の輸入食品コーナーで探してください。
+    - 入手できない場合はレバーパテで代用できます。
+zh-CN:
+  name: 肉酱（肉糜酱），松露味
+  aliases:
+    - 松露肉酱
+    - 松露酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市的西式食品或罐头区寻找，也可在跨境电商购买。
+    - 买不到松露味时可用普通鹅肝酱或肝酱替代。

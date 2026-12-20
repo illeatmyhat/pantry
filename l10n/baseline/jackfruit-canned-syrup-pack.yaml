@@ -1,0 +1,39 @@
+fdc_id: 168190
+slug: jackfruit-canned-syrup-pack
+description: Jackfruit, canned, syrup pack
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned jackfruit in syrup
+    - jackfruit in heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned fruit aisle or the international/Asian foods section
+      of most supermarkets.
+    - Drain and rinse before use; pairs well with tropical desserts or can be
+      enjoyed as-is.
+ja-JP:
+  name: ジャックフルーツ、缶詰、シロップ漬け
+  aliases:
+    - パラミツ缶詰
+    - ジャックフルーツ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーやエスニック食品コーナーで見つかることが多いです。
+    - タイやベトナム系の食材店でも取り扱いがあります。
+zh-CN:
+  name: 菠萝蜜，罐装，糖水
+  aliases:
+    - 糖水菠萝蜜罐头
+    - 菠萝蜜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区或进口食品区可以找到。
+    - 东南亚风味食品店也常有售，开罐后可直接食用或用于甜品制作。

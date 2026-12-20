@@ -1,0 +1,40 @@
+fdc_id: 167687
+slug: whipped-topping-frozen-low-fat
+description: Whipped topping, frozen, low fat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - frozen whipped topping
+    - light Cool Whip
+    - low-fat whipped cream substitute
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen dessert topping section alongside regular frozen
+      whipped toppings.
+    - A lower-fat alternative to full-fat frozen whipped topping; thaw in the
+      refrigerator before use.
+ja-JP:
+  name: ホイップトッピング、冷凍、低脂肪
+  aliases:
+    - 冷凍ホイップクリーム（低脂肪）
+    - フローズンホイップトッピング
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では植物性の冷蔵タイプのホイップクリームで代用できます。
+zh-CN:
+  name: 冷冻低脂鲜奶油裱花顶料
+  aliases:
+    - 低脂冷冻奶油顶
+    - 低脂植脂奶油
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内大型超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用低脂淡奶油打发后代替。

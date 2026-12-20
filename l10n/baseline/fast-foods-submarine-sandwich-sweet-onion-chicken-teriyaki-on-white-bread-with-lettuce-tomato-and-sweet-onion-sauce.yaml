@@ -1,0 +1,26 @@
+fdc_id: 170306
+slug: fast-foods-submarine-sandwich-sweet-onion-chicken-teriyaki-on-white-bread-with-lettuce-tomato-and-sweet-onion-sauce
+description: Fast foods, submarine sandwich, sweet onion chicken teriyaki on
+  white bread with lettuce, tomato and sweet onion sauce
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sweet onion chicken teriyaki sub
+  errand: null
+  notes:
+    - This is a made-to-order fast-food sandwich, not a retail grocery item.
+ja-JP:
+  name: ファストフード、サブマリンサンドイッチ、スイートオニオンチキンテリヤキ、白パン、レタス・トマト・スイートオニオンソース添え
+  aliases:
+    - チキンテリヤキサンド
+  errand: null
+  notes:
+    - 店舗で注文するファストフードのサンドイッチで、小売では販売されていません。
+zh-CN:
+  name: 快餐，潜艇三明治，照烧甜洋葱鸡肉，白面包配生菜、番茄和甜洋葱酱
+  aliases:
+    - 照烧鸡肉潜艇堡
+  errand: null
+  notes:
+    - 这是快餐店现做的三明治，商超无零售形式。

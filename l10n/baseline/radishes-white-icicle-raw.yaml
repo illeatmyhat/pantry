@@ -1,0 +1,39 @@
+fdc_id: 170081
+slug: radishes-white-icicle-raw
+description: Radishes, white icicle, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - icicle radish
+    - white icicle radish
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for long, slender white radishes in the produce section, often near
+      other specialty radishes or root vegetables.
+    - Daikon radish can substitute in most recipes calling for white icicle
+      radish.
+ja-JP:
+  name: ラディッシュ、ホワイトアイシクル、生
+  aliases:
+    - アイシクルラディッシュ
+    - 白長ラディッシュ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で大根コーナー付近に置かれていることがあります。
+    - 見つからない場合は大根で代用できます。
+zh-CN:
+  name: 小萝卜，白冰柱型，生
+  aliases:
+    - 白冰柱萝卜
+    - 长白萝卜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 可在超市蔬菜区找到，通常与其他萝卜品种摆放在一起。
+    - 不易找到时可用普通白萝卜代替。

@@ -1,0 +1,40 @@
+fdc_id: 172809
+slug: bread-protein-includes-gluten-toasted
+description: Bread, protein, (includes gluten), toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - protein bread
+    - gluten bread
+    - high-protein bread
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - High-protein or gluten-enriched bread is uncommon at standard
+      supermarkets; look at health food stores or specialty bakeries.
+    - Regular high-protein sandwich bread may be found at some larger grocery
+      chains in the natural/health foods section.
+ja-JP:
+  name: パン、プロテイン（グルテン含む）、トースト済み
+  aliases:
+    - プロテインブレッド
+    - 高タンパクパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - グルテン強化・高タンパク質パンは一般スーパーでは入手しにくく、健康食品店や輸入食品店での取り扱いが多いです。
+    - オンラインの健康食品専門サイトでも購入できます。
+zh-CN:
+  name: 面包，蛋白质（含面筋），烤制
+  aliases:
+    - 高蛋白面包
+    - 蛋白质面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 高蛋白面包在普通超市较少见，可前往健身食品专卖店或进口食品超市选购。
+    - 部分大型商超的烘焙区或健康食品区可能有售。

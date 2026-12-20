@@ -1,0 +1,39 @@
+fdc_id: 171322
+slug: spices-dill-weed-dried
+description: Spices, dill weed, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried dill
+    - dill weed
+    - dill herb
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle, typically sold in small jars or tins.
+    - Fresh dill is a common substitute — use about three times as much fresh as
+      dried.
+ja-JP:
+  name: スパイス、ディルウィード、乾燥
+  aliases:
+    - 乾燥ディル
+    - ドライディル
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで瓶入りや袋入りが見つかります。
+    - 生のディルで代用する場合は、乾燥の約3倍量を目安にしてください。
+zh-CN:
+  name: 香料，莳萝草，干燥
+  aliases:
+    - 干莳萝
+    - 莳萝叶干
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或香料货架上可以找到瓶装或袋装产品。
+    - 可用新鲜莳萝代替，用量约为干燥莳萝的3倍。

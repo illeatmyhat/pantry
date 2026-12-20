@@ -1,0 +1,36 @@
+fdc_id: 170481
+slug: borage-raw
+description: Borage, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - borage
+    - starflower
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh borage at farmers' markets, herb nurseries, or specialty
+      grocery stores. Both the leaves and edible blue flowers are used in salads
+      and drinks.
+ja-JP:
+  name: ボラージ（ルリジサ）、生
+  aliases:
+    - ボリジ
+    - ルリジサ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - ハーブ専門店や一部の輸入食材店で取り扱いがあります。国内では栽培が少なく、種から自家栽培する方も多いです。
+zh-CN:
+  name: 琉璃苣，生
+  aliases:
+    - 琉璃苣
+    - 星花草
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内较少见，可在进口超市或花草茶专卖店找到。也可在网上购买种子自行种植。

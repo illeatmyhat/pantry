@@ -1,0 +1,38 @@
+fdc_id: 174781
+slug: formulated-bar-mars-snackfood-us-snickers-marathon-multigrain-crunch-bar
+description: Formulated bar, MARS SNACKFOOD US, SNICKERS MARATHON MULTIGRAIN CRUNCH BAR
+category: Snacks
+brand: SNICKERS
+en-US:
+  aliases:
+    - Snickers Marathon bar
+    - granola energy bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the nutrition/energy bar aisle or near the granola bars.
+    - This product line has been discontinued; similar protein or granola bars
+      work as substitutes.
+ja-JP:
+  name: 加工バー、MARS SNACKFOOD US、スニッカーズ マラソン マルチグレイン クランチ バー
+  aliases:
+    - エナジーバー
+    - グラノーラバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本ではほぼ流通しておらず、輸入食品店か通販で探すことになります。
+    - 同種のプロテインバーやグラノーラバーで代用できます。
+zh-CN:
+  name: 配方棒，MARS SNACKFOOD US，士力架马拉松多谷物脆能量棒
+  aliases:
+    - 能量棒
+    - 谷物棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市少见，通常需通过进口商品渠道或跨境电商购买。
+    - 可用同类蛋白棒或谷物能量棒替代。

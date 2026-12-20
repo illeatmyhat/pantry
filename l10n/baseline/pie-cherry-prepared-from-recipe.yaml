@@ -1,0 +1,38 @@
+fdc_id: 172781
+slug: pie-cherry-prepared-from-recipe
+description: Pie, cherry, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cherry pie
+    - homemade cherry pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made cherry pie in the bakery section or frozen aisle; you can
+      also bake one from scratch using canned or fresh cherries.
+    - Frozen cherry pies are widely available if you want a close convenience
+      substitute.
+ja-JP:
+  name: パイ、チェリー、レシピから手作り
+  aliases:
+    - チェリーパイ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのベーカリーコーナーや冷凍食品コーナーで市販品が見つかることがあります。
+    - 手作りに近い味を求める場合は製菓材料店でフィリング用のチェリー缶を活用するとよいでしょう。
+zh-CN:
+  name: 樱桃派，按食谱自制
+  aliases:
+    - 樱桃派
+    - 车厘子派
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或冷冻区可找到现成的樱桃派。
+    - 也可购买罐装樱桃馅料自行在家烘焙。

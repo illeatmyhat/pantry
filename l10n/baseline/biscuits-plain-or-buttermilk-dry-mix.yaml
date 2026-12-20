@@ -1,0 +1,38 @@
+fdc_id: 174902
+slug: biscuits-plain-or-buttermilk-dry-mix
+description: Biscuits, plain or buttermilk, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - biscuit mix
+    - buttermilk biscuit mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other dry mixes and flour products.
+    - Can substitute all-purpose baking mix (such as a generic baking mix) in
+      most recipes.
+ja-JP:
+  name: ビスケット（プレーンまたはバターミルク）、ドライミックス
+  aliases:
+    - ビスケットミックス
+    - ホットビスケットの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 代替品として、国産のホットケーキミックスや薄力粉＋ベーキングパウダーで代用できます。
+zh-CN:
+  name: 饼干（原味或白脱牛奶味），干混合粉
+  aliases:
+    - 饼干预拌粉
+    - 比斯吉粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型进口超市或跨境电商平台可购买到此类西式烘焙预拌粉。
+    - 可用普通低筋面粉加泡打粉自行调配替代。

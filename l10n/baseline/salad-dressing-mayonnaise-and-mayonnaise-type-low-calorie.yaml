@@ -1,0 +1,40 @@
+fdc_id: 168112
+slug: salad-dressing-mayonnaise-and-mayonnaise-type-low-calorie
+description: Salad dressing, mayonnaise and mayonnaise-type, low calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light mayo
+    - low-calorie mayonnaise
+    - reduced-fat mayo
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside regular mayonnaise.
+    - Look for labels like 'light,' 'reduced fat,' or 'low calorie' mayonnaise.
+ja-JP:
+  name: サラダドレッシング、マヨネーズおよびマヨネーズタイプ、低カロリー
+  aliases:
+    - ライトマヨネーズ
+    - カロリーハーフマヨネーズ
+    - 低カロリーマヨネーズ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで通常のマヨネーズの隣に置いてあります。
+    - 「カロリーハーフ」や「ライト」と表記された商品が該当します。
+zh-CN:
+  name: 沙拉酱，蛋黄酱及蛋黄酱类，低卡路里
+  aliases:
+    - 低卡蛋黄酱
+    - 轻卡沙拉酱
+    - 低脂蛋黄酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可找到，通常与普通蛋黄酱摆放在一起。
+    - 注意包装上标注

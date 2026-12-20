@@ -1,0 +1,39 @@
+fdc_id: 169083
+slug: soybean-curd-cheese
+description: Soybean, curd cheese
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - tofu
+    - bean curd
+    - soybean curd
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the refrigerated produce section or international aisle of most
+      supermarkets.
+    - Silken, firm, and extra-firm varieties are widely available.
+ja-JP:
+  name: 大豆・カード豆腐
+  aliases:
+    - 豆腐
+    - 木綿豆腐
+    - 絹ごし豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆加工品コーナーで豊富な種類が揃っています。
+zh-CN:
+  name: 大豆豆腐（豆腐）
+  aliases:
+    - 豆腐
+    - 老豆腐
+    - 嫩豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 超市豆制品区常见，有老豆腐、嫩豆腐、内酯豆腐等多种类型。

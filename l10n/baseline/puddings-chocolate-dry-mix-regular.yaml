@@ -1,0 +1,39 @@
+fdc_id: 169603
+slug: puddings-chocolate-dry-mix-regular
+description: Puddings, chocolate, dry mix, regular
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate pudding mix
+    - instant pudding mix
+    - boxed pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside gelatin and other dessert mixes.
+    - "'Regular' (cook-and-serve) requires stovetop cooking; look for that label
+      if you need it versus instant."
+ja-JP:
+  name: プディング、チョコレート、ドライミックス、レギュラー（加熱調理タイプ）
+  aliases:
+    - チョコレートプディングミックス
+    - プリンの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食料品店やインターナショナルコーナーで取り扱われることが多いです。
+    - 日本では類似品として市販のプリンミックスが代替として使えます。
+zh-CN:
+  name: 布丁，巧克力，干混合粉，普通型
+  aliases:
+    - 巧克力布丁粉
+    - 布丁预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 在烘焙原料区可以找到，通常与果冻粉、蛋糕预拌粉放在一起。
+    - 普通型需要加热烹调，购买时注意与即食型区分。

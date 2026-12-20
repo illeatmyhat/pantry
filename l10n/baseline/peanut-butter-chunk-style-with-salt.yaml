@@ -1,0 +1,37 @@
+fdc_id: 174265
+slug: peanut-butter-chunk-style-with-salt
+description: Peanut butter, chunk style, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - chunky peanut butter
+    - crunchy peanut butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near jams and jellies in the condiments or breakfast aisle.
+    - Also labeled 'crunchy' depending on the brand.
+ja-JP:
+  name: ピーナッツバター、チャンクスタイル（粒入り）、加塩
+  aliases:
+    - 粒入りピーナッツバター
+    - クランチピーナッツバター
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム・シリアルコーナーで見つかります。
+    - クランチタイプとも呼ばれます。
+zh-CN:
+  name: 花生酱，颗粒型，含盐
+  aliases:
+    - 颗粒花生酱
+    - 粗粒花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区或早餐食品区可找到。
+    - 也常标注为'粗粒'或'脆粒'花生酱。

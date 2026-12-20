@@ -1,0 +1,41 @@
+fdc_id: 170402
+slug: chayote-fruit-raw
+description: Chayote, fruit, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - chayote
+    - mirliton
+    - vegetable pear
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for chayote in the produce section, often near other tropical or
+      Latin vegetables.
+    - It can also be found at Latin American or Asian grocery stores if not
+      stocked at your regular supermarket.
+ja-JP:
+  name: チャヨテ、果実、生
+  aliases:
+    - チャヨテ
+    - ハヤトウリ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではあまり見かけないため、輸入食材店やアジア系食材店で探してみてください。
+    - ハヤトウリとも呼ばれ、一部の農産物直売所でも入手できることがあります。
+zh-CN:
+  name: 佛手瓜，果实，生
+  aliases:
+    - 佛手瓜
+    - 合掌瓜
+    - 洋瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在大型超市的蔬菜区或农贸市场均可购买到。
+    - 南方地区较为常见，北方部分城市可在大型超市或网购平台购买。

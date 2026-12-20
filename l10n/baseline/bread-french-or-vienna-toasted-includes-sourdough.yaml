@@ -1,0 +1,41 @@
+fdc_id: 174911
+slug: bread-french-or-vienna-toasted-includes-sourdough
+description: Bread, french or vienna, toasted (includes sourdough)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toasted French bread
+    - toasted sourdough
+    - toasted Vienna bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Buy a French, Vienna, or sourdough loaf in the bakery or bread aisle and
+      toast at home.
+    - Sourdough is the most widely available variety in U.S. supermarkets.
+ja-JP:
+  name: パン、フランスパン・ウィーンパン、トースト済み（サワードウを含む）
+  aliases:
+    - フランスパントースト
+    - バゲットトースト
+    - サワードウトースト
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場でフランスパンやバゲットを購入し、自宅でトーストしてください。
+    - サワードウは輸入食材店やベーカリーでも入手できます。
+zh-CN:
+  name: 面包，法式或维也纳式，烤制（包括酸面包）
+  aliases:
+    - 烤法棍
+    - 烤法式面包
+    - 烤酸面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区购买法棍或法式面包，回家烤制即可。
+    - 酸面包在大型超市或进口超市较易找到。

@@ -1,0 +1,36 @@
+fdc_id: 170781
+slug: school-lunch-pizza-pepperoni-topping-thick-crust-whole-grain-frozen-cooked
+description: School Lunch, pizza, pepperoni topping, thick crust, whole grain,
+  frozen, cooked
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - pepperoni pizza
+    - frozen pizza
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - This is a school-lunch program formulation; retail frozen whole-grain
+      pepperoni pizza is the closest purchasable equivalent.
+ja-JP:
+  name: 学校給食、ピザ、ペパロニトッピング、厚焼き生地、全粒粉、冷凍、調理済み
+  aliases:
+    - 冷凍ピザ
+    - ペパロニピザ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場で冷凍ピザを探すのが近い。全粒粉タイプは入手しにくい場合がある。
+zh-CN:
+  name: 校园午餐、比萨、意大利香肠配料、厚饼底、全谷物、冷冻、熟制
+  aliases:
+    - 冷冻比萨
+    - 意大利香肠比萨
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区找冷冻比萨即可，全谷物饼底款较少见。

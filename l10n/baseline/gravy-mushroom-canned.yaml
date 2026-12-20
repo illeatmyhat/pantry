@@ -1,0 +1,38 @@
+fdc_id: 171170
+slug: gravy-mushroom-canned
+description: Gravy, mushroom, canned
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - mushroom gravy
+    - canned mushroom gravy
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look in the canned gravy or sauce aisle, often near canned soups.
+    - Can substitute with cream of mushroom soup thinned with broth or homemade
+      mushroom gravy.
+ja-JP:
+  name: グレービーソース、マッシュルーム、缶詰
+  aliases:
+    - マッシュルームグレービー
+    - きのこグレービーソース（缶）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 代替品として、市販のデミグラスソースやきのこソースが使えます。
+zh-CN:
+  name: 蘑菇肉汁酱，罐装
+  aliases:
+    - 蘑菇肉汁罐头
+    - 蘑菇酱罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可购买到。
+    - 可用自制蘑菇酱汁或市售蘑菇味调味酱代替。

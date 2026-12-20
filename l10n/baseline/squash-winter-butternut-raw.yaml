@@ -1,0 +1,40 @@
+fdc_id: 169295
+slug: squash-winter-butternut-raw
+description: Squash, winter, butternut, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - butternut squash
+    - butternut
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found whole or pre-cut in the produce section, especially in fall and
+      winter.
+    - Pre-cubed butternut squash is often available in the refrigerated produce
+      area for convenience.
+ja-JP:
+  name: カボチャ、冬カボチャ、バターナッツ、生
+  aliases:
+    - バターナッツかぼちゃ
+    - バターナッツスクワッシュ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入野菜コーナーで見つかることがあります。
+    - 手に入らない場合は、国産のかぼちゃ（西洋かぼちゃ）で代用できます。
+zh-CN:
+  name: 南瓜，冬南瓜，奶油南瓜，生
+  aliases:
+    - 奶油南瓜
+    - 黄油果南瓜
+    - 葫芦形南瓜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可前往进口超市或会员店的蔬菜区寻找。
+    - 也可用普通南瓜代替，口感和甜度相近。

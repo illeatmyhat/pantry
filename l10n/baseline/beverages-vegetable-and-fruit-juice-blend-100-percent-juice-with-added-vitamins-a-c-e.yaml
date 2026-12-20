@@ -1,0 +1,43 @@
+fdc_id: 174175
+slug: beverages-vegetable-and-fruit-juice-blend-100-percent-juice-with-added-vitamins-a-c-e
+description: Beverages, vegetable and fruit juice blend, 100% juice, with added
+  vitamins A, C, E
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit and veggie juice blend
+    - 100% juice blend
+    - vegetable fruit juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other 100% juices; also available in
+      the refrigerated section as a chilled variety.
+    - Check labels to confirm no added sugars — the vitamins A, C, and E are
+      added, not naturally occurring at those levels.
+ja-JP:
+  name: 飲料、野菜・果物ミックスジュース、100%ジュース、ビタミンA・C・E添加
+  aliases:
+    - 野菜果物ミックスジュース
+    - 100%ジュース
+    - 野菜ジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや冷蔵ジュース売り場で見つかります。
+    - ビタミン強化タイプは健康志向コーナーに置かれることもあります。
+zh-CN:
+  name: 饮料、蔬菜与水果混合果汁、100%果汁、添加维生素A、C、E
+  aliases:
+    - 蔬果混合汁
+    - 100%蔬果汁
+    - 维生素强化果蔬汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冷藏果汁区均可找到。
+    - 购买时注意查看标签，确认为100%纯果汁且无额外添加糖分。

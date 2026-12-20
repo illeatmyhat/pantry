@@ -1,0 +1,36 @@
+fdc_id: 174239
+slug: fish-roe-mixed-species-cooked-dry-heat
+description: Fish, roe, mixed species, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - fish roe
+    - fish eggs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh fish roe is usually found at the seafood counter or fishmonger;
+      cured varieties like caviar are sold packaged.
+    - Check Asian or specialty markets for a wider selection.
+ja-JP:
+  name: 魚卵、各種混合、加熱調理（乾熱）
+  aliases:
+    - 魚卵
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーでたらこやいくらなどの魚卵が手に入ります。
+zh-CN:
+  name: 鱼籽，混合鱼种，熟制，干热法
+  aliases:
+    - 鱼籽
+    - 鱼卵
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 可在海鲜区或水产市场购买新鲜鱼籽。
+    - 盒装腌制鱼籽多见于进口超市。

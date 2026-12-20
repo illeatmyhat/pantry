@@ -1,0 +1,32 @@
+fdc_id: 173296
+slug: fast-food-pizza-chain-14-pizza-pepperoni-topping-thick-crust
+description: Fast Food, Pizza Chain, 14" pizza, pepperoni topping, thick crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - pepperoni pizza
+    - thick crust pepperoni pizza
+  errand: null
+  notes:
+    - This is a fast-food pizza chain menu item, ordered from a restaurant
+      rather than bought at a store.
+    - For a store version, look for frozen pepperoni pizza in the frozen aisle.
+ja-JP:
+  name: ファストフード、ピザチェーン、14インチピザ、ペパロニトッピング、厚いクラスト
+  aliases:
+    - ペパロニピザ
+    - 厚生地ペパロニピザ
+  errand: null
+  notes:
+    - これはピザチェーン店のメニュー商品で、店舗で購入するものではなく注文するものです。
+    - 代わりに冷凍ペパロニピザを冷凍コーナーで探してください。
+zh-CN:
+  name: 快餐、比萨连锁店、14英寸比萨、意大利香肠配料、厚饼底
+  aliases:
+    - 意大利香肠比萨
+    - 厚底比萨
+  errand: null
+  notes:
+    - 这是比萨连锁店的菜单食品，需到餐厅点餐而非超市购买。
+    - 若想在家食用，可在冷冻区寻找冷冻比萨。

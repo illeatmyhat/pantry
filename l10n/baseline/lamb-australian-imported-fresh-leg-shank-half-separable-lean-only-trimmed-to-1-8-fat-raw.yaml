@@ -1,0 +1,39 @@
+fdc_id: 172580
+slug: lamb-australian-imported-fresh-leg-shank-half-separable-lean-only-trimmed-to-1-8-fat-raw
+description: Lamb, Australian, imported, fresh, leg, shank half, separable lean
+  only, trimmed to 1/8" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shank
+    - lamb leg shank
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Australian lamb shank is sometimes in regular supermarket meat cases, but
+      a butcher is more reliable.
+    - Ask the butcher to trim the fat and bone if desired.
+ja-JP:
+  name: ラム肉、オーストラリア産、輸入、生（未加工）、もも、すね側半分、赤身のみ、脂肪を1/8インチに整形、生
+  aliases:
+    - ラムのすね肉
+    - ラムシャンク
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は大型スーパーや輸入食材店、精肉店で扱う。
+    - 骨付きすね肉は取り寄せが必要な場合もある。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），腿，小腿半段，仅瘦肉，修整至1/8英寸脂肪，生
+  aliases:
+    - 羊腿小腿肉
+    - 羊腱肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口澳洲羊肉多见于大型超市、进口超市或会员店的冷鲜肉区。
+    - 可请肉档代为去骨和修整脂肪。

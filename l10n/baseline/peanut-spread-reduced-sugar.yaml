@@ -1,0 +1,37 @@
+fdc_id: 172457
+slug: peanut-spread-reduced-sugar
+description: Peanut spread, reduced sugar
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - reduced sugar peanut butter
+    - low sugar peanut spread
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near regular peanut butter in the condiments or nut butter aisle.
+      Look for labels marked 'reduced sugar' or 'no added sugar' — check that it
+      lists added sweeteners lower on the ingredients list than standard peanut
+      butter.
+ja-JP:
+  name: ピーナッツスプレッド、糖質控えめ
+  aliases:
+    - 低糖ピーナッツバター
+    - 減糖ピーナッツスプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。国内スーパーではピーナッツバター売り場にある場合もありますが、糖質控えめタイプは品揃えが限られます。
+zh-CN:
+  name: 花生酱，低糖
+  aliases:
+    - 低糖花生酱
+    - 减糖花生酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区的花生酱货架上找到，部分大型超市或进口超市品类较全。

@@ -1,0 +1,40 @@
+fdc_id: 171873
+slug: beverages-chocolate-drink-milk-and-soy-based-ready-to-drink-fortified
+description: Beverages, chocolate drink, milk and soy based, ready to drink, fortified
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate milk drink
+    - fortified chocolate beverage
+    - soy chocolate drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for shelf-stable cartons in the beverage aisle or refrigerated
+      versions near dairy alternatives.
+    - Often sold in single-serve cartons; also available in multi-pack boxes.
+ja-JP:
+  name: 飲料、チョコレートドリンク、牛乳・大豆ベース、飲用可能、栄養強化済み
+  aliases:
+    - チョコレートミルク飲料
+    - 強化チョコドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 常温保存可能なパックタイプは飲料コーナー、冷蔵タイプは乳製品・豆乳コーナー付近で見つかることが多いです。
+    - 豆乳ベースのため、乳製品が苦手な方向けの代替飲料としても利用されています。
+zh-CN:
+  name: 饮料，巧克力饮品，以牛奶和大豆为基础，即饮型，强化营养
+  aliases:
+    - 巧克力牛奶饮料
+    - 强化巧克力饮品
+    - 豆奶巧克力饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 常温款通常在饮料区的纸盒饮品货架，冷藏款可在乳品或植物奶区找到。
+    - 适合乳糖不耐受人群，可作为普通巧克力牛奶的替代品。

@@ -1,0 +1,38 @@
+fdc_id: 174726
+slug: beef-new-zealand-imported-inside-raw
+description: Beef, New Zealand, imported, inside, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - New Zealand beef topside
+    - inside round (NZ imported)
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported grass-fed New Zealand beef is sold at some gourmet grocers and
+      butcher counters; ordinary supermarkets usually stock domestic beef.
+    - Inside round is a lean roast cut; domestic top round is an easy substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、内もも（インサイドラウンド）、生
+  aliases:
+    - ニュージーランド産牛もも肉
+    - 牛内もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入のニュージーランド産牛肉は輸入食材店や精肉専門店で扱われることが多いです。
+    - 内もも肉は赤身の塊肉で、国産の牛もも肉で代用できます。
+zh-CN:
+  name: 牛肉，新西兰，进口，内侧后腿（内腿肉），生
+  aliases:
+    - 新西兰进口牛后腿肉
+    - 牛内腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰牛肉多见于进口超市或会员制商超的肉柜。
+    - 内腿肉为瘦的大块后腿肉，可用国产牛后腿肉替代。

@@ -1,0 +1,36 @@
+fdc_id: 171484
+slug: turkey-all-classes-heart-raw
+description: Turkey, all classes, heart, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey heart
+    - turkey hearts
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; ask a butcher or check ethnic
+      markets, especially around the holidays.
+ja-JP:
+  name: 七面鳥、全等級、心臓、生
+  aliases:
+    - 七面鳥のハツ
+    - ターキーハート
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内ではほとんど流通しておらず、輸入食材店や通販で探す必要がある。
+    - 代用として鶏のハツが入手しやすい。
+zh-CN:
+  name: 火鸡，所有等级，心脏，生
+  aliases:
+    - 火鸡心
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内超市基本不售，需通过进口生鲜或电商购买。
+    - 可用鸡心替代。

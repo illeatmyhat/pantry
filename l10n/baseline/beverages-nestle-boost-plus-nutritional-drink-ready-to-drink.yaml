@@ -1,0 +1,39 @@
+fdc_id: 173169
+slug: beverages-nestle-boost-plus-nutritional-drink-ready-to-drink
+description: Beverages, NESTLE, Boost plus, nutritional drink, ready-to-drink
+category: Beverages
+brand: NESTLE Boost
+en-US:
+  aliases:
+    - Boost Plus
+    - nutritional drink
+    - meal replacement shake
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the pharmacy/nutrition aisle or beverage section of most
+      supermarkets.
+    - Similar to Ensure brand nutritional shakes.
+ja-JP:
+  name: 飲料、ネスレ、ブーストプラス、栄養補助飲料、そのまま飲めるタイプ
+  aliases:
+    - 栄養補助飲料
+    - 栄養ドリンク
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本ではこの製品は一般のスーパーでは入手しにくく、通販が現実的です。
+    - 類似品としてメイバランスなどの栄養補助飲料があります。
+zh-CN:
+  name: 饮料、雀巢、Boost Plus、营养饮品、即饮型
+  aliases:
+    - 营养饮品
+    - 营养奶昔
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内一般通过跨境电商购买，普通超市少见。
+    - 可用类似的全营养配方饮品替代。

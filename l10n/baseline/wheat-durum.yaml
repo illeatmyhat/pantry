@@ -1,0 +1,39 @@
+fdc_id: 169721
+slug: wheat-durum
+description: Wheat, durum
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - durum wheat
+    - semolina wheat
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Whole durum wheat berries are sold at natural food stores, bulk bins, or
+      online; not commonly found in mainstream supermarkets.
+    - Semolina flour made from durum wheat is more widely available at specialty
+      or Italian markets.
+ja-JP:
+  name: 小麦、デュラム
+  aliases:
+    - デュラム小麦
+    - デュラム
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - デュラム小麦の粒はオンラインや製菓材料専門店で入手可能です。
+    - パスタ用セモリナ粉として加工された形では輸入食材店などで見つかることがあります。
+zh-CN:
+  name: 小麦，硬粒小麦
+  aliases:
+    - 硬粒小麦
+    - 杜兰小麦
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 整粒硬粒小麦在普通超市较难找到，可在进口超市或网购平台购买。
+    - 由硬粒小麦磨制的粗粒面粉（粗面粉）在进口商超或电商平台较易购得。

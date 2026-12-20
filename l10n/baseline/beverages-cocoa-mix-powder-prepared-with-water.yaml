@@ -1,0 +1,41 @@
+fdc_id: 174123
+slug: beverages-cocoa-mix-powder-prepared-with-water
+description: Beverages, Cocoa mix, powder, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - hot cocoa
+    - hot chocolate mix
+    - instant cocoa
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find instant cocoa mix packets or canisters in the coffee and tea aisle
+      alongside other hot drink mixes.
+    - Most mixes call for hot water; some also work with milk for a richer cup.
+ja-JP:
+  name: 飲料、ココアミックス、粉末、水で溶いたもの
+  aliases:
+    - ホットチョコレート
+    - インスタントココア
+    - ココアパウダー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - インスタントココアの粉末は、スーパーのコーヒー・紅茶売り場に並んでいることが多いです。
+    - お湯で溶くタイプが一般的ですが、牛乳で溶くとよりコクのある味わいになります。
+zh-CN:
+  name: 饮料、可可粉混合冲剂、粉末、用水冲调
+  aliases:
+    - 热可可
+    - 速溶可可粉
+    - 巧克力冲剂
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 速溶可可粉通常陈列在超市饮料区或咖啡茶饮货架上。
+    - 用热水冲调即可饮用，也可用热牛奶代替水，口感更浓郁。

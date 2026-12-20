@@ -1,0 +1,39 @@
+fdc_id: 175057
+slug: crackers-saltines-unsalted-tops-includes-oyster-soda-soup
+description: Crackers, saltines, unsalted tops (includes oyster, soda, soup)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - saltine crackers
+    - soda crackers
+    - oyster crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle of any supermarket.
+    - Oyster-style and soup crackers may be shelved near canned soups.
+ja-JP:
+  name: クラッカー、ソルティーン、塩未使用トップ（オイスタークラッカー、ソーダクラッカー、スープクラッカーを含む）
+  aliases:
+    - ソーダクラッカー
+    - スープクラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クラッカー売り場で見つかります。
+    - 輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 饼干，苏打饼干，无盐顶（包括牡蛎饼干、苏打饼干、汤用饼干）
+  aliases:
+    - 苏打饼干
+    - 梳打饼干
+    - 汤饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可购买到。
+    - 牡蛎饼干款式在进口超市或网购渠道更易找到。

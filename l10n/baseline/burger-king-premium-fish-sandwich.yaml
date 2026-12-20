@@ -1,0 +1,23 @@
+fdc_id: 170330
+slug: burger-king-premium-fish-sandwich
+description: BURGER KING, Premium Fish Sandwich
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Burger King fish sandwich
+    - BK Big Fish
+  errand: null
+  notes: []
+ja-JP:
+  name: バーガーキング、プレミアムフィッシュサンドイッチ
+  aliases:
+    - バーガーキングのフィッシュサンド
+  errand: null
+  notes: []
+zh-CN:
+  name: 汉堡王，优质鱼肉三明治
+  aliases:
+    - 汉堡王鱼堡
+  errand: null
+  notes: []

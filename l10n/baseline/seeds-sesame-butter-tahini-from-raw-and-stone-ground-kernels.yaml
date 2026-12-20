@@ -1,0 +1,42 @@
+fdc_id: 169410
+slug: seeds-sesame-butter-tahini-from-raw-and-stone-ground-kernels
+description: Seeds, sesame butter, tahini, from raw and stone ground kernels
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - tahini
+    - sesame paste
+    - sesame butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find tahini near peanut butter or in the international foods aisle at most
+      supermarkets.
+    - Raw stone-ground tahini has a slightly more bitter, earthy flavor than
+      roasted tahini.
+ja-JP:
+  name: 種子、ごまバター、タヒニ、生・石臼挽きカーネル使用
+  aliases:
+    - タヒニ
+    - 練りごま
+    - ごまペースト
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのごま・調味料コーナーで見つかります。
+    - ローストタイプより風味がマイルドで苦みがあります。
+zh-CN:
+  name: 芝麻籽、芝麻酱（芝麻黄油）、塔希尼，由生芝麻石磨制成
+  aliases:
+    - 芝麻酱
+    - 芝麻糊
+    - 塔希尼
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或中东食品区均可购买。
+    - 生芝麻石磨版本风味略苦，与常见烤芝麻酱略有不同。

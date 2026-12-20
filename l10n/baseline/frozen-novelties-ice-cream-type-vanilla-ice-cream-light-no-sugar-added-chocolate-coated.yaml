@@ -1,0 +1,40 @@
+fdc_id: 167683
+slug: frozen-novelties-ice-cream-type-vanilla-ice-cream-light-no-sugar-added-chocolate-coated
+description: Frozen novelties, ice cream type, vanilla ice cream, light, no
+  sugar added, chocolate coated
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - no sugar added chocolate dipped ice cream bar
+    - light vanilla ice cream bar
+    - sugar-free ice cream bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties or ice cream bars section alongside other
+      individually wrapped bars and pops.
+    - Look for 'no sugar added' labeling; these are often made with sugar
+      alcohols or artificial sweeteners.
+ja-JP:
+  name: 冷凍菓子、アイスクリーム類、バニラアイスクリーム、ライト、砂糖不使用、チョコレートコーティング
+  aliases:
+    - シュガーフリーアイスバー
+    - 糖質オフチョコアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - アイスクリーム売り場の棒付きアイス・バータイプのコーナーで見つかることが多いです。
+    - 「砂糖不使用」や「シュガーフリー」と表示された商品を探してください。
+zh-CN:
+  name: 冷冻甜点，冰淇淋类，香草冰淇淋，低脂，无添加糖，巧克力涂层
+  aliases:
+    - 无糖巧克力冰淇淋棒
+    - 低糖冰淇淋棒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋/雪糕柜台寻找，注意包装上的

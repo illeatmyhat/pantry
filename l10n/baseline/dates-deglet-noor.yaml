@@ -1,0 +1,40 @@
+fdc_id: 171726
+slug: dates-deglet-noor
+description: Dates, deglet noor
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - deglet noor dates
+    - dates
+    - dried dates
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the produce section near other dried fruits, or sometimes
+      in the baking aisle.
+    - Medjool dates are a common substitute but are softer and sweeter.
+ja-JP:
+  name: デーツ、デグレット・ノア種
+  aliases:
+    - デーツ
+    - なつめやし
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツ売り場や輸入食品コーナーで見かけることが多いです。
+    - メジョール種でも代用できますが、より柔らかく甘みが強いです。
+zh-CN:
+  name: 椰枣，黛格莱特·努尔品种
+  aliases:
+    - 椰枣
+    - 干枣
+    - 伊拉克蜜枣
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 通常在超市干果区或进口食品区可以找到。
+    - 麦杰尔椰枣可作为替代品，但口感更软、甜度更高。

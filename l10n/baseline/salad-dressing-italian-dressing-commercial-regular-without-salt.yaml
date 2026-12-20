@@ -1,0 +1,38 @@
+fdc_id: 171022
+slug: salad-dressing-italian-dressing-commercial-regular-without-salt
+description: Salad dressing, italian dressing, commercial, regular, without salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - Italian dressing
+    - Italian salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for low-sodium or no-salt-added labels in the salad dressing aisle.
+    - Regular Italian dressing can often substitute if you rinse or dilute it to
+      reduce sodium.
+ja-JP:
+  name: サラダドレッシング、イタリアンドレッシング、市販品、レギュラー、無塩
+  aliases:
+    - イタリアンドレッシング
+    - イタリアン風ドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 食塩無添加のイタリアンドレッシングは輸入食材店やオンラインで入手できます。
+    - 国内の一般スーパーでは通常の塩入りイタリアンドレッシングが代替品として使えます。
+zh-CN:
+  name: 沙拉酱，意式沙拉酱，商业制品，普通型，无盐
+  aliases:
+    - 意式沙拉汁
+    - 意大利风味沙拉酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 无盐意式沙拉酱在进口超市或跨境电商平台上较易找到。
+    - 普通意式沙拉酱可作为替代品，使用时酌情减少食谱中其他含盐调料的用量。

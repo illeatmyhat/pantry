@@ -1,0 +1,40 @@
+fdc_id: 169860
+slug: margarine-like-vegetable-oil-spread-stick-or-tub-sweetened
+description: Margarine-like, vegetable oil spread, stick or tub, sweetened
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sweetened vegetable oil spread
+    - sweet margarine spread
+    - sweetened spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter and regular margarine, typically in
+      tub or stick form.
+    - Less common than unsweetened spreads; check specialty or natural food
+      sections if not found with standard margarines.
+ja-JP:
+  name: マーガリン類、植物油スプレッド、スティックまたはタブ、加糖
+  aliases:
+    - 加糖植物性スプレッド
+    - 甘味マーガリン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では加糖タイプの植物油スプレッドは一般的でなく、輸入食品店やオンラインでの入手が現実的です。
+    - 通常のマーガリンに砂糖を加えて代用することもできます。
+zh-CN:
+  name: 类人造黄油、植物油涂抹酱、条状或桶装、加糖
+  aliases:
+    - 加糖植物油涂抹酱
+    - 甜味人造黄油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 加糖植物油涂抹酱在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用普通植物油涂抹酱加糖自行调配替代。

@@ -1,0 +1,40 @@
+fdc_id: 168894
+slug: wheat-flour-white-all-purpose-enriched-bleached
+description: Wheat flour, white, all-purpose, enriched, bleached
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - all-purpose flour
+    - white flour
+    - AP flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other flours and sugars.
+    - Bleached and unbleached versions are interchangeable in most recipes.
+ja-JP:
+  name: 小麦粉、白、中力粉（薄力・中力）、強化、漂白済み
+  aliases:
+    - 薄力粉
+    - 中力粉
+    - 小麦粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料売り場に置かれています。
+    - 日本では漂白小麦粉はほぼ流通しておらず、通常の薄力粉や中力粉で代用できます。
+zh-CN:
+  name: 小麦粉，白色，通用面粉，强化，漂白
+  aliases:
+    - 中筋面粉
+    - 普通面粉
+    - 面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可轻松找到。
+    - 中国市场通常销售未漂白的中筋面粉，可直接替代使用。

@@ -1,0 +1,38 @@
+fdc_id: 173251
+slug: archway-home-style-cookies-old-fashioned-windmill-cookies
+description: Archway Home Style Cookies, Old Fashioned Windmill Cookies
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - windmill cookies
+    - speculaas-style cookies
+    - ginger spice cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the cookie aisle alongside other bagged soft cookies.
+    - Archway products are available at major supermarkets and mass retailers.
+ja-JP:
+  name: アーチウェイ ホームスタイル クッキー、オールドファッション ウィンドミル クッキー
+  aliases:
+    - ウィンドミルクッキー
+    - スパイスクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食品店やオンラインショップで取り扱いがあります。
+    - スペキュラースなど欧風スパイスクッキーが代替品になります。
+zh-CN:
+  name: Archway 家常风格饼干，老式风车饼干
+  aliases:
+    - 风车饼干
+    - 香料饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内市场可用荷兰风味或香料味饼干代替。

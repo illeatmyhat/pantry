@@ -1,0 +1,38 @@
+fdc_id: 171437
+slug: margarine-like-vegetable-oil-spread-60-percent-fat-stick-with-salt-with-added-vitamin-d
+description: Margarine-like, vegetable oil spread, 60% fat, stick, with salt,
+  with added vitamin D
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable oil spread stick
+    - margarine stick
+    - butter spread stick
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near butter and margarine. Look for sticks
+      labeled around 60% vegetable oil or 'vegetable oil spread.'
+ja-JP:
+  name: マーガリン類・植物油スプレッド・脂肪分60%・スティックタイプ・加塩・ビタミンD添加
+  aliases:
+    - スティックマーガリン
+    - 植物油スプレッド
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのバター・マーガリンコーナーに置かれています。スティックタイプの加塩マーガリンとして販売されています。
+zh-CN:
+  name: 类人造黄油・植物油涂抹酱・脂肪含量60%・条状・含盐・添加维生素D
+  aliases:
+    - 植物油棒状涂抹酱
+    - 条状人造黄油
+    - 植脂黄油棒
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的黄油/人造黄油货架上可以找到。部分超市可能货源有限，可在进口商品区查找。

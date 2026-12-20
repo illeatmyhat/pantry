@@ -1,0 +1,37 @@
+fdc_id: 172832
+slug: emu-ground-raw
+description: Emu, ground, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ground emu
+    - emu burger meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; look at game-meat specialty
+      butchers or order online.
+    - Ground bison, ostrich, or lean ground turkey are common substitutes.
+ja-JP:
+  name: エミュー、挽き肉、生
+  aliases:
+    - エミューの挽き肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではまず扱っておらず、ジビエ専門店や通販で入手する。
+    - 入手困難な場合は牛挽き肉や赤身の合い挽きで代用できる。
+zh-CN:
+  name: 鸸鹋肉，绞碎，生
+  aliases:
+    - 鸸鹋肉馅
+    - 鸵鸟科绞肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本买不到，需通过专营野味的店铺或网购获取。
+    - 可用牛肉馅或鸵鸟肉等瘦肉馅替代。

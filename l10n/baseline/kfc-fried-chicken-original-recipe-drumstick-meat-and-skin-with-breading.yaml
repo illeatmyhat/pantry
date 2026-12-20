@@ -1,0 +1,28 @@
+fdc_id: 170745
+slug: kfc-fried-chicken-original-recipe-drumstick-meat-and-skin-with-breading
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Drumstick, meat and skin with breading
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Original Recipe drumstick
+    - fried chicken drumstick
+  errand: null
+  notes:
+    - This is a KFC restaurant menu item, ordered at the counter or for delivery.
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、ドラムスティック（骨付きもも下）、衣付きの肉と皮
+  aliases:
+    - ケンタッキー
+    - フライドチキン
+  errand: null
+  notes:
+    - KFC店舗のメニュー商品で、店頭またはデリバリーで注文します。
+zh-CN:
+  name: 肯德基、炸鸡、原味（秘制配方）、琵琶腿、带裹粉的肉与皮
+  aliases:
+    - 肯德基炸鸡
+    - 原味鸡腿
+  errand: null
+  notes:
+    - 这是肯德基餐厅的菜单食品，需到门店或通过外卖点单。

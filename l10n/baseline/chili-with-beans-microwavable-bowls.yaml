@@ -1,0 +1,36 @@
+fdc_id: 172110
+slug: chili-with-beans-microwavable-bowls
+description: Chili with beans, microwavable bowls
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - chili with beans
+    - microwave chili bowl
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found with canned chili and soups, or in shelf-stable microwave meal bowls.
+ja-JP:
+  name: チリ・コン・カン（豆入り）、電子レンジ対応ボウル
+  aliases:
+    - チリビーンズ
+    - チリコンカン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで缶詰タイプが見つかる。
+    - 電子レンジ用ボウル入りは入手しにくく、缶詰のチリビーンズで代用可。
+zh-CN:
+  name: 辣味豆酱（含豆），微波碗装
+  aliases:
+    - 辣豆酱
+    - 墨西哥辣肉酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市的国际食品区或电商上购买罐装产品。
+    - 微波碗装较少见，可用罐装辣味豆酱代替。

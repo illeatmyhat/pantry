@@ -1,0 +1,39 @@
+fdc_id: 172338
+slug: oil-sunflower-high-oleic-70-percent-and-over
+description: Oil, sunflower, high oleic (70% and over)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - high oleic sunflower oil
+    - sunflower oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for 'high oleic' on the label in the cooking oil aisle; it is
+      distinct from standard sunflower oil and has a higher smoke point and
+      longer shelf life.
+    - If unavailable, high oleic safflower oil is the closest substitute.
+ja-JP:
+  name: 油、ひまわり油、ハイオレイック（70%以上）
+  aliases:
+    - ハイオレイックひまわり油
+    - 高オレイン酸ひまわり油
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 一般的なスーパーでは見つけにくく、輸入食品店や自然食品店、またはオンラインでの購入が確実です。
+    - 代替品として高オレイン酸紅花油が近い特性を持っています。
+zh-CN:
+  name: 油，葵花籽油，高油酸型（70%及以上）
+  aliases:
+    - 高油酸葵花籽油
+    - 高油酸向日葵油
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市较难找到高油酸型葵花籽油，建议在进口超市或电商平台购买。
+    - 可用高油酸红花油作为替代品，性质相近。

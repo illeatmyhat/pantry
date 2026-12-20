@@ -1,0 +1,39 @@
+fdc_id: 172464
+slug: mori-nu-tofu-silken-lite-extra-firm
+description: MORI-NU, Tofu, silken, lite extra firm
+category: Legumes and Legume Products
+brand: MORI-NU
+en-US:
+  aliases:
+    - silken tofu
+    - lite firm tofu
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Look for shelf-stable tofu in aseptic boxes in the Asian/international
+      aisle, or refrigerated tofu near the produce section.
+    - Substitute regular silken or firm tofu if the lite version is unavailable.
+ja-JP:
+  name: 森永、豆腐、絹ごし、ライト・エクストラファーム（特に固め・低脂肪）
+  aliases:
+    - 絹ごし豆腐
+    - 充填豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 豆腐売り場で常温保存の充填豆腐として並んでいることが多いです。
+    - ライトタイプがなければ普通の絹ごし豆腐で代用できます。
+zh-CN:
+  name: 森永、豆腐、嫩豆腐（绢豆腐）、轻盈型特硬
+  aliases:
+    - 绢豆腐
+    - 嫩豆腐
+    - 盒装豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 常见于豆制品冷藏区，也有常温利乐盒装的内酯豆腐。
+    - 若买不到轻盈型，可用普通嫩豆腐代替。

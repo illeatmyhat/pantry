@@ -1,0 +1,41 @@
+fdc_id: 174071
+slug: soup-chunky-vegetable-reduced-sodium-canned-ready-to-serve
+description: Soup, chunky vegetable, reduced sodium, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chunky vegetable soup
+    - low-sodium vegetable soup
+    - ready-to-serve vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned soup aisle; reduced-sodium varieties are usually
+      shelved alongside regular canned soups.
+    - If you can't find a reduced-sodium version, regular chunky vegetable soup
+      can be diluted or combined with low-sodium broth as a substitute.
+ja-JP:
+  name: スープ、チャンキー野菜、減塩、缶詰、調理済みすぐ食べられるタイプ
+  aliases:
+    - 野菜スープ缶
+    - 減塩野菜スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで見つかることがあります。
+    - 国産の野菜スープ缶で代用可能ですが、減塩タイプは品揃えが限られる場合があります。
+zh-CN:
+  name: 汤，块状蔬菜，低钠，罐装，即食
+  aliases:
+    - 蔬菜浓汤罐头
+    - 低钠蔬菜汤
+    - 即食蔬菜汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员店（如山姆会员店）的进口食品区找到。
+    - 普通蔬菜罐头汤可作替代，如需低钠可自行减少食盐或使用低盐版本。

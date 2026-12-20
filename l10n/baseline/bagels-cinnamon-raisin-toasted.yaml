@@ -1,0 +1,37 @@
+fdc_id: 172665
+slug: bagels-cinnamon-raisin-toasted
+description: Bagels, cinnamon-raisin, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon raisin bagel
+    - toasted bagel
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find cinnamon-raisin bagels in the bread aisle or bakery section; sliced
+      versions are common.
+    - English muffins or cinnamon-raisin bread can substitute in a pinch.
+ja-JP:
+  name: ベーグル、シナモンレーズン、トースト済み
+  aliases:
+    - シナモンレーズンベーグル
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やベーグル専門店で取り扱いがあります。一般的なスーパーのベーカリーコーナーでは見かけることは少ないです。
+    - 冷凍品はオンラインショップでも購入可能です。
+zh-CN:
+  name: 百吉饼，肉桂葡萄干，烤制
+  aliases:
+    - 肉桂葡萄干贝果
+    - 贝果
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般超市较少见，可在进口超市或面包专卖店找到肉桂葡萄干口味的百吉饼。
+    - 冷冻百吉饼在部分进口商超或跨境电商平台有售。

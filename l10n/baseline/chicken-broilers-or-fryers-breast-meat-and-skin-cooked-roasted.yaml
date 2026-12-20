@@ -1,0 +1,34 @@
+fdc_id: 171075
+slug: chicken-broilers-or-fryers-breast-meat-and-skin-cooked-roasted
+description: Chicken, broilers or fryers, breast, meat and skin, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken breast
+    - bone-in chicken breast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw with skin on in the meat case; roast at home.
+ja-JP:
+  name: 鶏肉、ブロイラー（若鶏）、胸肉、肉および皮、加熱調理（ロースト）
+  aliases:
+    - 鶏むね肉
+    - 鶏胸肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 皮付きの生むね肉が精肉コーナーにあります。
+zh-CN:
+  name: 鸡肉，肉鸡（嫩鸡），鸡胸，肉与皮，熟制，烤
+  aliases:
+    - 鸡胸肉
+    - 带皮鸡胸
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生鸡胸肉在冷鲜肉区有售，带皮款较常见。

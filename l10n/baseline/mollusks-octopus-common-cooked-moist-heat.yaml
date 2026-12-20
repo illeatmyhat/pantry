@@ -1,0 +1,39 @@
+fdc_id: 174249
+slug: mollusks-octopus-common-cooked-moist-heat
+description: Mollusks, octopus, common, cooked, moist heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - octopus
+    - cooked octopus
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh or frozen octopus is sold at well-stocked seafood counters or Asian
+      and Mediterranean markets.
+    - Pre-cooked, sliced octopus is sometimes available frozen at specialty
+      grocers.
+ja-JP:
+  name: 軟体動物、タコ、マダコ、加熱調理、湿熱
+  aliases:
+    - タコ
+    - ゆでだこ
+    - 茹でダコ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚コーナーでボイル済みのゆでだこが一般的に売られています。
+zh-CN:
+  name: 软体动物，章鱼，普通章鱼，熟制，湿热烹饪
+  aliases:
+    - 章鱼
+    - 八爪鱼
+    - 煮熟章鱼
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 大型超市的海鲜区或冷冻区可买到鲜活或冷冻章鱼，部分有即食熟章鱼。

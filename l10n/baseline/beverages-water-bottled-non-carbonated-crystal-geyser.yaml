@@ -1,0 +1,37 @@
+fdc_id: 175107
+slug: beverages-water-bottled-non-carbonated-crystal-geyser
+description: Beverages, water, bottled, non-carbonated, CRYSTAL GEYSER
+category: Beverages
+brand: CRYSTAL GEYSER
+en-US:
+  aliases:
+    - bottled water
+    - spring water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found with other bottled waters in the beverage aisle.
+    - Any non-carbonated bottled water works as a substitute.
+ja-JP:
+  name: 飲料、水、ボトル入り、非炭酸、CRYSTAL GEYSER
+  aliases:
+    - ミネラルウォーター
+    - ボトルウォーター
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料コーナーで他のミネラルウォーターと一緒に並んでいます。
+    - 非炭酸のボトル入り飲料水なら何でも代用できます。
+zh-CN:
+  name: 饮料、水、瓶装、非碳酸、CRYSTAL GEYSER
+  aliases:
+    - 瓶装水
+    - 矿泉水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在饮料区可找到各类瓶装水。
+    - 任意非碳酸瓶装水均可替代。

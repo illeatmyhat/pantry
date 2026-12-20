@@ -1,0 +1,42 @@
+fdc_id: 170895
+slug: egg-white-dried-stabilized-glucose-reduced
+description: Egg, white, dried, stabilized, glucose reduced
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried egg whites
+    - powdered egg whites
+    - dehydrated egg whites
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near other powdered egg products or
+      meringue powder.
+    - Glucose-reduced versions are shelf-stable and prized for whipping;
+      pasteurized, so safe to use uncooked.
+ja-JP:
+  name: 卵白・乾燥・安定化処理済み（グルコース除去）
+  aliases:
+    - 乾燥卵白
+    - パウダー卵白
+    - 卵白パウダー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店やオンラインショップで入手可能です。
+    - グルコース除去により泡立ちが安定しており、メレンゲや製菓用途に適しています。
+zh-CN:
+  name: 蛋白、干燥、稳定化处理（脱葡萄糖）
+  aliases:
+    - 蛋白粉
+    - 干蛋白
+    - 脱水蛋白粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较少见，可在烘焙原料专卖店或跨境电商平台购买。
+    - 脱葡萄糖处理后打发性能更稳定，常用于马卡龙、蛋白霜等西式烘焙。

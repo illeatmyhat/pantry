@@ -1,0 +1,38 @@
+fdc_id: 168033
+slug: fish-whitefish-mixed-species-raw-alaska-native
+description: Fish, whitefish, mixed species, raw (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - whitefish
+    - raw whitefish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lake whitefish is sold fresh or frozen at well-stocked fish counters or
+      specialty seafood markets.
+    - In most stores you may need to ask the fishmonger or look for frozen whole
+      fish.
+ja-JP:
+  name: 魚、ホワイトフィッシュ（コレゴヌス類各種）、生（アラスカ先住民食）
+  aliases:
+    - ホワイトフィッシュ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 日本ではあまり流通しておらず、輸入食材店や専門の鮮魚店でないと入手しにくいです。
+    - 代用にはサケ科の白身魚やシラウオ類が使えます。
+zh-CN:
+  name: 鱼、白鲑鱼（混合品种）、生（阿拉斯加原住民食物）
+  aliases:
+    - 白鲑鱼
+    - 白鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 国内较少见，需到进口超市或专门的水产店购买，多为冷冻形式。
+    - 可用其他淡水白身鱼代替。

@@ -1,0 +1,39 @@
+fdc_id: 170807
+slug: beef-chuck-mock-tender-steak-boneless-separable-lean-only-trimmed-to-0-fat-choice-raw
+description: Beef, chuck, mock tender steak, boneless, separable lean only,
+  trimmed to 0" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - mock tender steak
+    - chuck tender steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A budget cut from the chuck; ask the butcher counter, as it isn't always
+      pre-packaged.
+    - Best braised or marinated; tougher than its name suggests.
+ja-JP:
+  name: 牛肉、肩肉（チャック）、モックテンダーステーキ、骨なし、赤身のみ、脂肪0インチにトリミング、チョイス等級、生
+  aliases:
+    - 牛肩肉
+    - モックテンダー
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - このカット名で売られることは少なく、精肉店で肩肉を相談するのが確実です。
+    - 煮込みや漬け込み調理に向いた赤身の硬めの部位です。
+zh-CN:
+  name: 牛肉，前肩肉（嫩肩），仿嫩肉排，去骨，仅瘦肉，修整至0英寸脂肪，特选级，生
+  aliases:
+    - 牛前肩肉
+    - 牛肩肉排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这一特定切块少见，可到肉摊或进口超市选购前肩部位。
+    - 肉质偏韧，适合炖煮或腌制后烹饪。

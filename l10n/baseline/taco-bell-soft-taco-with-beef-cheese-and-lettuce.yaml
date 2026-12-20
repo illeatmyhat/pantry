@@ -1,0 +1,28 @@
+fdc_id: 170333
+slug: taco-bell-soft-taco-with-beef-cheese-and-lettuce
+description: TACO BELL, Soft Taco with beef, cheese and lettuce
+category: Fast Foods
+brand: TACO BELL
+en-US:
+  aliases:
+    - soft taco
+    - beef soft taco
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at Taco Bell restaurants.
+ja-JP:
+  name: タコベル、ソフトタコス（ビーフ、チーズ、レタス入り）
+  aliases:
+    - ソフトタコス
+    - ビーフタコス
+  errand: null
+  notes:
+    - タコベルの店舗で提供されるファストフードメニューです。
+zh-CN:
+  name: 塔可钟，软壳塔可（含牛肉、奶酪和生菜）
+  aliases:
+    - 软壳塔可
+    - 牛肉塔可
+  errand: null
+  notes:
+    - 这是塔可钟餐厅的快餐菜品，仅在门店供应。

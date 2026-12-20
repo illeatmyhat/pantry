@@ -1,0 +1,40 @@
+fdc_id: 170855
+slug: cheese-pasteurized-process-swiss
+description: Cheese, pasteurized process, swiss
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - processed Swiss cheese
+    - American Swiss cheese slices
+    - Swiss process cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Usually found in the deli or packaged cheese section; sold as slices or
+      loaves.
+    - A mild, meltable option; natural Swiss cheese can substitute if a more
+      authentic flavor is desired.
+ja-JP:
+  name: チーズ、パストライズドプロセス、スイス
+  aliases:
+    - プロセススイスチーズ
+    - スライスチーズ（スイス）
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのチーズ・乳製品コーナーで見つかります。スライスタイプが一般的です。
+    - ナチュラルチーズのエメンタールで代用可能です。
+zh-CN:
+  name: 奶酪，巴氏灭菌加工，瑞士型
+  aliases:
+    - 加工瑞士奶酪
+    - 瑞士片装干酪
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在超市乳制品区的切片奶酪货架上出售。
+    - 可用天然埃门塔尔奶酪代替，风味更浓郁。

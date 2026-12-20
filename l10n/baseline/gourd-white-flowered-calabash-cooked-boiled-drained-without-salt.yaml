@@ -1,0 +1,41 @@
+fdc_id: 169233
+slug: gourd-white-flowered-calabash-cooked-boiled-drained-without-salt
+description: Gourd, white-flowered (calabash), cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - calabash
+    - bottle gourd
+    - opo squash
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it fresh at Asian or Indian grocery stores, typically in the
+      produce section.
+    - Zucchini or other summer squash can substitute in most cooked dishes.
+ja-JP:
+  name: ヒョウタン（白花カラバシュ）、調理済み、茹でて水を切ったもの、塩なし
+  aliases:
+    - ふくべ
+    - 夕顔
+    - カンピョウの実
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜コーナーや八百屋で購入できます。夏から秋が旬です。
+    - 夕顔として流通していることが多く、冬瓜で代用できます。
+zh-CN:
+  name: 葫芦（白花葫芦/瓠瓜），熟制，水煮后沥水，不加盐
+  aliases:
+    - 瓠瓜
+    - 葫芦瓜
+    - 蒲瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市及菜市场蔬菜区均有销售，夏季最为常见。
+    - 可用西葫芦或冬瓜代替。

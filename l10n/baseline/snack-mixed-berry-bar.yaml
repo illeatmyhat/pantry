@@ -1,0 +1,40 @@
+fdc_id: 174803
+slug: snack-mixed-berry-bar
+description: Snack, Mixed Berry Bar
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - mixed berry snack bar
+    - fruit and grain bar
+    - berry cereal bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack bar or granola bar aisle of most supermarkets.
+    - Look near breakfast bars and cereal bars for similar options.
+ja-JP:
+  name: スナック、ミックスベリーバー
+  aliases:
+    - ミックスベリーバー
+    - フルーツバー
+    - シリアルバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・シリアルバーコーナーで見つかります。
+    - 輸入菓子コーナーにある場合もあります。
+zh-CN:
+  name: 零食，混合莓果棒
+  aliases:
+    - 混合莓果能量棒
+    - 水果谷物棒
+    - 莓果棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市零食区或进口食品区找到。
+    - 国内常见为各类谷物棒或果干棒替代品。

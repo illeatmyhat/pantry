@@ -1,0 +1,39 @@
+fdc_id: 172794
+slug: rolls-dinner-whole-wheat
+description: Rolls, dinner, whole-wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat dinner rolls
+    - whole grain rolls
+    - wheat rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Usually found in the bread aisle or bakery section of most supermarkets.
+    - Look for rolls labeled '100% whole wheat' for the highest whole-grain
+      content.
+ja-JP:
+  name: ロールパン、ディナーロール、全粒粉
+  aliases:
+    - 全粒粉ロールパン
+    - ホールウィートロール
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで購入できます。
+    - 全粒粉100%と表示されたものが最も栄養価が高いです。
+zh-CN:
+  name: 餐包，全麦
+  aliases:
+    - 全麦小餐包
+    - 全麦面包卷
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包货架通常有售。
+    - 注意区分全麦（whole wheat）与普通小麦面包，选购时查看配料表。

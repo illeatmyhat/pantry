@@ -1,0 +1,40 @@
+fdc_id: 168394
+slug: balsam-pear-bitter-gourd-pods-cooked-boiled-drained-without-salt
+description: Balsam-pear (bitter gourd), pods, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bitter melon
+    - bitter gourd
+    - bitter squash
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for bitter melon in Asian grocery stores, especially Chinese,
+      Filipino, or South Asian markets.
+    - Smaller, darker varieties tend to be more bitter; larger pale green ones
+      are milder.
+ja-JP:
+  name: ゴーヤ（苦瓜）、さや、調理済み、茹で、水切り、塩なし
+  aliases:
+    - ゴーヤ
+    - ニガウリ
+    - 苦瓜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年入手できる地域が多く、沖縄・九州産が流通しています。
+zh-CN:
+  name: 苦瓜，荚，烹饪，水煮，沥干，不加盐
+  aliases:
+    - 苦瓜
+    - 凉瓜
+    - 癞葡萄
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 普通超市蔬菜区全年均可购买，南方产区尤为常见。

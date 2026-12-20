@@ -1,0 +1,31 @@
+fdc_id: 167643
+slug: fish-whitefish-eggs-alaska-native
+description: Fish, whitefish, eggs (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - whitefish roe
+    - whitefish eggs
+  errand: null
+  notes:
+    - Subsistence food harvested by Alaska Native communities; not sold at
+      retail.
+    - Salmon roe (ikura) or other fish roe from a seafood counter is the closest
+      commercial substitute.
+ja-JP:
+  name: 魚、ホワイトフィッシュ（コクチマス類）、卵（アラスカ先住民）
+  aliases:
+    - ホワイトフィッシュの魚卵
+  errand: null
+  notes:
+    - アラスカ先住民の自給自足の食材で、一般には流通していません。
+    - 代用するなら鮮魚売り場のいくらやその他の魚卵が近いです。
+zh-CN:
+  name: 鱼，白鲑，鱼卵（阿拉斯加原住民）
+  aliases:
+    - 白鲑鱼籽
+  errand: null
+  notes:
+    - 这是阿拉斯加原住民的自给食材，市面上不出售。
+    - 可用海鲜区的三文鱼籽或其他鱼籽替代。

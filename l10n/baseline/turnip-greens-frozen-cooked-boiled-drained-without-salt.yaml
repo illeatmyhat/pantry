@@ -1,0 +1,35 @@
+fdc_id: 170469
+slug: turnip-greens-frozen-cooked-boiled-drained-without-salt
+description: Turnip greens, frozen, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen turnip greens
+    - cooked turnip greens
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, often sold chopped. Fresh turnip
+      greens can substitute if blanched and drained.
+ja-JP:
+  name: カブの葉、冷凍、調理済み、ゆで、水切り、塩なし
+  aliases:
+    - かぶの葉（冷凍）
+    - カブ菜
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。代替品として小松菜や菜の花をご利用いただけます。
+zh-CN:
+  name: 芜菁叶，冷冻，熟制，水煮，沥干，无盐
+  aliases:
+    - 冷冻芜菁叶
+    - 芜菁菜叶
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 大型进口超市或会员店冷冻蔬菜区偶有销售。可用菠菜或油菜等绿叶菜代替。

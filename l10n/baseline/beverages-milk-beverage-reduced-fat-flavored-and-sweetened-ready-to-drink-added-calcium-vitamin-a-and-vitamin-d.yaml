@@ -1,0 +1,43 @@
+fdc_id: 174174
+slug: beverages-milk-beverage-reduced-fat-flavored-and-sweetened-ready-to-drink-added-calcium-vitamin-a-and-vitamin-d
+description: Beverages, milk beverage, reduced fat, flavored and sweetened,
+  Ready-to-drink,  added calcium, vitamin A and vitamin D
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - flavored milk drink
+    - reduced fat flavored milk
+    - chocolate milk drink
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy section alongside regular milk. Common
+      flavors include chocolate, strawberry, and vanilla.
+    - Look for shelf-stable versions in the beverage or kids' drink aisle if not
+      in dairy.
+ja-JP:
+  name: 飲料、ミルク飲料、低脂肪、フレーバー・加糖、飲み切りタイプ、カルシウム・ビタミンA・ビタミンD添加
+  aliases:
+    - フレーバーミルク
+    - 低脂肪ミルク飲料
+    - チョコレートミルク
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーや飲料コーナーで見つかります。
+    - 森永・明治などのフレーバー牛乳が類似品として使えます。
+zh-CN:
+  name: 饮料、乳饮料、低脂、调味加糖、即饮型、添加钙、维生素A和维生素D
+  aliases:
+    - 调味乳
+    - 低脂调味牛奶
+    - 风味乳饮料
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 常见于超市乳品区或饮料区冷藏柜，巧克力、草莓等口味较为普遍。
+    - 注意区分'调味乳'（含奶量≥80%）与'乳饮料'（含奶量较低），两者营养成分有所不同。

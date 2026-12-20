@@ -1,0 +1,37 @@
+fdc_id: 171865
+slug: cookies-oatmeal-reduced-fat
+description: Cookies, oatmeal, reduced fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat oatmeal cookies
+    - low-fat oatmeal cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookies and snack aisle of most supermarkets.
+    - Look for varieties labeled 'reduced fat' near standard oatmeal cookies.
+ja-JP:
+  name: クッキー、オートミール、低脂肪
+  aliases:
+    - オートミールクッキー（低脂肪）
+    - 減脂肪オートミールクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入菓子コーナーや製菓材料店でも見つかることがあります。
+    - 国内スーパーの洋菓子・クッキー売り場で取り扱いがある場合もあります。
+zh-CN:
+  name: 饼干，燕麦，低脂
+  aliases:
+    - 低脂燕麦饼干
+    - 减脂燕麦曲奇
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可找到低脂燕麦饼干。
+    - 也可在进口食品区或电商平台选购更多品种。

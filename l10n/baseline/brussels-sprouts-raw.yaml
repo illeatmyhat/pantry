@@ -1,0 +1,37 @@
+fdc_id: 170383
+slug: brussels-sprouts-raw
+description: Brussels sprouts, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Brussels sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets; peak season is fall through
+      early winter.
+    - Look for firm, bright green heads with tightly packed leaves.
+ja-JP:
+  name: 芽キャベツ、生
+  aliases:
+    - 芽キャベツ
+    - ミニキャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年購入可能ですが、秋から冬にかけてが旬です。
+zh-CN:
+  name: 抱子甘蓝，生
+  aliases:
+    - 球芽甘蓝
+    - 小圆白菜
+    - 抱子甘蓝
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内普通超市较少见，可前往进口超市或大型会员制超市的蔬菜区购买。
+    - 也可在部分生鲜电商平台上找到。

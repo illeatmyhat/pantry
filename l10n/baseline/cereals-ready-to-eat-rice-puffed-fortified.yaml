@@ -1,0 +1,41 @@
+fdc_id: 173912
+slug: cereals-ready-to-eat-rice-puffed-fortified
+description: Cereals ready-to-eat, rice, puffed, fortified
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - puffed rice cereal
+    - puffed rice
+    - fortified puffed rice
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal aisle alongside other ready-to-eat cereals.
+    - A plain, unsweetened option; often used as a base for rice crispy treats
+      or mixed with other cereals.
+ja-JP:
+  name: 即食シリアル・米・パフライス・栄養強化
+  aliases:
+    - パフライス
+    - ライスパフ
+    - ポン菓子（米）
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - シリアルコーナーで販売されています。
+    - 砂糖不使用のシンプルなタイプで、お菓子作りにも使われます。
+zh-CN:
+  name: 即食谷物麦片・大米・爆米花（膨化米）・强化营养型
+  aliases:
+    - 膨化米
+    - 爆米花（米）
+    - 强化米麦片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市麦片或谷物食品区可以找到。
+    - 也可在进口超市或网购平台购买到进口品牌。

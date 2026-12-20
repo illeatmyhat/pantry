@@ -1,0 +1,37 @@
+fdc_id: 173158
+slug: formulated-bar-south-beach-protein-bar
+description: Formulated Bar, SOUTH BEACH protein bar
+category: Snacks
+brand: South Beach
+en-US:
+  aliases:
+    - South Beach protein bar
+    - South Beach Diet bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the diet/nutrition or snack bar aisle near other protein and
+      meal-replacement bars.
+ja-JP:
+  name: 加工バー、SOUTH BEACH プロテインバー
+  aliases:
+    - プロテインバー
+    - サウスビーチ プロテインバー
+  errand:
+    store: online
+    section: international
+  notes:
+    - この特定ブランドは輸入品で、通常はオンラインで購入する。
+    - 一般的なプロテインバーは大型スーパーやドラッグストアの健康食品コーナーにある。
+zh-CN:
+  name: 配方棒，SOUTH BEACH 蛋白棒
+  aliases:
+    - 蛋白棒
+    - 南海滩蛋白棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌为进口商品，一般通过跨境电商购买。
+    - 普通蛋白棒可在大型超市或进口超市的零食区找到。

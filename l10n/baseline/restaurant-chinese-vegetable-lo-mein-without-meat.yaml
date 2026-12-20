@@ -1,0 +1,31 @@
+fdc_id: 167677
+slug: restaurant-chinese-vegetable-lo-mein-without-meat
+description: Restaurant, Chinese, vegetable lo mein, without meat
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - vegetable lo mein
+    - veggie lo mein
+  errand: null
+  notes:
+    - This is a restaurant takeout dish; order from a Chinese restaurant.
+    - To make at home, buy fresh lo mein noodles and stir-fry vegetables.
+ja-JP:
+  name: レストラン、中華、野菜ロー메イン（焼きそば風）、肉なし
+  aliases:
+    - 野菜ロー메イン
+    - ベジタブル焼きそば
+  errand: null
+  notes:
+    - 中華レストランのテイクアウト料理です。
+    - 自宅で作る場合は中華麺と野菜を購入してください。
+zh-CN:
+  name: 餐厅，中式，素捞面，不含肉
+  aliases:
+    - 素捞面
+    - 蔬菜捞面
+  errand: null
+  notes:
+    - 这是中餐馆的菜品，可在中餐馆点餐。
+    - 在家制作可购买捞面用面条和蔬菜炒制。

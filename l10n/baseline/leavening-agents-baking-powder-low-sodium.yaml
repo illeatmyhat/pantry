@@ -1,0 +1,39 @@
+fdc_id: 172805
+slug: leavening-agents-baking-powder-low-sodium
+description: Leavening agents, baking powder, low-sodium
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low-sodium baking powder
+    - reduced sodium baking powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near standard baking powder; less common but
+      carried by many larger supermarkets.
+    - Regular baking powder can substitute if sodium is not a concern; potassium
+      bicarbonate-based blends are a close functional substitute.
+ja-JP:
+  name: 膨張剤、ベーキングパウダー、低ナトリウム
+  aliases:
+    - 低ナトリウムベーキングパウダー
+    - 減塩ベーキングパウダー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般的なスーパーでは取り扱いが少なく、製菓材料専門店や輸入食品店で探すのが確実です。
+    - 通常のベーキングパウダーで代用可能ですが、塩分を気にする場合はカリウム系の製品をお探しください。
+zh-CN:
+  name: 膨松剂、泡打粉、低钠
+  aliases:
+    - 低钠泡打粉
+    - 低盐泡打粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 普通超市较少见，可在烘焙专卖店或进口超市的烘焙原料区找到。
+    - 如对钠含量无严格要求，可用普通泡打粉代替。

@@ -1,0 +1,35 @@
+fdc_id: 174533
+slug: soup-bean-and-ham-canned-reduced-sodium-prepared-with-water-or-ready-to-serve
+description: Soup, bean & ham, canned, reduced sodium, prepared with water or ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - bean and ham soup
+    - ham and bean soup
+    - canned bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups. Just
+      add water or serve as-is per label instructions.
+ja-JP:
+  name: スープ、豆とハム、缶詰、減塩、水で調製済みまたはそのまま食べられるタイプ
+  aliases:
+    - 豆とハムのスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。国内では豆とハムの缶詰スープはあまり一般的ではありません。
+zh-CN:
+  name: 汤，豆子与火腿，罐装，低钠，加水冲调或即食型
+  aliases:
+    - 火腿豆子汤罐头
+    - 豆火腿汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区找到，部分大型超市或进口超市有售。

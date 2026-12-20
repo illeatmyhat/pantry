@@ -1,0 +1,41 @@
+fdc_id: 169086
+slug: litchis-raw
+description: Litchis, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - lychee
+    - litchi
+    - lychee fruit
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh lychees appear seasonally (late spring to summer) in the produce
+      section; look for them year-round canned in the international or canned
+      aisle.
+    - Asian grocery stores tend to carry fresh lychees more reliably than
+      mainstream supermarkets.
+ja-JP:
+  name: ライチ、生
+  aliases:
+    - ライチ
+    - 茘枝
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏季を中心にスーパーの青果コーナーで販売されますが、時期によっては輸入食品店やネット通販を利用するとよいでしょう。
+    - 缶詰のライチは年間を通じてスーパーの缶詰コーナーで入手できます。
+zh-CN:
+  name: 荔枝，新鲜
+  aliases:
+    - 荔枝
+    - 鲜荔枝
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 新鲜荔枝在夏季（6月至8月）大量上市，各大超市和水果摊均有销售。
+    - 非应季时可在超市购买冷冻荔枝或罐装荔枝。

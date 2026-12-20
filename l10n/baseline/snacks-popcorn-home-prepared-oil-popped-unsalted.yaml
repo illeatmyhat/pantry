@@ -1,0 +1,35 @@
+fdc_id: 169861
+slug: snacks-popcorn-home-prepared-oil-popped-unsalted
+description: Snacks, popcorn, home-prepared, oil-popped, unsalted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - popcorn
+    - oil-popped popcorn
+    - stovetop popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find popcorn kernels in the snack or bulk foods aisle; pop in oil at home.
+      Unpopped kernels are widely available at any supermarket.
+ja-JP:
+  name: スナック、ポップコーン、家庭調理、油でポップしたもの、無塩
+  aliases:
+    - ポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 未調理のポップコーンの種はスーパーのお菓子・スナックコーナーで購入可能です。家庭でサラダ油などを使って調理します。
+zh-CN:
+  name: 零食，爆米花，家庭自制，油炸爆制，无盐
+  aliases:
+    - 爆米花
+    - 油爆玉米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 超市零食区或粮油区可购买到爆米花专用玉米粒，回家用食用油自行爆制。

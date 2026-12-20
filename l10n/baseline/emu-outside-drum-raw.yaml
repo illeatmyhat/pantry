@@ -1,0 +1,37 @@
+fdc_id: 172837
+slug: emu-outside-drum-raw
+description: Emu, outside drum, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - emu meat
+    - emu drum
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Emu meat is a specialty game item rarely stocked in ordinary supermarkets;
+      order from a game-meat supplier or online.
+    - Other red game meats like ostrich or venison are the closest substitutes.
+ja-JP:
+  name: エミュー、アウタードラム(脚の外側肉)、生
+  aliases:
+    - エミュー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - エミュー肉は一般のスーパーにはほぼ置いておらず、専門の食肉通販などで入手します。
+    - ダチョウ肉や鹿肉などの赤身ジビエが近い代用品です。
+zh-CN:
+  name: 鸸鹋,腿外侧肉,生
+  aliases:
+    - 鸸鹋肉
+    - 鸵鸟科肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 鸸鹋肉属于稀有野味，普通超市基本不售，需通过专门肉类电商订购。
+    - 可用鸵鸟肉或鹿肉等红色野味肉替代。

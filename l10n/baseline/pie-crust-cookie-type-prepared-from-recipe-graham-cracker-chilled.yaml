@@ -1,0 +1,41 @@
+fdc_id: 172811
+slug: pie-crust-cookie-type-prepared-from-recipe-graham-cracker-chilled
+description: Pie crust, cookie-type, prepared from recipe, graham cracker, chilled
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - graham cracker crust
+    - graham cracker pie crust
+    - cookie crust
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Pre-made graham cracker crusts are sold in the baking aisle; kits include
+      crust shells ready to fill.
+    - You can also make one at home by combining crushed graham crackers,
+      butter, and sugar, then chilling until set.
+ja-JP:
+  name: パイクラスト、クッキータイプ、レシピから手作り、グラハムクラッカー、冷蔵
+  aliases:
+    - グラハムクラッカークラスト
+    - クッキークラスト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - グラハムクラッカー自体が輸入食材店や大型スーパーで扱われていることがあります。
+    - クラスト台として販売されている既製品は国内では少なく、自作が一般的です。
+zh-CN:
+  name: 派皮，饼干型，按食谱自制，全麦饼干底，冷藏
+  aliases:
+    - 全麦饼干派底
+    - 饼干派皮
+    - 奶酪蛋糕底
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 全麦饼干（Graham Cracker）可在进口超市或会员店的进口零食区找到，用于自制派皮。
+    - 成品全麦饼干派皮在国内较少见，通常需要自行将饼干压碎后与黄油混合制作。

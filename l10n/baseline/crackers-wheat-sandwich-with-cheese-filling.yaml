@@ -1,0 +1,39 @@
+fdc_id: 172747
+slug: crackers-wheat-sandwich-with-cheese-filling
+description: Crackers, wheat, sandwich, with cheese filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cheese cracker sandwiches
+    - peanut butter crackers with cheese
+    - wheat crackers with cheese filling
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other cracker sandwich packs; often
+      sold in single-serve packs or larger multi-packs.
+    - Common brands include Lance and Keebler varieties.
+ja-JP:
+  name: クラッカー、小麦、サンドイッチ、チーズフィリング入り
+  aliases:
+    - チーズサンドクラッカー
+    - チーズ入りサンドイッチクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあることが多い。
+    - 国内ではチーズ入りビスケットサンドに類似品が見られる場合がある。
+zh-CN:
+  name: 饼干，小麦，夹心，奶酪馅
+  aliases:
+    - 奶酪夹心饼干
+    - 芝士夹心饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到，通常按小包装或多件装销售。
+    - 进口超市或网购平台也有更多品类选择。

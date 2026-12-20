@@ -1,0 +1,39 @@
+fdc_id: 174275
+slug: soy-flour-defatted
+description: Soy flour, defatted
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - defatted soy flour
+    - low-fat soy flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle, often near specialty flours or gluten-free
+      products.
+    - Can substitute full-fat soy flour, but avoid swapping with regular wheat
+      flour due to different protein and fat content.
+ja-JP:
+  name: 大豆粉、脱脂
+  aliases:
+    - 脱脂大豆粉
+    - きな粉（脱脂）
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーや健康食品コーナーで見つかることが多いです。
+    - 全脂大豆粉で代用可能ですが、脂質量が異なる点に注意してください。
+zh-CN:
+  name: 大豆粉，脱脂
+  aliases:
+    - 脱脂大豆粉
+    - 低脂豆粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市粮油区或烘焙原料区可以找到。
+    - 可用全脂大豆粉代替，但脂肪含量有所不同，使用时需调整配方。

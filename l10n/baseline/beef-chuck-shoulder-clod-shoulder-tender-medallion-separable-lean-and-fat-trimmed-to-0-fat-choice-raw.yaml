@@ -1,0 +1,40 @@
+fdc_id: 172122
+slug: beef-chuck-shoulder-clod-shoulder-tender-medallion-separable-lean-and-fat-trimmed-to-0-fat-choice-raw
+description: Beef, chuck, shoulder clod, shoulder tender, medallion, separable
+  lean and fat, trimmed to 0" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - shoulder tender
+    - petite tender
+    - teres major
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask a butcher for shoulder tender (teres major); it's not always in the
+      standard supermarket case.
+    - Filet mignon is a common substitute in recipes.
+ja-JP:
+  name: 牛肉、肩肉、ショルダークロッド、ショルダーテンダー、メダリオン、赤身と脂身、外脂0インチにトリミング、チョイス等級、生
+  aliases:
+    - とうがらし
+    - ミスジ周辺の肩肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店で肩テンダー（テレスマジャー）を注文するのが確実です。
+    - 入手しにくい場合はヒレ肉で代用できます。
+zh-CN:
+  name: 牛肉、前夹（肩部）、肩胛板腱、肩里脊（嫩肉）、圆块、可分离瘦肉与脂肪、修去外层脂肪至0英寸、特选级、生
+  aliases:
+    - 牛肩嫩肉
+    - 板腱里脊
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是较少见的肩部嫩肉部位，建议到牛肉专卖或进口超市订购。
+    - 可用牛里脊（菲力）替代。

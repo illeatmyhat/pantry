@@ -1,0 +1,41 @@
+fdc_id: 170137
+slug: tomatoes-red-ripe-cooked-with-salt
+description: Tomatoes, red, ripe, cooked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked tomatoes
+    - stewed tomatoes
+    - simmered tomatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh ripe red tomatoes in the produce section and cook them down with
+      salt at home.
+    - Canned diced or crushed tomatoes are a convenient shelf-stable substitute
+      found in the canned goods aisle.
+ja-JP:
+  name: トマト、赤、熟した、加熱調理済み、食塩添加
+  aliases:
+    - 調理済みトマト
+    - 煮トマト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の赤く熟したトマトを青果コーナーで購入し、塩を加えて加熱調理します。
+    - 缶詰のカットトマトやホールトマトも代替品として缶詰コーナーで入手できます。
+zh-CN:
+  name: 番茄，红色，成熟，熟制，加盐
+  aliases:
+    - 熟番茄
+    - 煮番茄
+    - 炒番茄
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜红熟番茄，加盐烹饪即可。
+    - 罐装番茄（整番茄或碎番茄）可作为方便替代品，在罐头区购买。

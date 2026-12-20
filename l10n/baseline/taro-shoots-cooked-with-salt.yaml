@@ -1,0 +1,35 @@
+fdc_id: 170135
+slug: taro-shoots-cooked-with-salt
+description: Taro, shoots, cooked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - taro shoots
+    - taro stem
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen taro shoots at Asian grocery stores. Taro corms
+      are far more widely available; shoots are a niche item.
+ja-JP:
+  name: タロイモ、新芽、塩ゆで
+  aliases:
+    - タロの芽
+    - サトイモの茎
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店や沖縄・奄美産品を扱う店舗で見つかることがあります。一般的なスーパーではほとんど流通していません。
+zh-CN:
+  name: 芋头，嫩芽，加盐烹熟
+  aliases:
+    - 芋苗
+    - 芋茎
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜芋头嫩芽在普通超市较少见，可在部分农贸市场或东南亚食材专卖店找到。

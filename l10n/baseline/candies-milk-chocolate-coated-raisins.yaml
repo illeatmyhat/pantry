@@ -1,0 +1,38 @@
+fdc_id: 169576
+slug: candies-milk-chocolate-coated-raisins
+description: Candies, milk chocolate coated raisins
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate covered raisins
+    - chocolate raisins
+    - milk chocolate raisins
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle or snack section of most supermarkets.
+    - Also available in bulk bins at some stores.
+ja-JP:
+  name: キャンディ、ミルクチョコレートコーティングレーズン
+  aliases:
+    - チョコレートレーズン
+    - チョコがけレーズン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーで販売されています。
+    - 輸入菓子コーナーに置かれることもあります。
+zh-CN:
+  name: 糖果，牛奶巧克力裹衣葡萄干
+  aliases:
+    - 巧克力葡萄干
+    - 朱古力提子
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或糖果区可以找到。
+    - 进口零食区也常有售卖。

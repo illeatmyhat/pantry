@@ -1,0 +1,39 @@
+fdc_id: 172774
+slug: pancakes-buckwheat-dry-mix-incomplete
+description: Pancakes, buckwheat, dry mix, incomplete
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - buckwheat pancake mix
+    - buckwheat flapjack mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking or breakfast aisle near other pancake and waffle
+      mixes.
+    - If unavailable, you can make your own with buckwheat flour, baking powder,
+      salt, and sugar.
+ja-JP:
+  name: パンケーキ、そば粉使用、ドライミックス、不完全タイプ（卵・牛乳等の追加材料が必要）
+  aliases:
+    - そば粉パンケーキミックス
+    - バックウィートパンケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - そば粉のパンケーキミックスは輸入食品店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - 代替品として、そば粉とベーキングパウダー等を組み合わせて手作りすることもできます。
+zh-CN:
+  name: 薄煎饼，荞麦，干混合料，非完全型（需另加鸡蛋、牛奶等）
+  aliases:
+    - 荞麦煎饼粉
+    - 荞麦松饼预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 荞麦煎饼预拌粉在国内普通超市较难找到，可在进口超市或跨境电商平台购买。
+    - 也可用荞麦粉自行搭配泡打粉、盐和糖自制。

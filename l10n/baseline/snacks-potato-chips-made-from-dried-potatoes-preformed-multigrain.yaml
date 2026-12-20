@@ -1,0 +1,42 @@
+fdc_id: 174804
+slug: snacks-potato-chips-made-from-dried-potatoes-preformed-multigrain
+description: Snacks, potato chips, made from dried potatoes (preformed), multigrain
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - multigrain potato chips
+    - preformed multigrain chips
+    - veggie/multigrain crisps
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for these in the chips and crisps aisle alongside other
+      formed/stacked chip varieties.
+    - Common examples include multigrain or veggie crisp products in stackable
+      canister or bag formats.
+ja-JP:
+  name: スナック、ポテトチップス、乾燥ポテト使用（成形）、マルチグレイン
+  aliases:
+    - マルチグレインチップス
+    - 雑穀チップス
+    - 成形ポテトチップス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - お菓子・スナック売り場のポテトチップスコーナーに並んでいることが多いです。
+    - 輸入品コーナーや外資系スーパーで取り扱いが見つかる場合もあります。
+zh-CN:
+  name: 休闲食品，薯片，由干燥马铃薯制成（预成型），多谷物
+  aliases:
+    - 多谷物薯片
+    - 杂粮薯片
+    - 成型薯片
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区的薯片货架上即可找到，通常与桶装或袋装成型薯片陈列在一起。
+    - 部分进口多谷物薯片可在进口超市或线上购买。

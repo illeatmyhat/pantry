@@ -1,0 +1,39 @@
+fdc_id: 172961
+slug: beerwurst-pork-and-beef
+description: Beerwurst, pork and beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - beerwurst
+    - beer sausage
+    - beer salami
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Look at the deli counter or in the packaged lunch meats; German delis
+      carry it reliably.
+    - Summer sausage or salami can substitute.
+ja-JP:
+  name: ビアブルスト（ビアソーセージ）、豚肉と牛肉
+  aliases:
+    - ビアブルスト
+    - ビアソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ系食品を扱う店で見つかりやすい。
+    - サラミやサマーソーセージで代用できる。
+zh-CN:
+  name: 啤酒肠（猪肉和牛肉）
+  aliases:
+    - 啤酒肠
+    - 啤酒香肠
+  errand:
+    store: online
+    section: international
+  notes:
+    - 普通超市少见，可在进口超市或跨境电商购买。
+    - 可用萨拉米或熟切香肠替代。

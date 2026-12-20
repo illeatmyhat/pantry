@@ -1,0 +1,40 @@
+fdc_id: 167949
+slug: snacks-corn-based-extruded-puffs-or-twists-cheese-flavor
+description: Snacks, corn-based, extruded, puffs or twists, cheese-flavor
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - cheese puffs
+    - cheese curls
+    - cheesy twists
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle at any supermarket.
+    - Common forms include baked and fried varieties in various sizes.
+ja-JP:
+  name: スナック菓子、コーンベース、押出成形、パフまたはツイスト、チーズ風味
+  aliases:
+    - チーズパフ
+    - チーズスナック
+    - コーンパフ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで販売されています。
+    - 国内外のさまざまなブランドから選べます。
+zh-CN:
+  name: 零食，玉米基，挤压成型，泡芙或扭条，奶酪口味
+  aliases:
+    - 芝士泡芙
+    - 奶酪卷
+    - 奶酪条
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在各大超市零食区均可找到。
+    - 有烘焙和油炸等多种口感可选。

@@ -1,0 +1,27 @@
+fdc_id: 170292
+slug: fast-foods-nachos-with-cheese-beans-ground-beef-and-tomatoes
+description: Fast foods, nachos, with cheese, beans, ground beef, and tomatoes
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - nachos supreme
+    - loaded nachos
+  errand: null
+  notes:
+    - This is a prepared fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ナチョス、チーズ・豆・牛挽き肉・トマト入り
+  aliases:
+    - ナチョス
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、市販はされていません。
+zh-CN:
+  name: 快餐、玉米片（含奶酪、豆类、牛肉末和番茄）
+  aliases:
+    - 纳乔玉米片
+    - 奶酪牛肉玉米片
+  errand: null
+  notes:
+    - 这是快餐店现做菜品，零售渠道不出售成品。

@@ -1,0 +1,39 @@
+fdc_id: 174740
+slug: beef-new-zealand-imported-brisket-navel-end-separable-lean-and-fat-raw
+description: Beef, New Zealand, imported, brisket navel end, separable lean and fat, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brisket
+    - navel brisket
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Whole brisket cuts are usually found at the butcher counter; ask the
+      butcher for the navel/plate end.
+    - Imported New Zealand beef is uncommon at ordinary US supermarkets;
+      domestic brisket is the easy substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ブリスケット(ネーブルエンド)、赤身と脂身、生
+  aliases:
+    - 牛バラ肉
+    - ブリスケット
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 塊のブリスケットは精肉店や輸入肉を扱う店で扱われることが多いです。
+    - 一般的なスーパーでは国産の牛バラ肉(ブリスケット)で代用できます。
+zh-CN:
+  name: 牛肉，新西兰，进口，牛胸肉（腩部末端），瘦肉与肥肉，生
+  aliases:
+    - 牛胸肉
+    - 牛腩
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 整块牛胸肉多见于肉档或进口肉专卖店。
+    - 普通超市可用国产牛腩或牛胸肉替代。

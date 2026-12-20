@@ -1,0 +1,41 @@
+fdc_id: 173730
+slug: yokan-prepared-from-adzuki-beans-and-sugar
+description: Yokan, prepared from adzuki beans and sugar
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - yokan
+    - red bean jelly
+    - azuki bean jelly
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find yokan in Japanese grocery stores or Asian markets, typically in the
+      sweets or confectionery section.
+    - It can also be ordered online from Japanese food retailers.
+ja-JP:
+  name: 羊羹、小豆と砂糖から作られたもの
+  aliases:
+    - 羊羹
+    - ようかん
+    - 小豆羊羹
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーの和菓子コーナーや製菓売り場で購入できます。
+    - 煉羊羹・水羊羹など種類があります。
+zh-CN:
+  name: 羊羹，由红小豆和糖制成
+  aliases:
+    - 羊羹
+    - 红豆羊羹
+    - 日式红豆糕
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或日系食品店的日本零食区可以找到。
+    - 也可通过跨境电商平台购买日本原装羊羹。

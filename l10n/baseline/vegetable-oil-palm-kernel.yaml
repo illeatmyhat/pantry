@@ -1,0 +1,39 @@
+fdc_id: 171422
+slug: vegetable-oil-palm-kernel
+description: Vegetable oil, palm kernel
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - palm kernel oil
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Palm kernel oil is distinct from palm oil — look for it at specialty
+      grocery stores, natural food stores, or online. It is often sold in solid
+      form at room temperature.
+    - Refined coconut oil is the most common substitute for baking and
+      confectionery applications.
+ja-JP:
+  name: 植物油、パームカーネル
+  aliases:
+    - パームカーネルオイル
+    - パーム核油
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - パームカーネルオイルは一般的なスーパーではあまり見かけません。輸入食材店やオンラインショップで探すと見つかりやすいです。
+    - ココナッツオイルで代用できる場合があります。
+zh-CN:
+  name: 植物油，棕榈仁油
+  aliases:
+    - 棕榈仁油
+    - 棕仁油
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 棕榈仁油在普通超市较难找到，可前往进口超市或通过跨境电商购买。
+    - 椰子油是常见的替代品，适用于烘焙和糖果制作。

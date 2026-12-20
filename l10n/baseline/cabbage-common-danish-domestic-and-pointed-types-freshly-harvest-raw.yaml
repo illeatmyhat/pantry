@@ -1,0 +1,42 @@
+fdc_id: 169335
+slug: cabbage-common-danish-domestic-and-pointed-types-freshly-harvest-raw
+description: Cabbage, common (danish, domestic, and pointed types), freshly harvest, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green cabbage
+    - head cabbage
+    - cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for firm, heavy heads in the produce section; both green and pointed
+      (sweetheart) varieties are widely available at supermarkets.
+    - Red cabbage is a common substitute for color variety; savoy cabbage works
+      as a softer-textured alternative.
+ja-JP:
+  name: キャベツ、一般的な種類（デニッシュ、国産、尖頭型）、収穫直後、生
+  aliases:
+    - キャベツ
+    - 春キャベツ
+    - とがりキャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 一般的なスーパーの野菜売り場で年中入手できます。春先には春キャベツも出回ります。
+    - 尖頭型（とんがりキャベツ）は季節限定で見られることがあります。
+zh-CN:
+  name: 卷心菜，普通型（丹麦型、国产型及尖头型），新鲜采收，生
+  aliases:
+    - 圆白菜
+    - 包菜
+    - 卷心菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，全年供应稳定。
+    - 尖头型（牛心菜）在部分市场可见，普通圆头型更为常见。

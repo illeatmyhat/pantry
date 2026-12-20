@@ -1,0 +1,36 @@
+fdc_id: 171827
+slug: sauce-barbecue-sweet-baby-ray-s-original
+description: Sauce, barbecue, SWEET BABY RAY'S, original
+category: Soups, Sauces, and Gravies
+brand: Sweet Baby Ray's
+en-US:
+  aliases:
+    - barbecue sauce
+    - BBQ sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or sauces aisle near ketchup and marinades.
+ja-JP:
+  name: ソース、バーベキュー、SWEET BABY RAY'S、オリジナル
+  aliases:
+    - バーベキューソース
+    - BBQソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの調味料コーナーで見つかることがある。
+    - 入手しにくい場合はオンライン通販が確実。
+zh-CN:
+  name: 酱，烧烤酱，SWEET BABY RAY'S，原味
+  aliases:
+    - 烧烤酱
+    - BBQ酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品超市的调味品区。
+    - 本土超市少见，可在跨境电商购买。

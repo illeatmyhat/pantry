@@ -1,0 +1,39 @@
+fdc_id: 170585
+slug: nuts-mixed-nuts-dry-roasted-with-peanuts-without-salt-added
+description: Nuts, mixed nuts, dry roasted, with peanuts, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - mixed nuts
+    - dry roasted mixed nuts
+    - unsalted mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle, often near chips and crackers; look for
+      'unsalted' or 'no salt added' on the label.
+    - Common varieties include peanuts, cashews, almonds, pecans, and Brazil
+      nuts.
+ja-JP:
+  name: ナッツ類、ミックスナッツ、乾燥ロースト、ピーナッツ入り、食塩不使用
+  aliases:
+    - ミックスナッツ
+    - 無塩ミックスナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で販売されています。「食塩不使用」または「無塩」と表示された商品を選んでください。
+zh-CN:
+  name: 坚果，什锦坚果，干烤，含花生，不加盐
+  aliases:
+    - 混合坚果
+    - 无盐什锦坚果
+    - 干烤杂果仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专柜可找到，注意选择标注

@@ -1,0 +1,38 @@
+fdc_id: 175146
+slug: fish-smelt-rainbow-raw
+description: Fish, smelt, rainbow, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - rainbow smelt
+    - smelt
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for whole smelt at fish markets or well-stocked seafood counters;
+      often sold frozen.
+    - Other small whole fish like sardines or anchovies can substitute.
+ja-JP:
+  name: 魚、ワカサギ（レインボースメルト）、生
+  aliases:
+    - ワカサギ
+    - キュウリウオ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで丸ごと売られていることが多く、冷凍品もある。
+    - シシャモで代用できる。
+zh-CN:
+  name: 鱼，胡瓜鱼（彩虹胡瓜鱼），生
+  aliases:
+    - 胡瓜鱼
+    - 多春鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在海鲜市场或大型超市鲜活水产区可找到，常以冷冻整条出售。
+    - 可用多春鱼或其他小型整鱼替代。

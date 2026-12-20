@@ -1,0 +1,41 @@
+fdc_id: 171016
+slug: oil-sesame-salad-or-cooking
+description: Oil, sesame, salad or cooking
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sesame oil
+    - toasted sesame oil
+    - sesame cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the cooking oils aisle or the international/Asian foods section
+      of most supermarkets.
+    - Light (untoasted) sesame oil works for high-heat cooking; dark toasted
+      sesame oil is better as a finishing oil.
+ja-JP:
+  name: 油、ごま、サラダ用または料理用
+  aliases:
+    - ごま油
+    - 胡麻油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場で購入できます。
+    - 焙煎タイプと未焙煎タイプがあり、用途に応じて選んでください。
+zh-CN:
+  name: 芝麻油，沙拉用或烹饪用
+  aliases:
+    - 香油
+    - 芝麻油
+    - 麻油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或食用油货架即可购买到。
+    - 小磨香油风味更浓，适合凉拌或点缀；精炼芝麻油则适合日常烹饪。

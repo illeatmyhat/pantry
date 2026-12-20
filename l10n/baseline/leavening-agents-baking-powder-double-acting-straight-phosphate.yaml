@@ -1,0 +1,39 @@
+fdc_id: 172804
+slug: leavening-agents-baking-powder-double-acting-straight-phosphate
+description: Leavening agents, baking powder, double-acting, straight phosphate
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - baking powder
+    - double-acting baking powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle; straight phosphate (SAS-free) versions
+      are less common than sodium aluminum sulfate blends but still available at
+      most supermarkets.
+    - Useful when a recipe calls for a single leavening without the slight
+      metallic aftertaste some associate with aluminum-containing powders.
+ja-JP:
+  name: 膨張剤、ベーキングパウダー、ダブルアクティング、ストレートリン酸塩
+  aliases:
+    - ベーキングパウダー
+    - ふくらし粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーで入手できます。日本で一般的なベーキングパウダーはアルミニウムフリーのものが多く、ストレートリン酸塩タイプに近い製品が見つかります。
+zh-CN:
+  name: 膨松剂，泡打粉，双效，直接磷酸盐型
+  aliases:
+    - 泡打粉
+    - 发酵粉
+    - 发粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在烘焙原料区或调味品区可找到泡打粉；无铝泡打粉（磷酸盐型）在超市烘焙区较常见，可按需选购。

@@ -1,0 +1,42 @@
+fdc_id: 171247
+slug: cheese-parmesan-grated
+description: Cheese, parmesan, grated
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - grated parmesan
+    - parmesan cheese
+    - parmigiano
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle as shelf-stable canisters or refrigerated tubs;
+      freshly grated versions are also available near specialty cheeses.
+    - Pre-grated domestic versions are widely available; imported
+      Parmigiano-Reggiano (wedge, then grate yourself) offers superior flavor.
+ja-JP:
+  name: チーズ、パルメザン、すりおろし
+  aliases:
+    - パルメザンチーズ
+    - 粉チーズ
+    - パルミジャーノ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 粉チーズとしてスーパーの乳製品売り場で広く販売されています。
+    - 本格的なパルミジャーノ・レッジャーノはデパ地下や輸入食品店で入手可能です。
+zh-CN:
+  name: 奶酪，帕尔马干酪，磨碎
+  aliases:
+    - 帕玛森芝士
+    - 帕尔马奶酪粉
+    - 芝士粉
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 大型超市的乳制品区通常有罐装或袋装磨碎帕尔马干酪出售。
+    - 进口正宗帕尔米贾诺-雷吉亚诺可在进口超市或山姆会员店找到。

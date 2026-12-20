@@ -1,0 +1,39 @@
+fdc_id: 171007
+slug: salad-dressing-russian-dressing-low-calorie
+description: Salad dressing, russian dressing, low calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - low calorie Russian dressing
+    - light Russian dressing
+    - reduced calorie Russian dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Regular Russian dressing or Thousand Island dressing can substitute in
+      most recipes.
+ja-JP:
+  name: サラダドレッシング、ロシアンドレッシング、低カロリー
+  aliases:
+    - ロシアンドレッシング（低カロリー）
+    - ライトロシアンドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 代替品としてサウザンアイランドドレッシングが近い風味です。
+zh-CN:
+  name: 沙拉酱，俄式沙拉酱，低卡路里
+  aliases:
+    - 低卡俄式沙拉酱
+    - 减脂俄式沙拉酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，建议在进口超市或电商平台购买。
+    - 千岛酱风味相近，可作为替代品。

@@ -1,0 +1,38 @@
+fdc_id: 167788
+slug: nance-canned-syrup-drained
+description: Nance, canned, syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned nance
+    - nance in syrup
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for canned nance at Latin American grocery stores, typically in the
+      canned fruit or international aisle.
+    - Fresh or frozen nance may be substituted if available; the canned
+      syrup-pack version is shelf-stable and drained of its syrup here.
+ja-JP:
+  name: ナンス、缶詰、シロップ漬け、固形分のみ
+  aliases:
+    - ナンス缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 日本国内での流通は非常に限られており、入手困難なことが多いです。
+zh-CN:
+  name: 南斯果，罐装，糖浆，沥干
+  aliases:
+    - 黄樱桃罐头
+    - 南斯果罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此果在中国大陆流通极少，可在进口超市或跨境电商平台上寻找。
+    - 原产于中美洲，国内几乎无替代品，如需替代可考虑其他小型热带水果罐头。

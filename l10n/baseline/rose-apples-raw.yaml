@@ -1,0 +1,42 @@
+fdc_id: 168171
+slug: rose-apples-raw
+description: Rose-apples, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - rose apple
+    - water apple
+    - Malay apple
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for rose apples at Southeast Asian or Caribbean specialty markets,
+      especially in summer months.
+    - No common supermarket substitute; guava or jicama can approximate the
+      crisp texture.
+ja-JP:
+  name: ローズアップル、生
+  aliases:
+    - ローズアップル
+    - レンブ
+    - マレーアップル
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店やエスニックスーパーで取り扱いがある場合があります。
+    - グアバや梨で食感を代用することができます。
+zh-CN:
+  name: 莲雾，生
+  aliases:
+    - 莲雾
+    - 水蒲桃
+    - 爪哇蒲桃
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在南方省份及东南亚食品超市较易购得，北方城市可在大型超市或进口超市的热带水果区寻找。
+    - 若买不到，可用杨桃或脆梨替代其爽脆口感。

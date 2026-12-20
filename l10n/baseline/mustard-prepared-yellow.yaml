@@ -1,0 +1,40 @@
+fdc_id: 172234
+slug: mustard-prepared-yellow
+description: Mustard, prepared, yellow
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - yellow mustard
+    - prepared mustard
+    - American mustard
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside ketchup and relish.
+    - Classic American-style mustard; look for squeeze bottles or jars.
+ja-JP:
+  name: マスタード、調製済み、イエロー
+  aliases:
+    - イエローマスタード
+    - フレンチマスタード
+    - 黄色いマスタード
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのソース・調味料コーナーで購入できます。
+    - ホットドッグやサンドイッチ用として広く流通しています。
+zh-CN:
+  name: 芥末酱，调制，黄色
+  aliases:
+    - 黄芥末酱
+    - 美式芥末酱
+    - 黄芥末
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可以找到，通常为瓶装或袋装。
+    - 美式黄芥末口味温和，常用于热狗和三明治。

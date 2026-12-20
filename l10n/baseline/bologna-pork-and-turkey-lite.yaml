@@ -1,0 +1,37 @@
+fdc_id: 174609
+slug: bologna-pork-and-turkey-lite
+description: Bologna, pork and turkey, lite
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - lite bologna
+    - light bologna
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated lunch meat section, usually pre-packaged near
+      other deli meats.
+ja-JP:
+  name: ボロニアソーセージ、豚肉および七面鳥肉、ライト（低脂肪）
+  aliases:
+    - ボロニアソーセージ
+    - ボローニャソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 大型スーパーや輸入食品店のハム・ソーセージ売り場で探すとよい。
+    - 入手しにくい場合はロースハムなどで代用できる。
+zh-CN:
+  name: 大红肠（博洛尼亚肠），猪肉与火鸡肉，低脂型
+  aliases:
+    - 博洛尼亚香肠
+    - 大红肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市或大型超市的冷藏熟食区找到。
+    - 若买不到可用普通火腿肠或午餐肉替代。

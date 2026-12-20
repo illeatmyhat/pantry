@@ -1,0 +1,40 @@
+fdc_id: 171288
+slug: cheese-mexican-blend
+description: Cheese, Mexican blend
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Mexican blend cheese
+    - Mexican cheese blend
+    - four cheese Mexican mix
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Typically a pre-shredded mix of Monterey Jack, cheddar, queso quesadilla,
+      and asadero; found in the refrigerated dairy/cheese aisle.
+    - If unavailable, shredded Monterey Jack or cheddar makes a reasonable
+      substitute.
+ja-JP:
+  name: チーズ、メキシカンブレンド
+  aliases:
+    - メキシカンブレンドチーズ
+    - メキシカンチーズミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどの会員制スーパーで取り扱いがあることが多いです。
+    - モントレージャックチーズやチェダーチーズで代用できます。
+zh-CN:
+  name: 奶酪，墨西哥混合型
+  aliases:
+    - 墨西哥混合奶酪
+    - 墨西哥芝士混合
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 通常在进口超市或山姆会员店的奶酪冷藏区可以找到。
+    - 可用蒙特里杰克奶酪或切达奶酪代替。

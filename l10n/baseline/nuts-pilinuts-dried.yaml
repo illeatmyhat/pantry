@@ -1,0 +1,37 @@
+fdc_id: 170590
+slug: nuts-pilinuts-dried
+description: Nuts, pilinuts, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - pili nuts
+    - pili nut kernels
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - Pili nuts are native to Southeast Asia and rarely stocked in US
+      supermarkets; order online or check Filipino/Asian specialty stores.
+    - Macadamia nuts are sometimes suggested as a textural substitute.
+ja-JP:
+  name: ナッツ、ピリナッツ、乾燥
+  aliases:
+    - ピリナッツ
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - フィリピン原産のナッツで、日本の一般スーパーではほぼ流通していません。輸入食品の通販サイトで購入できます。
+    - 食感の代替としてマカダミアナッツが使われることがあります。
+zh-CN:
+  name: 坚果，皮利坚果，干制
+  aliases:
+    - 皮利果
+    - 比利坚果
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 皮利坚果原产于菲律宾，国内超市极少有售，建议通过跨境电商或进口食品专卖店购买。
+    - 口感上可用夏威夷果（澳洲坚果）代替。

@@ -1,0 +1,41 @@
+fdc_id: 172476
+slug: tofu-raw-regular-prepared-with-calcium-sulfate
+description: Tofu, raw, regular, prepared with calcium sulfate
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - regular tofu
+    - firm tofu
+    - calcium-set tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find it refrigerated in the produce section or near refrigerated Asian
+      foods, typically in water-filled tubs.
+    - Silken tofu is a softer substitute; extra-firm tofu holds up better in
+      stir-fries.
+ja-JP:
+  name: 豆腐、生（未調理）、木綿豆腐、硫酸カルシウム使用
+  aliases:
+    - 木綿豆腐
+    - 普通豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐・大豆製品コーナーで水に浸かったパック入りで販売されています。
+    - 凝固剤が硫酸カルシウム（すまし粉）使用品は国産豆腐でも多く見られます。
+zh-CN:
+  name: 豆腐，生，普通型，以硫酸钙点制
+  aliases:
+    - 普通豆腐
+    - 老豆腐
+    - 石膏豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区可找到，通常为盒装或散装水浸形式出售。
+    - 硫酸钙（石膏）点制的豆腐质地较为扎实，适合炖煮和红烧；嫩豆腐可作为较软的替代品。

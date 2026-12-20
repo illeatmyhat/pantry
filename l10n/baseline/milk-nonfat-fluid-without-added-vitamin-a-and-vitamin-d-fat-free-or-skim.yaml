@@ -1,0 +1,41 @@
+fdc_id: 173432
+slug: milk-nonfat-fluid-without-added-vitamin-a-and-vitamin-d-fat-free-or-skim
+description: Milk, nonfat, fluid, without added vitamin A and vitamin D (fat free or skim)
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - skim milk
+    - nonfat milk
+    - fat-free milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy cooler alongside whole and reduced-fat milks.
+    - Check the label — most cartons are fortified with vitamins A and D, so
+      seek out an unfortified option if that matters.
+ja-JP:
+  name: 牛乳、無脂肪、液状、ビタミンAおよびビタミンD無添加（脂肪ゼロまたはスキムミルク）
+  aliases:
+    - 無脂肪牛乳
+    - スキムミルク
+    - 脱脂乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで販売されています。
+    - 日本ではビタミン添加品が主流のため、無添加品は取り扱いが少ない場合があります。
+zh-CN:
+  name: 牛奶，无脂，液态，未添加维生素A和维生素D（脱脂奶）
+  aliases:
+    - 脱脂牛奶
+    - 无脂牛奶
+    - 脱脂乳
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区冷藏柜中可找到。
+    - 国内销售的脱脂奶多为添加维生素A和D的产品，未添加版本较少见。

@@ -1,0 +1,41 @@
+fdc_id: 172473
+slug: soy-sauce-made-from-soy-and-wheat-shoyu-low-sodium
+description: Soy sauce made from soy and wheat (shoyu), low sodium
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - low sodium soy sauce
+    - low sodium shoyu
+    - reduced sodium soy sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or Asian foods aisle of most supermarkets.
+    - Regular soy sauce diluted with water is a common substitute if sodium
+      reduction is the goal.
+ja-JP:
+  name: 醤油（大豆と小麦を原料とする醤油）、低塩
+  aliases:
+    - 減塩醤油
+    - 低塩醤油
+    - 薄塩醤油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで減塩醤油として販売されています。
+    - 塩分が気になる場合は通常の醤油を水で薄めて代用することもできます。
+zh-CN:
+  name: 大豆和小麦酿造酱油（生抽型），低钠
+  aliases:
+    - 低钠酱油
+    - 减盐酱油
+    - 低盐生抽
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可找到低钠或减盐酱油。
+    - 若无低钠酱油，可用普通酱油兑水稀释代替。

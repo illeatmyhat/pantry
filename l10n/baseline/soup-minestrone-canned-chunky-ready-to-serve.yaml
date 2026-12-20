@@ -1,0 +1,40 @@
+fdc_id: 171550
+slug: soup-minestrone-canned-chunky-ready-to-serve
+description: Soup, minestrone, canned, chunky, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - minestrone soup
+    - chunky minestrone
+    - canned minestrone
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups.
+    - Look for chunky-style varieties which include larger pieces of vegetables
+      and pasta.
+ja-JP:
+  name: スープ、ミネストローネ、缶詰、チャンキー、調理済みすぐ食べられるタイプ
+  aliases:
+    - ミネストローネスープ
+    - 缶詰ミネストローネ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内スーパーの輸入食品コーナーでも見つかる場合があります。
+zh-CN:
+  name: 汤，意式蔬菜汤，罐装，浓块型，即食
+  aliases:
+    - 意式蔬菜汤
+    - 罐装杂蔬汤
+    - 米内斯特罗尼汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员制超市的进口食品区找到。
+    - 国内普通超市较少见，可通过跨境电商购买。

@@ -1,0 +1,35 @@
+fdc_id: 171870
+slug: beverages-energy-drink-red-bull-sugar-free-with-added-caffeine-niacin-pantothenic-acid-vitamins-b6-and-b12
+description: Beverages, Energy drink, RED BULL, sugar free, with added caffeine,
+  niacin, pantothenic acid, vitamins B6 and B12
+category: Beverages
+brand: Red Bull
+en-US:
+  aliases:
+    - Red Bull sugar free
+    - sugar-free energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the energy drink section near sodas or in coolers near checkout.
+ja-JP:
+  name: 飲料、エナジードリンク、レッドブル、シュガーフリー、カフェイン・ナイアシン・パントテン酸・ビタミンB6およびB12添加
+  aliases:
+    - レッドブル シュガーフリー
+    - エナジードリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの清涼飲料・エナジードリンクの棚にあります。
+zh-CN:
+  name: 饮料、能量饮料、红牛、无糖、添加咖啡因、烟酸、泛酸、维生素B6和B12
+  aliases:
+    - 红牛无糖
+    - 无糖能量饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在饮料区或功能性饮料货架可找到，无糖款较少见时可在进口超市或网购。

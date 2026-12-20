@@ -1,0 +1,36 @@
+fdc_id: 172539
+slug: lamb-variety-meats-and-by-products-pancreas-cooked-braised
+description: Lamb, variety meats and by-products, pancreas, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb pancreas
+    - lamb sweetbreads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Offal like lamb pancreas is rarely stocked; order from a butcher or
+      halal/ethnic meat market.
+    - Often sold together with other 'sweetbreads' (thymus and pancreas).
+ja-JP:
+  name: 羊肉、内臓および副産物、膵臓、調理済み、蒸し煮
+  aliases:
+    - ラムの膵臓
+    - シビレ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 羊の膵臓は一般のスーパーではほぼ扱わず、精肉専門店や通販での取り寄せが現実的です。
+zh-CN:
+  name: 羊肉，杂碎及副产品，胰脏，煮熟，焖
+  aliases:
+    - 羊胰脏
+    - 羊杂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊胰脏属于内脏类，普通超市少见，需到清真肉铺、活禽肉摊或线上订购。

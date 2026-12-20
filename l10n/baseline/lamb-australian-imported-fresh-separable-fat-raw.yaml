@@ -1,0 +1,35 @@
+fdc_id: 172572
+slug: lamb-australian-imported-fresh-separable-fat-raw
+description: Lamb, Australian, imported, fresh, separable fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb fat
+    - lamb trimmings
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask a butcher for lamb fat trimmings; ordinary supermarkets rarely sell it
+      separately.
+ja-JP:
+  name: 羊肉、オーストラリア産、輸入、フレッシュ（非加工）、分離脂肪、生
+  aliases:
+    - ラム脂肪
+    - 羊の脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入肉専門店で取り寄せるのが現実的。一般スーパーでは脂身単体の販売はほぼない。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），可分离脂肪，生
+  aliases:
+    - 羊脂
+    - 羊油
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在肉店或进口肉专卖处请师傅切配羊脂，普通超市很少单独售卖。

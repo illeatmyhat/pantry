@@ -1,0 +1,36 @@
+fdc_id: 169741
+slug: oat-flour-partially-debranned
+description: Oat flour, partially debranned
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - oat flour
+    - partially debranned oat flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near other alternative flours. Fully debranned
+      (regular) oat flour is more common; partially debranned versions may
+      require a natural foods store or online order.
+ja-JP:
+  name: オーツ麦粉、部分的に外皮を除去したもの
+  aliases:
+    - オーツフラワー
+    - オート麦粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料を扱う輸入食品店や自然食品店で入手可能です。通常のオーツフラワーはネット通販でも購入できます。
+zh-CN:
+  name: 燕麦粉，部分去麸皮
+  aliases:
+    - 燕麦粉
+    - 燕麦面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 可在超市粮油区或烘焙原料区找到普通燕麦粉，部分去麸皮的燕麦粉也可在网上购买。

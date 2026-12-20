@@ -1,0 +1,39 @@
+fdc_id: 170875
+slug: milk-low-sodium-fluid
+description: Milk, low sodium, fluid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low sodium milk
+    - low-salt milk
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Low-sodium milk is rarely stocked in standard supermarkets; check health
+      food stores or specialty grocers.
+    - Regular whole milk is a common substitute when sodium restriction is not
+      strict.
+ja-JP:
+  name: 牛乳、低ナトリウム、液状
+  aliases:
+    - 低ナトリウム牛乳
+    - 減塩ミルク
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 一般的なスーパーではほとんど取り扱いがなく、健康食品専門店や輸入食品店での入手が現実的です。
+    - 厳密なナトリウム制限がない場合は通常の牛乳で代用できます。
+zh-CN:
+  name: 牛奶，低钠，液态
+  aliases:
+    - 低钠牛奶
+    - 低盐牛奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 普通超市极少有售，建议在健康食品专卖店或进口商品超市寻找。
+    - 若无严格限钠需求，普通全脂牛奶可作为替代品。

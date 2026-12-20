@@ -1,0 +1,39 @@
+fdc_id: 174831
+slug: beverages-coconut-water-ready-to-drink-unsweetened
+description: Beverages, Coconut water, ready-to-drink, unsweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - coconut water
+    - coconut juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle alongside juices and sports drinks; also
+      sometimes in the natural/health food section.
+    - Look for shelf-stable cartons or refrigerated bottles depending on the
+      brand.
+ja-JP:
+  name: 飲料、ココナッツウォーター、飲用可能、無糖
+  aliases:
+    - " coconutwater"
+    - ヤシの水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや輸入食品コーナーで見かけることが多いです。
+    - 紙パックや瓶入りの製品が一般的です。
+zh-CN:
+  name: 饮料，椰子水，即饮，无糖
+  aliases:
+    - 椰子水
+    - 椰青水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可以找到，通常为利乐包装或瓶装。
+    - 也可在生鲜区购买整颗椰青自行开取椰子水。

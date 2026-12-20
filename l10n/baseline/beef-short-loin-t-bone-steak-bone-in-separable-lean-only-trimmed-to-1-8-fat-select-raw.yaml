@@ -1,0 +1,37 @@
+fdc_id: 168645
+slug: beef-short-loin-t-bone-steak-bone-in-separable-lean-only-trimmed-to-1-8-fat-select-raw
+description: Beef, short loin, t-bone steak, bone-in, separable lean only,
+  trimmed to 1/8" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - T-bone steak
+    - T-bone
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; select grade is the leaner, more affordable
+      tier.
+    - Ask the butcher for a bone-in T-bone if not displayed.
+ja-JP:
+  name: 牛肉、ショートロイン、Tボーンステーキ、骨付き、赤身のみ、脂肪を1/8インチに整形、セレクト等級、生
+  aliases:
+    - Tボーンステーキ
+    - 骨付きステーキ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 骨付きTボーンは普通のスーパーでは扱いが少なく、輸入肉店や精肉専門店、ネット通販が確実です。
+zh-CN:
+  name: 牛肉、前腰脊、T骨牛排、带骨、仅瘦肉、修整至1/8英寸脂肪、Select等级、生
+  aliases:
+    - T骨牛排
+    - 丁骨牛排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 带骨T骨牛排多见于进口超市或牛排电商，普通菜场较少售卖。

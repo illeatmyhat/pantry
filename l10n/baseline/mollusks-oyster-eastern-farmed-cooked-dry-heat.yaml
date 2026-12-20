@@ -1,0 +1,38 @@
+fdc_id: 175173
+slug: mollusks-oyster-eastern-farmed-cooked-dry-heat
+description: Mollusks, oyster, eastern, farmed, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - farmed oysters
+    - eastern oysters
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for live or shucked oysters at the seafood counter.
+    - In inland areas you may need a specialty fishmonger or frozen options.
+ja-JP:
+  name: 貝類、カキ（牡蠣）、アメリカガキ、養殖、加熱調理（乾熱）
+  aliases:
+    - 牡蠣
+    - カキ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで殻付きまたはむき身が買えます。
+    - 加熱用と生食用で表示が分かれているので確認してください。
+zh-CN:
+  name: 软体动物、牡蛎、东方牡蛎、养殖、熟、干热法烹制
+  aliases:
+    - 生蚝
+    - 牡蛎
+    - 海蛎子
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在水产区可买到带壳鲜活或去壳牡蛎肉。
+    - 内陆地区可选冷冻牡蛎。

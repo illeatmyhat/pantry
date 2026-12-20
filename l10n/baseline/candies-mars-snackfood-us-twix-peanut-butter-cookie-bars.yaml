@@ -1,0 +1,33 @@
+fdc_id: 168769
+slug: candies-mars-snackfood-us-twix-peanut-butter-cookie-bars
+description: Candies, MARS SNACKFOOD US, TWIX Peanut Butter Cookie Bars
+category: Sweets
+brand: TWIX
+en-US:
+  aliases:
+    - Twix Peanut Butter
+    - Twix PB
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+ja-JP:
+  name: キャンディ、マーズ・スナックフード US、TWIX ピーナッツバター クッキーバー
+  aliases:
+    - トゥイックス ピーナッツバター
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本では一般的に流通しておらず、輸入食品店やオンラインで探す必要があります。
+zh-CN:
+  name: 糖果，玛氏零食美国，TWIX 花生酱饼干棒
+  aliases:
+    - 缤纷乐花生酱
+    - Twix花生酱巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 花生酱口味在国内不常见，多通过进口超市或跨境电商购买。

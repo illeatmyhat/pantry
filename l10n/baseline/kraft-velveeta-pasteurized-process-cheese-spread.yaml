@@ -1,0 +1,40 @@
+fdc_id: 173448
+slug: kraft-velveeta-pasteurized-process-cheese-spread
+description: KRAFT VELVEETA Pasteurized Process Cheese Spread
+category: Dairy and Egg Products
+brand: KRAFT VELVEETA
+en-US:
+  aliases:
+    - Velveeta
+    - processed cheese
+    - cheese spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or cheese aisle, often near sliced and processed
+      cheeses.
+    - Sold in a block; sometimes also stocked in a shelf-stable section.
+ja-JP:
+  name: KRAFT VELVEETA 加熱殺菌プロセスチーズスプレッド
+  aliases:
+    - ベルビータ
+    - プロセスチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入チーズコーナーで探すとよい。
+    - 一般的なスーパーでは入手しにくいため、通販も選択肢。
+zh-CN:
+  name: KRAFT VELVEETA 巴氏杀菌再制干酪酱
+  aliases:
+    - 维尔维塔
+    - 再制奶酪
+    - 芝士酱
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市少见，多通过进口超市或跨境电商购买。
+    - 可用其他再制奶酪或芝士片替代。

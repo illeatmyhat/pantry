@@ -1,0 +1,40 @@
+fdc_id: 169395
+slug: peppers-serrano-raw
+description: Peppers, serrano, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - serrano pepper
+    - serrano chili
+    - serrano chile
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find them loose or in small bags in the produce section, often near
+      jalapeños and other fresh chiles.
+    - Jalapeños are a milder substitute; Thai bird's eye chiles are a hotter
+      alternative.
+ja-JP:
+  name: セラーノペッパー、生
+  aliases:
+    - セラーノチリ
+    - セラーノペッパー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やメキシコ・ラテン系食材店の青果コーナーで取り扱いがある場合があります。
+    - 代替品として青唐辛子や鷹の爪が使えますが、風味は異なります。
+zh-CN:
+  name: 塞拉诺辣椒，鲜
+  aliases:
+    - 塞拉诺椒
+    - 墨西哥塞拉诺辣椒
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 在进口超市或墨西哥食材专卖店的蔬菜区可能有售，普通超市较难找到。
+    - 可用小米椒或青辣椒替代，但风味略有差异。

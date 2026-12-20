@@ -1,0 +1,37 @@
+fdc_id: 173557
+slug: infant-formula-pbm-products-store-brand-soy-powder
+description: Infant formula, PBM PRODUCTS, store brand, soy, powder
+category: Baby Foods
+brand: PBM Products
+en-US:
+  aliases:
+    - store brand soy infant formula
+    - soy baby formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other formulas.
+    - Soy-based formula is an alternative for milk-based formula.
+ja-JP:
+  name: 乳児用調製粉乳、PBM PRODUCTS社、ストアブランド、大豆、粉末
+  aliases:
+    - 大豆乳児用ミルク
+    - 大豆ベビーフォーミュラ
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆ベースの乳児用粉ミルクは日本では一般的でなく、輸入品の取り寄せが必要。
+    - 通常の粉ミルクはベビー用品売り場にある。
+zh-CN:
+  name: 婴儿配方奶粉，PBM PRODUCTS公司，自有品牌，大豆，粉状
+  aliases:
+    - 大豆婴儿配方奶粉
+    - 豆基婴儿奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆基婴儿奶粉国内不常见，多需通过跨境电商购买。
+    - 普通配方奶粉可在超市母婴区找到。

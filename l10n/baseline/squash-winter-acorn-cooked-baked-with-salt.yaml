@@ -1,0 +1,39 @@
+fdc_id: 170128
+slug: squash-winter-acorn-cooked-baked-with-salt
+description: Squash, winter, acorn, cooked, baked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - acorn squash
+    - baked acorn squash
+    - winter squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find whole acorn squash in the produce section; bake at home with salt.
+    - Available year-round in most supermarkets, with peak season in fall and
+      winter.
+ja-JP:
+  name: カボチャ・冬カボチャ・どんぐりカボチャ、調理済み、焼き、塩味
+  aliases:
+    - エーコーンスクワッシュ
+    - どんぐりかぼちゃ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーでは入手困難なため、輸入食材店や大型スーパーの輸入野菜コーナーをご確認ください。
+    - 日本かぼちゃや西洋かぼちゃで代用できます。
+zh-CN:
+  name: 南瓜，冬南瓜，橡果南瓜，已烹饪，烘烤，加盐
+  aliases:
+    - 橡果南瓜
+    - 冬南瓜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内普通超市较少见，可在进口超市或大型会员店的蔬菜区寻找。
+    - 可用普通南瓜或贝贝南瓜代替。

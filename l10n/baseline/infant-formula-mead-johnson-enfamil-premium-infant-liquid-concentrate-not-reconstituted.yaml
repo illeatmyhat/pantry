@@ -1,0 +1,37 @@
+fdc_id: 168969
+slug: infant-formula-mead-johnson-enfamil-premium-infant-liquid-concentrate-not-reconstituted
+description: Infant Formula, MEAD JOHNSON, ENFAMIL, Premium, Infant, Liquid
+  concentrate, not reconstituted
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - Enfamil baby formula concentrate
+    - infant formula concentrate
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside ready-to-feed and powdered formulas.
+ja-JP:
+  name: 乳児用調製乳、MEAD JOHNSON社、ENFAMIL、プレミアム、乳児用、液体濃縮タイプ、希釈前
+  aliases:
+    - 乳児用ミルク（液体濃縮）
+    - 粉ミルク代替の液体ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この海外ブランドの液体濃縮タイプは国内の店頭ではほぼ流通せず、輸入品として通販で入手するのが現実的です。
+    - 国内では粉ミルクや液体ミルク（明治・グリコ等）が一般的な代替品です。
+zh-CN:
+  name: 婴儿配方奶、MEAD JOHNSON公司、ENFAMIL（美赞臣）、Premium系列、婴儿用、液体浓缩型、未稀释
+  aliases:
+    - 美赞臣浓缩液态奶
+    - 婴儿配方浓缩奶液
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 液体浓缩型在国内门店少见，多通过跨境电商购买。
+    - 国内更常见的是配方奶粉或即饮型液态奶。

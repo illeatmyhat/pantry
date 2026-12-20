@@ -1,0 +1,38 @@
+fdc_id: 170058
+slug: turnips-cooked-boiled-drained-without-salt
+description: Turnips, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled turnips
+    - cooked turnips
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh turnips in the produce section and boil at home; sold year-round
+      but peak in fall and winter.
+    - Rutabagas can substitute in most recipes.
+ja-JP:
+  name: カブ、調理済み、茹で、水切り、塩なし
+  aliases:
+    - かぶの煮物
+    - ゆでかぶ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 野菜売り場で生のカブを購入し、自宅で茹でてください。秋冬が旬です。
+    - スウェーデンカブ（ルタバガ）で代用できます。
+zh-CN:
+  name: 芜菁，熟，水煮，沥水，不加盐
+  aliases:
+    - 煮芜菁
+    - 白萝卜（芜菁）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜芜菁回家自行水煮，秋冬季节较易购得。
+    - 也可用萝卜或甜菜根代替。

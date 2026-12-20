@@ -1,0 +1,38 @@
+fdc_id: 168932
+slug: rice-white-short-grain-cooked-unenriched
+description: Rice, white, short-grain, cooked, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white rice
+    - short-grain white rice
+    - sushi rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in the rice aisle; cook at home. Short-grain white rice is widely
+      available at supermarkets, often labeled 'sushi rice'.
+ja-JP:
+  name: 米、白米、短粒種、炊飯済み、無強化
+  aliases:
+    - うるち米
+    - 白米
+    - ご飯
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 精米コーナーで短粒種の白米として販売されています。無洗米や通常の白米として広く流通しています。
+zh-CN:
+  name: 大米、白米、短粒、熟制、未强化
+  aliases:
+    - 白米饭
+    - 短粒白米
+    - 粳米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可购买到短粒白米，通常以散装或袋装形式出售。

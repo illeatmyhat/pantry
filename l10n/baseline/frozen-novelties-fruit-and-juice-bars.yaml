@@ -1,0 +1,41 @@
+fdc_id: 169632
+slug: frozen-novelties-fruit-and-juice-bars
+description: Frozen novelties, fruit and juice bars
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fruit bars
+    - juice bars
+    - frozen fruit bars
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside ice cream bars and popsicles.
+    - Look for varieties made with real fruit juice or fruit pieces for a more
+      natural option.
+ja-JP:
+  name: 冷凍菓子、フルーツ・ジュースバー
+  aliases:
+    - フルーツバー
+    - アイスバー
+    - 果汁バー
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリーム売り場で販売されています。
+    - 果汁100%タイプや果肉入りタイプなど種類が豊富です。
+zh-CN:
+  name: 冷冻甜点，水果及果汁冰棒
+  aliases:
+    - 水果冰棒
+    - 果汁冰棍
+    - 冰果棒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区可以找到，通常与冰淇淋和雪糕摆放在一起。
+    - 部分产品以真实果汁或果肉制成，口味更自然清爽。

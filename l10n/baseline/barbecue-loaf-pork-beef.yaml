@@ -1,0 +1,36 @@
+fdc_id: 171601
+slug: barbecue-loaf-pork-beef
+description: Barbecue loaf, pork, beef
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - barbecue loaf
+    - BBQ loaf lunch meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced in the packaged lunch meat case near bologna and other
+      loaf meats.
+ja-JP:
+  name: バーベキューローフ、豚肉・牛肉
+  aliases:
+    - バーベキューローフ
+  errand:
+    store: online
+    section: ham_sausage
+  notes:
+    - 日本の一般的なスーパーではほぼ扱いがなく、輸入食品店や通販で探す必要がある。
+    - ボロニアソーセージなどのスライスハムで代用できる。
+zh-CN:
+  name: 烧烤午餐肉，猪肉、牛肉
+  aliases:
+    - 烧烤味午餐肉
+    - 烧烤肉糕
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本没有，多通过进口商品店或跨境电商购买。
+    - 可用波罗尼亚午餐肉或普通午餐肉切片替代。

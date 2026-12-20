@@ -1,0 +1,39 @@
+fdc_id: 173796
+slug: beans-pinto-mature-seeds-cooked-boiled-with-salt
+description: Beans, pinto, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - pinto beans
+    - cooked pinto beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Canned cooked pinto beans are widely available in the canned goods aisle;
+      dried pinto beans are also sold in the dry goods or pasta/rice aisle.
+    - If you cook from dried, a pinch of salt is added during or after boiling.
+ja-JP:
+  name: インゲン豆（ピント豆）、完熟種子、調理済み、塩ゆで
+  aliases:
+    - ピント豆
+    - ピントビーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ピント豆は輸入食材店やネット通販で乾燥豆として入手できます。
+    - 缶詰タイプは輸入食材店のcanned/international売り場で見つかることがあります。
+zh-CN:
+  name: 花豆（斑豆），成熟种子，煮熟，加盐水煮
+  aliases:
+    - 斑豆
+    - 花斑豆
+    - pinto豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见，可在进口超市或线上跨境电商购买干燥或罐装斑豆。
+    - 红豆或芸豆可作为替代品用于类似烹饪场景。

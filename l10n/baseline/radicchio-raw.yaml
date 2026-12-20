@@ -1,0 +1,42 @@
+fdc_id: 168564
+slug: radicchio-raw
+description: Radicchio, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - radicchio
+    - Italian chicory
+    - red chicory
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found in the specialty greens section of the produce aisle, near
+      other chicories and endive.
+    - Treviso radicchio is elongated; the more common round Chioggia variety is
+      widely stocked at most supermarkets.
+ja-JP:
+  name: ラディッキオ、生
+  aliases:
+    - ラジッキオ
+    - チコリ（赤）
+    - トレビス
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや成城石井などのグルメスーパーで取り扱いがあります。
+    - トレビスとも呼ばれ、見つからない場合は赤キャベツで代用できます。
+zh-CN:
+  name: 菊苣（拉迪基奥），生
+  aliases:
+    - 红菊苣
+    - 意大利菊苣
+    - 紫菊苣
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 常见于进口超市或高端超市的蔬菜区，普通超市较难找到。
+    - 找不到时可用紫甘蓝代替，口感略有不同。

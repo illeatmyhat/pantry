@@ -1,0 +1,38 @@
+fdc_id: 174805
+slug: snacks-potato-chips-lightly-salted
+description: Snacks, potato chips, lightly salted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - lightly salted potato chips
+    - low-sodium potato chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle of any supermarket.
+    - Look for 'lightly salted' or 'reduced sodium' on the label.
+ja-JP:
+  name: スナック、ポテトチップス、薄塩
+  aliases:
+    - うす塩ポテトチップス
+    - 薄塩チップス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で購入できます。
+    - 「うす塩」や「塩分ひかえめ」と表示された商品を探してください。
+zh-CN:
+  name: 零食，薯片，微盐
+  aliases:
+    - 微盐薯片
+    - 低盐薯片
+    - 淡盐薯片
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在各大超市的休闲零食区均可购买到。
+    - 注意包装上标注

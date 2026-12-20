@@ -1,0 +1,41 @@
+fdc_id: 169508
+slug: beef-rib-large-end-ribs-6-9-separable-lean-and-fat-trimmed-to-1-8-fat-select-raw
+description: Beef, rib, large end (ribs 6-9), separable lean and fat, trimmed to
+  1/8" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - rib roast
+    - prime rib roast
+    - standing rib roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher for a bone-in or boneless
+      rib roast.
+    - Select grade is the leaner, more economical grade compared to Choice or
+      Prime.
+ja-JP:
+  name: 牛肉、リブ、大端（第6～9肋骨）、赤身と脂身、脂身を1/8インチに整形、セレクト等級、生
+  aliases:
+    - リブロース
+    - 牛リブロース
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーで購入できます。
+    - かたまり肉は精肉店に相談すると取り寄せやすいです。
+zh-CN:
+  name: 牛肉、肋部、大端（第6～9根肋骨）、瘦肉与肥肉、修整至1/8英寸脂肪、Select级、生
+  aliases:
+    - 肋眼
+    - 牛肋排
+    - 肋骨肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在超市鲜肉区或肉档可购买，大块整肉可请肉档代为分切。

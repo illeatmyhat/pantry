@@ -1,0 +1,37 @@
+fdc_id: 174854
+slug: beverages-carbonated-orange
+description: Beverages, carbonated, orange
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - orange soda
+    - orange pop
+    - carbonated orange drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda/soft drinks aisle alongside other carbonated beverages.
+    - Available in cans, bottles, and 2-liter formats.
+ja-JP:
+  name: 飲料、炭酸、オレンジ
+  aliases:
+    - オレンジソーダ
+    - オレンジ炭酸飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの清涼飲料コーナーで缶・ペットボトル入りが購入できます。
+zh-CN:
+  name: 饮料，碳酸，橙味
+  aliases:
+    - 橙味碳酸饮料
+    - 橙味汽水
+    - 橙汽水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到罐装或瓶装橙味碳酸饮料。

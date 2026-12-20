@@ -1,0 +1,37 @@
+fdc_id: 168955
+slug: pasta-mix-italian-lasagna-unprepared
+description: Pasta mix, Italian lasagna, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - lasagna dinner kit
+    - boxed lasagna mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found with the boxed pasta and dinner kits.
+    - You add ground meat, water, and milk per the box directions.
+ja-JP:
+  name: パスタミックス、イタリアンラザニア、調理前
+  aliases:
+    - ラザニアの素
+    - ラザニアキット
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで探すと見つかりやすいです。
+    - 入手しにくい場合はラザニア用の板パスタとミートソースで代用できます。
+zh-CN:
+  name: 意大利面调味组合，意式千层面，未调制
+  aliases:
+    - 千层面套装
+    - 千层面调料包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的西餐食材区或意面货架。
+    - 若买不到可用千层面皮加肉酱自行调配。

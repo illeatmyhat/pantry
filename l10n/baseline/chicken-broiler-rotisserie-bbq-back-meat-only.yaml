@@ -1,0 +1,38 @@
+fdc_id: 174506
+slug: chicken-broiler-rotisserie-bbq-back-meat-only
+description: Chicken, broiler, rotisserie, BBQ, back meat only
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken back meat
+    - BBQ rotisserie chicken
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold as whole rotisserie chickens in the deli hot case; the back meat is
+      just one portion of the bird.
+    - Pick up a whole BBQ-flavored rotisserie chicken and use the back meat.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、BBQ味、背肉のみ
+  aliases:
+    - ロティサリーチキン
+    - ローストチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーで一羽丸ごとのロティサリーチキンとして売られています。
+    - BBQ味のローストチキンを買い、その背の部分の肉を使います。
+zh-CN:
+  name: 鸡肉，肉用仔鸡，烤炉转烤，烧烤味，仅背部肉
+  aliases:
+    - 烤鸡
+    - 转烤鸡
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区有整只烤鸡出售，背部肉只是其中一部分。
+    - 可购买烧烤味整只烤鸡，取其背部的肉使用。

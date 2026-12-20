@@ -1,0 +1,39 @@
+fdc_id: 170043
+slug: potatoes-hash-brown-frozen-plain-unprepared
+description: Potatoes, hash brown, frozen, plain, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen hash browns
+    - hash brown patties
+    - shredded hash browns
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other frozen side dishes.
+    - Both shredded and patty-style versions are widely available.
+ja-JP:
+  name: ジャガイモ、ハッシュブラウン、冷凍、プレーン、未調理
+  aliases:
+    - 冷凍ハッシュブラウン
+    - 冷凍ハッシュポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで販売されています。
+    - 冷凍フライドポテトで代用することもできます。
+zh-CN:
+  name: 土豆，哈希布朗，冷冻，原味，未烹制
+  aliases:
+    - 冷冻土豆饼
+    - 冷冻薯饼
+    - 哈希布朗
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到，通常与其他冷冻薯类产品放在一起。
+    - 也可用新鲜土豆自行擦丝煎制代替。

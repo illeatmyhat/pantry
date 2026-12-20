@@ -1,0 +1,39 @@
+fdc_id: 171144
+slug: soup-bean-with-ham-canned-chunky-ready-to-serve
+description: Soup, bean with ham, canned, chunky, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - ham and bean soup
+    - bean with ham soup
+    - chunky bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle alongside other ready-to-serve chunky
+      soups.
+    - Works as a quick meal on its own or as a base for adding extra vegetables
+      or smoked sausage.
+ja-JP:
+  name: スープ、ハム入りビーンズ、缶詰、チャンキー、調理済み即席タイプ
+  aliases:
+    - ハムと豆のスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似品が少ないため、オンラインショッピングでも探せます。
+zh-CN:
+  name: 汤，火腿豆子汤，罐装，浓块型，即食
+  aliases:
+    - 火腿豆子汤罐头
+    - 即食豆汤罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市的罐头食品区可以找到进口或国产类似产品。
+    - 可直接加热食用，也可搭配面包作为简餐。

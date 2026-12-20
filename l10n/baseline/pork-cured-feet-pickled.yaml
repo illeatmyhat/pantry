@@ -1,0 +1,38 @@
+fdc_id: 167870
+slug: pork-cured-feet-pickled
+description: Pork, cured, feet, pickled
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pickled pig's feet
+    - pickled pigs feet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Often sold in jars in the canned-meat or refrigerated meat section, more
+      common in Southern or soul-food markets.
+    - Some supermarkets carry jarred pickled pig's feet near other pickled meats.
+ja-JP:
+  name: 豚肉、塩漬け、足（豚足）、ピクルス漬け
+  aliases:
+    - 豚足のピクルス
+    - 酢漬け豚足
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 瓶詰めの酢漬け豚足は輸入食品店や中華食材店で見つかることがある。
+    - 普通のスーパーではほぼ扱っていない。
+zh-CN:
+  name: 猪肉，腌制，猪蹄，醋渍
+  aliases:
+    - 醋泡猪蹄
+    - 泡椒猪脚
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 即食的泡椒/醋渍猪蹄常见于卤味熟食区或真空包装零食区。
+    - 生猪蹄可在生鲜肉类区购买自行腌制。

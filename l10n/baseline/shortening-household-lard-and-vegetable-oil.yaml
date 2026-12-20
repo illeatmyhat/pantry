@@ -1,0 +1,38 @@
+fdc_id: 172327
+slug: shortening-household-lard-and-vegetable-oil
+description: Shortening, household, lard and vegetable oil
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - lard shortening
+    - lard and vegetable oil shortening
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for tubs or blocks in the baking aisle alongside pure lard and
+      vegetable shortening.
+    - Pure lard or all-vegetable shortening (such as Crisco) can substitute in
+      most recipes.
+ja-JP:
+  name: ショートニング、家庭用、ラードと植物油
+  aliases:
+    - ラード入りショートニング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 国内ではラードまたは植物性ショートニングで代用できます。
+zh-CN:
+  name: 起酥油，家用，猪油与植物油混合
+  aliases:
+    - 混合起酥油
+    - 猪油植物油起酥油
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般超市较少见，可在进口超市或烘焙原料专卖店找到。
+    - 可用纯猪油或全植物性起酥油代替。

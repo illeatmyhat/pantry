@@ -1,0 +1,38 @@
+fdc_id: 174654
+slug: cereals-ready-to-eat-nature-s-path-organic-flax-plus-pumpkin-granola
+description: Cereals ready-to-eat, NATURE'S PATH, Organic FLAX PLUS, Pumpkin Granola
+category: Breakfast Cereals
+brand: Nature's Path
+en-US:
+  aliases:
+    - flax pumpkin granola
+    - pumpkin granola
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle, often near other granola and organic
+      cereals.
+ja-JP:
+  name: そのまま食べられるシリアル、NATURE'S PATH、オーガニック FLAX PLUS、パンプキングラノーラ
+  aliases:
+    - グラノーラ
+    - パンプキングラノーラ
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店や大型スーパーのシリアル売り場で扱われることが多い。
+    - 入手しにくい場合は通常のグラノーラで代用できる。
+zh-CN:
+  name: 即食谷物、NATURE'S PATH、有机 FLAX PLUS、南瓜籽燕麦脆
+  aliases:
+    - 燕麦脆
+    - 格兰诺拉麦片
+    - 南瓜籽麦片
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或电商的早餐谷物区。
+    - 买不到时可用普通格兰诺拉燕麦脆替代。

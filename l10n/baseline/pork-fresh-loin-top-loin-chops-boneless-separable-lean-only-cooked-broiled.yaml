@@ -1,0 +1,36 @@
+fdc_id: 168253
+slug: pork-fresh-loin-top-loin-chops-boneless-separable-lean-only-cooked-broiled
+description: Pork, fresh, loin, top loin (chops), boneless, separable lean only,
+  cooked, broiled
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - boneless pork loin chops
+    - pork top loin chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the fresh pork case; ask for boneless top loin chops or buy a
+      whole boneless loin and slice it.
+ja-JP:
+  name: 豚肉、生鮮、ロース、トップロイン（チョップ）、骨なし、赤身のみ、調理済み、ブロイル
+  aliases:
+    - 豚ロース肉
+    - 豚ロースステーキ用
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で豚ロース肉として生の状態で売られています。
+zh-CN:
+  name: 猪肉，鲜，里脊，上里脊（排块），去骨，仅瘦肉，烹饪，烤制
+  aliases:
+    - 猪里脊
+    - 去骨猪排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区以生猪里脊出售，可买整条里脊自行切片。

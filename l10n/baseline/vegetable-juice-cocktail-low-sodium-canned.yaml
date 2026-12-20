@@ -1,0 +1,38 @@
+fdc_id: 170473
+slug: vegetable-juice-cocktail-low-sodium-canned
+description: Vegetable juice cocktail, low sodium, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - low sodium vegetable juice
+    - low sodium V8 juice
+    - low salt veggie juice cocktail
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the juice or canned goods aisle near other vegetable juices.
+    - Regular vegetable juice cocktail can substitute if sodium is not a concern.
+ja-JP:
+  name: 野菜ジュースカクテル、低ナトリウム、缶詰
+  aliases:
+    - 低塩野菜ジュース
+    - 減塩ベジタブルジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや缶詰コーナーで見つかります。
+    - 低ナトリウム品は取り扱いが少ない場合があり、輸入食品店やオンラインでも探せます。
+zh-CN:
+  name: 蔬菜混合果汁，低钠，罐装
+  aliases:
+    - 低钠蔬菜汁
+    - 低盐蔬菜饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区或罐头区找到。
+    - 低钠款选择较少，可在进口超市或线上渠道购买。

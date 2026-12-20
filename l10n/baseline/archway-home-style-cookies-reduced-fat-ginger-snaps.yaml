@@ -1,0 +1,39 @@
+fdc_id: 175077
+slug: archway-home-style-cookies-reduced-fat-ginger-snaps
+description: Archway Home Style Cookies, Reduced Fat Ginger Snaps
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - ginger snaps
+    - ginger cookies
+    - reduced fat ginger snaps
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie aisle of most supermarkets.
+    - This is a specific Archway product; generic ginger snaps are widely
+      available if this variety is out of stock.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、低脂肪ジンジャースナップ
+  aliases:
+    - ジンジャースナップ
+    - 生姜クッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国産の生姜クッキーで代用可能です。
+zh-CN:
+  name: Archway家庭风味饼干，低脂姜味脆饼
+  aliases:
+    - 姜饼干
+    - 低脂姜汁饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国产姜味饼干可作为替代品。

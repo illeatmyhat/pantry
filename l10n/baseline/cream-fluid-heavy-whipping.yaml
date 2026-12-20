@@ -1,0 +1,39 @@
+fdc_id: 170859
+slug: cream-fluid-heavy-whipping
+description: Cream, fluid, heavy whipping
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - heavy cream
+    - heavy whipping cream
+    - whipping cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near milk and butter.
+    - Can substitute with half-and-half for lighter applications, though it
+      won't whip.
+ja-JP:
+  name: クリーム、液状、ヘビーホイッピング
+  aliases:
+    - 生クリーム
+    - ホイップクリーム用クリーム
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで「生クリーム」として販売されています。乳脂肪分35〜47%のものがヘビーホイッピングクリームに相当します。
+zh-CN:
+  name: 奶油，液态，重质打发奶油
+  aliases:
+    - 淡奶油
+    - 稀奶油
+    - 动物鲜奶油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳品区可找到，通常标注乳脂含量35%以上。
+    - 可用植脂奶油（植物性鲜奶油）代替，但风味有所不同。

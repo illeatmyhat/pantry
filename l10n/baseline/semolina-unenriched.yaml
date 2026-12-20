@@ -1,0 +1,42 @@
+fdc_id: 168933
+slug: semolina-unenriched
+description: Semolina, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - semolina flour
+    - durum semolina
+    - coarse semolina
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or flour aisle; some stores also stock it near
+      specialty pasta ingredients.
+    - It can substitute for part of the flour in bread, pizza dough, or
+      pasta-making.
+ja-JP:
+  name: セモリナ粉、非強化
+  aliases:
+    - セモリナ
+    - デュラム小麦粉
+    - パスタ用粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店や製菓材料専門店で取り扱いがあります。
+    - 国内の大型スーパーでは見つかりにくく、オンライン購入も便利です。
+zh-CN:
+  name: 粗粒小麦粉（粗粒面粉），未强化
+  aliases:
+    - 粗粒小麦粉
+    - 杜兰小麦粉
+    - 意式粗麦粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 在进口超市或烘焙专卖店可以找到，普通超市较少见。
+    - 可用于制作意大利面、面包和糕点。

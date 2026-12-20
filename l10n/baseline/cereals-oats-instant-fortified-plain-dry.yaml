@@ -1,0 +1,39 @@
+fdc_id: 171661
+slug: cereals-oats-instant-fortified-plain-dry
+description: Cereals, oats, instant, fortified, plain, dry
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - instant oatmeal
+    - instant oats
+    - quick oats
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal or hot cereal aisle alongside other oatmeal varieties.
+    - Plain instant oats can substitute for quick oats in most baking recipes.
+ja-JP:
+  name: シリアル、オーツ麦、インスタント、栄養強化、プレーン、乾燥
+  aliases:
+    - インスタントオートミール
+    - クイックオーツ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのシリアル・朝食コーナーで購入できます。
+    - 近年オートミールの人気が高まり、取り扱い店舗が増えています。
+zh-CN:
+  name: 谷物，燕麦，即食，强化营养，原味，干燥
+  aliases:
+    - 即食燕麦片
+    - 速溶燕麦
+    - 免煮燕麦片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市粮油区或早餐麦片货架上可以找到。
+    - 原味即食燕麦片也可用于烘焙，替代普通快熟燕麦。

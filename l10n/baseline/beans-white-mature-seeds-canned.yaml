@@ -1,0 +1,36 @@
+fdc_id: 175204
+slug: beans-white-mature-seeds-canned
+description: Beans, white, mature seeds, canned
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned white beans
+    - great northern beans
+    - cannellini beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other canned legumes. Common
+      varieties include Great Northern, cannellini, and navy beans.
+ja-JP:
+  name: 白インゲン豆、成熟種子、缶詰
+  aliases:
+    - 白いんげん豆缶
+    - カネリーニ豆缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。国内では白いんげん豆の缶詰が見つかりにくい場合、ドライパックや輸入食品店を利用してください。
+zh-CN:
+  name: 白豆，成熟种子，罐装
+  aliases:
+    - 白芸豆罐头
+    - 白腰豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，部分门店也可能在进口食品区售卖。如购买不便，可用干白芸豆自行浸泡煮制代替。

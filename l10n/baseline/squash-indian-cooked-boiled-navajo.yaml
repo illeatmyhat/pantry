@@ -1,0 +1,35 @@
+fdc_id: 167632
+slug: squash-indian-cooked-boiled-navajo
+description: Squash, Indian, cooked, boiled (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - Indian squash
+    - Navajo squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for winter squash varieties in the produce section; substitute
+      butternut or other hard squash.
+ja-JP:
+  name: カボチャ類、インディアン、調理済み、ゆで（ナバホ）
+  aliases:
+    - かぼちゃ
+    - インディアンスクワッシュ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 青果売り場のかぼちゃで代用できます。
+zh-CN:
+  name: 南瓜，印第安，熟制，水煮（纳瓦霍）
+  aliases:
+    - 南瓜
+    - 西葫芦
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买南瓜即可，可用普通南瓜代替。

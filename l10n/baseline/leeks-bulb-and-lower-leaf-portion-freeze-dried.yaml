@@ -1,0 +1,40 @@
+fdc_id: 170485
+slug: leeks-bulb-and-lower-leaf-portion-freeze-dried
+description: Leeks, (bulb and lower-leaf portion), freeze-dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - freeze-dried leeks
+    - dried leeks
+  errand:
+    store: specialty
+    section: spices
+  notes:
+    - Freeze-dried leeks are occasionally found in the spice or bulk food aisle
+      of specialty or natural grocery stores. They can also be ordered online
+      easily.
+    - Fresh or frozen leeks from a regular supermarket are a widely available
+      substitute.
+ja-JP:
+  name: リーキ（球根および下葉部分）、フリーズドライ
+  aliases:
+    - フリーズドライリーキ
+    - 乾燥リーキ
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - フリーズドライのリーキは輸入食材店やオンラインショップで入手できます。
+    - 代替品として、スーパーの冷凍野菜コーナーで手に入る冷凍リーキや、生のリーキ（ポロねぎ）も使えます。
+zh-CN:
+  name: 韭葱（鳞茎及下部叶片），冻干
+  aliases:
+    - 冻干韭葱
+    - 脱水韭葱
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 冻干韭葱在进口超市或网购平台较易找到，普通超市较少售卖。
+    - 可用新鲜韭葱或冷冻韭葱代替。

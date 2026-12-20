@@ -1,0 +1,40 @@
+fdc_id: 167945
+slug: focaccia-italian-flatbread-plain
+description: Focaccia, Italian flatbread, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - focaccia
+    - Italian flatbread
+    - focaccia bread
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it in the bakery section of most supermarkets, often near ciabatta or
+      artisan breads.
+    - If your supermarket doesn't carry it, Italian bakeries or specialty
+      grocery stores are reliable sources.
+ja-JP:
+  name: フォカッチャ、イタリアのフラットブレッド、プレーン
+  aliases:
+    - フォカッチャ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店やイタリア系ベーカリーで取り扱っていることが多いです。
+    - 大型スーパーのベーカリーコーナーで見つかる場合もあります。
+zh-CN:
+  name: 佛卡夏，意大利扁面包，原味
+  aliases:
+    - 佛卡夏
+    - 意式扁面包
+    - 福卡恰
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 通常在进口超市或欧式烘焙店的面包区可以找到。
+    - 部分大型商超的烘焙区也可能有售，也可在跨境电商平台购买。

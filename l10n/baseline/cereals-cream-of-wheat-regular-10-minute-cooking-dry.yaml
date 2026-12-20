@@ -1,0 +1,37 @@
+fdc_id: 173901
+slug: cereals-cream-of-wheat-regular-10-minute-cooking-dry
+description: Cereals, CREAM OF WHEAT, regular, 10 minute cooking, dry
+category: Breakfast Cereals
+brand: Cream of Wheat
+en-US:
+  aliases:
+    - farina
+    - cream of wheat
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle.
+    - Plain farina is an equivalent substitute.
+ja-JP:
+  name: シリアル、CREAM OF WHEAT、レギュラー、10分加熱用、乾燥
+  aliases:
+    - ファリーナ
+    - クリーム・オブ・ウィート
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 国内のスーパーではほぼ取り扱いがなく、輸入食品店か通販で入手する。
+    - セモリナや細挽きの小麦粉粥で代用できる。
+zh-CN:
+  name: 麦片，CREAM OF WHEAT（小麦糊），普通装，需煮10分钟，干
+  aliases:
+    - 小麦糊
+    - 麦片糊
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内超市少见，多通过进口食品店或跨境电商购买。
+    - 可用细小麦粉或麦片粥代替。

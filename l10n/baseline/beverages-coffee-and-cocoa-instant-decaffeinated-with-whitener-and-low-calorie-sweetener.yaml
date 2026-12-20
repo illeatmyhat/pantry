@@ -1,0 +1,41 @@
+fdc_id: 174127
+slug: beverages-coffee-and-cocoa-instant-decaffeinated-with-whitener-and-low-calorie-sweetener
+description: Beverages, coffee and cocoa, instant, decaffeinated, with whitener
+  and low calorie sweetener
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant decaf coffee mix
+    - sugar-free decaf cappuccino mix
+    - instant decaf coffee with creamer
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for single-serve packets or canisters in the instant coffee aisle
+      alongside other flavored coffee mixes.
+    - Low-calorie versions use artificial sweeteners such as aspartame or
+      sucralose in place of sugar.
+ja-JP:
+  name: 飲料、コーヒー・ココア類、インスタント、デカフェ、ホワイトナー入り・低カロリー甘味料入り
+  aliases:
+    - インスタントデカフェコーヒーミックス
+    - カフェインレスインスタントコーヒー（クリーマー入り）
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのインスタントコーヒー売り場でスティックタイプや缶入りが見つかります。
+    - カフェインレス商品は取り扱いが少ない場合があり、輸入食品店やオンラインも選択肢です。
+zh-CN:
+  name: 饮料，咖啡和可可，速溶，脱咖啡因，含增白剂和低卡路里甜味剂
+  aliases:
+    - 速溶脱咖啡因咖啡粉
+    - 无咖啡因速溶咖啡（含伴侣）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市冲调饮料区或咖啡货架可找到此类速溶咖啡产品。
+    - 脱咖啡因款式较少，大型超市或进口食品店货源更充足。

@@ -1,0 +1,37 @@
+fdc_id: 173602
+slug: oil-industrial-palm-kernel-hydrogenated-confection-fat-intermediate-grade-product
+description: Oil, industrial, palm kernel (hydrogenated), confection fat,
+  intermediate grade product
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - hydrogenated palm kernel oil
+    - confectionery fat
+    - PKO confection fat
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is an industrial/food-service confectionery fat not sold at retail;
+      home bakers cannot typically purchase it in any form.
+    - Coconut oil or refined palm kernel oil sold online in bulk may serve as
+      partial substitutes for tempering applications.
+ja-JP:
+  name: 油脂、業務用、パーム核油（水素添加）、製菓用脂肪、中間グレード製品
+  aliases:
+    - 水添パーム核油
+    - 製菓用ショートニング
+  errand: null
+  notes:
+    - 業務用・食品加工向けの製品であり、一般小売店での購入は困難です。
+    - 家庭用代替品としては、精製ヤシ油や製菓用ショートニングが近い用途に使えます。
+zh-CN:
+  name: 油脂，工业用，棕榈仁油（氢化），糖果用脂肪，中间级产品
+  aliases:
+    - 氢化棕榈仁油
+    - 糖果专用油脂
+  errand: null
+  notes:
+    - 此为工业级糖果加工用油脂，普通零售渠道无售，需通过食品原料供应商采购。
+    - 家庭烘焙可用精炼椰子油或起酥油作为近似替代品。

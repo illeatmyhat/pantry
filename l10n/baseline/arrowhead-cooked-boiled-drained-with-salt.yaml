@@ -1,0 +1,39 @@
+fdc_id: 168493
+slug: arrowhead-cooked-boiled-drained-with-salt
+description: Arrowhead, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - arrowhead
+    - arrowhead bulb
+    - swamp potato
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh arrowhead bulbs at Asian grocery stores, especially Chinese
+      markets, usually in the produce section. No widely available substitute
+      captures the exact flavor, but water chestnuts or jicama can stand in
+      texturally.
+ja-JP:
+  name: クワイ、調理済み、茹でて水を切ったもの、塩味
+  aliases:
+    - くわい
+    - 慈姑
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 年末年始の時期にスーパーの青果コーナーで見かけることが多く、おせち料理の食材として広く流通しています。
+zh-CN:
+  name: 慈姑，已烹饪，煮熟沥水，加盐
+  aliases:
+    - 慈姑
+    - 茨菰
+    - 慈菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 常见于农贸市场或大型超市蔬菜区，冬季上市较多，长江流域产区供应充足。

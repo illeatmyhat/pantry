@@ -1,0 +1,39 @@
+fdc_id: 174558
+slug: soup-mushroom-with-beef-stock-canned-prepared-with-equal-volume-water
+description: Soup, mushroom with beef stock, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - mushroom beef soup
+    - canned mushroom soup with beef stock
+    - mushroom soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soups aisle; prepare by mixing with an equal volume
+      of water as directed on the can.
+    - A cream of mushroom soup can substitute if beef-flavored broth is not
+      essential to the dish.
+ja-JP:
+  name: スープ、マッシュルームとビーフストック入り、缶詰、同量の水で希釈調理済み
+  aliases:
+    - マッシュルームスープ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰スープのコーナーで見つかります。輸入食品売り場にある場合もあります。
+    - クリームオブマッシュルームスープで代用可能ですが、ビーフの風味は異なります。
+zh-CN:
+  name: 汤，蘑菇牛肉清汤，罐装，加等量水调制
+  aliases:
+    - 蘑菇牛肉汤罐头
+    - 蘑菇汤罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，通常按1:1比例加水冲调食用。
+    - 如买不到，可用奶油蘑菇汤罐头代替，但牛肉风味会有所不同。

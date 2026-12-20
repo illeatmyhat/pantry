@@ -1,0 +1,39 @@
+fdc_id: 171100
+slug: pate-de-foie-gras-canned-goose-liver-pate-smoked
+description: Pate de foie gras, canned (goose liver pate), smoked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - foie gras pate
+    - goose liver pate
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Found at gourmet grocers or specialty food shops, often near cheese and
+      charcuterie.
+    - Regular liver pate or pâté en croûte can substitute if foie gras is
+      unavailable.
+ja-JP:
+  name: フォアグラのパテ、缶詰（ガチョウのレバーパテ）、スモーク
+  aliases:
+    - フォアグラパテ
+    - フォアグラ缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の高級食材売り場で扱われます。
+    - レバーペーストで代用できる場合があります。
+zh-CN:
+  name: 鹅肝酱，罐装（鹅肝酱），烟熏
+  aliases:
+    - 鹅肝酱
+    - 法式鹅肝酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品食材店的西式食品区。
+    - 可用普通肝酱替代。

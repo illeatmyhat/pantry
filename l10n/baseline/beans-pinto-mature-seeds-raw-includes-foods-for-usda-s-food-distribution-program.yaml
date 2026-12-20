@@ -1,0 +1,39 @@
+fdc_id: 175199
+slug: beans-pinto-mature-seeds-raw-includes-foods-for-usda-s-food-distribution-program
+description: Beans, pinto, mature seeds, raw (Includes foods for USDA's Food
+  Distribution Program)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - pinto beans
+    - dried pinto beans
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Find them in the dried beans and lentils aisle, often sold in 1 lb bags or
+      bulk bins.
+    - Black beans or kidney beans can substitute in most recipes.
+ja-JP:
+  name: インゲン豆、ピント、完熟種子、乾燥（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - ピント豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで取り扱いがあります。
+    - 国内で入手しにくい場合は、花豆やうずら豆で代用できます。
+zh-CN:
+  name: 豆类，斑豆，成熟种子，生（包含USDA食品分配计划食品）
+  aliases:
+    - 斑豆
+    - 花豆
+    - 干斑豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市杂粮区或进口食品区可以找到。
+    - 也可用红芸豆或花芸豆代替。

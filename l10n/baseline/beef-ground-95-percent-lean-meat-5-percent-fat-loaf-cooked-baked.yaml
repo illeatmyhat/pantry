@@ -1,0 +1,35 @@
+fdc_id: 174029
+slug: beef-ground-95-percent-lean-meat-5-percent-fat-loaf-cooked-baked
+description: Beef, ground, 95% lean meat / 5% fat, loaf, cooked, baked
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - lean ground beef
+    - 95% lean ground beef
+    - extra lean ground beef
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Buy raw 95% lean ground beef from the meat case to make meatloaf.
+ja-JP:
+  name: 牛肉、ひき肉、赤身95%/脂肪5%、ミートローフ状、加熱調理済み、オーブン焼き
+  aliases:
+    - 牛ひき肉
+    - 赤身牛ひき肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛ひき肉を使用します。赤身が多めのものを選ぶとよいです。
+zh-CN:
+  name: 牛肉、牛肉糜、瘦肉95%／脂肪5%、肉糕状、煮熟、烘烤
+  aliases:
+    - 瘦牛肉馅
+    - 牛肉末
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买瘦牛肉馅，选脂肪含量低的即可。

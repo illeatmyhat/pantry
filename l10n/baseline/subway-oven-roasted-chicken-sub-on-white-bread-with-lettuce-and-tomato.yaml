@@ -1,0 +1,28 @@
+fdc_id: 170314
+slug: subway-oven-roasted-chicken-sub-on-white-bread-with-lettuce-and-tomato
+description: SUBWAY, oven roasted chicken sub on white bread with lettuce and tomato
+category: Fast Foods
+brand: SUBWAY
+en-US:
+  aliases:
+    - oven roasted chicken sub
+    - chicken sandwich
+  errand: null
+  notes:
+    - This is a Subway restaurant menu item, not sold in grocery stores.
+ja-JP:
+  name: サブウェイ、オーブンロースト チキンサブ、ホワイトブレッド、レタスとトマト入り
+  aliases:
+    - ローストチキンサブ
+    - チキンサンド
+  errand: null
+  notes:
+    - サブウェイの店舗で販売されるメニュー商品で、スーパーでは購入できません。
+zh-CN:
+  name: 赛百味，烤鸡肉潜艇堡，白面包配生菜和番茄
+  aliases:
+    - 烤鸡肉三明治
+    - 鸡肉潜艇堡
+  errand: null
+  notes:
+    - 这是赛百味餐厅的菜单产品，超市不出售。

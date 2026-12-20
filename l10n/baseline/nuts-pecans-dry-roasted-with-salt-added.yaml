@@ -1,0 +1,41 @@
+fdc_id: 169424
+slug: nuts-pecans-dry-roasted-with-salt-added
+description: Nuts, pecans, dry roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted pecans
+    - salted pecans
+    - roasted pecans
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nuts aisle, often alongside other roasted and salted
+      nuts.
+    - Unsalted dry roasted pecans are a common substitute if you want to control
+      salt.
+ja-JP:
+  name: ナッツ、ピーカンナッツ、乾燥ロースト、食塩添加
+  aliases:
+    - ローストピーカンナッツ
+    - 塩味ピーカン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーのナッツ売り場で見つかります。
+    - 見当たらない場合は輸入食品店やオンラインでも購入できます。
+zh-CN:
+  name: 坚果，山核桃，干烤，加盐
+  aliases:
+    - 盐焗碧根果
+    - 烤山核桃
+    - 盐味山核桃
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区的坚果货架上有售。
+    - 碧根果即山核桃，在大型商超或进口食品店更易找到。

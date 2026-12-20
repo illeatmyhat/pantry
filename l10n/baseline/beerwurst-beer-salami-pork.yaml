@@ -1,0 +1,38 @@
+fdc_id: 171616
+slug: beerwurst-beer-salami-pork
+description: Beerwurst, beer salami, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - beerwurst
+    - beer salami
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Look at the deli counter or German market for this sliced sausage; harder
+      to find in standard supermarkets.
+    - Bologna or summer sausage make reasonable substitutes.
+ja-JP:
+  name: ビアヴルスト、ビアサラミ、豚肉
+  aliases:
+    - ビアサラミ
+    - ビアヴルスト
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やドイツ系の店で扱われることが多いです。
+    - 入手しにくい場合はサラミやボロニアソーセージで代用できます。
+zh-CN:
+  name: 啤酒肠、啤酒萨拉米、猪肉
+  aliases:
+    - 啤酒肠
+    - 啤酒萨拉米
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多在进口超市或西式熟食柜台有售，普通超市较少见。
+    - 可用萨拉米或波罗尼亚香肠替代。

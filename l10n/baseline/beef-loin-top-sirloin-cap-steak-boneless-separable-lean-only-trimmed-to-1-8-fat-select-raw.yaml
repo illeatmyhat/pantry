@@ -1,0 +1,41 @@
+fdc_id: 173409
+slug: beef-loin-top-sirloin-cap-steak-boneless-separable-lean-only-trimmed-to-1-8-fat-select-raw
+description: Beef, loin, top sirloin cap steak, boneless, separable lean only,
+  trimmed to 1/8" fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin cap steak
+    - coulotte steak
+    - picanha
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - The sirloin cap (coulotte/picanha) is often sold whole at butcher shops or
+      Brazilian/Latin markets; ask the butcher to cut it as a steak.
+    - Regular top sirloin steak is a common supermarket substitute.
+ja-JP:
+  name: 牛肉、ロイン、トップサーロインキャップステーキ、骨なし、赤身のみ、脂身を1/8インチに整形、セレクトグレード、生
+  aliases:
+    - イチボ
+    - ピッカーニャ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - イチボ（ランプ周辺の部位）は精肉店や輸入肉を扱う店で入手しやすいです。
+    - 一般的なサーロインステーキで代用できます。
+zh-CN:
+  name: 牛肉、里脊、上后腰脊肉盖牛排、去骨、仅瘦肉、修整至1/8英寸脂肪、Select等级、生
+  aliases:
+    - 臀盖肉
+    - 西冷盖
+    - picanha
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这块肉（牛臀盖/picanha）多在进口肉铺或精品超市出售，可请师傅切成牛排。
+    - 可用普通西冷牛排替代。

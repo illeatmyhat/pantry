@@ -1,0 +1,27 @@
+fdc_id: 169020
+slug: applebee-s-coleslaw
+description: APPLEBEE'S, coleslaw
+category: Restaurant Foods
+brand: Applebee's
+en-US:
+  aliases:
+    - coleslaw
+  errand: null
+  notes:
+    - Restaurant menu item; not sold at retail. Packaged coleslaw or a bag of
+      shredded cabbage with dressing is the store equivalent.
+ja-JP:
+  name: アップルビーズ、コールスロー
+  aliases:
+    - コールスロー
+  errand: null
+  notes:
+    - レストランのメニュー品で小売販売はされていません。市販のコールスローや千切りキャベツとドレッシングで代用できます。
+zh-CN:
+  name: Applebee's（西餐连锁），凉拌卷心菜
+  aliases:
+    - 凉拌卷心菜
+    - 卷心菜沙拉
+  errand: null
+  notes:
+    - 这是餐厅菜品，零售不出售。可买现成的凉拌菜或切丝卷心菜加沙拉酱自制。

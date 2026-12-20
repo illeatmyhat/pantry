@@ -1,0 +1,39 @@
+fdc_id: 169090
+slug: mangosteen-canned-syrup-pack
+description: Mangosteen, canned, syrup pack
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned mangosteen
+    - mangosteen in syrup
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for canned mangosteen at Asian grocery stores, often in the Thai or
+      Southeast Asian import aisle.
+    - Fresh mangosteen is rarely available in the US; the canned version is your
+      most practical option.
+ja-JP:
+  name: マンゴスチン、缶詰、シロップ漬け
+  aliases:
+    - マンゴスチン缶詰
+    - 缶入りマンゴスチン
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーや輸入食品コーナーで見つかることがあります。
+    - タイや東南アジア系の輸入食品店でも取り扱いがあります。
+zh-CN:
+  name: 山竹，罐装，糖水浸
+  aliases:
+    - 糖水山竹罐头
+    - 山竹罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区或进口食品区可以找到糖水山竹罐头。
+    - 新鲜山竹在部分地区季节性供应，罐装产品全年均可购买。

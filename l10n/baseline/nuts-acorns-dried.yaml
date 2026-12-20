@@ -1,0 +1,36 @@
+fdc_id: 170565
+slug: nuts-acorns-dried
+description: Nuts, acorns, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dried acorns
+    - acorn nuts
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Dried acorns are rarely stocked in mainstream supermarkets; look at Korean
+      or Asian grocery stores, or order online. They are most commonly found in
+      Korean markets as a base for dotori-muk (acorn jelly).
+ja-JP:
+  name: ナッツ類、どんぐり、乾燥
+  aliases:
+    - 乾燥どんぐり
+    - ドングリ
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 一般のスーパーではほとんど見かけません。韓国食材店や自然食品店、またはオンラインで購入できる場合があります。韓国料理のトトリムク（どんぐりゼリー）の原料として知られています。
+zh-CN:
+  name: 坚果，橡子，干燥
+  aliases:
+    - 干橡子
+    - 橡实
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 普通超市较少销售，可在韩国食材店或进口食品店找到，也可通过网购获得。常用于制作韩国橡子凉粉（도토리묵）。

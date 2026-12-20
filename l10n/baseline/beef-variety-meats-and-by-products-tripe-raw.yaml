@@ -1,0 +1,40 @@
+fdc_id: 170599
+slug: beef-variety-meats-and-by-products-tripe-raw
+description: Beef, variety meats and by-products, tripe, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef tripe
+    - tripe
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask at a butcher counter or Mexican/Latin market; rarely on regular
+      shelves.
+    - Sold cleaned and sometimes par-boiled for menudo.
+ja-JP:
+  name: 牛肉、内臓および副生物、胃袋（トリッパ・ミノ）、生
+  aliases:
+    - ハチノス
+    - ミノ
+    - ガツ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店やホルモン専門店、業務用スーパーで扱う。
+    - 下処理済みのものが多い。
+zh-CN:
+  name: 牛肉，杂碎及副产品，牛肚，生
+  aliases:
+    - 牛肚
+    - 牛百叶
+    - 毛肚
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 菜市场肉摊或卤味专柜更易买到，大超市冷柜偶有售。
+    - 多为已清洗处理的产品。

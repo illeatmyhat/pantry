@@ -1,0 +1,38 @@
+fdc_id: 167574
+slug: desserts-flan-caramel-custard-prepared-from-recipe
+description: Desserts, flan, caramel custard, prepared-from-recipe
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - flan
+    - caramel custard
+    - crème caramel
+  errand: null
+  notes:
+    - Flan is a prepared dessert made from eggs, milk, sugar, and caramel; no
+      retail purchasable form matches this recipe-prepared version.
+    - Find similar ready-made flan in the refrigerated dessert section or bakery
+      of some Latin grocery stores.
+ja-JP:
+  name: デザート、フラン、カラメルカスタード、レシピから調製
+  aliases:
+    - プリン
+    - フラン
+    - カラメルカスタード
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーの洋菓子コーナーやデリコーナーで既製品のプリンとして販売されています。
+    - 手作りレシピの再現には卵・牛乳・砂糖・カラメルが必要です。
+zh-CN:
+  name: 甜点，焦糖布丁，焦糖奶冻，按食谱自制
+  aliases:
+    - 焦糖布丁
+    - 法式焦糖奶冻
+    - 烤布丁
+  errand: null
+  notes:
+    - 此为按食谱自制的甜点，超市一般无直接对应的成品销售。
+    - 部分进口超市或烘焙店可找到类似的焦糖布丁成品。

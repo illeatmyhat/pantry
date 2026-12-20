@@ -1,0 +1,42 @@
+fdc_id: 174551
+slug: soup-chicken-broth-canned-prepared-with-equal-volume-water
+description: Soup, chicken broth, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken broth
+    - chicken broth soup
+    - canned chicken broth
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups and broths aisle; look for both condensed
+      (requires added water) and ready-to-use versions.
+    - Low-sodium varieties are widely available; chicken stock can substitute
+      with a richer flavor.
+ja-JP:
+  name: スープ、チキンブロス、缶詰、同量の水で希釈したもの
+  aliases:
+    - チキンブロス
+    - 鶏がらスープ（缶詰）
+    - チキンコンソメスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰・スープコーナーで取り扱いがあります。
+    - 鶏がらスープの素（顆粒）やコンソメで代用可能です。
+zh-CN:
+  name: 汤，鸡肉清汤，罐装，加等量水稀释
+  aliases:
+    - 鸡清汤
+    - 罐装鸡汤
+    - 鸡汤罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到浓缩型鸡汤罐头，按比例加水稀释后使用。
+    - 也可用鸡汤块或鸡精兑水代替。

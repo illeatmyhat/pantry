@@ -1,0 +1,36 @@
+fdc_id: 168963
+slug: turnover-filled-with-egg-meat-and-cheese-frozen
+description: Turnover, filled with egg, meat and cheese, frozen
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - breakfast turnover
+    - frozen egg, meat and cheese turnover
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen breakfast section near other handheld breakfast items.
+ja-JP:
+  name: ターンオーバー（卵・肉・チーズ入り）、冷凍
+  aliases:
+    - 冷凍ターンオーバー
+    - 朝食パイ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの冷凍コーナーで見つかることが多い。
+    - 一般的なスーパーでは扱いが少ない。
+zh-CN:
+  name: 翻角酥（夹蛋、肉和奶酪馅），冷冻
+  aliases:
+    - 冷冻夹馅酥饺
+    - 早餐酥角
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 多见于进口超市或会员店的冷冻区。
+    - 普通超市较难买到。

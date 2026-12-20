@@ -1,0 +1,38 @@
+fdc_id: 172626
+slug: lamb-new-zealand-imported-neck-chops-separable-lean-only-cooked-braised
+description: Lamb, New Zealand, imported, neck chops, separable lean only, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb neck chops
+    - New Zealand lamb neck
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Neck chops are an uncommon cut; ask a butcher or check the lamb case at a
+      well-stocked grocer.
+    - Imported New Zealand lamb is sold frozen at many supermarkets.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ネックチョップ、赤身のみ、調理済み、蒸し煮
+  aliases:
+    - ラムネック
+    - 仔羊の首肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ネック肉は一般的なスーパーでは扱いが少なく、輸入食材店や精肉店で探すとよい。
+    - ニュージーランド産ラムは冷凍で販売されることが多い。
+zh-CN:
+  name: 羊肉，新西兰，进口，颈部排，仅瘦肉部分，熟，焖
+  aliases:
+    - 羊颈肉
+    - 新西兰羊颈
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊颈肉较少见，可在进口超市或肉铺购买。
+    - 进口新西兰羊肉多以冷冻形式出售。

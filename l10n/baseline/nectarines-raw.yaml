@@ -1,0 +1,39 @@
+fdc_id: 169914
+slug: nectarines-raw
+description: Nectarines, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - nectarine
+    - fresh nectarine
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in summer months; look for firm, fragrant fruit with no green
+      patches.
+    - Peaches make a close substitute if nectarines are out of season.
+ja-JP:
+  name: ネクタリン、生
+  aliases:
+    - ネクタリン
+    - 天津桃
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏季を中心にスーパーの青果コーナーで販売されます。
+    - 桃で代用できます。
+zh-CN:
+  name: 油桃，生
+  aliases:
+    - 油桃
+    - 光桃
+    - 紫桃
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 夏季在各大超市水果区均可购买，挑选时以果皮光滑、香气浓郁为佳。
+    - 如买不到油桃，可用普通桃子代替。

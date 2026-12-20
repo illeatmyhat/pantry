@@ -1,0 +1,40 @@
+fdc_id: 168100
+slug: creamy-dressing-made-with-sour-cream-and-or-buttermilk-and-oil-reduced-calorie-cholesterol-free
+description: Creamy dressing, made with sour cream and/or buttermilk and oil,
+  reduced calorie, cholesterol-free
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light creamy dressing
+    - reduced calorie creamy dressing
+    - low-fat creamy dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside regular creamy dressings.
+    - Look for labels indicating cholesterol-free and reduced calorie; often
+      made with sour cream or buttermilk base.
+ja-JP:
+  name: クリーミードレッシング、サワークリームまたはバターミルクと油使用、カロリー控えめ、コレステロールフリー
+  aliases:
+    - ヘルシークリーミードレッシング
+    - カロリーオフクリーミードレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルスーパーのドレッシング売り場で見つかることがあります。
+    - 国内では類似品が少ないため、通販での購入も検討してください。
+zh-CN:
+  name: 奶油沙拉酱，以酸奶油和/或酪乳与食用油制成，低热量，无胆固醇
+  aliases:
+    - 低卡奶油沙拉酱
+    - 轻脂奶油沙拉汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员制超市的沙拉酱区域找到。
+    - 国内此类低卡无胆固醇奶油沙拉酱较少见，也可通过跨境电商购买。

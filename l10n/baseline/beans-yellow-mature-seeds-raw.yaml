@@ -1,0 +1,38 @@
+fdc_id: 173751
+slug: beans-yellow-mature-seeds-raw
+description: Beans, yellow, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - yellow beans
+    - dried yellow beans
+    - yellow dry beans
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - Look in the dried beans and lentils aisle, often near other dried legumes.
+    - Substitute with navy beans or great northern beans if unavailable.
+ja-JP:
+  name: インゲン豆、黄色、完熟種子、乾燥（生）
+  aliases:
+    - 黄色インゲン豆
+    - 乾燥黄インゲン
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 輸入食材店や一部の自然食品店で取り扱いがあります。
+    - 国内では見つけにくい場合は、白インゲン豆（白花豆）で代用できます。
+zh-CN:
+  name: 菜豆，黄色，成熟种子，生
+  aliases:
+    - 黄豆角干
+    - 黄色芸豆
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 普通超市较少见，可在进口超市或网购平台购买。
+    - 可用白芸豆或其他杂豆代替。

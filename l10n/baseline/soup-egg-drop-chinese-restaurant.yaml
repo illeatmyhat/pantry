@@ -1,0 +1,33 @@
+fdc_id: 174807
+slug: soup-egg-drop-chinese-restaurant
+description: Soup, egg drop, Chinese restaurant
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - egg drop soup
+    - Chinese egg drop soup
+  errand: null
+  notes:
+    - This is a Chinese restaurant menu item and is not sold at retail in
+      ready-to-serve form as described.
+    - You can find dry egg drop soup mix packets in the Asian foods aisle of
+      most supermarkets, or make it from scratch with eggs and chicken broth.
+ja-JP:
+  name: スープ、エッグドロップ、中華レストラン
+  aliases:
+    - かき玉スープ
+    - 玉子スープ
+  errand: null
+  notes:
+    - これは中華レストランのメニュー品であり、そのままの形では市販されていません。
+    - インスタントのかき玉スープの素はスーパーのインスタント食品コーナーで入手できます。
+zh-CN:
+  name: 汤，蛋花汤，中餐馆
+  aliases:
+    - 蛋花汤
+    - 鸡蛋汤
+  errand: null
+  notes:
+    - 此为中餐馆菜单上的料理，并非零售成品。
+    - 超市速食区可找到蛋花汤料包，也可用鸡蛋和高汤在家自制。

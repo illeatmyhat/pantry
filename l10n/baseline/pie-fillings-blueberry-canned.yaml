@@ -1,0 +1,38 @@
+fdc_id: 167738
+slug: pie-fillings-blueberry-canned
+description: Pie fillings, blueberry, canned
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - blueberry pie filling
+    - canned blueberry filling
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other pie fillings and fruit spreads.
+    - Can substitute with canned blueberry jam or fresh/frozen blueberries
+      cooked down with sugar and cornstarch.
+ja-JP:
+  name: パイフィリング、ブルーベリー、缶詰
+  aliases:
+    - ブルーベリーパイフィリング
+    - 缶詰ブルーベリーフィリング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 製菓材料専門店や輸入食品店で取り扱いがあることが多いです。
+    - 国内では缶詰のブルーベリーコンポートやジャムで代用することができます。
+zh-CN:
+  name: 派馅，蓝莓，罐装
+  aliases:
+    - 蓝莓派馅
+    - 蓝莓馅料罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 通常在大型超市烘焙原料区或罐头区可以找到。
+    - 也可用新鲜或冷冻蓝莓加糖和淀粉自制馅料替代。

@@ -1,0 +1,38 @@
+fdc_id: 169093
+slug: melons-casaba-raw
+description: Melons, casaba, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - casaba melon
+    - golden beauty melon
+    - winter melon
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for casaba in the produce section, typically in late summer through
+      fall.
+    - It has a mild, creamy flavor; honeydew can substitute in most recipes.
+ja-JP:
+  name: メロン、カサバ、生
+  aliases:
+    - カサバメロン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や大型スーパーの輸入フルーツコーナーで取り扱う場合があります。
+    - 国内では入手しにくく、他のメロンで代用できます。
+zh-CN:
+  name: 甜瓜，卡萨巴甜瓜，生
+  aliases:
+    - 卡萨巴甜瓜
+    - 冬甜瓜
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 国内较难找到，进口超市或跨境电商平台偶有销售。
+    - 可用哈密瓜或蜜瓜代替。

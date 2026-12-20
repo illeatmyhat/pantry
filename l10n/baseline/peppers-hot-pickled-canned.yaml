@@ -1,0 +1,40 @@
+fdc_id: 169766
+slug: peppers-hot-pickled-canned
+description: Peppers, hot pickled, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pickled hot peppers
+    - pickled jalapeños
+    - hot peppers in brine
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found in the condiments or canned goods aisle near other pickled
+      vegetables and relishes.
+    - Common varieties include jalapeños, banana peppers, and pepperoncini.
+ja-JP:
+  name: ペッパー（唐辛子）、辛口ピクルス、缶詰
+  aliases:
+    - ピクルスペッパー缶
+    - 酢漬け唐辛子缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やスーパーの輸入食品コーナーで見つかることがあります。
+    - 国産の酢漬け唐辛子（鷹の爪の酢漬けなど）で代用可能です。
+zh-CN:
+  name: 辣椒，腌制辣椒，罐装
+  aliases:
+    - 泡椒罐头
+    - 腌辣椒罐头
+    - 酸辣椒罐头
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的调味品区或罐头区可找到。
+    - 泡椒是常见的国产替代品，风味相近。

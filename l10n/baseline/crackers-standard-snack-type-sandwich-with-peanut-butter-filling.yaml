@@ -1,0 +1,39 @@
+fdc_id: 174984
+slug: crackers-standard-snack-type-sandwich-with-peanut-butter-filling
+description: Crackers, standard snack-type, sandwich, with peanut butter filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter crackers
+    - peanut butter sandwich crackers
+    - cracker sandwiches
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other packaged crackers and cookies.
+    - Common in single-serve packs near checkout lanes or in the bulk snack
+      section.
+ja-JP:
+  name: クラッカー、スタンダードスナック型、サンドイッチ、ピーナッツバターフィリング入り
+  aliases:
+    - ピーナッツバタークラッカー
+    - サンドクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルスーパーのスナックコーナーで見つかることがあります。
+    - 国内では一般的なスナックではないため、オンライン輸入食品店での購入も選択肢です。
+zh-CN:
+  name: 饼干，标准零食型，夹心，花生酱馅
+  aliases:
+    - 花生酱夹心饼干
+    - 花生酱三明治饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到此类花生酱夹心饼干。
+    - 部分进口超市或大型商超的进口食品区也有销售。

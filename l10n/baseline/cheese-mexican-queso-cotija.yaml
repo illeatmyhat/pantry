@@ -1,0 +1,38 @@
+fdc_id: 170898
+slug: cheese-mexican-queso-cotija
+description: Cheese, mexican, queso cotija
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - cotija cheese
+    - queso cotija
+    - Mexican grating cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy or specialty cheese section, often near other
+      Hispanic cheeses like queso fresco and queso blanco.
+    - If unavailable, aged feta or Parmesan can substitute in a pinch.
+ja-JP:
+  name: チーズ、メキシカン、ケソ・コティハ
+  aliases:
+    - コティハチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やラテン系食料品店で取り扱いがあることがあります。
+    - 見つからない場合は、熟成フェタやパルミジャーノ・レッジャーノで代用できます。
+zh-CN:
+  name: 奶酪，墨西哥风味，科蒂哈奶酪
+  aliases:
+    - 科蒂哈奶酪
+    - 墨西哥硬奶酪
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员制超市的进口奶酪区找到。
+    - 若无法购得，可用帕玛森奶酪或陈年菲达奶酪代替。

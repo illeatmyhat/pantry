@@ -1,0 +1,37 @@
+fdc_id: 172930
+slug: pate-liver-not-specified-canned
+description: Pate, liver, not specified, canned
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - liver pate
+    - pate
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Often near canned meats or in the deli/gourmet section.
+    - Specialty grocers carry a wider selection of pates.
+ja-JP:
+  name: パテ、レバー、種類指定なし、缶詰
+  aliases:
+    - レバーパテ
+    - パテ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の洋食コーナーで見つかりやすい。
+    - 一般スーパーでは取り扱いが少ない。
+zh-CN:
+  name: 肉酱（肝酱），未specified，罐装
+  aliases:
+    - 肝酱
+    - 鹅肝酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品超市的西餐进口食品区。
+    - 普通超市较少有售。

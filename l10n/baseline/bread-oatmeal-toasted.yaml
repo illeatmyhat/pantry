@@ -1,0 +1,35 @@
+fdc_id: 172679
+slug: bread-oatmeal-toasted
+description: Bread, oatmeal, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toasted oatmeal bread
+    - oatmeal toast
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find oatmeal bread in the bread aisle; toast at home. Many supermarkets
+      carry it sliced alongside whole wheat and multigrain loaves.
+ja-JP:
+  name: パン、オートミール、トースト済み
+  aliases:
+    - オートミールパンのトースト
+    - オートミールトースト
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - オートミールパン自体は輸入食品店や一部の大型スーパーで取り扱いがあります。国内では全粒粉パンで代用できます。
+zh-CN:
+  name: 面包，燕麦，烤制
+  aliases:
+    - 燕麦吐司
+    - 燕麦面包片
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包区可找到燕麦面包，购回后自行烤制即可。

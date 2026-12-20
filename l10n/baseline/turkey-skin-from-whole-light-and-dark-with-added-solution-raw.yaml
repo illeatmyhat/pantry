@@ -1,0 +1,27 @@
+fdc_id: 172866
+slug: turkey-skin-from-whole-light-and-dark-with-added-solution-raw
+description: Turkey, skin from whole (light and dark), with added solution, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey skin
+  errand: null
+  notes:
+    - Turkey skin isn't sold separately at retail; it comes attached to whole
+      birds or parts in the meat case.
+ja-JP:
+  name: 七面鳥、丸鳥の皮（白身・黒身肉由来）、添加溶液入り、生
+  aliases:
+    - ターキーの皮
+    - 七面鳥の皮
+  errand: null
+  notes:
+    - 七面鳥の皮単体での販売はなく、丸鳥や部位に付いた状態でしか入手できません。
+zh-CN:
+  name: 火鸡，整鸡的皮（白肉和黑肉），含添加溶液，生
+  aliases:
+    - 火鸡皮
+  errand: null
+  notes:
+    - 火鸡皮一般不单独零售，只能随整鸡或带皮部位一起购买。

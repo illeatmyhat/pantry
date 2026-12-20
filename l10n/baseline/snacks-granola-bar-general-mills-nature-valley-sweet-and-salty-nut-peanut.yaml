@@ -1,0 +1,36 @@
+fdc_id: 174801
+slug: snacks-granola-bar-general-mills-nature-valley-sweet-and-salty-nut-peanut
+description: Snacks, granola bar, GENERAL MILLS NATURE VALLEY, SWEET&SALTY NUT, peanut
+category: Snacks
+brand: General Mills Nature Valley
+en-US:
+  aliases:
+    - Sweet & Salty peanut granola bar
+    - granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cereal/granola bar aisle of any supermarket.
+ja-JP:
+  name: スナック、グラノーラバー、ゼネラルミルズ ネイチャーバレー、スイート&ソルティナッツ、ピーナッツ
+  aliases:
+    - グラノーラバー
+    - シリアルバー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見かけることが多い。
+    - 一般的なグラノーラバーで代用できる。
+zh-CN:
+  name: 零食、格兰诺拉燕麦棒、通用磨坊 Nature Valley（天然山谷）、甜咸坚果味、花生
+  aliases:
+    - 燕麦棒
+    - 格兰诺拉棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 可在进口食品店或电商平台购买。
+    - 普通燕麦能量棒可作替代。

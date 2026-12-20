@@ -1,0 +1,35 @@
+fdc_id: 173338
+slug: turkey-stuffing-mashed-potatoes-w-gravy-assorted-vegetables-frozen-microwaved
+description: Turkey, stuffing, mashed potatoes w/gravy, assorted vegetables,
+  frozen, microwaved
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen turkey dinner
+    - turkey TV dinner
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen meals aisle alongside other complete TV dinners.
+ja-JP:
+  name: 七面鳥、スタッフィング、グレービー添えマッシュポテト、各種野菜、冷凍、電子レンジ調理
+  aliases:
+    - 冷凍ターキーディナー
+    - 冷凍ワンプレート
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍食品コーナーで稀に見かける程度です。
+zh-CN:
+  name: 火鸡、填料、配肉汁土豆泥、什锦蔬菜，冷冻，微波加热
+  aliases:
+    - 冷冻火鸡套餐
+    - 冷冻西式简餐
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内普通超市少见，可在进口超市冷冻区或跨境电商购买。

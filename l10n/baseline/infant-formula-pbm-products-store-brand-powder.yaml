@@ -1,0 +1,36 @@
+fdc_id: 173554
+slug: infant-formula-pbm-products-store-brand-powder
+description: Infant formula, PBM PRODUCTS, store brand, powder
+category: Baby Foods
+brand: PBM Products
+en-US:
+  aliases:
+    - store brand baby formula
+    - powdered infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside name-brand formulas.
+ja-JP:
+  name: 乳児用調製粉乳、PBM PRODUCTS、ストアブランド、粉末
+  aliases:
+    - 粉ミルク
+    - 乳児用粉ミルク
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場で購入できます。
+    - この米国ストアブランドは日本では入手しにくく、国内の粉ミルクで代替できます。
+zh-CN:
+  name: 婴儿配方奶粉，PBM PRODUCTS，自有品牌，粉状
+  aliases:
+    - 婴儿奶粉
+    - 婴幼儿配方奶粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的母婴用品区可以找到。
+    - 该美国自有品牌在国内较难买到，可用其他配方奶粉替代。

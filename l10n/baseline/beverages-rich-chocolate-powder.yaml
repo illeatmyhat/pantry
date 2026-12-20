@@ -1,0 +1,41 @@
+fdc_id: 173182
+slug: beverages-rich-chocolate-powder
+description: Beverages, rich chocolate, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - hot cocoa mix
+    - chocolate drink powder
+    - drinking chocolate
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the hot beverages or drink mixes aisle alongside coffee and tea.
+    - Can substitute with cocoa powder plus sugar and powdered milk, or use any
+      instant hot cocoa packet.
+ja-JP:
+  name: 飲料、リッチチョコレート、粉末
+  aliases:
+    - ホットチョコレートパウダー
+    - ココアパウダー（飲料用）
+    - チョコレートドリンクの素
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのコーヒー・紅茶売り場や飲料コーナーで販売されています。
+    - ヴァンホーテンなどのピュアカカオパウダーとは異なり、砂糖や粉乳が含まれたタイプです。
+zh-CN:
+  name: 饮料，浓香巧克力，粉末
+  aliases:
+    - 热巧克力粉
+    - 巧克力冲饮粉
+    - 可可饮料粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 在超市冲饮/固体饮料区可以找到，通常与奶茶粉、果珍等同货架。
+    - 与纯可可粉不同，该产品通常已含糖和奶粉，开水冲泡即可饮用。

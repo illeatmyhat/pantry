@@ -1,0 +1,38 @@
+fdc_id: 168103
+slug: frozen-yogurts-chocolate-nonfat-milk-sweetened-without-sugar
+description: Frozen yogurts, chocolate, nonfat milk, sweetened without sugar
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free chocolate frozen yogurt
+    - no-sugar-added chocolate frozen yogurt
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen dessert aisle alongside other low-sugar or diet ice
+      cream options.
+    - Common substitutes include sugar-free chocolate ice cream or regular
+      nonfat chocolate frozen yogurt.
+ja-JP:
+  name: フローズンヨーグルト、チョコレート、無脂肪乳使用、砂糖不使用甘味料添加
+  aliases:
+    - シュガーフリーチョコレートフローズンヨーグルト
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーのアイスクリームコーナーで見つかることがあります。
+    - 砂糖不使用のチョコレートアイスクリームで代用できる場合があります。
+zh-CN:
+  name: 冷冻酸奶，巧克力味，脱脂牛奶，无糖甜味
+  aliases:
+    - 无糖巧克力冷冻酸奶
+    - 代糖巧克力冻酸奶
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或大型会员店的冷冻甜品区找到此类产品。
+    - 普通无糖冰淇淋或低糖巧克力冻酸奶可作为替代品。

@@ -1,0 +1,42 @@
+fdc_id: 169588
+slug: candies-sesame-crunch
+description: Candies, sesame crunch
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sesame crunch candy
+    - sesame brittle
+    - sesame snap
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Usually found in the candy or snack aisle; also common at Middle Eastern
+      or Asian grocery stores.
+    - Sesame snaps (wafer-style) are a close substitute found in health food
+      sections.
+ja-JP:
+  name: 菓子、ごまクランチ
+  aliases:
+    - ごまクランチ
+    - 胡麻キャンディー
+    - ごまスナップ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーの製菓・お菓子コーナーや輸入食品コーナーで見つかることがあります。
+    - 中東系や韓国系の食材店でも取り扱いがあります。
+zh-CN:
+  name: 糖果，芝麻酥糖
+  aliases:
+    - 芝麻糖
+    - 芝麻酥
+    - 芝麻脆糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或糖果区通常可以找到。
+    - 各地传统糕点店或杂粮食品店也常有售。

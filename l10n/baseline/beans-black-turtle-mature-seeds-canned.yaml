@@ -1,0 +1,39 @@
+fdc_id: 175188
+slug: beans-black-turtle-mature-seeds-canned
+description: Beans, black turtle, mature seeds, canned
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned black beans
+    - black turtle beans
+    - black beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find them in the canned beans aisle alongside kidney and pinto beans.
+    - Dried black turtle beans are a direct substitute if you soak and cook them
+      yourself.
+ja-JP:
+  name: 豆類、ブラックタートル豆、完熟種子、缶詰
+  aliases:
+    - ブラックビーンズ缶詰
+    - 黒豆缶（メキシコ系）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあります。
+    - 乾燥ブラックタートル豆を水戻しして代用できます。
+zh-CN:
+  name: 豆类，黑龟豆，成熟种子，罐装
+  aliases:
+    - 黑豆罐头
+    - 墨西哥黑豆罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头区通常有售，也可在进口超市找到更多品牌。
+    - 如买不到罐装，可用干黑豆浸泡后煮熟代替。

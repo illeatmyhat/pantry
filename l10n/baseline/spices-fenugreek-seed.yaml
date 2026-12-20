@@ -1,0 +1,41 @@
+fdc_id: 171324
+slug: spices-fenugreek-seed
+description: Spices, fenugreek seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - fenugreek seeds
+    - methi seeds
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle or the international/Indian foods section of
+      most supermarkets.
+    - Common in Indian and Middle Eastern cooking; sometimes sold in bulk bins
+      at natural food stores.
+ja-JP:
+  name: スパイス、フェヌグリークシード
+  aliases:
+    - フェヌグリーク
+    - メティシード
+    - コロハ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド食材店や輸入食品店で入手できます。
+    - オンラインでも購入しやすいスパイスです。
+zh-CN:
+  name: 香料，葫芦巴籽
+  aliases:
+    - 葫芦巴
+    - 苦豆子
+    - 胡卢巴
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或网上香料店可以买到。
+    - 常用于印度和中东料理，部分大型超市的进口食品区也可能有售。

@@ -1,0 +1,37 @@
+fdc_id: 171120
+slug: chicken-broilers-or-fryers-rotisserie-original-seasoning-thigh-meat-only-cooked
+description: Chicken, broilers or fryers, rotisserie, original seasoning, thigh,
+  meat only, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken thigh
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold whole or in parts at the deli/hot-food counter of most supermarkets.
+    - Buy a whole rotisserie chicken and use the thigh meat.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、ロティサリー、オリジナルシーズニング、もも肉、肉のみ、加熱済み
+  aliases:
+    - ローストチキン もも肉
+    - ロティサリーチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの惣菜コーナーで丸鶏のローストチキンとして売られています。
+    - もも肉のみの販売は少なく、丸鶏から取り分けるのが一般的です。
+zh-CN:
+  name: 鸡肉，肉鸡或炸用鸡，烤炉烤制，原味调料，鸡腿，仅瘦肉，已熟
+  aliases:
+    - 烤鸡腿
+    - 手撕烤鸡腿肉
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区可买到整只烤鸡，取腿肉食用。
+    - 单独的烤鸡腿肉较少见，通常购买整只烤鸡。

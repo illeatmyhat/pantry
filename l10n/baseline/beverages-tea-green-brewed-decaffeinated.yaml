@@ -1,0 +1,39 @@
+fdc_id: 171910
+slug: beverages-tea-green-brewed-decaffeinated
+description: Beverages, tea, green, brewed, decaffeinated
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - decaf green tea
+    - brewed decaf green tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for decaffeinated green tea bags or loose-leaf in the tea and coffee
+      aisle; brew at home.
+    - Ready-to-drink decaf green tea is less common but available at some
+      supermarkets.
+ja-JP:
+  name: 飲料、緑茶、抽出済み、カフェインレス
+  aliases:
+    - カフェインレス緑茶
+    - デカフェ緑茶
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - カフェインレスの緑茶ティーバッグはスーパーの飲料・お茶コーナーで取り扱いがあります。
+    - 種類は少ないため、品揃えの豊富な店やオンラインショップも選択肢です。
+zh-CN:
+  name: 饮料，茶，绿茶，泡制，脱咖啡因
+  aliases:
+    - 脱咖啡因绿茶
+    - 低咖啡因绿茶
+  errand:
+    store: primary
+    section: tea
+  notes:
+    - 脱咖啡因绿茶茶包可在超市茶叶区找到，但品种较少。
+    - 进口超市或网购平台选择更丰富。

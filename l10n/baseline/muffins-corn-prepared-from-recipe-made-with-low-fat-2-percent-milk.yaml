@@ -1,0 +1,38 @@
+fdc_id: 175005
+slug: muffins-corn-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: Muffins, corn, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cornbread muffin
+    - corn muffin
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find ready-made corn muffins in the bakery section, or bake from scratch
+      using a dry corn muffin mix from the baking aisle.
+    - A standard cornbread mix prepared with 2% milk yields very similar results.
+ja-JP:
+  name: マフィン、コーン、レシピから手作り、低脂肪（2%）牛乳使用
+  aliases:
+    - コーンマフィン
+    - コーンブレッドマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - コーンマフィンは一般的なスーパーではあまり見かけないため、輸入食品店やベーカリー専門店を探すか、コーンミールを使って自家製するのが現実的です。
+    - コーンミールはカルディなどの輸入食品店で入手できます。
+zh-CN:
+  name: 玉米松饼，按食谱自制，使用低脂（2%）牛奶
+  aliases:
+    - 玉米麦芬
+    - 玉米面松饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市烘焙区或面包区有时有售，也可在烘焙原料区购买玉米粉自制。
+    - 用低脂牛奶代替全脂牛奶口感略有不同，但配方基本通用。

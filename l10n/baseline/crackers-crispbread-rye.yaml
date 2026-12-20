@@ -1,0 +1,40 @@
+fdc_id: 172739
+slug: crackers-crispbread-rye
+description: Crackers, crispbread, rye
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rye crispbread
+    - rye crackers
+    - rye crisp
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the cracker or snack aisle; look for imported
+      Scandinavian varieties near specialty crackers.
+    - A good substitute for standard wheat crackers in most recipes or snacking
+      situations.
+ja-JP:
+  name: クラッカー、クリスプブレッド、ライ麦
+  aliases:
+    - ライ麦クリスプブレッド
+    - ライ麦クラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - ライ麦クラッカーはオンラインでも購入可能です。
+zh-CN:
+  name: 饼干，脆面包，黑麦
+  aliases:
+    - 黑麦脆饼
+    - 黑麦薄脆饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型商超的进口食品区可以找到。
+    - 也可通过跨境电商平台购买斯堪的纳维亚进口品牌。

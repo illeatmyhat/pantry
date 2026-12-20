@@ -1,0 +1,38 @@
+fdc_id: 172339
+slug: margarine-like-margarine-butter-blend-soybean-oil-and-butter
+description: Margarine-like, margarine-butter blend, soybean oil and butter
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - margarine-butter blend
+    - butter-margarine blend
+    - butter blend spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near butter and margarine spreads.
+    - Can substitute with softened butter or standard margarine in equal amounts.
+ja-JP:
+  name: マーガリン様製品・マーガリン＆バターブレンド、大豆油とバター
+  aliases:
+    - バター入りマーガリン
+    - ブレンドスプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では一般的なスーパーでの取り扱いは少なく、輸入食品店などで探してみてください。
+    - バターまたは通常のマーガリンで代用可能です。
+zh-CN:
+  name: 类人造黄油・人造黄油与黄油混合物，大豆油与黄油
+  aliases:
+    - 黄油人造黄油混合涂抹酱
+    - 植物黄油混合物
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 国内超市较少见，可在进口超市或会员店的乳制品区找到。
+    - 可用普通黄油或植物人造黄油等量替代。

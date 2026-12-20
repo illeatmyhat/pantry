@@ -1,0 +1,39 @@
+fdc_id: 171164
+slug: soup-vegetable-with-beef-broth-canned-condensed
+description: Soup, vegetable with beef broth, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - vegetable beef broth soup
+    - condensed vegetable soup
+    - canned condensed vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with an equal part water or broth
+      before serving.
+    - Works as a base for stews or casseroles.
+ja-JP:
+  name: スープ、野菜入りビーフブロス、缶詰、濃縮
+  aliases:
+    - 野菜入りビーフスープ缶
+    - コンデンスベジタブルスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや缶詰コーナーで見つかることがあります。
+    - 同量の水やブロスで薄めてから使用してください。
+zh-CN:
+  name: 汤，蔬菜配牛肉高汤，罐装，浓缩
+  aliases:
+    - 浓缩蔬菜牛肉汤罐头
+    - 蔬菜牛肉清汤罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，需按等量加水稀释后食用。
+    - 可用作炖菜或焗饭的汤底。

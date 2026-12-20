@@ -1,0 +1,41 @@
+fdc_id: 170036
+slug: potatoes-hash-brown-home-prepared
+description: Potatoes, hash brown, home-prepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - hash browns
+    - hash brown potatoes
+    - home fries
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Yukon Gold potatoes from the produce section and grate them
+      at home to make hash browns.
+    - Frozen pre-shredded hash browns are also available in the frozen section
+      as a shortcut.
+ja-JP:
+  name: ジャガイモ、ハッシュブラウン、家庭調理
+  aliases:
+    - ハッシュブラウン
+    - ポテトパンケーキ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 家庭でハッシュブラウンを作るにはじゃがいも（男爵やメークインなど）を青果コーナーで購入してください。
+    - 冷凍のハッシュブラウンも冷凍食品コーナーで手に入ります。
+zh-CN:
+  name: 土豆，炸土豆饼，家庭自制
+  aliases:
+    - 土豆饼
+    - 薯饼
+    - 哈希布朗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买普通土豆（如黄心土豆或淀粉型土豆），回家擦丝煎制即可。
+    - 冷冻薯饼在大型超市冷冻区也有售，可作为便捷替代品。

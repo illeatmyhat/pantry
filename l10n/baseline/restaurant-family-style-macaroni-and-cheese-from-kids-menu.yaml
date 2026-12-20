@@ -1,0 +1,32 @@
+fdc_id: 169839
+slug: restaurant-family-style-macaroni-and-cheese-from-kids-menu
+description: Restaurant, family style, macaroni & cheese, from kids' menu
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - mac and cheese
+    - kids' mac and cheese
+  errand: null
+  notes:
+    - This is a restaurant kids' menu item, not a retail product.
+    - Boxed mac and cheese or frozen versions are sold in supermarkets as
+      substitutes.
+ja-JP:
+  name: レストラン、ファミリースタイル、マカロニ＆チーズ、キッズメニューより
+  aliases:
+    - マカロニチーズ
+    - マック＆チーズ
+  errand: null
+  notes:
+    - これはレストランのキッズメニューの料理で、小売商品ではありません。
+    - 代用として箱入りや冷凍のマカロニチーズがスーパーで買えます。
+zh-CN:
+  name: 餐厅，家庭式，芝士通心粉，儿童菜单
+  aliases:
+    - 芝士通心粉
+    - 奶酪通心粉
+  errand: null
+  notes:
+    - 这是餐厅儿童菜单上的菜品，并非零售商品。
+    - 可购买盒装或冷冻的芝士通心粉作为替代。

@@ -1,0 +1,40 @@
+fdc_id: 169737
+slug: pasta-cooked-enriched-without-added-salt
+description: Pasta, cooked, enriched, without added salt
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cooked pasta
+    - plain pasta
+    - boiled pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Buy dry enriched pasta in the pasta aisle and cook without salting the
+      water to match this description.
+    - Common varieties include spaghetti, penne, and rotini.
+ja-JP:
+  name: パスタ、調理済み、強化小麦使用、食塩無添加
+  aliases:
+    - ゆでパスタ
+    - パスタ（塩なし）
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾燥パスタを購入し、塩を加えずに茹でることでこの状態になります。
+    - スパゲッティやペンネなど様々な種類が一般的なスーパーで入手できます。
+zh-CN:
+  name: 意大利面，煮熟，强化营养，未加盐
+  aliases:
+    - 煮意面
+    - 白煮面
+    - 意大利通心粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区购买干燥强化意大利面，烹饪时不加盐即可。
+    - 常见品种有直面、管面、螺旋面等。

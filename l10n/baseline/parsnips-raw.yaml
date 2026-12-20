@@ -1,0 +1,38 @@
+fdc_id: 170417
+slug: parsnips-raw
+description: Parsnips, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - parsnips
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the root vegetable section of the produce aisle, often near
+      carrots and turnips.
+    - If unavailable, parsnips can be substituted with carrots or celery root in
+      most recipes.
+ja-JP:
+  name: パースニップ、生
+  aliases:
+    - パースニップ
+    - 白にんじん
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーや成城石井などで取り扱いがある場合があります。
+    - 見つからない場合はニンジンやセロリルートで代用できます。
+zh-CN:
+  name: 欧洲防风草，生
+  aliases:
+    - 防风根
+    - 欧防风
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少见，可在进口超市或大型连锁超市的进口蔬菜区找到。
+    - 烹饪中可用胡萝卜或芹菜根代替。

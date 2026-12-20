@@ -1,0 +1,38 @@
+fdc_id: 173646
+slug: chicken-capons-meat-and-skin-cooked-roasted
+description: Chicken, capons, meat and skin, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - capon
+    - roast capon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Capons are large castrated roosters sold mainly around the holidays; order
+      from a butcher or look in the meat case in late fall.
+    - A whole roasting chicken is the usual substitute.
+ja-JP:
+  name: 鶏肉、去勢雄鶏（カポン）、肉と皮、調理済み、ロースト
+  aliases:
+    - カポン
+    - 去勢鶏
+  errand:
+    store: online
+    section: meat
+  notes:
+    - カポン（去勢した雄鶏）は日本の一般スーパーではほぼ流通しておらず、精肉専門店や通販での取り寄せが現実的です。
+    - 代わりにローストチキン用の丸鶏が使えます。
+zh-CN:
+  name: 鸡肉，阉鸡，肉和皮，已烹调，烤
+  aliases:
+    - 阉鸡
+    - 太监鸡
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 阉鸡在普通超市少见，可在活禽市场或线上专营店购买。
+    - 可用整只仔鸡或三黄鸡替代。

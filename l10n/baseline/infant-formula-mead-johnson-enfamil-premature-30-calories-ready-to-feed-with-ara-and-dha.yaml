@@ -1,0 +1,38 @@
+fdc_id: 172290
+slug: infant-formula-mead-johnson-enfamil-premature-30-calories-ready-to-feed-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, Enfamil Premature 30 Calories, ready
+  to feed, with ARA and DHA
+category: Baby Foods
+brand: MEAD JOHNSON
+en-US:
+  aliases:
+    - premature infant formula
+    - preemie formula
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - Specialized 30-calorie preemie formula is usually obtained through
+      hospitals, pharmacies, or by order rather than a regular grocery shelf.
+    - Standard baby aisle formulas are not equivalent; this is a medical-grade
+      product.
+ja-JP:
+  name: 乳児用調製乳、MEAD JOHNSON、Enfamil Premature 30カロリー、そのまま飲めるタイプ、ARA・DHA配合
+  aliases:
+    - 低出生体重児用ミルク
+    - 早産児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 未熟児向けの特殊な高カロリーミルクで、日本では通常の店頭には並ばず、病院や輸入・通販での入手が現実的です。
+zh-CN:
+  name: 婴儿配方奶，MEAD JOHNSON，Enfamil 早产儿30卡路里，即食型，含ARA和DHA
+  aliases:
+    - 早产儿配方奶
+    - 早产儿奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这是针对早产儿的特殊高热量配方奶，普通超市不售，通常需通过跨境电商或医院药房获取。

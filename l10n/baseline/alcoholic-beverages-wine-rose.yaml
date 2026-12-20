@@ -1,0 +1,41 @@
+fdc_id: 171908
+slug: alcoholic-beverages-wine-rose
+description: Alcoholic beverages, wine, rose
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - rosé wine
+    - rosé
+    - pink wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets; look for domestic or
+      imported bottles labeled 'rosé' or 'rosato'.
+    - Dry Provençal-style and sweet White Zinfandel styles are both common;
+      check labels for sweetness level.
+ja-JP:
+  name: アルコール飲料、ワイン、ロゼ
+  aliases:
+    - ロゼワイン
+    - ロゼ
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやコンビニのワインコーナーで購入できます。
+    - 辛口から甘口まで幅広いスタイルがあるので、ラベルで確認してください。
+zh-CN:
+  name: 含酒精饮料、葡萄酒、桃红葡萄酒
+  aliases:
+    - 桃红葡萄酒
+    - 玫瑰红葡萄酒
+    - 粉红葡萄酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市的葡萄酒专区可以找到，进口超市（如盒马、山姆会员店）品类更丰富。
+    - 口感从干型到甜型不等，购买时注意查看标签。

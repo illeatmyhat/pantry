@@ -1,0 +1,26 @@
+fdc_id: 169017
+slug: applebee-s-fish-hand-battered
+description: APPLEBEE'S, fish, hand battered
+category: Restaurant Foods
+brand: APPLEBEE'S
+en-US:
+  aliases:
+    - hand battered fish
+    - beer battered fish
+  errand: null
+  notes:
+    - This is a restaurant menu item served at Applebee's, not a retail product.
+ja-JP:
+  name: アップルビーズ、魚、手作りバッター揚げ
+  aliases:
+    - フィッシュフライ
+  errand: null
+  notes:
+    - アップルビーズのレストランメニュー品で、店頭では購入できません。
+zh-CN:
+  name: Applebee's，鱼，手工裹糊
+  aliases:
+    - 炸鱼
+  errand: null
+  notes:
+    - 这是Applebee's餐厅的菜品，零售渠道无法购买。

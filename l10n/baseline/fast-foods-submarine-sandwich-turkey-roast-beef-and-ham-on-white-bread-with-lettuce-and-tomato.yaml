@@ -1,0 +1,29 @@
+fdc_id: 170308
+slug: fast-foods-submarine-sandwich-turkey-roast-beef-and-ham-on-white-bread-with-lettuce-and-tomato
+description: Fast foods, submarine sandwich, turkey, roast beef and ham on white
+  bread with lettuce and tomato
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - sub sandwich
+    - cold cut combo sub
+  errand: null
+  notes:
+    - This is a made-to-order fast food sandwich, not a retail product.
+ja-JP:
+  name: ファストフード、サブマリンサンドイッチ、ターキー・ローストビーフ・ハム、白パン使用、レタスとトマト入り
+  aliases:
+    - サブサンド
+    - コールドカットサンド
+  errand: null
+  notes:
+    - ファストフード店で注文する調理済みサンドイッチで、店頭販売品ではありません。
+zh-CN:
+  name: 快餐、潜艇三明治、火鸡肉、烤牛肉和火腿夹白面包配生菜和番茄
+  aliases:
+    - 潜艇堡
+    - 三明治
+  errand: null
+  notes:
+    - 这是快餐店现做的三明治，并非零售商品。

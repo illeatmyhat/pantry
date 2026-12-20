@@ -1,0 +1,40 @@
+fdc_id: 173906
+slug: cereals-oats-instant-fortified-with-cinnamon-and-spice-prepared-with-water
+description: Cereals, oats, instant, fortified, with cinnamon and spice, prepared with water
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - instant oatmeal with cinnamon and spice
+    - cinnamon spice oatmeal
+    - instant cinnamon oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the cereal or hot cereal aisle alongside other instant oatmeal
+      packets.
+    - Single-serve flavored packets are widely available; look for variety packs
+      that include cinnamon spice flavor.
+ja-JP:
+  name: シリアル、オーツ麦、インスタント、栄養強化、シナモン＆スパイス入り、水で調理済み
+  aliases:
+    - シナモン風味インスタントオートミール
+    - インスタントオートミール シナモン&スパイス
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのシリアル・オートミールコーナーで見つかります。輸入食品店やオンラインでも購入できます。
+    - 日本ではプレーンのオートミールにシナモンや砂糖を加えて代用できます。
+zh-CN:
+  name: 谷物，燕麦，速食，强化营养，肉桂香料味，加水冲泡
+  aliases:
+    - 肉桂味即食燕麦片
+    - 肉桂香料燕麦粥
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市的麦片/谷物食品区可以找到速食燕麦片，肉桂口味在进口超市或线上平台更易购得。
+    - 也可用普通即食燕麦片加肉桂粉和糖自行调配替代。

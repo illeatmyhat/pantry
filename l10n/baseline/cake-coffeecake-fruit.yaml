@@ -1,0 +1,38 @@
+fdc_id: 174937
+slug: cake-coffeecake-fruit
+description: Cake, coffeecake, fruit
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fruit coffee cake
+    - coffeecake with fruit
+    - fruit streusel cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it in the in-store bakery or packaged bakery goods aisle.
+    - Common fruit varieties include blueberry, cherry, or apple.
+ja-JP:
+  name: ケーキ、コーヒーケーキ、フルーツ入り
+  aliases:
+    - フルーツコーヒーケーキ
+    - フルーツ入りコーヒーケーキ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーのベーカリーコーナーで見つかることがあります。
+    - アメリカ系の製菓店やカフェでも取り扱いがある場合があります。
+zh-CN:
+  name: 蛋糕，咖啡蛋糕，水果味
+  aliases:
+    - 水果咖啡蛋糕
+    - 水果马芬蛋糕
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 在进口超市或西式烘焙店的糕点区可以找到类似产品。
+    - 也可在大型商超的西点烘焙区寻找水果口味磅蛋糕作为替代。

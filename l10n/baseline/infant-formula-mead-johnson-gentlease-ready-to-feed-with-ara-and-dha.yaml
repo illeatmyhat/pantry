@@ -1,0 +1,37 @@
+fdc_id: 173525
+slug: infant-formula-mead-johnson-gentlease-ready-to-feed-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, Gentlease, ready to feed, with ARA and DHA
+category: Baby Foods
+brand: MEAD JOHNSON
+en-US:
+  aliases:
+    - ready-to-feed baby formula
+    - Gentlease formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other infant formulas.
+    - Sold as ready-to-feed liquid; powder versions are also common.
+ja-JP:
+  name: 乳児用調製粉乳（液体タイプ）、MEAD JOHNSON、Gentlease、そのまま飲用可、ARA・DHA配合
+  aliases:
+    - 液体ミルク
+    - 乳児用ミルク
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - 国内の一般的なスーパーでは海外ブランドの乳児用ミルクは入手しにくく、輸入食品店やオンラインが確実。
+    - 国内メーカーの液体ミルクで代用可能。
+zh-CN:
+  name: 婴儿配方奶，MEAD JOHNSON，Gentlease（亲舒），即食型，含ARA和DHA
+  aliases:
+    - 美赞臣亲舒液态奶
+    - 即饮婴儿奶
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 进口即食液态配方奶多通过跨境电商或母婴专卖店购买。
+    - 普通超市更常见的是同品牌的配方奶粉。

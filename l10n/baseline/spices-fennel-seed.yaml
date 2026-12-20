@@ -1,0 +1,35 @@
+fdc_id: 171323
+slug: spices-fennel-seed
+description: Spices, fennel seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - fennel seed
+    - fennel seeds
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, sold whole or ground. Also available in bulk
+      at natural food stores.
+ja-JP:
+  name: スパイス、フェンネルシード
+  aliases:
+    - フェンネルシード
+    - ういきょうの種
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで購入できます。輸入食材店でも取り扱いがあります。
+zh-CN:
+  name: 香料，茴香籽
+  aliases:
+    - 茴香籽
+    - 小茴香
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可以找到，通常与其他香料摆放在一起。也可在干货区或网上购买。

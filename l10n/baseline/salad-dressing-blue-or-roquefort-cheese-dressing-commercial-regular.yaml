@@ -1,0 +1,37 @@
+fdc_id: 173562
+slug: salad-dressing-blue-or-roquefort-cheese-dressing-commercial-regular
+description: Salad dressing, blue or roquefort cheese dressing, commercial, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - blue cheese dressing
+    - bleu cheese dressing
+    - Roquefort dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside other bottled salad dressings.
+    - Roquefort-specific bottled dressings may be harder to find; blue cheese
+      dressing is widely available.
+ja-JP:
+  name: サラダドレッシング、ブルーチーズまたはロックフォールチーズドレッシング、市販品、レギュラー
+  aliases:
+    - ブルーチーズドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場に置いてあることが多いですが、取り扱いが少ない場合は輸入食品店でも見つかります。
+zh-CN:
+  name: 沙拉酱，蓝纹奶酪或罗克福奶酪酱，商业生产，普通型
+  aliases:
+    - 蓝纹奶酪沙拉酱
+    - 蓝奶酪酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见，建议前往进口超市或会员制商店（如山姆会员店）选购。
+    - 也可通过跨境电商平台购买。

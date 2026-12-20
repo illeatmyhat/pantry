@@ -1,0 +1,39 @@
+fdc_id: 172706
+slug: cake-sponge-commercially-prepared
+description: Cake, sponge, commercially prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - sponge cake
+    - store-bought sponge cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section, often sold as individual slices, loaves, or
+      layered cakes.
+    - Can substitute with angel food cake or pound cake in most recipes.
+ja-JP:
+  name: ケーキ、スポンジ、市販品
+  aliases:
+    - スポンジケーキ
+    - 市販スポンジケーキ
+    - カステラ台
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスイーツ・洋菓子コーナーや製菓材料売り場で販売されています。
+    - ショートケーキの土台用として製菓コーナーに置かれていることも多いです。
+zh-CN:
+  name: 蛋糕，海绵蛋糕，商业预制
+  aliases:
+    - 海绵蛋糕
+    - 戚风蛋糕底
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 超市烘焙区通常有售，也可在蛋糕房或便利店找到。
+    - 可用戚风蛋糕或天使蛋糕代替。

@@ -1,0 +1,39 @@
+fdc_id: 167549
+slug: snacks-popcorn-oil-popped-microwave-regular-flavor-no-trans-fat
+description: Snacks, popcorn, oil-popped, microwave, regular flavor, no trans fat
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - microwave popcorn
+    - oil-popped microwave popcorn
+    - butter popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle alongside other microwave popcorn bags.
+    - Look for 'no trans fat' labeled varieties, which are now standard for most
+      brands.
+ja-JP:
+  name: スナック、ポップコーン、油でポップ、電子レンジ用、レギュラーフレーバー、トランス脂肪酸不使用
+  aliases:
+    - 電子レンジポップコーン
+    - マイクロウェーブポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入食品コーナーやスナック売り場で見つかることがあります。
+    - 国産の電子レンジ用ポップコーンも同様の売り場に並んでいます。
+zh-CN:
+  name: 零食，爆米花，油爆，微波炉型，原味，不含反式脂肪
+  aliases:
+    - 微波爆米花
+    - 微波炉爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市零食区可找到微波炉专用爆米花。
+    - 国产和进口品牌均有销售，口味多样。

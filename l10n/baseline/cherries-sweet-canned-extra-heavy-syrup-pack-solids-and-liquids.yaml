@@ -1,0 +1,38 @@
+fdc_id: 171720
+slug: cherries-sweet-canned-extra-heavy-syrup-pack-solids-and-liquids
+description: Cherries, sweet, canned, extra heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned cherries in heavy syrup
+    - cherries in extra heavy syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle alongside peaches and pears.
+    - Cherries in light syrup or juice pack can substitute if you reduce other
+      sugars in the recipe.
+ja-JP:
+  name: チェリー（甘味種）、缶詰、エクストラヘビーシロップ漬け、固形分および液汁含む
+  aliases:
+    - シロップ漬けチェリー缶
+    - 甘味チェリー缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで見つかります。
+    - ライトシロップ漬けで代用する場合は、レシピの砂糖量を調整してください。
+zh-CN:
+  name: 甜樱桃，罐装，超重糖浆，固体及液体
+  aliases:
+    - 糖水樱桃罐头
+    - 罐头甜樱桃
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头水果区可以找到。
+    - 若买不到超重糖浆款，可用轻糖浆版代替，适当减少食谱中的糖量。

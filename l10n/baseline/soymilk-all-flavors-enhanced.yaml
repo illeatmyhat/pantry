@@ -1,0 +1,40 @@
+fdc_id: 173765
+slug: soymilk-all-flavors-enhanced
+description: Soymilk (All flavors), enhanced
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy milk
+    - soymilk
+    - soy beverage
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy/alternative milk section; shelf-stable
+      versions are also in the natural foods or beverages aisle.
+    - "'Enhanced' refers to added vitamins and minerals — most commercial
+      soymilk sold in the US is fortified."
+ja-JP:
+  name: 豆乳（全フレーバー）、栄養強化
+  aliases:
+    - 豆乳
+    - 調整豆乳
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・豆乳コーナーで購入できます。栄養強化タイプはビタミン・ミネラルが添加されています。
+zh-CN:
+  name: 豆浆（所有口味），强化型
+  aliases:
+    - 豆浆
+    - 强化豆浆
+    - 营养豆浆
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 超市乳品区或豆制品区可以找到，冷藏和常温货架均有售。
+    - "'强化型'指添加了维生素和矿物质的豆浆，市面上大多数商业豆浆均属此类。"

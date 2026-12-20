@@ -1,0 +1,40 @@
+fdc_id: 174290
+slug: tofu-extra-firm-prepared-with-nigari
+description: Tofu, extra firm, prepared with nigari
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - extra firm tofu
+    - firm tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found refrigerated in the produce section near other tofu
+      varieties.
+    - Look for nigari (magnesium chloride) listed as a coagulant on the label
+      for authenticity.
+ja-JP:
+  name: 豆腐、超硬め、にがり使用
+  aliases:
+    - 木綿豆腐
+    - 硬豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐コーナーで「木綿豆腐」として販売されていることが多い。
+    - にがりを使用した昔ながらの製法のものを選ぶと風味が良い。
+zh-CN:
+  name: 豆腐，超硬，卤水点制
+  aliases:
+    - 老豆腐
+    - 北豆腐
+    - 卤水豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区或菜市场豆腐摊均可购买，通常标注为"北豆腐"或"老豆腐"。
+    - 卤水点制的豆腐质地较硬，适合煎、炒或红烧。

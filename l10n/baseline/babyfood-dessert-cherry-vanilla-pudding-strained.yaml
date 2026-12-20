@@ -1,0 +1,36 @@
+fdc_id: 170979
+slug: babyfood-dessert-cherry-vanilla-pudding-strained
+description: Babyfood, dessert, cherry vanilla pudding, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby cherry vanilla pudding
+    - strained baby dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Look in the baby food aisle among the jarred and pouch desserts.
+ja-JP:
+  name: ベビーフード、デザート、チェリーバニラプリン、裏ごし
+  aliases:
+    - ベビーフード デザート
+    - チェリーバニラプリン（離乳食）
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - この特定の味は入手しにくいため、果物系の離乳食デザートで代用できます。
+zh-CN:
+  name: 婴儿食品，甜点，樱桃香草布丁，过滤（细滤）
+  aliases:
+    - 婴儿樱桃香草布丁
+    - 宝宝甜点泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架查找。
+    - 此特定口味较难买到，可用果泥类婴儿甜点替代。

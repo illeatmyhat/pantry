@@ -1,0 +1,41 @@
+fdc_id: 170487
+slug: squash-summer-all-varieties-raw
+description: Squash, summer, all varieties, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - summer squash
+    - zucchini
+    - yellow squash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the fresh produce section; common varieties include zucchini,
+      yellow crookneck, and pattypan.
+    - All varieties are interchangeable in most recipes.
+ja-JP:
+  name: カボチャ（夏カボチャ）、全品種、生
+  aliases:
+    - ズッキーニ
+    - サマースクワッシュ
+    - 夏カボチャ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - ズッキーニは一般的なスーパーの野菜売り場で入手できます。
+    - その他の夏カボチャの品種は輸入食材店で見つかることがあります。
+zh-CN:
+  name: 夏南瓜，全品种，生
+  aliases:
+    - 夏南瓜
+    - 西葫芦
+    - 嫩南瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 西葫芦在各大超市蔬菜区均有销售，其他品种可在大型超市或进口超市找到。
+    - 各品种风味相近，烹饪中可互相替代。

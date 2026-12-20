@@ -1,0 +1,34 @@
+fdc_id: 171922
+slug: beverages-water-bottled-non-carbonated-evian
+description: Beverages, water, bottled, non-carbonated, EVIAN
+category: Beverages
+brand: EVIAN
+en-US:
+  aliases:
+    - bottled water
+    - Evian water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the water aisle alongside other bottled still waters.
+ja-JP:
+  name: 飲料、水、ボトル入り、非炭酸、エビアン
+  aliases:
+    - ミネラルウォーター
+    - エビアン
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料売り場のミネラルウォーターのコーナーにあります。
+zh-CN:
+  name: 饮料、水、瓶装、无气、依云
+  aliases:
+    - 瓶装水
+    - 依云矿泉水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在饮料区的瓶装水货架可以找到。

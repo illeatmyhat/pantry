@@ -1,0 +1,39 @@
+fdc_id: 167935
+slug: bread-pan-dulce-sweet-yeast-bread
+description: Bread, pan dulce, sweet yeast bread
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pan dulce
+    - sweet bread
+    - Mexican sweet bread
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Look in the bakery section or international aisle of larger supermarkets;
+      Mexican grocery stores carry the widest variety.
+    - Common varieties include conchas, cuernos, and polvorones.
+ja-JP:
+  name: パン・ドゥルセ（メキシコ風甘酵母パン）
+  aliases:
+    - パン・ドゥルセ
+    - メキシコの菓子パン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - メキシコ食材店や中南米系のスーパーマーケットで見つかることがあります。
+    - 一般的なスーパーでは取り扱いが少なく、輸入食品店やオンラインでも入手可能です。
+zh-CN:
+  name: 墨西哥甜酵母面包（Pan Dulce）
+  aliases:
+    - 墨西哥甜面包
+    - 潘杜尔赛
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在进口超市或拉丁美洲食品专卖店找到，部分跨境电商平台也有售。
+    - 国内菓子面包可作为口感上的替代品，但风味有所不同。

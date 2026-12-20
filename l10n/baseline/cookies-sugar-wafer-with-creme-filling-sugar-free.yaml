@@ -1,0 +1,39 @@
+fdc_id: 174970
+slug: cookies-sugar-wafer-with-creme-filling-sugar-free
+description: Cookies, sugar wafer, with creme filling, sugar free
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - sugar-free sugar wafers
+    - sugar-free wafer cookies
+    - creme-filled wafers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the snacks or cookies aisle near other sugar-free or
+      diabetic-friendly products.
+    - Regular sugar wafers can substitute if sugar content is not a concern.
+ja-JP:
+  name: クッキー、シュガーウエハース、クリームフィリング入り、シュガーフリー
+  aliases:
+    - シュガーフリーウエハース
+    - 砂糖不使用ウエハース
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーや健康食品コーナーで見かけることがあります。
+    - 見つからない場合はネット通販での購入が確実です。
+zh-CN:
+  name: 饼干，糖蛋卷威化，夹心奶油馅，无糖
+  aliases:
+    - 无糖威化饼干
+    - 无糖夹心威化
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市饼干零食区的无糖或健康食品货架上找到。
+    - 若无无糖版本，可用普通奶油夹心威化饼干代替。

@@ -1,0 +1,38 @@
+fdc_id: 168467
+slug: squash-summer-crookneck-and-straightneck-frozen-unprepared
+description: Squash, summer, crookneck and straightneck, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen yellow squash
+    - frozen crookneck squash
+    - frozen summer squash
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, often sold sliced in bags.
+    - Fresh crookneck squash is a common substitute in season.
+ja-JP:
+  name: スカッシュ（夏スカッシュ）、クルックネック・ストレートネック、冷凍、未調理
+  aliases:
+    - 冷凍サマースクワッシュ
+    - 冷凍黄色ズッキーニ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店や大型スーパーの冷凍野菜コーナーで見つかることがあります。
+    - 代替品としてズッキーニや黄色ズッキーニが使えます。
+zh-CN:
+  name: 夏南瓜，弯颈瓜和直颈瓜，冷冻，未烹制
+  aliases:
+    - 冷冻黄南瓜
+    - 冷冻夏南瓜
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内大型超市较少见，可在进口超市或会员店的冷冻蔬菜区寻找。
+    - 可用普通西葫芦代替。

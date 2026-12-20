@@ -1,0 +1,40 @@
+fdc_id: 168415
+slug: gourd-dishcloth-towelgourd-cooked-boiled-drained-without-salt
+description: Gourd, dishcloth (towelgourd), cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - luffa
+    - loofah squash
+    - Chinese okra
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find edible luffa (towel gourd) at Asian grocery stores, typically in the
+      produce section alongside other Asian vegetables.
+    - Young, tender gourds are used; zucchini can substitute in a pinch.
+ja-JP:
+  name: ヘチマ（トウガン類）、調理済み、茹でて水を切ったもの、塩なし
+  aliases:
+    - ヘチマ
+    - 糸瓜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - スーパーではあまり見かけず、沖縄料理店や八百屋・アジア系食材店で入手できることが多いです。
+    - 沖縄ではポピュラーな食材で、ナーベーラーとも呼ばれます。
+zh-CN:
+  name: 丝瓜，烹饪，水煮，沥干，不加盐
+  aliases:
+    - 丝瓜
+    - 胜瓜
+    - 毛瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在各大超市及农贸市场的蔬菜区均可购得，夏季为上市旺季。
+    - 选购时以表皮嫩绿、手感结实为佳，过老则口感变差。

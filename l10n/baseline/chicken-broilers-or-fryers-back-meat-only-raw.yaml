@@ -1,0 +1,38 @@
+fdc_id: 171073
+slug: chicken-broilers-or-fryers-back-meat-only-raw
+description: Chicken, broilers or fryers, back, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken backs
+    - chicken back meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Chicken backs are usually sold at butcher shops or for stock; ask the meat
+      counter.
+    - Boneless back meat is uncommon; substitute thigh meat for cooking.
+ja-JP:
+  name: 鶏肉、ブロイラー、背肉、赤身肉のみ、生
+  aliases:
+    - 鶏の背肉
+    - 鶏ガラの肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 背肉は精肉店や鶏肉専門店で扱うことが多く、出汁用に売られています。
+    - 入手しにくい場合はもも肉で代用できます。
+zh-CN:
+  name: 鸡肉，肉鸡或炸用鸡，鸡背，仅瘦肉，生
+  aliases:
+    - 鸡背肉
+    - 鸡架肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 鸡背常在菜市场或禽类专卖摊位售卖，多用于熬汤。
+    - 纯背肉不易买到，可用鸡腿肉替代。

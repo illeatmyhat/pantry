@@ -1,0 +1,38 @@
+fdc_id: 172326
+slug: infant-formula-abbott-nutrition-similac-advance-with-iron-liquid-concentrate-not-reconstituted
+description: Infant formula, ABBOTT NUTRITION, SIMILAC, ADVANCE, with iron,
+  liquid concentrate, not reconstituted
+category: Baby Foods
+brand: Similac
+en-US:
+  aliases:
+    - baby formula concentrate
+    - liquid infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside powdered formula and ready-to-feed
+      bottles.
+ja-JP:
+  name: 乳児用調製粉乳（液状濃縮タイプ）、アボットニュートリション、シミラック、アドバンス、鉄分強化、希釈前
+  aliases:
+    - 液体ミルク
+    - 乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この濃縮液状タイプは日本ではほとんど流通しておらず、輸入品として通販で入手するのが現実的。
+    - 国内では粉ミルクや国産の液体ミルクが一般的。
+zh-CN:
+  name: 婴儿配方奶，雅培营养，雅培（喜康宝），亲护，含铁，浓缩液态，未稀释
+  aliases:
+    - 液态浓缩婴儿配方奶
+    - 婴儿奶粉浓缩液
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 浓缩液态配方在中国零售很少见，通常通过跨境电商购买。
+    - 本地更常见的是配方奶粉和即饮型液态奶。

@@ -1,0 +1,39 @@
+fdc_id: 167521
+slug: pie-crust-cookie-type-chocolate-ready-crust
+description: Pie Crust, Cookie-type, Chocolate, Ready Crust
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate cookie pie crust
+    - Oreo-style pie crust
+    - chocolate crumb crust
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near pie fillings and other pre-made crusts.
+    - Often sold in a ready-to-fill foil pan; look for it near graham cracker
+      crusts.
+ja-JP:
+  name: パイクラスト、クッキータイプ、チョコレート、レディクラスト（使い捨て型付き）
+  aliases:
+    - チョコクッキークラスト
+    - チョコレートパイ台
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 国内では市販のチョコクッキーを砕いてバターで固めることで代用できます。
+zh-CN:
+  name: 派皮，饼干型，巧克力，即用派皮
+  aliases:
+    - 巧克力饼干派皮
+    - 巧克力碎饼派底
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在进口超市或大型会员店的烘焙原料区可以找到。
+    - 也可用巧克力奥利奥饼干碾碎加黄油自制替代。

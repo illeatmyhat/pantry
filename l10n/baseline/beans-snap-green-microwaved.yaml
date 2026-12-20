@@ -1,0 +1,39 @@
+fdc_id: 169965
+slug: beans-snap-green-microwaved
+description: Beans, snap, green, microwaved
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green beans
+    - string beans
+    - snap beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh green beans are in the produce section; frozen and canned versions
+      are also widely available.
+    - Microwaving is just a cooking method — buy fresh, frozen, or canned beans
+      and cook at home.
+ja-JP:
+  name: インゲン豆、さやごと、グリーン、電子レンジ調理
+  aliases:
+    - さやいんげん
+    - インゲン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮売り場で「さやいんげん」として通年購入できます。冷凍品も冷凍コーナーにあります。
+zh-CN:
+  name: 菜豆，嫩荚，绿色，微波炉烹制
+  aliases:
+    - 四季豆
+    - 芸豆
+    - 豆角
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 蔬菜区通常可找到新鲜四季豆，冷冻区也有速冻版本可选。

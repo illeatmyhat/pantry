@@ -1,0 +1,28 @@
+fdc_id: 175150
+slug: fish-sucker-white-raw
+description: Fish, sucker, white, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - white sucker
+    - sucker fish
+  errand: null
+  notes:
+    - White sucker is a freshwater fish rarely sold at retail; it's usually
+      caught by anglers.
+    - If buying any whitefish, look at a specialty seafood market.
+ja-JP:
+  name: 魚、サッカー（吸口魚）、ホワイトサッカー、生
+  aliases:
+    - サッカーフィッシュ
+  errand: null
+  notes:
+    - ホワイトサッカーは北米の淡水魚で、日本ではほぼ流通していません。
+zh-CN:
+  name: 鱼，亚口鱼（吸口鱼），白亚口鱼，生
+  aliases:
+    - 白吸口鱼
+  errand: null
+  notes:
+    - 白亚口鱼是北美淡水鱼，国内基本无零售供应。

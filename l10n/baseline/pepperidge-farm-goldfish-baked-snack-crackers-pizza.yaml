@@ -1,0 +1,32 @@
+fdc_id: 167596
+slug: pepperidge-farm-goldfish-baked-snack-crackers-pizza
+description: Pepperidge Farm, Goldfish, Baked Snack Crackers, Pizza
+category: Baked Products
+brand: Pepperidge Farm
+en-US:
+  aliases:
+    - Pizza Goldfish
+    - Goldfish crackers pizza flavor
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack cracker aisle alongside other Goldfish varieties.
+ja-JP:
+  name: ペパリッジファーム、ゴールドフィッシュ、焼きスナッククラッカー、ピザ味
+  aliases:
+    - ゴールドフィッシュ ピザ味
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。オンラインでも購入可能です。
+zh-CN:
+  name: Pepperidge Farm，金鱼饼干，烘焙零食饼干，披萨味
+  aliases:
+    - 金鱼饼干披萨味
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到，也可通过跨境电商购买。

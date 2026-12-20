@@ -1,0 +1,40 @@
+fdc_id: 175041
+slug: leavening-agents-cream-of-tartar
+description: Leavening agents, cream of tartar
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cream of tartar
+    - potassium bitartrate
+    - tartaric acid powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle alongside other dry leavening agents
+      like baking soda and powder.
+    - It can stabilize egg whites and acts as a leavening acid when paired with
+      baking soda.
+ja-JP:
+  name: 膨張剤、クリームオブタータ（酒石酸水素カリウム）
+  aliases:
+    - クリームオブタータ
+    - 酒石英
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓専門店や輸入食品店のベーキング材料コーナーで取り扱いがあります。
+    - ベーキングパウダーで代用できる場合がありますが、用途によって異なります。
+zh-CN:
+  name: 膨松剂、塔塔粉（酒石酸氢钾）
+  aliases:
+    - 塔塔粉
+    - 酒石酸氢钾
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在烘焙专业店或进口超市的烘焙材料区可以找到。
+    - 主要用于稳定蛋白和作为酸性膨松剂，与小苏打配合使用。

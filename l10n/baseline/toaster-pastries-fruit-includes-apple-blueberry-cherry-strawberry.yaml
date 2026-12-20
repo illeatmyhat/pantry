@@ -1,0 +1,40 @@
+fdc_id: 175035
+slug: toaster-pastries-fruit-includes-apple-blueberry-cherry-strawberry
+description: Toaster pastries, fruit (includes apple, blueberry, cherry, strawberry)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toaster pastries
+    - toaster strudel
+    - Pop-Tarts
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Usually shelved near sandwich bread or in the breakfast/cereal aisle.
+    - Many flavors available; look for fruit-filled varieties like apple,
+      blueberry, cherry, and strawberry.
+ja-JP:
+  name: トースター用パストリー、フルーツ入り（アップル、ブルーベリー、チェリー、ストロベリーを含む）
+  aliases:
+    - ポップタルト
+    - トースターパイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 日本ではポップタルトなど輸入品として販売されていることが多いです。
+zh-CN:
+  name: 烤面包机糕点，水果口味（包括苹果、蓝莓、樱桃、草莓）
+  aliases:
+    - 百事甜饼
+    - 水果夹心酥饼
+    - Pop-Tarts
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或大型会员制超市的进口食品区可以找到。
+    - 也可通过跨境电商平台购买。

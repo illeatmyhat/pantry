@@ -1,0 +1,39 @@
+fdc_id: 174909
+slug: bread-cornbread-dry-mix-prepared-with-2-percent-milk-80-percent-margarine-and-eggs
+description: Bread, cornbread, dry mix, prepared with 2% milk, 80% margarine, and eggs
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cornbread
+    - corn bread mix
+    - cornbread made with 2% milk
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find dry cornbread mix in the baking aisle; prepared cornbread is
+      available in the bakery section of most supermarkets.
+    - You can substitute whole milk or buttermilk for 2% milk and butter for
+      margarine.
+ja-JP:
+  name: パン、コーンブレッド、ドライミックス、2%牛乳・マーガリン80%・卵で調製したもの
+  aliases:
+    - コーンブレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップでコーンブレッドミックスが入手できます。
+    - 国内では一般的なスーパーでの取り扱いは少ないため、製菓材料店や輸入食品店をご利用ください。
+zh-CN:
+  name: 面包，玉米面包，干混合粉，用2%脱脂牛奶、80%人造黄油和鸡蛋制备
+  aliases:
+    - 玉米面包
+    - 玉米饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 玉米面包粉在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用普通全脂牛奶代替2%低脂牛奶，用黄油代替人造黄油。

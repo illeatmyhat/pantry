@@ -1,0 +1,39 @@
+fdc_id: 172203
+slug: egg-white-raw-frozen-pasteurized
+description: Egg, white, raw, frozen, pasteurized
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - frozen egg whites
+    - pasteurized egg whites
+    - liquid egg whites
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look in the dairy case near liquid eggs and egg substitutes.
+    - Can substitute fresh egg whites in most recipes; already pasteurized so
+      safe for no-cook uses.
+ja-JP:
+  name: 卵白・生・冷凍・殺菌済み
+  aliases:
+    - 冷凍卵白
+    - 液卵白
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの冷凍コーナーまたは乳卵コーナーで取り扱いがある場合があります。
+    - 見当たらない場合は業務用スーパーやオンラインショップで購入できます。
+zh-CN:
+  name: 蛋清・生・冷冻・巴氏杀菌
+  aliases:
+    - 冷冻蛋清
+    - 液态蛋白
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市的冷冻区或蛋品区可找到液态/冷冻蛋清产品。
+    - 已经过巴氏杀菌，可直接用于免加热烹饪场景，如制作慕斯或蛋白霜。

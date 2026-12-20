@@ -1,0 +1,36 @@
+fdc_id: 174791
+slug: snacks-vegetable-chips-hain-celestial-group-terra-chips
+description: Snacks, vegetable chips, HAIN CELESTIAL GROUP, TERRA CHIPS
+category: Snacks
+brand: Terra Chips
+en-US:
+  aliases:
+    - veggie chips
+    - Terra Chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chip aisle with other snack chips.
+ja-JP:
+  name: スナック、野菜チップス、HAIN CELESTIAL GROUP、TERRA CHIPS
+  aliases:
+    - 野菜チップス
+    - ベジタブルチップス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やカルディなどで見つかることがある。
+    - 一般的なスーパーでは野菜チップスの取り扱いは限られる。
+zh-CN:
+  name: 零食、蔬菜片、HAIN CELESTIAL GROUP、TERRA CHIPS
+  aliases:
+    - 蔬菜脆片
+    - 果蔬脆
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 进口品牌多在跨境电商或进口超市购买。
+    - 国产果蔬脆片在普通超市膨化食品区可作替代。

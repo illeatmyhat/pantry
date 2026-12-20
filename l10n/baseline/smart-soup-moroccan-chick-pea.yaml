@@ -1,0 +1,33 @@
+fdc_id: 171182
+slug: smart-soup-moroccan-chick-pea
+description: SMART SOUP, Moroccan Chick Pea
+category: Soups, Sauces, and Gravies
+brand: Smart Soup
+en-US:
+  aliases:
+    - Moroccan chickpea soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the soup aisle with shelf-stable cartons and cans.
+    - Often found alongside organic or natural soup brands.
+ja-JP:
+  name: スマートスープ、モロッコ風ひよこ豆
+  aliases:
+    - モロッコ風ひよこ豆スープ
+  errand:
+    store: online
+    section: canned
+  notes:
+    - 輸入食品店やオンラインで取り扱われることが多い。
+    - 一般的なスーパーでは入手しにくい。
+zh-CN:
+  name: 思玛特汤，摩洛哥风味鹰嘴豆
+  aliases:
+    - 摩洛哥鹰嘴豆汤
+  errand:
+    store: online
+    section: international
+  notes:
+    - 进口食品商店或跨境电商可购，普通超市少见。

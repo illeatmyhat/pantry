@@ -1,0 +1,42 @@
+fdc_id: 174276
+slug: soy-protein-isolate
+description: Soy protein isolate
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy protein isolate
+    - isolated soy protein
+    - soy protein powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the health/supplement or baking aisle; also sold at
+      vitamin and supplement stores.
+    - Can substitute with whey protein isolate or pea protein isolate in most
+      recipes.
+ja-JP:
+  name: 大豆タンパク質分離物
+  aliases:
+    - 大豆プロテインアイソレート
+    - 分離大豆タンパク
+    - ソイプロテイン
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - スポーツ用品店や自然食品店、輸入食品店で取り扱いがあります。
+    - ホエイプロテインやエンドウ豆プロテインで代用できます。
+zh-CN:
+  name: 分离大豆蛋白
+  aliases:
+    - 大豆分离蛋白
+    - 大豆蛋白粉
+    - 分离豆蛋白
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在大型超市的营养保健品区或粮油区可以找到。
+    - 可用豌豆蛋白或乳清蛋白代替。

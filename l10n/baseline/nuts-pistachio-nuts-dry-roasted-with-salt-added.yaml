@@ -1,0 +1,37 @@
+fdc_id: 169426
+slug: nuts-pistachio-nuts-dry-roasted-with-salt-added
+description: Nuts, pistachio nuts, dry roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - salted pistachios
+    - dry roasted pistachios
+    - roasted and salted pistachios
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle, often sold in resealable bags or canisters
+      alongside other roasted nuts.
+    - Also available in bulk bins at some grocery and natural food stores.
+ja-JP:
+  name: ピスタチオ、ドライロースト、塩味
+  aliases:
+    - 塩ピスタチオ
+    - ローストピスタチオ（塩味）
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ナッツ売り場で袋入りが手に入ります。
+zh-CN:
+  name: 开心果，干烤，加盐
+  aliases:
+    - 盐焗开心果
+    - 烤开心果（咸味）
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专区可购买到袋装盐焗开心果。

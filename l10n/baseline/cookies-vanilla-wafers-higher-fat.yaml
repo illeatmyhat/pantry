@@ -1,0 +1,40 @@
+fdc_id: 174974
+slug: cookies-vanilla-wafers-higher-fat
+description: Cookies, vanilla wafers, higher fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - vanilla wafers
+    - vanilla cookies
+    - Nilla wafers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of most supermarkets.
+    - Look for varieties labeled 'higher fat' or 'original' to distinguish from
+      reduced-fat versions.
+ja-JP:
+  name: クッキー、バニラウエハース、高脂肪
+  aliases:
+    - バニラウエハース
+    - バニラクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキーコーナーで見つかります。
+    - 輸入菓子コーナーに置いてある場合もあります。
+zh-CN:
+  name: 饼干，香草威化饼，高脂肪
+  aliases:
+    - 香草威化饼
+    - 香草小圆饼
+    - 香草薄脆饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可找到此类产品。
+    - 注意区分普通脂肪含量与低脂版本。

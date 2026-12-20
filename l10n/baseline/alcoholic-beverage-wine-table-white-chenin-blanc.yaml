@@ -1,0 +1,39 @@
+fdc_id: 173195
+slug: alcoholic-beverage-wine-table-white-chenin-blanc
+description: Alcoholic beverage, wine, table, white, Chenin Blanc
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Chenin Blanc
+    - white wine
+    - dry white wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets; look for bottles labeled
+      Chenin Blanc or Vouvray (a French regional style).
+    - Can substitute with Pinot Gris or an off-dry Riesling in recipes.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、白、シュナン・ブラン
+  aliases:
+    - シュナン・ブラン
+    - 白ワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーのワイン売り場で取り扱いがあります。フランス産のヴーヴレ（Vouvray）も同品種です。
+    - 代替品としてピノ・グリやリースリングが使えます。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、白葡萄酒、白诗南
+  aliases:
+    - 白诗南
+    - 白葡萄酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市的葡萄酒区通常有售，进口超市或会员制仓储店选择更丰富。
+    - 烹饪时可用长相思或雷司令白葡萄酒代替。

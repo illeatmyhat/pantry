@@ -1,0 +1,39 @@
+fdc_id: 169553
+slug: beef-chuck-clod-roast-separable-lean-only-trimmed-to-0-fat-choice-cooked-roasted
+description: Beef, chuck, clod roast, separable lean only, trimmed to 0" fat,
+  choice, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - chuck roast
+    - beef shoulder roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the beef section; ask the butcher for chuck clod or shoulder
+      roast.
+    - Trim fat at home if you want lean only.
+ja-JP:
+  name: 牛肉、肩肉（クロッド）、ロースト用、赤身のみ、脂肪0インチにトリミング、チョイス等級、加熱・ロースト
+  aliases:
+    - 牛肩肉
+    - ビーフロースト用肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で牛肩肉（ロースト用ブロック）を購入できます。
+    - 赤身のみが欲しい場合は家庭で脂肪を取り除いてください。
+zh-CN:
+  name: 牛肉、前肩肉（牛肩胛）、烤肉用、仅瘦肉、修去全部脂肪、Choice级、烹制、烤制
+  aliases:
+    - 牛肩肉
+    - 牛前肩肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区购买生的牛肩肉块。
+    - 想要纯瘦肉可在家自行修去脂肪。

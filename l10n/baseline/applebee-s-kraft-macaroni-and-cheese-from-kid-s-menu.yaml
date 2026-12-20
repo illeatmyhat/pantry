@@ -1,0 +1,32 @@
+fdc_id: 169010
+slug: applebee-s-kraft-macaroni-and-cheese-from-kid-s-menu
+description: APPLEBEE'S, KRAFT, Macaroni & Cheese, from kid's menu
+category: Restaurant Foods
+brand: APPLEBEE'S
+en-US:
+  aliases:
+    - mac and cheese
+    - kids mac and cheese
+  errand: null
+  notes:
+    - This is a restaurant kids' menu item from Applebee's, not sold at retail.
+    - For a similar product at home, look for boxed macaroni and cheese in the
+      pasta aisle.
+ja-JP:
+  name: アップルビーズ、クラフト、マカロニ＆チーズ、キッズメニュー
+  aliases:
+    - マカロニチーズ
+    - マック＆チーズ
+  errand: null
+  notes:
+    - これはアップルビーズのキッズメニュー料理で、店頭では販売されていません。
+    - 家庭で作るなら箱入りのマカロニ＆チーズが代替になります。
+zh-CN:
+  name: Applebee's（餐厅）、卡夫、芝士通心粉、儿童菜单
+  aliases:
+    - 芝士通心粉
+    - 奶酪通心粉
+  errand: null
+  notes:
+    - 这是Applebee's餐厅儿童菜单的菜品，零售渠道不出售。
+    - 若想在家制作，可购买盒装芝士通心粉作为替代。

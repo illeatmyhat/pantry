@@ -1,0 +1,36 @@
+fdc_id: 172230
+slug: ice-cream-sandwich-vanilla-light-no-sugar-added
+description: Ice cream sandwich, vanilla, light, no sugar added
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - vanilla ice cream sandwich
+    - no sugar added ice cream sandwich
+    - light ice cream sandwich
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen novelties or diet/light ice cream section.
+    - Often shelved near other low-calorie frozen desserts and sugar-free treats.
+ja-JP:
+  name: アイスクリームサンドイッチ、バニラ、ライト、砂糖不使用
+  aliases:
+    - アイスクリームサンド（バニラ・砂糖不使用）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では砂糖不使用のアイスクリームサンドは流通が少ないため、通販も選択肢になります。
+zh-CN:
+  name: 冰淇淋三明治，香草味，低脂，无糖
+  aliases:
+    - 无糖香草冰淇淋夹心饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内大型超市冷冻柜偶有进口低糖冰淇淋三明治，山姆会员店或进口超市可能有售。
+    - 也可通过跨境电商平台购买。

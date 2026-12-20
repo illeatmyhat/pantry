@@ -1,0 +1,41 @@
+fdc_id: 172631
+slug: lamb-new-zealand-imported-flap-boneless-separable-lean-and-fat-raw
+description: Lamb, New Zealand, imported, flap, boneless, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb flap
+    - lamb breast
+    - lamb riblets
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported New Zealand lamb is sold at well-stocked supermarkets or butcher
+      shops; lamb flap is often labeled as breast or riblets.
+    - If unavailable, ask the butcher to cut lamb breast or use lamb ribs.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、フラップ（バラ肉）、骨なし、赤身と脂身、生
+  aliases:
+    - ラムバラ
+    - ラムフラップ
+    - ラム肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ニュージーランド産ラムは輸入食材店や大型スーパーの精肉コーナーで扱われることが多い。
+    - 入手しづらい場合はラムのバラ肉やリブで代用できる。
+zh-CN:
+  name: 羊肉，新西兰，进口，腹肉（肋腩），去骨，瘦肉带肥肉，生
+  aliases:
+    - 羊腩
+    - 羊腹肉
+    - 羊肋腩
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉多见于大型超市或进口生鲜区的冷冻/冷藏羊肉区。
+    - 买不到腹肉时可用羊肋排或羊腩代替。

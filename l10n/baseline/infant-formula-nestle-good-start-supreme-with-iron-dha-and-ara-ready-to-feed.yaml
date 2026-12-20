@@ -1,0 +1,39 @@
+fdc_id: 171385
+slug: infant-formula-nestle-good-start-supreme-with-iron-dha-and-ara-ready-to-feed
+description: Infant formula, NESTLE, GOOD START SUPREME, with iron, DHA and ARA,
+  ready-to-feed
+category: Baby Foods
+brand: NESTLE
+en-US:
+  aliases:
+    - baby formula
+    - ready-to-feed infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside diapers and baby food.
+    - Ready-to-feed comes in cans or bottles; powdered versions are cheaper per
+      serving.
+ja-JP:
+  name: 乳児用調製乳、ネスレ、グッドスタート シュプリーム、鉄分・DHA・ARA配合、そのまま飲めるタイプ
+  aliases:
+    - 液体ミルク
+    - 乳児用ミルク
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場で入手できます。
+    - 日本では粉ミルクが主流ですが、液体ミルク（そのまま飲めるタイプ）も販売されています。
+zh-CN:
+  name: 婴儿配方奶，雀巢，超级能恩，含铁、DHA和ARA，即食型
+  aliases:
+    - 液态婴儿配方奶
+    - 即饮奶粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区可找到。
+    - 国内多为罐装奶粉，即饮液态奶可在进口超市或线上购买。

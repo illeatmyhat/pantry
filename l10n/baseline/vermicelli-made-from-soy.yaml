@@ -1,0 +1,39 @@
+fdc_id: 169884
+slug: vermicelli-made-from-soy
+description: Vermicelli, made from soy
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy vermicelli
+    - soybean noodles
+    - soy bean threads
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Look in the Asian foods aisle or international section of most
+      supermarkets.
+    - Glass noodles made from mung bean starch are a common substitute.
+ja-JP:
+  name: バーミセリ（大豆製）
+  aliases:
+    - 大豆春雨
+    - ソイビーフン
+  errand:
+    store: primary
+    section: international
+  notes:
+    - スーパーの輸入食品コーナーや製菓・乾物コーナーで取り扱いがある場合があります。
+    - 一般的な緑豆春雨で代用可能です。
+zh-CN:
+  name: 粉丝，大豆制
+  aliases:
+    - 大豆粉丝
+    - 黄豆粉丝
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 可在超市粮油干货区或豆制品区找到。
+    - 绿豆粉丝更为常见，可作为替代品。

@@ -1,0 +1,28 @@
+fdc_id: 169033
+slug: restaurant-italian-spaghetti-with-pomodoro-sauce-no-meat
+description: Restaurant, Italian, spaghetti with pomodoro sauce (no meat)
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - spaghetti pomodoro
+    - spaghetti with tomato sauce
+  errand: null
+  notes:
+    - This is a restaurant menu item, not a retail product.
+ja-JP:
+  name: レストラン、イタリア料理、スパゲッティ ポモドーロソース（肉なし）
+  aliases:
+    - スパゲッティ ポモドーロ
+    - トマトソースのスパゲッティ
+  errand: null
+  notes:
+    - レストランのメニュー品であり、小売販売はされていません。
+zh-CN:
+  name: 餐厅，意大利菜，番茄酱意大利面（无肉）
+  aliases:
+    - 番茄意面
+    - 波莫多罗意面
+  errand: null
+  notes:
+    - 这是餐厅菜品，并非零售商品。

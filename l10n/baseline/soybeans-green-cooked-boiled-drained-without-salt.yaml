@@ -1,0 +1,41 @@
+fdc_id: 169283
+slug: soybeans-green-cooked-boiled-drained-without-salt
+description: Soybeans, green, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - edamame
+    - boiled edamame
+    - green soybeans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh or frozen edamame in the produce or frozen section; shelled or
+      in-pod varieties are widely available.
+    - Frozen edamame is a convenient shelf-stable substitute with nearly
+      identical nutrition.
+ja-JP:
+  name: 大豆（枝豆）、緑、茹で、湯切り、塩なし
+  aliases:
+    - 枝豆
+    - ゆで枝豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーや冷凍食品コーナーで年中手に入ります。
+    - 冷凍枝豆は塩なしのものも多く、代替として便利です。
+zh-CN:
+  name: 大豆（毛豆），绿色，煮熟，沥水，不加盐
+  aliases:
+    - 毛豆
+    - 煮毛豆
+    - 青豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区或冷冻区均可购买，新鲜带荚毛豆和速冻毛豆均有售。
+    - 速冻毛豆全年供应稳定，是新鲜毛豆的方便替代品。

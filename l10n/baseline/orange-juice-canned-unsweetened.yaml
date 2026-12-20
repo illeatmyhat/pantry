@@ -1,0 +1,38 @@
+fdc_id: 169099
+slug: orange-juice-canned-unsweetened
+description: Orange juice, canned, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned orange juice
+    - orange juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the canned or bottled juice aisle; shelf-stable and sold without
+      added sugar.
+    - Fresh or refrigerated OJ can substitute if you don't need shelf stability.
+ja-JP:
+  name: オレンジジュース、缶詰、無糖
+  aliases:
+    - 缶入りオレンジジュース
+    - オレンジジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料コーナーの果汁ジュース棚に置かれていることが多い。
+    - 砂糖不使用の紙パック入りオレンジジュースでも代用できる。
+zh-CN:
+  name: 橙汁，罐装，无糖
+  aliases:
+    - 罐装橙汁
+    - 橙汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁货架上可以找到罐装或利乐包装的无糖橙汁。
+    - 冷藏鲜榨橙汁可作为替代品，但保质期较短。

@@ -1,0 +1,39 @@
+fdc_id: 174086
+slug: pancakes-plain-reduced-fat
+description: Pancakes, plain, reduced fat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat pancakes
+    - low-fat pancakes
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen breakfast section for reduced-fat pancake options, or
+      use a low-fat pancake mix from the baking aisle.
+    - Regular pancake mix prepared with skim milk and no added fat is a common
+      substitute.
+ja-JP:
+  name: パンケーキ、プレーン、低脂肪
+  aliases:
+    - 低脂肪パンケーキ
+    - ヘルシーパンケーキ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーで冷凍パンケーキとして販売されていることがあります。
+    - ホットケーキミックスを使い、油脂を減らして作ることもできます。
+zh-CN:
+  name: 煎饼，原味，低脂
+  aliases:
+    - 低脂松饼
+    - 低脂薄煎饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在冷冻食品区找到速冻低脂煎饼，或在烘焙区选购低脂松饼粉自制。
+    - 用脱脂牛奶和少量油脂制作的普通松饼粉是常见替代品。

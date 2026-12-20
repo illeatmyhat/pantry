@@ -1,0 +1,39 @@
+fdc_id: 168195
+slug: clementines-raw
+description: Clementines, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - clementines
+    - cuties
+    - mandarins
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Sold loose or in small net bags in the citrus section, especially popular
+      in winter months.
+    - Tangerines or mandarin oranges can be substituted if unavailable.
+ja-JP:
+  name: クレメンタイン、生
+  aliases:
+    - クレメンタイン
+    - みかん類
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やデパ地下の果物売り場で見つかることがあります。
+    - 国産のみかんや温州みかんで代用できます。
+zh-CN:
+  name: 克莱门氏小柑橘，鲜
+  aliases:
+    - 克莱门汀
+    - 小蜜橘
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 一般超市较少见，可在进口超市或大型商超的进口水果区寻找。
+    - 普通砂糖橘或蜜橘可作为替代品。

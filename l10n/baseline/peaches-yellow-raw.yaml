@@ -1,0 +1,42 @@
+fdc_id: 169928
+slug: peaches-yellow-raw
+description: Peaches, yellow, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - yellow peaches
+    - fresh peaches
+    - peaches
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in the produce section during summer months; look for freestone
+      or clingstone varieties.
+    - Out of season, canned or frozen peaches are widely available as
+      substitutes.
+ja-JP:
+  name: モモ、黄桃、生
+  aliases:
+    - 黄桃
+    - もも
+    - ピーチ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏季にスーパーの青果コーナーで購入できます。
+    - 旬以外の時期は缶詰の黄桃が代替として利用できます。
+zh-CN:
+  name: 桃子，黄桃，新鲜
+  aliases:
+    - 黄桃
+    - 水蜜桃
+    - 鲜桃
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 夏季在超市水果区可购买到新鲜黄桃。
+    - 非应季时可用罐装黄桃或冷冻黄桃代替。

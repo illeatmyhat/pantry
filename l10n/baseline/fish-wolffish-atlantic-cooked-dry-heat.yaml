@@ -1,0 +1,37 @@
+fdc_id: 174247
+slug: fish-wolffish-atlantic-cooked-dry-heat
+description: Fish, wolffish, Atlantic, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - wolffish
+    - ocean catfish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold as ocean catfish or wolffish at fish counters; not in every
+      supermarket.
+    - Cod or other firm white fish make easy substitutes.
+ja-JP:
+  name: 魚、オオカミウオ（大西洋産）、調理済み、乾熱
+  aliases:
+    - オオカミウオ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 流通が少なく、鮮魚専門店や通販が現実的です。
+    - タラなど身のしまった白身魚で代用できます。
+zh-CN:
+  name: 鱼，狼鱼，大西洋，烹制，干热
+  aliases:
+    - 狼鱼
+    - 狼鳗
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内零售较少见，多通过进口生鲜或电商购买。
+    - 可用鳕鱼等结实的白肉鱼替代。

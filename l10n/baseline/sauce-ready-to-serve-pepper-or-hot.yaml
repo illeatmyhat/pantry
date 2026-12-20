@@ -1,0 +1,41 @@
+fdc_id: 174527
+slug: sauce-ready-to-serve-pepper-or-hot
+description: Sauce, ready-to-serve, pepper or hot
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - hot sauce
+    - pepper sauce
+    - hot pepper sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside ketchup and mustard.
+    - Widely available in many styles including Louisiana-style, vinegar-based,
+      and chili-based varieties.
+ja-JP:
+  name: ソース、そのまま使用可能、ペッパーまたはホット
+  aliases:
+    - ホットソース
+    - タバスコ系ソース
+    - 唐辛子ソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 輸入食材コーナーや調味料コーナーで見つかることが多いです。
+    - 国産の一味唐辛子ベースの調味料で代用できる場合もあります。
+zh-CN:
+  name: 酱料，即食，辣椒或辣味
+  aliases:
+    - 辣椒酱
+    - 辣酱
+    - 辣味调味汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可轻松找到各种辣椒酱产品。
+    - 常见品类包括墨西哥风味辣酱、东南亚甜辣酱等多种口味。

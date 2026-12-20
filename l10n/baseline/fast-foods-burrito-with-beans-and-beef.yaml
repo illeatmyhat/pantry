@@ -1,0 +1,26 @@
+fdc_id: 173277
+slug: fast-foods-burrito-with-beans-and-beef
+description: Fast foods, burrito, with beans and beef
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - bean and beef burrito
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+    - Frozen bean-and-beef burritos sold in stores are a different USDA entry.
+ja-JP:
+  name: ファストフード、ブリトー、豆と牛肉入り
+  aliases:
+    - ビーフ＆ビーンズブリトー
+  errand: null
+  notes:
+    - これはファストフード店のメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 快餐，墨西哥卷饼，含豆和牛肉
+  aliases:
+    - 豆牛肉卷饼
+  errand: null
+  notes:
+    - 这是快餐店菜品，零售店不出售。

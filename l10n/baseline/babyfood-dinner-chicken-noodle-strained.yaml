@@ -1,0 +1,35 @@
+fdc_id: 172263
+slug: babyfood-dinner-chicken-noodle-strained
+description: Babyfood, dinner, chicken noodle, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food chicken noodle dinner
+    - strained chicken noodle baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、ディナー、チキンヌードル、裏ごし
+  aliases:
+    - ベビーフード チキンヌードル
+    - 離乳食 チキンヌードル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、正餐、鸡肉面条、滤泥
+  aliases:
+    - 婴儿鸡肉面条泥
+    - 宝宝辅食 鸡肉面
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架查找。
+    - 进口品牌可在跨境电商购买。

@@ -1,0 +1,38 @@
+fdc_id: 169206
+slug: asparagus-canned-regular-pack-solids-and-liquids
+description: Asparagus, canned, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned asparagus
+    - asparagus in a can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetables aisle alongside other canned greens.
+    - A decent stand-in when fresh or frozen asparagus is unavailable, though
+      texture will be softer.
+ja-JP:
+  name: アスパラガス、缶詰、レギュラーパック、固形分と液汁込み
+  aliases:
+    - アスパラガス缶詰
+    - 缶入りアスパラガス
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーの野菜缶詰売り場に並んでいます。
+    - 生や冷凍のアスパラガスが手に入らない場合の代替品として使えますが、食感は柔らかくなります。
+zh-CN:
+  name: 芦笋，罐装，普通装，固形物及液体
+  aliases:
+    - 罐装芦笋
+    - 芦笋罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的蔬菜罐头货架上可以找到。
+    - 口感较软，新鲜或冷冻芦笋不易获取时可作为替代品。

@@ -1,0 +1,34 @@
+fdc_id: 167720
+slug: babyfood-meat-beef-with-vegetables-toddler
+description: Babyfood, meat, beef with vegetables, toddler
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - beef and vegetables baby food
+    - toddler beef dinner
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch toddler meals.
+ja-JP:
+  name: ベビーフード、肉類、牛肉と野菜、幼児用
+  aliases:
+    - ベビーフード 牛肉と野菜
+    - 幼児用ごはん
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場のレトルト離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、肉类、牛肉配蔬菜、幼儿用
+  aliases:
+    - 牛肉蔬菜泥
+    - 幼儿辅食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装或袋装辅食处可以找到。

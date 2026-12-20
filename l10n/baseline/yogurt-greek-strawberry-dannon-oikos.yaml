@@ -1,0 +1,35 @@
+fdc_id: 171297
+slug: yogurt-greek-strawberry-dannon-oikos
+description: Yogurt, Greek, strawberry, DANNON OIKOS
+category: Dairy and Egg Products
+brand: DANNON OIKOS
+en-US:
+  aliases:
+    - strawberry Greek yogurt
+    - Oikos strawberry
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated yogurt aisle alongside other Greek yogurts.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、ストロベリー、ダノン オイコス
+  aliases:
+    - ギリシャヨーグルト ストロベリー
+    - オイコス いちご
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - チルドのヨーグルト売り場にあります。
+    - ダノンのオイコスは輸入品扱いの店もあるため、国産ギリシャヨーグルトで代用可。
+zh-CN:
+  name: 酸奶，希腊式，草莓味，达能 OIKOS
+  aliases:
+    - 草莓希腊酸奶
+    - 希腊式酸奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 在进口超市的冷藏酸奶区可找到，普通超市可用国产希腊式酸奶替代。

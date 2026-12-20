@@ -1,0 +1,39 @@
+fdc_id: 169602
+slug: flan-caramel-custard-dry-mix
+description: Flan, caramel custard, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - flan mix
+    - caramel custard mix
+    - flan powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle near other pudding and gelatin dry mixes.
+    - Goya and similar brands are also commonly found in the international or
+      Hispanic foods aisle.
+ja-JP:
+  name: フラン（カラメルカスタード）、粉末ミックス
+  aliases:
+    - フランミックス
+    - カスタードプリンの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やラテン系食品を扱うスーパーのインターナショナルコーナーで見つかることがあります。
+    - 日本では粉末プリンミックスで代用できる場合があります。
+zh-CN:
+  name: 焦糖布丁（法兰）粉状预混料
+  aliases:
+    - 布丁粉
+    - 焦糖布丁预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 在烘焙原料区可以找到布丁预拌粉类产品。
+    - 进口超市或电商平台上也有西班牙风味焦糖布丁粉出售。

@@ -1,0 +1,41 @@
+fdc_id: 167936
+slug: keikitos-muffins-latino-bakery-item
+description: Keikitos (muffins), Latino bakery item
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - keikitos
+    - Latino muffins
+    - mini muffins
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - Look for keikitos at Latin bakeries or Hispanic grocery stores, often sold
+      by the piece or in small bags.
+    - Standard American muffins are a common substitute if keikitos are
+      unavailable.
+ja-JP:
+  name: ケイキトス（マフィン）、ラテン系ベーカリー商品
+  aliases:
+    - ケイキトス
+    - ラテン系マフィン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の食材店や輸入食品店で取り扱いがある場合があります。
+    - 見つからない場合は一般的なマフィンで代用できます。
+zh-CN:
+  name: 凯基托斯（松饼），拉丁美洲烘焙食品
+  aliases:
+    - 凯基托斯
+    - 拉丁松饼
+    - 迷你松饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在拉丁美洲食品专卖店或进口超市的烘焙区找到。
+    - 普通松饼可作为替代品。

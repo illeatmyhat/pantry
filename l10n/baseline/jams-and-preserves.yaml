@@ -1,0 +1,41 @@
+fdc_id: 169641
+slug: jams-and-preserves
+description: Jams and preserves
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - jam
+    - fruit preserves
+    - fruit jam
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or breakfast aisle near peanut butter and honey.
+    - Many varieties available; look for fruit-forward options with minimal
+      additives.
+ja-JP:
+  name: ジャム・プリザーブ類
+  aliases:
+    - ジャム
+    - フルーツジャム
+    - プリザーブ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - スーパーのジャム・シリアルコーナーで販売されています。
+    - いちご、ブルーベリー、マーマレードなど多種類が揃っています。
+zh-CN:
+  name: 果酱与蜜饯
+  aliases:
+    - 果酱
+    - 水果酱
+    - 蜜饯
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 一般超市的调味品区或早餐食品区均有销售。
+    - 常见草莓、蓝莓、桃子等多种口味可供选择。

@@ -1,0 +1,32 @@
+fdc_id: 169043
+slug: babyfood-juice-orange-carrot
+description: Babyfood, juice, orange-carrot
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby orange carrot juice
+    - infant orange-carrot juice
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with other infant juices and purees.
+ja-JP:
+  name: ベビーフード、ジュース、オレンジ・キャロット
+  aliases:
+    - ベビー用オレンジにんじんジュース
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場にあります。日本では乳児用ジュースの取り扱いが少なく、見つからない場合は通販を利用してください。
+zh-CN:
+  name: 婴儿食品、果汁、橙子-胡萝卜
+  aliases:
+    - 婴儿橙子胡萝卜汁
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在婴儿食品区货架查找；国内此类婴儿果汁种类较少，可在母婴电商上购买。

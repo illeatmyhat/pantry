@@ -1,0 +1,25 @@
+fdc_id: 172064
+slug: mcdonald-s-big-breakfast
+description: McDONALD'S, BIG BREAKFAST
+category: Fast Foods
+brand: McDONALD'S
+en-US:
+  aliases:
+    - Big Breakfast
+  errand: null
+  notes:
+    - This is a McDonald's restaurant menu item and is not sold at retail.
+ja-JP:
+  name: マクドナルド、ビッグブレックファスト
+  aliases:
+    - ビッグブレックファスト
+  errand: null
+  notes:
+    - マクドナルドの店舗で提供されるメニューであり、小売販売はされていません。
+zh-CN:
+  name: 麦当劳，丰盛早餐
+  aliases:
+    - 麦当劳丰盛早餐
+  errand: null
+  notes:
+    - 这是麦当劳餐厅的菜单餐品，零售店不出售。

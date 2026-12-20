@@ -1,0 +1,38 @@
+fdc_id: 172779
+slug: pie-blueberry-prepared-from-recipe
+description: Pie, blueberry, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - blueberry pie
+    - homemade blueberry pie
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find fresh-baked blueberry pie in the bakery section, or frozen versions
+      in the frozen aisle.
+    - Canned blueberry pie filling is available year-round if baking from
+      scratch.
+ja-JP:
+  name: パイ、ブルーベリー、レシピから手作り
+  aliases:
+    - ブルーベリーパイ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 製菓材料売り場でブルーベリー缶詰やパイシートを入手できます。
+    - 焼きたてのブルーベリーパイはベーカリーや洋菓子店で販売されていることもあります。
+zh-CN:
+  name: 派，蓝莓，按食谱自制
+  aliases:
+    - 蓝莓派
+    - 蓝莓馅饼
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或西点柜台可能有售蓝莓派。
+    - 也可在烘焙原料区购买蓝莓果馅和派皮原料自行制作。

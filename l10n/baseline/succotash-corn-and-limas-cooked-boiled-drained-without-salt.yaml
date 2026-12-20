@@ -1,0 +1,35 @@
+fdc_id: 168477
+slug: succotash-corn-and-limas-cooked-boiled-drained-without-salt
+description: Succotash, (corn and limas), cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - succotash
+    - corn and lima bean succotash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh or frozen corn and lima beans are sold at most supermarkets; cook
+      and combine them yourself. Canned succotash is also available in the
+      canned vegetables aisle.
+ja-JP:
+  name: サコタッシュ（コーンとライマビーン）、加熱済み、茹で、水切り、食塩不使用
+  aliases:
+    - コーンとライマビーンの煮物
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインでライマビーン（バター豆）を入手できます。冷凍コーンと乾燥インゲン豆で代用することも可能です。
+zh-CN:
+  name: 玉米利马豆杂烩（玉米和利马豆），熟制，煮沸，沥干，不加盐
+  aliases:
+    - 玉米杂烩
+    - 玉米利马豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 玉米易得，利马豆（奶油豆）可在大型超市干货区或进口超市找到。也可用新鲜或冷冻蚕豆代替利马豆。

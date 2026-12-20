@@ -1,0 +1,40 @@
+fdc_id: 170004
+slug: onions-yellow-sauteed
+description: Onions, yellow, sauteed
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sautéed onions
+    - caramelized onions
+    - cooked onions
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh yellow onions in the produce section and sauté at home; pre-made
+      sautéed onions are sometimes found in the deli or frozen section.
+    - No substitute needed — yellow onions are widely available year-round.
+ja-JP:
+  name: 玉ねぎ、黄玉ねぎ、ソテー
+  aliases:
+    - 炒め玉ねぎ
+    - ソテーオニオン
+    - 飴色玉ねぎ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の黄玉ねぎは野菜売り場で通年入手できます。ソテー済みの商品は冷凍や惣菜コーナーで見かけることもあります。
+zh-CN:
+  name: 洋葱，黄洋葱，炒制
+  aliases:
+    - 炒洋葱
+    - 煸洋葱
+    - 黄洋葱
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜黄洋葱在蔬菜区常年有售，买回家自行翻炒即可。
+    - 部分超市冷冻区或熟食区偶有售卖炒制洋葱成品。

@@ -1,0 +1,40 @@
+fdc_id: 170930
+slug: spices-parsley-dried
+description: Spices, parsley, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried parsley
+    - parsley flakes
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, usually near other dried herbs like basil and
+      oregano.
+    - Fresh parsley can substitute; use about three times the amount called for
+      in most recipes.
+ja-JP:
+  name: スパイス、パセリ、乾燥
+  aliases:
+    - 乾燥パセリ
+    - パセリフレーク
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スパイスコーナーで入手できます。
+    - 生パセリで代用する場合は、乾燥パセリの約3倍量を使用してください。
+zh-CN:
+  name: 香辛料，欧芹，干燥
+  aliases:
+    - 干欧芹
+    - 干香芹
+    - 欧芹碎
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品或香料区找到。
+    - 可用新鲜欧芹代替，用量约为干欧芹的3倍。

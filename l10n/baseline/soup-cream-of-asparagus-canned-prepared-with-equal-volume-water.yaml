@@ -1,0 +1,39 @@
+fdc_id: 174549
+slug: soup-cream-of-asparagus-canned-prepared-with-equal-volume-water
+description: Soup, cream of asparagus, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of asparagus soup
+    - canned asparagus soup
+    - asparagus cream soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soups aisle; less common than cream of mushroom or
+      tomato, but most major supermarkets carry at least one brand.
+    - Cream of celery or cream of mushroom can substitute in recipes if
+      unavailable.
+ja-JP:
+  name: スープ、アスパラガスのクリームスープ、缶詰、同量の水で希釈調理済み
+  aliases:
+    - アスパラガスのクリームスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。国内では同種の缶詰スープは一般的でないため、見つけにくい場合があります。
+    - コーンクリームスープ缶やキノコのクリームスープ缶で代用できます。
+zh-CN:
+  name: 汤，芦笋奶油汤，罐装，加等量水调制
+  aliases:
+    - 芦笋奶油浓汤罐头
+    - 奶油芦笋汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类西式奶油浓汤罐头在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 如找不到，可用自制白酱加芦笋泥替代。

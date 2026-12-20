@@ -1,0 +1,39 @@
+fdc_id: 171559
+slug: soup-chunky-vegetable-canned-ready-to-serve
+description: Soup, chunky vegetable, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chunky vegetable soup
+    - vegetable soup
+    - canned vegetable soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soups aisle alongside other ready-to-serve soups.
+    - No preparation needed — just heat and serve.
+ja-JP:
+  name: スープ、具だくさん野菜、缶詰、そのまま食べられるタイプ
+  aliases:
+    - 野菜スープ缶
+    - 具だくさん野菜スープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで見つけられます。
+    - 温めるだけでそのまま食べられます。
+zh-CN:
+  name: 汤，杂蔬浓汤，罐装，即食
+  aliases:
+    - 杂蔬汤罐头
+    - 蔬菜汤罐头
+    - 即食蔬菜汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区即可购买到。
+    - 加热后即可食用，方便快捷。

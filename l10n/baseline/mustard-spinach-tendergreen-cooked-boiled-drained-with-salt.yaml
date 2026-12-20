@@ -1,0 +1,39 @@
+fdc_id: 170505
+slug: mustard-spinach-tendergreen-cooked-boiled-drained-with-salt
+description: Mustard spinach, (tendergreen), cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tendergreen
+    - mustard spinach
+    - komatsuna
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for mustard spinach at Asian grocery stores, often labeled komatsuna
+      or tendergreen. Mature spinach or baby mustard greens can substitute in
+      most cooked dishes.
+ja-JP:
+  name: マスタードスピナッチ（テンダーグリーン）、茹で・水切り・塩味
+  aliases:
+    - 小松菜
+    - テンダーグリーン
+    - からし菜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 小松菜として一般的なスーパーの野菜売り場で販売されています。
+zh-CN:
+  name: 芥菜菠菜（嫩绿菜），煮熟、沥水、加盐
+  aliases:
+    - 小松菜
+    - 芥菜
+    - 嫩绿菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 可在超市蔬菜区或农贸市场购买小松菜或芥菜代替。

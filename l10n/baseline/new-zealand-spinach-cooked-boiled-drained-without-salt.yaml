@@ -1,0 +1,40 @@
+fdc_id: 168441
+slug: new-zealand-spinach-cooked-boiled-drained-without-salt
+description: New Zealand spinach, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - New Zealand spinach
+    - Warrigal greens
+    - tetragon
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely found in mainstream supermarkets; try farmers markets, Asian
+      grocery stores, or specialty produce shops.
+    - Regular spinach or other dark leafy greens can substitute in most cooked
+      dishes.
+ja-JP:
+  name: ニュージーランドホウレンソウ、調理済み、茹で、水切り、塩なし
+  aliases:
+    - ツルナ
+    - ニュージーランドほうれん草
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般のスーパーではほとんど見かけないため、自然食品店や農産物直売所で探すと良いでしょう。
+    - ほうれん草や小松菜で代用できます。
+zh-CN:
+  name: 新西兰菠菜，熟制，水煮，沥干，不加盐
+  aliases:
+    - 新西兰菠菜
+    - 番杏
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较难找到，可在进口超市或有机农产品店寻找。
+    - 普通菠菜或其他深色叶菜可作替代。

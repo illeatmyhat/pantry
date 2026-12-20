@@ -1,0 +1,32 @@
+fdc_id: 173090
+slug: beef-new-zealand-imported-subcutaneous-fat-cooked
+description: Beef, New Zealand, imported, subcutaneous fat, cooked
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef fat
+    - beef tallow trimmings
+  errand: null
+  notes:
+    - This is the trimmed external fat from New Zealand beef, an
+      analytical/food-service component not sold by itself at retail.
+    - If you need beef fat, ask a butcher for suet or beef trimmings, or buy
+      rendered beef tallow online.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、皮下脂肪、調理済み
+  aliases:
+    - 牛脂
+  errand: null
+  notes:
+    - これは輸入牛肉から取り除いた外側の脂肪部分で、単独では小売販売されていません。
+    - 牛脂が必要な場合は精肉店で牛脂をもらうか、ヘット（精製牛脂）を探してください。
+zh-CN:
+  name: 牛肉，新西兰，进口，皮下脂肪，熟
+  aliases:
+    - 牛脂
+    - 牛油
+  errand: null
+  notes:
+    - 这是从进口牛肉上修剪下来的外层脂肪，单独不在零售出售。
+    - 若需牛油可向肉摊索取牛脂，或网购精炼牛油。

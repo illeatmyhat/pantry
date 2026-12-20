@@ -1,0 +1,43 @@
+fdc_id: 168096
+slug: salad-dressing-italian-dressing-reduced-calorie
+description: Salad dressing, italian dressing, reduced calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light Italian dressing
+    - low-calorie Italian dressing
+    - reduced fat Italian dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside regular Italian dressings.
+    - Look for labels marked 'light,' 'reduced calorie,' or 'reduced fat.'
+ja-JP:
+  name: サラダドレッシング、イタリアンドレッシング、カロリー控えめ
+  aliases:
+    - ライトイタリアンドレッシング
+    - 低カロリーイタリアンドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシングコーナーで「ライト」や「カロリーオフ」と表示された商品が見つかります。
+    - イタリアンドレッシングのカロリー控えめタイプは大手スーパーで入手可能です。
+zh-CN:
+  name: 沙拉酱，意式沙拉酱，减卡路里型
+  aliases:
+    - 低卡意式沙拉酱
+    - 减脂意式沙拉酱
+    - 轻卡意大利沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或沙拉酱货架上可找到，通常标注
+    - light
+    - 或
+    - 低脂
+    - 字样。
+    - 进口超市或大型连锁超市品类更齐全。

@@ -1,0 +1,38 @@
+fdc_id: 175181
+slug: fish-trout-brook-raw-new-york-state
+description: Fish, trout, brook, raw, New York State
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - brook trout
+    - brookie
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Wild brook trout is rarely sold; farmed trout at the fish counter is the
+      usual substitute.
+    - Check a specialty fishmonger or order online for fresh trout.
+ja-JP:
+  name: 魚、マス、ブルックトラウト(カワマス)、生、ニューヨーク州産
+  aliases:
+    - カワマス
+    - ブルックトラウト
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - カワマスは一般的でなく、養殖ニジマスで代用するのが現実的です。
+    - 鮮魚専門店や通販で扱われることがあります。
+zh-CN:
+  name: 鱼、鳟鱼、美洲红点鲑（溪鳟）、生、纽约州产
+  aliases:
+    - 溪鳟
+    - 美洲红点鲑
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 溪鳟很少零售，通常用养殖虹鳟替代。
+    - 可在高档鲜鱼专柜或线上购买。

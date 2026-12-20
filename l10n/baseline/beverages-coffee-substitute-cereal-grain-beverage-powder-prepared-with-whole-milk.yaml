@@ -1,0 +1,42 @@
+fdc_id: 173648
+slug: beverages-coffee-substitute-cereal-grain-beverage-powder-prepared-with-whole-milk
+description: Beverages, coffee substitute, cereal grain beverage, powder,
+  prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - grain coffee
+    - cereal beverage
+    - coffee substitute drink
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for powdered grain beverage mixes (such as barley- or rye-based
+      blends) in the coffee and tea aisle or the natural/health foods section.
+    - Can be prepared like instant coffee by stirring into hot milk.
+ja-JP:
+  name: 飲料、コーヒー代替品、穀物飲料、粉末、全乳で調製したもの
+  aliases:
+    - 穀物コーヒー
+    - 大麦コーヒー
+    - コーヒー代替飲料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品専門店で取り扱いがあります。
+    - 大麦や穀物を原料としたコーヒー風味の飲料です。
+zh-CN:
+  name: 饮料，咖啡替代品，谷物饮料，粉末，用全脂牛奶冲泡
+  aliases:
+    - 谷物咖啡
+    - 大麦咖啡替代饮料
+    - 无咖啡因谷物饮品
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或健康食品专卖店找到此类谷物咖啡替代粉。
+    - 常见原料为大麦或黑麦，冲泡方式与速溶咖啡类似。

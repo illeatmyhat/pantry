@@ -1,0 +1,33 @@
+fdc_id: 169628
+slug: candies-hershey-reesesticks-crispy-wafers-peanut-butter-milk-chocolate
+description: Candies, HERSHEY, REESESTICKS crispy wafers, peanut butter, milk chocolate
+category: Sweets
+brand: Hershey's
+en-US:
+  aliases:
+    - Reese's Sticks
+    - Reesesticks
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle near other chocolate bars.
+ja-JP:
+  name: キャンディー、ハーシー、リーシーズスティックス、クリスピーウエハース、ピーナッツバター、ミルクチョコレート
+  aliases:
+    - リーシーズスティックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店やカルディなどの輸入食品店で見つかることがある。
+zh-CN:
+  name: 糖果，好时，Reese's Sticks 脆皮威化，花生酱，牛奶巧克力
+  aliases:
+    - 好时花生酱威化
+    - Reese's威化条
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口食品电商或进口超市购买。

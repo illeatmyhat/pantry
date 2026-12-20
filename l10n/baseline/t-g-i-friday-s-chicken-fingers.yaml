@@ -1,0 +1,32 @@
+fdc_id: 169019
+slug: t-g-i-friday-s-chicken-fingers
+description: T.G.I. FRIDAY'S, chicken fingers
+category: Restaurant Foods
+brand: T.G.I. FRIDAY'S
+en-US:
+  aliases:
+    - chicken fingers
+    - chicken tenders
+  errand: null
+  notes:
+    - Restaurant menu item, ordered at T.G.I. Friday's.
+    - For a grocery substitute, look for frozen breaded chicken tenders in the
+      frozen section.
+ja-JP:
+  name: T.G.I.フライデーズ、チキンフィンガー
+  aliases:
+    - チキンフィンガー
+    - チキンテンダー
+  errand: null
+  notes:
+    - レストランのメニュー商品で、店舗で注文します。
+    - 代わりに冷凍コーナーの冷凍チキンテンダーが利用できます。
+zh-CN:
+  name: 星期五餐厅，炸鸡柳
+  aliases:
+    - 炸鸡柳
+    - 鸡柳
+  errand: null
+  notes:
+    - 这是餐厅菜单菜品，需在星期五餐厅点餐。
+    - 若想自购，可在超市冷冻区找冷冻裹粉鸡柳作替代。

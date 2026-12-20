@@ -1,0 +1,35 @@
+fdc_id: 173924
+slug: cereals-quaker-oatmeal-real-medleys-peach-almond-dry
+description: Cereals, QUAKER, oatmeal, REAL MEDLEYS, peach almond, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - peach almond oatmeal cup
+    - instant oatmeal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal and oatmeal aisle, often as single-serve
+      cups.
+ja-JP:
+  name: シリアル、クエーカー、オートミール、リアル・メドレーズ、ピーチアーモンド、乾燥
+  aliases:
+    - オートミール
+    - オーツ麦
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで入手しやすい。一般的なオートミールで代用可能。
+zh-CN:
+  name: 麦片，桂格（QUAKER），燕麦片，REAL MEDLEYS系列，桃子杏仁味，干
+  aliases:
+    - 桂格燕麦片
+    - 即食燕麦
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 这一特定口味多通过进口或电商购买，普通燕麦片可替代。

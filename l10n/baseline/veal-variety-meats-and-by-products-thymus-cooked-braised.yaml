@@ -1,0 +1,36 @@
+fdc_id: 172543
+slug: veal-variety-meats-and-by-products-thymus-cooked-braised
+description: Veal, variety meats and by-products, thymus, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal sweetbreads
+    - sweetbreads
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sweetbreads (the thymus gland) are an offal cut; order from a butcher as
+      they're rarely stocked in supermarket cases.
+    - Beef or lamb sweetbreads can substitute.
+ja-JP:
+  name: 仔牛、内臓肉および副生物、胸腺、調理済み、蒸し煮
+  aliases:
+    - 仔牛のスイートブレッド
+    - リードヴォー
+  errand:
+    store: online
+    section: meat
+  notes:
+    - スイートブレッド（胸腺）はほとんど流通しないため、精肉専門店や食肉通販で取り寄せるのが現実的です。
+zh-CN:
+  name: 小牛肉，杂碎及副产品，胸腺，熟制，焖
+  aliases:
+    - 小牛胸腺
+    - 牛杂
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 小牛胸腺属于内脏类，普通超市基本没有，建议通过肉类专卖或网购渠道订购。

@@ -1,0 +1,41 @@
+fdc_id: 168121
+slug: cheese-pasteurized-process-cheddar-or-american-low-sodium
+description: Cheese, pasteurized process, cheddar or American, low sodium
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - low sodium American cheese
+    - low sodium process cheddar
+    - low salt American cheese slices
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for low-sodium American or process cheddar slices in the dairy aisle
+      near regular American cheese; selection may be limited at some stores.
+    - Health-food sections or larger supermarkets are most likely to stock it; a
+      natural low-sodium cheddar can substitute.
+ja-JP:
+  name: チーズ、プロセスチーズ（パスチャライズ）、チェダーまたはアメリカンチーズ、低ナトリウム
+  aliases:
+    - 低塩分プロセスチーズ
+    - 低ナトリウムアメリカンチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低ナトリウムのプロセスチーズは国内スーパーではほとんど見かけないため、輸入食品店やオンライン購入が現実的です。
+    - 通常のプロセスチーズで代用し、塩分を他の食材で調整する方法もあります。
+zh-CN:
+  name: 奶酪，巴氏杀菌再制奶酪，切达或美式，低钠
+  aliases:
+    - 低钠美式奶酪
+    - 低钠再制奶酪片
+    - 低盐芝士片
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 低钠再制奶酪在普通超市较少见，可前往进口超市或大型会员制超市（如山姆会员店）寻找。
+    - 也可用普通低盐切达奶酪代替。

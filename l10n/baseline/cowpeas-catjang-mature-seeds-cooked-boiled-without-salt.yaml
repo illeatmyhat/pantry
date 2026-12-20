@@ -1,0 +1,40 @@
+fdc_id: 175209
+slug: cowpeas-catjang-mature-seeds-cooked-boiled-without-salt
+description: Cowpeas, catjang, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - catjang beans
+    - cowpeas
+    - black-eyed peas
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Catjang cowpeas are a specific variety; look in Indian or African grocery
+      stores in the dried bean or international aisle.
+    - Canned or dried black-eyed peas from a regular supermarket are the closest
+      widely available substitute.
+ja-JP:
+  name: ササゲ（カトジャン種）、完熟豆、茹で・塩なし
+  aliases:
+    - ささげ豆
+    - カトジャン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド系や東南アジア系の食材店で乾燥豆として見つかることがあります。
+    - 一般的なスーパーではほとんど流通していないため、通販や輸入食材店をご利用ください。
+zh-CN:
+  name: 豇豆（卡江种），成熟豆粒，煮熟，不加盐
+  aliases:
+    - 卡江豇豆
+    - 饭豇豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 卡江种豇豆较为少见，可在南亚或东南亚食材店的干货区寻找。
+    - 普通超市的干豇豆或黑眼豆可作为替代品。

@@ -1,0 +1,39 @@
+fdc_id: 170924
+slug: spices-curry-powder
+description: Spices, curry powder
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - curry powder
+    - curry spice blend
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle at any supermarket, typically in small jars or
+      tins.
+    - Blends vary widely in heat and composition; Madras-style is hotter than
+      mild curry powder.
+ja-JP:
+  name: スパイス、カレー粉
+  aliases:
+    - カレー粉
+    - カレーパウダー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スパイスコーナーで購入できます。
+    - S&Bやハウスなどのカレー粉が一般的に流通しています。
+zh-CN:
+  name: 香料，咖喱粉
+  aliases:
+    - 咖喱粉
+    - 咖喱调料
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 超市调味品区通常有售，品牌和辣度各有不同。
+    - 也可在进口食品店找到风味更接近印度原产的产品。

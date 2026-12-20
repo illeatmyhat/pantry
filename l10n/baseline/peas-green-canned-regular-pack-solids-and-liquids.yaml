@@ -1,0 +1,40 @@
+fdc_id: 170421
+slug: peas-green-canned-regular-pack-solids-and-liquids
+description: Peas, green, canned, regular pack, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned peas
+    - canned green peas
+    - peas in brine
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle alongside corn and green beans.
+    - Drain and rinse before using if you prefer less sodium; frozen peas are a
+      fresher-tasting substitute.
+ja-JP:
+  name: グリーンピース、缶詰、レギュラーパック、固形分と液汁込み
+  aliases:
+    - グリーンピース缶詰
+    - 缶入りグリーンピース
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - 液汁ごと入っているため、使用前に水気を切ると塩分を抑えられます。
+zh-CN:
+  name: 青豌豆，罐装，普通装，固形物与汤汁
+  aliases:
+    - 罐装豌豆
+    - 青豆罐头
+    - 罐头豌豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可找到。
+    - 使用前沥干汤汁可减少钠摄入；也可用速冻豌豆代替。

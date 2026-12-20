@@ -1,0 +1,39 @@
+fdc_id: 173213
+slug: beverages-grape-juice-drink-canned
+description: Beverages, grape juice drink, canned
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - grape juice drink
+    - grape drink
+    - canned grape juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle alongside other canned or bottled
+      juice drinks.
+    - Note this is a juice 'drink' (contains added water/sweeteners), not 100%
+      grape juice.
+ja-JP:
+  name: 飲料、グレープジュースドリンク、缶入り
+  aliases:
+    - グレープドリンク
+    - ぶどうジュース飲料（缶）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ジュース飲料（果汁100%ではなく、加糖・加水タイプ）で、飲料コーナーの缶ジュース売り場にあります。
+zh-CN:
+  name: 饮料，葡萄汁饮料，罐装
+  aliases:
+    - 葡萄果汁饮料
+    - 罐装葡萄饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的罐装果汁饮料货架上可以找到。
+    - 注意这是葡萄汁饮料（非100%纯果汁，含添加水和甜味剂）。

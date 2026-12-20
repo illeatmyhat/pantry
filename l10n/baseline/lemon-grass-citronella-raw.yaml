@@ -1,0 +1,41 @@
+fdc_id: 168573
+slug: lemon-grass-citronella-raw
+description: Lemon grass (citronella), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lemongrass
+    - lemon grass
+    - citronella grass
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find it in the produce section, often near fresh herbs; also widely
+      available at Asian grocery stores.
+    - Dried or powdered lemongrass can substitute in a pinch, though fresh is
+      preferred for most recipes.
+ja-JP:
+  name: レモングラス（シトロネラ）、生
+  aliases:
+    - レモングラス
+    - レモンソウ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーのハーブ売り場や、アジア食材店で購入できます。
+    - 乾燥レモングラスやレモングラスパウダーで代用することもできます。
+zh-CN:
+  name: 柠檬草（香茅），生
+  aliases:
+    - 香茅
+    - 柠檬香茅
+    - 柠茅
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区或香料区可找到，东南亚食材店更易购得。
+    - 干香茅或香茅粉可作为替代品，但风味不如新鲜香茅浓郁。

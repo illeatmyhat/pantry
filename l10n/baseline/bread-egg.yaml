@@ -1,0 +1,40 @@
+fdc_id: 172673
+slug: bread-egg
+description: Bread, egg
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - egg bread
+    - challah
+    - brioche
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery or bread aisle; challah and brioche are common
+      varieties widely available in supermarkets.
+    - If you can't find it, brioche-style rolls or Hawaiian bread are close
+      substitutes.
+ja-JP:
+  name: パン、卵入り
+  aliases:
+    - エッグブレッド
+    - ブリオッシュ
+    - チャラ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 製パンコーナーやベーカリーで販売されています。ブリオッシュやチャラとして見かけることもあります。
+zh-CN:
+  name: 面包，鸡蛋面包
+  aliases:
+    - 鸡蛋面包
+    - 布里欧修
+    - 哈拉面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包区可以找到，常见品种有布里欧修和哈拉面包。

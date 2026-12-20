@@ -1,0 +1,35 @@
+fdc_id: 167629
+slug: melon-banana-navajo
+description: Melon, banana (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - banana melon
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - A heirloom muskmelon variety rarely sold in ordinary supermarkets; look at
+      farmers markets or specialty produce sellers.
+    - Any cantaloupe or muskmelon is a reasonable substitute.
+ja-JP:
+  name: メロン、バナナ種(ナバホ族)
+  aliases:
+    - バナナメロン
+  errand:
+    store: online
+    section: produce
+  notes:
+    - 在来種のマスクメロンで日本ではほぼ流通せず、入手は通販が現実的です。
+    - 普通のマスクメロンやカンタロープで代用できます。
+zh-CN:
+  name: 瓜,香蕉甜瓜(纳瓦霍族)
+  aliases:
+    - 香蕉甜瓜
+  errand:
+    store: online
+    section: fruits
+  notes:
+    - 这是一种传统香蕉甜瓜品种,国内几乎不流通,通常需网购种子或果实。
+    - 可用普通哈密瓜或香瓜替代。

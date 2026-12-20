@@ -1,0 +1,41 @@
+fdc_id: 173794
+slug: beans-navy-mature-seeds-cooked-boiled-with-salt
+description: Beans, navy, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - navy beans
+    - white beans
+    - haricot beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned cooked navy beans in the canned goods aisle, or dried navy
+      beans in the dry goods or bulk bins section.
+    - Cannellini or Great Northern beans are close substitutes if navy beans are
+      unavailable.
+ja-JP:
+  name: インゲンマメ、ネイビービーン、完熟種子、調理済み、塩ゆで
+  aliases:
+    - 白インゲン豆
+    - ネイビービーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで缶詰または乾燥豆として入手できます。
+    - 白花豆や大豆の水煮で代用することもできます。
+zh-CN:
+  name: 菜豆，海军豆，成熟种子，煮熟，加盐
+  aliases:
+    - 海军豆
+    - 白腰豆
+    - 白芸豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或大型会员店的进口食品区找到罐装或干燥海军豆。
+    - 可用白芸豆或白腰豆代替。

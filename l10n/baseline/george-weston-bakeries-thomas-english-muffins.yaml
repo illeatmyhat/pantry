@@ -1,0 +1,36 @@
+fdc_id: 167515
+slug: george-weston-bakeries-thomas-english-muffins
+description: George Weston Bakeries, Thomas English Muffins
+category: Baked Products
+brand: Thomas'
+en-US:
+  aliases:
+    - English muffins
+    - Thomas' English muffins
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle near other packaged English muffins and rolls.
+    - Toast and serve; widely available at virtually every supermarket.
+ja-JP:
+  name: ジョージ・ウェストン・ベーカリーズ、トーマス・イングリッシュマフィン
+  aliases:
+    - イングリッシュマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国内でも類似のイングリッシュマフィンがスーパーのパンコーナーで販売されています。
+zh-CN:
+  name: 乔治·韦斯顿烘焙公司，托马斯英式松饼
+  aliases:
+    - 英式松饼
+    - 英式玛芬
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在山姆会员店、进口超市或电商平台找到该品牌产品。
+    - 普通超市烘焙区有时也售卖国产英式松饼作为替代品。

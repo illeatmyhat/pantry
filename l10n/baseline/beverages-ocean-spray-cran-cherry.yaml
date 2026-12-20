@@ -1,0 +1,34 @@
+fdc_id: 174147
+slug: beverages-ocean-spray-cran-cherry
+description: Beverages, OCEAN SPRAY, Cran Cherry
+category: Beverages
+brand: OCEAN SPRAY
+en-US:
+  aliases:
+    - Cran-Cherry juice drink
+    - cranberry cherry juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle with other shelf-stable juice drinks.
+ja-JP:
+  name: 飲料、OCEAN SPRAY（オーシャンスプレー）、クランチェリー
+  aliases:
+    - クランベリーチェリージュース
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食品店やオンラインで見つかることが多い。
+    - 一般的なスーパーではクランベリージュース類の取り扱いが限られる。
+zh-CN:
+  name: 饮料，OCEAN SPRAY（优鲜沛），蔓越莓樱桃汁
+  aliases:
+    - 蔓越莓樱桃果汁饮料
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 多见于进口超市或线上跨境电商。
+    - 普通超市较少有此品牌果汁。

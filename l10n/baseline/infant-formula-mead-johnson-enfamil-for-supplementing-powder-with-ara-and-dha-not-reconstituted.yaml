@@ -1,0 +1,38 @@
+fdc_id: 172291
+slug: infant-formula-mead-johnson-enfamil-for-supplementing-powder-with-ara-and-dha-not-reconstituted
+description: Infant formula, MEAD JOHNSON, Enfamil for Supplementing, powder,
+  with ARA and DHA, not reconstituted
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - Enfamil for Supplementing formula powder
+    - supplementing infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other infant formulas.
+    - Mix with water per label directions before feeding.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル・サプリメント用、粉末、ARA・DHA配合、調乳前
+  aliases:
+    - 粉ミルク
+    - 乳児用粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 米国ブランドのため日本では輸入品店や個人輸入が現実的です。
+    - 国産の乳児用粉ミルクで代替できます。
+zh-CN:
+  name: 婴儿配方奶粉，美赞臣，Enfamil 补充喂养型，粉状，含ARA和DHA，未冲调
+  aliases:
+    - 美赞臣婴儿奶粉
+    - 婴儿配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 该美国版本通常通过跨境电商购买。
+    - 可用国行版美赞臣或其他婴儿配方奶粉替代。

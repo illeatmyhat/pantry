@@ -1,0 +1,35 @@
+fdc_id: 170425
+slug: peas-and-carrots-frozen-unprepared
+description: Peas and carrots, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen peas and carrots
+    - peas & carrots mix
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle, usually sold in bags. A standard
+      supermarket staple.
+ja-JP:
+  name: グリーンピースとにんじん、冷凍、未調理
+  aliases:
+    - 冷凍グリーンピース&にんじん
+    - 冷凍ミックスベジタブル（グリーンピース・にんじん）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで取り扱いがあります。冷凍ミックスベジタブルで代用できる場合もあります。
+zh-CN:
+  name: 豌豆和胡萝卜，冷冻，未烹制
+  aliases:
+    - 冷冻豌豆胡萝卜
+    - 速冻豌豆胡萝卜丁
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，通常以袋装形式出售。

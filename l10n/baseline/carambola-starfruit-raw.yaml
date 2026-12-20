@@ -1,0 +1,40 @@
+fdc_id: 171715
+slug: carambola-starfruit-raw
+description: Carambola, (starfruit), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - starfruit
+    - star fruit
+    - carambola
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for starfruit in the produce section, often near other tropical
+      fruits.
+    - Choose firm, yellow fruits with minimal brown on the edges for best
+      quality.
+ja-JP:
+  name: カランボラ（スターフルーツ）、生
+  aliases:
+    - スターフルーツ
+    - 五稜子
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの輸入果物コーナーや熱帯果物売り場で見かけることがあります。
+    - 黄色く熟したものを選ぶと甘みが強いです。
+zh-CN:
+  name: 杨桃（星形水果），生
+  aliases:
+    - 杨桃
+    - 星形果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区或热带水果专柜可以找到杨桃。
+    - 选择颜色金黄、棱边略带褐色的果实，成熟度较好。

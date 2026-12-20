@@ -1,0 +1,35 @@
+fdc_id: 172904
+slug: soup-bean-with-pork-canned-prepared-with-equal-volume-water
+description: Soup, bean with pork, canned, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - bean and pork soup
+    - bean with bacon soup
+    - canned bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle. Condensed versions are prepared by mixing
+      with an equal volume of water before serving.
+ja-JP:
+  name: スープ、豚肉入りビーンスープ、缶詰、同量の水で調製済み
+  aliases:
+    - ポーク入り豆スープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。国内では缶詰の豆スープは一般的でないため、オンラインでの購入も検討してください。
+zh-CN:
+  name: 汤，猪肉豆子汤，罐装，加等量水调制
+  aliases:
+    - 猪肉豆汤罐头
+    - 豆子猪肉汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区找到，部分进口超市也有售。

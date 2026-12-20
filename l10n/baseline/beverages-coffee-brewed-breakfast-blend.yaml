@@ -1,0 +1,38 @@
+fdc_id: 171881
+slug: beverages-coffee-brewed-breakfast-blend
+description: Beverages, coffee, brewed, breakfast blend
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - breakfast blend coffee
+    - morning blend coffee
+    - brewed coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Sold as whole bean or ground in the coffee aisle; look for bags labeled
+      'breakfast blend' or 'morning blend'.
+    - A light roast can substitute if breakfast blend is unavailable.
+ja-JP:
+  name: 飲料、コーヒー、ブリュー（淹れたて）、ブレックファーストブレンド
+  aliases:
+    - ブレックファーストブレンドコーヒー
+    - 朝用ブレンドコーヒー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのコーヒー売り場でグラインド済みや豆の状態で販売されています。ライトロースト全般で代用可能です。
+zh-CN:
+  name: 饮料，咖啡，冲泡，早餐拼配
+  aliases:
+    - 早餐拼配咖啡
+    - 早安拼配咖啡
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或咖啡专区可找到袋装研磨或豆装早餐拼配咖啡。
+    - 如无法找到，可用浅烘焙咖啡代替。

@@ -1,0 +1,42 @@
+fdc_id: 168855
+slug: snacks-rice-cakes-brown-rice-rye
+description: Snacks, rice cakes, brown rice, rye
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice cakes
+    - brown rice rye rice cakes
+    - rye rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or health food aisle alongside other rice cakes and
+      grain snacks.
+    - A common substitute is plain brown rice cakes or other multigrain rice
+      cakes.
+ja-JP:
+  name: スナック、ライスケーキ、玄米、ライ麦
+  aliases:
+    - ライスケーキ
+    - 玄米ライスケーキ
+    - ライ麦入り玄米ライスケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック・お菓子コーナーや健康食品売り場で見つかることが多いです。
+    - プレーンな玄米ライスケーキや雑穀ライスケーキで代用できます。
+zh-CN:
+  name: 零食，米饼，糙米，黑麦
+  aliases:
+    - 米饼
+    - 糙米米饼
+    - 黑麦糙米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常陈列在零食区或健康食品区，与其他米饼和杂粮饼干摆放在一起。
+    - 可用普通糙米饼或其他杂粮米饼代替。

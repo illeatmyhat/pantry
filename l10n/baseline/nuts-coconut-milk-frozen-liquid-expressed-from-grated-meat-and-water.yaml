@@ -1,0 +1,35 @@
+fdc_id: 169409
+slug: nuts-coconut-milk-frozen-liquid-expressed-from-grated-meat-and-water
+description: Nuts, coconut milk, frozen (liquid expressed from grated meat and water)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - coconut milk
+    - frozen coconut milk
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen section, often near other frozen ethnic or specialty
+      ingredients. Canned coconut milk is a widely available shelf-stable
+      substitute.
+ja-JP:
+  name: ナッツ類、ココナッツミルク、冷凍（すりおろした果肉と水から搾った液体）
+  aliases:
+    - ココナッツミルク（冷凍）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 冷凍ココナッツミルクは輸入食材店やアジア系スーパーで見つかることがあります。缶入りのものは業務スーパーや輸入食材店で広く取り扱われています。
+zh-CN:
+  name: 坚果，椰奶，冷冻（由椰肉碎末与水压榨而成的液体）
+  aliases:
+    - 冷冻椰奶
+    - 椰浆（冷冻）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷冻椰奶在大型超市冷冻区有时可以找到，也可在东南亚食材店购买。罐装椰奶更为常见，可作为替代品。

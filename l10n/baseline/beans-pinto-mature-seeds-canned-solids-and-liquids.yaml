@@ -1,0 +1,38 @@
+fdc_id: 175201
+slug: beans-pinto-mature-seeds-canned-solids-and-liquids
+description: Beans, pinto, mature seeds, canned, solids and liquids
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - canned pinto beans
+    - pinto beans in can
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned beans aisle alongside black beans and kidney beans.
+    - Drain and rinse before use, or use the liquid for extra flavor in soups
+      and stews.
+ja-JP:
+  name: 豆類、ピント豆、完熟種子、缶詰、固形分および液汁
+  aliases:
+    - ピント豆缶詰
+    - 缶入りピント豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 乾燥ピント豆を水戻しして代用することも可能です。
+zh-CN:
+  name: 豆类，斑豆，成熟种子，罐装，固形物及液体
+  aliases:
+    - 罐装斑豆
+    - 花豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或电商平台购买。
+    - 国内不易找到时，可用红腰豆罐头代替。

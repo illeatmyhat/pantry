@@ -1,0 +1,42 @@
+fdc_id: 168391
+slug: balsam-pear-bitter-gourd-leafy-tips-raw
+description: Balsam-pear (bitter gourd), leafy tips, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bitter melon leaves
+    - bitter gourd tips
+    - bitter melon leafy tips
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for the leafy vine tips at Asian grocery stores, especially those
+      carrying Southeast Asian or Chinese produce.
+    - Bitter melon fruit is more widely available; the leafy tips are a less
+      common find even at specialty stores.
+ja-JP:
+  name: ゴーヤ（苦瓜）・葉先（新芽）、生
+  aliases:
+    - ゴーヤの葉
+    - にがうりの新芽
+    - ゴーヤの若葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 沖縄系や東南アジア系の食材店で入手できる場合があります。
+    - ゴーヤの実は一般的なスーパーでも購入できますが、葉先はアジア系専門店での取り扱いが中心です。
+zh-CN:
+  name: 苦瓜（锦荔枝）嫩叶尖，生
+  aliases:
+    - 苦瓜苗
+    - 苦瓜嫩梢
+    - 苦瓜叶尖
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般菜市场或东南亚食材店有时有售，普通超市较少见。
+    - 苦瓜果实在各大超市均可购买，但嫩叶尖通常需前往专门的农贸市场或东南亚食材店寻找。

@@ -1,0 +1,37 @@
+fdc_id: 172621
+slug: lamb-new-zealand-imported-tongue-swiss-cut-raw
+description: Lamb, New Zealand, imported, tongue - swiss cut, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb tongue
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; ask a butcher or look at
+      halal/ethnic markets.
+    - May need to be special-ordered.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、舌（タン）・スイスカット、生
+  aliases:
+    - ラムタン
+    - 羊の舌
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入肉を扱う店で取り寄せが必要。
+    - 一般のスーパーではほとんど扱っていない。
+zh-CN:
+  name: 羊肉，新西兰，进口，羊舌——瑞士式切割，生
+  aliases:
+    - 羊舌
+    - 羔羊舌
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，需到专门肉档或进口生鲜店购买。
+    - 也可在生鲜电商上订购冷冻羊舌。

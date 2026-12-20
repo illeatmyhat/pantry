@@ -1,0 +1,38 @@
+fdc_id: 169760
+slug: rice-white-medium-grain-raw-unenriched
+description: Rice, white, medium-grain, raw, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - medium-grain white rice
+    - sushi rice
+    - short-grain white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle of any supermarket. Often labeled as
+      sushi rice or Calrose rice.
+ja-JP:
+  name: 米、白米、中粒種、生、未強化
+  aliases:
+    - 中粒米
+    - うるち米
+    - カルローズ米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーのお米売り場で広く販売されています。カルローズ種や国産中粒米として入手できます。
+zh-CN:
+  name: 大米、白米、中粒、生、未强化
+  aliases:
+    - 中粒米
+    - 粳米
+    - 大米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区均有销售，常见品种为粳米或东北大米。

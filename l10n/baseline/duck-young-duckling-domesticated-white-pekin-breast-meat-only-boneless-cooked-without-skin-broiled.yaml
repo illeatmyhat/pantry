@@ -1,0 +1,38 @@
+fdc_id: 171511
+slug: duck-young-duckling-domesticated-white-pekin-breast-meat-only-boneless-cooked-without-skin-broiled
+description: Duck, young duckling, domesticated, White Pekin, breast, meat only,
+  boneless, cooked without skin, broiled
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - duck breast
+    - boneless duck breast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh or frozen duck breast is usually found at butcher shops, gourmet
+      grocers, or Asian markets.
+    - Some larger supermarkets stock frozen duck breast near other poultry.
+ja-JP:
+  name: アヒル、若鶏（ヤングダックリング）、家禽、ホワイトペキン種、胸肉、赤身のみ、骨なし、皮なしで加熱、ブロイル
+  aliases:
+    - 鴨胸肉
+    - 合鴨ロース
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や百貨店の食品売り場、冷凍では合鴨ロースとして見つかることが多いです。
+    - 一般スーパーでは合鴨スライスとして冷凍コーナーにある場合があります。
+zh-CN:
+  name: 鸭，幼鸭，家养，北京鸭，胸肉，仅瘦肉，去骨，去皮烹制，炙烤
+  aliases:
+    - 鸭胸肉
+    - 去骨鸭胸
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在大型超市冷鲜或冷冻禽肉区购买，部分需到专门肉铺或电商。

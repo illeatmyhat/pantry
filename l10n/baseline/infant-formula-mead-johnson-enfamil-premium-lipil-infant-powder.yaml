@@ -1,0 +1,37 @@
+fdc_id: 168967
+slug: infant-formula-mead-johnson-enfamil-premium-lipil-infant-powder
+description: Infant Formula, MEAD JOHNSON, ENFAMIL, Premium LIPIL, Infant, powder
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - baby formula
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with formula and baby food.
+    - Sold in powder tins; ready-to-feed liquid versions also exist.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル、プレミアム LIPIL、乳児用、粉末
+  aliases:
+    - 粉ミルク
+    - 乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この海外ブランドは国内の通常スーパーでは扱っておらず、輸入品の通販で入手するのが現実的です。
+    - 国内では明治・森永などの粉ミルクが一般的な代替品です。
+zh-CN:
+  name: 婴儿配方奶粉，美赞臣，安婴儿（Enfamil），Premium LIPIL，婴儿，粉状
+  aliases:
+    - 婴儿奶粉
+    - 配方奶粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市母婴用品区或母婴专卖店、跨境电商均可购买。
+    - 进口版本常通过跨境电商购买。

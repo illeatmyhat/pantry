@@ -1,0 +1,38 @@
+fdc_id: 169703
+slug: rice-brown-long-grain-raw-includes-foods-for-usda-s-food-distribution-program
+description: Rice, brown, long-grain, raw (Includes foods for USDA's Food
+  Distribution Program)
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - brown rice
+    - long-grain brown rice
+    - whole grain brown rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle alongside white rice. Also available in
+      bulk bins at natural food stores.
+ja-JP:
+  name: 米、玄米、長粒種、生（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - 玄米
+    - 長粒玄米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの米売り場で購入できます。インディカ米（長粒種）は一般的な短粒の玄米とは異なるため、輸入食材店でも取り扱いがあります。
+zh-CN:
+  name: 大米，糙米，长粒，生（含美国农业部食品分配计划食品）
+  aliases:
+    - 糙米
+    - 长粒糙米
+    - 长粒米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区即可购买。长粒糙米在大型超市较为常见，也可在有机食品店找到。

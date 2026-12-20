@@ -1,0 +1,39 @@
+fdc_id: 171026
+slug: oil-safflower-salad-or-cooking-linoleic-over-70-percent
+description: Oil, safflower, salad or cooking, linoleic, (over 70%)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - safflower oil
+    - safflower cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the cooking oils aisle alongside vegetable and canola oils.
+    - High-linoleic safflower oil is great for high-heat cooking and salad
+      dressings.
+ja-JP:
+  name: 油、サフラワー（紅花）油、サラダ用または調理用、リノール酸型（70%超）
+  aliases:
+    - 紅花油
+    - サフラワーオイル
+    - べに花油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油コーナーで販売されています。
+    - リノール酸型（ハイリノール）サフラワー油で、サラダドレッシングや炒め物に適しています。
+zh-CN:
+  name: 油、红花油、色拉或烹饪用、亚油酸型（超过70%）
+  aliases:
+    - 红花油
+    - 高亚油酸红花油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市食用油货架上可以找到。
+    - 高亚油酸型红花油适合凉拌和一般烹饪，部分超市可能库存有限，可在网上购买。

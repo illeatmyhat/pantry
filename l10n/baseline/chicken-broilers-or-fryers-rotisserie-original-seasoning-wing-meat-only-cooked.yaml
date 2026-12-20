@@ -1,0 +1,35 @@
+fdc_id: 171121
+slug: chicken-broilers-or-fryers-rotisserie-original-seasoning-wing-meat-only-cooked
+description: Chicken, broilers or fryers, rotisserie, original seasoning, wing,
+  meat only, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken wing meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold as whole rotisserie chickens in the deli hot case; you'll separate
+      the wing meat at home.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、ロティサリー、オリジナルシーズニング、手羽、肉のみ、加熱済み
+  aliases:
+    - ローストチキン 手羽
+    - ロティサリーチキン
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーで丸ごとのロティサリーチキンとして販売されることが多いです。
+zh-CN:
+  name: 鸡肉，肉鸡或炸用仔鸡，烤鸡（电烤），原味调料，翅，仅瘦肉，已烹制
+  aliases:
+    - 烤鸡翅
+    - 电烤鸡
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 通常在超市熟食区以整只烤鸡形式出售，回家自行取翅膀肉。

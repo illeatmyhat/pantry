@@ -1,0 +1,41 @@
+fdc_id: 174930
+slug: bread-stuffing-dry-mix
+description: Bread, stuffing, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - stuffing mix
+    - bread stuffing mix
+    - dry stuffing mix
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle or near seasonal baking supplies, especially
+      around Thanksgiving.
+    - Common brands come in herb-seasoned or cornbread varieties; check the
+      bread aisle or sometimes the baking section.
+ja-JP:
+  name: パン、スタッフィング、ドライミックス
+  aliases:
+    - スタッフィングミックス
+    - 詰め物用パンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどの大型会員制スーパーで見つかることがあります。
+    - オンラインでも購入可能です。
+zh-CN:
+  name: 面包，填料，干混合料
+  aliases:
+    - 填料混合粉
+    - 干式填馅料
+    - 面包填充料混合物
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，可前往进口食品超市或山姆会员店等查找。
+    - 也可通过跨境电商平台购买。

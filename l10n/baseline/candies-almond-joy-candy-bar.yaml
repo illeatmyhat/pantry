@@ -1,0 +1,36 @@
+fdc_id: 167562
+slug: candies-almond-joy-candy-bar
+description: Candies, ALMOND JOY Candy Bar
+category: Sweets
+brand: ALMOND JOY
+en-US:
+  aliases:
+    - Almond Joy bar
+    - coconut chocolate bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle alongside other chocolate bars.
+ja-JP:
+  name: キャンディー、ALMOND JOY チョコレートバー
+  aliases:
+    - アーモンドジョイ
+    - ココナッツチョコバー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店やカルディなどの輸入食品コーナーで見つかることがある。
+    - 通常の日本のスーパーでは入手しにくい。
+zh-CN:
+  name: 糖果，ALMOND JOY（杏仁乐）巧克力棒
+  aliases:
+    - 杏仁乐巧克力棒
+    - 椰子杏仁巧克力棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内多通过进口食品店或跨境电商购买。
+    - 普通超市一般不售。

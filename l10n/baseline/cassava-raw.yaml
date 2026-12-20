@@ -1,0 +1,42 @@
+fdc_id: 169985
+slug: cassava-raw
+description: Cassava, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yuca
+    - manioc
+    - tapioca root
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for firm, uncracked roots in the produce section, often near other
+      tropical vegetables.
+    - Widely available in supermarkets with a Latin or international produce
+      section; also found at Latin and Asian markets.
+ja-JP:
+  name: キャッサバ、生
+  aliases:
+    - キャッサバ
+    - タピオカいも
+    - マニオク
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系スーパーの青果コーナーで取り扱われることがあります。
+    - 冷凍キャッサバであれば一部のアジア系スーパーや業務用食材店でも入手できます。
+zh-CN:
+  name: 木薯，生
+  aliases:
+    - 木薯
+    - 树薯
+    - 南洋薯
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在大型超市的蔬菜区或进口食材区可找到，南方城市更为常见。
+    - 购买时选择表皮完整、质地坚实的木薯，避免有裂纹或变色的。

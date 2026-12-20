@@ -1,0 +1,42 @@
+fdc_id: 169878
+slug: syrups-sugar-free
+description: Syrups, sugar free
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free syrup
+    - diet syrup
+    - zero-sugar syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near regular pancake syrups and maple syrups in the condiments or
+      breakfast aisle.
+    - Common varieties include sugar-free pancake syrup and flavored coffee
+      syrups sweetened with sucralose or stevia.
+ja-JP:
+  name: シロップ、シュガーフリー
+  aliases:
+    - 砂糖不使用シロップ
+    - ノンシュガーシロップ
+    - 糖類ゼロシロップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - パンケーキ用シロップやコーヒー用フレーバーシロップのコーナーに置かれていることが多いです。
+    - 輸入食品コーナーや健康食品コーナーにも取り扱いがある場合があります。
+zh-CN:
+  name: 糖浆，无糖
+  aliases:
+    - 无糖糖浆
+    - 零糖糖浆
+    - 代糖糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常摆放在调味品区或烘焙区，与普通糖浆相邻。
+    - 也可在进口超市或网上购物平台找到更多品类选择。

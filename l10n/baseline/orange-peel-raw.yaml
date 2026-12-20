@@ -1,0 +1,38 @@
+fdc_id: 169103
+slug: orange-peel-raw
+description: Orange peel, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - orange zest
+    - orange peel
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh oranges are sold in the produce section; simply peel or zest them
+      yourself.
+    - Dried or candied orange peel is available in the baking aisle.
+ja-JP:
+  name: オレンジの皮、生
+  aliases:
+    - オレンジピール
+    - オレンジゼスト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - オレンジは青果コーナーで購入し、皮をむいて使用します。
+    - 乾燥・砂糖漬けのオレンジピールは製菓材料店でも入手できます。
+zh-CN:
+  name: 橙皮，生
+  aliases:
+    - 橙子皮
+    - 鲜橙皮
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 在超市水果区购买新鲜橙子，取皮使用即可。
+    - 烘焙材料店也有售干橙皮或糖渍橙皮。

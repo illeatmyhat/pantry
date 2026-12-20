@@ -1,0 +1,41 @@
+fdc_id: 169816
+slug: prickly-pears-raw-northern-plains-indians
+description: Prickly pears, raw (Northern Plains Indians)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - prickly pear
+    - cactus pear
+    - tuna fruit
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Found in the produce section of Mexican or Latin American markets, and
+      sometimes well-stocked supermarkets in the Southwest.
+    - Sold seasonally; look for them near other exotic fruits.
+ja-JP:
+  name: ウチワサボテンの実、生（ノーザンプレーンズ・インディアン）
+  aliases:
+    - ウチワサボテンの実
+    - カクタスペア
+    - トゥナ
+  errand:
+    store: online
+    section: produce
+  notes:
+    - 日本ではほとんど流通しておらず、通販で入手するのが現実的です。
+    - ごくまれに高級果物店や輸入食材店で見かけることがあります。
+zh-CN:
+  name: 仙人掌果，生（北部平原印第安人）
+  aliases:
+    - 仙人掌果
+    - 仙桃
+    - 梨果仙人掌
+  errand:
+    store: online
+    section: fruits
+  notes:
+    - 国内超市少见，多通过电商或进口水果店购买。
+    - 部分南方地区有少量种植，应季时可能在水果摊见到。

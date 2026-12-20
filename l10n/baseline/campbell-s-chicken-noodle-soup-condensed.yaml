@@ -1,0 +1,37 @@
+fdc_id: 171556
+slug: campbell-s-chicken-noodle-soup-condensed
+description: CAMPBELL'S, Chicken Noodle Soup, condensed
+category: Soups, Sauces, and Gravies
+brand: CAMPBELL'S
+en-US:
+  aliases:
+    - chicken noodle soup
+    - condensed soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle.
+    - Condensed soups require adding water or milk before heating.
+ja-JP:
+  name: キャンベル、チキンヌードルスープ、濃縮
+  aliases:
+    - 濃縮スープ
+    - チキンヌードルスープ
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食品店や大型スーパーの缶詰コーナーで見つかる。
+    - 水を加えて薄めてから温めるタイプ。
+zh-CN:
+  name: 金宝汤、鸡肉面条汤、浓缩
+  aliases:
+    - 浓缩鸡肉面条汤
+    - 罐头汤
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 多见于进口超市或电商的罐头食品区。
+    - 为浓缩型，需加水稀释后加热。

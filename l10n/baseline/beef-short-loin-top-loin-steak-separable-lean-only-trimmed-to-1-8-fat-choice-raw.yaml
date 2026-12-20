@@ -1,0 +1,41 @@
+fdc_id: 173116
+slug: beef-short-loin-top-loin-steak-separable-lean-only-trimmed-to-1-8-fat-choice-raw
+description: Beef, short loin, top loin, steak, separable lean only, trimmed to
+  1/8" fat, choice, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top loin steak
+    - strip steak
+    - New York strip
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; often labeled New York strip or strip steak.
+    - Ask the butcher to trim closely if you want the leaner cut.
+ja-JP:
+  name: 牛肉、ショートロイン、トップロイン（ストリップ）、ステーキ、赤身のみ、脂身を1/8インチに整形、チョイス等級、生
+  aliases:
+    - ストリップステーキ
+    - ニューヨークストリップ
+    - サーロインステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 輸入牛のステーキ用ロイン肉として精肉コーナーにあります。
+    - 赤身のみは脂身を切り落とせば再現できます。
+zh-CN:
+  name: 牛肉，前腰脊，上腰肉（西冷），牛排，仅瘦肉，修边至1/8英寸脂肪，特选级，生
+  aliases:
+    - 西冷牛排
+    - 纽约客牛排
+    - 上腰牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区或进口牛肉冷柜可找到西冷牛排。
+    - 可让店员把肥边修掉以接近纯瘦的状态。

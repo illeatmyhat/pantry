@@ -1,0 +1,39 @@
+fdc_id: 174912
+slug: bread-irish-soda-prepared-from-recipe
+description: Bread, irish soda, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - Irish soda bread
+    - soda bread
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Look in the bakery section, especially around St. Patrick's Day; otherwise
+      bake at home from widely available ingredients.
+    - Made with baking soda as leavener instead of yeast — no specialty
+      ingredients needed.
+ja-JP:
+  name: パン、アイリッシュソーダブレッド、レシピから調製
+  aliases:
+    - ソーダブレッド
+    - アイリッシュソーダブレッド
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やアイリッシュパブ併設のベーカリーで見つかることがあります。
+    - 重曹をベーキングパウダー代わりに使った素朴なパンで、家庭でも簡単に作れます。
+zh-CN:
+  name: 面包，爱尔兰苏打面包，按食谱制作
+  aliases:
+    - 苏打面包
+    - 爱尔兰苏打面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内大型进口超市或西式烘焙店偶有售卖，也可在家用小苏打自制。
+    - 以小苏打代替酵母发酵，口感质朴，制作简单。

@@ -1,0 +1,29 @@
+fdc_id: 172078
+slug: burger-king-hash-brown-rounds
+description: BURGER KING, Hash Brown Rounds
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - hash brown rounds
+    - hash browns
+  errand: null
+  notes:
+    - Fast-food menu item; for home use buy frozen hash brown rounds in the
+      supermarket freezer aisle.
+ja-JP:
+  name: バーガーキング、ハッシュブラウンラウンド
+  aliases:
+    - ハッシュブラウン
+    - ハッシュドポテト
+  errand: null
+  notes:
+    - ファストフードのメニュー品。家庭用なら冷凍のハッシュドポテトがスーパーの冷凍食品売り場にある。
+zh-CN:
+  name: 汉堡王，圆形薯饼
+  aliases:
+    - 薯饼
+    - 圆薯饼
+  errand: null
+  notes:
+    - 快餐店餐品；如需在家制作可在超市冷冻区购买冷冻薯饼。

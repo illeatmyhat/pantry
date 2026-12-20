@@ -1,0 +1,36 @@
+fdc_id: 167901
+slug: pork-fresh-loin-sirloin-chops-or-roasts-boneless-separable-lean-only-raw
+description: Pork, fresh, loin, sirloin (chops or roasts), boneless, separable
+  lean only, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - boneless pork sirloin chops
+    - pork sirloin roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh pork case; trim away any visible fat to match the
+      lean-only description.
+ja-JP:
+  name: 豚肉、生鮮、ロイン、サーロイン（チョップまたはロースト用）、骨なし、赤身のみ、生
+  aliases:
+    - 豚ロース肉
+    - 豚サーロイン
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーの豚肉売り場にあります。脂身を取り除けば赤身のみの状態になります。
+zh-CN:
+  name: 猪肉，鲜，里脊（外脊），西冷（排或烤肉用），去骨，仅瘦肉，生
+  aliases:
+    - 猪外脊肉
+    - 猪里脊
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜猪肉区可购得，去除可见脂肪即为纯瘦肉。

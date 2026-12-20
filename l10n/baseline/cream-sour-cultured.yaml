@@ -1,0 +1,36 @@
+fdc_id: 171257
+slug: cream-sour-cultured
+description: Cream, sour, cultured
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - sour cream
+    - cultured sour cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle, typically near yogurt and cream cheese.
+    - Full-fat, reduced-fat, and fat-free versions are widely available.
+ja-JP:
+  name: クリーム、サワー、培養
+  aliases:
+    - サワークリーム
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのチルド乳製品コーナーで販売されています。
+    - クレームフレーシュで代用できる場合があります。
+zh-CN:
+  name: 酸奶油，发酵培养
+  aliases:
+    - 酸奶油
+    - 发酵酸奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 一般超市较少见，可在进口超市或会员制超市的乳制品区找到。
+    - 无法购得时，可用法式酸奶油（crème fraîche）或原味希腊酸奶代替。

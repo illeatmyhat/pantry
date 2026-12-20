@@ -1,0 +1,40 @@
+fdc_id: 167587
+slug: candies-milk-chocolate
+description: Candies, milk chocolate
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - milk chocolate
+    - milk chocolate candy
+    - chocolate bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle or near checkout; widely available in bar, chip,
+      and bag formats.
+    - Dark or semi-sweet chocolate can substitute in most recipes, though flavor
+      will differ.
+ja-JP:
+  name: キャンディ類、ミルクチョコレート
+  aliases:
+    - ミルクチョコレート
+    - チョコレート菓子
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・チョコレート売り場で広く販売されています。
+    - ビターチョコレートやスイートチョコレートで代用可能ですが、甘みが異なります。
+zh-CN:
+  name: 糖果，牛奶巧克力
+  aliases:
+    - 牛奶巧克力
+    - 奶油巧克力糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或糖果区均可找到，品种丰富。
+    - 可用黑巧克力代替，但甜度和口感会有所不同。

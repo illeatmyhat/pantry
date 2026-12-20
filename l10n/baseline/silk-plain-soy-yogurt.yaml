@@ -1,0 +1,37 @@
+fdc_id: 175227
+slug: silk-plain-soy-yogurt
+description: SILK Plain soy yogurt
+category: Legumes and Legume Products
+brand: SILK
+en-US:
+  aliases:
+    - plain soy yogurt
+    - soy yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near other plant-based yogurts.
+    - If unavailable, almond or coconut yogurt are common substitutes.
+ja-JP:
+  name: SILK プレーン豆乳ヨーグルト
+  aliases:
+    - 豆乳ヨーグルト
+    - ソイヨーグルト
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳・ヨーグルト売り場に置かれていることが多いです。
+    - 取り扱いがない場合は輸入食品店をご利用ください。
+zh-CN:
+  name: SILK 原味大豆酸奶
+  aliases:
+    - 豆奶酸奶
+    - 植物酸奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 多见于进口超市的冷藏酸奶区。
+    - 可用椰子或杏仁植物酸奶替代。

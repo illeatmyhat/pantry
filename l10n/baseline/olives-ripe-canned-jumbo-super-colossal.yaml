@@ -1,0 +1,40 @@
+fdc_id: 169095
+slug: olives-ripe-canned-jumbo-super-colossal
+description: Olives, ripe, canned (jumbo-super colossal)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned black olives
+    - jumbo black olives
+    - super colossal olives
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside other canned vegetables and
+      olives.
+    - Super colossal is the largest size grade; jumbo and colossal sizes are
+      more widely available if this exact size is hard to find.
+ja-JP:
+  name: オリーブ、熟成、缶詰（ジャンボ・スーパーコロッサル）
+  aliases:
+    - ブラックオリーブ缶
+    - 熟成オリーブ缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 輸入食品コーナーや缶詰コーナーで見つかることが多いです。
+    - スーパーコロッサルサイズは大きめのスーパーや輸入食品店で取り扱いがある場合があります。
+zh-CN:
+  name: 橄榄，成熟，罐装（特大号·超特大号）
+  aliases:
+    - 罐装黑橄榄
+    - 熟橄榄罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区或进口食品区找到。
+    - 超特大号规格在部分超市可能不常见，可考虑在进口超市或网购购买。

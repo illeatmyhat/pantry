@@ -1,0 +1,40 @@
+fdc_id: 173687
+slug: fish-salmon-chinook-smoked
+description: Fish, salmon, chinook, smoked
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - smoked salmon
+    - smoked king salmon
+    - lox
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the refrigerated deli or seafood case, often near bagels and
+      cream cheese.
+    - Smoked chinook is sometimes labeled smoked king salmon; nova lox is a
+      common substitute.
+ja-JP:
+  name: 魚、サーモン、キングサーモン（チヌーク）、燻製
+  aliases:
+    - スモークサーモン
+    - 燻製鮭
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 精肉・鮮魚売り場やチルドの加工食品コーナーで見つかります。
+    - キングサーモンの表示が多く、一般的なスモークサーモンで代用できます。
+zh-CN:
+  name: 鱼、鲑鱼、大鳞大马哈鱼（帝王鲑）、烟熏
+  aliases:
+    - 烟熏三文鱼
+    - 熏鲑鱼
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏的水产或熟食区可找到，常与即食食品摆放在一起。
+    - 可用普通烟熏三文鱼替代。

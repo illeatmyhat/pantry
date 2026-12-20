@@ -1,0 +1,40 @@
+fdc_id: 175197
+slug: beans-kidney-royal-red-mature-seeds-cooked-boiled-without-salt
+description: Beans, kidney, royal red, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - royal red kidney beans
+    - red kidney beans
+    - cooked kidney beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Royal red kidney beans are a darker, earthier variety; look for them
+      canned or dried in the bean aisle.
+    - Canned regular red kidney beans are a convenient substitute if royal red
+      are unavailable.
+ja-JP:
+  name: インゲン豆、キドニー、ロイヤルレッド、完熟種、調理済み、茹で、塩なし
+  aliases:
+    - レッドキドニービーンズ
+    - 赤いんげん豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥豆または缶詰として入手できます。
+    - 一般的な赤いんげん豆（キドニービーンズ缶）で代用可能です。
+zh-CN:
+  name: 菜豆，红腰豆，皇家红，成熟种子，熟制，水煮，不加盐
+  aliases:
+    - 红腰豆
+    - 红芸豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 普通超市豆制品区或罐头区可找到红腰豆罐头，干货区也有干红腰豆出售。
+    - 普通红腰豆可作为替代品。

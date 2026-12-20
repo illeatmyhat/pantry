@@ -1,0 +1,39 @@
+fdc_id: 169725
+slug: wheat-sprouted
+description: Wheat, sprouted
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - sprouted wheat
+    - wheat sprouts
+    - sprouted wheat berries
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find sprouted wheat berries in the produce section near other sprouts, or
+      in the natural/health foods aisle. They can also be found in bulk bins at
+      health food stores.
+ja-JP:
+  name: 小麦、発芽
+  aliases:
+    - 発芽小麦
+    - 小麦スプラウト
+    - スプラウト小麦
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - 自然食品店や健康食品専門店で購入できます。一部の大型スーパーの自然食品コーナーにある場合もあります。
+zh-CN:
+  name: 小麦，发芽
+  aliases:
+    - 发芽小麦
+    - 小麦芽
+    - 小麦嫩芽
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 可在有机食品店或大型超市的健康食品区找到发芽小麦。也可通过线上渠道购买。

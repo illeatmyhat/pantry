@@ -1,0 +1,41 @@
+fdc_id: 171191
+slug: sauce-cheese-ready-to-serve
+description: Sauce, cheese, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cheese sauce
+    - nacho cheese sauce
+    - cheddar sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in jars or cans in the condiments or canned goods aisle, sometimes
+      refrigerated near deli dips.
+    - Velveeta-style processed cheese or jarred nacho cheese are common
+      off-the-shelf options.
+ja-JP:
+  name: ソース、チーズ、そのまま使えるタイプ
+  aliases:
+    - チーズソース
+    - ナチョチーズソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで缶入り・瓶入りのチーズソースが見つかります。
+    - 国内では市販のホワイトソースやチーズフォンデュ用ソースで代用できます。
+zh-CN:
+  name: 奶酪酱，即食型
+  aliases:
+    - 芝士酱
+    - 奶酪酱
+    - 车打奶酪酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的进口食品区找到罐装或瓶装芝士酱。
+    - 国内超市偶有销售奶酪涮锅酱，可作为替代品。

@@ -1,0 +1,26 @@
+fdc_id: 169038
+slug: restaurant-italian-cheese-ravioli-with-marinara-sauce
+description: Restaurant, Italian, cheese ravioli with marinara sauce
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - cheese ravioli with marinara
+  errand: null
+  notes:
+    - This is a restaurant menu item. For home cooking, buy refrigerated or
+      frozen cheese ravioli and jarred marinara at a supermarket.
+ja-JP:
+  name: レストラン、イタリア料理、チーズラビオリ、マリナラソース添え
+  aliases:
+    - チーズラビオリ
+  errand: null
+  notes:
+    - これはレストランのメニュー料理です。自宅で作る場合はチルドまたは冷凍のラビオリと瓶詰めトマトソースを購入してください。
+zh-CN:
+  name: 餐厅，意大利菜，奶酪意式饺配马里纳拉番茄酱
+  aliases:
+    - 奶酪意大利饺
+  errand: null
+  notes:
+    - 这是餐厅菜肴。在家制作可购买冷藏或冷冻意式饺和瓶装番茄酱。

@@ -1,0 +1,36 @@
+fdc_id: 168513
+slug: brussels-sprouts-cooked-boiled-drained-with-salt
+description: Brussels sprouts, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Brussels sprouts
+    - cooked Brussels sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh Brussels sprouts are in the produce section; frozen are in the
+      freezer aisle. Boil or steam from raw and add salt to replicate this
+      preparation.
+ja-JP:
+  name: 芽キャベツ、調理済み、茹で、水切り、塩味
+  aliases:
+    - 芽キャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮の芽キャベツはスーパーの青果売り場で購入できます。冷凍品も冷凍食品コーナーで見つかることがあります。
+zh-CN:
+  name: 抱子甘蓝，熟制，水煮，沥干，加盐
+  aliases:
+    - 抱子甘蓝
+    - 小包菜
+    - 球芽甘蓝
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 抱子甘蓝在普通超市较少见，可在进口超市或大型会员店的蔬菜区找到，冷冻区有时也有售。

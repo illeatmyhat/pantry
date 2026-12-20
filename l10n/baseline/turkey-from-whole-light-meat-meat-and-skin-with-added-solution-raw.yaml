@@ -1,0 +1,38 @@
+fdc_id: 174511
+slug: turkey-from-whole-light-meat-meat-and-skin-with-added-solution-raw
+description: Turkey from whole, light meat, meat and skin, with added solution, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey breast
+    - turkey white meat
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found fresh in the poultry case; whole turkeys are seasonal but turkey
+      breast is usually year-round.
+    - "\"Added solution\" means it's been enhanced/basted with broth or saline."
+ja-JP:
+  name: 七面鳥、丸鶏由来、白身肉、肉と皮、溶液添加（加水処理）、生
+  aliases:
+    - ターキー
+    - 七面鳥の胸肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥は一般的なスーパーではあまり扱わず、輸入食材店や精肉専門店、年末は予約販売が中心。
+    - 入手しにくい場合は鶏むね肉で代用できる。
+zh-CN:
+  name: 火鸡，取自整只，白肉，带肉带皮，注入溶液（加水处理），生
+  aliases:
+    - 火鸡胸肉
+    - 火鸡白肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，多在进口超市、精品超市或电商节庆时供应。
+    - 买不到时可用鸡胸肉替代。

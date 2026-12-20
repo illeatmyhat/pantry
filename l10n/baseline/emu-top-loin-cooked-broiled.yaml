@@ -1,0 +1,35 @@
+fdc_id: 174480
+slug: emu-top-loin-cooked-broiled
+description: Emu, top loin, cooked, broiled
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - emu top loin
+    - emu steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Emu meat is rare; try game-meat butchers or order online.
+    - Often sold frozen as steaks or fillets.
+ja-JP:
+  name: エミュー、トップロイン、加熱調理済み、直火焼き
+  aliases:
+    - エミュー肉
+    - エミューステーキ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - エミュー肉はほぼ流通しておらず、ジビエ専門の通販などで購入する。
+zh-CN:
+  name: 鸸鹋，上腰肉，烹制，炙烤
+  aliases:
+    - 鸸鹋肉
+    - 鸵鸟肉替代
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 鸸鹋肉极少见，多需网购或特种肉类专卖店。

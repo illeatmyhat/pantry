@@ -1,0 +1,37 @@
+fdc_id: 172953
+slug: sausage-polish-beef-with-chicken-hot
+description: Sausage, Polish, beef with chicken, hot
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - hot Polish sausage
+    - kielbasa
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the packaged sausage or deli case near hot dogs and smoked
+      sausages.
+ja-JP:
+  name: ソーセージ、ポーランド風、牛肉と鶏肉、辛口
+  aliases:
+    - ポーリッシュソーセージ
+    - ケルバサ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのソーセージ売り場で探すとよい。
+    - 入手しにくい場合は粗挽きのスモークソーセージで代用できる。
+zh-CN:
+  name: 香肠，波兰式，牛肉混合鸡肉，辣味
+  aliases:
+    - 波兰香肠
+    - 辣味烟熏肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市或大型超市的香肠冷藏区寻找。
+    - 不易购得时可用粗粒烟熏香肠替代。

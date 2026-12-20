@@ -1,0 +1,37 @@
+fdc_id: 168958
+slug: pasta-mix-italian-four-cheese-lasagna-unprepared
+description: Pasta mix, Italian four cheese lasagna, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - four cheese lasagna mix
+    - lasagna dinner kit
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the boxed dinner mix aisle near the pasta and sauces.
+    - You add your own ingredients like cheese and milk per the box directions.
+ja-JP:
+  name: パスタミックス、イタリアン・フォーチーズ・ラザニア、調理前
+  aliases:
+    - ラザニアの素
+    - ラザニアキット
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーのパスタ・洋食材コーナーで探すとよい。
+    - 入手しにくい場合はラザニア用乾麺とチーズを別々に揃えて代用できる。
+zh-CN:
+  name: 意大利面调料包，意式四种奶酪千层面，未调制
+  aliases:
+    - 千层面调料包
+    - 千层面套装
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或大型卖场的意面、西餐食材区寻找。
+    - 若买不到，可分别购买千层面皮和奶酪自行搭配。

@@ -1,0 +1,37 @@
+fdc_id: 172891
+slug: soup-cream-of-asparagus-canned-prepared-with-equal-volume-milk
+description: Soup, cream of asparagus, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - cream of asparagus soup
+    - asparagus soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find condensed cream of asparagus soup in the canned soup aisle; prepare
+      by mixing with equal parts milk.
+    - Less common than cream of mushroom or tomato; check larger supermarkets or
+      order online if not stocked.
+ja-JP:
+  name: スープ、アスパラガスのクリームスープ、缶詰、同量の牛乳で調製したもの
+  aliases:
+    - アスパラガスのクリームスープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手可能な場合があります。
+    - 国内では一般的なスープ缶ではないため、代替としてコーンクリームスープ缶などが使われることもあります。
+zh-CN:
+  name: 汤，奶油芦笋汤，罐装，加等量牛奶调制
+  aliases:
+    - 奶油芦笋汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用自制芦笋奶油汤代替。

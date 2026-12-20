@@ -1,0 +1,37 @@
+fdc_id: 171112
+slug: duck-young-duckling-domesticated-white-pekin-leg-meat-and-skin-bone-in-cooked-roasted
+description: Duck, young duckling, domesticated, White Pekin, leg, meat and
+  skin, bone in, cooked, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - duck legs
+    - Pekin duck legs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Whole ducks are sometimes in supermarket freezers, but individual duck
+      legs usually require a butcher, Asian market, or online order.
+ja-JP:
+  name: アヒル、若鴨、家禽、ホワイトペキン種、もも肉、肉と皮、骨付き、加熱、ロースト
+  aliases:
+    - 鴨もも肉
+    - 合鴨もも肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や輸入食材店、業務スーパーで扱われることが多いです。
+    - 一般のスーパーでは冷凍の合鴨肉が見つかる場合があります。
+zh-CN:
+  name: 鸭，雏鸭，家养，北京白鸭，腿，肉和皮，带骨，煮熟，烤制
+  aliases:
+    - 鸭腿
+    - 北京鸭腿
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 大型超市或菜市场的禽肉区可买到鸭腿，部分需到专门肉档或线上购买。

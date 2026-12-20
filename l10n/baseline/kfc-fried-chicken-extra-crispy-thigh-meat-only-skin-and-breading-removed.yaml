@@ -1,0 +1,27 @@
+fdc_id: 170742
+slug: kfc-fried-chicken-extra-crispy-thigh-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, EXTRA CRISPY, Thigh, meat only, skin and breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Extra Crispy fried chicken thigh
+  errand: null
+  notes:
+    - This is a menu item from KFC, available only at the restaurant.
+ja-JP:
+  name: KFC、フライドチキン、エクストラクリスピー、もも肉、肉のみ、皮と衣を除いたもの
+  aliases:
+    - ケンタッキー
+    - KFCフライドチキン
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）の店舗で購入するメニュー商品です。
+zh-CN:
+  name: 肯德基，炸鸡，特脆，鸡腿，仅肉，去皮去裹粉
+  aliases:
+    - 肯德基炸鸡
+    - KFC炸鸡腿
+  errand: null
+  notes:
+    - 这是肯德基餐厅的菜单食品，只能在门店购买。

@@ -1,0 +1,35 @@
+fdc_id: 174799
+slug: snacks-clif-bar-mixed-flavors
+description: Snacks, CLIF BAR, mixed flavors
+category: Snacks
+brand: CLIF BAR
+en-US:
+  aliases:
+    - Clif Bar
+    - energy bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found with energy and granola bars in the snack aisle, often near the
+      checkout or sports nutrition section.
+ja-JP:
+  name: スナック、クリフバー、各種フレーバー
+  aliases:
+    - クリフバー
+    - エナジーバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 輸入食品店やスポーツショップで扱うこともあるが、確実に入手するならオンラインが早い。
+zh-CN:
+  name: 零食、CLIF能量棒、混合口味
+  aliases:
+    - 能量棒
+    - 克里夫能量棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 进口超市偶有售卖，网购或跨境电商更易买到。

@@ -1,0 +1,31 @@
+fdc_id: 171958
+slug: fish-cusk-raw
+description: Fish, cusk, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - cusk
+    - cusk fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A firm white-fleshed cod relative sold mainly in New England fish markets.
+    - Substitute cod, haddock, or pollock if unavailable.
+ja-JP:
+  name: 魚、カスク（タラ科）、生
+  aliases:
+    - カスク
+  errand: null
+  notes:
+    - 北大西洋産のタラ科の魚で、日本ではほとんど流通していません。
+    - 代用にはタラやスケトウダラが使えます。
+zh-CN:
+  name: 鱼，单鳍鳕（茴鱼/魣鳕），生
+  aliases:
+    - 单鳍鳕
+  errand: null
+  notes:
+    - 北大西洋的鳕鱼近亲，国内基本无售。
+    - 可用鳕鱼或狭鳕替代。

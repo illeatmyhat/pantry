@@ -1,0 +1,37 @@
+fdc_id: 175219
+slug: silk-vanilla-soymilk
+description: SILK Vanilla, soymilk
+category: Legumes and Legume Products
+brand: Silk
+en-US:
+  aliases:
+    - vanilla soy milk
+    - soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look in the refrigerated dairy case near other plant milks, or in
+      shelf-stable cartons in the natural foods aisle.
+ja-JP:
+  name: シルク バニラ、豆乳
+  aliases:
+    - 豆乳
+    - 調整豆乳（バニラ味）
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 豆乳は紙パックで常温棚または冷蔵棚にあります。
+    - バニラ風味は調整豆乳で代用できます。
+zh-CN:
+  name: Silk 香草味豆奶
+  aliases:
+    - 香草豆奶
+    - 豆奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 常温利乐包豆奶在常温饮品区，冷藏装在乳品冷柜旁。
+    - 可用普通甜味豆奶替代。

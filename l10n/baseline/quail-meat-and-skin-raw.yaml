@@ -1,0 +1,38 @@
+fdc_id: 172418
+slug: quail-meat-and-skin-raw
+description: Quail, meat and skin, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - quail
+    - whole quail
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at butcher shops, gourmet grocers, or game-bird suppliers; rarely in
+      ordinary supermarkets.
+    - Some larger markets carry it frozen.
+ja-JP:
+  name: うずら、肉と皮、生
+  aliases:
+    - うずら肉
+    - うずら
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店や高級スーパー、ジビエ・鳥肉専門店で扱う。
+    - 通常の冷凍で流通することもある。
+zh-CN:
+  name: 鹌鹑，肉和皮，生
+  aliases:
+    - 鹌鹑
+    - 整只鹌鹑
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在农贸市场禽类摊位、高档超市或专营店购买。
+    - 常以冷冻形式出售。

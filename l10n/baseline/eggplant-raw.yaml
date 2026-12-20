@@ -1,0 +1,35 @@
+fdc_id: 169228
+slug: eggplant-raw
+description: Eggplant, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - eggplant
+    - aubergine
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets, with peak season in late summer.
+    - Varieties range from large globe to slender Japanese or Italian types.
+ja-JP:
+  name: ナス、生
+  aliases:
+    - なす
+    - 茄子
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年入手可能。夏が旬で最も多く出回ります。
+zh-CN:
+  name: 茄子，生
+  aliases:
+    - 茄子
+    - 紫茄子
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，夏秋季为盛产期，品种丰富。

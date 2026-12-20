@@ -1,0 +1,40 @@
+fdc_id: 170531
+slug: spinach-cooked-boiled-drained-with-salt
+description: Spinach, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked spinach
+    - boiled spinach
+    - sautéed spinach
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh or frozen spinach and boil or steam it at home; frozen spinach
+      is a convenient ready-to-cook alternative found in the frozen aisle.
+    - Canned spinach is also available in the canned vegetables aisle if you
+      want a shelf-stable option.
+ja-JP:
+  name: ほうれん草、調理済み、茹で、水切り、塩使用
+  aliases:
+    - ほうれん草のおひたし
+    - 茹でほうれん草
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のほうれん草は野菜売り場で通年入手可能。冷凍ほうれん草は冷凍コーナーにもあり便利です。
+    - 塩茹でして水気を絞るだけで同じ仕上がりになります。
+zh-CN:
+  name: 菠菜，熟制，水煮，沥干，加盐
+  aliases:
+    - 煮菠菜
+    - 焯水菠菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜菠菜在各大超市蔬菜区均有售，购回后焯水沥干即可。
+    - 冷冻菠菜可在冷冻区找到，作为替代选择同样方便。

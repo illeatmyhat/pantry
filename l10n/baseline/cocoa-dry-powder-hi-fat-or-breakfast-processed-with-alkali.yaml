@@ -1,0 +1,40 @@
+fdc_id: 170657
+slug: cocoa-dry-powder-hi-fat-or-breakfast-processed-with-alkali
+description: Cocoa, dry powder, hi-fat or breakfast, processed with alkali
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - Dutch-process cocoa powder
+    - alkalized cocoa powder
+    - breakfast cocoa
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for 'Dutch-process' or 'alkalized' on the label in the baking aisle;
+      it has a darker color and milder flavor than natural cocoa powder.
+    - Not interchangeable with natural cocoa in recipes that rely on baking soda
+      for leavening.
+ja-JP:
+  name: ココア・粉末・高脂肪またはブレックファスト用・アルカリ処理
+  aliases:
+    - ダッチプロセスココア
+    - アルカリ処理ココアパウダー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーで「オランダ式（ダッチプロセス）」と表記されたものが該当します。
+    - 無糖の純ココアと異なり酸性度が低いため、ベーキングソーダを使うレシピでは代替に注意が必要です。
+zh-CN:
+  name: 可可粉・高脂或早餐用・碱处理
+  aliases:
+    - 荷兰式可可粉
+    - 碱化可可粉
+    - 早餐可可粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 在烘焙原料区可找到，通常标注

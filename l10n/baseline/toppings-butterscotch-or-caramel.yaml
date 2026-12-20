@@ -1,0 +1,41 @@
+fdc_id: 168841
+slug: toppings-butterscotch-or-caramel
+description: Toppings, butterscotch or caramel
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - caramel sauce
+    - butterscotch sauce
+    - caramel topping
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the ice cream topping aisle, often near hot fudge and chocolate
+      syrup.
+    - Butterscotch and caramel toppings are interchangeable in most dessert
+      applications.
+ja-JP:
+  name: トッピング、バタースコッチまたはキャラメル
+  aliases:
+    - キャラメルソース
+    - バタースコッチソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのデザートソースコーナーやアイスクリームトッピング売り場で見つかります。
+    - 輸入食品コーナーにも取り扱いがある場合があります。
+zh-CN:
+  name: 甜品酱，奶油糖或焦糖口味
+  aliases:
+    - 焦糖酱
+    - 奶油糖酱
+    - 焦糖淋酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常陈列在超市的甜品酱或烘焙原料区，与巧克力酱等放在一起。
+    - 焦糖酱与奶油糖酱风味相近，可互相替代使用。

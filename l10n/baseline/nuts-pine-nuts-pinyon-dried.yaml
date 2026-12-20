@@ -1,0 +1,39 @@
+fdc_id: 170592
+slug: nuts-pine-nuts-pinyon-dried
+description: Nuts, pine nuts, pinyon, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - pine nuts
+    - pignoli
+    - pinon nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack nut aisle or bulk bins; also stocked near baking
+      ingredients in many supermarkets.
+    - Pignoli are the Italian variety; pinyon pine nuts are smaller and have a
+      stronger flavor.
+ja-JP:
+  name: ナッツ、松の実、ピニョン（アメリカ松）、乾燥
+  aliases:
+    - 松の実
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの製菓・乾物コーナーで取り扱いがあります。
+    - イタリア産の松の実より小粒で風味が強いのが特徴です。
+zh-CN:
+  name: 坚果，松仁，美洲松（皮尼翁松），干制
+  aliases:
+    - 松仁
+    - 松子
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市干货区或坚果零食区通常有售。
+    - 皮尼翁松子比常见的东北松子略小，风味更浓郁。

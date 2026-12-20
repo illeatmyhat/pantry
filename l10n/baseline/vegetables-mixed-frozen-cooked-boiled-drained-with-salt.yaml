@@ -1,0 +1,41 @@
+fdc_id: 170142
+slug: vegetables-mixed-frozen-cooked-boiled-drained-with-salt
+description: Vegetables, mixed, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen mixed vegetables
+    - mixed vegetable blend
+    - veggie mix
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; standard blends typically include
+      carrots, peas, corn, and green beans.
+    - No substitution needed — fresh or canned mixed vegetables work in most
+      recipes.
+ja-JP:
+  name: 野菜ミックス、冷凍、調理済み、ゆで、水切り、塩使用
+  aliases:
+    - 冷凍ミックスベジタブル
+    - 冷凍野菜ミックス
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで購入できます。
+    - にんじん・いんげん・とうもろこし・グリーンピースなどが入った定番ブレンドが一般的です。
+zh-CN:
+  name: 蔬菜什锦，冷冻，烹饪，水煮，沥干，加盐
+  aliases:
+    - 冷冻什锦蔬菜
+    - 速冻杂菜
+    - 混合冻蔬菜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可购买，常见组合包括胡萝卜、青豆、玉米和豌豆。
+    - 新鲜蔬菜或罐装什锦蔬菜均可替代使用。

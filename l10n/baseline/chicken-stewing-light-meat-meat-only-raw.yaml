@@ -1,0 +1,38 @@
+fdc_id: 173643
+slug: chicken-stewing-light-meat-meat-only-raw
+description: Chicken, stewing, light meat, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - stewing hen breast
+    - stewing chicken white meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Stewing hens are older birds best for soups and stocks; ask a butcher or
+      look for 'fowl' or 'soup chicken'.
+    - An ordinary broiler chicken breast is a common substitute.
+ja-JP:
+  name: 鶏肉、シチュー用（成鶏）、ささみ・むね（白身肉）、赤身肉のみ、生
+  aliases:
+    - 親鶏むね肉
+    - ひね鶏むね肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 成鶏（親鶏）の肉は専門店や精肉店で扱われることが多いです。
+    - 通常の若鶏むね肉で代用できます。
+zh-CN:
+  name: 鸡肉，炖用（老母鸡），白肉，仅瘦肉，生
+  aliases:
+    - 老母鸡胸肉
+    - 炖鸡白肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 老母鸡多在菜市场或肉铺购买，适合炖汤。
+    - 普通鸡胸肉可作替代。

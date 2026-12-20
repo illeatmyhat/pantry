@@ -1,0 +1,38 @@
+fdc_id: 174694
+slug: beef-loin-top-sirloin-filet-boneless-separable-lean-only-trimmed-to-0-fat-choice-cooked-grilled
+description: Beef, loin, top sirloin filet, boneless, separable lean only,
+  trimmed to 0" fat, choice, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin steak
+    - sirloin filet
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as top sirloin steak in the beef case.
+    - Look for USDA Choice grade if specified.
+ja-JP:
+  name: 牛肉、ロイン、トップサーロインフィレ、骨なし、赤身のみ、脂肪0インチにトリミング、チョイス等級、調理済み、グリル
+  aliases:
+    - サーロインステーキ
+    - 牛サーロイン
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場でサーロインステーキ用の生肉として販売されています。
+    - 厚切りのステーキ用はやや大型スーパーで見つけやすいです。
+zh-CN:
+  name: 牛肉、里脊、上后腰脊菲力、去骨、仅瘦肉、修剪至0英寸脂肪、特选级、烹制、烤制
+  aliases:
+    - 西冷牛排
+    - 上后腰牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可买到生的西冷或后腰牛排。
+    - 进口分级牛排可在大型超市或进口超市找到。

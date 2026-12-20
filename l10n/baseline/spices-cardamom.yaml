@@ -1,0 +1,39 @@
+fdc_id: 170919
+slug: spices-cardamom
+description: Spices, cardamom
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - cardamom
+    - cardamom pods
+    - ground cardamom
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Available ground or as whole pods in the spice aisle; pods are also common
+      in stores with a good international section.
+    - Green cardamom is the most widely sold variety; black cardamom is less
+      common and may require a specialty or international market.
+ja-JP:
+  name: スパイス、カルダモン
+  aliases:
+    - カルダモン
+    - 小荳蔻
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - パウダー状のものはスーパーの調味料・スパイスコーナーで購入可能です。ホールのさやはインド・中東系食材店や輸入食材店で見つかりやすいです。
+zh-CN:
+  name: 香料，小豆蔻
+  aliases:
+    - 小豆蔻
+    - 豆蔻
+    - 绿豆蔻
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 大型超市的香料调味品区通常有小豆蔻粉出售，整粒豆蔻荚在进口超市或网购平台更易找到。

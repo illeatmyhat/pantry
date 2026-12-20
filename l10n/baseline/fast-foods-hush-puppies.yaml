@@ -1,0 +1,27 @@
+fdc_id: 170301
+slug: fast-foods-hush-puppies
+description: Fast foods, hush puppies
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - hush puppies
+  errand: null
+  notes:
+    - A side dish of deep-fried cornmeal balls, usually bought at restaurants or
+      made at home; frozen versions exist in the freezer aisle of some
+      supermarkets.
+ja-JP:
+  name: ファストフード、ハッシュパピー（コーンミールの揚げ団子）
+  aliases:
+    - ハッシュパピー
+  errand: null
+  notes:
+    - コーンミールを揚げた南部料理の付け合わせで、日本の小売店ではほとんど扱われていません。
+zh-CN:
+  name: 快餐，玉米面炸团（hush puppies）
+  aliases:
+    - 玉米面炸球
+  errand: null
+  notes:
+    - 美国南方的油炸玉米面小球，属餐厅或自制食品，国内零售基本不售。

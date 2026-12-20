@@ -1,0 +1,39 @@
+fdc_id: 169331
+slug: broccoli-stalks-raw
+description: Broccoli, stalks, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - broccoli stems
+    - broccoli stalks
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for whole broccoli heads and use the thick main stems, or check the
+      cut vegetable section where stalks are sometimes sold separately.
+    - Broccoli stems are milder than florets and can substitute for kohlrabi or
+      similar firm vegetables.
+ja-JP:
+  name: ブロッコリー、茎、生
+  aliases:
+    - ブロッコリーの茎
+    - ブロッコリー茎
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - ブロッコリーの茎は花蕾部分と一緒に販売されており、切り落とした茎として利用できます。
+    - 房の部分より甘みが少なく、コリコリとした食感でコールラビの代わりにもなります。
+zh-CN:
+  name: 西兰花，茎，生
+  aliases:
+    - 西蓝花茎
+    - 花椰菜茎
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 西蓝花茎通常随整株西蓝花一同出售，也可在部分超市蔬菜区找到单独售卖的茎段。
+    - 口感爽脆，可替代球茎甘蓝等质地相似的蔬菜使用。

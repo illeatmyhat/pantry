@@ -1,0 +1,39 @@
+fdc_id: 167784
+slug: guava-nectar-canned-with-added-ascorbic-acid
+description: Guava nectar, canned, with added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - guava nectar
+    - guava juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look in the juice or international foods aisle; many mainstream
+      supermarkets carry canned guava nectar.
+    - If unavailable, try a Latin American or Caribbean grocery.
+ja-JP:
+  name: グアバネクター、缶詰、アスコルビン酸添加
+  aliases:
+    - グアバネクター
+    - グアバジュース
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食品店やエスニック系スーパーの飲料コーナーで見つかることが多いです。
+    - 国内の大型スーパーでは取り扱いが限られるため、オンライン購入も選択肢です。
+zh-CN:
+  name: 番石榴花蜜，罐装，添加抗坏血酸
+  aliases:
+    - 番石榴汁
+    - 芭乐汁
+    - 番石榴花蜜饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 大型超市的果汁饮料区通常有售，也可在进口食品超市找到。
+    - 若购买不到，可用新鲜番石榴榨汁代替。

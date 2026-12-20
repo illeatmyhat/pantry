@@ -1,0 +1,38 @@
+fdc_id: 169875
+slug: salad-dressing-sweet-and-sour
+description: Salad dressing, sweet and sour
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - sweet and sour dressing
+    - sweet & sour salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the salad dressing aisle alongside other bottled dressings.
+    - If unavailable, a mix of rice vinegar, sugar, and a touch of oil makes a
+      quick substitute.
+ja-JP:
+  name: サラダドレッシング、甘酢味
+  aliases:
+    - 甘酢ドレッシング
+    - スイートアンドサワードレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのドレッシング売り場で購入できます。
+    - 甘酢ドレッシングが見つからない場合は、酢・砂糖・油を混ぜて代用できます。
+zh-CN:
+  name: 沙拉酱，糖醋口味
+  aliases:
+    - 糖醋沙拉酱
+    - 甜酸沙拉酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 可在超市调味品区的沙拉酱货架上找到。
+    - 若找不到，可用白醋、白糖和少许油自制糖醋汁代替。

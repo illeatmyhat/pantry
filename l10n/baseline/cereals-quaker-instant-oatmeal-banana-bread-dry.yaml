@@ -1,0 +1,35 @@
+fdc_id: 174638
+slug: cereals-quaker-instant-oatmeal-banana-bread-dry
+description: Cereals, QUAKER, Instant Oatmeal, Banana Bread, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - banana bread instant oatmeal
+    - instant oatmeal packets
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal/oatmeal aisle, usually sold in multi-packet
+      boxes.
+ja-JP:
+  name: シリアル、QUAKER、インスタントオートミール、バナナブレッド味、乾燥
+  aliases:
+    - インスタントオートミール
+    - オートミール
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで見つかりやすく、普通のスーパーでは味付きタイプの取り扱いは限られる。
+zh-CN:
+  name: 麦片，桂格（QUAKER），即食燕麦片，香蕉面包味，干
+  aliases:
+    - 即食燕麦片
+    - 桂格燕麦
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在谷物冲饮区可找到，调味款多见于进口超市或电商。

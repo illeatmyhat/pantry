@@ -1,0 +1,37 @@
+fdc_id: 168556
+slug: catsup
+description: Catsup
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - ketchup
+    - tomato ketchup
+    - tomato sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near mustard and relish.
+    - A staple at virtually every supermarket.
+ja-JP:
+  name: ケチャップ
+  aliases:
+    - トマトケチャップ
+    - ケチャップソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで販売されています。
+zh-CN:
+  name: 番茄酱
+  aliases:
+    - 茄汁
+    - 番茄沙司
+    - ketchup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 各大超市调味品区均有销售。

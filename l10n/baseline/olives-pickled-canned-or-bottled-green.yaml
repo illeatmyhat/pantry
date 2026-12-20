@@ -1,0 +1,40 @@
+fdc_id: 169096
+slug: olives-pickled-canned-or-bottled-green
+description: Olives, pickled, canned or bottled, green
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - green olives
+    - pitted green olives
+    - manzanilla olives
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or canned goods aisle alongside pickles and capers.
+    - Stuffed or unstuffed varieties are widely available; choose based on your
+      recipe's needs.
+ja-JP:
+  name: オリーブ、酢漬け、缶詰またはビン詰め、グリーン
+  aliases:
+    - グリーンオリーブ
+    - 青オリーブ
+  errand:
+    store: primary
+    section: international
+  notes:
+    - スーパーの輸入食品コーナーや缶詰コーナーで見つかることが多いです。
+    - 大型スーパーや輸入食品店の方が種類が豊富です。
+zh-CN:
+  name: 橄榄，腌制，罐装或瓶装，青橄榄
+  aliases:
+    - 青橄榄
+    - 绿橄榄
+    - 腌橄榄
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 通常在超市的罐头区或进口食品区可以找到。
+    - 大型超市和进口超市（如山姆会员店）选择更多。

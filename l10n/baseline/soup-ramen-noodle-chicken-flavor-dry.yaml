@@ -1,0 +1,39 @@
+fdc_id: 171615
+slug: soup-ramen-noodle-chicken-flavor-dry
+description: Soup, ramen noodle, chicken flavor, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken ramen
+    - instant ramen noodles
+    - ramen noodle soup packet
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found in the soup or instant noodle aisle at any supermarket.
+    - Often sold in single-serving brick or cup form.
+ja-JP:
+  name: スープ、ラーメン（インスタント麺）、チキン味、乾燥
+  aliases:
+    - インスタントラーメン
+    - 袋麺
+    - チキンラーメン
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - スーパーのインスタント麺コーナーで入手できます。袋麺タイプで販売されています。
+zh-CN:
+  name: 汤，方便拉面，鸡肉口味，干燥
+  aliases:
+    - 鸡味方便面
+    - 速食拉面
+    - 鸡汤拉面
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 在超市方便食品区或面条区可找到。
+    - 通常以袋装或桶装形式出售。

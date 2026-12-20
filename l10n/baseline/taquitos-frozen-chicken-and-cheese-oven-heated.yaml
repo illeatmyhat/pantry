@@ -1,0 +1,36 @@
+fdc_id: 169771
+slug: taquitos-frozen-chicken-and-cheese-oven-heated
+description: Taquitos, frozen, chicken and cheese, oven-heated
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - chicken and cheese taquitos
+    - frozen taquitos
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen foods aisle near other frozen Mexican entrees and
+      snacks.
+ja-JP:
+  name: タキート、冷凍、チキン・チーズ入り、オーブン加熱
+  aliases:
+    - 冷凍タキート
+    - チキンチーズタキート
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの大型店の冷凍コーナーで見つかることがあります。
+    - 一般的なスーパーでは入手しにくい商品です。
+zh-CN:
+  name: 塔基多卷（taquitos），冷冻，鸡肉芝士馅，烤箱加热
+  aliases:
+    - 冷冻鸡肉芝士卷
+    - 墨西哥卷
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内普通超市基本买不到，可通过进口商品电商或精品超市冷冻区寻找。

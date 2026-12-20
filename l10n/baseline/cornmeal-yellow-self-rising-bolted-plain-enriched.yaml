@@ -1,0 +1,38 @@
+fdc_id: 168868
+slug: cornmeal-yellow-self-rising-bolted-plain-enriched
+description: Cornmeal, yellow, self-rising, bolted, plain, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - self-rising yellow cornmeal
+    - bolted cornmeal mix
+    - enriched cornmeal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle near other cornmeal and flour products.
+    - Bolted cornmeal is finer than whole-grain but coarser than degerminated;
+      plain means no added flour or other mix-ins beyond leavening.
+ja-JP:
+  name: コーンミール、黄色、自己膨張性、ボルテッド（粗びき）、プレーン、強化
+  aliases:
+    - イエローコーンミール（ベーキングパウダー入り）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - ベーキングパウダーなしの通常のコーンミールで代用する場合は、ベーキングパウダーと塩を別途加えてください。
+zh-CN:
+  name: 玉米粉，黄色，自发，粗磨，原味，强化
+  aliases:
+    - 黄玉米粉
+    - 自发玉米粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较难找到，建议在进口食品超市或跨境电商购买。
+    - 如购买普通黄玉米粉，可自行加入泡打粉和盐配制自发粉。

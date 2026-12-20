@@ -1,0 +1,42 @@
+fdc_id: 171875
+slug: beverages-carbonated-limeade-high-caffeine
+description: Beverages, carbonated, limeade, high caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - limeade energy drink
+    - caffeinated limeade soda
+    - lime energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look in the energy drink or carbonated beverage aisle; many major
+      supermarkets carry caffeinated limeade sodas alongside other energy
+      drinks.
+    - If a specific brand is needed, convenience stores and online retailers
+      often have the widest selection.
+ja-JP:
+  name: 飲料、炭酸入り、ライムエード、高カフェイン
+  aliases:
+    - カフェイン入りライムソーダ
+    - ライムエナジードリンク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーではあまり見かけないため、輸入食品店やコンビニのエナジードリンクコーナーを探してみてください。
+    - ライム風味のエナジードリンクはオンラインでも購入可能です。
+zh-CN:
+  name: 饮料，碳酸，青柠水，高咖啡因
+  aliases:
+    - 高咖啡因青柠苏打
+    - 青柠功能饮料
+    - 含咖啡因青柠汽水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区的功能饮料或碳酸饮料货架找到。
+    - 电商平台上也有更多进口高咖啡因青柠饮料可供选择。

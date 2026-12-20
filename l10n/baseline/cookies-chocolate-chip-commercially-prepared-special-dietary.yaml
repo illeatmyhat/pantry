@@ -1,0 +1,42 @@
+fdc_id: 172732
+slug: cookies-chocolate-chip-commercially-prepared-special-dietary
+description: Cookies, chocolate chip, commercially prepared, special dietary
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate chip cookies
+    - dietary chocolate chip cookies
+    - special diet cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for these in the snacks or health food aisle, often labeled
+      gluten-free, reduced-fat, or sugar-free depending on the dietary claim.
+    - Regular commercially prepared chocolate chip cookies are a common
+      substitute if the specific dietary restriction does not apply.
+ja-JP:
+  name: クッキー、チョコレートチップ、市販品、特別食用
+  aliases:
+    - チョコチップクッキー
+    - ダイエットクッキー
+    - 特別食クッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - グルテンフリーや砂糖不使用など用途に応じた商品がスーパーのお菓子売り場や健康食品コーナーで見つかります。
+    - 輸入食品店やオンラインショップでも取り扱いが充実しています。
+zh-CN:
+  name: 饼干，巧克力豆，商业制备，特殊膳食
+  aliases:
+    - 巧克力豆饼干
+    - 特膳饼干
+    - 无糖/无麸质巧克力饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常可在超市零食区或健康食品专区找到，常见品类包括无糖、无麸质或低脂款。
+    - 普通商业巧克力豆饼干可作为替代品，如无特殊饮食需求。

@@ -1,0 +1,38 @@
+fdc_id: 172564
+slug: game-meat-bison-top-sirloin-separable-lean-only-trimmed-to-0-fat-raw
+description: Game meat, bison, top sirloin, separable lean only, trimmed to 0" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - bison top sirloin steak
+    - buffalo sirloin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Bison is sold at some larger supermarkets but is more reliably found at
+      butcher shops or ordered frozen.
+    - Beef sirloin is the easiest substitute.
+ja-JP:
+  name: ジビエ肉、バイソン、トップサーロイン、赤身のみ、脂肪0インチにトリミング、生
+  aliases:
+    - バイソン肉
+    - バッファロー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - バイソン肉は一般のスーパーではほぼ扱いがなく、輸入肉の通販で冷凍品を取り寄せるのが現実的です。
+    - 代用には牛のサーロインが使えます。
+zh-CN:
+  name: 野味肉，野牛（美洲野牛），上后腰脊肉，仅瘦肉，修去全部脂肪，生
+  aliases:
+    - 野牛肉
+    - 美洲野牛肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售野牛肉，多通过进口生鲜电商订购冷冻品。
+    - 可用牛里脊或西冷牛排替代。

@@ -1,0 +1,33 @@
+fdc_id: 173670
+slug: fish-ling-raw
+description: Fish, ling, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - ling fish
+    - ling
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A lean white fish best found at a fishmonger or seafood counter; cod or
+      haddock are good substitutes.
+ja-JP:
+  name: 魚、リング（タラ科）、生
+  aliases:
+    - リング
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 日本では入手しにくく、タラなど他の白身魚で代用するのが一般的です。
+zh-CN:
+  name: 鱼，鳕鳗（ling），生
+  aliases:
+    - 欧洲海鳗鳕
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 国内不常见，可用鳕鱼等白肉鱼替代。

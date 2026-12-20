@@ -1,0 +1,38 @@
+fdc_id: 173783
+slug: vitasoy-usa-organic-nasoya-soft-tofu
+description: Vitasoy USA Organic Nasoya, Soft Tofu
+category: Legumes and Legume Products
+brand: Nasoya
+en-US:
+  aliases:
+    - soft tofu
+    - silken tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Often found in the refrigerated produce section near other tofu products.
+    - Silken tofu can substitute in smoothies, dressings, or soups.
+ja-JP:
+  name: Vitasoy USA オーガニック Nasoya、絹ごし豆腐
+  aliases:
+    - 絹ごし豆腐
+    - ソフト豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆腐コーナーで購入できます。
+    - 国産の絹ごし豆腐で代用可能です。
+zh-CN:
+  name: Vitasoy USA 有机 Nasoya 嫩豆腐
+  aliases:
+    - 嫩豆腐
+    - 内酯豆腐
+    - 绢豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在超市豆制品区可找到类似产品，进口品牌可在大型超市或会员店购买。
+    - 可用国产嫩豆腐或内酯豆腐替代。

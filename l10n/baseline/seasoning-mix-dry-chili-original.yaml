@@ -1,0 +1,38 @@
+fdc_id: 173476
+slug: seasoning-mix-dry-chili-original
+description: Seasoning mix, dry, chili, original
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - chili seasoning mix
+    - chili spice packet
+    - dry chili mix
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice or seasoning aisle, often near taco and fajita mixes.
+    - Most packets are designed to season one pound of ground meat.
+ja-JP:
+  name: シーズニングミックス、乾燥、チリ、オリジナル
+  aliases:
+    - チリシーズニング
+    - チリパウダーミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - チリパウダー、クミン、オレガノを組み合わせて代用できます。
+zh-CN:
+  name: 调味料混合，干，辣椒，原味
+  aliases:
+    - 辣椒调味包
+    - 干辣椒调料混合
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 可用辣椒粉、孜然、牛至等香料自行混合替代。

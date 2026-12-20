@@ -1,0 +1,34 @@
+fdc_id: 168140
+slug: babyfood-fruit-supreme-dessert
+description: Babyfood, fruit supreme dessert
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - fruit supreme baby dessert
+    - baby fruit dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside fruit purees and jarred desserts.
+ja-JP:
+  name: ベビーフード、フルーツシュプリーム（フルーツデザート）
+  aliases:
+    - ベビーフード フルーツデザート
+    - 赤ちゃん用フルーツデザート
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場の瓶詰め・カップ入りデザートのコーナーにあります。
+zh-CN:
+  name: 婴儿食品，至尊水果甜点
+  aliases:
+    - 婴儿水果泥甜点
+    - 宝宝水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到，与果泥并列摆放。

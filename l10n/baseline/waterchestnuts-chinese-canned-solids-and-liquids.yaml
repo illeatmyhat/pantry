@@ -1,0 +1,39 @@
+fdc_id: 170067
+slug: waterchestnuts-chinese-canned-solids-and-liquids
+description: Waterchestnuts, chinese, canned, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned water chestnuts
+    - water chestnuts in water
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned vegetables or Asian foods aisle of most
+      supermarkets.
+    - Drain and rinse before use; fresh water chestnuts from an Asian market are
+      a crunchier substitute.
+ja-JP:
+  name: クワイ（中国産）、缶詰、固形分および液汁込み
+  aliases:
+    - 缶詰クワイ
+    - 水クワイ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーまたは中華・アジア食材コーナーで見つかります。
+    - 生のクワイはアジア系食材店で入手でき、よりシャキシャキした食感が楽しめます。
+zh-CN:
+  name: 荸荠（中国产），罐装，固形物及汁液
+  aliases:
+    - 罐装马蹄
+    - 马蹄罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区找到，部分超市也在进口食品区有售。
+    - 新鲜马蹄口感更脆，可在农贸市场或生鲜超市的蔬菜区购买作为替代。

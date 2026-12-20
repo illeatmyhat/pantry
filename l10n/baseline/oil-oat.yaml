@@ -1,0 +1,38 @@
+fdc_id: 173576
+slug: oil-oat
+description: Oil, oat
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - oat oil
+    - oat grain oil
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - Look for oat oil at natural foods stores or gourmet grocers, often shelved
+      with specialty cooking oils.
+    - Rarely found in standard supermarkets; may be easier to source online.
+ja-JP:
+  name: 油、オーツ麦
+  aliases:
+    - オーツ麦油
+    - オート油
+  errand:
+    store: online
+    section: condiments
+  notes:
+    - 国内ではほとんど流通しておらず、輸入食品専門店またはオンラインでの購入が現実的です。
+    - 亜麻仁油や米油が代替として使われることがあります。
+zh-CN:
+  name: 油，燕麦
+  aliases:
+    - 燕麦油
+    - 燕麦粒油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 燕麦油在国内超市较少见，建议通过电商平台或进口食品店购买。
+    - 可用米糠油或其他谷物油作为替代品。

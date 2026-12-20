@@ -1,0 +1,24 @@
+fdc_id: 168082
+slug: restaurant-chinese-sweet-and-sour-pork
+description: Restaurant, Chinese, sweet and sour pork
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - sweet and sour pork
+  errand: null
+  notes: []
+ja-JP:
+  name: レストラン、中華、酢豚
+  aliases:
+    - 酢豚
+    - スブタ
+  errand: null
+  notes: []
+zh-CN:
+  name: 餐厅、中餐、咕咾肉
+  aliases:
+    - 咕咾肉
+    - 糖醋里脊
+  errand: null
+  notes: []

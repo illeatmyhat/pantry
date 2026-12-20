@@ -1,0 +1,37 @@
+fdc_id: 168264
+slug: pork-fresh-variety-meats-and-by-products-brain-raw
+description: Pork, fresh, variety meats and by-products, brain, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork brain
+    - pig brain
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Order from a butcher shop; rarely stocked in ordinary supermarkets.
+    - Look at ethnic or specialty meat markets that sell offal.
+ja-JP:
+  name: 豚肉、生、内臓類および副産物、脳、生
+  aliases:
+    - 豚の脳
+    - ポークブレイン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や食肉専門店に予約して取り寄せるのが現実的です。
+    - 一般のスーパーではほぼ流通していません。
+zh-CN:
+  name: 猪肉，鲜，杂碎及副产品，脑，生
+  aliases:
+    - 猪脑
+    - 猪脑花
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 在农贸市场的肉摊或专门卖内脏的摊位较易买到。
+    - 普通超市通常不售，可去菜市场或网购冷冻猪脑。

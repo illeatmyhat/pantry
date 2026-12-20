@@ -1,0 +1,36 @@
+fdc_id: 171586
+slug: soup-bean-with-bacon-condensed-single-brand
+description: Soup, bean with bacon, condensed, single brand
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - bean with bacon soup
+    - bacon bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; condensed — add one can of water before
+      serving.
+    - A common substitute is canned navy bean soup or split pea with ham soup.
+ja-JP:
+  name: スープ、ベーコン入りビーンスープ、濃縮タイプ、特定ブランド品
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では同等品がほぼ流通していないため、オンライン購入が確実です。
+zh-CN:
+  name: 汤，培根豆汤，浓缩装，单一品牌
+  aliases:
+    - 培根豆汤罐头
+    - 浓缩培根豆汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店等找到类似产品。
+    - 国内同类产品较少，也可考虑网购进口罐头。

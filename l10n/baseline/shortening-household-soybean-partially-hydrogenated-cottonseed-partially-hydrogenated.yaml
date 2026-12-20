@@ -1,0 +1,41 @@
+fdc_id: 171011
+slug: shortening-household-soybean-partially-hydrogenated-cottonseed-partially-hydrogenated
+description: Shortening, household, soybean (partially hydrogenated)-cottonseed
+  (partially hydrogenated)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable shortening
+    - all-vegetable shortening
+    - solid shortening
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside oils and butter substitutes.
+    - Partially hydrogenated shortenings have largely been replaced by
+      trans-fat-free versions; check labels carefully.
+ja-JP:
+  name: ショートニング、家庭用、大豆油（部分水素添加）・綿実油（部分水素添加）
+  aliases:
+    - ショートニング
+    - 植物性ショートニング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食材店のベーキングコーナーで取り扱いがあります。
+    - 国内では部分水素添加油脂のショートニングは入手が難しく、トランス脂肪酸フリーのものが主流です。
+zh-CN:
+  name: 起酥油，家用，大豆油（部分氢化）-棉籽油（部分氢化）
+  aliases:
+    - 起酥油
+    - 植物起酥油
+    - 白油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在大型超市的食用油或烘焙原料区可以找到。
+    - 部分氢化型起酥油因反式脂肪问题已较少见，购买时注意查看配料表。

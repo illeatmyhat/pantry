@@ -1,0 +1,39 @@
+fdc_id: 171250
+slug: cheese-roquefort
+description: Cheese, roquefort
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Roquefort cheese
+    - blue cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it in the specialty cheese section of most supermarkets or at a
+      cheese counter.
+    - Aged Gorgonzola or other strong blue cheeses can substitute in most
+      recipes.
+ja-JP:
+  name: チーズ、ロックフォール
+  aliases:
+    - ロックフォールチーズ
+    - ブルーチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下のチーズ専門コーナーで取り扱いがあります。
+    - 国内では入手しにくい場合、ゴルゴンゾーラなど他のブルーチーズで代用できます。
+zh-CN:
+  name: 奶酪，洛克福尔
+  aliases:
+    - 罗克福奶酪
+    - 蓝纹奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或高端商超的奶酪区找到。
+    - 如不易购得，可用其他蓝纹奶酪（如戈贡佐拉）代替。

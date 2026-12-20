@@ -1,0 +1,39 @@
+fdc_id: 167951
+slug: snacks-crisped-rice-bar-chocolate-chip
+description: Snacks, crisped rice bar, chocolate chip
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice crispy bar
+    - chocolate chip rice bar
+    - crispy rice snack bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack bar aisle alongside granola bars and cereal bars.
+    - Similar to homemade Rice Krispies treats with chocolate chips added.
+ja-JP:
+  name: スナック、クリスプドライスバー、チョコレートチップ
+  aliases:
+    - ライスバー
+    - チョコチップライスクリスピーバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - チョコチップ入りのライスクリスピーバーとして輸入菓子コーナーにある場合もあります。
+zh-CN:
+  name: 零食，脆米棒，巧克力豆
+  aliases:
+    - 巧克力豆米花棒
+    - 脆米巧克力棒
+    - 米脆棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，通常与麦片棒、谷物棒摆放在一起。
+    - 也可在进口食品区找到类似产品。

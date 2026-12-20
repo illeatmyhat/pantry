@@ -1,0 +1,41 @@
+fdc_id: 168878
+slug: rice-white-long-grain-regular-enriched-cooked
+description: Rice, white, long-grain, regular, enriched, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white rice
+    - long-grain white rice
+    - cooked white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry in bags or boxes; cook at home. Also available pre-cooked in
+      microwavable pouches.
+    - Look in the rice and grains aisle.
+ja-JP:
+  name: 白米・長粒種・通常タイプ・強化米・炊飯済み
+  aliases:
+    - 長粒米
+    - インディカ米
+    - タイ米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - 長粒種の白米はスーパーの米売り場で購入できます。タイ産ジャスミンライスが代表的な商品です。
+    - 炊飯済みのパックご飯は通常の短粒種が主流で、長粒種は乾燥米で販売されることが多いです。
+zh-CN:
+  name: 白米・长粒・普通・加强型・熟制
+  aliases:
+    - 长粒白米
+    - 大米饭
+    - 白米饭
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区有售，通常以散装或袋装干米出售，回家自行蒸煮。
+    - 也可在速食区找到即食米饭，但多为短粒米。

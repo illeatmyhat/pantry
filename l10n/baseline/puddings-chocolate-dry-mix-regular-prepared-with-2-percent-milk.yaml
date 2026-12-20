@@ -1,0 +1,38 @@
+fdc_id: 168780
+slug: puddings-chocolate-dry-mix-regular-prepared-with-2-percent-milk
+description: Puddings, chocolate, dry mix, regular, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate pudding
+    - instant chocolate pudding mix
+    - chocolate pudding made with 2% milk
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find the dry mix in the baking or dessert aisle near Jell-O and other
+      pudding mixes.
+    - Prepared with 2% milk; whole milk will yield a richer result.
+ja-JP:
+  name: プディング、チョコレート、ドライミックス、レギュラータイプ、低脂肪乳（2%）で調製済み
+  aliases:
+    - チョコレートプリンの素
+    - チョコレートプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。日本では市販のチョコレートプリンの素で代用できます。
+zh-CN:
+  name: 布丁，巧克力，干粉混合物，普通型，用低脂牛奶（2%）调制
+  aliases:
+    - 巧克力布丁粉
+    - 速溶巧克力布丁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型进口超市或跨境电商平台可购买到此类布丁预拌粉。
+    - 也可用国产巧克力布丁粉代替，口感相近。

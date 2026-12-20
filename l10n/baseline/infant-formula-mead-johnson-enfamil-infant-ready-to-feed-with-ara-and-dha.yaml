@@ -1,0 +1,37 @@
+fdc_id: 172306
+slug: infant-formula-mead-johnson-enfamil-infant-ready-to-feed-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, ENFAMIL, Infant, ready-to-feed, with ARA and DHA
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - Enfamil ready-to-feed infant formula
+    - ready-to-use baby formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside powdered formula.
+    - Ready-to-feed comes in bottles or cartons that need no mixing.
+ja-JP:
+  name: 乳児用調製乳、MEAD JOHNSON、ENFAMIL、乳児用、そのまま飲めるタイプ、ARA・DHA配合
+  aliases:
+    - 液体ミルク
+    - 乳児用液体ミルク
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - この海外ブランドは輸入食品店やオンラインでの取り扱いが中心です。
+    - 国内では国産の液体ミルクが一般スーパーのベビー用品コーナーにあります。
+zh-CN:
+  name: 婴儿配方奶，MEAD JOHNSON（美赞臣），ENFAMIL（铂金版/安儿宝），婴儿，即食型，含ARA和DHA
+  aliases:
+    - 美赞臣即饮液态奶
+    - 婴儿液态奶
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 即食液态配方奶国内主要通过跨境电商或进口母婴店购买。
+    - 普通超市多见奶粉，液态奶较少。

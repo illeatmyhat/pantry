@@ -1,0 +1,25 @@
+fdc_id: 170337
+slug: taco-bell-nachos-supreme
+description: TACO BELL, Nachos Supreme
+category: Fast Foods
+brand: TACO BELL
+en-US:
+  aliases:
+    - Nachos Supreme
+  errand: null
+  notes:
+    - Menu item available only at Taco Bell locations.
+ja-JP:
+  name: タコベル、ナチョス・スプリーム
+  aliases:
+    - ナチョス・スプリーム
+  errand: null
+  notes:
+    - タコベルの店舗でのみ提供されるメニュー商品です。
+zh-CN:
+  name: 塔可贝尔，至尊玉米片
+  aliases:
+    - 至尊纳乔
+  errand: null
+  notes:
+    - 仅在塔可贝尔门店供应的菜单食品。

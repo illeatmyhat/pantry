@@ -1,0 +1,39 @@
+fdc_id: 170525
+slug: potatoes-scalloped-home-prepared-with-margarine
+description: Potatoes, scalloped, home-prepared with margarine
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - scalloped potatoes
+    - creamy baked potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy russet or Yukon Gold potatoes in the produce section; margarine is in
+      the dairy aisle.
+    - This is a home-cooked dish — purchase the raw potatoes and make from
+      scratch.
+ja-JP:
+  name: ジャガイモ、スカラップドポテト、マーガリン使用・家庭調理
+  aliases:
+    - スカラップドポテト
+    - クリームポテトグラタン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のじゃがいもは青果コーナーで購入できます。マーガリンは乳製品・卵コーナーにあります。
+    - 家庭で調理する料理のため、素材を購入して手作りします。
+zh-CN:
+  name: 土豆，焗奶油土豆片，家庭自制，使用人造黄油
+  aliases:
+    - 奶油焗土豆
+    - 焗土豆片
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买土豆，人造黄油在乳品区或调味品区可找到。
+    - 此为家庭自制菜肴，需购买原料自行烹饪。

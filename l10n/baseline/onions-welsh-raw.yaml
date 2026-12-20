@@ -1,0 +1,40 @@
+fdc_id: 170007
+slug: onions-welsh-raw
+description: Onions, welsh, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Welsh onion
+    - Japanese bunching onion
+    - green onion
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the produce section near green onions or scallions; they are
+      closely related and often interchangeable.
+    - If not labeled 'Welsh onion,' scallions or green onions make a practical
+      substitute.
+ja-JP:
+  name: ウェールズオニオン（ネギ）、生
+  aliases:
+    - 長ネギ
+    - ネギ
+    - 青ネギ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で長ネギや青ネギとして広く販売されています。
+zh-CN:
+  name: 威尔士葱（大葱），生
+  aliases:
+    - 大葱
+    - 香葱
+    - 细香葱
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大葱在各大超市蔬菜区均有销售，是中餐常用食材。

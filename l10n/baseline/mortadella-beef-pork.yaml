@@ -1,0 +1,32 @@
+fdc_id: 174573
+slug: mortadella-beef-pork
+description: Mortadella, beef, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - mortadella
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold sliced at the deli counter or pre-packaged with other lunch meats.
+ja-JP:
+  name: モルタデッラ、牛肉・豚肉
+  aliases:
+    - モルタデッラ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下のデリで見つかりやすい。一般的なスーパーでは入手しにくい。
+zh-CN:
+  name: 莫塔德拉香肠，牛肉、猪肉
+  aliases:
+    - 意大利大香肠
+    - 摩泰台拉香肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市或精品超市的熟食冷柜，普通超市较少。

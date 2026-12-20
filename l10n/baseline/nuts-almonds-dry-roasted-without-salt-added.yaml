@@ -1,0 +1,38 @@
+fdc_id: 170158
+slug: nuts-almonds-dry-roasted-without-salt-added
+description: Nuts, almonds, dry roasted, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted almonds
+    - unsalted roasted almonds
+    - roasted almonds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle or bulk bins at most supermarkets.
+    - Look for unsalted varieties if watching sodium; salted versions are far
+      more common on shelves.
+ja-JP:
+  name: ナッツ、アーモンド、乾燥ロースト、食塩不使用
+  aliases:
+    - 素焼きアーモンド
+    - 無塩ローストアーモンド
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ナッツコーナーで購入できます。無塩タイプは有塩に比べて種類が少ない場合があります。
+zh-CN:
+  name: 坚果，杏仁，干焙，未加盐
+  aliases:
+    - 无盐干焙杏仁
+    - 原味烤杏仁
+    - 无盐杏仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专区可以找到。无盐款式比含盐款少见，可在健康食品区留意。

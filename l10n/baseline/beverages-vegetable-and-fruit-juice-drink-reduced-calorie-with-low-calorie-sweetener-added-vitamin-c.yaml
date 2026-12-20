@@ -1,0 +1,43 @@
+fdc_id: 174173
+slug: beverages-vegetable-and-fruit-juice-drink-reduced-calorie-with-low-calorie-sweetener-added-vitamin-c
+description: Beverages, Vegetable and fruit juice drink, reduced calorie, with
+  low-calorie sweetener, added vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet juice drink
+    - low-calorie juice drink
+    - light juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice or diet beverage aisle alongside other reduced-calorie
+      drinks.
+    - Check labels for vitamin C content if that's a priority; many similar
+      products are available.
+ja-JP:
+  name: 飲料、野菜・果物ジュースドリンク、低カロリー、低カロリー甘味料使用、ビタミンC添加
+  aliases:
+    - 低カロリージュースドリンク
+    - ダイエットジュース
+    - カロリーオフ野菜果物ドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナー、低カロリー飲料や野菜・果物ジュース売り場で見つかります。
+    - 人工甘味料使用の商品が多く、砂糖不使用と表示されているものが該当します。
+zh-CN:
+  name: 饮料、蔬菜水果汁饮料、低热量、含低热量甜味剂、添加维生素C
+  aliases:
+    - 低卡果蔬汁饮料
+    - 减卡果汁饮料
+    - 低糖果蔬饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁或低糖饮料货架上可找到。
+    - 可留意标注

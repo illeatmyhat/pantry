@@ -1,0 +1,39 @@
+fdc_id: 167792
+slug: orange-pineapple-juice-blend
+description: Orange Pineapple Juice Blend
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - orange pineapple juice
+    - orange pineapple juice blend
+    - tropical juice blend
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other fruit juice blends.
+    - If not stocked, mix equal parts orange juice and pineapple juice as a
+      substitute.
+ja-JP:
+  name: オレンジパイナップルジュース ブレンド
+  aliases:
+    - オレンジパイナップルジュース
+    - ミックスフルーツジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュース売り場でミックスジュースとして販売されていることがあります。
+    - 見つからない場合はオレンジジュースとパイナップルジュースを混ぜて代用できます。
+zh-CN:
+  name: 橙子菠萝混合果汁
+  aliases:
+    - 橙菠萝汁
+    - 热带混合果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁货架上可以找到。
+    - 若买不到，可将橙汁和菠萝汁等比混合代替。

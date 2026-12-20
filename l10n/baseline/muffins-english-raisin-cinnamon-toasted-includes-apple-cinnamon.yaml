@@ -1,0 +1,39 @@
+fdc_id: 172760
+slug: muffins-english-raisin-cinnamon-toasted-includes-apple-cinnamon
+description: Muffins, English, raisin-cinnamon, toasted (includes apple-cinnamon)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - raisin cinnamon English muffin
+    - apple cinnamon English muffin
+    - toasted English muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside other English muffins; toast before
+      serving.
+    - Apple-cinnamon variety is sometimes seasonal or limited to certain brands.
+ja-JP:
+  name: マフィン、イングリッシュ、レーズンシナモン、トースト済み（アップルシナモンを含む）
+  aliases:
+    - イングリッシュマフィン（レーズンシナモン）
+    - シナモンレーズンマフィン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パン売り場でイングリッシュマフィンとして販売されていることがあります。
+    - 見つからない場合は輸入食品店やオンラインでも購入できます。
+zh-CN:
+  name: 松饼，英式，葡萄干肉桂口味，烤制（含苹果肉桂口味）
+  aliases:
+    - 英式松饼（葡萄干肉桂）
+    - 肉桂葡萄干英式玛芬
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 英式松饼在普通超市较少见，可前往进口食品超市或会员制大卖场购买。
+    - 也可通过跨境电商平台购买。

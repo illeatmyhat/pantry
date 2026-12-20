@@ -1,0 +1,40 @@
+fdc_id: 167540
+slug: snacks-fruit-leather-pieces
+description: Snacks, fruit leather, pieces
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fruit leather
+    - fruit snacks
+    - fruit roll-ups
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and granola bars, often near
+      other dried fruit snacks.
+    - Look for brands sold in individually wrapped pieces or multi-packs.
+ja-JP:
+  name: スナック、フルーツレザー、ピース（小片）
+  aliases:
+    - フルーツレザー
+    - フルーツスナック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの会員制スーパーで見つかることが多いです。
+    - 国内ではフルーツグミや果物ゼリーが代替品として使われることがあります。
+zh-CN:
+  name: 零食，水果卷，小块
+  aliases:
+    - 水果卷
+    - 果丹皮
+    - 水果皮糕
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到，也常见于进口食品区。
+    - 国产果丹皮与其口感类似，可作为替代品。

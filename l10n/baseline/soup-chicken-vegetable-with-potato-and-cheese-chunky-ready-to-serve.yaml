@@ -1,0 +1,38 @@
+fdc_id: 172892
+slug: soup-chicken-vegetable-with-potato-and-cheese-chunky-ready-to-serve
+description: Soup, chicken vegetable with potato and cheese, chunky, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chunky chicken vegetable soup
+    - chicken potato cheese soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; look for chunky-style varieties with
+      potato and cheese listed on the label.
+    - Homemade or refrigerated deli soups are a fresh alternative.
+ja-JP:
+  name: スープ、チキン野菜・ポテト・チーズ入り、具だくさん、そのまま食べられるタイプ
+  aliases:
+    - チキン野菜スープ（缶詰）
+    - チャンキースープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では類似の缶詰スープをスーパーの缶詰コーナーで代用できます。
+zh-CN:
+  name: 汤，鸡肉蔬菜配土豆和奶酪，浓料，即食型
+  aliases:
+    - 鸡肉蔬菜浓汤（罐头）
+    - 即食鸡肉汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类西式即食浓汤罐头可在进口超市或山姆会员店等找到。
+    - 国内超市的罐头区有时有类似即食汤品可替代。

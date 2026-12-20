@@ -1,0 +1,39 @@
+fdc_id: 172351
+slug: margarine-like-vegetable-oil-spread-fat-free-liquid-with-salt
+description: Margarine-like, vegetable oil spread, fat free, liquid, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free vegetable oil spread
+    - fat-free margarine spread
+    - liquid butter substitute
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found near butter and margarine in the dairy or refrigerated section.
+    - Fat-free liquid spreads can be harder to find; check condiments or baking
+      aisles if not in dairy.
+ja-JP:
+  name: マーガリン様植物油スプレッド、無脂肪、液状、塩入り
+  aliases:
+    - ノンファットスプレッド
+    - 植物油スプレッド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では無脂肪の液状植物油スプレッドはほとんど流通しておらず、輸入食品店やオンラインでの購入が現実的です。
+    - マーガリンや低カロリースプレッドが代替品として近いです。
+zh-CN:
+  name: 类人造黄油植物油涂抹酱，无脂，液态，加盐
+  aliases:
+    - 无脂植物油涂抹酱
+    - 液态代黄油酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市少见此类无脂液态植物油涂抹酱，可在进口超市或跨境电商平台寻找。
+    - 普通低脂人造黄油或植物油可作为替代品。

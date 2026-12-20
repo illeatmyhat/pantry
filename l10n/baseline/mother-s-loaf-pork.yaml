@@ -1,0 +1,39 @@
+fdc_id: 172932
+slug: mother-s-loaf-pork
+description: Mother's loaf, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - mother's loaf
+    - pork luncheon loaf
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - A pressed pork lunch meat; check the deli counter or look for sliced loaf
+      packs near other luncheon meats.
+    - If unavailable, a similar pork luncheon loaf or olive loaf works as a
+      substitute.
+ja-JP:
+  name: マザーズローフ、豚肉
+  aliases:
+    - ポークランチョンミート
+    - プレスハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下の精肉・ハム売り場で探すとよい。
+    - 入手しにくい場合はプレスハムやランチョンミートで代用できる。
+zh-CN:
+  name: 妈妈午餐肉卷、猪肉
+  aliases:
+    - 猪肉午餐肉
+    - 压制午餐肉卷
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市的冷藏熟食或火腿肠区寻找。
+    - 若买不到，可用普通猪肉午餐肉或压制火腿代替。

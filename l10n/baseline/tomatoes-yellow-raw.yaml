@@ -1,0 +1,37 @@
+fdc_id: 170096
+slug: tomatoes-yellow-raw
+description: Tomatoes, yellow, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow tomatoes
+    - yellow tomato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for yellow tomatoes in the fresh produce section, especially at
+      farmers markets in summer.
+    - Orange or red tomatoes can be substituted in most recipes.
+ja-JP:
+  name: トマト、黄色、生
+  aliases:
+    - 黄色トマト
+    - イエロートマト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで見つかることもありますが、取り扱いが少ない場合は道の駅や農産物直売所を探してみてください。
+zh-CN:
+  name: 番茄，黄色，生
+  aliases:
+    - 黄番茄
+    - 黄色西红柿
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市的蔬果区有时有售，也可在农贸市场或有机食品店找到。
+    - 普通红番茄可作为替代品。

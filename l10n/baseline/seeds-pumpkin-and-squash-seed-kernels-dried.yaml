@@ -1,0 +1,42 @@
+fdc_id: 170556
+slug: seeds-pumpkin-and-squash-seed-kernels-dried
+description: Seeds, pumpkin and squash seed kernels, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - pepitas
+    - pumpkin seeds
+    - squash seeds
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find them in the snack or bulk foods aisle; also sold in the baking or nut
+      section.
+    - Raw dried kernels are unsalted; roasted and salted versions are also
+      widely available.
+ja-JP:
+  name: 種子、かぼちゃ・スクワッシュの種の胚乳、乾燥
+  aliases:
+    - かぼちゃの種
+    - ペピタ
+    - パンプキンシード
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ナッツ売り場で見つかります。製菓材料コーナーにも置いてあることがあります。
+    - 生の乾燥タイプのほか、ローストや塩味のものも販売されています。
+zh-CN:
+  name: 种子，南瓜及西葫芦种子仁，干燥
+  aliases:
+    - 南瓜子仁
+    - 白瓜子仁
+    - 去壳南瓜子
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或干货坚果区可以找到，部分门店也在烘焙原料区销售。
+    - 干燥生仁无盐，烤制咸味版本也很常见。

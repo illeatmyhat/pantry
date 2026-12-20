@@ -1,0 +1,36 @@
+fdc_id: 167866
+slug: pork-fresh-variety-meats-and-by-products-spleen-cooked-braised
+description: Pork, fresh, variety meats and by-products, spleen, cooked, braised
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork spleen
+    - pork melt
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked at ordinary supermarkets; ask a butcher or check
+      Asian/Latin markets for pork offal.
+ja-JP:
+  name: 豚肉、生（未加工）、内臓類および副生物、脾臓、調理済み、蒸し煮
+  aliases:
+    - 豚の脾臓
+    - 豚スペアミート
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱わない。精肉専門店やアジア系食材店で取り寄せ可能なことがある。
+zh-CN:
+  name: 猪肉，鲜（未腌制），杂碎及副产品，脾，熟制，焖
+  aliases:
+    - 猪脾
+    - 猪连贴
+    - 猪横脷
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，可到农贸市场的猪肉摊或专门卖猪杂的摊位购买。

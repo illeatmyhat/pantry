@@ -1,0 +1,38 @@
+fdc_id: 171849
+slug: bread-cinnamon
+description: Bread, cinnamon
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon bread
+    - cinnamon swirl bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle, often near specialty loaves or breakfast
+      breads.
+    - Can substitute cinnamon-raisin bread if unavailable.
+ja-JP:
+  name: パン、シナモン
+  aliases:
+    - シナモンパン
+    - シナモンブレッド
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パンコーナーや菓子パンコーナーで見つかることがあります。
+    - 輸入系スーパーやベーカリーの方が品揃えが豊富です。
+zh-CN:
+  name: 面包，肉桂味
+  aliases:
+    - 肉桂面包
+    - 肉桂卷面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在大型超市的烘焙区或面包区找到。
+    - 若购买不到，可用肉桂葡萄干面包代替。

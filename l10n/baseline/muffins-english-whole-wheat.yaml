@@ -1,0 +1,36 @@
+fdc_id: 172762
+slug: muffins-english-whole-wheat
+description: Muffins, English, whole-wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat English muffin
+    - whole grain English muffin
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside regular English muffins.
+    - A good substitute for the refined-flour version with more fiber.
+ja-JP:
+  name: マフィン、イングリッシュ、全粒粉
+  aliases:
+    - 全粒粉イングリッシュマフィン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - イングリッシュマフィン自体が日本の一般スーパーでは見つけにくく、輸入食品店や大型スーパーのパン売り場で扱われることがあります。
+    - 全粒粉タイプはさらに入手困難で、オンライン購入が確実な場合もあります。
+zh-CN:
+  name: 松饼，英式，全麦
+  aliases:
+    - 全麦英式松饼
+    - 全麦英式马芬
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 英式全麦松饼在普通超市较少见，可在进口超市或大型会员店的烘焙区找到。
+    - 也可通过跨境电商购买。

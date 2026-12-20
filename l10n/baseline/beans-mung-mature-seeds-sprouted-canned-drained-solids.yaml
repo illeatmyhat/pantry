@@ -1,0 +1,38 @@
+fdc_id: 170079
+slug: beans-mung-mature-seeds-sprouted-canned-drained-solids
+description: Beans, mung, mature seeds, sprouted, canned, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned bean sprouts
+    - mung bean sprouts canned
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetables aisle; also available in the Asian foods
+      section of many supermarkets.
+    - Fresh mung bean sprouts can substitute if drained well.
+ja-JP:
+  name: 緑豆、成熟種子、もやし、缶詰、固形分のみ
+  aliases:
+    - 缶詰もやし
+    - 緑豆もやし缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰の野菜コーナーや国際食品コーナーで見つかることが多いです。
+    - 生のもやし（緑豆もやし）で代用可能です。
+zh-CN:
+  name: 绿豆、成熟种子、豆芽、罐装、固形物（沥干）
+  aliases:
+    - 罐装绿豆芽
+    - 绿豆芽罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区或进口食品区找到。
+    - 新鲜绿豆芽更为常见，可直接替代使用。

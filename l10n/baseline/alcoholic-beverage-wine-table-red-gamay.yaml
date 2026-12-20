@@ -1,0 +1,42 @@
+fdc_id: 171872
+slug: alcoholic-beverage-wine-table-red-gamay
+description: Alcoholic Beverage, wine, table, red, Gamay
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Gamay wine
+    - Gamay red wine
+    - Beaujolais
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle of most supermarkets; often labeled as Beaujolais
+      or Gamay Noir.
+    - Beaujolais Nouveau is widely available seasonally; year-round bottles may
+      require a wine shop.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、ガメイ
+  aliases:
+    - ガメイワイン
+    - ボジョレー
+    - ボジョレー・ヌーボー
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーやデパートのワイン売り場で取り扱いあり。ボジョレー・ヌーボーとして毎年11月に広く販売される。
+    - 通年のガメイワインはワイン専門店や輸入食品店で探すとよい。
+zh-CN:
+  name: 酒精饮料、葡萄酒、佐餐酒、红葡萄酒、佳美
+  aliases:
+    - 佳美红酒
+    - 薄若莱葡萄酒
+    - 新酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市红酒区可找到薄若莱（Beaujolais）系列，每年11月有新酒上市。
+    - 进口专卖店或电商平台品种更全，可找到更多佳美品种葡萄酒。

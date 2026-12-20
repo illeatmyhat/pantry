@@ -1,0 +1,40 @@
+fdc_id: 168142
+slug: sweeteners-tabletop-fructose-liquid
+description: Sweeteners, tabletop, fructose, liquid
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - liquid fructose
+    - fructose syrup
+    - fruit sugar syrup
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Liquid fructose is rarely stocked in standard supermarkets; look for it at
+      health food stores or natural grocers in the baking or sweetener aisle.
+    - Crystalline fructose powder is more widely available and can be
+      substituted in most recipes by weight.
+ja-JP:
+  name: 甘味料、卓上用、果糖、液状
+  aliases:
+    - 液状果糖
+    - フルクトースシロップ
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 液状果糖は一般のスーパーではほとんど取り扱いがなく、ネット通販や製菓材料専門店での購入が現実的です。
+    - 粉末果糖（結晶果糖）であれば一部の大型スーパーや製菓材料店で入手できます。
+zh-CN:
+  name: 甜味剂，桌用，果糖，液态
+  aliases:
+    - 液态果糖
+    - 果糖糖浆
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 液态果糖在普通超市较难找到，建议前往烘焙原料专卖店或进口超市选购。
+    - 结晶果糖粉末在部分大型超市的烘焙区或网购平台上更容易买到，可按重量替代。

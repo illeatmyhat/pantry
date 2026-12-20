@@ -1,0 +1,38 @@
+fdc_id: 171424
+slug: oil-tomatoseed
+description: Oil, tomatoseed
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - tomato seed oil
+    - tomato oil
+  errand:
+    store: online
+    section: condiments
+  notes:
+    - Tomato seed oil is a niche specialty oil rarely stocked even in gourmet
+      stores; online retailers are the most reliable source.
+    - Cold-pressed grapeseed or sunflower oil can substitute in most recipes.
+ja-JP:
+  name: 油、トマト種子油
+  aliases:
+    - トマトシードオイル
+    - トマト種子油
+  errand:
+    store: online
+    section: condiments
+  notes:
+    - 国内の店頭ではほぼ流通しておらず、オンライン購入が現実的です。
+    - グレープシードオイルやひまわり油で代用できます。
+zh-CN:
+  name: 油，番茄籽油
+  aliases:
+    - 番茄籽油
+    - 西红柿籽油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 番茄籽油在国内超市极少见，建议通过电商平台购买。
+    - 可用葡萄籽油或葵花籽油替代。

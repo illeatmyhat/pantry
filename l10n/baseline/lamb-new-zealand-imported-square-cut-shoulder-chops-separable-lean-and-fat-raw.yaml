@@ -1,0 +1,39 @@
+fdc_id: 174875
+slug: lamb-new-zealand-imported-square-cut-shoulder-chops-separable-lean-and-fat-raw
+description: Lamb, New Zealand, imported, square-cut shoulder chops, separable
+  lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shoulder chops
+    - New Zealand lamb chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Imported New Zealand lamb is common in the meat case; if not stocked, ask
+      the butcher counter.
+    - Domestic lamb shoulder chops are a fine substitute.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入品、角切り肩チョップ、赤身と脂身、生
+  aliases:
+    - ラムチョップ
+    - ラム肩肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - ニュージーランド産ラムは精肉売り場で見つかることが多いです。
+    - 取り扱いがない場合は輸入食材店や精肉店で探してください。
+zh-CN:
+  name: 羊肉，新西兰，进口，方切肩排，瘦肉与肥肉，生
+  aliases:
+    - 羊肩排
+    - 新西兰羊排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 进口新西兰羊肉常见于大型超市冷鲜肉区。
+    - 若无现货，可在进口超市或线上购买。

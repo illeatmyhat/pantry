@@ -1,0 +1,40 @@
+fdc_id: 173803
+slug: lima-beans-thin-seeded-baby-mature-seeds-cooked-boiled-with-salt
+description: Lima beans, thin seeded (baby), mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - baby lima beans
+    - butter beans
+    - small lima beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or dried baby limas in the canned goods or dry beans aisle;
+      dried version requires soaking and boiling before use.
+    - Canned versions are already cooked; rinse before use to reduce sodium.
+ja-JP:
+  name: ライマメ、薄皮種（ベビー）、乾燥種、塩ゆで
+  aliases:
+    - ベビーライマビーンズ
+    - バターびーんず
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥または缶詰のベビーライマビーンズが入手できます。
+    - 代替品として国産の白花豆や大福豆をお使いいただけます。
+zh-CN:
+  name: 利马豆，薄皮种（嫩豆），成熟种子，煮熟，水煮，加盐
+  aliases:
+    - 小白豆
+    - 嫩利马豆
+    - 黄油豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买干豆或罐装利马豆。
+    - 可用白芸豆或眉豆代替。

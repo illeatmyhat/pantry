@@ -1,0 +1,35 @@
+fdc_id: 167995
+slug: candies-marshmallows
+description: Candies, marshmallows
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - marshmallows
+    - jumbo marshmallows
+    - mini marshmallows
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy or baking aisle; mini marshmallows are often stocked
+      near baking supplies.
+ja-JP:
+  name: 菓子、マシュマロ
+  aliases:
+    - マシュマロ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーや製菓材料コーナーで販売されています。
+zh-CN:
+  name: 糖果，棉花糖
+  aliases:
+    - 棉花糖
+    - 软糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市的糖果或零食区可以找到，烘焙区有时也有售。

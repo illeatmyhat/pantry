@@ -1,0 +1,37 @@
+fdc_id: 170850
+slug: cheese-provolone
+description: Cheese, provolone
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - provolone
+    - provolone cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle, often pre-sliced or as a deli block.
+    - Can substitute with mozzarella or mild Swiss in most recipes.
+ja-JP:
+  name: チーズ、プロヴォローネ
+  aliases:
+    - プロヴォローネチーズ
+    - プロボローネ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下のチーズ売り場で取り扱いがあります。
+    - 見つからない場合はモッツァレラやゴーダチーズで代用できます。
+zh-CN:
+  name: 奶酪，普罗卧干酪
+  aliases:
+    - 普罗卧奶酪
+    - 波萝伏洛干酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型商超的进口奶酪区找到。
+    - 如不易购得，可用马苏里拉奶酪或莫扎瑞拉替代。

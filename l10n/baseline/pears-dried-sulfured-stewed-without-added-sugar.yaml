@@ -1,0 +1,41 @@
+fdc_id: 169122
+slug: pears-dried-sulfured-stewed-without-added-sugar
+description: Pears, dried, sulfured, stewed, without added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried pears
+    - sulfured dried pears
+    - stewed dried pears
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for sulfured dried pears in the dried fruit aisle or bulk bins; they
+      may also appear near canned and jarred fruit.
+    - Unsulfured dried pears or canned pears can substitute if sulfured
+      varieties are unavailable.
+ja-JP:
+  name: 洋ナシ、乾燥・亜硫酸塩処理、砂糖不使用で煮たもの
+  aliases:
+    - ドライペア
+    - 乾燥洋ナシ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 亜硫酸塩処理の乾燥洋ナシは輸入食品店やオンラインで入手できます。
+    - 砂糖不使用の缶詰洋ナシや乾燥りんごで代用できる場合があります。
+zh-CN:
+  name: 梨，干制，硫处理，炖煮，不加糖
+  aliases:
+    - 干梨
+    - 硫磺干梨
+    - 炖干梨
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 硫处理干梨在国内较少见，可在进口超市或线上平台购买。
+    - 可用普通干梨或无糖罐头梨替代。

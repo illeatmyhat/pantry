@@ -1,0 +1,41 @@
+fdc_id: 171944
+slug: beverages-fruit-flavored-drink-reduced-sugar-greater-than-3-percent-fruit-juice-high-vitamin-c-added-calcium
+description: Beverages, Fruit flavored drink, reduced sugar, greater than 3%
+  fruit juice, high vitamin C, added calcium
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit drink
+    - fruit punch
+    - vitamin C drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for refrigerated or shelf-stable juice drinks in the beverage aisle;
+      check the label for reduced sugar and added calcium claims.
+    - Not a 100% juice product — check the ingredient list if you need a higher
+      juice content.
+ja-JP:
+  name: 飲料、果物風味ドリンク、低糖、果汁3%超、高ビタミンC、カルシウム添加
+  aliases:
+    - フルーツドリンク
+    - 果実飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 清涼飲料水コーナーに果汁入り低糖飲料として並んでいることが多いです。
+    - 果汁100%ではないため、パッケージの成分表示を確認してください。
+zh-CN:
+  name: 饮料，水果风味饮料，低糖，果汁含量大于3%，高维生素C，添加钙
+  aliases:
+    - 果味饮料
+    - 低糖果汁饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到此类低糖果味饮料，注意查看标签上的果汁含量和添加钙说明。
+    - 此类产品非100%果汁，如需高果汁含量请留意产品标注。

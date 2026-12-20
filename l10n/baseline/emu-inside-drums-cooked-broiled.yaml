@@ -1,0 +1,36 @@
+fdc_id: 172836
+slug: emu-inside-drums-cooked-broiled
+description: Emu, inside drums, cooked, broiled
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - emu meat
+    - emu drumstick
+  errand:
+    store: online
+    section: meat_seafood
+  notes:
+    - Emu meat is a specialty game item rarely found in supermarkets; order from
+      game-meat suppliers online.
+    - Lean red-meat birds like ostrich or even lean beef can substitute.
+ja-JP:
+  name: エミュー、内もも（インサイドドラム）、加熱、ブロイル
+  aliases:
+    - エミュー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - エミュー肉は珍しいジビエで一般のスーパーにはほぼなく、専門のオンライン店で購入する。
+    - 入手困難な場合はダチョウ肉や赤身の牛肉で代用できる。
+zh-CN:
+  name: 鸸鹋，内侧腿肉，熟，烤制
+  aliases:
+    - 鸸鹋肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 鸸鹋肉属稀有野味，普通超市基本没有，需通过网络野味供应商购买。
+    - 可用鸵鸟肉或瘦牛肉替代。

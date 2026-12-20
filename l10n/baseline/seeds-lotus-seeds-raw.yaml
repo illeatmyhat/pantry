@@ -1,0 +1,39 @@
+fdc_id: 168591
+slug: seeds-lotus-seeds-raw
+description: Seeds, lotus seeds, raw
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - lotus seeds
+    - lotus nuts
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find dried or fresh lotus seeds at Asian grocery stores, sometimes in the
+      bulk or dried goods section.
+    - Dried lotus seeds are a common substitute if fresh raw ones are
+      unavailable.
+ja-JP:
+  name: 種子、蓮の実、生
+  aliases:
+    - 蓮の実
+    - はすの実
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アジア系食材店や中華食材店で乾燥品または生の蓮の実が入手できます。
+    - 乾燥蓮の実で代用可能な場合があります。
+zh-CN:
+  name: 莲子，生
+  aliases:
+    - 莲子
+    - 鲜莲子
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 大型超市的干货区通常有售干莲子，夏季新鲜莲子在蔬果区或农贸市场也常见。
+    - 干莲子与鲜莲子可互相替代，使用前需将干莲子提前泡发。

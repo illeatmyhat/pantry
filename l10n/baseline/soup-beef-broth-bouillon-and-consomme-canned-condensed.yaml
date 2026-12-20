@@ -1,0 +1,41 @@
+fdc_id: 171548
+slug: soup-beef-broth-bouillon-and-consomme-canned-condensed
+description: Soup, beef broth bouillon and consomme, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef broth concentrate
+    - beef bouillon
+    - beef consommé
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle; dilute with water before use as directed
+      on the can.
+    - Can substitute with beef broth cubes or liquid beef broth for most recipes.
+ja-JP:
+  name: スープ、牛肉ブロス・ブイヨン・コンソメ、缶詰、濃縮タイプ
+  aliases:
+    - ビーフコンソメ缶
+    - 牛肉ブイヨン缶
+    - ビーフブロス缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰スープコーナーで販売されています。使用時は水で希釈してください。
+    - 顆粒ビーフコンソメや液体ブロスで代用できます。
+zh-CN:
+  name: 汤，牛肉清汤・肉汁清汤・澄清牛肉汤，罐装，浓缩型
+  aliases:
+    - 浓缩牛肉清汤罐头
+    - 牛肉高汤罐头
+    - 牛肉汤底罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头汤区可以找到，使用前按说明加水稀释。
+    - 可用牛肉味浓汤宝或盒装牛骨高汤代替。

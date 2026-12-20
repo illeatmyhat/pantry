@@ -1,0 +1,39 @@
+fdc_id: 172776
+slug: pancakes-whole-wheat-dry-mix-incomplete-172776
+description: Pancakes, whole-wheat, dry mix, incomplete
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat pancake mix
+    - whole grain pancake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or breakfast aisle alongside other pancake and waffle
+      mixes.
+    - Look for 'incomplete' or 'complete' mix labels — incomplete mix requires
+      eggs and milk.
+ja-JP:
+  name: パンケーキ、全粒小麦粉使用、ドライミックス（不完全）
+  aliases:
+    - 全粒粉パンケーキミックス
+    - ホールウィートパンケーキミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 全粒粉パンケーキミックスは輸入食品店や大型スーパーの輸入食品コーナーで見つかることがあります。
+    - 卵や牛乳の追加が必要なタイプです。
+zh-CN:
+  name: 煎饼，全麦，干混合粉，非完全型
+  aliases:
+    - 全麦松饼粉
+    - 全麦煎饼预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 全麦煎饼预拌粉在进口超市或大型商超的进口食品区较易找到。
+    - 非完全型需另加鸡蛋和牛奶调配使用。

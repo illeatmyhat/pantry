@@ -1,0 +1,38 @@
+fdc_id: 172685
+slug: bread-rye-toasted
+description: Bread, rye, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - toasted rye bread
+    - rye toast
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find sliced rye bread in the bread aisle; toast at home. Dark, seeded, or
+      light rye varieties are all commonly available.
+    - Pumpernickel can substitute if a denser, darker rye flavor is acceptable.
+ja-JP:
+  name: パン、ライ麦、トースト
+  aliases:
+    - ライ麦パントースト
+    - ライ麦トースト
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - ライ麦パンは輸入食材店やデパ地下のベーカリーで取り扱いがあります。一般的なスーパーでは入手しにくい場合があります。
+    - 代替品としてドイツパン専門店のプンパーニッケルなども利用できます。
+zh-CN:
+  name: 黑麦面包，烤制
+  aliases:
+    - 黑麦吐司
+    - 烤黑麦面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 黑麦面包在普通超市较少见，可前往进口超市或大型烘焙专门店购买。
+    - 也可在网上购买成品黑麦面包，自行烘烤即可。

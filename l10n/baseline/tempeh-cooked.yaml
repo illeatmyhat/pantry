@@ -1,0 +1,38 @@
+fdc_id: 172467
+slug: tempeh-cooked
+description: Tempeh, cooked
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - cooked tempeh
+    - tempeh
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find tempeh in the refrigerated section near tofu and other plant-based
+      proteins, often in the produce or natural foods area.
+    - Widely available at most supermarkets; pre-made cooked tempeh may also
+      appear in the deli or prepared foods section.
+ja-JP:
+  name: テンペ、加熱調理済み
+  aliases:
+    - テンペ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - テンペは自然食品店や輸入食材店で入手できることが多いです。
+    - 豆腐や厚揚げで代用できる場合もあります。
+zh-CN:
+  name: 天贝（丹贝），熟制
+  aliases:
+    - 天贝
+    - 丹贝
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 天贝在普通超市较难买到，可在进口超市或网上购买。
+    - 可用豆腐或豆干作为替代品。

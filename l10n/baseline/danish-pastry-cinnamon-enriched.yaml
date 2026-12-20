@@ -1,0 +1,39 @@
+fdc_id: 172753
+slug: danish-pastry-cinnamon-enriched
+description: Danish pastry, cinnamon, enriched
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon Danish
+    - cinnamon Danish pastry
+    - cinnamon roll Danish
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or near the refrigerated breakfast pastry
+      doughs.
+    - Day-old versions are often marked down at the bakery counter.
+ja-JP:
+  name: デニッシュペストリー、シナモン、強化小麦粉使用
+  aliases:
+    - シナモンデニッシュ
+    - シナモンデニッシュパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 大手スーパーのベーカリーコーナーやパン売り場で販売されていることが多いです。
+    - 個包装のデニッシュは菓子パンコーナーに並ぶこともあります。
+zh-CN:
+  name: 丹麦酥皮糕点，肉桂味，强化面粉制
+  aliases:
+    - 肉桂丹麦酥
+    - 肉桂酥皮面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包区通常有售。
+    - 部分便利店和连锁烘焙店也可以找到类似产品。

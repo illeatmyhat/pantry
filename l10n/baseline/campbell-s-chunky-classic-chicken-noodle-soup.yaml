@@ -1,0 +1,36 @@
+fdc_id: 174548
+slug: campbell-s-chunky-classic-chicken-noodle-soup
+description: CAMPBELL'S CHUNKY, Classic Chicken Noodle Soup
+category: Soups, Sauces, and Gravies
+brand: Campbell's
+en-US:
+  aliases:
+    - chunky chicken noodle soup
+    - canned chicken noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle of any supermarket.
+ja-JP:
+  name: キャンベル チャンキー、クラシック・チキンヌードルスープ
+  aliases:
+    - チキンヌードルスープ
+    - 缶詰スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで見かけることが多い。
+    - 入手しにくい場合はオンライン通販が確実。
+zh-CN:
+  name: 金宝（Campbell's）浓汤系列，经典鸡肉面条汤
+  aliases:
+    - 鸡肉面条罐头汤
+    - 罐头浓汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市或精品超市的进口食品区。
+    - 本地超市少见，可通过跨境电商购买。

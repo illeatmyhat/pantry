@@ -1,0 +1,35 @@
+fdc_id: 170606
+slug: sausage-beef-cured-cooked-smoked
+description: Sausage, beef, cured, cooked, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - smoked beef sausage
+    - beef smoked sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged near hot dogs and other smoked sausages in the
+      refrigerated meat case.
+ja-JP:
+  name: ソーセージ、牛肉、塩漬け、加熱済み、燻製
+  aliases:
+    - ビーフソーセージ
+    - スモークソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉売り場のハム・ソーセージコーナーで冷蔵販売されています。
+zh-CN:
+  name: 香肠，牛肉，腌制，熟制，烟熏
+  aliases:
+    - 烟熏牛肉肠
+    - 牛肉香肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市冷藏火腿肠区可找到，与热狗肠摆放在一起。

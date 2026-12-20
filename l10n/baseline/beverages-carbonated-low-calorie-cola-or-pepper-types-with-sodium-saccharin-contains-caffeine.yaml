@@ -1,0 +1,43 @@
+fdc_id: 171876
+slug: beverages-carbonated-low-calorie-cola-or-pepper-types-with-sodium-saccharin-contains-caffeine
+description: Beverages, carbonated, low calorie, cola or pepper-types, with
+  sodium saccharin, contains caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet cola
+    - diet pepper soda
+    - low-calorie carbonated soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the carbonated beverage aisle alongside regular sodas; look for
+      'diet' or 'zero sugar' labels with saccharin listed in the ingredients.
+    - Common examples include diet colas and diet pepper-style sodas sweetened
+      with sodium saccharin rather than aspartame.
+ja-JP:
+  name: 飲料、炭酸、低カロリー、コーラまたはペッパータイプ、サッカリンナトリウム入り、カフェイン含有
+  aliases:
+    - ダイエットコーラ
+    - 低カロリー炭酸飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで「ダイエット」「カロリーゼロ」と表示された炭酸飲料として販売されています。
+    - 甘味料としてサッカリンナトリウムを使用した製品は、アスパルテーム使用品より流通量が少ない場合があります。
+zh-CN:
+  name: 饮料、碳酸、低热量、可乐或胡椒型、含糖精钠、含咖啡因
+  aliases:
+    - 低卡可乐
+    - 无糖碳酸饮料
+    - 健怡可乐
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到标注
+    - " 'diet'或'零卡'的碳酸饮料；注意查看配料表中是否含糖精钠。"
+    - 国内市售低卡可乐多使用阿斯巴甜或甜蜜素，含糖精钠的产品相对较少见。

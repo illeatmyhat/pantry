@@ -1,0 +1,37 @@
+fdc_id: 171019
+slug: salad-dressing-italian-dressing-commercial-regular
+description: Salad dressing, italian dressing, commercial, regular
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - Italian dressing
+    - Italian salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Look for it near vinegar-based dressings rather than the refrigerated
+      section.
+ja-JP:
+  name: サラダドレッシング、イタリアンドレッシング、市販品、レギュラー（通常タイプ）
+  aliases:
+    - イタリアンドレッシング
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・ドレッシングコーナーで販売されています。
+    - フレンチドレッシングや和風ドレッシングが代替品として使えます。
+zh-CN:
+  name: 沙拉酱，意式沙拉酱，商业产品，普通型
+  aliases:
+    - 意式沙拉酱
+    - 意大利沙拉汁
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区的沙拉酱货架上可以找到。
+    - 国内较少见，大型超市或进口食品区更易购得。

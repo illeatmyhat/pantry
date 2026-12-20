@@ -1,0 +1,36 @@
+fdc_id: 170644
+slug: puddings-vanilla-dry-mix-regular-with-added-oil
+description: Puddings, vanilla, dry mix, regular, with added oil
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - vanilla pudding mix
+    - instant pudding mix
+    - pudding powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other dry dessert mixes. This is the
+      regular (cook-and-serve) style with added oil, not the instant variety.
+ja-JP:
+  name: プディング、バニラ、粉末ミックス、レギュラー（加熱調理タイプ）、油脂添加
+  aliases:
+    - バニラプリンミックス
+    - プディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルスーパーの製菓材料コーナーで見つかることがあります。国内では類似品として市販のプリンミックスが代替品になります。
+zh-CN:
+  name: 布丁、香草味、干粉混合、普通型（需加热）、含添加油脂
+  aliases:
+    - 香草布丁粉
+    - 布丁预拌粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较少见，可在进口超市或烘焙原料店的预拌粉区域找到。也可通过跨境电商购买。

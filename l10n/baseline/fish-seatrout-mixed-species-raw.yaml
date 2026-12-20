@@ -1,0 +1,35 @@
+fdc_id: 173695
+slug: fish-seatrout-mixed-species-raw
+description: Fish, seatrout, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - seatrout
+    - weakfish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at a fish market or seafood counter; substitute other mild white fish
+      if unavailable.
+ja-JP:
+  name: 魚、シートラウト（イシモチ類）、混合種、生
+  aliases:
+    - イシモチ
+    - シログチ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚店や魚売り場で扱う。手に入らなければ他の白身魚で代用できる。
+zh-CN:
+  name: 鱼，海鳟（黄花鱼类），混合品种，生
+  aliases:
+    - 黄花鱼
+    - 海鳟
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在水产区或菜市场可买到鲜鱼，缺货可用其他白肉鱼替代。

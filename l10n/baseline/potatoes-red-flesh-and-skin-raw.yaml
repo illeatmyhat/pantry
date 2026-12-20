@@ -1,0 +1,39 @@
+fdc_id: 170029
+slug: potatoes-red-flesh-and-skin-raw
+description: Potatoes, red, flesh and skin, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - red potatoes
+    - red-skinned potatoes
+    - waxy potatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found loose or bagged in the produce section of any supermarket.
+    - Red potatoes are a waxy variety; good for boiling, roasting, and salads.
+ja-JP:
+  name: ジャガイモ、赤皮品種、果肉および皮、生
+  aliases:
+    - 赤じゃがいも
+    - レッドポテト
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで袋入りまたはバラ売りで購入できます。
+    - 煮崩れしにくいワックス系品種で、煮物やサラダに向いています。
+zh-CN:
+  name: 马铃薯，红皮品种，果肉及皮，生
+  aliases:
+    - 红皮土豆
+    - 红皮洋芋
+    - 小红薯（红皮马铃薯）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区有散装或袋装销售。
+    - 红皮土豆质地较紧实，适合炖煮、烤制或做沙拉。

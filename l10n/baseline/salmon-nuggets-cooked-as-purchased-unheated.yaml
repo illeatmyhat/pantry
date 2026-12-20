@@ -1,0 +1,35 @@
+fdc_id: 173722
+slug: salmon-nuggets-cooked-as-purchased-unheated
+description: Salmon nuggets, cooked as purchased, unheated
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - salmon nuggets
+    - breaded salmon bites
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen section near other breaded fish products like fish
+      sticks.
+ja-JP:
+  name: サーモンナゲット、購入時点で調理済み、未加熱
+  aliases:
+    - サーモンナゲット
+    - 鮭のフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場で白身魚フライの近くにあります。
+zh-CN:
+  name: 三文鱼块，购买时已熟制，未加热
+  aliases:
+    - 三文鱼块
+    - 裹粉三文鱼块
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻区与鱼柳、鱼条等裹粉鱼制品放在一起。

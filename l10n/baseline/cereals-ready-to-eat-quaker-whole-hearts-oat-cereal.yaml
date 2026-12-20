@@ -1,0 +1,33 @@
+fdc_id: 173921
+slug: cereals-ready-to-eat-quaker-whole-hearts-oat-cereal
+description: Cereals ready-to-eat, QUAKER WHOLE HEARTS oat cereal
+category: Breakfast Cereals
+brand: Quaker
+en-US:
+  aliases:
+    - whole hearts cereal
+    - oat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル、そのまま食べられる、QUAKER WHOLE HEARTS オーツ麦シリアル
+  aliases:
+    - オーツシリアル
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店やオンラインで入手しやすい。一般的なオーツシリアルで代用可。
+zh-CN:
+  name: 即食谷物，QUAKER WHOLE HEARTS 燕麦谷物
+  aliases:
+    - 燕麦圈
+    - 早餐麦圈
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 进口超市或跨境电商可购，可用普通燕麦早餐圈替代。

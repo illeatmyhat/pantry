@@ -1,0 +1,40 @@
+fdc_id: 170675
+slug: sweeteners-sugar-substitute-granulated-brown
+description: Sweeteners, sugar substitute, granulated, brown
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - brown sugar substitute
+    - granulated brown sugar alternative
+    - brown sugar replacement
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near sugar and sugar substitutes.
+    - Common options include erythritol-based or monk fruit-based brown sugar
+      blends.
+ja-JP:
+  name: 甘味料、砂糖代替品、顆粒状、ブラウン
+  aliases:
+    - ブラウンシュガー代替品
+    - 砂糖代わりの甘味料（茶色）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入コーナーで取り扱いがあることがあります。
+    - 国内ではオンライン通販でも購入可能です。
+zh-CN:
+  name: 甜味剂、代糖、颗粒状、红糖型
+  aliases:
+    - 代糖红糖
+    - 红糖替代品
+    - 无糖红糖
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区与各类代糖产品摆放在一起。
+    - 适合需要控糖的人群替代普通红糖使用。

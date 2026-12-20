@@ -1,0 +1,37 @@
+fdc_id: 168318
+slug: hormel-always-tender-pork-loin-filets-lemon-garlic-flavored
+description: HORMEL ALWAYS TENDER, Pork Loin Filets, Lemon Garlic-Flavored
+category: Pork Products
+brand: HORMEL
+en-US:
+  aliases:
+    - lemon garlic pork loin filets
+    - seasoned pork loin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the refrigerated fresh pork case, often near other marinated
+      meats.
+ja-JP:
+  name: ホーメル オールウェイズ・テンダー、豚ロインフィレ、レモンガーリック風味
+  aliases:
+    - 味付け豚ロース
+    - レモンガーリック豚ロース
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 味付け済みの輸入豚ロース製品で、日本の一般スーパーではほぼ扱いがなく、輸入食材店やオンラインが現実的です。
+    - 代用として国産豚ロース肉を自分で味付けすると近い味になります。
+zh-CN:
+  name: 荷美尔 Always Tender 柠檬蒜味猪里脊肉块
+  aliases:
+    - 柠檬蒜味猪里脊
+    - 调味猪里脊
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 这种预调味进口猪里脊在普通超市少见，建议通过进口超市或跨境电商购买。
+    - 可用普通猪里脊自行用柠檬和蒜调味替代。

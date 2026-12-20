@@ -1,0 +1,42 @@
+fdc_id: 174119
+slug: beverages-coffee-ready-to-drink-iced-mocha-milk-based
+description: Beverages, coffee, ready to drink, iced, mocha, milk based
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - iced mocha
+    - mocha coffee drink
+    - ready-to-drink iced mocha
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the refrigerated beverage section or shelf-stable beverage aisle
+      depending on the product.
+    - Single-serve bottles and multi-packs are widely available at supermarkets
+      and convenience stores.
+ja-JP:
+  name: 飲料、コーヒー、レディ・トゥ・ドリンク、アイス、モカ、ミルクベース
+  aliases:
+    - 缶コーヒー（モカ）
+    - ボトルコーヒー（モカ）
+    - アイスカフェモカ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナー（常温・冷蔵）で広く販売されています。
+    - ミルク入りの缶コーヒーやペットボトルコーヒーとして入手しやすい商品です。
+zh-CN:
+  name: 饮料、咖啡、即饮、冰镇、摩卡、乳基
+  aliases:
+    - 即饮摩卡咖啡
+    - 瓶装摩卡咖啡
+    - 冰摩卡咖啡饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区（冷藏或常温货架）均可找到即饮瓶装或罐装摩卡咖啡。
+    - 便利店和大型超市均有售，选择较为丰富。

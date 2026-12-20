@@ -1,0 +1,33 @@
+fdc_id: 171347
+slug: babyfood-fruit-pears-and-pineapple-junior
+description: Babyfood, fruit, pears and pineapple, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - pear and pineapple baby food
+    - baby food pears & pineapple
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, usually in jars or pouches.
+ja-JP:
+  name: ベビーフード、果物、洋ナシとパイナップル、ジュニア向け
+  aliases:
+    - 洋ナシとパイナップルのベビーフード
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、水果、梨和菠萝、较大婴儿装
+  aliases:
+    - 梨菠萝泥
+    - 婴儿水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架，多为瓶装或袋装果泥。

@@ -1,0 +1,25 @@
+fdc_id: 170708
+slug: subway-meatball-marinara-sub-on-white-bread-no-toppings
+description: SUBWAY, meatball marinara sub on white bread (no toppings)
+category: Fast Foods
+brand: SUBWAY
+en-US:
+  aliases:
+    - meatball marinara sub
+    - meatball sub
+  errand: null
+  notes: []
+ja-JP:
+  name: サブウェイ、ミートボールマリナーラサブ、白パン（トッピングなし）
+  aliases:
+    - ミートボールマリナーラ
+    - ミートボールサブ
+  errand: null
+  notes: []
+zh-CN:
+  name: 赛百味，肉丸玛丽娜拉潜艇堡，白面包（无配料）
+  aliases:
+    - 肉丸潜艇堡
+    - 肉丸三明治
+  errand: null
+  notes: []

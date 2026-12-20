@@ -1,0 +1,39 @@
+fdc_id: 171852
+slug: bagels-multigrain
+description: Bagels, multigrain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - multigrain bagel
+    - multi-grain bagel
+    - whole grain bagel
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or bakery section of most supermarkets.
+    - Look for varieties labeled multigrain, multi-grain, or whole grain.
+ja-JP:
+  name: ベーグル、マルチグレイン（雑穀）
+  aliases:
+    - マルチグレインベーグル
+    - 雑穀ベーグル
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店や大型スーパーのパンコーナーで取り扱いがある場合があります。
+    - 見つからない場合はオンラインでの購入が便利です。
+zh-CN:
+  name: 百吉饼，多谷物
+  aliases:
+    - 杂粮百吉饼
+    - 多谷物贝果
+    - 杂粮贝果
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 大型进口超市或烘焙专门店可能有售。
+    - 普通超市较难找到，可考虑网购。

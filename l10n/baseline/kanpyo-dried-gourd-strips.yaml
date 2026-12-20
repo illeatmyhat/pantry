@@ -1,0 +1,41 @@
+fdc_id: 169241
+slug: kanpyo-dried-gourd-strips
+description: Kanpyo, (dried gourd strips)
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried gourd strips
+    - kanpyo
+    - kampyo
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Find kanpyo in Japanese or Asian grocery stores, typically in the dried
+      goods or international aisle.
+    - It is sold as flat, dried cream-colored strips and must be rehydrated
+      before use.
+ja-JP:
+  name: かんぴょう（干し瓢箪の細切り）
+  aliases:
+    - かんぴょう
+    - 干瓢
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーで袋入りのものが購入できます。
+    - 巻き寿司の具材として広く使われており、戻してから調理します。
+zh-CN:
+  name: 干瓢（干葫芦条）
+  aliases:
+    - 干瓢
+    - 葫芦干
+    - 瓠瓜干条
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内一般超市较难找到，可在日系超市或进口食品店购买。
+    - 主要用于日式料理，如太卷寿司的馅料。

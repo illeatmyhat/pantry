@@ -1,0 +1,37 @@
+fdc_id: 173477
+slug: clif-z-bar
+description: Clif Z bar
+category: Baby Foods
+brand: Clif
+en-US:
+  aliases:
+    - Z Bar
+    - kids energy bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or nutrition bar aisle, often near granola bars.
+    - Marketed for kids despite the baby-food category label.
+ja-JP:
+  name: クリフ Zバー（子供向け栄養バー）
+  aliases:
+    - Zバー
+    - キッズ用栄養バー
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内の一般スーパーでは扱いがなく、輸入食品店やネット通販が現実的。
+    - 代わりに国内のグラノーラバーで代用できる。
+zh-CN:
+  name: Clif Z 能量棒（儿童营养棒）
+  aliases:
+    - Z棒
+    - 儿童营养棒
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市少见，多通过进口超市或跨境电商购买。
+    - 可用国产谷物棒或燕麦棒替代。

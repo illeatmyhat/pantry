@@ -1,0 +1,39 @@
+fdc_id: 169876
+slug: salad-dressing-blue-or-roquefort-cheese-low-calorie
+description: Salad dressing, blue or roquefort cheese, low calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - blue cheese dressing
+    - light blue cheese dressing
+    - low-calorie bleu cheese dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside regular blue cheese dressings,
+      usually labeled 'light' or 'low calorie'.
+    - Regular blue cheese dressing can substitute if calories are not a concern.
+ja-JP:
+  name: サラダドレッシング、ブルーチーズまたはロックフォールチーズ、低カロリー
+  aliases:
+    - ブルーチーズドレッシング
+    - 低カロリーブルーチーズドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの大型店で見つかることがあります。
+    - 国内では一般的ではないため、ゴルゴンゾーラ風味のドレッシングで代用できる場合もあります。
+zh-CN:
+  name: 沙拉酱，蓝纹奶酪或罗克福奶酪，低卡路里
+  aliases:
+    - 低卡蓝纹奶酪沙拉酱
+    - 低脂蓝纹芝士酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 通常在进口超市或山姆会员店的调味品区可以找到。
+    - 国内普通超市较少见，可用普通蓝纹奶酪沙拉酱替代。

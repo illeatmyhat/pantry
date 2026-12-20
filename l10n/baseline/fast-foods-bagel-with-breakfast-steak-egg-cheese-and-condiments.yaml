@@ -1,0 +1,25 @@
+fdc_id: 173323
+slug: fast-foods-bagel-with-breakfast-steak-egg-cheese-and-condiments
+description: Fast foods, bagel, with breakfast steak, egg, cheese, and condiments
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - steak, egg & cheese bagel
+  errand: null
+  notes:
+    - This is a fast-food breakfast sandwich, not sold at retail.
+ja-JP:
+  name: ファストフード、ベーグル、ブレックファストステーキ・卵・チーズ・調味料入り
+  aliases:
+    - ステーキエッグチーズベーグル
+  errand: null
+  notes:
+    - ファストフードの朝食メニューであり、店頭販売はされていません。
+zh-CN:
+  name: 快餐，贝果，配早餐牛排、鸡蛋、奶酪及调味料
+  aliases:
+    - 牛排鸡蛋奶酪贝果
+  errand: null
+  notes:
+    - 这是快餐店的早餐三明治，零售店不出售。

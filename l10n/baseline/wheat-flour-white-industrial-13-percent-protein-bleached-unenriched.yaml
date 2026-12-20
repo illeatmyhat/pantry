@@ -1,0 +1,41 @@
+fdc_id: 172020
+slug: wheat-flour-white-industrial-13-percent-protein-bleached-unenriched
+description: Wheat flour, white (industrial), 13% protein, bleached, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - high-gluten white flour
+    - bread flour
+    - bleached white flour
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Industrial 13% protein bleached flour is a food-service/bakery grade not
+      typically sold in consumer retail; look for high-gluten or bread flour at
+      restaurant supply or specialty baking shops as the closest substitute.
+    - Home bakers can substitute bleached bread flour (11–13% protein) found in
+      the baking aisle of most supermarkets.
+ja-JP:
+  name: 小麦粉、白（業務用）、タンパク質13%、漂白、無強化
+  aliases:
+    - 強力粉（業務用）
+    - 高タンパク小麦粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 業務用の漂白強力粉は一般のスーパーではほぼ取り扱いがなく、業務用食材店や製菓・製パン専門店で入手可能です。
+    - 家庭用の代替品としては、スーパーの製菓材料コーナーで販売されている強力粉が近い代替品となります。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量13%，漂白，未强化
+  aliases:
+    - 高筋面粉（工业级）
+    - 漂白高筋粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 该规格为工业/餐饮级漂白高筋面粉，普通超市通常不售，可在烘焙原料专卖店或餐饮食材批发市场购买。
+    - 家庭烘焙可用普通超市售卖的高筋面粉（蛋白质含量12%左右）代替。

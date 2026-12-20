@@ -1,0 +1,40 @@
+fdc_id: 170057
+slug: tomato-products-canned-sauce-with-herbs-and-cheese
+description: Tomato products, canned, sauce, with herbs and cheese
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato sauce with herbs and cheese
+    - Italian-style tomato sauce
+    - herb and cheese pasta sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it in the canned tomato aisle near pasta sauces and crushed
+      tomatoes.
+    - Can substitute with plain tomato sauce plus dried Italian herbs and grated
+      Parmesan.
+ja-JP:
+  name: トマト加工品、缶詰、ソース、ハーブ・チーズ入り
+  aliases:
+    - ハーブ＆チーズ入りトマトソース缶
+    - イタリアンソース缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのパスタソース・トマト缶売り場で見つかります。
+    - 見当たらない場合はプレーンのトマトソースにドライハーブとパルメザンチーズを加えて代用できます。
+zh-CN:
+  name: 番茄制品，罐装，酱，含香草和奶酪
+  aliases:
+    - 香草奶酪番茄酱罐头
+    - 意式番茄酱罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头区的番茄酱/意面酱货架找到。
+    - 也可用普通番茄酱加意式香草和帕尔马干酪代替。

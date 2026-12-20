@@ -1,0 +1,41 @@
+fdc_id: 168889
+slug: wheat-hard-red-spring
+description: Wheat, hard red spring
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - hard red spring wheat
+    - spring wheat berries
+    - red wheat
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Found at natural food stores or bulk bins in co-ops; less common at
+      standard supermarkets.
+    - Bob's Red Mill and similar brands sell it bagged if bulk bins are
+      unavailable.
+ja-JP:
+  name: 小麦、硬質赤春小麦
+  aliases:
+    - ハード・レッド・スプリング小麦
+    - 春まき強力小麦
+  errand:
+    store: online
+    section: dry_goods
+  notes:
+    - 日本の一般スーパーではほぼ流通しておらず、製パン材料の専門店やオンラインショップでの購入が現実的です。
+    - 国産強力粉（北海道産春よ恋など）が代替として使えます。
+zh-CN:
+  name: 小麦，硬质红春小麦
+  aliases:
+    - 硬红春小麦
+    - 春小麦
+    - 红粒春小麦
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般超市较难找到整粒硬红春小麦，可前往进口超市或烘焙原料专卖店选购。
+    - 磨成面粉后即为高筋面粉，普通超市粮油区有售高筋粉可替代。

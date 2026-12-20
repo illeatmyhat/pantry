@@ -1,0 +1,42 @@
+fdc_id: 172802
+slug: wonton-wrappers-includes-egg-roll-wrappers
+description: Wonton wrappers (includes egg roll wrappers)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - wonton skins
+    - egg roll wrappers
+    - dumpling wrappers
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Usually found refrigerated in the produce section near tofu and fresh
+      noodles.
+    - Egg roll wrappers are larger squares; wonton wrappers are smaller — check
+      the label for the size you need.
+ja-JP:
+  name: ワンタンの皮（エッグロールの皮を含む）
+  aliases:
+    - ワンタンの皮
+    - 餃子の皮（大判）
+    - 春巻きの皮
+  errand:
+    store: primary
+    section: chilled_noodles
+  notes:
+    - スーパーの冷蔵麺・生地コーナーで見つかることが多いです。
+    - エッグロール用は大判、ワンタン用は小さめのサイズが一般的です。
+zh-CN:
+  name: 馄饨皮（含蛋卷皮）
+  aliases:
+    - 馄饨皮
+    - 春卷皮
+    - 云吞皮
+  errand:
+    store: primary
+    section: fresh_staples
+  notes:
+    - 在超市生鲜主食区或冷藏区通常可以找到馄饨皮和春卷皮。
+    - 馄饨皮较小，春卷皮较大，购买时注意区分用途。

@@ -1,0 +1,36 @@
+fdc_id: 171426
+slug: oil-soybean-lecithin
+description: Oil, soybean lecithin
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - soy lecithin
+    - liquid lecithin
+    - soybean lecithin
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle as a liquid or granule supplement.
+      Granule form is also common in health food sections.
+ja-JP:
+  name: 油脂、大豆レシチン
+  aliases:
+    - 大豆レシチン
+    - レシチン
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーや健康食品コーナーで取り扱われることが多いです。顆粒タイプと液体タイプがあります。
+zh-CN:
+  name: 油脂，大豆卵磷脂
+  aliases:
+    - 大豆卵磷脂
+    - 卵磷脂
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在烘焙原料区或保健品区可以找到，有液态和颗粒两种形式。

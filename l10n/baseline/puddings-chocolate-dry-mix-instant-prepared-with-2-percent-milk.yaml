@@ -1,0 +1,39 @@
+fdc_id: 167998
+slug: puddings-chocolate-dry-mix-instant-prepared-with-2-percent-milk
+description: Puddings, chocolate, dry mix, instant, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - instant chocolate pudding
+    - chocolate pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Dry instant pudding mixes are shelved in the baking aisle; just add 2%
+      milk and chill to prepare.
+    - A ready-to-eat refrigerated pudding cup is a quick substitute if you don't
+      want to make it from scratch.
+ja-JP:
+  name: プディング、チョコレート、ドライミックス、インスタント、低脂肪乳（脂肪分2%）で調製したもの
+  aliases:
+    - チョコレートプリンの素
+    - インスタントチョコプディング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 日本では市販のチョコレートプリンや手作り用プリンミックスが代替品になります。
+zh-CN:
+  name: 布丁，巧克力，干粉预拌料，速溶型，用低脂牛奶（2%脂肪）调制
+  aliases:
+    - 巧克力布丁粉
+    - 速溶巧克力布丁
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 速溶布丁粉通常在烘焙原料区可以找到，加入低脂牛奶搅拌冷藏即可食用。
+    - 若买不到，可用市售杯装即食布丁代替。

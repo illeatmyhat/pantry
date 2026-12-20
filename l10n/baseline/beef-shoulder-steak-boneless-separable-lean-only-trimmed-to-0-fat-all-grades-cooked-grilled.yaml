@@ -1,0 +1,36 @@
+fdc_id: 171781
+slug: beef-shoulder-steak-boneless-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-grilled
+description: Beef, shoulder steak, boneless, separable lean only, trimmed to 0"
+  fat, all grades, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef shoulder steak
+    - boneless shoulder steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found with other beef cuts in the fresh meat case; ask the butcher if you
+      don't see it pre-packaged.
+ja-JP:
+  name: 牛肉、肩ステーキ、骨なし、赤身のみ、脂肪0インチに整形、全等級、調理済み、グリル
+  aliases:
+    - 牛肩ステーキ
+    - ショルダーステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで購入できます。肩ロースなどで代用も可能です。
+zh-CN:
+  name: 牛肉，肩部牛排，去骨，仅瘦肉，修去全部脂肪，所有等级，烹饪后，烤制
+  aliases:
+    - 牛肩排
+    - 去骨牛肩肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区可购买，可用牛肩肉或其他牛排部位代替。

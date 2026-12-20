@@ -1,0 +1,40 @@
+fdc_id: 174114
+slug: beverages-carob-flavor-beverage-mix-powder
+description: Beverages, Carob-flavor beverage mix, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - carob drink mix
+    - carob powder mix
+    - carob beverage powder
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Look for it at natural food stores or health food shops, often near cocoa
+      powder alternatives.
+    - Can substitute carob powder mixed with sugar and powdered milk as a DIY
+      option.
+ja-JP:
+  name: 飲料、キャロブ風味飲料ミックス、粉末
+  aliases:
+    - キャロブドリンクミックス
+    - キャロブパウダー飲料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがある場合があります。
+    - ココアパウダー代替品として扱われることが多いです。
+zh-CN:
+  name: 饮料，角豆风味饮料粉，粉末
+  aliases:
+    - 角豆饮料粉
+    - 角豆粉冲饮
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或健康食品店可以找到，通常陈列在可可粉替代品附近。
+    - 也可用角豆粉自行调配代替。

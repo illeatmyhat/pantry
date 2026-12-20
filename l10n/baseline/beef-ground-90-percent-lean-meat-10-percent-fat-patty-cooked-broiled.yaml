@@ -1,0 +1,39 @@
+fdc_id: 174031
+slug: beef-ground-90-percent-lean-meat-10-percent-fat-patty-cooked-broiled
+description: Beef, ground, 90% lean meat / 10% fat, patty, cooked, broiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - 90% lean ground beef
+    - lean ground beef patty
+    - hamburger meat
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as lean ground beef in the meat case; form into patties at home.
+    - Look for the 90/10 lean-to-fat ratio on the label.
+ja-JP:
+  name: 牛肉、ひき肉、赤身90%／脂肪10%、パティ、加熱調理済み、直火焼き
+  aliases:
+    - 牛ひき肉
+    - 合いびきではない牛ひき肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで赤身の牛ひき肉として販売されています。
+    - 日本では脂肪割合の表示は少ないため、赤身多めのものを選んでください。
+zh-CN:
+  name: 牛肉，绞碎，90%瘦肉／10%脂肪，肉饼，熟，炙烤
+  aliases:
+    - 牛肉馅
+    - 瘦牛肉馅
+    - 牛肉饼
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买牛肉馅，回家自己制成肉饼。
+    - 可选瘦肉比例较高的牛肉馅。

@@ -1,0 +1,42 @@
+fdc_id: 173973
+slug: beef-australian-imported-wagyu-loin-tenderloin-steak-roast-boneless-separable-lean-only-aust-marble-score-9-raw
+description: Beef, Australian, imported, Wagyu, loin, tenderloin steak/roast,
+  boneless, separable lean only, Aust. marble score 9, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - Wagyu tenderloin
+    - Wagyu filet mignon
+    - Australian Wagyu beef tenderloin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - High-marble Australian Wagyu tenderloin is sold at premium butchers or
+      ordered online; ordinary supermarkets rarely stock marble-score-9 cuts.
+    - Standard beef tenderloin can substitute if Wagyu is unavailable.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、和牛、ロイン、ヒレ（テンダーロイン）ステーキ／ロースト、骨なし、赤身のみ分離、オーストラリア霜降りスコア9、生
+  aliases:
+    - オージーワギュウ ヒレ
+    - 和牛ヒレ肉
+    - フィレ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 霜降りスコア9の高級オーストラリア産和牛ヒレは精肉専門店や百貨店、通販で扱われます。
+    - 入手困難な場合は通常の牛ヒレ肉で代用できます。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，和牛，里脊部，里脊牛排/烤肉块，去骨，仅可分离瘦肉，澳大利亚雪花评分9，生
+  aliases:
+    - 澳洲和牛里脊
+    - 和牛菲力
+    - 牛里脊
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 雪花评分9的高端澳洲和牛里脊一般在进口超市、精品肉铺或电商购买。
+    - 若买不到可用普通牛里脊（菲力）替代。

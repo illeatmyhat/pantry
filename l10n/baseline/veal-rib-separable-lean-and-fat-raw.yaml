@@ -1,0 +1,36 @@
+fdc_id: 175275
+slug: veal-rib-separable-lean-and-fat-raw
+description: Veal, rib, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal rib chop
+    - veal rib roast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in ordinary U.S. supermarkets; ask a butcher or check a
+      gourmet/Italian market.
+    - Some larger or upscale grocers stock it occasionally.
+ja-JP:
+  name: 仔牛肉、リブ、赤身と脂身、生
+  aliases:
+    - 仔牛肉
+    - ヴィール
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般のスーパーではほとんど扱っておらず、輸入食材店や精肉専門店、デパ地下で探すとよい。
+zh-CN:
+  name: 小牛肉，肋部，瘦肉与肥肉，生
+  aliases:
+    - 小牛肉
+    - 乳牛肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市很少见，可到进口超市或高端生鲜门店购买。

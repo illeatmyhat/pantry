@@ -1,0 +1,41 @@
+fdc_id: 169358
+slug: yambean-jicama-cooked-boiled-drained-with-salt
+description: Yambean (jicama), cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - jicama
+    - Mexican turnip
+    - Mexican yam bean
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh jicama is sold in the produce section of most supermarkets and
+      Latino grocery stores; boil and season at home.
+    - No close substitute, but water chestnuts offer a similar crunch if jicama
+      is unavailable.
+ja-JP:
+  name: ヤムビーン（ヒカマ）、調理済み、茹でて水切り、塩味
+  aliases:
+    - ヒカマ
+    - くず芋
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーで生のヒカマが手に入ることがあります。
+    - クワイや水煮たけのこが食感の代替として使えます。
+zh-CN:
+  name: 豆薯（凉薯），煮熟，沥水，加盐
+  aliases:
+    - 凉薯
+    - 地瓜（豆薯）
+    - 沙葛
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 菜市场和大型超市蔬菜区通常有新鲜凉薯出售，买回后自行水煮加盐即可。
+    - 荸荠可作为口感相近的替代品。

@@ -1,0 +1,39 @@
+fdc_id: 173474
+slug: peppermint-fresh
+description: Peppermint, fresh
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - fresh mint
+    - peppermint
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh peppermint in the herb section of the produce aisle, often
+      near parsley and basil.
+    - Spearmint can substitute in most recipes, though the flavor is milder and
+      less menthol-forward.
+ja-JP:
+  name: ペパーミント、生
+  aliases:
+    - フレッシュミント
+    - ペパーミント
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーのハーブコーナー（野菜売り場内）で販売されていることが多いです。
+    - スペアミントで代用できますが、清涼感はやや弱めです。
+zh-CN:
+  name: 薄荷，新鲜
+  aliases:
+    - 新鲜薄荷
+    - 鲜薄荷叶
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区的香草类货架上可以找到，部分大型超市有售。
+    - 如找不到，可用留兰香（绿薄荷）代替，但清凉感稍弱。

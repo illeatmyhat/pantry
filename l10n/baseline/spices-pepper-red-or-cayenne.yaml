@@ -1,0 +1,42 @@
+fdc_id: 170932
+slug: spices-pepper-red-or-cayenne
+description: Spices, pepper, red or cayenne
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - cayenne pepper
+    - red pepper
+    - ground red pepper
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle, sold ground or as flakes; cayenne and crushed
+      red pepper are related but differ in heat and grind.
+    - Crushed red pepper flakes are a common substitute, though they're coarser
+      and milder.
+ja-JP:
+  name: スパイス、唐辛子（赤・カイエンペッパー）
+  aliases:
+    - カイエンペッパー
+    - 赤唐辛子パウダー
+    - 一味唐辛子
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで一味唐辛子やカイエンペッパーとして販売されています。
+    - 一味唐辛子で代用可能ですが、辛さの程度が異なる場合があります。
+zh-CN:
+  name: 香辛料，辣椒粉（红辣椒/卡宴辣椒）
+  aliases:
+    - 卡宴辣椒粉
+    - 红辣椒粉
+    - 辣椒粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料区均可找到，通常以瓶装辣椒粉形式出售。
+    - 可用普通红辣椒粉代替，但辣度可能有所不同。

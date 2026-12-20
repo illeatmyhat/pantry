@@ -1,0 +1,28 @@
+fdc_id: 170741
+slug: kfc-fried-chicken-original-recipe-thigh-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Thigh, meat only, skin and
+  breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC fried chicken thigh
+  errand: null
+  notes:
+    - Sold only at KFC restaurants, not in grocery stores.
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、もも肉、肉のみ（皮と衣を除く）
+  aliases:
+    - ケンタッキーのチキン
+    - KFCフライドチキン
+  errand: null
+  notes:
+    - KFC店舗でのみ販売され、スーパーでは購入できません。
+zh-CN:
+  name: 肯德基，炸鸡，原味配方，鸡腿肉，仅肉（去皮去裹粉）
+  aliases:
+    - 肯德基炸鸡腿
+    - KFC炸鸡
+  errand: null
+  notes:
+    - 仅在肯德基门店出售，超市无法购买。

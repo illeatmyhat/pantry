@@ -1,0 +1,39 @@
+fdc_id: 168897
+slug: wild-rice-cooked
+description: Wild rice, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cooked wild rice
+    - wild rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find dry wild rice in the rice or grain aisle of most supermarkets; cook
+      as needed.
+    - Often sold as a blend with long-grain rice if pure wild rice is hard to
+      find.
+ja-JP:
+  name: ワイルドライス、調理済み
+  aliases:
+    - ワイルドライス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥ワイルドライスを購入し、調理してください。
+    - 日本のスーパーではほとんど取り扱いがないため、輸入食品店やネット通販が確実です。
+zh-CN:
+  name: 菰米（野生稻），熟制
+  aliases:
+    - 菰米
+    - 茭白米
+    - 野米
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较难找到，建议在进口超市或跨境电商平台购买干燥菰米。
+    - 可用糙米或混合谷物米作为替代品。

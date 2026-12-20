@@ -1,0 +1,42 @@
+fdc_id: 174070
+slug: sauce-peanut-made-from-peanut-butter-water-soy-sauce
+description: Sauce, peanut, made from peanut butter, water, soy sauce
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - peanut sauce
+    - peanut dipping sauce
+    - satay sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for bottled peanut sauce in the international or Asian aisle; it can
+      also be found near salad dressings.
+    - Easy to make at home by thinning peanut butter with water, soy sauce, and
+      a touch of sesame oil or lime.
+ja-JP:
+  name: ソース、ピーナッツ、ピーナッツバター・水・醤油から作られたもの
+  aliases:
+    - ピーナッツソース
+    - サテーソース
+    - ピーナッツだれ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーまたは輸入食品コーナーで瓶入りが見つかることがあります。
+    - ピーナッツバターに水・醤油・ごま油を加えて手軽に自作できます。
+zh-CN:
+  name: 酱料，花生酱，由花生酱、水、酱油制成
+  aliases:
+    - 花生酱汁
+    - 花生蘸酱
+    - 沙嗲酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或进口食品区可以找到瓶装花生酱汁。
+    - 也可在家用花生酱加水、酱油、芝麻油调制。

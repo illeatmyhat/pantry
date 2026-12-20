@@ -1,0 +1,39 @@
+fdc_id: 167532
+slug: bread-white-wheat
+description: Bread, white wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - white wheat bread
+    - white whole wheat bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for '100% white whole wheat' on the label — it uses albino wheat
+      varieties for a milder flavor than red whole wheat.
+    - A good middle ground between classic white and traditional whole wheat
+      bread.
+ja-JP:
+  name: パン、白小麦
+  aliases:
+    - 白小麦パン
+    - ホワイトホールウィートブレッド
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食材店や大型スーパーの輸入パンコーナーで見つかることがあります。
+    - 通常の全粒粉パンや白食パンで代用できます。
+zh-CN:
+  name: 面包，白小麦
+  aliases:
+    - 白全麦面包
+    - 白麦面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 白小麦全麦面包在进口超市或大型烘焙专卖店较易找到。
+    - 普通全麦面包或白吐司可作为替代品。

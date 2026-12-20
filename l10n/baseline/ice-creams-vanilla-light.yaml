@@ -1,0 +1,39 @@
+fdc_id: 167572
+slug: ice-creams-vanilla-light
+description: Ice creams, vanilla, light
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - light vanilla ice cream
+    - reduced-fat vanilla ice cream
+    - low-fat vanilla ice cream
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen desserts aisle alongside regular and premium ice
+      creams.
+    - Look for labels marked 'light' or 'reduced fat' — they contain roughly
+      half the fat of regular ice cream.
+ja-JP:
+  name: アイスクリーム、バニラ、ライト（低脂肪）
+  aliases:
+    - ライトアイスクリーム
+    - 低脂肪バニラアイス
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーで「低脂肪」や「ライト」と表示された商品を探してください。
+    - 日本では低脂肪アイスクリームの種類は限られており、ラクトアイスや氷菓が代替品になる場合があります。
+zh-CN:
+  name: 冰淇淋，香草味，低脂
+  aliases:
+    - 低脂香草冰淇淋
+    - 轻怡香草冰激凌
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻甜品区可以找到，通常标注

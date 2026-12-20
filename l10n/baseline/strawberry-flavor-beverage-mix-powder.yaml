@@ -1,0 +1,39 @@
+fdc_id: 174869
+slug: strawberry-flavor-beverage-mix-powder
+description: Strawberry-flavor beverage mix, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - strawberry drink mix
+    - powdered strawberry drink mix
+    - strawberry flavored powder
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle near other powdered drink mixes and
+      single-serve packets.
+    - Common examples include powder tubs or stick packs that you mix with water.
+ja-JP:
+  name: ストロベリー風味飲料ミックス、粉末
+  aliases:
+    - ストロベリードリンクミックス
+    - いちご味パウダー飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや粉末ドリンク売り場で見つかります。
+    - 輸入品コーナーに置いてある場合もあります。
+zh-CN:
+  name: 草莓味饮料混合粉
+  aliases:
+    - 草莓味冲饮粉
+    - 草莓粉末饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区或冲调饮品货架找到。
+    - 常见于袋装或罐装速溶饮料产品。

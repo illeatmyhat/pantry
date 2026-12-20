@@ -1,0 +1,40 @@
+fdc_id: 169324
+slug: beans-snap-yellow-frozen-all-styles-unprepared
+description: Beans, snap, yellow, frozen, all styles, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - yellow wax beans
+    - wax beans
+    - frozen wax beans
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle, often alongside green beans.
+    - Fresh yellow wax beans can substitute in season; canned wax beans also
+      work in a pinch.
+ja-JP:
+  name: インゲン豆、さやいんげん、黄色、冷凍、全スタイル、未調理
+  aliases:
+    - 黄色さやいんげん（冷凍）
+    - ワックスビーンズ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 国産の冷凍さやいんげん（緑色）で代用できます。
+zh-CN:
+  name: 豆角，荚豆，黄色，冷冻，各类做法，未烹制
+  aliases:
+    - 黄豆角
+    - 蜡豆
+    - 冷冻黄豆角
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 普通超市较少见，可在进口超市或会员制商店（如山姆会员店）的冷冻蔬菜区找到。
+    - 可用普通冷冻绿豆角代替。

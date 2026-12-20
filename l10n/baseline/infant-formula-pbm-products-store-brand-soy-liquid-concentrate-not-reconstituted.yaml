@@ -1,0 +1,37 @@
+fdc_id: 173556
+slug: infant-formula-pbm-products-store-brand-soy-liquid-concentrate-not-reconstituted
+description: Infant formula, PBM PRODUCTS, store brand, soy, liquid concentrate,
+  not reconstituted
+category: Baby Foods
+brand: PBM Products
+en-US:
+  aliases:
+    - store brand soy baby formula
+    - soy infant formula concentrate
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other infant formulas.
+    - Soy-based formulas are an alternative for milk-sensitive infants.
+ja-JP:
+  name: 乳児用調製粉乳、PBM PRODUCTS社、ストアブランド、大豆、液体濃縮タイプ、希釈前
+  aliases:
+    - 乳児用大豆ミルク
+    - 大豆調製乳
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆ベースの乳児用ミルクは日本の店頭ではほぼ流通しておらず、輸入品として通販での入手が現実的です。
+zh-CN:
+  name: 婴儿配方奶、PBM PRODUCTS公司、自有品牌、大豆、液体浓缩型、未稀释
+  aliases:
+    - 大豆婴儿配方奶
+    - 豆基婴儿奶液体浓缩
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内多为奶粉形式，进口液体浓缩大豆配方奶需通过跨境电商购买。
+    - 大豆配方奶适合对牛奶蛋白过敏的婴儿。

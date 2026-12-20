@@ -1,0 +1,39 @@
+fdc_id: 170405
+slug: chrysanthemum-garland-cooked-boiled-drained-without-salt
+description: Chrysanthemum, garland, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - garland chrysanthemum
+    - crown daisy
+    - chop suey greens
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for this green in Asian grocery stores, usually alongside other Asian
+      leafy vegetables.
+    - Spinach or watercress can substitute in cooked dishes.
+ja-JP:
+  name: 春菊、茹で、湯切り、塩なし
+  aliases:
+    - 春菊
+    - きくな
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で年間を通じて販売されています。
+    - 鍋物やおひたしに広く使われる定番野菜です。
+zh-CN:
+  name: 茼蒿，焯水，沥干，不加盐
+  aliases:
+    - 茼蒿
+    - 蓬蒿
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，秋冬季节更为常见。
+    - 可用菠菜或空心菜代替。

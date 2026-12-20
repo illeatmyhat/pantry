@@ -1,0 +1,39 @@
+fdc_id: 174270
+slug: soybeans-mature-seeds-raw
+description: Soybeans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - dry soybeans
+    - dried soybeans
+    - raw soybeans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dried beans and grains aisle alongside other legumes.
+    - Can substitute with canned soybeans if you want a ready-to-cook option.
+ja-JP:
+  name: 大豆、成熟種子、生（乾燥）
+  aliases:
+    - 乾燥大豆
+    - 大豆（乾燥）
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾物コーナーや豆類売り場で購入できます。
+    - 水煮大豆の缶詰や冷凍枝豆で代用することもできます。
+zh-CN:
+  name: 大豆，成熟种子，生（干燥）
+  aliases:
+    - 干大豆
+    - 黄豆
+    - 干黄豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或干货区可找到袋装干大豆。
+    - 也可用罐装熟大豆代替，节省浸泡和煮制时间。

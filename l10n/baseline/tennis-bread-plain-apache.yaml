@@ -1,0 +1,30 @@
+fdc_id: 169811
+slug: tennis-bread-plain-apache
+description: Tennis Bread, plain (Apache)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - Apache bread
+  errand: null
+  notes:
+    - This is a traditional Apache fry/skillet bread that is made at home rather
+      than sold in stores.
+    - Closest store-bought analog would be fry bread mix or flour tortillas in
+      the bread aisle.
+ja-JP:
+  name: テニスブレッド、プレーン（アパッチ族）
+  aliases:
+    - アパッチのパン
+  errand: null
+  notes:
+    - アパッチ族の伝統的な手作りパンで、店頭では販売されていません。
+    - 小麦粉から家庭で作るもので、近い代用品としてはフライブレッドが挙げられます。
+zh-CN:
+  name: 网球面包，原味（阿帕奇族）
+  aliases:
+    - 阿帕奇面包
+  errand: null
+  notes:
+    - 这是阿帕奇族传统的家庭自制面包，市面上不出售。
+    - 通常用面粉在家煎制，没有现成的零售形式。

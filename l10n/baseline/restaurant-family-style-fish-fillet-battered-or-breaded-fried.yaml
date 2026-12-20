@@ -1,0 +1,28 @@
+fdc_id: 169846
+slug: restaurant-family-style-fish-fillet-battered-or-breaded-fried
+description: Restaurant, family style, fish fillet, battered or breaded, fried
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - fried fish fillet
+    - battered fish
+  errand: null
+  notes:
+    - This is a restaurant menu item, not a retail product.
+ja-JP:
+  name: レストラン、ファミリースタイル、白身魚フィレ、衣付きまたはパン粉付き、揚げ
+  aliases:
+    - フライドフィッシュ
+    - 白身魚フライ
+  errand: null
+  notes:
+    - これはレストランのメニュー品目であり、小売商品ではありません。
+zh-CN:
+  name: 餐厅、家庭式、鱼柳、裹糊或裹面包屑、油炸
+  aliases:
+    - 炸鱼柳
+    - 炸鱼排
+  errand: null
+  notes:
+    - 这是餐厅菜品，并非零售商品。

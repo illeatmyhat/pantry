@@ -1,0 +1,37 @@
+fdc_id: 171096
+slug: turkey-whole-back-meat-only-raw
+description: Turkey, whole, back, meat only, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey back
+    - turkey back meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Whole turkeys are common around the holidays, but back meat sold
+      separately usually requires a butcher.
+    - Substitute dark turkey meat (thigh) if back portions are unavailable.
+ja-JP:
+  name: 七面鳥、丸鳥、背肉、肉のみ、生
+  aliases:
+    - ターキーの背肉
+    - 七面鳥の背肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 七面鳥は日本では一般的でなく、特に背肉のみは輸入品の通販が現実的です。
+    - 入手できない場合は鶏もも肉などで代用できます。
+zh-CN:
+  name: 火鸡，整只，背部，仅瘦肉，生
+  aliases:
+    - 火鸡背肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 火鸡在国内不常见，背肉单卖通常需网购或进口超市。
+    - 可用鸡腿肉等深色禽肉替代。

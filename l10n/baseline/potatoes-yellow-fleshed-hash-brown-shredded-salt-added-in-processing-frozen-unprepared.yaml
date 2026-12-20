@@ -1,0 +1,41 @@
+fdc_id: 168945
+slug: potatoes-yellow-fleshed-hash-brown-shredded-salt-added-in-processing-frozen-unprepared
+description: Potatoes, yellow fleshed, hash brown, shredded, salt added in
+  processing, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen hash browns
+    - shredded hash browns
+    - hash brown patties
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other frozen potato products.
+    - Look for shredded-style bags or boxes; distinguish from patty-style hash
+      browns.
+ja-JP:
+  name: じゃがいも、黄色い果肉、ハッシュブラウン、千切り、加工時に食塩添加、冷凍、未調理
+  aliases:
+    - 冷凍ハッシュブラウン
+    - 冷凍シュレッドポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場のポテト・フライドポテトコーナーで見つかります。
+    - 輸入食品スーパーや大型スーパーの冷凍野菜コーナーにも置いてあることがあります。
+zh-CN:
+  name: 土豆，黄肉，哈希布朗，切丝，加工时加盐，冷冻，未烹制
+  aliases:
+    - 冷冻土豆丝
+    - 冷冻薯饼丝
+    - 冷冻哈希布朗
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市冷冻食品区的速冻蔬菜或速冻薯类货架上可以找到。
+    - 也可在进口超市或会员制超市（如山姆会员店）的冷冻区选购。

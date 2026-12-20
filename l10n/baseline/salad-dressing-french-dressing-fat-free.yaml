@@ -1,0 +1,38 @@
+fdc_id: 171420
+slug: salad-dressing-french-dressing-fat-free
+description: Salad dressing, french dressing, fat-free
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free French dressing
+    - fat-free red French dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside regular French dressings,
+      often labeled 'fat-free' or 'lite.'
+    - Regular French dressing can substitute if fat content is not a concern.
+ja-JP:
+  name: サラダドレッシング、フレンチドレッシング、脂肪ゼロ
+  aliases:
+    - ノンオイルフレンチドレッシング
+    - 脂肪ゼロフレンチドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターナショナルコーナーで取り扱いがある場合があります。
+    - 国内では同種のノンオイルドレッシングが一般的なスーパーで入手可能です。
+zh-CN:
+  name: 沙拉酱，法式沙拉酱，无脂
+  aliases:
+    - 无脂法式沙拉酱
+    - 脱脂法式沙拉汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商购买。
+    - 国内超市的沙拉酱区域有类似低脂沙拉酱可作替代。

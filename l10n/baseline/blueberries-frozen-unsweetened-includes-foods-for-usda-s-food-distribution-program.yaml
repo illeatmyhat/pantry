@@ -1,0 +1,38 @@
+fdc_id: 173950
+slug: blueberries-frozen-unsweetened-includes-foods-for-usda-s-food-distribution-program
+description: Blueberries, frozen, unsweetened (Includes foods for USDA's Food
+  Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen blueberries
+    - unsweetened frozen blueberries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit section of most supermarkets.
+    - No added sugar; check labels if avoiding sweetened varieties.
+ja-JP:
+  name: ブルーベリー、冷凍、無糖（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - 冷凍ブルーベリー
+    - フローズンブルーベリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍フルーツコーナーで見つかります。
+    - 加糖タイプと混在していることがあるので、ラベルを確認してください。
+zh-CN:
+  name: 蓝莓，冷冻，无糖（包括美国农业部食品分发计划用食品）
+  aliases:
+    - 冷冻蓝莓
+    - 速冻蓝莓
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻水果区可找到。
+    - 注意区分有糖和无糖款，购买时请查看包装标签。

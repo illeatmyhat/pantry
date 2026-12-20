@@ -1,0 +1,37 @@
+fdc_id: 174292
+slug: mori-nu-tofu-silken-soft
+description: MORI-NU, Tofu, silken, soft
+category: Legumes and Legume Products
+brand: MORI-NU
+en-US:
+  aliases:
+    - silken tofu
+    - soft tofu
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Look in the Asian foods aisle or refrigerated tofu section; shelf-stable
+      boxed silken tofu is common.
+    - Sold by many supermarkets; specialty Asian markets carry a wider range.
+ja-JP:
+  name: MORI-NU、豆腐、絹ごし、ソフト
+  aliases:
+    - 絹ごし豆腐
+    - 充填豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 豆腐コーナーで購入できます。常温保存可能な充填タイプもあります。
+zh-CN:
+  name: MORI-NU、豆腐、绢豆腐（嫩豆腐）、软
+  aliases:
+    - 嫩豆腐
+    - 绢豆腐
+    - 内酯豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在豆制品冷藏区可找到，盒装常温内酯豆腐也常见。

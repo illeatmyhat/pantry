@@ -1,0 +1,42 @@
+fdc_id: 170117
+slug: potatoes-frozen-french-fried-par-fried-cottage-cut-prepared-heated-in-oven-with-salt
+description: Potatoes, frozen, french fried, par fried, cottage-cut, prepared,
+  heated in oven, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - oven-baked fries
+    - cottage-cut fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other fry cuts and hash
+      browns.
+    - Cottage-cut fries are thicker, flat-sided wedge-style cuts; any thick-cut
+      frozen fry is a close substitute.
+ja-JP:
+  name: ジャガイモ、冷凍、フレンチフライ、半揚げ済み、コテージカット、調理済み・オーブン加熱・塩味
+  aliases:
+    - 冷凍フライドポテト
+    - オーブンフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのポテト・フライド類売り場で見つかります。
+    - コテージカットは厚切りのくさび形で、同様の厚切りカットの冷凍ポテトで代用可能です。
+zh-CN:
+  name: 马铃薯，冷冻，炸薯条，半炸，粗条型，已制备，烤箱加热，加盐
+  aliases:
+    - 冷冻薯条
+    - 烤箱薯条
+    - 粗切薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的冷冻薯类专区可找到。
+    - 粗条型薯条切面较厚，可用其他厚切冷冻薯条替代。

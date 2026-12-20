@@ -1,0 +1,40 @@
+fdc_id: 171569
+slug: gravy-turkey-dry
+description: Gravy, turkey, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - turkey gravy mix
+    - dry turkey gravy
+    - turkey gravy packet
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the gravy and sauce mix aisle, often near stuffing and other
+      holiday ingredients.
+    - Can be substituted with canned turkey gravy or chicken gravy mix in a
+      pinch.
+ja-JP:
+  name: グレービー、ターキー、ドライ
+  aliases:
+    - ターキーグレービーの素
+    - ターキーグレービーミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手できます。
+    - チキングレービーミックスで代用可能です。
+zh-CN:
+  name: 肉汁酱，火鸡，干粉
+  aliases:
+    - 火鸡肉汁调料包
+    - 火鸡肉汁粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，国内普通超市较少见。
+    - 可用鸡肉肉汁粉或自制火鸡高汤代替。

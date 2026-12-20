@@ -1,0 +1,40 @@
+fdc_id: 170124
+slug: spinach-frozen-chopped-or-leaf-cooked-boiled-drained-with-salt
+description: Spinach, frozen, chopped or leaf, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen spinach
+    - chopped frozen spinach
+    - frozen leaf spinach
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; both chopped and leaf styles are
+      widely available.
+    - Fresh spinach can substitute if you wilt and drain it thoroughly before
+      use.
+ja-JP:
+  name: ほうれん草、冷凍、刻みまたはリーフ、調理済み、ゆで、水切り済み、塩味付き
+  aliases:
+    - 冷凍ほうれん草
+    - 冷凍刻みほうれん草
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで購入できます。
+    - 生のほうれん草を塩ゆでして水気を絞ることで代用できます。
+zh-CN:
+  name: 菠菜，冷冻，切碎或整叶，熟制，煮沸，沥干，加盐
+  aliases:
+    - 冷冻菠菜
+    - 速冻菠菜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可购买到。
+    - 可用新鲜菠菜焯水后沥干代替。

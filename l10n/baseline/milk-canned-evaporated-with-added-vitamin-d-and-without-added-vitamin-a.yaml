@@ -1,0 +1,39 @@
+fdc_id: 171276
+slug: milk-canned-evaporated-with-added-vitamin-d-and-without-added-vitamin-a
+description: Milk, canned, evaporated, with added vitamin D and without added vitamin A
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - evaporated milk
+    - canned evaporated milk
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned goods aisle alongside condensed milk and other
+      shelf-stable dairy products.
+    - Not the same as sweetened condensed milk — evaporated milk is unsweetened.
+ja-JP:
+  name: 牛乳、缶詰、エバポレート（ビタミンD添加・ビタミンA無添加）
+  aliases:
+    - エバミルク
+    - エバポレーテッドミルク
+    - 無糖練乳
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで販売されています。加糖練乳（コンデンスミルク）とは異なり、砂糖は含まれていません。
+zh-CN:
+  name: 牛奶，罐装，蒸发奶，添加维生素D且不含维生素A
+  aliases:
+    - 淡奶
+    - 蒸发奶
+    - 花奶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到，常见于烘焙和奶茶制作原料旁边。
+    - 与甜炼乳不同，蒸发奶不含糖，使用前请注意区分。

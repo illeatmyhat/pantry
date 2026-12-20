@@ -1,0 +1,41 @@
+fdc_id: 170889
+slug: yogurt-fruit-low-fat-9-g-protein-8-oz
+description: Yogurt, fruit, low fat,9 g protein/8 oz
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fruit yogurt
+    - low-fat fruit yogurt
+    - flavored yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt section of the dairy aisle; look for containers
+      labeled with 9g protein per 8 oz serving.
+    - Greek-style fruit yogurts often have higher protein; check the label if
+      protein content matters.
+ja-JP:
+  name: ヨーグルト、フルーツ入り、低脂肪、タンパク質9g/8オンス
+  aliases:
+    - フルーツヨーグルト
+    - 低脂肪ヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで購入できます。
+    - 8オンス（約227g）あたりタンパク質9gのものを選ぶ際はラベルを確認してください。
+zh-CN:
+  name: 酸奶，含水果，低脂，蛋白质9克/8盎司
+  aliases:
+    - 果味酸奶
+    - 低脂水果酸奶
+    - 风味酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的酸奶货架上可以找到。
+    - 购买时注意查看营养标签，确认蛋白质含量约为每227克9克。

@@ -1,0 +1,37 @@
+fdc_id: 170514
+slug: peas-and-onions-frozen-cooked-boiled-drained-with-salt
+description: Peas and onions, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen peas and onions
+    - peas and pearl onions
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle, often sold as a peas and pearl onions
+      blend.
+    - If unavailable, buy frozen peas and frozen pearl onions separately and
+      combine.
+ja-JP:
+  name: グリーンピースと玉ねぎ、冷凍、調理済み、ゆで、水切り、塩味
+  aliases:
+    - 冷凍グリーンピースと玉ねぎ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されていることがあります。見つからない場合は、冷凍グリーンピースと冷凍小玉ねぎを別々に購入して組み合わせてください。
+zh-CN:
+  name: 豌豆与洋葱，冷冻，熟制，水煮，沥干，加盐
+  aliases:
+    - 冷冻豌豆洋葱
+    - 冷冻豌豆配洋葱
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在超市冷冻蔬菜区找到，部分超市有豌豆与小洋葱的混合装产品。
+    - 如找不到，可分别购买冷冻豌豆和小洋葱自行搭配。

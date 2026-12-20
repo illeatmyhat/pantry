@@ -1,0 +1,38 @@
+fdc_id: 169219
+slug: cornsalad-raw
+description: Cornsalad, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - mâche
+    - lamb's lettuce
+    - field salad
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for it at farmers markets, natural food stores, or well-stocked
+      specialty grocers. Baby spinach or arugula can substitute in salads.
+ja-JP:
+  name: コーンサラダ（野沢菜に似たサラダ菜）、生
+  aliases:
+    - マーシュ
+    - ラムズレタス
+    - 野菜サラダ菜
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店や高級スーパーの野菜売り場で見かけることがあります。代替としてベビーリーフやルッコラが使えます。
+zh-CN:
+  name: 野苣，生
+  aliases:
+    - 玉米沙拉菜
+    - 羊莴苣
+    - 田野沙拉菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内较少见，可在进口超市或高端生鲜超市的蔬菜区找到。可用生菜或芝麻菜代替。

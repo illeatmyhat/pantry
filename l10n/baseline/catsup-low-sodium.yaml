@@ -1,0 +1,38 @@
+fdc_id: 169381
+slug: catsup-low-sodium
+description: Catsup, low sodium
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - low sodium ketchup
+    - low salt ketchup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for low-sodium ketchup near regular ketchup in the condiment aisle;
+      it may be in a health-food section in smaller stores.
+    - Regular ketchup can substitute if sodium isn't a dietary concern.
+ja-JP:
+  name: ケチャップ、低ナトリウム
+  aliases:
+    - 減塩ケチャップ
+    - 低塩ケチャップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 減塩ケチャップはスーパーのケチャップ売り場か健康食品コーナーで見つかることがあります。
+    - 取り扱いが少ない場合はオンラインショップでの購入も便利です。
+zh-CN:
+  name: 番茄酱，低钠
+  aliases:
+    - 低钠番茄酱
+    - 低盐番茄酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 低钠番茄酱可在大型超市调味品区或健康食品区找到，部分门店可能库存有限。
+    - 若对钠摄入无严格要求，可用普通番茄酱代替。

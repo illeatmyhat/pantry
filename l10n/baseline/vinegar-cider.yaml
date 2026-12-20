@@ -1,0 +1,40 @@
+fdc_id: 173469
+slug: vinegar-cider
+description: Vinegar, cider
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - apple cider vinegar
+    - ACV
+    - cider vinegar
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or salad dressing aisle of any supermarket.
+    - Often sold both filtered (clear) and unfiltered (with 'the mother').
+ja-JP:
+  name: 酢、リンゴ酢
+  aliases:
+    - アップルサイダービネガー
+    - りんご酢
+    - シードルビネガー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーで購入できます。
+    - 国産りんご酢や輸入品のアップルサイダービネガーなど種類が豊富です。
+zh-CN:
+  name: 醋，苹果醋
+  aliases:
+    - 苹果醋
+    - 苹果酒醋
+    - 果醋
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区即可购买到。
+    - 常见过滤款（清澈）和未过滤款（含母菌），按需选择。

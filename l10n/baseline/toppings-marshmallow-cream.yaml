@@ -1,0 +1,38 @@
+fdc_id: 169664
+slug: toppings-marshmallow-cream
+description: Toppings, marshmallow cream
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - marshmallow fluff
+    - marshmallow creme
+    - marshmallow spread
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle, often near peanut butter and pie fillings.
+    - Common uses include frostings, fudge, and fluffernutter sandwiches.
+ja-JP:
+  name: トッピング、マシュマロクリーム
+  aliases:
+    - マシュマロフラフ
+    - マシュマロクリーム
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 国内では一般的なスーパーでの取り扱いは少ないため、輸入食品店をご確認ください。
+zh-CN:
+  name: 甜品配料，棉花糖奶油酱
+  aliases:
+    - 棉花糖酱
+    - 棉花糖霜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见，可在进口食品超市或跨境电商平台购买。
+    - 常用于制作甜点霜饰或夹心饼干。

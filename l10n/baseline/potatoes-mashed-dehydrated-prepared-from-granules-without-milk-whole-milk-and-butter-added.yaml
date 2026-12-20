@@ -1,0 +1,40 @@
+fdc_id: 170040
+slug: potatoes-mashed-dehydrated-prepared-from-granules-without-milk-whole-milk-and-butter-added
+description: Potatoes, mashed, dehydrated, prepared from granules without milk,
+  whole milk and butter added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - instant mashed potatoes
+    - powdered mashed potatoes
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find instant potato granules in the dry goods or pasta/rice aisle; just
+      add whole milk and butter at home.
+    - A close substitute is boxed potato flakes, which are interchangeable in
+      most recipes.
+ja-JP:
+  name: ジャガイモ、マッシュ、脱水（グラニュール）、牛乳なしで調製・全乳とバターを添加
+  aliases:
+    - インスタントマッシュポテト
+    - 粉末マッシュポテト
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタントマッシュポテトのグラニュールはインスタント食品コーナーや輸入食品コーナーで見つかることが多いです。
+    - フレークタイプのインスタントポテトも同様に使用できます。
+zh-CN:
+  name: 土豆泥，脱水，由颗粒状粉末制备（不含牛奶），加入全脂牛奶和黄油
+  aliases:
+    - 速溶土豆泥
+    - 土豆泥粉
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 速溶土豆泥颗粒通常在超市的方便食品区或进口食品区可以找到。
+    - 土豆泥片（片状速溶土豆）与颗粒状产品可互换使用。

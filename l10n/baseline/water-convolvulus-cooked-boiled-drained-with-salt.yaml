@@ -1,0 +1,38 @@
+fdc_id: 170132
+slug: water-convolvulus-cooked-boiled-drained-with-salt
+description: Water convolvulus, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - water spinach
+    - morning glory
+    - kangkong
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find it at Asian grocery stores, usually in the fresh produce section.
+      Sometimes sold as 'ong choy' or 'kangkong'.
+ja-JP:
+  name: ヨウサイ（エンサイ）、調理済み、茹で、水切り、塩味
+  aliases:
+    - エンサイ
+    - 空芯菜
+    - ウォーターモーニンググローリー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで「空芯菜」として販売されていることが多いです。夏場に多く出回ります。
+zh-CN:
+  name: 蕹菜，煮熟，水煮，沥水，加盐
+  aliases:
+    - 空心菜
+    - 通菜
+    - 藤藤菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区常见，夏季为旺季，价格实惠。

@@ -1,0 +1,37 @@
+fdc_id: 171360
+slug: babyfood-cereal-oatmeal-dry-fortified
+description: Babyfood, cereal, oatmeal, dry fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby oatmeal cereal
+    - infant oatmeal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside infant rice cereal.
+    - Mix with breast milk, formula, or water before serving.
+ja-JP:
+  name: ベビーフード、シリアル、オートミール、乾燥、栄養強化
+  aliases:
+    - 乳児用オートミールシリアル
+    - 赤ちゃん用オートミール
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で離乳食コーナーにあります。
+    - 母乳・ミルク・お湯などでといて与えます。
+zh-CN:
+  name: 婴儿食品、谷物、燕麦、干燥强化
+  aliases:
+    - 婴儿燕麦米粉
+    - 宝宝燕麦糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可以找到。
+    - 用温水、母乳或配方奶冲调后食用。

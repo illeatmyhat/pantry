@@ -1,0 +1,35 @@
+fdc_id: 174225
+slug: fish-salmon-pink-canned-without-salt-solids-with-bone-and-liquid
+description: Fish, salmon, pink, canned, without salt, solids with bone and liquid
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned pink salmon
+    - no-salt-added canned salmon
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near tuna; look for 'no salt added' on the
+      label.
+ja-JP:
+  name: 魚、サケ、カラフトマス、缶詰、食塩無添加、骨・液汁を含む固形物
+  aliases:
+    - サケ缶
+    - 鮭の水煮缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰のツナの近くに置かれていることが多い。食塩無添加タイプは品揃えが限られる場合があり、輸入食品店やネット通販も利用できる。
+zh-CN:
+  name: 鱼、鲑鱼、粉红鲑（细鳞大马哈鱼）、罐头、无盐、含骨固形物及汤汁
+  aliases:
+    - 三文鱼罐头
+    - 粉鲑鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区金枪鱼附近可找到；无盐款较少见，可在进口超市或电商选购。

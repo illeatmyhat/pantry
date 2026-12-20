@@ -1,0 +1,38 @@
+fdc_id: 172614
+slug: lamb-new-zealand-imported-liver-cooked-soaked-and-fried
+description: Lamb, New Zealand, imported, liver, cooked, soaked and fried
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb liver
+    - New Zealand lamb liver
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb liver is uncommon in ordinary US supermarkets; check a butcher or
+      ethnic/halal market.
+    - Calf or beef liver is a more widely available substitute.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、レバー、調理済み、浸水後に揚げたもの
+  aliases:
+    - ラムレバー
+    - 子羊のレバー
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムのレバーは一般的なスーパーではほぼ扱いがなく、精肉専門店や輸入食材店を探す必要があります。
+    - 入手しにくい場合は牛や鶏のレバーで代用できます。
+zh-CN:
+  name: 羊肉，新西兰，进口，肝脏，煮制，浸泡后油炸
+  aliases:
+    - 羊肝
+    - 小羊肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊肝在普通超市少见，可到清真肉店或专门肉铺购买。
+    - 不易购买时可用牛肝或鸡肝替代。

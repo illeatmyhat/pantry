@@ -1,0 +1,39 @@
+fdc_id: 171610
+slug: sauce-worcestershire
+description: Sauce, worcestershire
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - Worcestershire sauce
+    - Lea & Perrins
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near steak sauces and hot sauces.
+    - A common substitute in a pinch is soy sauce mixed with a splash of vinegar
+      and a bit of sugar.
+ja-JP:
+  name: ソース、ウスターソース
+  aliases:
+    - ウスターソース
+    - ウスター
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 醤油コーナーやソース類の棚に並んでいます。
+    - 代替品としてとんかつソースや中濃ソースが使われることもあります。
+zh-CN:
+  name: 酱汁，伍斯特沙司
+  aliases:
+    - 伍斯特酱
+    - 英国黑醋
+    - 辣酱油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调味品区可以找到，也可能陈列于进口食品区。
+    - 国内也常称为

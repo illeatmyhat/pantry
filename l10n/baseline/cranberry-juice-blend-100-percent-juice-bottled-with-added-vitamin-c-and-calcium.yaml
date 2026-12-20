@@ -1,0 +1,40 @@
+fdc_id: 168212
+slug: cranberry-juice-blend-100-percent-juice-bottled-with-added-vitamin-c-and-calcium
+description: Cranberry juice blend, 100% juice, bottled, with added vitamin C and calcium
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - cranberry juice
+    - cranberry juice blend
+    - 100% cranberry juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled 100% fruit juices.
+    - Look for labels specifying '100% juice' to distinguish from cranberry
+      juice cocktails.
+ja-JP:
+  name: クランベリージュースブレンド、100%ジュース、瓶入り、ビタミンCおよびカルシウム添加
+  aliases:
+    - クランベリージュース
+    - クランベリー100%ジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュースコーナーで見つかります。輸入食品コーナーに置かれている場合もあります。
+    - 「100%ジュース」と表記されたものを選ぶと、果汁飲料との区別ができます。
+zh-CN:
+  name: 蔓越莓混合果汁，100%果汁，瓶装，添加维生素C和钙
+  aliases:
+    - 蔓越莓汁
+    - 蔓越莓100%果汁
+    - 小红莓汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁货架上可以找到。
+    - 购买时注意选择标注

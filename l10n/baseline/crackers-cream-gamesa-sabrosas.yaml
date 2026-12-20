@@ -1,0 +1,38 @@
+fdc_id: 167530
+slug: crackers-cream-gamesa-sabrosas
+description: Crackers, cream, Gamesa Sabrosas
+category: Baked Products
+brand: Gamesa Sabrosas
+en-US:
+  aliases:
+    - cream crackers
+    - Sabrosas crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the international or Hispanic foods aisle of most supermarkets,
+      or in Latin grocery stores.
+    - Similar to other plain cream crackers; any mild butter cracker can
+      substitute.
+ja-JP:
+  name: クラッカー、クリーム、Gamesa Sabrosas
+  aliases:
+    - クリームクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やラテン系食材店で取り扱いがある場合があります。
+    - 一般的なクリームクラッカーで代用可能です。
+zh-CN:
+  name: 饼干，奶油味，Gamesa Sabrosas
+  aliases:
+    - 奶油苏打饼干
+    - 克力架
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或墨西哥/拉美食品专卖店找到。
+    - 普通奶油饼干或苏打饼干可作为替代品。

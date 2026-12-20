@@ -1,0 +1,40 @@
+fdc_id: 168512
+slug: broccoli-frozen-spears-cooked-boiled-drained-with-salt
+description: Broccoli, frozen, spears, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen broccoli spears
+    - boiled broccoli
+    - steamed broccoli spears
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; buy frozen broccoli spears and boil
+      or steam at home.
+    - Fresh broccoli crowns are a ready substitute if you prefer not to use
+      frozen.
+ja-JP:
+  name: ブロッコリー、冷凍、スピアー（茎付き房）、調理済み、塩ゆで、水切り済み
+  aliases:
+    - 冷凍ブロッコリー
+    - ゆでブロッコリー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで冷凍ブロッコリーを購入し、塩ゆでして水を切れば再現できます。
+    - 生のブロッコリーでも代用可能です。
+zh-CN:
+  name: 西兰花，冷冻，花茎状，熟制，盐水煮熟，沥干
+  aliases:
+    - 冷冻西兰花
+    - 煮熟西兰花
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可购买到冷冻西兰花，加盐煮熟沥干即可。
+    - 也可用新鲜西兰花代替，效果相近。

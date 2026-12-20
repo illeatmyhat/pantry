@@ -1,0 +1,36 @@
+fdc_id: 168039
+slug: cornmeal-yellow-navajo
+description: Cornmeal, yellow (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - yellow cornmeal
+    - corn flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found with flours and baking supplies; the Navajo designation refers to
+      traditional use, but ordinary yellow cornmeal is an equivalent staple.
+ja-JP:
+  name: コーンミール、黄色（ナバホ）
+  aliases:
+    - コーンミール
+    - コーングリッツ
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーで小麦粉などと並んで売られています。
+    - 入手しにくい場合は輸入食材店やオンラインで探せます。
+zh-CN:
+  name: 玉米面，黄色（纳瓦霍）
+  aliases:
+    - 黄玉米面
+    - 玉米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在粮油或烘焙原料区可找到普通黄玉米面。

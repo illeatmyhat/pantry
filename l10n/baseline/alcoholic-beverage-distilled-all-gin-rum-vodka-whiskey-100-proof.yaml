@@ -1,0 +1,41 @@
+fdc_id: 173664
+slug: alcoholic-beverage-distilled-all-gin-rum-vodka-whiskey-100-proof
+description: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 100 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - 100 proof spirits
+    - 100 proof liquor
+    - distilled spirits
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or at a dedicated liquor store depending on your
+      state's laws.
+    - Covers gin, rum, vodka, and whiskey bottled at 50% ABV.
+ja-JP:
+  name: アルコール飲料、蒸留酒、全種類（ジン、ラム、ウォッカ、ウイスキー）、100プルーフ
+  aliases:
+    - 蒸留酒
+    - スピリッツ
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーや酒販店の洋酒コーナーで購入できます。
+    - 100プルーフはアルコール度数50%に相当します。
+zh-CN:
+  name: 含酒精饮料，蒸馏酒，所有种类（金酒、朗姆酒、伏特加、威士忌），100度proof
+  aliases:
+    - 蒸馏酒
+    - 烈酒
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在大型超市或专卖店的洋酒区可购买。
+    - 100 proof对应酒精度约50%vol。

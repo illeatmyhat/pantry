@@ -1,0 +1,38 @@
+fdc_id: 169453
+slug: beef-variety-meats-and-by-products-pancreas-cooked-braised
+description: Beef, variety meats and by-products, pancreas, cooked, braised
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - sweetbreads
+    - beef pancreas
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Pancreas sweetbreads are sold at butcher shops and rarely stocked in
+      ordinary supermarkets.
+    - Often must be special-ordered from a butcher.
+ja-JP:
+  name: 牛肉、内臓類および副生物、膵臓、調理済み、蒸し煮
+  aliases:
+    - シビレ
+    - 牛の膵臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - シビレ（膵臓）は焼肉・ホルモン専門店や精肉店でないと入手しにくいです。
+    - 一般のスーパーではほぼ扱っていないため、専門店で注文するのが確実です。
+zh-CN:
+  name: 牛肉、杂碎及副产品、胰脏、熟制、焖
+  aliases:
+    - 牛胰脏
+    - 牛杂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 牛胰脏属于较少见的牛杂部位，普通超市基本不卖。
+    - 可在专门的牛杂店或肉铺预订。

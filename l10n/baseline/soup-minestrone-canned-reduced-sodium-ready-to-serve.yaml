@@ -1,0 +1,41 @@
+fdc_id: 174530
+slug: soup-minestrone-canned-reduced-sodium-ready-to-serve
+description: Soup, minestrone, canned, reduced sodium, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - minestrone soup
+    - canned minestrone
+    - low-sodium minestrone
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle, often shelved alongside other
+      reduced-sodium varieties.
+    - Regular canned minestrone can substitute if sodium reduction isn't a
+      concern.
+ja-JP:
+  name: スープ、ミネストローネ、缶詰、減塩、そのまま食べられるタイプ
+  aliases:
+    - ミネストローネスープ缶
+    - 減塩ミネストローネ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 国内ブランドのミネストローネ缶詰で代用できる場合があります。
+zh-CN:
+  name: 汤，意式蔬菜汤，罐装，低钠，即食
+  aliases:
+    - 意式蔬菜汤罐头
+    - 低钠蔬菜汤
+    - 杂蔬汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型商超的进口食品区找到。
+    - 普通蔬菜汤罐头可作为替代品。

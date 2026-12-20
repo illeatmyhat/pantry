@@ -1,0 +1,38 @@
+fdc_id: 169934
+slug: peaches-dried-sulfured-uncooked
+description: Peaches, dried, sulfured, uncooked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - dried peaches
+    - sulfured dried peaches
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find in the dried fruit section, often near raisins and apricots.
+    - Sulfured varieties have a brighter color and longer shelf life than
+      unsulfured.
+ja-JP:
+  name: 桃、乾燥、硫黄処理、未調理
+  aliases:
+    - ドライピーチ
+    - 干し桃
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 乾燥フルーツコーナーで見つかります。
+    - 硫黄処理済みのものは色が鮮やかで保存性が高いのが特徴です。
+zh-CN:
+  name: 桃子，干制，硫磺处理，未烹饪
+  aliases:
+    - 干桃子
+    - 桃干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干果区可以找到。
+    - 硫磺处理的桃干颜色更鲜亮，保质期更长。

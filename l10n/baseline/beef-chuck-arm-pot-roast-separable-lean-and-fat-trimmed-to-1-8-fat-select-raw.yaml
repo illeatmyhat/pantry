@@ -1,0 +1,41 @@
+fdc_id: 168670
+slug: beef-chuck-arm-pot-roast-separable-lean-and-fat-trimmed-to-1-8-fat-select-raw
+description: Beef, chuck, arm pot roast, separable lean and fat, trimmed to 1/8"
+  fat, select, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - chuck arm roast
+    - arm pot roast
+    - beef chuck roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; great for braising and pot roast.
+    - Chuck roast or shoulder roast are interchangeable substitutes.
+ja-JP:
+  name: 牛肉、肩肉（チャック）、アームポットロースト、赤身と脂身、脂身1/8インチにトリミング、セレクト等級、生
+  aliases:
+    - 牛肩肉
+    - 煮込み用牛肉
+    - ビーフシチュー用肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーにあります。煮込み・シチュー向けです。
+    - 「シチュー用」「カレー用」の角切り肩肉でも代用できます。
+zh-CN:
+  name: 牛肉、肩胛肉（前胛）、臂部炖用烤肉块、瘦肉与肥肉、修去至1/8英寸脂肪、Select等级、生
+  aliases:
+    - 牛肩肉
+    - 炖牛肉块
+    - 牛前腿肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉类区可买到，适合炖煮、红烧。
+    - 可用牛腩或其他炖煮用牛肉替代。

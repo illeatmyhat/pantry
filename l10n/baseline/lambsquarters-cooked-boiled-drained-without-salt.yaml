@@ -1,0 +1,40 @@
+fdc_id: 169245
+slug: lambsquarters-cooked-boiled-drained-without-salt
+description: Lambsquarters, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lambsquarters
+    - goosefoot
+    - wild spinach
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely sold at retail; look at farmers markets or forage it yourself in
+      late spring and summer.
+    - Fresh spinach or Swiss chard makes a reasonable substitute in most recipes.
+ja-JP:
+  name: アカザ（シロザ）、調理済み、ゆで、水切り、塩なし
+  aliases:
+    - シロザ
+    - アカザ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般のスーパーではほぼ流通していません。農産物直売所や山菜専門店を探してみてください。
+    - ほうれん草やスイスチャードで代用できます。
+zh-CN:
+  name: 藜（灰菜），熟制，水煮，沥干，不加盐
+  aliases:
+    - 灰菜
+    - 藜菜
+    - 白藜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较难买到，可在农贸市场或野菜摊位寻找，春季较为常见。
+    - 可用菠菜或苋菜代替。

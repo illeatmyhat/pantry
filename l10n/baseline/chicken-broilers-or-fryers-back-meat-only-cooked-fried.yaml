@@ -1,0 +1,33 @@
+fdc_id: 171074
+slug: chicken-broilers-or-fryers-back-meat-only-cooked-fried
+description: Chicken, broilers or fryers, back, meat only, cooked, fried
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken back
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Chicken backs are sold mostly at butcher shops or for stock; ordinary
+      supermarkets rarely stock them separately.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、背肉、赤身のみ、調理済み、揚げ
+  aliases:
+    - 鶏の背肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 背肉単体は精肉店で取り寄せることが多く、一般のスーパーではほぼ扱いません。
+zh-CN:
+  name: 鸡肉，肉用仔鸡或炸用仔鸡，鸡背，仅瘦肉，烹制，油炸
+  aliases:
+    - 鸡背
+    - 鸡脊骨肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 鸡背通常在菜市场或肉档购买，普通超市较少单独售卖。

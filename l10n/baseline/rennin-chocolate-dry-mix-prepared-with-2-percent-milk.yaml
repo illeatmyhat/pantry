@@ -1,0 +1,37 @@
+fdc_id: 168789
+slug: rennin-chocolate-dry-mix-prepared-with-2-percent-milk
+description: Rennin, chocolate, dry mix, prepared with 2% milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate rennet pudding
+    - chocolate junket pudding
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Rennet-based pudding mix (sold as Junket) is rarely found in mainstream
+      supermarkets; check specialty or old-fashioned grocery stores.
+    - If unavailable, a standard chocolate pudding mix prepared with 2% milk is
+      the closest substitute.
+ja-JP:
+  name: レンニン（レンネット）、チョコレート、粉末ミックス、低脂肪乳（乳脂肪2%）で調製したもの
+  aliases:
+    - ジャンケット チョコレートプリン
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本ではレンネット系プリンミックスの流通はほぼなく、輸入食品サイトからの取り寄せが現実的です。
+    - 代替品としては市販のチョコレートプリンミックスをご利用ください。
+zh-CN:
+  name: 凝乳酶，巧克力，干粉混合物，用低脂牛奶（2%脂肪）调制
+  aliases:
+    - 巧克力软布丁粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 该产品在中国大陆几乎无实体店销售，可通过跨境电商购买。
+    - 可用普通巧克力布丁粉加低脂牛奶代替。

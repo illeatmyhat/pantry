@@ -1,0 +1,39 @@
+fdc_id: 168390
+slug: asparagus-cooked-boiled-drained
+description: Asparagus, cooked, boiled, drained
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled asparagus
+    - cooked asparagus
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh asparagus in the produce section; frozen asparagus is also
+      widely available.
+    - Thin spears cook faster; look for firm, bright-green stalks with tight
+      tips.
+ja-JP:
+  name: アスパラガス、調理済み、ゆで、水切り
+  aliases:
+    - ゆでアスパラガス
+    - アスパラガスのボイル
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生鮮アスパラガスは野菜売り場で購入できます。冷凍品も冷凍コーナーで手に入ります。
+    - グリーンアスパラガスが一般的ですが、ホワイトアスパラガスは輸入食材店で見つかることもあります。
+zh-CN:
+  name: 芦笋，熟，煮，沥干
+  aliases:
+    - 煮芦笋
+    - 白灼芦笋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜芦笋在超市蔬菜区常见，冷冻芦笋可在冷冻区找到。
+    - 选购时挑选茎秆挺直、笋尖紧密的芦笋，口感更佳。

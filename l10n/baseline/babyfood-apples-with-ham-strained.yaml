@@ -1,0 +1,32 @@
+fdc_id: 173517
+slug: babyfood-apples-with-ham-strained
+description: Babyfood, apples with ham, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food apples with ham
+    - strained apples and ham
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle among jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、りんごとハム、裏ごし
+  aliases:
+    - ベビーフード りんごとハム
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 肉入りの離乳食瓶詰めは国内では珍しく、輸入品として通販で探すのが現実的。
+zh-CN:
+  name: 婴儿食品，苹果配火腿，过滤泥
+  aliases:
+    - 苹果火腿婴儿泥
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 含肉的成品婴儿泥在国内不常见，多通过进口或跨境电商购买。

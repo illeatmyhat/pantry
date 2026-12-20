@@ -1,0 +1,25 @@
+fdc_id: 172055
+slug: fast-food-pizza-chain-14-pizza-meat-and-vegetable-topping-regular-crust
+description: Fast Food, Pizza Chain, 14" pizza, meat and vegetable topping, regular crust
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - supreme pizza
+    - combination pizza
+  errand: null
+  notes: []
+ja-JP:
+  name: ファストフード、ピザチェーン店、14インチピザ、肉と野菜のトッピング、レギュラークラスト
+  aliases:
+    - ミックスピザ
+    - コンビネーションピザ
+  errand: null
+  notes: []
+zh-CN:
+  name: 快餐，比萨连锁店，14英寸比萨，肉类和蔬菜配料，普通饼底
+  aliases:
+    - 至尊比萨
+    - 什锦比萨
+  errand: null
+  notes: []

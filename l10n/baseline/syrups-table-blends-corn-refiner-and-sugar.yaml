@@ -1,0 +1,39 @@
+fdc_id: 168839
+slug: syrups-table-blends-corn-refiner-and-sugar
+description: Syrups, table blends, corn, refiner, and sugar
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - pancake syrup
+    - table syrup
+    - breakfast syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near maple syrup and pancake mixes in the condiments or breakfast
+      aisle.
+    - A blend of corn syrup, refiner's syrup, and sugar — a budget alternative
+      to pure maple syrup.
+ja-JP:
+  name: シロップ類、テーブルブレンド、コーン・精製・砂糖混合
+  aliases:
+    - テーブルシロップ
+    - パンケーキシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手可能。国内ではメープルシロップが一般的な代替品です。
+zh-CN:
+  name: 糖浆，餐桌调和型，玉米糖浆、精制糖浆与蔗糖混合
+  aliases:
+    - 餐桌糖浆
+    - 早餐糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或烘焙原料区可找到类似产品。
+    - 常见于煎饼、华夫饼等早餐场景，可用蜂蜜或枫糖浆代替。

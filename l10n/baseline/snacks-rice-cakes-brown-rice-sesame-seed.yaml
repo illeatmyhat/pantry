@@ -1,0 +1,41 @@
+fdc_id: 167557
+slug: snacks-rice-cakes-brown-rice-sesame-seed
+description: Snacks, rice cakes, brown rice, sesame seed
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - sesame rice cakes
+    - brown rice sesame cakes
+    - rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snacks or natural foods aisle alongside other rice
+      cakes.
+    - Plain brown rice cakes can substitute if sesame-flavored ones are
+      unavailable.
+ja-JP:
+  name: スナック、ライスケーキ、玄米、ごま
+  aliases:
+    - 玄米ごませんべい
+    - ライスケーキ（ごま）
+    - 玄米ケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子コーナーやお菓子売り場で購入できます。
+    - ごま入り玄米せんべいが類似品として代用できます。
+zh-CN:
+  name: 零食，糙米饼，芝麻味
+  aliases:
+    - 芝麻糙米饼
+    - 糙米芝麻米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区可以找到，部分门店也在健康食品区陈列。
+    - 如不易买到，可用普通芝麻米饼代替。

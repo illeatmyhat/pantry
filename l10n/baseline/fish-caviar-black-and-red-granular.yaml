@@ -1,0 +1,38 @@
+fdc_id: 174188
+slug: fish-caviar-black-and-red-granular
+description: Fish, caviar, black and red, granular
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - caviar
+    - fish roe
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at gourmet grocers or the seafood counter of upscale supermarkets.
+    - Lumpfish or salmon roe are more affordable substitutes for true sturgeon
+      caviar.
+ja-JP:
+  name: 魚、キャビア、黒および赤、粒状
+  aliases:
+    - キャビア
+    - イクラ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 高級スーパーやデパ地下の鮮魚・珍味コーナーで扱われる。
+    - 赤い粒状のものはイクラ、黒いものはキャビアとして売られる。
+zh-CN:
+  name: 鱼，鱼子酱，黑色和红色，颗粒状
+  aliases:
+    - 鱼子酱
+    - 鱼籽
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 多见于高端超市或进口食品店的海鲜珍品区。
+    - 红色颗粒多为鲑鱼籽，黑色为鲟鱼鱼子酱。

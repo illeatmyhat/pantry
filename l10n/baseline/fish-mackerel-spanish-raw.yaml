@@ -1,0 +1,37 @@
+fdc_id: 173673
+slug: fish-mackerel-spanish-raw
+description: Fish, mackerel, spanish, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Spanish mackerel
+    - fresh mackerel
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the fresh fish counter; availability is seasonal and regional.
+    - A good fishmonger may special-order it if not on display.
+ja-JP:
+  name: 魚、サバ、サワラ（スパニッシュマッケレル）、生
+  aliases:
+    - サワラ
+    - 鰆
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚売り場で切り身か一尾で売られています。
+    - 旬は春から初夏で、店によって入荷が異なります。
+zh-CN:
+  name: 鱼，鲅鱼（西班牙马鲛鱼），生
+  aliases:
+    - 鲅鱼
+    - 马鲛鱼
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区购买，整条或切段均可。
+    - 沿海地区供应较多，内陆可选冷冻品。

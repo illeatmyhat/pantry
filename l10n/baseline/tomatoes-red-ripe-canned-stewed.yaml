@@ -1,0 +1,38 @@
+fdc_id: 170052
+slug: tomatoes-red-ripe-canned-stewed
+description: Tomatoes, red, ripe, canned, stewed
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - stewed tomatoes
+    - canned stewed tomatoes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetable aisle alongside diced and crushed tomatoes.
+    - Can substitute diced tomatoes with Italian seasoning if stewed tomatoes
+      are unavailable.
+ja-JP:
+  name: トマト、赤、熟、缶詰、煮込み
+  aliases:
+    - ステュードトマト缶
+    - トマト缶（煮込み）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト缶売り場で見つかります。
+    - 見当たらない場合はホールトマト缶をベースに香味野菜で煮込んで代用できます。
+zh-CN:
+  name: 番茄，红色，成熟，罐装，炖制
+  aliases:
+    - 炖番茄罐头
+    - 番茄罐头（炖）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区的番茄制品货架上可以找到。
+    - 若找不到，可用普通番茄丁罐头加调味料代替。

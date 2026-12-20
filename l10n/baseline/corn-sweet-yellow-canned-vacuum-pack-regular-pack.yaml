@@ -1,0 +1,41 @@
+fdc_id: 169216
+slug: corn-sweet-yellow-canned-vacuum-pack-regular-pack
+description: Corn, sweet, yellow, canned, vacuum pack, regular pack
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned corn
+    - vacuum-packed corn
+    - whole kernel corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned vegetables aisle alongside other canned corn
+      varieties.
+    - No-drain vacuum-pack style; drained or water-pack canned corn is a common
+      substitute.
+ja-JP:
+  name: スイートコーン（黄）、缶詰、真空パック、レギュラーパック
+  aliases:
+    - コーン缶
+    - スイートコーン缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのスイートコーン缶として広く販売されています。
+    - 真空パックタイプが見当たらない場合は、水煮缶で代用できます。
+zh-CN:
+  name: 甜玉米（黄色），罐装，真空装，普通装
+  aliases:
+    - 罐装甜玉米
+    - 玉米罐头
+    - 真空装玉米
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可轻松找到。
+    - 若找不到真空装，普通水浸装甜玉米罐头可替代使用。

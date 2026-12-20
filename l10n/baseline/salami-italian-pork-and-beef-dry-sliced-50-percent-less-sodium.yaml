@@ -1,0 +1,38 @@
+fdc_id: 172966
+slug: salami-italian-pork-and-beef-dry-sliced-50-percent-less-sodium
+description: Salami, Italian, pork and beef, dry, sliced, 50% less sodium
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - reduced sodium salami
+    - low sodium Italian salami
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the pre-packaged deli or lunch meat refrigerated case;
+      reduced-sodium versions are less common, so check labels.
+    - Regular dry salami can substitute if a low-sodium version isn't stocked.
+ja-JP:
+  name: サラミ、イタリアン、豚肉と牛肉、ドライ、スライス、ナトリウム50%カット
+  aliases:
+    - サラミ
+    - 減塩サラミ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 一般的なスーパーではサラミ自体が品薄で、減塩タイプはさらに入手しにくいため輸入食品店や成城石井などが確実です。
+    - 通常のサラミで代用できます。
+zh-CN:
+  name: 萨拉米香肠，意大利式，猪肉和牛肉，干式，切片，钠含量减少50%
+  aliases:
+    - 萨拉米
+    - 低钠萨拉米
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 进口超市或精品超市的冷藏熟食区可找到，减钠款较少见，建议看标签。
+    - 可用普通萨拉米代替。

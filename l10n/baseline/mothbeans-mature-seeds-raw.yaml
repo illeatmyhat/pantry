@@ -1,0 +1,39 @@
+fdc_id: 172425
+slug: mothbeans-mature-seeds-raw
+description: Mothbeans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - moth beans
+    - matki beans
+    - dew beans
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for moth beans in Indian or South Asian grocery stores, often sold
+      dried in bags.
+    - Mung beans or adzuki beans can substitute in some recipes.
+ja-JP:
+  name: モスビーン（マトキ豆）、完熟種子、生
+  aliases:
+    - モスビーン
+    - マトキ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド食材店や輸入食品店で乾燥豆として取り扱いがあります。
+    - 入手困難な場合は緑豆や小豆で代用できることがあります。
+zh-CN:
+  name: 蛾豆（马德拉斯豆），成熟种子，生
+  aliases:
+    - 蛾豆
+    - 印度蛾豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在印度食品专卖店或进口超市的豆类区找到干燥蛾豆。
+    - 如难以购得，可用绿豆或红小豆替代。

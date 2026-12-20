@@ -1,0 +1,39 @@
+fdc_id: 168885
+slug: rye-flour-dark
+description: Rye flour, dark
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - dark rye flour
+    - whole rye flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking aisle alongside specialty flours; larger
+      supermarkets often stock it.
+    - Pumpernickel flour is a close substitute, as it is similarly whole-grain
+      and coarsely milled.
+ja-JP:
+  name: ライ麦粉、ダーク（全粒）
+  aliases:
+    - ダークライ麦粉
+    - 全粒ライ麦粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店で取り扱いがあります。
+    - 見つからない場合はライ麦全粒粉（ホールライ）で代用できます。
+zh-CN:
+  name: 黑麦粉，深色（全麦型）
+  aliases:
+    - 深色黑麦粉
+    - 全麦黑麦粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般大型进口超市或烘焙专营店有售。
+    - 找不到时可用全麦黑麦粉代替，风味相近。

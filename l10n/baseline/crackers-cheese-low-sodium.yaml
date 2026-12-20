@@ -1,0 +1,37 @@
+fdc_id: 175060
+slug: crackers-cheese-low-sodium
+description: Crackers, cheese, low sodium
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low sodium cheese crackers
+    - reduced sodium cheese crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the snack or cracker aisle near diet or reduced-sodium products.
+    - Regular cheese crackers can substitute if sodium is not a concern.
+ja-JP:
+  name: クラッカー、チーズ味、低塩
+  aliases:
+    - チーズクラッカー（低塩）
+    - 減塩チーズクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで取り扱いがある場合があります。
+    - 国内のチーズ風味スナックで代用できますが、低塩タイプは限られています。
+zh-CN:
+  name: 饼干，奶酪味，低钠
+  aliases:
+    - 低钠奶酪饼干
+    - 低盐芝士饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到低钠奶酪饼干，可前往进口食品超市或通过跨境电商购买。
+    - 普通奶酪饼干可作为替代，但钠含量较高。

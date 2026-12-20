@@ -1,0 +1,39 @@
+fdc_id: 171571
+slug: soup-chicken-noodle-dry-mix
+description: Soup, chicken noodle, dry, mix
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken noodle soup mix
+    - dry soup mix
+    - instant chicken noodle soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the soup aisle alongside canned soups and other dry soup mixes.
+    - Just add hot water; packets and cups are both common formats.
+ja-JP:
+  name: スープ、チキンヌードル、乾燥、ミックス
+  aliases:
+    - チキンヌードルスープの素
+    - インスタントチキンスープ
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタント食品コーナーやスープの素売り場で見つかります。
+    - お湯を注ぐだけで手軽に調理できます。
+zh-CN:
+  name: 汤，鸡肉面条，干，速溶粉
+  aliases:
+    - 鸡肉面条汤料包
+    - 速溶鸡汤面粉
+    - 鸡肉面条汤粉
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 通常在超市速食或冲泡汤品区销售。
+    - 加入热水即可食用，方便快捷。

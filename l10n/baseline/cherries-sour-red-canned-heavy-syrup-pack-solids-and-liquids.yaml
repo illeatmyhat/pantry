@@ -1,0 +1,39 @@
+fdc_id: 171716
+slug: cherries-sour-red-canned-heavy-syrup-pack-solids-and-liquids
+description: Cherries, sour, red, canned, heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned sour cherries in heavy syrup
+    - tart cherries in syrup
+    - red sour cherries canned
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle; look for "sour" or "tart" cherries,
+      not sweet cherries.
+    - Often used for cherry pie filling — no-sugar-added versions are also
+      available if you want more control.
+ja-JP:
+  name: さくらんぼ、サワー、赤、缶詰、ヘビーシロップ漬け、固形分および液汁込み
+  aliases:
+    - サワーチェリー缶
+    - 酸味チェリー缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。国産の缶詰サクランボは甘味種が主流のため、サワーチェリー缶は見つかりにくい場合があります。
+zh-CN:
+  name: 酸樱桃，红色，罐装，浓糖浆，固液皆含
+  aliases:
+    - 糖水酸樱桃罐头
+    - 红酸樱桃罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 常用于西式樱桃派，若买不到可用国产糖水樱桃罐头代替，但风味偏甜。

@@ -1,0 +1,40 @@
+fdc_id: 174934
+slug: cake-chocolate-commercially-prepared-with-chocolate-frosting-in-store-bakery
+description: Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate cake
+    - chocolate frosted cake
+    - bakery chocolate cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found whole or by the slice at the in-store bakery counter of most
+      supermarkets.
+    - Available in various sizes; check the bakery section near the deli.
+ja-JP:
+  name: ケーキ、チョコレート、市販品・チョコレートフロスティング付き、店内ベーカリー製
+  aliases:
+    - チョコレートケーキ
+    - チョコレートフロスティングケーキ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのインストアベーカリーコーナーで販売されていることが多いです。
+    - ホールケーキまたはカット販売の場合があります。
+zh-CN:
+  name: 蛋糕，巧克力，商业制备，巧克力糖霜，店内烘焙
+  aliases:
+    - 巧克力蛋糕
+    - 巧克力淋面蛋糕
+    - 门店现烤巧克力蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的店内烘焙区或蛋糕柜台可以找到。
+    - 通常按整个或按块销售，部分门店可定制。

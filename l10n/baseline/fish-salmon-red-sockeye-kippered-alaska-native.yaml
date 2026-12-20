@@ -1,0 +1,38 @@
+fdc_id: 167646
+slug: fish-salmon-red-sockeye-kippered-alaska-native
+description: Fish, salmon, red, (sockeye), kippered (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - kippered sockeye salmon
+    - smoked sockeye salmon
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for kippered or hot-smoked sockeye at seafood counters or specialty
+      smoked-fish shops.
+    - Generic smoked salmon is a common substitute in ordinary supermarkets.
+ja-JP:
+  name: 魚、サケ、ベニザケ（紅鮭）、燻製（アラスカ先住民）
+  aliases:
+    - 紅鮭の燻製
+    - スモークサーモン
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 輸入食品店やデパ地下の魚介コーナーで燻製サーモンを探すとよい。
+    - 一般的なスモークサーモンで代用できる。
+zh-CN:
+  name: 鱼、鲑鱼、红鲑（红大马哈鱼）、烟熏（阿拉斯加原住民）
+  aliases:
+    - 烟熏红鲑
+    - 烟熏三文鱼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或精品食品店的水产/冷藏区找到烟熏三文鱼。
+    - 普通烟熏三文鱼可作替代。

@@ -1,0 +1,37 @@
+fdc_id: 175104
+slug: beverages-the-coca-cola-company-dasani-water-bottled-non-carbonated
+description: Beverages, The COCA-COLA company, DASANI, water, bottled, non-carbonated
+category: Beverages
+brand: DASANI
+en-US:
+  aliases:
+    - bottled water
+    - Dasani water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the water/beverage aisle, often sold in single bottles or
+      multipacks.
+ja-JP:
+  name: 飲料、コカ・コーラ社、ダサニ、水、ボトル入り、非炭酸
+  aliases:
+    - ミネラルウォーター
+    - ペットボトルの水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料売り場のペットボトル水コーナーにあります。
+    - この銘柄は日本では一般的でなく、国産のミネラルウォーターで代替できます。
+zh-CN:
+  name: 饮料、可口可乐公司、Dasani、水、瓶装、不含气
+  aliases:
+    - 瓶装水
+    - 纯净水
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在饮料区的瓶装水货架可找到。
+    - 该品牌在中国不常见，可用本地瓶装纯净水替代。

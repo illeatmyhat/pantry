@@ -1,0 +1,37 @@
+fdc_id: 172529
+slug: veal-variety-meats-and-by-products-heart-raw
+description: Veal, variety meats and by-products, heart, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal heart
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal organ meats are rarely stocked in ordinary supermarkets; ask a
+      butcher or order ahead.
+    - Beef heart is a more widely available substitute.
+ja-JP:
+  name: 仔牛肉、内臓類および副生物、心臓、生
+  aliases:
+    - 仔牛のハツ
+    - 仔牛の心臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛のハツは一般のスーパーではほぼ扱わず、精肉専門店や食肉卸への注文が必要です。
+    - 入手しにくい場合は牛のハツで代用できます。
+zh-CN:
+  name: 小牛肉、杂碎及副产品，心脏，生
+  aliases:
+    - 小牛心
+    - 牛犊心脏
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛心普通超市基本不售，需到专门肉铺或提前预订。
+    - 可用牛心替代。

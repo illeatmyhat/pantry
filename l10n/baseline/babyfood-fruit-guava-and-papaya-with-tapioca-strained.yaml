@@ -1,0 +1,38 @@
+fdc_id: 171348
+slug: babyfood-fruit-guava-and-papaya-with-tapioca-strained
+description: Babyfood, fruit, guava and papaya with tapioca, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - guava papaya baby food
+    - strained fruit baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the fruit purees in jars or pouches.
+    - Tropical fruit blends like this may be less common; check brands'
+      specialty or organic lines.
+ja-JP:
+  name: ベビーフード、果物、グァバとパパイヤ、タピオカ入り、裏ごし
+  aliases:
+    - ベビーフード
+    - 果物の裏ごし
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の瓶詰め・パウチの離乳食コーナーにあります。
+    - グァバやパパイヤのトロピカルフルーツ系は国内では入手しにくく、輸入品や通販が必要な場合があります。
+zh-CN:
+  name: 婴儿食品，水果，番石榴和木瓜配木薯，过滤
+  aliases:
+    - 婴儿果泥
+    - 番石榴木瓜泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的瓶装或袋装果泥处可找到。
+    - 番石榴木瓜这类热带水果口味较少见，可能需在进口超市或电商购买。

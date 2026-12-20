@@ -1,0 +1,35 @@
+fdc_id: 172879
+slug: sauce-plum-ready-to-serve
+description: Sauce, plum, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - plum sauce
+    - duck sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the Asian foods aisle or condiments section of most supermarkets.
+    - Often labeled 'duck sauce' in the United States.
+ja-JP:
+  name: ソース、プラム、そのまま使用できるタイプ
+  aliases:
+    - プラムソース
+    - ダックソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの中華・アジア調味料コーナーで見つかります。
+zh-CN:
+  name: 酱料，梅子酱，即食型
+  aliases:
+    - 梅子酱
+    - 酸梅酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或进口食品区均可找到。

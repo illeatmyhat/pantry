@@ -1,0 +1,35 @@
+fdc_id: 172618
+slug: lamb-new-zealand-imported-testes-cooked-soaked-and-fried
+description: Lamb, New Zealand, imported, testes, cooked, soaked and fried
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb testicles
+    - lamb fries
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A specialty offal item; ask a butcher or order online, as ordinary
+      supermarkets rarely stock it.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入、睾丸、調理済み、浸して揚げたもの
+  aliases:
+    - ラムのタマ
+    - 羊の睾丸
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 일 general的なスーパーでは入手困難で、専門精肉店や通販での取り寄せが現実的です。
+zh-CN:
+  name: 羊肉，新西兰，进口，睾丸，熟制，浸泡后油炸
+  aliases:
+    - 羊蛋
+    - 羊外腰
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，需到清真肉铺、专门羊肉摊或网购获取。

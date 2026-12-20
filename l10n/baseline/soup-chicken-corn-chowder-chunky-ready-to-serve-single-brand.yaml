@@ -1,0 +1,39 @@
+fdc_id: 171585
+slug: soup-chicken-corn-chowder-chunky-ready-to-serve-single-brand
+description: Soup, chicken corn chowder, chunky, ready-to-serve, single brand
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken corn chowder
+    - chunky chicken corn chowder
+    - ready-to-serve chicken corn chowder
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve chunky soups.
+    - Look for it near cream-based or chowder-style soups.
+ja-JP:
+  name: スープ、チキンコーンチャウダー、具だくさん、そのまま食べられるタイプ、特定ブランド
+  aliases:
+    - チキンコーンチャウダー
+    - クリームコーンチキンスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰スープのコーナーでクリームスープやチャウダー類と一緒に販売されていることが多いです。
+    - 輸入食品を扱うスーパーや大型スーパーのインポートコーナーで見つかる場合があります。
+zh-CN:
+  name: 汤，鸡肉玉米周打汤，浓料型，即食，特定品牌
+  aliases:
+    - 鸡肉玉米浓汤
+    - 玉米鸡肉周打汤
+    - 即食鸡肉玉米汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 通常在超市罐头汤区与其他即食浓汤摆放在一起。
+    - 部分品牌可在进口商品区或线上购买。

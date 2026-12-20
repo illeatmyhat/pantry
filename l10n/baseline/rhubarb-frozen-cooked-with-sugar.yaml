@@ -1,0 +1,40 @@
+fdc_id: 168169
+slug: rhubarb-frozen-cooked-with-sugar
+description: Rhubarb, frozen, cooked, with sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed rhubarb
+    - sweetened rhubarb
+    - rhubarb compote
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen fruit section; it may be sold as stewed or sweetened
+      rhubarb.
+    - Fresh rhubarb stalks (produce section, spring season) can be cooked with
+      sugar as a substitute.
+ja-JP:
+  name: ルバーブ、冷凍、砂糖入り調理済み
+  aliases:
+    - ルバーブコンポート
+    - 煮ルバーブ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 生のルバーブが手に入れば、砂糖と煮て代用できます。
+zh-CN:
+  name: 大黄，冷冻，加糖烹制
+  aliases:
+    - 冻大黄
+    - 糖煮大黄
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用新鲜大黄加糖自行煮制代替。

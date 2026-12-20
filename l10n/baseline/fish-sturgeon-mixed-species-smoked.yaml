@@ -1,0 +1,36 @@
+fdc_id: 175149
+slug: fish-sturgeon-mixed-species-smoked
+description: Fish, sturgeon, mixed species, smoked
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - smoked sturgeon
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - Look at the smoked fish counter of gourmet or appetizing shops; smoked
+      salmon or whitefish are common substitutes.
+ja-JP:
+  name: 魚、チョウザメ、混合種、燻製
+  aliases:
+    - スモークチョウザメ
+    - チョウザメの燻製
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内ではほとんど流通しないため、輸入食材店や通販で探す必要がある。
+    - スモークサーモンが代用しやすい。
+zh-CN:
+  name: 鱼，鲟鱼，混合品种，烟熏
+  aliases:
+    - 烟熏鲟鱼
+    - 熏鲟鱼
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 普通超市少见，多需在进口食品店或电商购买。
+    - 可用烟熏三文鱼替代。

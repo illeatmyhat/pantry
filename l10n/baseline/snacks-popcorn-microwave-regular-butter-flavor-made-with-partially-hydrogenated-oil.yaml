@@ -1,0 +1,42 @@
+fdc_id: 174785
+slug: snacks-popcorn-microwave-regular-butter-flavor-made-with-partially-hydrogenated-oil
+description: Snacks, popcorn, microwave, regular (butter) flavor, made with
+  partially hydrogenated oil
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - microwave popcorn
+    - butter popcorn
+    - microwave butter popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle alongside other microwave popcorn varieties.
+    - Partially hydrogenated oil formulations have largely been phased out; most
+      current products use non-hydrogenated oils instead.
+ja-JP:
+  name: スナック、ポップコーン、電子レンジ用、レギュラー（バター）フレーバー、部分水素添加油脂使用
+  aliases:
+    - 電子レンジポップコーン
+    - バターポップコーン
+    - レンジポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナック菓子コーナーの電子レンジポップコーン売り場で見つかります。
+    - 部分水素添加油脂を使用した製品は現在ほとんど流通しておらず、非水素添加油脂使用品が主流です。
+zh-CN:
+  name: 零食，爆米花，微波炉用，普通（黄油）口味，含部分氢化油
+  aliases:
+    - 微波爆米花
+    - 黄油爆米花
+    - 微波炉爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区的微波炉爆米花货架上可以找到。
+    - 含部分氢化油的配方已基本被市场淘汰，现售产品多使用非氢化植物油。

@@ -1,0 +1,38 @@
+fdc_id: 171468
+slug: chicken-broilers-or-fryers-separable-fat-raw
+description: Chicken, broilers or fryers, separable fat, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken fat
+    - raw chicken fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask a butcher for raw chicken fat or skin trimmings; ordinary supermarkets
+      rarely stock it separately.
+    - Rendered chicken fat (schmaltz) is a common substitute found at some delis.
+ja-JP:
+  name: 鶏肉、ブロイラーまたはフライヤー、分離できる脂肪、生
+  aliases:
+    - 鶏の脂
+    - 鶏皮の脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店で鶏皮や脂身として分けてもらえることがある。
+    - スーパーでは単独の鶏脂は入手しにくい。
+zh-CN:
+  name: 鸡肉，肉鸡或炸用鸡，可分离脂肪，生
+  aliases:
+    - 鸡油
+    - 生鸡脂肪
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可向肉摊或鸡肉档口索要鸡皮和脂肪。
+    - 普通超市很少单独出售鸡脂肪。

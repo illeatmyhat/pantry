@@ -1,0 +1,37 @@
+fdc_id: 171666
+slug: cereals-wheatena-cooked-with-water
+description: Cereals, WHEATENA, cooked with water
+category: Breakfast Cereals
+brand: WHEATENA
+en-US:
+  aliases:
+    - wheatena
+    - wheat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Look in the hot cereal section near oatmeal and Cream of Wheat.
+    - Sold as a dry cereal; you cook it with water at home.
+ja-JP:
+  name: シリアル、WHEATENA(ウィーティーナ)、水で調理したもの
+  aliases:
+    - ウィーティーナ
+    - 小麦シリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - 日本では入手しにくく、輸入食品店や通販で探すのが現実的です。
+    - 代わりにオートミールや小麦のホットシリアルで代用できます。
+zh-CN:
+  name: 麦片，WHEATENA（惠特纳）小麦麦片，加水煮制
+  aliases:
+    - 小麦麦片
+    - 热麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内不常见，多通过进口食品店或跨境电商购买。
+    - 可用燕麦片等热食麦片替代。

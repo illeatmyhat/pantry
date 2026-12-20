@@ -1,0 +1,37 @@
+fdc_id: 173410
+slug: butter-salted
+description: Butter, salted
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - salted butter
+    - butter
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near other butter and margarine products.
+    - Unsalted butter is a common substitute when controlling salt in a recipe.
+ja-JP:
+  name: バター、有塩
+  aliases:
+    - 有塩バター
+    - 塩バター
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・卵コーナーで販売されています。
+    - 無塩バターと使い分ける場合は塩分量に注意してください。
+zh-CN:
+  name: 黄油，含盐
+  aliases:
+    - 有盐黄油
+    - 咸黄油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区可直接购买。
+    - 烘焙时若需控制咸淡，可用无盐黄油代替。

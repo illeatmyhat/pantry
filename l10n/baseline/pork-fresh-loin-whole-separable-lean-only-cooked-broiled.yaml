@@ -1,0 +1,35 @@
+fdc_id: 168232
+slug: pork-fresh-loin-whole-separable-lean-only-cooked-broiled
+description: Pork, fresh, loin, whole, separable lean only, cooked, broiled
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork loin
+    - pork loin chops
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the fresh pork case; the lean-only label just means you trim
+      the fat before or after cooking.
+ja-JP:
+  name: 豚肉、生鮮（非加工）、ロース、全体、赤身のみ、加熱調理、ブロイル
+  aliases:
+    - 豚ロース
+    - ロース肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生の豚ロースとして精肉売り場にあります。脂身を取り除けば赤身のみになります。
+zh-CN:
+  name: 猪肉，鲜（未腌制），里脊（大排），整块，仅瘦肉部分，烹制，烤
+  aliases:
+    - 猪里脊
+    - 大排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在鲜肉区购买生猪里脊，去除肥肉即为瘦肉部分。

@@ -1,0 +1,38 @@
+fdc_id: 174251
+slug: fish-roughy-orange-cooked-dry-heat
+description: Fish, roughy, orange, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - orange roughy
+    - orange roughy fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the seafood counter; orange roughy is often sold frozen and may
+      need to be requested.
+    - Mild white fish like tilapia or cod can substitute.
+ja-JP:
+  name: 魚、ラフィー、オレンジ、調理済み、乾熱
+  aliases:
+    - オレンジラフィー
+    - ヒウチダイ
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内のスーパーではほぼ流通しておらず、輸入品として通販で入手するのが現実的です。
+    - 白身魚のタラやメバルなどで代用できます。
+zh-CN:
+  name: 鱼、胸棘鲷、橙色、烹制、干热
+  aliases:
+    - 橙连鳍鲷
+    - 橙棘鲷
+  errand:
+    store: online
+    section: seafood
+  notes:
+    - 国内市场少见，多需通过进口或电商渠道购买。
+    - 可用鳕鱼、罗非鱼等白肉鱼替代。

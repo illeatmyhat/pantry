@@ -1,0 +1,35 @@
+fdc_id: 171637
+slug: bologna-meat-and-poultry
+description: Bologna, meat and poultry
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - bologna
+    - baloney
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the lunch meat case or sliced fresh at the deli
+      counter.
+ja-JP:
+  name: ボロニアソーセージ、畜肉および家禽肉
+  aliases:
+    - ボロニアソーセージ
+    - ボロニアハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - スライスされたものがハム・ソーセージ売り場で見つかる。
+zh-CN:
+  name: 博洛尼亚香肠（大红肠），畜肉与禽肉混合
+  aliases:
+    - 大红肠
+    - 博洛尼亚香肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或熟食区可找到切片包装。

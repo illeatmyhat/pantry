@@ -1,0 +1,37 @@
+fdc_id: 172952
+slug: sausage-italian-sweet-links
+description: Sausage, Italian, sweet, links
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - sweet Italian sausage
+    - mild Italian sausage links
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found fresh in the meat case near other raw sausages.
+    - Sweet (mild) versions sit alongside the hot/spicy Italian sausage.
+ja-JP:
+  name: ソーセージ、イタリアン、スイート（甘口）、リンク
+  aliases:
+    - イタリアンソーセージ
+    - 生ソーセージ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入食材店や精肉専門店、業務系スーパーで見つかりやすい。
+    - 一般的な生ソーセージで代用できる。
+zh-CN:
+  name: 香肠，意大利式，甜味（淡味），肠节
+  aliases:
+    - 意大利香肠
+    - 甜味意式香肠
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 多见于进口超市或精品超市的冷藏肉区。
+    - 可用普通生鲜香肠加意式香料替代。

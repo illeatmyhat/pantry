@@ -1,0 +1,39 @@
+fdc_id: 169404
+slug: broccoli-chinese-raw
+description: Broccoli, chinese, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Chinese broccoli
+    - Gai lan
+    - Kai-lan
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find it at Asian grocery stores in the fresh produce section.
+    - Regular broccoli or broccolini can substitute in most dishes.
+ja-JP:
+  name: ブロッコリー、チャイニーズ（芥藍）、生
+  aliases:
+    - カイラン
+    - チャイニーズブロッコリー
+    - 芥藍
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 中華系スーパーや輸入食材店の野菜コーナーで見つかることがあります。
+    - 入手困難な場合は、一般的なブロッコリーや菜の花で代用できます。
+zh-CN:
+  name: 西兰花，芥蓝，生
+  aliases:
+    - 芥蓝
+    - 芥兰菜
+    - 芥蓝菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，也可在农贸市场购买。

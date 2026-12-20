@@ -1,0 +1,39 @@
+fdc_id: 171594
+slug: soup-vegetable-soup-condensed-low-sodium-prepared-with-equal-volume-water
+description: Soup, vegetable soup, condensed, low sodium, prepared with equal volume water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - low sodium vegetable soup
+    - low-salt vegetable soup
+    - condensed vegetable soup (low sodium)
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside regular condensed soups; look for
+      low-sodium labeling on the can.
+    - Dilute with an equal volume of water before serving as directed on the can.
+ja-JP:
+  name: スープ、野菜スープ、濃縮タイプ、低ナトリウム、同量の水で調製済み
+  aliases:
+    - 野菜スープ（低塩）
+    - ローソディウム野菜スープ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国産の減塩野菜スープの缶詰で代用できます。
+zh-CN:
+  name: 汤，蔬菜汤，浓缩型，低钠，以等量水调制
+  aliases:
+    - 低钠蔬菜汤
+    - 低盐蔬菜浓汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买低钠浓缩蔬菜汤。
+    - 国内超市的普通蔬菜汤罐头可作替代，但需注意钠含量较高。

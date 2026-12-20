@@ -1,0 +1,41 @@
+fdc_id: 168775
+slug: gelatin-desserts-dry-mix
+description: Gelatin desserts, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - Jell-O mix
+    - gelatin mix
+    - flavored gelatin mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or dessert aisle near pudding mixes and other dry
+      dessert mixes.
+    - Common brands come in many flavors; unflavored gelatin is a separate
+      product in the same aisle.
+ja-JP:
+  name: ゼラチンデザート、粉末ミックス
+  aliases:
+    - ゼリーの素
+    - ゼリーミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーやお菓子作りコーナーで販売されていることが多いです。
+    - 日本では寒天やゼラチンパウダーが代替品として使われることがあります。
+zh-CN:
+  name: 果冻甜点，干粉混合料
+  aliases:
+    - 果冻粉
+    - 啫喱粉
+    - 果冻预拌粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在烘焙原料区或冲调食品区可以找到。
+    - 可用明胶粉加糖和果汁自制替代。

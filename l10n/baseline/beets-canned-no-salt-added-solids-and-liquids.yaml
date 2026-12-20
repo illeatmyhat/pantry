@@ -1,0 +1,39 @@
+fdc_id: 168507
+slug: beets-canned-no-salt-added-solids-and-liquids
+description: Beets, canned, no salt added, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned beets
+    - no-salt-added canned beets
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned vegetables aisle; look for labels marked 'no salt
+      added' or 'unsalted'.
+    - Regular canned beets (with salt) can substitute if sodium content is not a
+      concern.
+ja-JP:
+  name: ビーツ、缶詰、食塩無添加、固形分と液汁を含む
+  aliases:
+    - 缶詰ビーツ
+    - ビーツ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。国内スーパーでは入手が難しい場合があります。
+    - 食塩添加の缶詰ビーツで代用可能です。
+zh-CN:
+  name: 甜菜根，罐装，无盐，固体和液体
+  aliases:
+    - 罐装甜菜根
+    - 无盐甜菜罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商平台购买。
+    - 普通含盐罐装甜菜根可作为替代，注意控制用盐量。

@@ -1,0 +1,40 @@
+fdc_id: 175163
+slug: fish-yellowtail-mixed-species-raw
+description: Fish, yellowtail, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - yellowtail
+    - hamachi
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for fresh yellowtail at a fishmonger or Japanese/Asian market;
+      sushi-grade is often sold frozen.
+    - Substitute amberjack or mackerel if unavailable.
+ja-JP:
+  name: 魚、ブリ（ヒラマサ類含む混合種）、生
+  aliases:
+    - ブリ
+    - ハマチ
+    - カンパチ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚コーナーで切り身や刺身用が手に入ります。
+    - 季節によって養殖ハマチや天然ブリが並びます。
+zh-CN:
+  name: 鱼，黄尾鰤（多种混合），生
+  aliases:
+    - 黄尾鱼
+    - 鰤鱼
+    - 油甘鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 可在大型超市或日料食材店的海鲜区寻找，刺身级多为冷冻品。
+    - 买不到时可用三文鱼或鲭鱼替代。

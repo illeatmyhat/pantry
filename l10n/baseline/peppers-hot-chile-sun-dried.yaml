@@ -1,0 +1,39 @@
+fdc_id: 168570
+slug: peppers-hot-chile-sun-dried
+description: Peppers, hot chile, sun-dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried chili peppers
+    - sun-dried hot peppers
+    - dried chile peppers
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find them in the produce section near dried mushrooms and garlic, or in
+      the international/spice aisle. Also sold whole or crushed in the spice
+      section.
+ja-JP:
+  name: 唐辛子、辛味、天日干し
+  aliases:
+    - 乾燥唐辛子
+    - 干し唐辛子
+    - 鷹の爪（乾燥）
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの香辛料・乾物コーナーで販売されています。鷹の爪として袋入りで広く流通しています。
+zh-CN:
+  name: 辣椒，辣味，日晒干制
+  aliases:
+    - 干辣椒
+    - 晒干辣椒
+    - 干红辣椒
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市调料区或干货区有售，按袋或散装出售均有。

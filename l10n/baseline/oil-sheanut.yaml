@@ -1,0 +1,41 @@
+fdc_id: 171429
+slug: oil-sheanut
+description: Oil, sheanut
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - shea oil
+    - shea nut oil
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Shea oil (liquid form of shea butter) is sold at natural food stores,
+      African grocery stores, or online. Look in the oils or
+      international/African foods section.
+    - Refined shea butter can substitute in cooking; unrefined shea oil is also
+      used in cosmetics.
+ja-JP:
+  name: 油、シアナッツ
+  aliases:
+    - シアオイル
+    - シアバターオイル
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱われることがあります。見当たらない場合はオンライン購入が確実です。
+    - 料理用途ではシアバター（固形）で代用可能です。
+zh-CN:
+  name: 油，乳木果（希亚果）
+  aliases:
+    - 乳木果油
+    - 牛油果树油
+    - shea油
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 乳木果油在进口超市或跨境电商平台可以找到，也常见于美妆护肤品区。
+    - 烹饪用途可用精炼椰子油或棕榈油代替。

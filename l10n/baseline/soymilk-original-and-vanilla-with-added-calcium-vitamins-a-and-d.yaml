@@ -1,0 +1,42 @@
+fdc_id: 172456
+slug: soymilk-original-and-vanilla-with-added-calcium-vitamins-a-and-d
+description: Soymilk, original and vanilla, with added calcium, vitamins A and D
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy milk
+    - soymilk
+    - soy beverage
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy alternative section alongside almond and
+      oat milks; shelf-stable versions are also sold in the beverage aisle.
+    - Plain and vanilla varieties are widely available; look for cartons labeled
+      with added calcium and vitamins A & D.
+ja-JP:
+  name: 豆乳、オリジナル・バニラ風味、カルシウム・ビタミンA・D強化
+  aliases:
+    - 豆乳
+    - 調製豆乳
+    - バニラ豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳・大豆製品コーナーで購入できます。カルシウムやビタミン類が添加された「調製豆乳」タイプを選びましょう。
+    - バニラ風味は取り扱いが少ない場合があり、ネットスーパーや輸入食品店で見つかることもあります。
+zh-CN:
+  name: 豆浆，原味和香草味，添加钙及维生素A和D
+  aliases:
+    - 豆浆
+    - 营养豆奶
+    - 强化豆浆
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 可在超市乳品或植物蛋白饮料货架找到，常温和冷藏版本均有售。
+    - 香草味相对少见，大型超市或进口食品店更容易找到添加钙和维生素的强化款。

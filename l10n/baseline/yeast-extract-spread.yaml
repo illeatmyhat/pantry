@@ -1,0 +1,37 @@
+fdc_id: 167717
+slug: yeast-extract-spread
+description: Yeast extract spread
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Marmite
+    - Vegemite
+    - yeast spread
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for it in the international or British foods aisle of specialty or
+      well-stocked grocery stores. It is also widely available online.
+    - Common uses include spreading on toast or adding umami to soups and stews.
+ja-JP:
+  name: イーストエキスペースト（酵母エキススプレッド）
+  aliases:
+    - マーマイト
+    - ベジマイト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型デパ地下の輸入食品コーナーで見つかることがあります。オンラインでも購入可能です。
+zh-CN:
+  name: 酵母提取物酱（酵母酱）
+  aliases:
+    - 马麦酱
+    - 酵母抹酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，也可在部分大型商超的进口食品区找到。

@@ -1,0 +1,37 @@
+fdc_id: 167877
+slug: pork-cured-separable-fat-from-ham-and-arm-picnic-unheated
+description: Pork, cured, separable fat (from ham and arm picnic), unheated
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - ham fat
+    - pork fat trimmings
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This is the trimmed fat from cured ham or picnic shoulder; ask a butcher
+      or buy a cured ham/picnic and trim it yourself.
+    - Salt pork or fatback can substitute in most recipes.
+ja-JP:
+  name: 豚肉、塩漬け、分離した脂身（ハムおよびうで肉由来）、加熱なし
+  aliases:
+    - ハムの脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 塩漬けハムや肩肉から切り取った脂身で、精肉店で相談するか自分で切り分けます。
+    - 塩漬け豚バラ（塩豚）や背脂で代用できます。
+zh-CN:
+  name: 猪肉，腌制，分离的脂肪（取自火腿和前腿），未加热
+  aliases:
+    - 火腿肥膘
+    - 腌猪肥肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是从腌制火腿或前腿肉上分离的肥膘，可在肉摊请师傅修整或自行切取。
+    - 可用咸猪肉或猪背膘代替。

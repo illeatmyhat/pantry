@@ -1,0 +1,32 @@
+fdc_id: 173173
+slug: beverages-fuze-orange-mango-fortified-with-vitamins-a-c-e-b6
+description: Beverages, FUZE, orange mango, fortified with vitamins A, C, E, B6
+category: Beverages
+brand: Fuze
+en-US:
+  aliases:
+    - Fuze orange mango
+    - orange mango juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found with bottled juice drinks and iced teas.
+ja-JP:
+  name: 飲料、FUZE、オレンジマンゴー、ビタミンA・C・E・B6強化
+  aliases:
+    - フューズ オレンジマンゴー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本では一般販売されておらず、輸入品として通販で探す形になります。
+zh-CN:
+  name: 饮料，FUZE，香橙芒果味，添加维生素A、C、E、B6
+  aliases:
+    - FUZE香橙芒果饮料
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 国内商超基本不售，可通过进口或跨境电商购买。

@@ -1,0 +1,37 @@
+fdc_id: 169748
+slug: corn-flour-whole-grain-white
+description: Corn flour, whole-grain, white
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white corn flour
+    - whole grain corn flour
+    - masa harina (if nixtamalized)
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or flour aisle; sometimes stocked in the
+      international/Latin foods section. Not the same as cornstarch or
+      degerminated cornmeal — check the label for 'whole grain.'
+ja-JP:
+  name: コーンフラワー、全粒粉、白
+  aliases:
+    - 白コーンフラワー
+    - 全粒とうもろこし粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの国際食品コーナーで取り扱いがある場合があります。見つからない場合はオンラインでの購入が確実です。
+zh-CN:
+  name: 玉米粉，全谷物，白色
+  aliases:
+    - 白玉米粉
+    - 全谷玉米粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般大型超市较少见，可在进口食品超市或网购平台找到。注意区分全谷物玉米粉与普通去胚芽玉米淀粉。

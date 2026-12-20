@@ -1,0 +1,36 @@
+fdc_id: 172799
+slug: sweet-rolls-cinnamon-refrigerated-dough-with-frosting-baked
+description: Sweet rolls, cinnamon, refrigerated dough with frosting, baked
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon rolls
+    - cinnamon buns
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy/biscuit section in tubes, near crescent
+      rolls and biscuit dough.
+    - Frost after baking; frosting packet is usually included.
+ja-JP:
+  name: スイートロール、シナモン、冷蔵生地（フロスティング付き）、焼成済み
+  aliases:
+    - シナモンロール
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では冷蔵生地タイプの缶入りシナモンロールは一般的なスーパーではあまり見かけず、輸入食品店やオンラインで入手可能です。
+    - ベーカリーで焼き上げたシナモンロールは一般的ですが、冷蔵生地製品は別物です。
+zh-CN:
+  name: 甜面包卷，肉桂，冷藏面团（含糖霜），烘焙成品
+  aliases:
+    - 肉桂卷
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见此类冷藏罐装肉桂卷面团，可在进口超市或跨境电商平台购买。
+    - 烘焙好的肉桂卷在部分烘焙店有售，但冷藏生面团产品需专门寻找。

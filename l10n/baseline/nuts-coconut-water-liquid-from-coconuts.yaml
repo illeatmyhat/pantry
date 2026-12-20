@@ -1,0 +1,39 @@
+fdc_id: 170174
+slug: nuts-coconut-water-liquid-from-coconuts
+description: Nuts, coconut water (liquid from coconuts)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - coconut water
+    - coconut juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle as bottled or canned coconut water; also
+      sometimes in the refrigerated section as chilled fresh coconut water.
+    - Fresh coconuts at the produce section yield raw coconut water if you
+      prefer the unprocessed form.
+ja-JP:
+  name: ナッツ類、ココナッツウォーター（ココナッツの液汁）
+  aliases:
+    - ココナッツウォーター
+    - ヤシの実ジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーでパック・缶・ペットボトル入りが購入できます。
+    - 生のヤシの実は輸入食材店や一部の大型スーパーの青果コーナーで見つかることがあります。
+zh-CN:
+  name: 坚果，椰子水（椰子内的液体）
+  aliases:
+    - 椰子水
+    - 椰汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 超市饮料区通常有瓶装或盒装椰子水出售，部分大型超市也有新鲜带壳椰子可直接饮用。
+    - 新鲜椰子可在水果区找到，现开现喝风味更佳。

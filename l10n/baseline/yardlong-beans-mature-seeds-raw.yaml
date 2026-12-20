@@ -1,0 +1,38 @@
+fdc_id: 174281
+slug: yardlong-beans-mature-seeds-raw
+description: Yardlong beans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - asparagus bean seeds
+    - cowpea seeds
+    - black-eyed pea (yardlong variety)
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Look for dried yardlong bean seeds at Asian grocery stores or well-stocked
+      international markets. Black-eyed peas or other dried cowpeas can
+      substitute in most recipes.
+ja-JP:
+  name: ジュウロクササゲ、完熟種子、生（乾燥）
+  aliases:
+    - 十六ささげの豆
+    - ジュウロクササゲの種子
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - アジア系食材店や輸入食品店の乾物コーナーで取り扱いがある場合があります。入手困難な場合は、ささげ豆や黒目豆で代用できます。
+zh-CN:
+  name: 豇豆（长豆角），成熟种子，生
+  aliases:
+    - 干豇豆
+    - 豆角干籽
+    - 长豆角种子
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干豇豆在超市粮油干货区或杂粮区通常有售。也可用红豆或普通豇豆代替。

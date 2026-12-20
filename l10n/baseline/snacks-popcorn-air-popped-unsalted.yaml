@@ -1,0 +1,41 @@
+fdc_id: 170246
+slug: snacks-popcorn-air-popped-unsalted
+description: Snacks, popcorn, air-popped (Unsalted)
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - air-popped popcorn
+    - unsalted popcorn
+    - plain popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle; look for bags labeled 'air-popped' or 'lightly
+      salted' — unsalted varieties may be less common but are available at most
+      large supermarkets.
+    - Plain popcorn kernels are widely available if you prefer to air-pop at
+      home.
+ja-JP:
+  name: スナック、ポップコーン、エアポップ（無塩）
+  aliases:
+    - ポップコーン
+    - 無塩ポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで購入できます。無塩タイプは輸入食品店や大型スーパーで見つかりやすいです。
+    - 自宅でコーン粒をエアポッパーで作ることもできます。
+zh-CN:
+  name: 零食，爆米花，热风爆制（无盐）
+  aliases:
+    - 无盐爆米花
+    - 气爆爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 可在超市零食区找到，无盐款式在大型超市或进口食品店更易购得。
+    - 也可购买玉米粒自行用热风爆米花机制作。

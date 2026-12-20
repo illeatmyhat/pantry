@@ -1,0 +1,36 @@
+fdc_id: 167654
+slug: smelt-dried-alaska-native
+description: Smelt, dried (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - dried smelt
+  errand: null
+  notes:
+    - This is a traditional Alaska Native subsistence food, typically dried at
+      home rather than sold at retail.
+    - Fresh or frozen smelt may be found at some fishmongers; dried smelt would
+      require an Asian market or online order.
+ja-JP:
+  name: ワカサギ類（シシャモ等）、乾燥（アラスカ先住民の食品）
+  aliases:
+    - 干しシシャモ
+    - ワカサギの干物
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - アラスカ先住民の伝統的な保存食で、本来は自家製の干物です。
+    - 日本では類似の干しシシャモやワカサギの干物が鮮魚店や乾物コーナーで入手できます。
+zh-CN:
+  name: 胡瓜鱼（多春鱼类），干制（阿拉斯加原住民食品）
+  aliases:
+    - 鱼干
+    - 干胡瓜鱼
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 这是阿拉斯加原住民的传统自制干鱼，零售较少见。
+    - 可在干货区或水产店寻找类似的多春鱼干替代。

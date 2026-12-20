@@ -1,0 +1,37 @@
+fdc_id: 171595
+slug: sauce-tomato-chili-sauce-bottled-with-salt
+description: Sauce, tomato chili sauce, bottled, with salt
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chili sauce
+    - tomato chili sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near ketchup and other bottled condiments in most supermarkets.
+    - Works as a substitute for ketchup in recipes that need a little more spice.
+ja-JP:
+  name: ソース、トマトチリソース、瓶入り、食塩添加
+  aliases:
+    - チリソース
+    - トマトチリソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのケチャップ・ソース売り場に置いてあることが多いです。
+    - ハインツなどのチリソースが代表的な商品です。
+zh-CN:
+  name: 酱料，番茄辣椒酱，瓶装，含盐
+  aliases:
+    - 番茄辣椒酱
+    - 茄汁辣酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常陈列在超市调味品区，与番茄酱等瓶装酱料放在一起。
+    - 可在一定程度上代替番茄酱使用，风味更辣。

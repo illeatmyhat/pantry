@@ -1,0 +1,32 @@
+fdc_id: 169663
+slug: candies-mars-snackfood-us-snickers-cruncher
+description: Candies, MARS SNACKFOOD US, SNICKERS CRUNCHER
+category: Sweets
+brand: SNICKERS
+en-US:
+  aliases:
+    - Snickers Cruncher bar
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - A discontinued Snickers variety; if unavailable, any standard Snickers bar
+      is the closest substitute.
+ja-JP:
+  name: キャンディ、マース・スナックフード US、スニッカーズ・クランチャー
+  aliases:
+    - スニッカーズ クランチャー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本では販売終了の海外限定品で、通常のスニッカーズなら大型スーパーや輸入食品店で入手可能。
+zh-CN:
+  name: 糖果，玛氏休闲食品（美国），士力架脆脆（SNICKERS CRUNCHER）
+  aliases:
+    - 士力架脆脆
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 这是已停产的美国限定品种，普通士力架巧克力棒在超市即可买到，是最接近的替代。

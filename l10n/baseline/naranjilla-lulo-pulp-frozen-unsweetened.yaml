@@ -1,0 +1,40 @@
+fdc_id: 167790
+slug: naranjilla-lulo-pulp-frozen-unsweetened
+description: Naranjilla (lulo) pulp, frozen, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - lulo pulp
+    - naranjilla pulp
+    - frozen lulo
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - Look for it in Latin American grocery stores in the frozen fruit pulp
+      section, often sold in plastic pouches.
+    - No close substitute exists, but passion fruit pulp can approximate the
+      tart citrus-like flavor.
+ja-JP:
+  name: ナランヒージャ（ルロ）果肉、冷凍、無糖
+  aliases:
+    - ルロ果肉
+    - ナランヒージャ果肉
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 中南米食材を扱う輸入食品店またはオンラインショップでまれに入手可能です。
+    - 代替品としてパッションフルーツの果肉が近い酸味を持ちます。
+zh-CN:
+  name: 纳兰希拉（卢洛）果肉，冷冻，无糖
+  aliases:
+    - 卢洛果肉
+    - 纳兰希拉果肉
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内超市几乎无售，可通过跨境电商或进口食品专卖店购买。
+    - 风味近似百香果，无法获得时可用百香果果肉代替。

@@ -1,0 +1,39 @@
+fdc_id: 172797
+slug: rolls-hamburger-or-hotdog-mixed-grain
+description: Rolls, hamburger or hotdog, mixed-grain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - mixed-grain burger buns
+    - multigrain hot dog buns
+    - whole grain hamburger rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle alongside standard white and wheat buns.
+    - If unavailable, whole wheat or seeded buns make a reasonable substitute.
+ja-JP:
+  name: ロールパン、ハンバーガーまたはホットドッグ用、雑穀・ミックスグレイン
+  aliases:
+    - マルチグレインバンズ
+    - 雑穀ハンバーガーバンズ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーのベーカリーコーナーで取り扱いがある場合があります。
+    - 見つからない場合は全粒粉のロールパンで代用できます。
+zh-CN:
+  name: 面包卷，汉堡或热狗用，杂粮型
+  aliases:
+    - 杂粮汉堡包
+    - 杂粮热狗面包
+    - 多谷物汉堡胚
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的面包区可以找到，通常与普通汉堡胚摆放在一起。
+    - 如不易找到，可用全麦汉堡胚代替。

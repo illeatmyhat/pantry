@@ -1,0 +1,35 @@
+fdc_id: 172199
+slug: yogurt-greek-2-percent-fat-mango-chobani
+description: Yogurt, Greek, 2% fat, mango, CHOBANI
+category: Dairy and Egg Products
+brand: CHOBANI
+en-US:
+  aliases:
+    - Greek yogurt
+    - mango Greek yogurt
+    - low-fat Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated yogurt case near other Greek yogurts.
+ja-JP:
+  name: ヨーグルト、ギリシャヨーグルト、脂肪分2%、マンゴー、CHOBANI
+  aliases:
+    - ギリシャヨーグルト
+    - マンゴーヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 冷蔵のヨーグルト売り場にあります。
+zh-CN:
+  name: 酸奶，希腊酸奶，2%脂肪，芒果味，CHOBANI
+  aliases:
+    - 希腊酸奶
+    - 芒果希腊酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在冷藏酸奶区可找到。

@@ -1,0 +1,38 @@
+fdc_id: 174604
+slug: sausage-italian-turkey-smoked
+description: Sausage, Italian, turkey, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - smoked turkey Italian sausage
+    - turkey Italian sausage
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found with other fresh and smoked sausages in the meat case.
+    - If unavailable, regular turkey sausage or smoked chicken sausage works as
+      a substitute.
+ja-JP:
+  name: ソーセージ、イタリアン、七面鳥、スモーク
+  aliases:
+    - ターキーソーセージ
+    - スモークターキーソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 七面鳥のソーセージは輸入食材店や大型スーパーの一部でしか扱っていないことが多い。
+    - 入手できない場合はチキンや豚のスモークソーセージで代用できる。
+zh-CN:
+  name: 香肠，意大利风味，火鸡肉，烟熏
+  aliases:
+    - 火鸡肠
+    - 烟熏火鸡香肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 火鸡肉香肠在普通超市少见，多见于进口超市或精品超市的冷藏区。
+    - 买不到时可用烟熏鸡肉肠或猪肉肠代替。

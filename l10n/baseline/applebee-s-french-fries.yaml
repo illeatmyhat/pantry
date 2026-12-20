@@ -1,0 +1,28 @@
+fdc_id: 169009
+slug: applebee-s-french-fries
+description: APPLEBEE'S, french fries
+category: Restaurant Foods
+brand: APPLEBEE'S
+en-US:
+  aliases:
+    - fries
+    - french fries
+  errand: null
+  notes:
+    - This is a restaurant menu item from Applebee's, not a retail product.
+ja-JP:
+  name: アップルビーズ、フライドポテト
+  aliases:
+    - フライドポテト
+    - ポテトフライ
+  errand: null
+  notes:
+    - アップルビーズの店舗で提供されるメニューで、小売販売はされていません。
+zh-CN:
+  name: Applebee's（餐厅），炸薯条
+  aliases:
+    - 薯条
+    - 炸薯条
+  errand: null
+  notes:
+    - 这是Applebee's餐厅的菜单食品，并非零售商品。

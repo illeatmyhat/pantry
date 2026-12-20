@@ -1,0 +1,40 @@
+fdc_id: 170553
+slug: seeds-breadnut-tree-seeds-dried
+description: Seeds, breadnut tree seeds, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - breadnut seeds
+    - ramon seeds
+    - Maya nut
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - Rarely found in US stores; look online from specialty importers or Latin
+      American grocers.
+    - Sometimes sold as a coffee substitute or superfood powder as well as whole
+      dried seeds.
+ja-JP:
+  name: 種子、パンノキ（ブレッドナッツ）の種、乾燥
+  aliases:
+    - ラモンシード
+    - マヤナッツ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本国内での流通はほぼなく、オンラインの輸入食材店から入手するのが現実的です。
+    - スーパーフードとして粉末状のものが購入できる場合もあります。
+zh-CN:
+  name: 种子、面包坚果树种子、干燥
+  aliases:
+    - 拉蒙籽
+    - 玛雅坚果
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 国内超市极少有售，建议通过跨境电商平台购买。
+    - 有时以超级食物粉末形式出售，可作为咖啡替代品。

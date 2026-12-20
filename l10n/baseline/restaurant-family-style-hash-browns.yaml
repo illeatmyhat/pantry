@@ -1,0 +1,29 @@
+fdc_id: 169848
+slug: restaurant-family-style-hash-browns
+description: Restaurant, family style, hash browns
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - hash browns
+    - restaurant hash browns
+  errand: null
+  notes:
+    - This is a restaurant menu item. For home, buy refrigerated or frozen
+      shredded potatoes in the frozen or produce section.
+ja-JP:
+  name: レストラン、ファミリースタイル、ハッシュブラウン
+  aliases:
+    - ハッシュブラウン
+    - ハッシュドポテト
+  errand: null
+  notes:
+    - これはレストランのメニュー品です。家庭で作る場合は冷凍のハッシュドポテトが冷凍食品コーナーにあります。
+zh-CN:
+  name: 餐厅，家庭式，薯饼
+  aliases:
+    - 薯饼
+    - 土豆饼
+  errand: null
+  notes:
+    - 这是餐厅菜品。在家制作可购买冷冻薯饼，位于冷冻食品区。

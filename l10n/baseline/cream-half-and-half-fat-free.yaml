@@ -1,0 +1,38 @@
+fdc_id: 172212
+slug: cream-half-and-half-fat-free
+description: Cream, half and half, fat free
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free half and half
+    - nonfat half and half
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Look for it near regular half and half and coffee creamers in the dairy
+      case.
+    - It uses skim milk and thickeners to mimic the texture of traditional half
+      and half.
+ja-JP:
+  name: クリーム、ハーフ＆ハーフ、無脂肪
+  aliases:
+    - 無脂肪ハーフ＆ハーフ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコーヒークリーマーコーナーで見かけることがあります。
+    - 生クリームや低脂肪牛乳で代用が可能です。
+zh-CN:
+  name: 奶油，半脂奶油（half and half），无脂肪
+  aliases:
+    - 无脂半乳脂
+    - 脱脂半奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 一般大型超市较少见，可在进口超市或会员店的乳品区寻找。
+    - 可用脱脂牛奶加少量淡奶油混合代替。

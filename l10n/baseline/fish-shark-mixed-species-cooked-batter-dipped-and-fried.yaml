@@ -1,0 +1,39 @@
+fdc_id: 175143
+slug: fish-shark-mixed-species-cooked-batter-dipped-and-fried
+description: Fish, shark, mixed species, cooked, batter-dipped and fried
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - fried shark
+    - battered shark
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh or frozen shark steaks are sold at well-stocked seafood counters or
+      fish markets; you bread and fry them yourself.
+    - Substitute any firm white fish like swordfish or mahi-mahi if shark is
+      unavailable.
+ja-JP:
+  name: 魚、サメ、混合種、調理済み、衣付けして揚げたもの
+  aliases:
+    - サメの唐揚げ
+    - フライ用サメ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生または冷凍のサメの切り身は専門の鮮魚店で扱われることが多く、自分で衣を付けて揚げます。
+    - 入手できない場合はメカジキなど身の締まった白身魚で代用できます。
+zh-CN:
+  name: 鱼，鲨鱼，混合种类，熟，裹糊油炸
+  aliases:
+    - 炸鲨鱼
+    - 鲨鱼排
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜或冷冻鲨鱼肉一般在大型水产市场或海鲜专柜才有，需自行裹糊油炸。
+    - 买不到时可用旗鱼等肉质紧实的白肉鱼替代。

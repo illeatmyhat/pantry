@@ -1,0 +1,40 @@
+fdc_id: 175186
+slug: beans-black-turtle-mature-seeds-raw
+description: Beans, black turtle, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - black turtle beans
+    - black beans
+    - dried black beans
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dried beans and rice aisle, often in bags or bulk bins.
+    - Canned black beans are a quick substitute if you don't want to soak and
+      cook dried beans.
+ja-JP:
+  name: インゲンマメ、ブラックタートル（黒インゲン）、完熟種子、乾燥（生）
+  aliases:
+    - 黒インゲン豆
+    - ブラックビーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで購入できます。
+    - 国内のスーパーでは見かけにくいため、ネット通販も便利です。
+zh-CN:
+  name: 黑乌龟豆（黑豆），成熟种子，生
+  aliases:
+    - 黑豆
+    - 黑芸豆
+    - 墨西哥黑豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市的杂粮/干豆区通常有售，也可在电商平台购买。
+    - 注意与中国本土黑豆（黑大豆）区分，两者品种不同。

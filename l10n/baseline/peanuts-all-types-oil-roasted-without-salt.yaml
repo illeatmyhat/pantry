@@ -1,0 +1,40 @@
+fdc_id: 175258
+slug: peanuts-all-types-oil-roasted-without-salt
+description: Peanuts, all types, oil-roasted, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - oil-roasted peanuts
+    - roasted peanuts
+    - cocktail peanuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other nuts and trail mixes.
+    - Dry-roasted peanuts are a widely available unsalted substitute.
+ja-JP:
+  name: ピーナッツ、全種類、油で炒り、無塩
+  aliases:
+    - ピーナッツ
+    - 落花生（油炒り）
+    - 素焼きピーナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・おつまみコーナーで販売されています。
+    - 無塩の素焼きピーナッツで代用できます。
+zh-CN:
+  name: 花生，所有品种，油炒，无盐
+  aliases:
+    - 油炸花生
+    - 炒花生
+    - 原味花生
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果货架上即可找到。
+    - 可用无盐干炒花生代替。

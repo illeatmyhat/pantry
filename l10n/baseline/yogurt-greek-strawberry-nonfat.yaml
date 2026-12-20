@@ -1,0 +1,40 @@
+fdc_id: 170901
+slug: yogurt-greek-strawberry-nonfat
+description: Yogurt, Greek, strawberry, nonfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Greek yogurt strawberry
+    - nonfat Greek yogurt
+    - strawberry Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the yogurt section of the dairy aisle, usually grouped with
+      other Greek-style yogurts.
+    - Available in single-serve cups and larger multi-serving containers.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、ストロベリー、無脂肪
+  aliases:
+    - ギリシャヨーグルト ストロベリー
+    - 無脂肪ギリシャヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのヨーグルトコーナーで見つかります。
+    - 輸入品コーナーや大型スーパーでも取り扱いが増えています。
+zh-CN:
+  name: 酸奶，希腊式，草莓味，脱脂
+  aliases:
+    - 希腊酸奶草莓味
+    - 脱脂希腊酸奶
+    - 草莓希腊酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的酸奶货架上可以找到。
+    - 进口超市或大型连锁超市选择更多。

@@ -1,0 +1,37 @@
+fdc_id: 168446
+slug: potato-flour
+description: Potato flour
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - potato flour
+    - potato starch flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle, often near gluten-free flours. Not the same as
+      potato starch — potato flour retains the potato's fiber and flavor.
+ja-JP:
+  name: ポテトフラワー（ジャガイモ粉）
+  aliases:
+    - ポテトフラワー
+    - じゃがいも粉
+    - ポテト粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーに置かれていることが多いです。片栗粉（ポテトスターチ）とは異なり、食物繊維や風味が残っています。
+zh-CN:
+  name: 土豆粉（马铃薯粉）
+  aliases:
+    - 土豆粉
+    - 马铃薯粉
+    - 薯粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市粮油区或烘焙原料区可以找到。与土豆淀粉（生粉）不同，土豆粉保留了纤维和风味，不可直接替换使用。

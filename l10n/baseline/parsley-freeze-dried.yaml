@@ -1,0 +1,37 @@
+fdc_id: 170486
+slug: parsley-freeze-dried
+description: Parsley, freeze-dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dried parsley
+    - freeze-dried parsley
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle alongside other dried herbs.
+    - Fresh parsley can substitute; use about three times as much.
+ja-JP:
+  name: パセリ、フリーズドライ
+  aliases:
+    - 乾燥パセリ
+    - フリーズドライパセリ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイス・乾燥ハーブのコーナーで販売されています。
+    - 生パセリで代用する場合は約3倍量を目安にしてください。
+zh-CN:
+  name: 欧芹，冻干
+  aliases:
+    - 冻干欧芹
+    - 干欧芹
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在调味品或香料货架上可以找到。
+    - 可用新鲜欧芹代替，用量约为冻干品的3倍。

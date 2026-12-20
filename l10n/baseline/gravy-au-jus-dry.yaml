@@ -1,0 +1,40 @@
+fdc_id: 171169
+slug: gravy-au-jus-dry
+description: Gravy, au jus, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - au jus mix
+    - au jus gravy mix
+    - dry au jus mix
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Usually found in the gravy and sauce packet aisle near bouillon and soup
+      mixes.
+    - Can substitute with beef broth or a homemade reduction if the packet is
+      unavailable.
+ja-JP:
+  name: グレービー、オジュー（au jus）、ドライ（粉末）
+  aliases:
+    - オージュのもと
+    - 粉末オージュソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがある場合があります。
+    - 代替品としてビーフブロスや市販のデミグラスソースが使えます。
+zh-CN:
+  name: 肉汁酱，原汁风味（au jus），干粉状
+  aliases:
+    - 原汁酱料包
+    - au jus调味粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可以找到。
+    - 可用牛肉清汤或自制肉汁代替。

@@ -1,0 +1,37 @@
+fdc_id: 171487
+slug: turkey-all-classes-liver-cooked-simmered
+description: Turkey, all classes, liver, cooked, simmered
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey liver
+    - turkey livers
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Hard to find at ordinary supermarkets; ask a butcher or check whole-turkey
+      giblet packs.
+    - Chicken liver is an easy and common substitute.
+ja-JP:
+  name: 七面鳥、全等級、レバー、加熱、煮込み
+  aliases:
+    - ターキーレバー
+    - 七面鳥のレバー
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 日本では七面鳥のレバーはほぼ流通しておらず、入手は通販に頼ることになります。
+    - 代用には鶏レバーが手軽です。
+zh-CN:
+  name: 火鸡，所有类别，肝，煮熟，炖
+  aliases:
+    - 火鸡肝
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内火鸡肝很少零售，多需网购或进口渠道购买。
+    - 可用更易买到的鸡肝替代。

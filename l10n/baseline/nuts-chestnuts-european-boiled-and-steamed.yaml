@@ -1,0 +1,43 @@
+fdc_id: 170168
+slug: nuts-chestnuts-european-boiled-and-steamed
+description: Nuts, chestnuts, european, boiled and steamed
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - boiled chestnuts
+    - steamed chestnuts
+    - cooked chestnuts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh chestnuts are sold in the produce section, especially in fall and
+      winter; pre-cooked vacuum-packed chestnuts can be found in the
+      international or snacks aisle.
+    - Jarred or vacuum-packed cooked chestnuts are a convenient substitute for
+      home-boiled ones.
+ja-JP:
+  name: ナッツ類、クリ、ヨーロッパ産、茹でおよび蒸し
+  aliases:
+    - むき栗
+    - 蒸し栗
+    - 茹で栗
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 秋冬シーズンには生栗が青果コーナーに並びます。通年はレトルトや真空パックの栗が製菓材料コーナーや乾物コーナーで入手できます。
+    - 甘栗や天津甘栗は代替品として手軽に利用できます。
+zh-CN:
+  name: 坚果，栗子，欧洲栗，水煮及蒸制
+  aliases:
+    - 熟栗子
+    - 煮栗子
+    - 板栗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 秋冬季节新鲜板栗在蔬菜区有售，真空包装的熟板栗则常见于零食区或干货区。
+    - 国产板栗与欧洲栗风味相近，可互相替代。

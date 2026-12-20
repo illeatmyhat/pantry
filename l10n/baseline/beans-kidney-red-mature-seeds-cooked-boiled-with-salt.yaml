@@ -1,0 +1,42 @@
+fdc_id: 175242
+slug: beans-kidney-red-mature-seeds-cooked-boiled-with-salt
+description: Beans, kidney, red, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - red kidney beans
+    - cooked kidney beans
+    - kidney beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Canned cooked kidney beans are sold in the canned goods aisle; dried
+      kidney beans are in the dry goods or pasta/rice aisle.
+    - Canned versions are pre-salted; check the label if you need to control
+      sodium.
+ja-JP:
+  name: インゲン豆、キドニー、赤、完熟種、調理済み、ゆで、塩味
+  aliases:
+    - レッドキドニービーンズ
+    - 赤いんげん豆
+    - キドニービーンズ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで「レッドキドニービーンズ」として販売されていることが多いです。
+    - 乾燥豆は乾物コーナーでも入手可能です。
+zh-CN:
+  name: 菜豆，红腰豆，成熟豆粒，熟制，水煮，加盐
+  aliases:
+    - 红腰豆
+    - 红芸豆
+    - 熟腰豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 超市罐头区通常有熟制红腰豆罐头，干货区也可买到干燥红腰豆。
+    - 购买罐头时注意含盐量，需控钠者可选无盐款或自行用干豆烹煮。

@@ -1,0 +1,37 @@
+fdc_id: 172803
+slug: leavening-agents-baking-powder-double-acting-sodium-aluminum-sulfate
+description: Leavening agents, baking powder, double-acting, sodium aluminum sulfate
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - baking powder
+    - double-acting baking powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle alongside baking soda and flour. Most
+      commercial baking powders sold in the US are double-acting and contain
+      sodium aluminum sulfate (SAS).
+ja-JP:
+  name: 膨張剤、ベーキングパウダー、ダブルアクティング（二段階反応型）、硫酸アルミニウムナトリウム含有
+  aliases:
+    - ベーキングパウダー
+    - ふくらし粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーで販売されています。日本市場のベーキングパウダーはアルミニウムフリー品が多いため、同等の膨張力を確認してからお使いください。
+zh-CN:
+  name: 膨松剂、泡打粉、双效型、硫酸铝钠
+  aliases:
+    - 泡打粉
+    - 发酵粉
+    - 双效泡打粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 在超市烘焙原料区可以找到。国内市场部分产品为无铝配方，购买时请注意成分标注是否含硫酸铝钠。

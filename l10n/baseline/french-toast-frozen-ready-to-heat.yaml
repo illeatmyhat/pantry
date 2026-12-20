@@ -1,0 +1,36 @@
+fdc_id: 172763
+slug: french-toast-frozen-ready-to-heat
+description: French toast, frozen, ready-to-heat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen French toast
+    - ready-to-heat French toast
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast aisle alongside waffles and pancakes.
+    - Can substitute homemade French toast made from bread, eggs, and milk.
+ja-JP:
+  name: フレンチトースト、冷凍、加熱調理済み
+  aliases:
+    - 冷凍フレンチトースト
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの会員制スーパーの冷凍食品コーナーで見つかることがあります。
+    - 国内では冷凍フレンチトーストの流通は限られており、自家製か専門店での購入が一般的です。
+zh-CN:
+  name: 法式吐司，冷冻，即热型
+  aliases:
+    - 冷冻法式吐司
+    - 速食法式土司
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内普通超市较少见，可在进口超市或山姆会员店的冷冻食品区找到。
+    - 也可自制：将面包浸入蛋液后煎制即可。

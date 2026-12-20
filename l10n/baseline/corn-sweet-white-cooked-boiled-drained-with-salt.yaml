@@ -1,0 +1,40 @@
+fdc_id: 168540
+slug: corn-sweet-white-cooked-boiled-drained-with-salt
+description: Corn, sweet, white, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - white sweet corn
+    - boiled corn on the cob
+    - white corn
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh white sweet corn is seasonal; look in the produce section during
+      summer months.
+    - Frozen or canned white sweet corn is available year-round in the frozen or
+      canned aisles.
+ja-JP:
+  name: コーン（スイートコーン）、白、調理済み、茹で、水切り済み、塩使用
+  aliases:
+    - 白いとうもろこし
+    - ホワイトコーン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の白いスイートコーンは夏季に青果コーナーで販売されます。
+    - 冷凍や缶詰のホワイトコーンはスーパーで通年入手可能です。
+zh-CN:
+  name: 玉米，甜，白色，熟制，水煮，沥干，加盐
+  aliases:
+    - 白糯玉米
+    - 白甜玉米
+    - 水煮玉米
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜白甜玉米在夏秋季节蔬菜区有售，非当季可在冷冻或罐头区找到替代品。

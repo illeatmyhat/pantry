@@ -1,0 +1,37 @@
+fdc_id: 174948
+slug: cookies-brownies-dry-mix-regular
+description: Cookies, brownies, dry mix, regular
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - brownie mix
+    - boxed brownie mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside cake mixes and other dry baking mixes.
+    - Just add eggs, oil, and water per package directions.
+ja-JP:
+  name: クッキー・ブラウニー、ドライミックス、レギュラータイプ
+  aliases:
+    - ブラウニーミックス
+    - ブラウニーの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 国内の製菓材料店でも類似品が見つかることがあります。
+zh-CN:
+  name: 饼干/布朗尼预拌粉，普通型
+  aliases:
+    - 布朗尼粉
+    - 布朗尼预拌粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在大型超市的烘焙原料区可以找到，部分进口超市也有售。
+    - 可用于制作布朗尼蛋糕，只需按说明加入鸡蛋、油和水即可。

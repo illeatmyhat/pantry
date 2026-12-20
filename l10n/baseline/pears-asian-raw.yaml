@@ -1,0 +1,41 @@
+fdc_id: 168177
+slug: pears-asian-raw
+description: Pears, asian, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - Asian pear
+    - apple pear
+    - nashi pear
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available in most supermarkets, especially in autumn; also common at Asian
+      grocery stores year-round.
+    - Sometimes labeled 'apple pear' due to their round, apple-like shape.
+ja-JP:
+  name: 洋梨（アジア梨）、生
+  aliases:
+    - 梨
+    - 和梨
+    - ナシ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果売り場で秋を中心に販売されています。
+    - 幸水・豊水・二十世紀梨など品種により食感や甘みが異なります。
+zh-CN:
+  name: 亚洲梨（沙梨），生
+  aliases:
+    - 梨
+    - 沙梨
+    - 脆梨
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 各大超市水果区均有销售，秋季为主要上市季节。
+    - 常见品种有雪花梨、砀山梨、鸭梨等，可按需选择。

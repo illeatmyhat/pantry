@@ -1,0 +1,40 @@
+fdc_id: 173257
+slug: mckee-baking-little-debbie-nutty-bars-wafers-with-peanut-butter-chocolate-covered
+description: Mckee Baking, Little Debbie Nutty Bars, Wafers with Peanut Butter,
+  Chocolate Covered
+category: Baked Products
+brand: Little Debbie
+en-US:
+  aliases:
+    - Nutty Bars
+    - Nutty Buddy bars
+    - peanut butter wafer bars
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack cake aisle alongside other Little Debbie products.
+    - Sold in multi-pack boxes; individual twin-packs are common at convenience
+      stores.
+ja-JP:
+  name: マッキー・ベーキング、リトル・デビー ナッティ・バーズ、ウエハース・ウィズ・ピーナッツバター、チョコレートコーティング
+  aliases:
+    - ナッティバーズ
+    - ピーナッツバターウエハースチョコ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子を扱うスーパーや輸入食品店で見つかることがあります。
+    - オンライン通販でも入手可能です。
+zh-CN:
+  name: 麦基烘焙，小黛比坚果棒，花生酱威化饼干，巧克力涂层
+  aliases:
+    - 小黛比坚果棒
+    - 花生酱巧克力威化棒
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或山姆会员店的进口零食区找到。
+    - 也可通过跨境电商平台购买。

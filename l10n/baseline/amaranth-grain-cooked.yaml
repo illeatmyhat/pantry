@@ -1,0 +1,41 @@
+fdc_id: 170683
+slug: amaranth-grain-cooked
+description: Amaranth grain, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - cooked amaranth
+    - amaranth porridge
+    - amaranth grain
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Find dry amaranth grain in the natural foods or cereal aisle of most
+      supermarkets; cook at home like quinoa.
+    - Bob's Red Mill and similar brands are widely available; bulk bins at
+      natural food stores are another option.
+ja-JP:
+  name: アマランス穀粒、調理済み
+  aliases:
+    - アマランサス
+    - アマランス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食品店で乾燥アマランサスを購入し、自宅で調理します。
+    - キヌアで代用することもできます。
+zh-CN:
+  name: 苋菜籽（籽粒苋），熟制
+  aliases:
+    - 苋菜籽
+    - 苋籽
+    - 籽粒苋
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 干燥苋菜籽在进口超市或有机食品店的粮油区可以找到，按照类似藜麦的方式煮熟食用。
+    - 藜麦可作为替代品。

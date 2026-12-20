@@ -1,0 +1,38 @@
+fdc_id: 171328
+slug: spices-oregano-dried
+description: Spices, oregano, dried
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - dried oregano
+    - oregano
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle, sold as whole dried leaves or ground.
+    - Fresh oregano is available in the produce section if you need a substitute.
+ja-JP:
+  name: スパイス、オレガノ、乾燥
+  aliases:
+    - ドライオレガノ
+    - 乾燥オレガノ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイス・調味料コーナーで購入できます。
+    - 生のオレガノはハーブコーナーや輸入食材店で見つかることがあります。
+zh-CN:
+  name: 香料，牛至，干燥
+  aliases:
+    - 干牛至
+    - 牛至叶
+    - 披萨草
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的香料或调味品区可以找到。
+    - 也可在进口超市或网购平台购买。

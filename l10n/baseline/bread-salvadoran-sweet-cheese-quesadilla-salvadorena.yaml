@@ -1,0 +1,39 @@
+fdc_id: 167526
+slug: bread-salvadoran-sweet-cheese-quesadilla-salvadorena
+description: Bread, salvadoran sweet cheese (quesadilla salvadorena)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - quesadilla salvadoreña
+    - Salvadoran cheese bread
+    - sweet cheese cake
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - Look for this at Latin American bakeries (panaderías) or Salvadoran
+      restaurants and specialty markets.
+    - It is a dense, sweet rice-flour pound cake with cheese — not a
+      tortilla-based quesadilla.
+ja-JP:
+  name: パン、エルサルバドル風スイートチーズ（ケサディージャ・サルバドレーニャ）
+  aliases:
+    - ケサディージャ・サルバドレーニャ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の輸入食材店やラテン系コミュニティのパン屋で見つかることがあります。
+    - チーズ入りの甘い米粉ケーキで、メキシコのケサディーヤとは異なります。
+zh-CN:
+  name: 面包，萨尔瓦多甜奶酪糕（Quesadilla Salvadoreña）
+  aliases:
+    - 萨尔瓦多奶酪甜糕
+    - 萨尔瓦多芝士蛋糕
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在拉丁美洲食品专卖店或进口超市的烘焙区找到，也可在部分网购平台购得。
+    - 这是一种以米粉和奶酪制成的甜糕点，与墨西哥卡萨迪亚饼不同。

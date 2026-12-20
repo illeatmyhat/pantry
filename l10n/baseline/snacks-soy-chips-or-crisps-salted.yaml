@@ -1,0 +1,41 @@
+fdc_id: 173140
+slug: snacks-soy-chips-or-crisps-salted
+description: Snacks, soy chips or crisps, salted
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - soy chips
+    - soy crisps
+    - roasted soy snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snacks or natural foods aisle alongside other chip
+      alternatives.
+    - Rice cakes or lentil crisps can substitute if unavailable.
+ja-JP:
+  name: スナック、大豆チップスまたはクリスプ、塩味
+  aliases:
+    - ソイチップス
+    - 大豆クリスプ
+    - 大豆スナック
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食品店で見つかることが多いです。
+    - 国産の大豆せんべいが代替品として使えます。
+zh-CN:
+  name: 零食，大豆薯片或脆片，加盐
+  aliases:
+    - 大豆薯片
+    - 豆片
+    - 豆脆
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或健康食品区可以找到。
+    - 也可以用豌豆脆或其他豆类零食代替。

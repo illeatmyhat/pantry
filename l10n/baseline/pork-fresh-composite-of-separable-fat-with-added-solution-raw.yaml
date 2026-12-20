@@ -1,0 +1,35 @@
+fdc_id: 169179
+slug: pork-fresh-composite-of-separable-fat-with-added-solution-raw
+description: Pork, fresh, composite of separable fat, with added solution, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork fat
+    - pork fatback
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask a butcher for trimmed pork fat or fatback; it is rarely packaged on
+      supermarket shelves.
+ja-JP:
+  name: 豚肉、生鮮、分離脂肪の混合物、加水処理済み、生
+  aliases:
+    - 豚脂
+    - 背脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店で背脂やラードの脂身を分けてもらうのが確実。スーパーではあまり並ばない。
+zh-CN:
+  name: 猪肉，鲜，可分离脂肪混合物，加注盐水，生
+  aliases:
+    - 猪肥膘
+    - 猪板油
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在肉摊或猪肉档口购买肥膘或板油，普通超市货架较少见。

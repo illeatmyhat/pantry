@@ -1,0 +1,36 @@
+fdc_id: 169885
+slug: beans-liquid-from-stewed-kidney-beans
+description: Beans, liquid from stewed kidney beans
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - kidney bean liquid
+    - bean broth
+    - kidney bean cooking liquid
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in canned kidney beans — simply reserve the liquid after opening or
+      cooking. It can also be saved after stewing dried kidney beans at home.
+ja-JP:
+  name: インゲン豆、煮込んだキドニービーンズの煮汁
+  aliases:
+    - キドニービーンズの煮汁
+    - 豆の煮汁
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰のキドニービーンズを開けた際の液体、またはインゲン豆を煮た際の煮汁です。単体での販売はなく、缶詰から取り出してご利用ください。
+zh-CN:
+  name: 豆类，炖红腰豆的汁液
+  aliases:
+    - 红腰豆汤汁
+    - 腰豆煮汁
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可从罐装红腰豆中直接取用汤汁，也可在家自行炖煮干红腰豆后保留汤汁，超市罐头区有售红腰豆罐头。

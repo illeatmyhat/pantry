@@ -1,0 +1,37 @@
+fdc_id: 169867
+slug: oil-corn-and-canola
+description: Oil, corn and canola
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - corn and canola oil blend
+    - vegetable oil blend
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found on the cooking oil shelf near other vegetable oils.
+    - Can substitute straight corn oil or canola oil in most recipes.
+ja-JP:
+  name: 油、コーン・キャノーラ混合
+  aliases:
+    - コーン・キャノーラブレンド油
+    - ブレンド植物油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油売り場でサラダ油や植物油のそばに置かれています。
+    - コーン油またはキャノーラ油単体で代用できます。
+zh-CN:
+  name: 油，玉米油与菜籽油混合
+  aliases:
+    - 玉米菜籽调和油
+    - 调和食用油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 可在超市食用油货架找到，常与其他调和油摆放在一起。
+    - 可用纯玉米油或纯菜籽油代替。

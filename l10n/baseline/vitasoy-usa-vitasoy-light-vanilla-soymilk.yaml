@@ -1,0 +1,38 @@
+fdc_id: 175214
+slug: vitasoy-usa-vitasoy-light-vanilla-soymilk
+description: Vitasoy USA, Vitasoy Light Vanilla Soymilk
+category: Legumes and Legume Products
+brand: Vitasoy
+en-US:
+  aliases:
+    - vanilla soy milk
+    - light vanilla soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy or plant-based milk section of most
+      supermarkets.
+    - Look for it near other soy and alternative milks.
+ja-JP:
+  name: ビタソイUSA、ビタソイ ライト バニラ 豆乳
+  aliases:
+    - バニラ豆乳
+    - 低カロリーバニラ豆乳
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオーガニックスーパーで取り扱いがある場合があります。
+    - 国内の豆乳製品で代用可能ですが、バニラフレーバーの豆乳は一部スーパーでも見つかります。
+zh-CN:
+  name: 维他奶美国版，维他奶淡味香草豆奶
+  aliases:
+    - 香草豆奶
+    - 低糖香草豆浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员制超市的植物奶区找到。
+    - 国内豆浆品牌通常无此口味，可网购进口产品作为替代。

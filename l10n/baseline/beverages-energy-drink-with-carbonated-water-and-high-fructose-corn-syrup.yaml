@@ -1,0 +1,40 @@
+fdc_id: 174821
+slug: beverages-energy-drink-with-carbonated-water-and-high-fructose-corn-syrup
+description: Beverages, Energy Drink with carbonated water and high fructose corn syrup
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - energy drink
+    - canned energy drink
+    - HFCS energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle or refrigerated cooler section of most
+      supermarkets and convenience stores.
+    - Look for cans listing high fructose corn syrup rather than cane sugar if
+      the sweetener matters to you.
+ja-JP:
+  name: 飲料、エナジードリンク（炭酸水・高果糖コーンシロップ入り）
+  aliases:
+    - エナジードリンク
+    - 栄養ドリンク（炭酸）
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナーで購入できます。
+    - 高果糖コーンシロップ使用品は輸入エナジードリンクに多く、輸入食品コーナーも確認してみてください。
+zh-CN:
+  name: 饮料，含碳酸水和高果糖玉米糖浆的能量饮料
+  aliases:
+    - 能量饮料
+    - 功能饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或便利店冷柜中均可购买。
+    - 含高果糖玉米糖浆的能量饮料多为进口品牌，也可在进口商品区或跨境电商平台购买。

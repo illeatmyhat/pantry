@@ -1,0 +1,35 @@
+fdc_id: 169333
+slug: burdock-root-cooked-boiled-drained-with-salt
+description: Burdock root, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - burdock root
+    - gobo root
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh burdock root at Asian grocery stores, typically in the produce
+      section. Canned or pre-cooked versions may also be available in the
+      international aisle.
+ja-JP:
+  name: ゴボウ、調理済み、茹で、水切り、塩味
+  aliases:
+    - ごぼう
+    - 牛蒡
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年購入できます。水煮・カット済みの真空パック品は漬物・惣菜コーナーにある場合もあります。
+zh-CN:
+  name: 牛蒡，熟，水煮，沥干，加盐
+  aliases:
+    - 牛蒡
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市蔬菜区通常有鲜牛蒡出售，部分超市也有即食水煮牛蒡的真空包装产品。

@@ -1,0 +1,42 @@
+fdc_id: 169886
+slug: chicken-meatless
+description: Chicken, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - fake chicken
+    - vegetarian chicken
+    - meatless chicken
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen or refrigerated vegetarian section; also check the
+      natural foods aisle.
+    - Common forms include nuggets, strips, and patties made from soy or wheat
+      gluten.
+ja-JP:
+  name: チキン、ミートレス（大豆・植物性）
+  aliases:
+    - 大豆ミート（チキン風）
+    - フェイクチキン
+    - 植物性チキン
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーや自然食品売り場で見つかることが多いです。
+    - 大豆ミートや小麦グルテンを原料とした製品が一般的です。
+zh-CN:
+  name: 鸡肉，无肉（植物基）
+  aliases:
+    - 素鸡
+    - 植物鸡肉
+    - 大豆蛋白鸡肉
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 通常在超市冷冻区或素食专区可以找到。
+    - 多以大豆蛋白或小麦面筋为原料制成，常见形态有鸡块、鸡条等。

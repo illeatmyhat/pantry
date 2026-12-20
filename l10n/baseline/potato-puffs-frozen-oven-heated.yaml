@@ -1,0 +1,38 @@
+fdc_id: 170048
+slug: potato-puffs-frozen-oven-heated
+description: Potato puffs, frozen, oven-heated
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tater tots
+    - potato puffs
+    - potato rounds
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato/side dish aisle alongside fries and hash browns.
+    - Tater Tots is a common brand name; many store-brand versions are widely
+      available.
+ja-JP:
+  name: ポテトパフ、冷凍、オーブン加熱済み
+  aliases:
+    - ポテトパフ
+    - 冷凍ポテトボール
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。国内では冷凍ポテトコロッケやポテトボールが代替品になります。
+zh-CN:
+  name: 土豆泡芙（马铃薯球），冷冻，烤箱加热
+  aliases:
+    - 薯球
+    - 土豆球
+    - 冷冻薯球
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市冷冻食品区可找到，通常与冷冻薯条摆放在一起。

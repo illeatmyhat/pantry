@@ -1,0 +1,28 @@
+fdc_id: 170360
+slug: fast-foods-fried-chicken-wing-meat-and-skin-and-breading
+description: Fast Foods, Fried Chicken, Wing, meat and skin and breading
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fried chicken wing
+    - chicken wing
+  errand: null
+  notes:
+    - Fast-food fried chicken is a restaurant menu item, not a retail product.
+ja-JP:
+  name: ファストフード、フライドチキン、手羽、肉・皮・衣付き
+  aliases:
+    - フライドチキン
+    - 手羽のフライドチキン
+  errand: null
+  notes:
+    - ファストフード店のフライドチキンであり、小売では購入できません。
+zh-CN:
+  name: 快餐、炸鸡、鸡翅、含肉、皮和裹粉
+  aliases:
+    - 炸鸡翅
+    - 炸鸡
+  errand: null
+  notes:
+    - 这是快餐店现做的炸鸡翅，零售商店不出售。

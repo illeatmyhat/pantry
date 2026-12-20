@@ -1,0 +1,39 @@
+fdc_id: 171855
+slug: crackers-whole-grain-sandwich-type-with-peanut-butter-filling
+description: Crackers, whole grain, sandwich-type, with peanut butter filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter sandwich crackers
+    - whole grain cracker sandwiches
+    - PB cracker snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle alongside other packaged cracker
+      sandwiches.
+    - Usually sold in multi-pack pouches or variety boxes.
+ja-JP:
+  name: クラッカー、全粒穀物、サンドイッチタイプ、ピーナッツバターフィリング入り
+  aliases:
+    - ピーナッツバタークラッカーサンド
+    - 全粒粉クラッカーサンド
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内のスナック売り場では類似品が見当たらないことが多く、オンラインでも購入可能です。
+zh-CN:
+  name: 饼干，全谷物，三明治型，花生酱夹心
+  aliases:
+    - 花生酱夹心饼干
+    - 全谷物夹心饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或饼干货架上可以找到此类产品。
+    - 部分进口超市或大型商超（如山姆会员店）品种更为丰富。

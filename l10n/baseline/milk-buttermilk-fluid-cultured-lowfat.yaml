@@ -1,0 +1,36 @@
+fdc_id: 170874
+slug: milk-buttermilk-fluid-cultured-lowfat
+description: Milk, buttermilk, fluid, cultured, lowfat
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - lowfat buttermilk
+    - cultured buttermilk
+    - 1% buttermilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near regular milk. Most supermarkets carry a 1%
+      fat cultured buttermilk.
+ja-JP:
+  name: ミルク、バターミルク、液体、培養、低脂肪
+  aliases:
+    - バターミルク
+    - 低脂肪バターミルク
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで入手できる場合があります。代替として、牛乳に少量のレモン汁または酢を加えて使用することもできます。
+zh-CN:
+  name: 牛奶、酪乳、液态、培养型、低脂
+  aliases:
+    - 低脂酪乳
+    - 脱脂白脱牛奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 在进口超市或大型会员制超市（如山姆会员店）的乳品区可能有售。如需替代，可在牛奶中加入少量柠檬汁或白醋静置片刻使用。

@@ -1,0 +1,38 @@
+fdc_id: 169960
+slug: beans-shellie-canned-solids-and-liquids
+description: Beans, shellie, canned, solids and liquids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - shellie beans
+    - shell beans
+    - canned shellie beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetable aisle; shellie beans are partially matured
+      green beans with visible seeds inside.
+    - If unavailable, canned cranberry beans or fresh shell beans are reasonable
+      substitutes.
+ja-JP:
+  name: 豆、シェリービーン（さや付き半熟豆）、缶詰、固形分および液汁含む
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーではあまり見かけないため、輸入食材店やオンラインでの購入が現実的です。
+    - 代替品としてはうずら豆やホワイトキドニービーンズの缶詰が近い食感です。
+zh-CN:
+  name: 豆类，青壳豆（半成熟带荚豆），罐头，含固形物和汤汁
+  aliases:
+    - 青壳豆罐头
+    - 带荚豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见此类产品，可在进口超市或跨境电商平台购买。
+    - 可用罐装芸豆或鲜食大豆（毛豆）作为替代。

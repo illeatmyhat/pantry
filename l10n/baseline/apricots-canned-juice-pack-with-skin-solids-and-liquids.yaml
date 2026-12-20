@@ -1,0 +1,37 @@
+fdc_id: 173937
+slug: apricots-canned-juice-pack-with-skin-solids-and-liquids
+description: Apricots, canned, juice pack, with skin, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned apricots in juice
+    - apricots in juice
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle; look for varieties packed in juice rather
+      than syrup for less added sugar.
+    - Fresh or frozen apricots can substitute in most recipes.
+ja-JP:
+  name: アプリコット、缶詰、果汁パック、皮付き、固形分と液汁
+  aliases:
+    - アプリコット缶詰
+    - 杏の缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで見つかります。国産の缶詰あんずで代用できる場合もあります。
+zh-CN:
+  name: 杏，罐装，果汁浸泡，带皮，固形物及液体
+  aliases:
+    - 杏罐头
+    - 糖水杏罐头（果汁型）
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头食品区可以找到，通常与其他水果罐头陈列在一起。
+    - 可用新鲜杏或冷冻杏代替。

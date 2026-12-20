@@ -1,0 +1,39 @@
+fdc_id: 170377
+slug: broadbeans-immature-seeds-raw
+description: Broadbeans, immature seeds, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fava beans
+    - broad beans
+    - horse beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh fava beans in the produce section in spring and early
+      summer; frozen or dried versions are available year-round.
+    - To use, shell the pods and blanch to remove the tough outer skin from each
+      bean.
+ja-JP:
+  name: ソラマメ、未熟種子、生
+  aliases:
+    - そら豆
+    - 空豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 春から初夏にかけてスーパーの青果コーナーで生のさやごと販売されます。冷凍品は通年入手可能です。
+zh-CN:
+  name: 蚕豆，嫩种子，生
+  aliases:
+    - 蚕豆
+    - 鲜蚕豆
+    - 胡豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 春季在超市蔬菜区可买到带荚鲜蚕豆，其他季节可选购冷冻或干蚕豆。

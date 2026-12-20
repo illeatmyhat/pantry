@@ -1,0 +1,40 @@
+fdc_id: 170290
+slug: corn-flour-whole-grain-yellow
+description: Corn flour, whole-grain, yellow
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole grain corn flour
+    - yellow corn flour
+    - masa harina alternative
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or natural foods aisle; distinct from cornmeal (coarser
+      grind) and masa harina (lime-treated).
+    - Bob's Red Mill is a widely available option, but any whole-grain corn
+      flour will do.
+ja-JP:
+  name: コーンフラワー、全粒粉、黄色
+  aliases:
+    - 全粒コーンフラワー
+    - 黄色とうもろこし粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの製菓・製パン材料コーナーで見つかることがあります。
+    - コーンミール（粗挽き）やマサ・アリナとは異なる製品です。
+zh-CN:
+  name: 玉米粉，全谷物，黄色
+  aliases:
+    - 全谷物玉米粉
+    - 黄玉米粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 一般大型超市较难找到，建议在进口超市或网购平台购买。
+    - 注意与普通玉米淀粉（生粉）区分，两者用途不同。

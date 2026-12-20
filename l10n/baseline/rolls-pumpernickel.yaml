@@ -1,0 +1,38 @@
+fdc_id: 168126
+slug: rolls-pumpernickel
+description: Rolls, pumpernickel
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pumpernickel rolls
+    - dark rye rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look in the bakery or bread aisle; larger supermarkets often carry them
+      pre-packaged or fresh-baked.
+    - If unavailable, a dark rye loaf can be sliced as a substitute.
+ja-JP:
+  name: ロール、パンプーニッケル
+  aliases:
+    - パンプーニッケルロール
+    - 黒パンロール
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店やデパ地下のパン売り場で取り扱いがある場合があります。
+    - 見つからない場合は、ライ麦パンで代用できます。
+zh-CN:
+  name: 小圆面包，黑麦全粮面包（黑面包卷）
+  aliases:
+    - 黑麦面包卷
+    - 黑面包卷
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 一般超市较少见，可在进口超市或会员制超市的面包区找到。
+    - 也可用普通黑麦面包代替。

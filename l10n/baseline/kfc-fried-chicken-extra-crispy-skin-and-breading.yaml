@@ -1,0 +1,27 @@
+fdc_id: 170343
+slug: kfc-fried-chicken-extra-crispy-skin-and-breading
+description: KFC, Fried Chicken, EXTRA CRISPY, Skin and Breading
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Extra Crispy chicken skin and breading
+  errand: null
+  notes:
+    - Restaurant menu item available only at KFC locations.
+ja-JP:
+  name: KFC、フライドチキン、エクストラクリスピー、皮と衣
+  aliases:
+    - ケンタッキー
+    - KFCのフライドチキン
+  errand: null
+  notes:
+    - KFC店舗でのみ購入できるメニュー品です。
+zh-CN:
+  name: 肯德基，炸鸡，特脆，鸡皮和裹粉
+  aliases:
+    - 肯德基炸鸡
+    - KFC炸鸡
+  errand: null
+  notes:
+    - 肯德基餐厅供应的菜品，仅在门店购买。

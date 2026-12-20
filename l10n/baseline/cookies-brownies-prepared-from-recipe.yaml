@@ -1,0 +1,41 @@
+fdc_id: 174949
+slug: cookies-brownies-prepared-from-recipe
+description: Cookies, brownies, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - homemade brownies
+    - brownies from scratch
+    - scratch brownies
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - "The baking aisle has everything you need: flour, cocoa or chocolate,
+      butter, sugar, and eggs."
+    - No store sells these ready-made in this exact homemade form, but the
+      ingredients are all standard supermarket staples.
+ja-JP:
+  name: クッキー、ブラウニー、レシピから手作り
+  aliases:
+    - ブラウニー
+    - 手作りブラウニー
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 小麦粉、ココア、バター、砂糖、卵などの材料はスーパーのお菓子作りコーナーで揃います。
+    - 市販のブラウニーミックスを代用することも可能です。
+zh-CN:
+  name: 饼干，布朗尼，按食谱自制
+  aliases:
+    - 布朗尼
+    - 自制布朗尼
+    - 巧克力布朗尼
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 所需原料（低筋面粉、可可粉、黄油、糖、鸡蛋）均可在超市烘焙区购买。
+    - 也可购买现成的布朗尼预拌粉代替自制。

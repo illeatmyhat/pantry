@@ -1,0 +1,35 @@
+fdc_id: 167991
+slug: candies-jellybeans
+description: Candies, jellybeans
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - jelly beans
+    - jellybeans
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found in the candy aisle; also commonly sold in bulk or seasonal displays
+      near holidays.
+ja-JP:
+  name: キャンディ、ゼリービーンズ
+  aliases:
+    - ゼリービーンズ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入菓子コーナーや輸入食品店で見つかることが多い。季節やイベント時にスーパーでも販売されることがある。
+zh-CN:
+  name: 糖果，果冻豆
+  aliases:
+    - 软糖豆
+    - 果冻糖
+    - 杰利宾斯
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食或糖果区可以找到，进口超市或线上渠道品种更丰富。

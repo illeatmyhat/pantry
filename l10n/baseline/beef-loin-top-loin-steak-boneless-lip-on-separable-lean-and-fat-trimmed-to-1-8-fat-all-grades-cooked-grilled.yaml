@@ -1,0 +1,41 @@
+fdc_id: 174714
+slug: beef-loin-top-loin-steak-boneless-lip-on-separable-lean-and-fat-trimmed-to-1-8-fat-all-grades-cooked-grilled
+description: Beef, loin, top loin steak, boneless, lip-on, separable lean and
+  fat, trimmed to 1/8" fat, all grades, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top loin steak
+    - strip steak
+    - New York strip
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter; also called strip steak or NY strip.
+    - Buy a boneless strip steak and grill at home.
+ja-JP:
+  name: 牛肉、ロイン、トップロインステーキ、骨なし、リップオン、赤身と脂身、脂身を1/8インチに整形、全等級、調理済み、グリル
+  aliases:
+    - サーロインステーキ
+    - ニューヨークストリップ
+    - ステーキ肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで生のステーキ肉として販売されています。
+    - 厚切りの牛ロインステーキを購入し家庭で焼いてください。
+zh-CN:
+  name: 牛肉，上腰肉，西冷牛排，去骨，带边，瘦肉与肥肉，脂肪修整至1/8英寸，所有等级，烹饪，炙烤
+  aliases:
+    - 西冷牛排
+    - 纽约客牛排
+    - 牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买生牛排，回家自行炙烤。
+    - 进口或高档超市可买到西冷部位的整块牛排。

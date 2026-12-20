@@ -1,0 +1,38 @@
+fdc_id: 170101
+slug: onions-frozen-chopped-cooked-boiled-drained-with-salt
+description: Onions, frozen, chopped, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen chopped onions
+    - cooked frozen onions
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; buy frozen chopped onions and boil
+      or microwave at home.
+    - Fresh onions are a straightforward substitute if you prefer.
+ja-JP:
+  name: タマネギ、冷凍、みじん切り、加熱済み、ゆで、水切り、塩あり
+  aliases:
+    - 冷凍みじん切り玉ねぎ
+    - 冷凍刻み玉ねぎ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで冷凍みじん切り玉ねぎとして購入できます。
+    - 自宅でゆでて水を切ることで同じ状態に仕上がります。
+zh-CN:
+  name: 洋葱，冷冻，切碎，熟制，水煮，沥水，加盐
+  aliases:
+    - 冷冻碎洋葱
+    - 速冻切碎洋葱
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可购买到冷冻碎洋葱，煮熟沥水后即为此状态。
+    - 新鲜洋葱切碎后水煮可作为替代。

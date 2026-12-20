@@ -1,0 +1,42 @@
+fdc_id: 174981
+slug: crackers-rusk-toast
+description: Crackers, rusk toast
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rusk
+    - rusk toast
+    - teething biscuit
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Usually found in the bread or cracker aisle; some stores stock it near
+      baby foods as a teething biscuit.
+    - European-style rusks may be in the international aisle if not in the
+      cracker section.
+ja-JP:
+  name: クラッカー、ラスクトースト
+  aliases:
+    - ラスク
+    - 乾パン
+    - ビスコッテ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - パンコーナーや輸入菓子コーナーで販売されていることが多いです。
+    - 離乳食・乳幼児向けスナックとして赤ちゃんコーナーにある場合もあります。
+zh-CN:
+  name: 饼干，烤面包干
+  aliases:
+    - 面包干
+    - 烤脆饼
+    - 婴儿磨牙饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在零食或饼干区可以找到，婴儿磨牙棒款式可在母婴区找到。
+    - 进口超市或烘焙专区也可能有欧式面包干出售。

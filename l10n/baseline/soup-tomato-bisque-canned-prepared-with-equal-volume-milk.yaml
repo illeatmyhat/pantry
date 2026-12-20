@@ -1,0 +1,40 @@
+fdc_id: 172902
+slug: soup-tomato-bisque-canned-prepared-with-equal-volume-milk
+description: Soup, tomato bisque, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato bisque soup
+    - creamy tomato soup
+    - canned tomato bisque
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; just add an equal volume of milk before
+      heating.
+    - A can of condensed tomato soup can substitute if tomato bisque is
+      unavailable.
+ja-JP:
+  name: スープ、トマトビスク、缶詰、同量の牛乳で調製済み
+  aliases:
+    - トマトビスク
+    - クリームトマトスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰スープコーナーで見つかります。牛乳を同量加えて温めるタイプです。
+    - 輸入食品コーナーや大型スーパーで取り扱いがある場合があります。
+zh-CN:
+  name: 汤，番茄浓汤（bisque），罐装，以等量牛奶调制
+  aliases:
+    - 番茄浓汤
+    - 奶油番茄汤
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 此类西式番茄浓汤罐头在进口超市或大型会员店的罐头区可找到。
+    - 普通超市较少见，可用普通番茄汤罐头加牛奶替代。

@@ -1,0 +1,39 @@
+fdc_id: 168927
+slug: pasta-dry-unenriched
+description: Pasta, dry, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - dry pasta
+    - pasta
+    - unenriched pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the pasta aisle; note this is unenriched, so check labels if you
+      need added vitamins.
+    - Most supermarket pasta is enriched — look for specialty Italian brands or
+      health-food stores for unenriched options.
+ja-JP:
+  name: パスタ、乾燥、非強化
+  aliases:
+    - 乾麺パスタ
+    - パスタ（ドライ）
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 一般的なスーパーの麺類コーナーで購入可能。非強化タイプはオーガニック・自然食品店で見つかりやすい。
+zh-CN:
+  name: 意大利面，干燥，未强化
+  aliases:
+    - 干意面
+    - 意粉
+    - 通心粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市的面食/谷物区通常有售。未强化版本可在进口超市或有机食品店找到。

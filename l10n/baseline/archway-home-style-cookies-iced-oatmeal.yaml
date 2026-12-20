@@ -1,0 +1,36 @@
+fdc_id: 175072
+slug: archway-home-style-cookies-iced-oatmeal
+description: Archway Home Style Cookies, Iced Oatmeal
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - iced oatmeal cookies
+    - frosted oatmeal cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie aisle of most supermarkets.
+    - If unavailable, similar iced oatmeal cookies are made by other brands.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、アイスドオートミール
+  aliases:
+    - アイスドオートミールクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあることがあります。
+    - 国内ではアイシング付きオートミールクッキーの代替品はほとんど見当たりません。
+zh-CN:
+  name: Archway 家常风格饼干，糖霜燕麦饼干
+  aliases:
+    - 糖霜燕麦饼干
+    - 冰糖燕麦曲奇
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内燕麦饼干品种较多，但带糖霜的款式较少见。

@@ -1,0 +1,43 @@
+fdc_id: 175112
+slug: alcoholic-beverage-wine-dessert-dry
+description: Alcoholic beverage, wine, dessert, dry
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - dry dessert wine
+    - dry sherry
+    - dry Madeira
+    - dry Marsala
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Look in the wine section or liquor aisle; dry sherries and dry Madeiras
+      are the most common examples.
+    - Dry vermouth is a widely available substitute if a specific style is hard
+      to find.
+ja-JP:
+  name: アルコール飲料、ワイン、デザートワイン、辛口
+  aliases:
+    - 辛口デザートワイン
+    - 辛口シェリー
+    - 辛口マデイラ
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 輸入ワインを扱う酒専門店やデパートの酒売り場で取り扱いがあります。
+    - 辛口シェリー（フィノなど）が比較的入手しやすい代替品です。
+zh-CN:
+  name: 酒精饮料、葡萄酒、甜点酒、干型
+  aliases:
+    - 干型甜酒
+    - 干雪莉酒
+    - 干马德拉酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 可在进口超市或专业葡萄酒门店找到，干型雪莉酒（如菲诺）较为常见。
+    - 国内大型商超酒水区偶有销售，但品类有限，建议前往进口食品店选购。

@@ -1,0 +1,42 @@
+fdc_id: 172922
+slug: soup-beef-broth-or-bouillon-powder-prepared-with-water
+description: Soup, beef broth or bouillon, powder, prepared with water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef broth
+    - beef bouillon
+    - beef broth powder
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find powdered beef bouillon in the soup aisle near broth cubes and canned
+      soups.
+    - Liquid beef broth in cartons or cans is a direct substitute if you prefer
+      not to use powder.
+ja-JP:
+  name: スープ、ビーフブロスまたはブイヨン、粉末、水で溶いたもの
+  aliases:
+    - ビーフブイヨン
+    - ビーフコンソメ
+    - 牛肉スープの素
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スープの素コーナーで顆粒や粉末タイプが見つかります。
+    - 固形コンソメキューブでも代用できます。
+zh-CN:
+  name: 汤，牛肉清汤或浓汤宝，粉末状，用水冲调
+  aliases:
+    - 牛肉清汤粉
+    - 牛肉汤料
+    - 牛肉味浓汤宝
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区或速食汤料区可找到粉末状牛肉汤料。
+    - 也可用浓缩牛肉汁或罐装牛肉清汤代替。

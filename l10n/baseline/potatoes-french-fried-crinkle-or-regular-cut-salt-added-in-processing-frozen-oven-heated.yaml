@@ -1,0 +1,42 @@
+fdc_id: 170437
+slug: potatoes-french-fried-crinkle-or-regular-cut-salt-added-in-processing-frozen-oven-heated
+description: Potatoes, french fried, crinkle or regular cut, salt added in
+  processing, frozen, oven-heated
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - frozen fries
+    - crinkle-cut fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section of any supermarket, often alongside
+      other potato products.
+    - Look for both regular and crinkle-cut varieties; oven-bake instructions
+      are printed on the bag.
+ja-JP:
+  name: ポテト、フライドポテト、波形カットまたはレギュラーカット、加工時に塩添加、冷凍、オーブン加熱済み
+  aliases:
+    - 冷凍フライドポテト
+    - 冷凍ポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで購入できます。
+    - オーブンやトースターで加熱するだけで食べられるタイプです。
+zh-CN:
+  name: 土豆，炸薯条，波纹切或普通切，加工时加盐，冷冻，烤箱加热
+  aliases:
+    - 冷冻薯条
+    - 冷冻炸薯条
+    - 波纹薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在各大超市冷冻食品区均可找到，通常与其他冷冻薯类产品放在一起。
+    - 按袋上说明用烤箱加热即可食用。

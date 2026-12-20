@@ -1,0 +1,38 @@
+fdc_id: 169739
+slug: barley-flour-or-meal
+description: Barley flour or meal
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - barley flour
+    - barley meal
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking or natural foods aisle; some stores carry it
+      near whole-grain flours.
+    - Can be used as a partial substitute for all-purpose flour in many recipes.
+ja-JP:
+  name: 大麦粉または大麦ミール
+  aliases:
+    - 大麦粉
+    - 押し麦粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般的なスーパーでは取り扱いが少なく、自然食品店や輸入食材店で見つかることが多いです。
+    - 国内では通販でも購入可能です。
+zh-CN:
+  name: 大麦粉或大麦粗粉
+  aliases:
+    - 大麦面
+    - 大麦粉
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 普通超市较少见，建议在进口超市、健康食品店或网购购买。
+    - 可部分替代普通小麦粉用于烘焙。

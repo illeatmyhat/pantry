@@ -1,0 +1,35 @@
+fdc_id: 174892
+slug: lamb-australian-imported-fresh-external-fat-raw
+description: Lamb, Australian, imported, fresh, external fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb fat
+    - lamb trimmings
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - This is the trimmed external fat from lamb; ask a butcher to set some
+      aside, as it's rarely packaged on its own.
+ja-JP:
+  name: ラム肉、オーストラリア産、輸入、非加熱（生）、外側の脂身、生
+  aliases:
+    - ラムの脂身
+    - ラム脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 外側の脂身だけを単独で売ることはほとんどなく、精肉店で取り分けてもらうのが現実的です。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），外层脂肪，生
+  aliases:
+    - 羊脂
+    - 羊肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 单独的羊外层脂肪很少包装出售，可到肉摊请师傅另外留出。

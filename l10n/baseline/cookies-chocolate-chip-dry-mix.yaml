@@ -1,0 +1,38 @@
+fdc_id: 174952
+slug: cookies-chocolate-chip-dry-mix
+description: Cookies, chocolate chip, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate chip cookie mix
+    - cookie mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other dry cake and cookie mixes.
+    - Just-add-butter-and-egg mixes are widely available; look for them
+      alongside brownie mixes.
+ja-JP:
+  name: クッキー、チョコレートチップ、ドライミックス
+  aliases:
+    - チョコチップクッキーミックス
+    - クッキーミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーやお菓子作りのミックス粉売り場で見つかります。
+    - 輸入食品店や大型スーパーの製菓コーナーにも置いてあることがあります。
+zh-CN:
+  name: 饼干，巧克力豆，干拌粉
+  aliases:
+    - 巧克力豆曲奇预拌粉
+    - 曲奇饼干粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市烘焙原料区或进口食品区可以找到此类预拌粉。
+    - 也可在电商平台上购买进口品牌的曲奇预拌粉。

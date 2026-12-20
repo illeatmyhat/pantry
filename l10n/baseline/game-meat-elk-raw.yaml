@@ -1,0 +1,37 @@
+fdc_id: 175301
+slug: game-meat-elk-raw
+description: Game meat, elk, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - elk meat
+    - elk steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at game-meat butchers or specialty markets; often sold frozen.
+    - Order online from game-meat suppliers if no local source.
+ja-JP:
+  name: ジビエ肉、エルク（アメリカアカシカ）、生
+  aliases:
+    - エルク肉
+    - ヘラジカ肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱いがなく、ジビエ専門の通販で入手するのが現実的。
+    - 代替として鹿肉（ベニソン）が使える。
+zh-CN:
+  name: 野味肉、麋鹿（马鹿）、生
+  aliases:
+    - 麋鹿肉
+    - 鹿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，多通过电商或进口野味渠道购买。
+    - 可用普通鹿肉替代。

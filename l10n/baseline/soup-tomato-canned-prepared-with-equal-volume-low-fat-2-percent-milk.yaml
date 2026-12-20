@@ -1,0 +1,39 @@
+fdc_id: 174546
+slug: soup-tomato-canned-prepared-with-equal-volume-low-fat-2-percent-milk
+description: Soup, tomato, canned, prepared with equal volume low fat (2%) milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - tomato soup with 2% milk
+    - creamy tomato soup
+    - tomato bisque
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find condensed tomato soup in the canned goods aisle; prepare with low-fat
+      (2%) milk as directed on the can.
+    - This is the prepared dish; buy the canned condensed soup and milk
+      separately.
+ja-JP:
+  name: スープ、トマト、缶詰、低脂肪（2%）牛乳と等量で調製済み
+  aliases:
+    - トマトスープ
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 濃縮トマトスープ缶は缶詰コーナーで購入し、低脂肪牛乳（乳脂肪2%）と1:1で混ぜて調理します。
+    - 日本では低脂肪牛乳（加工乳）はスーパーの乳製品・卵コーナーで入手できます。
+zh-CN:
+  name: 汤，番茄，罐装，用等量低脂（2%）牛奶调制
+  aliases:
+    - 番茄汤
+    - 奶味番茄汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区购买浓缩番茄汤罐头，按1:1比例加入低脂牛奶（脂肪含量2%）调制即可。
+    - 低脂牛奶可在超市乳品区购买。

@@ -1,0 +1,42 @@
+fdc_id: 170385
+slug: butterbur-fuki-raw
+description: Butterbur, (fuki), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - butterbur
+    - fuki
+    - Japanese butterbur
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Find fresh fuki at Japanese or Asian grocery stores, typically in spring
+      season.
+    - Canned or jarred fuki may be available in the international aisle of
+      larger Asian markets.
+ja-JP:
+  name: フキ（蕗）、生
+  aliases:
+    - ふき
+    - 蕗
+    - フキ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 春から初夏にかけてスーパーの青果コーナーで販売されます。
+    - 水煮や缶詰のものは通年、缶詰・瓶詰コーナーで手に入ります。
+zh-CN:
+  name: 款冬花茎（蜂斗菜），生
+  aliases:
+    - 蜂斗菜
+    - 蕗
+    - 日本款冬
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜蜂斗菜在日系超市或部分大型进口超市的蔬菜区偶有销售。
+    - 也可在日系食品店找到水煮或罐装制品作为替代。

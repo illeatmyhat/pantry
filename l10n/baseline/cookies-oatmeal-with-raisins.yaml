@@ -1,0 +1,33 @@
+fdc_id: 174963
+slug: cookies-oatmeal-with-raisins
+description: Cookies, oatmeal, with raisins
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal raisin cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cookie aisle; also available fresh-baked in the
+      bakery section of most supermarkets.
+ja-JP:
+  name: クッキー、オートミール、レーズン入り
+  aliases:
+    - オートミールレーズンクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキーコーナーで販売されています。輸入菓子コーナーに置いてある場合もあります。
+zh-CN:
+  name: 饼干，燕麦，含葡萄干
+  aliases:
+    - 燕麦葡萄干饼干
+    - 燕麦饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可以找到，烘焙区有时也有现烤版本。

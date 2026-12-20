@@ -1,0 +1,37 @@
+fdc_id: 175220
+slug: silk-plus-omega-3-dha-soymilk
+description: SILK Plus Omega-3 DHA, soymilk
+category: Legumes and Legume Products
+brand: SILK
+en-US:
+  aliases:
+    - Silk omega-3 soymilk
+    - DHA soymilk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy case alongside other plant milks, or
+      sometimes in shelf-stable cartons in the beverage aisle.
+ja-JP:
+  name: SILK プラス オメガ3 DHA、豆乳
+  aliases:
+    - 豆乳
+    - DHA入り豆乳
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - このアメリカブランドの豆乳は国内ではほぼ流通しておらず、輸入食品店か通販に頼る必要があります。
+    - 一般的な豆乳はスーパーの飲料・乳製品コーナーで広く手に入ります。
+zh-CN:
+  name: SILK 牌 Plus 欧米伽-3 DHA 豆奶
+  aliases:
+    - 豆奶
+    - DHA豆奶
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该美国品牌豆奶在国内基本无售，需通过进口超市或跨境电商购买。
+    - 普通豆奶在超市常温饮料或冷藏区即可买到。

@@ -1,0 +1,39 @@
+fdc_id: 173956
+slug: cherries-sour-red-canned-light-syrup-pack-solids-and-liquids
+description: Cherries, sour, red, canned, light syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned sour cherries
+    - tart cherries in light syrup
+    - canned tart red cherries
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle; look for labels marked 'tart' or
+      'sour' cherries.
+    - Fresh or frozen tart cherries can substitute when not in syrup form.
+ja-JP:
+  name: チェリー、サワー、赤、缶詰、ライトシロップ漬け、固形分および液汁含む
+  aliases:
+    - サワーチェリー缶詰
+    - 酸味チェリー缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 国産の缶詰サクランボ（シロップ漬け）で代用できる場合があります。
+zh-CN:
+  name: 车厘子（酸味红樱桃），罐装，淡糖浆，固形物及液体
+  aliases:
+    - 酸樱桃罐头
+    - 糖水酸樱桃
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市罐头食品区可找到糖水樱桃罐头，但酸味品种较少，可在进口超市或网购获得。
+    - 甜樱桃罐头可部分替代，但口味差异较大。

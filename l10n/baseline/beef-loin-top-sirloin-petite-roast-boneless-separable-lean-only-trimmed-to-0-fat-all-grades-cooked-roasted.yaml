@@ -1,0 +1,39 @@
+fdc_id: 173051
+slug: beef-loin-top-sirloin-petite-roast-boneless-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-roasted
+description: Beef, loin, top sirloin petite roast, boneless, separable lean
+  only, trimmed to 0" fat, all grades, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top sirloin roast
+    - petite sirloin roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the meat counter; ask for a top sirloin or petite sirloin
+      roast.
+    - Trim any fat yourself for the lean-only version.
+ja-JP:
+  name: 牛肉、ロイン、トップサーロイン・プチロースト、骨なし、赤身のみ分離、脂肪0インチにトリミング、全等級、加熱、ロースト
+  aliases:
+    - 牛もも肉（ロースト用）
+    - 牛サーロインかたまり肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛かたまり肉（ロースト用）で代用できます。
+    - 赤身重視ならもも肉のブロックが入手しやすいです。
+zh-CN:
+  name: 牛肉、里脊、上后腰脊小烤肉、去骨、仅可分离瘦肉、修去全部脂肪、所有等级、烹饪、烤制
+  aliases:
+    - 上后腰脊牛肉块
+    - 牛后腰肉烤肉块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买整块牛后腰肉/西冷块，回家烤制即可。
+    - 可用牛后腿肉块替代瘦肉部分。

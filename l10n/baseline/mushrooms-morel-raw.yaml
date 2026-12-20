@@ -1,0 +1,41 @@
+fdc_id: 168423
+slug: mushrooms-morel-raw
+description: Mushrooms, morel, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - morel mushrooms
+    - fresh morels
+    - morels
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh morels have a very short spring season; look for them at farmers
+      markets, upscale grocery stores, or specialty produce shops.
+    - Dried morels are available online or at specialty stores year-round and
+      can substitute when reconstituted in warm water.
+ja-JP:
+  name: キノコ、モリーユ茸、生
+  aliases:
+    - モリーユ茸
+    - モリーユ
+    - アミガサタケ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生のモリーユ茸は日本では非常に入手困難で、輸入食材店やデパ地下で稀に見かける程度です。
+    - 乾燥モリーユ茸はオンラインや高級食材店で通年購入できます。
+zh-CN:
+  name: 蘑菇，羊肚菌，生
+  aliases:
+    - 羊肚菌
+    - 新鲜羊肚菌
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜羊肚菌季节性强，主要在春季上市，可在高端超市或农贸市场找到。
+    - 干制羊肚菌在超市干货区或网上全年均有售，使用前需温水泡发。

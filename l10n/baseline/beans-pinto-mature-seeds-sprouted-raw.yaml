@@ -1,0 +1,39 @@
+fdc_id: 170086
+slug: beans-pinto-mature-seeds-sprouted-raw
+description: Beans, pinto, mature seeds, sprouted, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - pinto bean sprouts
+    - sprouted pinto beans
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Pinto bean sprouts are uncommon in mainstream supermarkets; try natural
+      food stores or sprout specialty vendors.
+    - You can easily sprout dried pinto beans at home in a jar with cheesecloth
+      over a few days.
+ja-JP:
+  name: インゲンマメ（ピント豆）、成熟種子、発芽、生
+  aliases:
+    - ピント豆もやし
+    - 発芽ピント豆
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではほぼ見かけないため、自然食品店や輸入食材店を探すか、自家発芽させるのが現実的です。
+    - 緑豆もやしや黒豆の発芽豆で代用できる場合があります。
+zh-CN:
+  name: 菜豆（花斑豆），成熟种子，发芽，生
+  aliases:
+    - 花斑豆芽
+    - 芸豆芽
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较难找到花斑豆芽，可在有机食品店或进口超市寻找，也可自行在家发芽。
+    - 绿豆芽或黄豆芽可作为常见替代品。

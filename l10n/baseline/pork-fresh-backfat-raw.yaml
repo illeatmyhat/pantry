@@ -1,0 +1,38 @@
+fdc_id: 167811
+slug: pork-fresh-backfat-raw
+description: Pork, fresh, backfat, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork fatback
+    - fatback
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Ask a butcher for fatback or backfat; not commonly displayed in
+      supermarket cases.
+    - Salt pork or pork belly fat can substitute for rendering or larding.
+ja-JP:
+  name: 豚肉、生、背脂、生
+  aliases:
+    - 背脂
+    - 豚の背脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店で背脂を取り寄せるのが確実。スーパーでは扱いが少ない。
+    - ラーメン用の背脂は別途販売されることもある。
+zh-CN:
+  name: 猪肉，鲜，背膘，生
+  aliases:
+    - 猪背膘
+    - 肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在菜市场肉摊或猪肉档向摊主单独购买背膘。
+    - 可用肥猪肉或板油替代用于炼油。

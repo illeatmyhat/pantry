@@ -1,0 +1,35 @@
+fdc_id: 168822
+slug: pie-fillings-apple-canned
+description: Pie fillings, apple, canned
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - apple pie filling
+    - canned apple pie filling
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the baking or canned goods aisle, often near canned fruits and
+      pie supplies.
+ja-JP:
+  name: パイフィリング、アップル、缶詰
+  aliases:
+    - アップルパイフィリング（缶）
+    - 缶詰りんごパイの具
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 製菓材料専門店や輸入食品店で取り扱いがあります。オンラインでも購入可能です。
+zh-CN:
+  name: 派馅，苹果，罐装
+  aliases:
+    - 苹果派馅料
+    - 罐装苹果派馅
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型进口超市或烘焙材料专卖店可能有售，也可通过跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 172657
+slug: lamb-australian-imported-fresh-seam-fat-raw
+description: Lamb, Australian, imported, fresh, seam fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb fat
+    - lamb fat trimmings
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Seam fat is the fat trimmed from between muscle seams; ask a butcher to
+      set some aside.
+    - Ordinary supermarkets rarely sell lamb fat on its own.
+ja-JP:
+  name: 羊肉、オーストラリア産、輸入、フレッシュ（非塩漬け）、シーム脂肪、生
+  aliases:
+    - ラム脂身
+    - 羊の脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 筋間脂肪のみを単体で買うのは難しく、精肉店で取り分けてもらうのが現実的です。
+    - 輸入ラム肉は一部のスーパーや精肉店で扱っています。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），肌间脂肪，生
+  aliases:
+    - 羊脂
+    - 羊油
+    - 羊肉肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 单独的肌间脂肪一般需到肉铺请师傅分割留出。
+    - 普通超市很少单卖羊脂，可在进口肉类柜台或专门肉店询问。

@@ -1,0 +1,41 @@
+fdc_id: 170133
+slug: sweet-potato-leaves-cooked-steamed-with-salt
+description: Sweet potato leaves, cooked, steamed, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet potato greens
+    - sweet potato tops
+    - camote leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for sweet potato leaves at Asian or Latin grocery stores, especially
+      Filipino, Vietnamese, or Mexican markets.
+    - If unavailable, spinach or water spinach (morning glory) makes a close
+      substitute.
+ja-JP:
+  name: サツマイモの葉、調理済み、蒸し、塩味
+  aliases:
+    - さつまいもの葉
+    - 芋の葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系食材店や沖縄食材を扱う店で入手できることがあります。
+    - 代替品として空心菜やほうれん草が使えます。
+zh-CN:
+  name: 红薯叶，熟，蒸，加盐
+  aliases:
+    - 番薯叶
+    - 地瓜叶
+    - 红薯苗
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在中国大部分超市的蔬菜区均可找到新鲜红薯叶，季节性较强。
+    - 可用菠菜或空心菜代替。

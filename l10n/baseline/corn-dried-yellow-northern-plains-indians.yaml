@@ -1,0 +1,36 @@
+fdc_id: 167653
+slug: corn-dried-yellow-northern-plains-indians
+description: Corn, dried, yellow (Northern Plains Indians)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - dried yellow corn
+    - dried corn
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Dried whole corn kernels are sold at Latin/Mexican markets, sometimes as
+      maize for hominy or posole.
+    - Often found dried in bulk-bean or grain sections of specialty grocers.
+ja-JP:
+  name: トウモロコシ、乾燥、黄色（ノーザンプレーンズ・インディアン）
+  aliases:
+    - 乾燥トウモロコシ
+    - ドライコーン
+  errand:
+    store: online
+    section: dry_goods
+  notes:
+    - 乾燥した粒トウモロコシは一般のスーパーではほぼ扱わず、輸入食材店やネット通販で探すのが現実的です。
+zh-CN:
+  name: 玉米，干，黄色（北部平原印第安人）
+  aliases:
+    - 干玉米
+    - 干玉米粒
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 整粒干玉米可在干货或杂粮区或网购获得，普通超市多为玉米面或鲜玉米。

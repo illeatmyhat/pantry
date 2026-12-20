@@ -1,0 +1,40 @@
+fdc_id: 172755
+slug: danish-pastry-fruit-enriched-includes-apple-cinnamon-raisin-lemon-raspberry-strawberry
+description: Danish pastry, fruit, enriched (includes apple, cinnamon, raisin,
+  lemon, raspberry, strawberry)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fruit danish
+    - fruit danish pastry
+    - danish roll
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section, either fresh at the bakery counter or
+      packaged in the bread aisle.
+    - Varieties include apple, cinnamon, raisin, lemon, raspberry, and
+      strawberry fillings.
+ja-JP:
+  name: デニッシュペストリー、フルーツ入り、強化小麦粉使用（アップル、シナモン、レーズン、レモン、ラズベリー、ストロベリーを含む）
+  aliases:
+    - フルーツデニッシュ
+    - デニッシュパン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーやベーカリーで購入できます。
+    - アップル、シナモン、レーズン、レモン、ラズベリー、ストロベリーなど各種フィリングがあります。
+zh-CN:
+  name: 丹麦酥饼，水果馅，富强粉制（含苹果、肉桂、葡萄干、柠檬、覆盆子、草莓）
+  aliases:
+    - 水果丹麦酥
+    - 丹麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市烘焙区或面包区可以找到，常见口味有苹果、肉桂、葡萄干、柠檬、覆盆子和草莓。

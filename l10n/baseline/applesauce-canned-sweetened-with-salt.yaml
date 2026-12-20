@@ -1,0 +1,38 @@
+fdc_id: 167773
+slug: applesauce-canned-sweetened-with-salt
+description: Applesauce, canned, sweetened, with salt
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - sweetened applesauce
+    - applesauce with salt
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit or canned goods aisle; the salted sweetened
+      variety is less common than unsalted — check labels carefully.
+    - Unsalted sweetened applesauce is a straightforward substitute if you want
+      to control sodium.
+ja-JP:
+  name: アップルソース、缶詰、甘味料添加、食塩入り
+  aliases:
+    - アップルソース缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では無塩・加糖タイプのアップルソース缶が一般的で、代用として使用できます。
+zh-CN:
+  name: 苹果酱，罐装，加糖，含盐
+  aliases:
+    - 罐装苹果酱
+    - 加糖苹果酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头食品区通常有售，也可在进口超市找到更多品种。
+    - 如购买不到含盐款，可用加糖无盐苹果酱代替，烹饪时酌情加盐。

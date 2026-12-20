@@ -1,0 +1,25 @@
+fdc_id: 170351
+slug: popeyes-fried-chicken-mild-thigh-meat-only-skin-and-breading-removed
+description: POPEYES, Fried Chicken, Mild, Thigh, meat only, skin and breading removed
+category: Fast Foods
+brand: POPEYES
+en-US:
+  aliases:
+    - Popeyes fried chicken thigh (meat only)
+  errand: null
+  notes:
+    - This is a fast-food menu item from Popeyes, not a retail product.
+ja-JP:
+  name: ポパイズ、フライドチキン、マイルド、もも肉、肉のみ（皮と衣を除く）
+  aliases:
+    - ポパイズのフライドチキン
+  errand: null
+  notes:
+    - ポパイズのファストフードのメニュー品で、小売では購入できません。
+zh-CN:
+  name: POPEYES、炸鸡、微辣、鸡腿、仅鸡肉（去皮去裹粉）
+  aliases:
+    - Popeyes炸鸡腿
+  errand: null
+  notes:
+    - 这是Popeyes快餐店的菜品，零售渠道无法购买。

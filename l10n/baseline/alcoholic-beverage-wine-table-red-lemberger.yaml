@@ -1,0 +1,43 @@
+fdc_id: 174838
+slug: alcoholic-beverage-wine-table-red-lemberger
+description: Alcoholic Beverage, wine, table, red, Lemberger
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - Lemberger wine
+    - Blaufränkisch wine
+    - red table wine
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - Lemberger (also called Blaufränkisch) is an Austrian/German red grape
+      variety; look for it at wine specialty shops or well-stocked wine
+      merchants.
+    - Washington State also produces notable Lemberger if domestic options are
+      preferred.
+ja-JP:
+  name: アルコール飲料、ワイン、テーブルワイン、赤、レンベルガー
+  aliases:
+    - レンベルガー
+    - ブラウフレンキッシュ
+    - 赤ワイン
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - レンベルガー（別名ブラウフレンキッシュ）はオーストリアやドイツ原産の赤ワイン用ブドウ品種で、輸入ワインを扱う専門店やデパートのワイン売り場で見つかることがあります。
+    - 国内での流通は限られるため、見つからない場合はオンラインショップの利用をおすすめします。
+zh-CN:
+  name: 含酒精饮料、葡萄酒、佐餐酒、红葡萄酒、蓝佛朗克
+  aliases:
+    - 蓝佛朗克红葡萄酒
+    - 莱姆贝格葡萄酒
+    - 红餐酒
+  errand:
+    store: specialty
+    section: alcohol
+  notes:
+    - 蓝佛朗克（Lemberger/Blaufränkisch）是奥地利和德国的红葡萄品种，国内较为少见，建议前往进口超市或专业葡萄酒专卖店选购。
+    - 也可通过跨境电商平台购买。

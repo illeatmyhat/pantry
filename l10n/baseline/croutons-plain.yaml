@@ -1,0 +1,39 @@
+fdc_id: 172751
+slug: croutons-plain
+description: Croutons, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - croutons
+    - plain croutons
+    - salad croutons
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Usually found near the salad dressings or in the bread/bakery aisle.
+    - Also easy to make at home by toasting cubed bread.
+ja-JP:
+  name: クルトン、プレーン
+  aliases:
+    - クルトン
+    - プレーンクルトン
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やサラダドレッシングコーナー付近で見つかることが多いです。
+    - 見当たらない場合は食パンを切って焼いて自作できます。
+zh-CN:
+  name: 面包丁，原味
+  aliases:
+    - 面包块
+    - 沙拉面包丁
+    - 烤面包丁
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 通常在超市烘焙区或沙拉酱附近的货架上有售。
+    - 也可以用普通切片面包自制。

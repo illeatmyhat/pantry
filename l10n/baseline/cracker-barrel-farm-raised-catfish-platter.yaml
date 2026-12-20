@@ -1,0 +1,26 @@
+fdc_id: 168075
+slug: cracker-barrel-farm-raised-catfish-platter
+description: CRACKER BARREL, farm raised catfish platter
+category: Restaurant Foods
+brand: Cracker Barrel
+en-US:
+  aliases:
+    - catfish platter
+    - fried catfish dinner
+  errand: null
+  notes:
+    - This is a Cracker Barrel restaurant menu item, not a grocery product.
+ja-JP:
+  name: クラッカーバレル、養殖ナマズのプレート
+  aliases:
+    - ナマズフライ
+  errand: null
+  notes:
+    - これはクラッカーバレルのレストランメニュー商品で、小売では購入できません。
+zh-CN:
+  name: Cracker Barrel（农场养殖鲶鱼拼盘）
+  aliases:
+    - 炸鲶鱼套餐
+  errand: null
+  notes:
+    - 这是Cracker Barrel餐厅的菜单菜品，无法在零售店购买。

@@ -1,0 +1,40 @@
+fdc_id: 169415
+slug: seeds-pumpkin-and-squash-seed-kernels-roasted-with-salt-added
+description: Seeds, pumpkin and squash seed kernels, roasted, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - pepitas
+    - roasted pumpkin seeds
+    - salted pumpkin seed kernels
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle or bulk bins; also near nuts and trail mix.
+    - Hulled pepitas are smaller and greener than whole in-shell pumpkin seeds.
+ja-JP:
+  name: 種子、かぼちゃ・スクワッシュの種の仁、ロースト、塩味
+  aliases:
+    - かぼちゃの種
+    - ペピータ
+    - ロースト南瓜の種
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナックコーナーやナッツ売り場で販売されています。
+    - 殻をむいた状態の緑色の仁がペピータとも呼ばれます。
+zh-CN:
+  name: 南瓜和西葫芦种子仁，烤制，加盐
+  aliases:
+    - 南瓜子仁
+    - 烤南瓜籽
+    - 咸南瓜子
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在零食区或坚果干货区可以找到。
+    - 去壳的南瓜子仁（绿色）与带壳南瓜子口感不同，购买时注意区分。

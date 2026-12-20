@@ -1,0 +1,38 @@
+fdc_id: 168462
+slug: spinach-raw
+description: Spinach, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - spinach
+    - fresh spinach
+    - baby spinach
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets, sold loose, in bunches, or in
+      bagged pre-washed form.
+    - Baby spinach and mature spinach are interchangeable in many recipes.
+ja-JP:
+  name: ほうれん草、生
+  aliases:
+    - ほうれん草
+    - ほうれんそう
+    - スピナッチ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。袋入りのベビーほうれん草も広く販売されています。
+zh-CN:
+  name: 菠菜，生
+  aliases:
+    - 菠菜
+    - 鲜菠菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区常年有售，散装或袋装均可购买。

@@ -1,0 +1,42 @@
+fdc_id: 169412
+slug: seeds-sesame-seed-kernels-dried-decorticated
+description: Seeds, sesame seed kernels, dried (decorticated)
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sesame seeds
+    - hulled sesame seeds
+    - white sesame seeds
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find them in the baking aisle or spice section; hulled (white) sesame
+      seeds are widely stocked at most supermarkets.
+    - Unhulled sesame seeds have a slightly more bitter flavor and can be used
+      as a substitute.
+ja-JP:
+  name: 種子類、ごまの胚乳（乾燥・皮むき）
+  aliases:
+    - 白ごま
+    - むきごま
+    - ごま
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・乾物コーナーで広く販売されています。
+    - 皮付きのごま（金ごまや黒ごまなど）で代用することも可能です。
+zh-CN:
+  name: 种子类，芝麻仁，干燥（去皮）
+  aliases:
+    - 芝麻
+    - 白芝麻
+    - 去皮芝麻
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或干货区均可购买，白芝麻十分常见。
+    - 未去皮的芝麻风味略苦，可作为替代品使用。

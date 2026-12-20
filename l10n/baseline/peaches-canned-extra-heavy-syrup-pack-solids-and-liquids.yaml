@@ -1,0 +1,35 @@
+fdc_id: 169113
+slug: peaches-canned-extra-heavy-syrup-pack-solids-and-liquids
+description: Peaches, canned, extra heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned peaches in extra heavy syrup
+    - peaches in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle. Extra heavy syrup is sweeter than regular
+      or light syrup varieties.
+ja-JP:
+  name: モモ、缶詰、超濃厚シロップ漬け、固形分と液汁を含む
+  aliases:
+    - 缶詰の桃（超濃厚シロップ）
+    - シロップ漬け桃缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーで入手できます。超濃厚シロップは甘みが強く、デザートやパフェのトッピングに適しています。
+zh-CN:
+  name: 桃子，罐头，超浓糖浆装，固体和液体
+  aliases:
+    - 糖水桃罐头
+    - 黄桃罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可以找到。超浓糖浆版甜度较高，常用于甜品制作。

@@ -1,0 +1,41 @@
+fdc_id: 170446
+slug: potatoes-mashed-dehydrated-prepared-from-flakes-without-milk-whole-milk-and-butter-added
+description: Potatoes, mashed, dehydrated, prepared from flakes without milk,
+  whole milk and butter added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - instant mashed potatoes
+    - dehydrated mashed potatoes
+    - potato flakes (prepared)
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find potato flakes in the dry goods or pasta/rice aisle; prepare with
+      whole milk and butter as directed.
+    - Homemade mashed potatoes or refrigerated mashed potato products are common
+      fresh alternatives.
+ja-JP:
+  name: ジャガイモ、マッシュポテト、脱水フレーク状・牛乳不使用で調製・全乳とバターを添加
+  aliases:
+    - インスタントマッシュポテト
+    - ポテトフレーク
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタントマッシュポテトのフレークはインスタント食品コーナーや乾物コーナーで見つかります。
+    - 全乳とバターを加えて調製するタイプです。
+zh-CN:
+  name: 土豆泥，脱水，由薄片制备（不含牛奶），加入全脂牛奶和黄油
+  aliases:
+    - 速溶土豆泥
+    - 马铃薯片冲调土豆泥
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 在超市的速食/冲调食品区可以找到土豆泥粉（薄片）。
+    - 按说明加入全脂牛奶和黄油调制即可食用。

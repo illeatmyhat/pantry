@@ -1,0 +1,36 @@
+fdc_id: 170160
+slug: nuts-almond-paste
+description: Nuts, almond paste
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - almond paste
+    - marzipan paste
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle, often near marzipan and pie fillings. Almond
+      paste has a higher almond content than marzipan and is less sweet — they
+      are not always interchangeable.
+ja-JP:
+  name: ナッツ、アーモンドペースト
+  aliases:
+    - アーモンドペースト
+    - マジパン
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーで取り扱っていることが多いです。マジパンより砂糖が少なくアーモンド含有量が高いため、代替品として使う際は注意が必要です。
+zh-CN:
+  name: 坚果，杏仁膏
+  aliases:
+    - 杏仁膏
+    - 杏仁泥
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般大型超市烘焙区较少见，建议到进口食品店或烘焙专卖店购买。杏仁膏含糖量低于市售杏仁糖，使用时注意区分。

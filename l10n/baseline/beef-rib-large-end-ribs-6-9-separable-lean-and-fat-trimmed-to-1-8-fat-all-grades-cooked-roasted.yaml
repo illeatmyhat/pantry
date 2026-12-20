@@ -1,0 +1,41 @@
+fdc_id: 168682
+slug: beef-rib-large-end-ribs-6-9-separable-lean-and-fat-trimmed-to-1-8-fat-all-grades-cooked-roasted
+description: Beef, rib, large end (ribs 6-9), separable lean and fat, trimmed to
+  1/8" fat, all grades, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - prime rib
+    - standing rib roast
+    - ribeye roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as a rib roast or bone-in ribeye in the meat case.
+    - Ask the butcher for ribs 6-9, large end, trimmed to 1/8" fat.
+ja-JP:
+  name: 牛肉、リブ、大端（第6～9肋骨）、赤身と脂身、脂身を1/8インチに整形、全等級、調理済み、ロースト
+  aliases:
+    - 牛リブロース
+    - リブロースト
+    - ローストビーフ用ブロック
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生のリブロースブロックとして精肉売り場で購入できます。
+    - かたまり肉は輸入食材店や精肉店の方が手に入りやすい場合があります。
+zh-CN:
+  name: 牛肉、肋部、大端（第6-9肋骨）、瘦肉与肥肉、修整至1/8英寸脂肪、所有等级、烹煮、烤制
+  aliases:
+    - 肋眼牛排块
+    - 牛肋排
+    - 烤牛肉用肋部肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 以生肋眼/肋排整块形式在生鲜肉区购买。
+    - 大块带骨肋部肉在大型超市或进口超市更易买到。

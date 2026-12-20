@@ -1,0 +1,36 @@
+fdc_id: 173218
+slug: beverages-snapple-tea-black-and-green-ready-to-drink-lemon-diet
+description: Beverages, SNAPPLE, tea, black and green, ready to drink, lemon, diet
+category: Beverages
+brand: SNAPPLE
+en-US:
+  aliases:
+    - diet lemon iced tea
+    - sugar-free lemon tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found with bottled iced teas in the beverage aisle.
+ja-JP:
+  name: 飲料、SNAPPLE、紅茶・緑茶、調理済み（そのまま飲める）、レモン、ダイエット
+  aliases:
+    - レモンティー
+    - 無糖アイスティー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 日本ではこのブランドはほぼ流通しておらず、輸入店や通販で探す必要があります。
+    - 代わりに無糖レモンティーのペットボトルが一般のスーパーで入手できます。
+zh-CN:
+  name: 饮料，SNAPPLE，红茶与绿茶，即饮型，柠檬味，无糖
+  aliases:
+    - 无糖柠檬茶
+    - 柠檬冰红茶
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 该品牌在国内难以买到，可在进口超市或跨境电商寻找。
+    - 可用普通无糖柠檬茶饮料替代，超市饮料区有售。

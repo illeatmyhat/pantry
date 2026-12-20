@@ -1,0 +1,38 @@
+fdc_id: 168181
+slug: peaches-canned-heavy-syrup-drained
+description: Peaches, canned, heavy syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned peaches in heavy syrup
+    - syrup-packed peaches
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle; drain before use as directed in recipes.
+    - Light syrup or juice-packed canned peaches are a common lower-sugar
+      substitute.
+ja-JP:
+  name: モモ、缶詰、ヘビーシロップ漬け、固形分のみ
+  aliases:
+    - 桃の缶詰（シロップ漬け）
+    - 缶詰の桃
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。
+    - ライトシロップ漬けや果汁漬けの缶詰で代用可能です。
+zh-CN:
+  name: 桃子，罐装，浓糖浆，沥干固形物
+  aliases:
+    - 糖水桃罐头
+    - 罐装糖水桃
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到糖水桃罐头。
+    - 可用淡糖浆或果汁浸泡的桃子罐头作为低糖替代品。

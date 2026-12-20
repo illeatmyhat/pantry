@@ -1,0 +1,38 @@
+fdc_id: 170375
+slug: beet-greens-raw
+description: Beet greens, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - beet tops
+    - beet leaves
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the produce section, often sold still attached to whole beets or
+      bundled separately.
+    - Chard makes a good substitute if beet greens are unavailable.
+ja-JP:
+  name: ビーツの葉、生
+  aliases:
+    - ビーツの葉
+    - ビートグリーン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 自然食品店や輸入食材店の青果コーナーで見つかることがあります。
+    - 代替品としてほうれん草やスイスチャードが使えます。
+zh-CN:
+  name: 甜菜叶，生
+  aliases:
+    - 甜菜苗
+    - 甜菜茎叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少见，可在有机食品店或进口超市的蔬菜区寻找。
+    - 可用菠菜或牛皮菜（莙荙菜）代替。

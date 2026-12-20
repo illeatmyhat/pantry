@@ -1,0 +1,39 @@
+fdc_id: 168463
+slug: spinach-cooked-boiled-drained-without-salt
+description: Spinach, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked spinach
+    - boiled spinach
+    - steamed spinach
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh spinach in the produce section or frozen spinach in the freezer
+      aisle and cook at home.
+    - Frozen spinach is a convenient substitute and widely available.
+ja-JP:
+  name: ほうれん草、加熱調理済み、茹で、水切り、塩なし
+  aliases:
+    - ほうれん草のお浸し
+    - 茹でほうれん草
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のほうれん草は野菜売り場、冷凍ほうれん草は冷凍食品コーナーで購入できます。
+    - 袋入りの冷凍ほうれん草も代替品として便利です。
+zh-CN:
+  name: 菠菜，熟制，水煮，沥干，无盐
+  aliases:
+    - 熟菠菜
+    - 水煮菠菜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在蔬菜区购买新鲜菠菜回家自行水煮即可。
+    - 冷冻菠菜可作为替代品，在冷冻食品区可找到。

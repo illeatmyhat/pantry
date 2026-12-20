@@ -1,0 +1,40 @@
+fdc_id: 172450
+slug: tofu-dried-frozen-koyadofu
+description: Tofu, dried-frozen (koyadofu)
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - koya tofu
+    - freeze-dried tofu
+    - dried frozen tofu
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for it in Japanese or Asian grocery stores, typically in the dry
+      goods or international aisle.
+    - It can also be ordered online if no local Asian market is available.
+ja-JP:
+  name: 豆腐、凍り豆腐（高野豆腐）
+  aliases:
+    - 高野豆腐
+    - 凍り豆腐
+    - しみ豆腐
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーに個包装や箱入りで販売されています。
+zh-CN:
+  name: 豆腐，冻干豆腐（高野豆腐）
+  aliases:
+    - 冻豆腐干
+    - 高野豆腐
+    - 冻干豆腐
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，建议在日系食品专卖店或进口超市的日韩食品区寻找。
+    - 也可通过跨境电商购买。

@@ -1,0 +1,33 @@
+fdc_id: 169590
+slug: candies-mars-snackfood-us-starburst-fruit-chews-original-fruits
+description: Candies, MARS SNACKFOOD US, STARBURST Fruit Chews, Original fruits
+category: Sweets
+brand: STARBURST
+en-US:
+  aliases:
+    - Starburst
+    - Starburst Original fruit chews
+  errand:
+    store: primary
+    section: candy
+  notes: []
+ja-JP:
+  name: キャンディー、マーズ・スナックフード US、スターバースト フルーツチュー、オリジナルフルーツ
+  aliases:
+    - スターバースト
+    - フルーツチュー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入菓子店や大型スーパーの輸入コーナーで見かける。
+zh-CN:
+  name: 糖果，玛氏休闲食品（美国），星爆（StarBurst）水果软糖，原味水果
+  aliases:
+    - 星爆水果软糖
+    - StarBurst软糖
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市或跨境电商购买。

@@ -1,0 +1,39 @@
+fdc_id: 169637
+slug: candies-milk-chocolate-coated-coffee-beans
+description: Candies, milk chocolate coated coffee beans
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate covered coffee beans
+    - chocolate coffee beans
+    - mocha beans
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Look in the candy aisle or bulk bins at most supermarkets; also common at
+      coffee shops and specialty candy stores.
+    - Dark chocolate versions are a common substitute.
+ja-JP:
+  name: キャンディ、ミルクチョコレートコーティングコーヒー豆
+  aliases:
+    - チョコがけコーヒー豆
+    - チョコレートコーヒービーンズ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入食料品店やセレクトショップ、デパ地下のチョコレート売り場で見つかることがあります。
+    - オンラインショップでも購入可能です。
+zh-CN:
+  name: 糖果，牛奶巧克力包裹咖啡豆
+  aliases:
+    - 巧克力咖啡豆
+    - 朱古力咖啡豆
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 一般超市较少见，可在进口超市或山姆会员店的零食区找到。
+    - 也可通过跨境电商购买。

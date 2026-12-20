@@ -1,0 +1,38 @@
+fdc_id: 174916
+slug: bread-pita-whole-wheat
+description: Bread, pita, whole-wheat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - whole wheat pita
+    - whole wheat pita bread
+    - whole grain pita
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find it in the bread aisle alongside other flatbreads and sandwich breads.
+    - White pita can substitute if whole-wheat is unavailable.
+ja-JP:
+  name: パン、ピタ、全粒粉
+  aliases:
+    - 全粒粉ピタパン
+    - ホールウィートピタ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 通常の全粒粉ピタが手に入らない場合は、白いピタパンや全粒粉のトルティーヤで代用できます。
+zh-CN:
+  name: 面包，皮塔饼，全麦
+  aliases:
+    - 全麦皮塔饼
+    - 全麦口袋饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 可在进口超市或大型会员制超市的面包区找到。
+    - 若无全麦款，可用普通皮塔饼或全麦薄饼代替。

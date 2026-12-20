@@ -1,0 +1,33 @@
+fdc_id: 174434
+slug: lamb-new-zealand-imported-intermuscular-fat-raw
+description: Lamb, New Zealand, imported, Intermuscular fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Intermuscular fat is a butcher's trim, not a retail cut; ask a butcher for
+      lamb fat or trimmings.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、筋間脂肪、生
+  aliases:
+    - ラムの脂
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 筋間脂肪は精肉の端材で、通常は店頭に並びません。精肉店でラムの脂身を頼んでください。
+zh-CN:
+  name: 羊肉，新西兰，进口，肌间脂肪，生
+  aliases:
+    - 羊脂
+    - 羊油
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 肌间脂肪是分割时的边角料，一般不单独零售，可向肉档或进口超市的肉品柜台索取。

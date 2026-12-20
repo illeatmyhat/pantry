@@ -1,0 +1,38 @@
+fdc_id: 175210
+slug: hyacinth-beans-mature-seeds-raw
+description: Hyacinth beans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - lablab beans
+    - field beans
+    - dolichos beans
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Look for dried hyacinth beans at Indian, African, or Asian grocery stores.
+      Must be soaked and boiled thoroughly before eating as raw seeds contain
+      toxic compounds.
+ja-JP:
+  name: ヒヤシンスビーン（鳳眉豆）、乾燥種子、生
+  aliases:
+    - 鳳眉豆
+    - ラブラブビーン
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - インド食材店やアジア系食材店で乾燥豆として入手できます。生の種子には毒性成分が含まれるため、必ず十分に浸水・加熱してから使用してください。
+zh-CN:
+  name: 扁豆（鹊豆），成熟种子，生
+  aliases:
+    - 鹊豆
+    - 扁豆
+    - 藊豆
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市干货区或农贸市场可购买到干燥鹊豆。生种子含有毒素，需充分浸泡后煮熟方可食用。

@@ -1,0 +1,39 @@
+fdc_id: 169619
+slug: frostings-cream-cheese-flavor-ready-to-eat
+description: Frostings, cream cheese-flavor, ready-to-eat
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - cream cheese frosting
+    - cream cheese icing
+    - ready-made cream cheese frosting
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other canned and tub frostings.
+    - Can substitute with homemade cream cheese frosting or vanilla buttercream
+      if unavailable.
+ja-JP:
+  name: フロスティング、クリームチーズ風味、そのまま使えるタイプ
+  aliases:
+    - クリームチーズフロスティング
+    - クリームチーズアイシング
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 手作りする場合はクリームチーズとバターと粉砂糖で代用できます。
+zh-CN:
+  name: 糖霜，奶油奶酪口味，即食型
+  aliases:
+    - 奶油奶酪糖霜
+    - 芝士奶油霜
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 可在进口超市或网购平台的烘焙区找到。
+    - 也可自制：用奶油奶酪、黄油和糖粉混合即可替代。

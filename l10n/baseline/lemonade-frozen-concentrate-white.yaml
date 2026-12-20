@@ -1,0 +1,38 @@
+fdc_id: 173216
+slug: lemonade-frozen-concentrate-white
+description: Lemonade, frozen concentrate, white
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - frozen lemonade concentrate
+    - lemonade concentrate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen juice aisle alongside other frozen fruit drink
+      concentrates.
+    - Mix with water according to package directions; also sold as
+      ready-to-drink lemonade if you prefer no mixing.
+ja-JP:
+  name: レモネード、冷凍濃縮、ホワイト
+  aliases:
+    - 冷凍レモネード濃縮液
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では市販の希釈用レモン飲料で代用できます。
+zh-CN:
+  name: 柠檬水，冷冻浓缩，白色
+  aliases:
+    - 冷冻柠檬汁浓缩液
+    - 浓缩柠檬水
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或山姆会员店的冷冻饮料区找到。
+    - 也可用市售柠檬汁加糖自行调配替代。

@@ -1,0 +1,40 @@
+fdc_id: 173739
+slug: beans-french-mature-seeds-cooked-boiled-without-salt
+description: Beans, french, mature seeds, cooked, boiled, without salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - flageolet beans
+    - french beans
+    - chevrier beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned or dried bean aisle; dried flageolet beans may require
+      a specialty or gourmet grocer.
+    - Cannellini or navy beans are close substitutes if flageolets are
+      unavailable.
+ja-JP:
+  name: フレンチビーンズ（フラジョレ）、完熟種、調理済み、ゆで、食塩不使用
+  aliases:
+    - フラジョレ
+    - フレンチビーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥豆として入手可能です。
+    - 白いんげん豆（白花豆）で代用できる場合があります。
+zh-CN:
+  name: 法国豆（旗舰豆），成熟种子，煮熟，水煮，无盐
+  aliases:
+    - 旗舰豆
+    - 法国菜豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，建议前往进口食品超市或通过跨境电商购买干豆。
+    - 可用白芸豆或其他白色菜豆代替。

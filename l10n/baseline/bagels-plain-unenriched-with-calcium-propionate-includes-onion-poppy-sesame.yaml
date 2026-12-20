@@ -1,0 +1,39 @@
+fdc_id: 175050
+slug: bagels-plain-unenriched-with-calcium-propionate-includes-onion-poppy-sesame
+description: Bagels, plain, unenriched, with calcium propionate (includes onion,
+  poppy, sesame)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - plain bagel
+    - bagel
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or bakery section of most supermarkets.
+    - Onion, poppy seed, and sesame varieties are widely available alongside
+      plain.
+ja-JP:
+  name: ベーグル、プレーン、未強化、プロピオン酸カルシウム添加（オニオン・ポピーシード・ごま含む）
+  aliases:
+    - ベーグル
+    - プレーンベーグル
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーや輸入食品コーナーで見つかることが多いです。
+    - カルディなどの輸入食品店でも取り扱いがあります。
+zh-CN:
+  name: 百吉饼，原味，未强化，含丙酸钙（包括洋葱、罂粟籽、芝麻口味）
+  aliases:
+    - 贝果
+    - 原味贝果
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 国内大型超市或进口超市的烘焙区偶有销售，更多见于网购渠道。
+    - 可在山姆会员店、Ole等进口超市找到。

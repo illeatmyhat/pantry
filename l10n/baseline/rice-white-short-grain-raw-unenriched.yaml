@@ -1,0 +1,41 @@
+fdc_id: 168931
+slug: rice-white-short-grain-raw-unenriched
+description: Rice, white, short-grain, raw, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - short-grain white rice
+    - sushi rice
+    - Japanese rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle; look for varieties labeled 'sushi
+      rice' or 'Calrose.'
+    - Long-grain white rice is not a good substitute for recipes requiring the
+      sticky texture of short-grain.
+ja-JP:
+  name: 米、白米、短粒種、生、未強化
+  aliases:
+    - 短粒米
+    - うるち米
+    - 白米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの米売り場で広く販売されています。コシヒカリやあきたこまちなど国産銘柄が豊富です。
+zh-CN:
+  name: 大米，白米，短粒，生，未强化
+  aliases:
+    - 短粒白米
+    - 粳米
+    - 寿司米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 超市粮油区均有销售，常见品种有珍珠米、东北大米等。
+    - 与长粒米口感差异较大，需要粘糯口感的菜肴请勿以长粒米替代。

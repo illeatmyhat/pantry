@@ -1,0 +1,34 @@
+fdc_id: 175179
+slug: crustaceans-shrimp-raw
+description: Crustaceans, shrimp, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - raw shrimp
+    - fresh shrimp
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found at the seafood counter or in the freezer case, fresh or frozen.
+ja-JP:
+  name: 甲殻類、えび、生
+  aliases:
+    - 生えび
+    - エビ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーか冷凍食品売り場で購入できる。
+zh-CN:
+  name: 甲壳类，虾，生
+  aliases:
+    - 鲜虾
+    - 生虾
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区或冷冻区均可买到。

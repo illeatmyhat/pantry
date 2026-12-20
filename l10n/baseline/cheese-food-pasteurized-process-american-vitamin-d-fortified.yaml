@@ -1,0 +1,40 @@
+fdc_id: 171252
+slug: cheese-food-pasteurized-process-american-vitamin-d-fortified
+description: Cheese food, pasteurized process, American, vitamin D fortified
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - American cheese food
+    - processed American cheese
+    - singles
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle, usually sold as individually wrapped slices or
+      in block form.
+    - Distinguished from 'American cheese' by a slightly lower cheese content;
+      check the label for 'cheese food' designation.
+ja-JP:
+  name: チーズフード、パストライズドプロセス、アメリカン、ビタミンD強化
+  aliases:
+    - プロセスチーズフード
+    - アメリカンチーズフード
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの会員制スーパーで取り扱われることがあります。
+    - 通常のプロセスチーズで代用可能です。
+zh-CN:
+  name: 奶酪食品，巴氏杀菌加工，美式，维生素D强化
+  aliases:
+    - 美式加工奶酪片
+    - 奶酪食品
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或山姆会员店的乳制品/进口食品区可以找到。
+    - 国内常见的再制干酪片可作为替代品。

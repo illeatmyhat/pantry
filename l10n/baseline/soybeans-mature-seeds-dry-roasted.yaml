@@ -1,0 +1,40 @@
+fdc_id: 172441
+slug: soybeans-mature-seeds-dry-roasted
+description: Soybeans, mature seeds, dry roasted
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted soybeans
+    - roasted soybeans
+    - soy nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look for them in the snack aisle or bulk bins, often labeled 'soy nuts'.
+    - They can also be found near other roasted nuts and seeds.
+ja-JP:
+  name: 大豆、成熟した種子、乾燥ローストしたもの
+  aliases:
+    - ドライロースト大豆
+    - ソイナッツ
+    - 炒り大豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーやお菓子・スナックコーナーで販売されています。
+    - 炒り豆として節分用などにも流通しています。
+zh-CN:
+  name: 大豆，成熟豆粒，干烤
+  aliases:
+    - 烤黄豆
+    - 干烤大豆
+    - 黄豆干果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或坚果炒货区可以找到。
+    - 也可在干货区或散装食品区购买。

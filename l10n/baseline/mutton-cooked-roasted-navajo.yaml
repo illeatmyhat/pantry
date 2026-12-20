@@ -1,0 +1,38 @@
+fdc_id: 167634
+slug: mutton-cooked-roasted-navajo
+description: Mutton, cooked, roasted (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - mutton
+    - roast mutton
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Mutton (mature sheep) is uncommon in mainstream US supermarkets; look at
+      halal butchers, ethnic markets, or order online.
+    - Lamb is a more widely available substitute.
+ja-JP:
+  name: マトン（成羊肉）、調理済み、ロースト（ナバホ風）
+  aliases:
+    - マトン
+    - 羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - マトンは一般のスーパーでは入手しにくく、輸入食材店や精肉専門店、通販を利用すると良い。
+    - 手に入りにくい場合はラム肉で代用できる。
+zh-CN:
+  name: 羊肉（成年羊），熟，烤制（纳瓦霍风味）
+  aliases:
+    - 羊肉
+    - 烤羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 成年羊肉（马顿）在普通超市不常见，可到清真肉铺、专门肉店或网购购买。
+    - 可用羔羊肉替代。

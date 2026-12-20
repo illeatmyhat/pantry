@@ -1,0 +1,40 @@
+fdc_id: 172718
+slug: cookies-chocolate-sandwich-with-creme-filling-regular
+description: Cookies, chocolate sandwich, with creme filling, regular
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate sandwich cookies
+    - Oreo-style cookies
+    - cream-filled chocolate cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of any supermarket.
+    - Many store-brand versions are available alongside national brands.
+ja-JP:
+  name: クッキー、チョコレートサンドイッチ、クリームフィリング入り、レギュラー
+  aliases:
+    - サンドクッキー
+    - チョコサンドビスケット
+    - クリームサンドクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ビスケット売り場で購入できます。
+    - オレオなどの輸入菓子は輸入食品コーナーにある場合もあります。
+zh-CN:
+  name: 饼干，巧克力夹心，奶油夹心，普通型
+  aliases:
+    - 巧克力夹心饼干
+    - 奥利奥型饼干
+    - 奶油夹心巧克力饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 各大超市零食饼干区均有销售。
+    - 国产及进口品牌均有多种选择。

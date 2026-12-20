@@ -1,0 +1,39 @@
+fdc_id: 172221
+slug: yogurt-chocolate-nonfat-milk-fortified-with-vitamin-d
+description: Yogurt, chocolate, nonfat milk, fortified with vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - chocolate yogurt
+    - nonfat chocolate yogurt
+    - fat-free chocolate yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the yogurt case alongside other flavored nonfat yogurts.
+    - Check the label to confirm vitamin D fortification if that detail matters
+      to you.
+ja-JP:
+  name: ヨーグルト、チョコレート味、無脂肪乳使用、ビタミンD強化
+  aliases:
+    - チョコレートヨーグルト
+    - 無脂肪チョコレートヨーグルト
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - チョコレート味の無脂肪ヨーグルトは一般スーパーでは見かけにくく、輸入食品店やコストコなどで取り扱われることがあります。
+    - プレーンヨーグルトにカカオパウダーを混ぜることで代用できます。
+zh-CN:
+  name: 酸奶，巧克力味，脱脂牛奶，强化维生素D
+  aliases:
+    - 巧克力酸奶
+    - 脱脂巧克力酸奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区的酸奶货架上可找到，通常与其他风味酸奶陈列在一起。
+    - 如不易找到强化维生素D的款式，可选择普通巧克力酸奶替代。

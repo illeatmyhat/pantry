@@ -1,0 +1,38 @@
+fdc_id: 171421
+slug: oil-cocoa-butter
+description: Oil, cocoa butter
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cocoa butter
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Find food-grade cocoa butter at specialty baking shops, natural food
+      stores, or online; it is rarely stocked in standard supermarkets.
+    - Often used as a chocolate-making fat or skin-care ingredient — make sure
+      any product purchased is labeled food-grade.
+ja-JP:
+  name: 油脂、ココアバター
+  aliases:
+    - カカオバター
+    - ココアバター
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食品店で取り扱いがあります。食用グレードであることを確認して購入してください。
+    - 一般のスーパーではほとんど見かけないため、製菓専門店またはオンラインでの購入が現実的です。
+zh-CN:
+  name: 油脂，可可脂
+  aliases:
+    - 可可脂
+    - 可可黄油
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 食用可可脂一般在烘焙专卖店、进口食品店或网上购买，普通超市较少有售。
+    - 购买时请确认为食品级，以区别于化妆品用可可脂。

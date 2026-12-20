@@ -1,0 +1,23 @@
+fdc_id: 170765
+slug: fast-foods-quesadilla-with-chicken
+description: Fast foods, quesadilla, with chicken
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - chicken quesadilla
+  errand: null
+  notes: []
+ja-JP:
+  name: ファストフード、ケサディーヤ、チキン入り
+  aliases:
+    - チキンケサディーヤ
+  errand: null
+  notes: []
+zh-CN:
+  name: 快餐、墨西哥鸡肉夹饼（克萨迪亚）
+  aliases:
+    - 鸡肉夹饼
+    - 鸡肉墨西哥卷饼
+  errand: null
+  notes: []

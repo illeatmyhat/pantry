@@ -1,0 +1,35 @@
+fdc_id: 174625
+slug: cereals-quaker-instant-oatmeal-raisins-dates-and-walnuts-dry
+description: Cereals, QUAKER, Instant Oatmeal, raisins, dates and walnuts, dry
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - instant oatmeal with raisins, dates and walnuts
+    - flavored instant oatmeal packets
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Sold in single-serve packets in the hot cereal/oatmeal aisle.
+ja-JP:
+  name: シリアル、QUAKER、インスタントオートミール、レーズン・デーツ・くるみ入り、乾燥
+  aliases:
+    - インスタントオートミール
+    - オートミール
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 輸入食品店や大型スーパーのシリアル売り場で見つかることがあります。
+    - プレーンのオートミールはより一般的に入手できます。
+zh-CN:
+  name: 谷物，QUAKER（桂格），即食燕麦片，含葡萄干、椰枣和核桃，干
+  aliases:
+    - 即食燕麦片
+    - 水果坚果燕麦片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市麦片或冲调谷物货架可找到；进口品种可能需到进口超市或网购。

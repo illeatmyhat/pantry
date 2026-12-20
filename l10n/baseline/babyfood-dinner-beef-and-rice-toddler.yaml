@@ -1,0 +1,36 @@
+fdc_id: 172260
+slug: babyfood-dinner-beef-and-rice-toddler
+description: Babyfood, dinner, beef and rice, toddler
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - toddler beef and rice meal
+    - beef and rice baby dinner
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle among jarred and pouch toddler meals.
+ja-JP:
+  name: ベビーフード、ディナー、牛肉と米、幼児用
+  aliases:
+    - 幼児用ビーフライス
+    - ベビーフード 牛肉ごはん
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品コーナーの離乳食・幼児食売り場にあります。
+    - 和光堂やキユーピーなど国産の幼児向けレトルトが一般的です。
+zh-CN:
+  name: 婴儿食品、正餐、牛肉米饭、幼儿用
+  aliases:
+    - 幼儿牛肉米饭辅食
+    - 婴儿牛肉米糊餐
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的辅食货架可以找到。
+    - 进口品牌可在母婴专卖店或电商平台选购。

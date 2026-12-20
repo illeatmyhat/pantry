@@ -1,0 +1,39 @@
+fdc_id: 173547
+slug: infant-formula-mead-johnson-enfamil-prosobee-liquid-concentrate-reconstituted-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, ENFAMIL, PROSOBEE, liquid
+  concentrate, reconstituted, with ARA and DHA
+category: Baby Foods
+brand: Enfamil ProSobee
+en-US:
+  aliases:
+    - soy infant formula
+    - ProSobee soy formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside other infant formulas.
+    - This is a soy-based, lactose-free formula; concentrate is diluted with
+      water before feeding.
+ja-JP:
+  name: 乳児用調製粉乳、MEAD JOHNSON、ENFAMIL、PROSOBEE、液体濃縮タイプ、調乳済み、ARA・DHA配合
+  aliases:
+    - 大豆ベース乳児用ミルク
+    - ソイミルク（乳児用）
+  errand:
+    store: online
+    section: baby
+  notes:
+    - この大豆ベースの輸入粉ミルクは日本の店頭ではほとんど扱いがなく、輸入品通販で入手するのが現実的です。
+    - 大豆ベースなので、乳糖不使用のミルクを探す場合の選択肢になります。
+zh-CN:
+  name: 婴儿配方奶、MEAD JOHNSON、ENFAMIL、PROSOBEE、液体浓缩型、冲调后、添加ARA和DHA
+  aliases:
+    - 大豆配方奶
+    - 美赞臣大豆奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这是大豆基、不含乳糖的进口婴儿配方奶，通常需通过跨境电商购买。
+    - 适合对牛奶蛋白过敏或乳糖不耐的婴儿，可作为普通配方奶的替代。

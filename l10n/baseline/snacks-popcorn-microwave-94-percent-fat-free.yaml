@@ -1,0 +1,38 @@
+fdc_id: 173131
+slug: snacks-popcorn-microwave-94-percent-fat-free
+description: Snacks, popcorn, microwave, 94% fat free
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - 94% fat free microwave popcorn
+    - light microwave popcorn
+    - low-fat popcorn
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other microwave popcorn varieties.
+    - A lighter alternative to regular butter microwave popcorn.
+ja-JP:
+  name: スナック、ポップコーン、電子レンジ用、94%脂肪カット
+  aliases:
+    - 電子レンジポップコーン 低脂肪
+    - ヘルシーポップコーン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで電子レンジ用ポップコーンの売り場に置かれています。
+    - 通常の電子レンジポップコーンより脂肪分が少ないヘルシータイプです。
+zh-CN:
+  name: 零食，爆米花，微波炉版，94%脱脂
+  aliases:
+    - 低脂微波爆米花
+    - 脱脂爆米花
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可找到微波炉爆米花系列产品。
+    - 与普通黄油爆米花相比，脂肪含量更低，适合追求健康饮食的消费者。

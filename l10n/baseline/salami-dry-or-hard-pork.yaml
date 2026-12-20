@@ -1,0 +1,38 @@
+fdc_id: 172938
+slug: salami-dry-or-hard-pork
+description: Salami, dry or hard, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - dry salami
+    - hard salami
+    - pork salami
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found in the deli or packaged lunchmeat section, often near other cured
+      Italian meats.
+ja-JP:
+  name: サラミ、ドライまたはハード、豚肉
+  aliases:
+    - サラミ
+    - ドライサラミ
+    - ハードサラミ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場やおつまみ売り場で見つかります。
+zh-CN:
+  name: 萨拉米香肠，干式或硬质，猪肉
+  aliases:
+    - 萨拉米
+    - 萨拉米香肠
+    - 干萨拉米
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏熟食区或进口火腿肠区可找到，部分大型超市有售。

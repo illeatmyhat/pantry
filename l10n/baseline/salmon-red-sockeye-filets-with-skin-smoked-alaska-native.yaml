@@ -1,0 +1,39 @@
+fdc_id: 169813
+slug: salmon-red-sockeye-filets-with-skin-smoked-alaska-native
+description: Salmon, red (sockeye), filets with skin, smoked (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - smoked sockeye salmon
+    - smoked salmon fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look for smoked salmon at the seafood counter or in vacuum-sealed packs
+      near deli/seafood.
+    - Alaska Native traditionally smoked salmon is hard to find; commercial
+      smoked sockeye is the practical substitute.
+ja-JP:
+  name: サーモン、紅鮭(ベニザケ)、皮付き切り身、燻製(アラスカ先住民食)
+  aliases:
+    - スモークサーモン
+    - 紅鮭の燻製
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - スモークサーモンは精肉・鮮魚コーナーや輸入食品店で入手できます。
+    - アラスカ先住民の伝統的な燻製は入手困難なため、市販の紅鮭スモークが代用品です。
+zh-CN:
+  name: 鲑鱼，红鲑（红大马哈鱼），带皮鱼柳，烟熏（阿拉斯加原住民食品）
+  aliases:
+    - 烟熏三文鱼
+    - 红鲑烟熏鱼柳
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 烟熏三文鱼可在进口超市或大型超市的海鲜/冷藏区找到。
+    - 阿拉斯加原住民传统烟熏鱼难以买到，市售烟熏红鲑可作替代。

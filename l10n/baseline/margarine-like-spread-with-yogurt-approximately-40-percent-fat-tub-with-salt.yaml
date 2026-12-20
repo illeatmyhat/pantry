@@ -1,0 +1,40 @@
+fdc_id: 173586
+slug: margarine-like-spread-with-yogurt-approximately-40-percent-fat-tub-with-salt
+description: Margarine-like spread with yogurt, approximately 40% fat, tub, with salt
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - yogurt spread
+    - light margarine with yogurt
+    - reduced-fat spread
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or butter/margarine section, typically near tub
+      margarines and butter.
+    - A light margarine or butter spread can substitute if this specific
+      yogurt-blended variety is unavailable.
+ja-JP:
+  name: マーガリン様スプレッド・ヨーグルト入り、脂質約40%、タブ入り、加塩
+  aliases:
+    - ヨーグルトスプレッド
+    - 低脂肪マーガリン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱われることがあります。
+    - 国内では低脂肪マーガリンやソフトタイプのマーガリンで代用できます。
+zh-CN:
+  name: 类人造黄油涂抹酱，含酸奶，脂肪含量约40%，桶装，加盐
+  aliases:
+    - 酸奶涂抹酱
+    - 低脂人造黄油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 此类含酸奶的低脂涂抹酱在国内普通超市较少见，可在进口超市或会员店寻找。
+    - 普通低脂人造黄油或植物黄油可作为替代品。

@@ -1,0 +1,38 @@
+fdc_id: 169887
+slug: frankfurter-meatless
+description: Frankfurter, meatless
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - veggie hot dog
+    - meatless hot dog
+    - vegetarian frankfurter
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the refrigerated natural/vegetarian section or near the deli. Also
+      check the frozen foods aisle.
+ja-JP:
+  name: フランクフルター（肉なし・植物性）
+  aliases:
+    - ベジフランク
+    - 大豆ソーセージ
+    - ビーガンホットドッグ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - スーパーのハム・ソーセージ売り場または大豆加工品コーナーで見つかることが多いです。
+zh-CN:
+  name: 素食法兰克福香肠（无肉）
+  aliases:
+    - 素热狗
+    - 素香肠
+    - 植物蛋白肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 可在超市熟食或素食专区找到，部分门店冷冻区也有售。

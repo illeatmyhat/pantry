@@ -1,0 +1,38 @@
+fdc_id: 174490
+slug: ostrich-top-loin-cooked
+description: Ostrich, top loin, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ostrich steak
+    - ostrich loin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely in ordinary supermarkets; try a butcher, game meat specialist, or
+      order online frozen.
+    - Cooks like lean beef and is best served medium-rare.
+ja-JP:
+  name: ダチョウ肉、トップロイン、調理済み
+  aliases:
+    - ダチョウ肉
+    - オーストリッチ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱いがなく、精肉専門店やオンラインの冷凍販売で入手します。
+    - 赤身で牛肉に近く、レアからミディアムレアが向きます。
+zh-CN:
+  name: 鸵鸟肉、上腰肉（里脊）、熟
+  aliases:
+    - 鸵鸟肉
+    - 鸵鸟里脊
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，多通过电商或专营野味/特种肉的商家购买冷冻品。
+    - 肉质偏瘦近似牛肉，适合煎至三五分熟。

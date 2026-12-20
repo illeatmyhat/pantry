@@ -1,0 +1,41 @@
+fdc_id: 168901
+slug: pasta-homemade-made-with-egg-cooked
+description: Pasta, homemade, made with egg, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - fresh egg pasta
+    - homemade pasta
+    - egg noodles
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for fresh egg pasta in the refrigerated section; dried egg noodles
+      are a close shelf-stable substitute.
+    - Homemade versions are simply flour and eggs boiled until tender.
+ja-JP:
+  name: パスタ、自家製、卵入り、調理済み
+  aliases:
+    - 手打ちパスタ
+    - 自家製生パスタ
+    - 卵入りパスタ
+  errand:
+    store: primary
+    section: chilled_noodles
+  notes:
+    - 生パスタは冷蔵コーナーで販売されています。乾燥卵入りパスタはパスタ・乾麺コーナーをご確認ください。
+    - 自家製の場合は薄力粉または強力粉と卵で作られます。
+zh-CN:
+  name: 意大利面，自制，加鸡蛋，熟制
+  aliases:
+    - 鸡蛋意面
+    - 自制鲜意面
+    - 蛋黄意大利面
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 新鲜鸡蛋意面在大型超市的冷冻或冷藏区可找到，干制鸡蛋意面在进口食品区也有售。
+    - 可用普通干意面加鸡蛋自制，或以宽蛋面代替。

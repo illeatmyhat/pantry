@@ -1,0 +1,43 @@
+fdc_id: 169278
+slug: salsify-cooked-boiled-drained-without-salt
+description: Salsify, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - salsify
+    - oyster plant
+    - vegetable oyster
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh salsify is rarely carried at mainstream supermarkets; try farmers
+      markets, specialty grocers, or well-stocked produce stands in fall and
+      winter.
+    - Black salsify (scorzonera) is a close relative and may be easier to find;
+      parsnip or Jerusalem artichoke can substitute in many recipes.
+ja-JP:
+  name: サルシファイ（西洋ごぼう）、調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - サルシファイ
+    - 西洋ごぼう
+    - ホワイトサルシファイ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーでの取り扱いはほとんどなく、輸入食材店やデパ地下の高級野菜売り場で探すのが近道です。
+    - 国内では黒サルシファイ（スコルツォネーラ）が入手しやすいこともあり、ごぼうで代用できる場合もあります。
+zh-CN:
+  name: 婆罗门参，熟制，水煮，沥水，不加盐
+  aliases:
+    - 婆罗门参
+    - 蚝草根
+    - 西洋牛蒡
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 国内普通超市罕见此品，可在进口食品店或大型连锁超市的进口蔬菜区寻找。
+    - 牛蒡或菊芋口感相近，可作为替代食材。

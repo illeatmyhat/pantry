@@ -1,0 +1,23 @@
+fdc_id: 170372
+slug: pizza-hut-14-sausage-pizza-pan-crust
+description: PIZZA HUT 14" Sausage Pizza, Pan Crust
+category: Fast Foods
+brand: Pizza Hut
+en-US:
+  aliases:
+    - sausage pan pizza
+    - Pizza Hut sausage pizza
+  errand: null
+  notes: []
+ja-JP:
+  name: ピザハット 14インチ ソーセージピザ、パンクラスト
+  aliases:
+    - ピザハットのソーセージピザ
+  errand: null
+  notes: []
+zh-CN:
+  name: 必胜客 14英寸 香肠披萨，厚底（铁盘）
+  aliases:
+    - 必胜客香肠披萨
+  errand: null
+  notes: []

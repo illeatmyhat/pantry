@@ -1,0 +1,40 @@
+fdc_id: 171824
+slug: sauce-salsa-verde-ready-to-serve
+description: Sauce, salsa, verde, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - salsa verde
+    - green salsa
+    - tomatillo salsa
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments or Mexican foods aisle near other jarred salsas.
+    - Can be made at home with canned or fresh tomatillos if the bottled version
+      is unavailable.
+ja-JP:
+  name: ソース、サルサ、ベルデ（グリーンサルサ）、そのまま使えるタイプ
+  aliases:
+    - サルサベルデ
+    - グリーンサルサ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やスーパーの輸入食品コーナーで見つかることがあります。
+    - トマティーヨベースのメキシカンソースです。
+zh-CN:
+  name: 酱料、莎莎酱、绿莎莎酱、即食型
+  aliases:
+    - 绿莎莎酱
+    - 青莎莎酱
+    - 墨西哥绿辣椒酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台的墨西哥食品区可以找到。
+    - 国内普通超市较少见，可用自制或网购代替。

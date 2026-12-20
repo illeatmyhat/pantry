@@ -1,0 +1,39 @@
+fdc_id: 169917
+slug: oranges-raw-navels-includes-foods-for-usda-s-food-distribution-program
+description: Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - navel orange
+    - navel
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in the produce section; peak season is winter through
+      early spring.
+    - Seedless and easy to peel — the most common eating orange in US
+      supermarkets.
+ja-JP:
+  name: オレンジ、生、ネーブル（USDAの食料配給プログラム対象食品を含む）
+  aliases:
+    - ネーブルオレンジ
+    - ネーブル
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。
+    - 種がなく皮がむきやすい食べやすいオレンジです。
+zh-CN:
+  name: 橙子，生，脐橙（包括美国农业部食品分发计划食品）
+  aliases:
+    - 脐橙
+    - 甜橙
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 各大超市水果区常年有售，冬春季节品质最佳。
+    - 无籽易剥皮，是最常见的鲜食橙品种。

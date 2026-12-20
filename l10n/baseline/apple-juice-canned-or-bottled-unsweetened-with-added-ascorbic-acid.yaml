@@ -1,0 +1,38 @@
+fdc_id: 167771
+slug: apple-juice-canned-or-bottled-unsweetened-with-added-ascorbic-acid
+description: Apple juice, canned or bottled, unsweetened, with added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - apple juice
+    - apple juice with vitamin C
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled and canned juices.
+    - Most apple juices are sold with added vitamin C; check the label if you
+      need an unsweetened variety without additives.
+ja-JP:
+  name: アップルジュース、缶または瓶入り、無糖、アスコルビン酸添加
+  aliases:
+    - りんごジュース
+    - アップルジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュース・飲料コーナーで購入できます。
+    - 無糖タイプはラベルに「砂糖不使用」と記載されていることを確認してください。
+zh-CN:
+  name: 苹果汁，罐装或瓶装，无糖，添加抗坏血酸
+  aliases:
+    - 苹果汁
+    - 维C苹果汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区即可购买，常见罐装或瓶装产品。
+    - 购买时注意选择标注

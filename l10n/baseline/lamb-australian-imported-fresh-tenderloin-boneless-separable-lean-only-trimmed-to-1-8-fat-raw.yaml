@@ -1,0 +1,40 @@
+fdc_id: 172652
+slug: lamb-australian-imported-fresh-tenderloin-boneless-separable-lean-only-trimmed-to-1-8-fat-raw
+description: Lamb, Australian, imported, fresh, tenderloin, boneless, separable
+  lean only, trimmed to 1/8" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb tenderloin
+    - Australian lamb tenderloin
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb tenderloin is a small, premium cut; ask the butcher counter or order
+      online if not in the case.
+    - Imported Australian lamb is common in US supermarkets, but tenderloin
+      specifically may need a butcher.
+ja-JP:
+  name: 羊肉、オーストラリア産、輸入、生鮮（非加工）、ヒレ肉、骨なし、赤身のみ、脂肪を1/8インチに整形、生
+  aliases:
+    - ラムヒレ
+    - ラムテンダーロイン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムのヒレは希少な部位で、輸入食材店や精肉店、通販での入手が現実的です。
+    - 一般的なラム肉はチョップやモモが中心で、ヒレは取り寄せになることが多いです。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），里脊，去骨，仅瘦肉，脂肪修整至1/8英寸，生
+  aliases:
+    - 羊里脊
+    - 澳洲羊里脊
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊里脊属于较稀有的部位，建议在进口超市、精品肉铺或电商购买。
+    - 普通超市多见羊腿和羊排，里脊往往需要专门选购。

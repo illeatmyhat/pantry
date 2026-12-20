@@ -1,0 +1,39 @@
+fdc_id: 168778
+slug: puddings-chocolate-ready-to-eat
+description: Puddings, chocolate, ready-to-eat
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate pudding cup
+    - ready-to-eat chocolate pudding
+    - snack pack chocolate pudding
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside other shelf-stable pudding cups;
+      refrigerated versions are also available in the dairy section.
+    - No preparation needed — comes pre-made in individual serving cups.
+ja-JP:
+  name: プディング、チョコレート、食べ切りタイプ（調理済み）
+  aliases:
+    - チョコレートプリン
+    - チョコプリン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーや輸入食品コーナーで見かけることがあります。
+    - 日本のチョコレートプリンと類似しており、代替品として利用できます。
+zh-CN:
+  name: 布丁，巧克力味，即食型
+  aliases:
+    - 巧克力布丁杯
+    - 即食巧克力布丁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常陈列在零食区或进口食品区，部分超市冷藏区也有售。
+    - 国内常见杯装果冻布丁可作为替代品。

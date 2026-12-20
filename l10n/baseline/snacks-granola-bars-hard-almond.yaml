@@ -1,0 +1,41 @@
+fdc_id: 167543
+slug: snacks-granola-bars-hard-almond
+description: Snacks, granola bars, hard, almond
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - almond granola bar
+    - hard granola bar
+    - crunchy granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack bar aisle alongside other granola and cereal bars.
+    - Soft granola bars are a close substitute if the crunchy texture isn't
+      essential.
+ja-JP:
+  name: スナック、グラノーラバー、ハードタイプ、アーモンド
+  aliases:
+    - アーモンドグラノーラバー
+    - 硬いグラノーラバー
+    - クランチグラノーラバー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。
+    - ソフトタイプのグラノーラバーで代用も可能です。
+zh-CN:
+  name: 零食，格兰诺拉燕麦棒，硬型，杏仁
+  aliases:
+    - 杏仁燕麦棒
+    - 硬质格兰诺拉棒
+    - 脆粒燕麦棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区与其他谷物棒一同陈列。
+    - 若找不到硬质款，软质格兰诺拉棒可作为替代。

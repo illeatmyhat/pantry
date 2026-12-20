@@ -1,0 +1,37 @@
+fdc_id: 174756
+slug: beef-ground-97-percent-lean-meat-3-percent-fat-crumbles-cooked-pan-browned
+description: Beef, ground, 97% lean meat / 3% fat, crumbles, cooked, pan-browned
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - extra lean ground beef
+    - 97% lean ground beef
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the meat case; 97% lean is the leanest grade, often near the
+      ground turkey.
+    - If unavailable, 93% lean is the closest common substitute.
+ja-JP:
+  name: 牛肉、ひき肉、赤身97%／脂肪3%、そぼろ状、加熱調理済み、フライパンで焼いたもの
+  aliases:
+    - 牛ひき肉
+    - 牛挽き肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーで生のひき肉として販売。日本では赤身率の高い牛ひき肉は少なく、合いびきや普通の牛ひき肉で代用することが多い。
+zh-CN:
+  name: 牛肉、绞碎、瘦肉97%／脂肪3%、碎末状、煮熟、煎制上色
+  aliases:
+    - 牛肉馅
+    - 牛肉碎
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买生牛肉馅，超市多为普通肥瘦比例。
+    - 若买不到高瘦肉率的，可选购精瘦牛肉自行绞碎。

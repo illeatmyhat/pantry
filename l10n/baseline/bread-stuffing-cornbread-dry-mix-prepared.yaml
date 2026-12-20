@@ -1,0 +1,36 @@
+fdc_id: 172693
+slug: bread-stuffing-cornbread-dry-mix-prepared
+description: Bread, stuffing, cornbread, dry mix, prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cornbread stuffing
+    - cornbread dressing
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Dry cornbread stuffing mix is sold near the bread or stuffing mixes aisle;
+      simply prepare with broth and butter per package directions.
+    - Common at most supermarkets, especially around the holiday season.
+ja-JP:
+  name: パン、スタッフィング、コーンブレッド、ドライミックス、調理済み
+  aliases:
+    - コーンブレッドスタッフィング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで乾燥ミックスが入手可能です。
+    - アメリカの感謝祭料理として知られており、一般的なスーパーでの取り扱いは少ないです。
+zh-CN:
+  name: 面包，填料，玉米面包，干混合物，已制备
+  aliases:
+    - 玉米面包填馅料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 该产品在一般超市较难找到，可在进口食品超市或跨境电商平台购买干混合物。
+    - 常见于美式感恩节料理，国内普通超市通常无售。

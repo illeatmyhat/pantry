@@ -1,0 +1,26 @@
+fdc_id: 169832
+slug: t-g-i-friday-s-friday-s-shrimp-breaded
+description: T.G.I. FRIDAY'S, FRIDAY'S Shrimp, breaded
+category: Restaurant Foods
+brand: T.G.I. FRIDAY'S
+en-US:
+  aliases:
+    - breaded shrimp
+  errand: null
+  notes:
+    - This is a restaurant menu item served at T.G.I. Friday's, not a retail
+      product.
+ja-JP:
+  name: T.G.I.フライデーズ、フライデーズ・シュリンプ、パン粉付け
+  aliases:
+    - フライドシュリンプ
+  errand: null
+  notes:
+    - T.G.I.フライデーズのレストランメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 星期五餐厅（T.G.I. FRIDAY'S），星期五虾，裹面包屑
+  aliases:
+    - 炸虾
+  errand: null
+  notes:
+    - 这是星期五餐厅的菜单菜品，并非零售商品。

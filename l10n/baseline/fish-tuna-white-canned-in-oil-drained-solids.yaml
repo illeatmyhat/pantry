@@ -1,0 +1,39 @@
+fdc_id: 175157
+slug: fish-tuna-white-canned-in-oil-drained-solids
+description: Fish, tuna, white, canned in oil, drained solids
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - albacore tuna in oil
+    - canned white tuna
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned fish aisle; white (albacore) tuna sits next to light
+      tuna.
+    - Oil-packed and water-packed versions are usually side by side.
+ja-JP:
+  name: 魚、マグロ、白身（ビンナガ）、油漬け缶詰、固形分のみ
+  aliases:
+    - ツナ缶（油漬け）
+    - ホワイトツナ
+    - ビンナガマグロ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのツナ缶売り場にあります。
+    - 油漬けと水煮（ノンオイル）が並んで置かれていることが多いです。
+zh-CN:
+  name: 鱼，金枪鱼，白肉（长鳍金枪鱼），油浸罐头，沥干固形物
+  aliases:
+    - 油浸金枪鱼罐头
+    - 白肉金枪鱼罐头
+    - 吞拿鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头食品区可以找到，与水浸金枪鱼罐头通常摆在一起。

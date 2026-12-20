@@ -1,0 +1,41 @@
+fdc_id: 173412
+slug: butter-oil-anhydrous
+description: Butter oil, anhydrous
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - anhydrous milkfat
+    - AMF
+    - butterfat oil
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Sold in specialty baking and food-service supply stores; rarely found in
+      ordinary supermarkets.
+    - Ghee (clarified butter) is the closest widely available substitute and is
+      found in most grocery stores.
+ja-JP:
+  name: バターオイル、無水
+  aliases:
+    - 無水バターオイル
+    - AMF（無水乳脂肪）
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓・業務用食材店や輸入食品店で取り扱われることがあります。
+    - 代替品としてはギー（精製バター）が近く、一部スーパーや輸入食品店で入手できます。
+zh-CN:
+  name: 黄油油脂，无水
+  aliases:
+    - 无水黄油脂
+    - 无水乳脂
+    - AMF
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 通常在烘焙原料专卖店或进口食品超市可以找到，普通超市较少售卖。
+    - 酥油（精制黄油）是最接近的替代品，在大型超市的烘焙区或进口商品区可购买。

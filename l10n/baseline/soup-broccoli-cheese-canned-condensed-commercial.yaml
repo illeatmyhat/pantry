@@ -1,0 +1,36 @@
+fdc_id: 171178
+slug: soup-broccoli-cheese-canned-condensed-commercial
+description: Soup, broccoli cheese, canned, condensed, commercial
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - broccoli cheese soup
+    - broccoli cheddar soup
+    - canned broccoli cheese soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other condensed soups; add an
+      equal part water or milk before heating.
+    - Using milk instead of water gives a creamier result.
+ja-JP:
+  name: スープ、ブロッコリーチーズ、缶詰、濃縮タイプ、市販品
+  aliases:
+    - ブロッコリーチーズスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。使用時は同量の水または牛乳で薄めて温めてください。
+zh-CN:
+  name: 汤，西兰花奶酪汤，罐装，浓缩型，商业产品
+  aliases:
+    - 西兰花奶酪浓缩汤罐头
+    - 奶油西兰花汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，使用时需加等量水或牛奶稀释后加热。

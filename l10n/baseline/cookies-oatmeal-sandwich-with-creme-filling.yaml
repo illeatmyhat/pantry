@@ -1,0 +1,38 @@
+fdc_id: 171842
+slug: cookies-oatmeal-sandwich-with-creme-filling
+description: Cookies, oatmeal sandwich, with creme filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal cream pies
+    - oatmeal sandwich cookies
+    - oatmeal creme cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie/snack aisle of most supermarkets.
+    - Often sold in multipacks near other soft-baked sandwich cookies.
+ja-JP:
+  name: クッキー、オートミールサンドイッチ、クリームフィリング入り
+  aliases:
+    - オートミールクリームサンド
+    - オートミールクッキーサンド
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキー売り場で見つかることがあります。
+    - 輸入菓子コーナーにある場合もあります。
+zh-CN:
+  name: 饼干，燕麦夹心，含奶油夹心
+  aliases:
+    - 燕麦夹心饼干
+    - 燕麦奶油三明治饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可找到类似产品。
+    - 进口超市或电商平台有更多品类选择。

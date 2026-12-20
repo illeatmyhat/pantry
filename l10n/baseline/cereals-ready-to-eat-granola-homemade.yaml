@@ -1,0 +1,40 @@
+fdc_id: 171646
+slug: cereals-ready-to-eat-granola-homemade
+description: Cereals ready-to-eat, granola, homemade
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - homemade granola
+    - granola
+    - granola cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Store-bought granola is widely available in the cereal or natural foods
+      aisle; homemade versions are simply baked at home with oats, sweetener,
+      and oil.
+    - Bulk bins at natural food stores often carry granola if you prefer to buy
+      rather than make it.
+ja-JP:
+  name: 即席シリアル（グラノーラ、手作り）
+  aliases:
+    - グラノーラ
+    - 手作りグラノーラ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - 市販のグラノーラはスーパーのシリアル・ジャムコーナーで購入できます。手作りの場合はオートミール、はちみつ、油などをオーブンで焼いて作ります。
+zh-CN:
+  name: 即食谷物，燕麦片（格兰诺拉麦片，家庭自制）
+  aliases:
+    - 格兰诺拉麦片
+    - 燕麦脆
+    - 自制麦片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 市售格兰诺拉麦片在超市谷物/早餐食品区均可购买；自制版本只需用燕麦、蜂蜜和油在烤箱中烘烤即可。

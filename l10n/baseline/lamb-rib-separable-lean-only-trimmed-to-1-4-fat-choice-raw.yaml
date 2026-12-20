@@ -1,0 +1,37 @@
+fdc_id: 172493
+slug: lamb-rib-separable-lean-only-trimmed-to-1-4-fat-choice-raw
+description: Lamb, rib, separable lean only, trimmed to 1/4" fat, choice, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb rib chops
+    - rack of lamb
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Look for lamb rib chops or a rack of lamb in the fresh meat case.
+    - Smaller supermarkets may stock it only frozen or require a butcher counter.
+ja-JP:
+  name: 羊肉、リブ、赤身のみ、脂肪を1/4インチに整形、チョイス等級、生
+  aliases:
+    - ラムラック
+    - ラムチョップ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラム肉は輸入食材店や精肉専門店、大型スーパーの冷凍コーナーで見つかりやすいです。
+    - 一般のスーパーでは取り扱いが少なく、冷凍品が中心です。
+zh-CN:
+  name: 羊肉、肋部、仅瘦肉、脂肪修整至1/4英寸、特选级、生
+  aliases:
+    - 羊肋排
+    - 羊排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在大型超市冷冻区或进口超市的肉类区购买。
+    - 清真肉店或专门的羊肉店货源更稳定。

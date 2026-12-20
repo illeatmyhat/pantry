@@ -1,0 +1,39 @@
+fdc_id: 168567
+slug: tomatoes-sun-dried
+description: Tomatoes, sun-dried
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sun-dried tomatoes
+    - dried tomatoes
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find them in the produce section loose or packaged, or in the
+      condiments/antipasto aisle packed in oil.
+    - Oil-packed and dry-packed varieties are both common in most supermarkets.
+ja-JP:
+  name: トマト、セミドライ（天日干し）
+  aliases:
+    - ドライトマト
+    - サンドライトマト
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 輸入食品コーナーやオリーブ・ピクルス売り場に並んでいることが多いです。
+    - 乾燥タイプとオイル漬けタイプがあります。
+zh-CN:
+  name: 番茄，日晒干制
+  aliases:
+    - 日晒番茄干
+    - 风干番茄
+    - 番茄干
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 在超市的干货区或进口食品区可找到，也有油浸装产品。
+    - 部分大型超市的调味品区亦有售。

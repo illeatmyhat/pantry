@@ -1,0 +1,37 @@
+fdc_id: 167711
+slug: beverages-chocolate-flavored-drink-whey-and-milk-based
+description: Beverages, Chocolate-flavored drink, whey and milk based
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate milk drink
+    - chocolate whey drink
+    - chocolate flavored milk beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for shelf-stable versions in the beverage aisle or refrigerated
+      versions near dairy.
+    - Often sold as a single-serve bottle or juice-box style carton.
+ja-JP:
+  name: 飲料、チョコレート風味ドリンク、ホエイ・乳ベース
+  aliases:
+    - チョコレートドリンク
+    - ミルクチョコドリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - チルドタイプはチルド飲料コーナー、常温タイプは飲料コーナーで見つかります。
+zh-CN:
+  name: 饮料，巧克力风味饮品，乳清与牛乳基底
+  aliases:
+    - 巧克力牛奶饮料
+    - 巧克力风味乳饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或乳制品冷藏区均可找到，常见有常温及冷藏两种包装形式。

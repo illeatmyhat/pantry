@@ -1,0 +1,39 @@
+fdc_id: 170882
+slug: milk-sheep-fluid
+description: Milk, sheep, fluid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - sheep's milk
+    - ewe's milk
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Rarely stocked at mainstream supermarkets; look at Middle Eastern,
+      Mediterranean, or specialty grocery stores.
+    - Goat's milk or cow's milk can substitute in most recipes, though flavor
+      will differ.
+ja-JP:
+  name: 羊乳、液状（フレッシュ）
+  aliases:
+    - シープミルク
+    - 羊のミルク
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店や一部のデパ地下で取り扱いがある場合があります。
+    - 入手困難な場合は山羊乳や牛乳で代用できます。
+zh-CN:
+  name: 绵羊奶，液态
+  aliases:
+    - 羊奶
+    - 绵羊鲜奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 普通超市较少见，可在进口超市或高端会员店找到。
+    - 不易购得时可用山羊奶或牛奶代替，风味略有差异。

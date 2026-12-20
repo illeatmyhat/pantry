@@ -1,0 +1,38 @@
+fdc_id: 170543
+slug: taro-cooked-with-salt
+description: Taro, cooked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cooked taro
+    - taro root
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for fresh taro root in the produce section; some stores also carry it
+      frozen or canned in the international aisle.
+    - Taro can be substituted with potato or yuca in many dishes.
+ja-JP:
+  name: タロイモ、調理済み、塩味
+  aliases:
+    - 里芋（タロイモ）
+    - タロイモの塩ゆで
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のタロイモを購入し、自宅で調理するのが一般的です。
+    - 里芋で代用できる場合があります。
+zh-CN:
+  name: 芋头，煮熟，加盐
+  aliases:
+    - 芋头
+    - 香芋
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜芋头在超市蔬菜区即可购得，部分超市也有冷冻芋头块。
+    - 可用山药或土豆代替芋头。

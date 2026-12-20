@@ -1,0 +1,29 @@
+fdc_id: 172037
+slug: fast-foods-shrimp-breaded-and-fried
+description: Fast foods, shrimp, breaded and fried
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fried shrimp
+    - popcorn shrimp
+  errand: null
+  notes:
+    - This is a fast-food menu item. For a similar product at retail, look for
+      breaded shrimp in the supermarket frozen section.
+ja-JP:
+  name: ファストフード、エビ、パン粉付け・揚げ
+  aliases:
+    - エビフライ
+    - フライドシュリンプ
+  errand: null
+  notes:
+    - これはファストフードのメニュー品です。家庭で買うなら冷凍食品売り場の冷凍エビフライが近い商品です。
+zh-CN:
+  name: 快餐、虾、裹面包屑油炸
+  aliases:
+    - 炸虾
+    - 面包虾
+  errand: null
+  notes:
+    - 这是快餐菜品。如需类似产品，可在超市冷冻区购买冷冻裹粉炸虾。

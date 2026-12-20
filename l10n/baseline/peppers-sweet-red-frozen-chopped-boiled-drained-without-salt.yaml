@@ -1,0 +1,37 @@
+fdc_id: 168548
+slug: peppers-sweet-red-frozen-chopped-boiled-drained-without-salt
+description: Peppers, sweet, red, frozen, chopped, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen red bell pepper
+    - frozen diced red pepper
+    - frozen chopped red pepper
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetable aisle, often sold in mixed pepper blends or
+      as straight red pepper. Fresh red bell peppers from the produce section
+      can substitute if you chop them yourself.
+ja-JP:
+  name: ピーマン（赤・スイート）、冷凍、刻み、茹で、水切り、食塩不使用
+  aliases:
+    - 冷凍赤パプリカ
+    - 冷凍赤ピーマン（カット済み）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されています。生の赤パプリカで代用可能です。
+zh-CN:
+  name: 甜椒（红色）、冷冻、切碎、煮熟、沥干、不加盐
+  aliases:
+    - 冷冻红甜椒
+    - 冷冻红椒丁
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，也可用新鲜红甜椒切碎后自行烹饪替代。

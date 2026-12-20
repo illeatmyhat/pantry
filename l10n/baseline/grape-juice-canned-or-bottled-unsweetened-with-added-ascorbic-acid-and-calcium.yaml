@@ -1,0 +1,41 @@
+fdc_id: 168207
+slug: grape-juice-canned-or-bottled-unsweetened-with-added-ascorbic-acid-and-calcium
+description: Grape juice, canned or bottled, unsweetened, with added ascorbic
+  acid and calcium
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - grape juice
+    - white grape juice
+    - 100% grape juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other bottled or canned 100% fruit
+      juices.
+    - Check the label for added calcium and vitamin C if those nutrients matter
+      for your diet.
+ja-JP:
+  name: グレープジュース、缶または瓶詰め、無糖、アスコルビン酸およびカルシウム添加
+  aliases:
+    - ぶどうジュース
+    - グレープジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで瓶詰めや紙パックのぶどうジュースとして販売されています。
+    - ビタミンCとカルシウムが添加されたものを選ぶ場合はラベルをご確認ください。
+zh-CN:
+  name: 葡萄汁，罐装或瓶装，无糖，添加抗坏血酸和钙
+  aliases:
+    - 葡萄汁
+    - 纯葡萄汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的果汁货架上可以找到瓶装或罐装葡萄汁。
+    - 购买时注意查看标签，确认是否添加了维生素C和钙。

@@ -1,0 +1,41 @@
+fdc_id: 172508
+slug: lamb-cubed-for-stew-or-kabob-leg-and-shoulder-separable-lean-only-trimmed-to-1-4-fat-raw
+description: Lamb, cubed for stew or kabob (leg and shoulder), separable lean
+  only, trimmed to 1/4" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb stew meat
+    - lamb kabob meat
+    - lamb cubes
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Larger supermarkets may carry precut lamb stew cubes, but a butcher is the
+      more reliable source.
+    - Ask the butcher to cube leg or shoulder if precut isn't stocked.
+ja-JP:
+  name: ラム肉、シチュー用またはケバブ用角切り（もも肉および肩肉）、赤身のみ、脂肪を1/4インチに整形、生
+  aliases:
+    - ラム角切り肉
+    - ラムシチュー用肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通のスーパーではラム肉の取り扱いが限られるため、輸入食材店や精肉専門店が確実です。
+    - かたまり肉を購入して角切りにしてもよいです。
+zh-CN:
+  name: 羊肉，炖煮或烤肉串用切块（腿肉和肩肉），仅瘦肉，修整至1/4英寸脂肪，生
+  aliases:
+    - 羊肉块
+    - 炖羊肉块
+    - 羊肉串肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 大型超市或清真肉铺常见羊腿肉、羊肩肉，可请店家切块。
+    - 也可买整块腿肉或肩肉回家自行切丁。

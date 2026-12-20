@@ -1,0 +1,26 @@
+fdc_id: 170697
+slug: fast-foods-onion-rings-breaded-and-fried
+description: Fast foods, onion rings, breaded and fried
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - onion rings
+  errand: null
+  notes:
+    - Fast-food onion rings are a restaurant menu item; frozen breaded onion
+      rings are sold in the supermarket freezer aisle as a substitute.
+ja-JP:
+  name: ファストフード、オニオンリング、パン粉付け・揚げ
+  aliases:
+    - オニオンリング
+  errand: null
+  notes:
+    - ファストフード店のメニュー品です。冷凍のオニオンリングなら一部スーパーの冷凍食品売り場で代用品として入手できます。
+zh-CN:
+  name: 快餐、洋葱圈、裹面包屑油炸
+  aliases:
+    - 洋葱圈
+  errand: null
+  notes:
+    - 这是快餐店的菜品。冷冻裹粉洋葱圈可在部分超市冷冻区作为替代品购买。

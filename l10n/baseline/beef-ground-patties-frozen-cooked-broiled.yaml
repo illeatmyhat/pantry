@@ -1,0 +1,35 @@
+fdc_id: 169447
+slug: beef-ground-patties-frozen-cooked-broiled
+description: Beef, ground, patties, frozen, cooked, broiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - frozen beef patties
+    - frozen hamburger patties
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen meat section; fresh ground beef in the meat case is an
+      easy substitute.
+ja-JP:
+  name: 牛肉、ひき肉、パティ、冷凍、調理済み、ブロイル
+  aliases:
+    - 冷凍ハンバーグパティ
+    - 冷凍ビーフパティ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーで探す。生の牛ひき肉から自作することもできる。
+zh-CN:
+  name: 牛肉、肉糜、肉饼、冷冻、熟制、炙烤
+  aliases:
+    - 冷冻牛肉饼
+    - 冷冻汉堡肉饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区可找到；也可用新鲜牛肉糜自制。

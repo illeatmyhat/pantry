@@ -1,0 +1,38 @@
+fdc_id: 170145
+slug: seeds-breadfruit-seeds-boiled
+description: Seeds, breadfruit seeds, boiled
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - breadfruit seeds
+    - boiled breadfruit seeds
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh or frozen breadfruit seeds at Caribbean, Pacific Islander,
+      or Asian specialty markets.
+    - No widely available substitute; canned or frozen versions may be found
+      online.
+ja-JP:
+  name: 種子、パンノキの種、茹で
+  aliases:
+    - パンノキの種
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やアジア系スーパーで取り扱いがある場合があります。
+    - 冷凍品はオンラインでも入手できることがあります。
+zh-CN:
+  name: 种子，面包果种子，煮熟
+  aliases:
+    - 面包树种子
+    - 面包果籽
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或东南亚食材专卖店寻找。
+    - 有时可通过跨境电商购买冷冻品。

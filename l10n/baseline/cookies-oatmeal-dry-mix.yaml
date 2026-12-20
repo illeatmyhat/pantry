@@ -1,0 +1,35 @@
+fdc_id: 174960
+slug: cookies-oatmeal-dry-mix
+description: Cookies, oatmeal, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - oatmeal cookie mix
+    - oatmeal cookie baking mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other cookie and cake mixes.
+    - Just-add-butter or just-add-egg style pouches are widely available.
+ja-JP:
+  name: クッキー、オートミール、ドライミックス
+  aliases:
+    - オートミールクッキーミックス
+    - クッキーの素（オートミール）
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店やオンラインで取り扱いがあります。国内スーパーではクッキーミックスの取り扱いは限られています。
+zh-CN:
+  name: 曲奇，燕麦，干混合粉
+  aliases:
+    - 燕麦曲奇预拌粉
+    - 燕麦饼干混合粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在大型超市的烘焙原料区可以找到，部分超市也在进口食品区有售。

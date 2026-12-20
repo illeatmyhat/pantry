@@ -1,0 +1,41 @@
+fdc_id: 173212
+slug: beverages-tea-black-ready-to-drink-decaffeinated
+description: Beverages, tea, black, ready to drink, decaffeinated
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - decaf black tea
+    - ready-to-drink decaf tea
+    - bottled decaf black tea
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for bottled or canned ready-to-drink decaf black tea in the bottled
+      beverages aisle alongside other iced teas.
+    - Unsweetened and sweetened versions are both commonly available.
+ja-JP:
+  name: 飲料、紅茶、ブラック、レディ・トゥ・ドリンク、カフェインレス
+  aliases:
+    - カフェインレス紅茶（ペットボトル）
+    - デカフェ紅茶
+    - ノンカフェイン紅茶飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ペットボトル飲料コーナーで、紅茶飲料の棚を探してください。
+    - カフェインレス専用商品が少ない場合は、ハーブティー飲料が代替になることがあります。
+zh-CN:
+  name: 饮料、红茶、黑红茶、即饮、脱咖啡因
+  aliases:
+    - 无咖啡因即饮红茶
+    - 低因红茶饮料
+    - 脱因瓶装红茶
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的瓶装茶饮料货架上可以找到即饮无咖啡因红茶。
+    - 脱咖啡因红茶饮料在国内较少见，如不易找到可考虑网购或在进口超市选购。

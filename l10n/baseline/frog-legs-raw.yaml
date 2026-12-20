@@ -1,0 +1,37 @@
+fdc_id: 168148
+slug: frog-legs-raw
+description: Frog legs, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - frog legs
+    - frog's legs
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked by ordinary supermarkets; check Asian markets or
+      specialty/gourmet seafood counters.
+    - Often sold frozen rather than fresh.
+ja-JP:
+  name: カエルの脚、生
+  aliases:
+    - 食用ガエル
+    - カエル肉
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 一般のスーパーではほぼ扱わず、輸入食材店やアジア食材店、業務用食材店で冷凍品として探すとよい。
+zh-CN:
+  name: 蛙腿，生
+  aliases:
+    - 田鸡腿
+    - 牛蛙腿
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 可在菜市场或卖活鲜的水产摊位购买活牛蛙，请摊主处理。
+    - 普通超市少见，部分大型超市或冷冻区可能有冻品。

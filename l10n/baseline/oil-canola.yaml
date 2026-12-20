@@ -1,0 +1,39 @@
+fdc_id: 172336
+slug: oil-canola
+description: Oil, canola
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - canola oil
+    - rapeseed oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside vegetable and olive oils.
+    - A neutral-flavored all-purpose oil; vegetable oil is the closest everyday
+      substitute.
+ja-JP:
+  name: 油、キャノーラ
+  aliases:
+    - キャノーラ油
+    - 菜種油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油売り場でサラダ油や菜種油と並んで販売されています。
+    - 菜種油とほぼ同じものとして使えます。
+zh-CN:
+  name: 油，芥花籽油
+  aliases:
+    - 菜籽油
+    - 芥花油
+    - 低芥酸菜籽油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市食用油货架上可以找到，通常与大豆油、玉米油等并列陈列。
+    - 与普通菜籽油风味相近，可互相替代，但注意两者芥酸含量有所不同。

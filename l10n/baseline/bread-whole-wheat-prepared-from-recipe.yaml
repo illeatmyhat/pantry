@@ -1,0 +1,37 @@
+fdc_id: 172690
+slug: bread-whole-wheat-prepared-from-recipe
+description: Bread, whole-wheat, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - homemade whole wheat bread
+    - whole wheat bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bakery or bread aisle; most supermarkets carry whole wheat
+      loaves if you prefer not to bake from scratch.
+    - Whole wheat flour is in the baking aisle if making from recipe.
+ja-JP:
+  name: パン、全粒粉、レシピから手作り
+  aliases:
+    - 全粒粉パン
+    - ホールウィートブレッド
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパンコーナーで全粒粉食パンが購入できます。
+    - 手作りする場合は全粒粉（強力粉）を製菓・製パン材料コーナーでお求めください。
+zh-CN:
+  name: 面包，全麦，按食谱自制
+  aliases:
+    - 全麦面包
+    - 家常全麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 各大超市烘焙区或面包区均有全麦面包出售，如需自制可在粮油区购买全麦面粉。

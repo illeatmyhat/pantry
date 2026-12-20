@@ -1,0 +1,38 @@
+fdc_id: 175089
+slug: beverages-tea-instant-lemon-sweetened-powder
+description: Beverages, tea, instant, lemon, sweetened, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant lemon tea powder
+    - sweetened lemon iced tea mix
+    - lemon tea mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle near powdered drink mixes and instant teas.
+    - Common brands include powdered iced tea mixes in canisters or single-serve
+      packets.
+ja-JP:
+  name: 飲料、紅茶、インスタント、レモン、加糖、粉末
+  aliases:
+    - レモンティーパウダー
+    - インスタントレモンティー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや粉末ドリンクコーナーで見つかります。
+zh-CN:
+  name: 饮料、茶、速溶、柠檬味、加糖、粉末
+  aliases:
+    - 速溶柠檬茶粉
+    - 柠檬茶冲剂
+    - 柠檬茶粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区的冲调饮品货架上可找到，通常以罐装或小袋装出售。

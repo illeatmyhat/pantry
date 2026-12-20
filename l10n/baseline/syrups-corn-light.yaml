@@ -1,0 +1,37 @@
+fdc_id: 168837
+slug: syrups-corn-light
+description: Syrups, corn, light
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - light corn syrup
+    - white corn syrup
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle alongside other syrups and sweeteners.
+    - Can sometimes be substituted with simple syrup or golden syrup in recipes.
+ja-JP:
+  name: シロップ類、コーンシロップ、ライト（淡色）
+  aliases:
+    - コーンシロップ
+    - 水あめ（コーン）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 代替品として国産の水あめが近い用途に使えます。
+zh-CN:
+  name: 糖浆，玉米糖浆，淡色
+  aliases:
+    - 浅色玉米糖浆
+    - 玉米糖稀
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，可前往进口食品超市或跨境电商购买。
+    - 可用麦芽糖或葡萄糖浆作为部分替代品。

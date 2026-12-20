@@ -1,0 +1,38 @@
+fdc_id: 174690
+slug: beef-top-loin-filet-boneless-separable-lean-only-trimmed-to-1-8-fat-select-cooked-grilled
+description: Beef, top loin filet, boneless, separable lean only, trimmed to
+  1/8" fat, select, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top loin filet
+    - strip steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as boneless strip steak in the meat case.
+    - Look for select-grade boneless top loin or New York strip.
+ja-JP:
+  name: 牛肉、トップロインフィレ、骨なし、赤身のみ、脂身を8分の1インチに整形、セレクト等級、加熱、グリル
+  aliases:
+    - サーロインステーキ
+    - ストリップステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生のステーキ用肉として販売されている。
+    - 輸入牛のステーキ肉は大型スーパーや精肉店で入手しやすい。
+zh-CN:
+  name: 牛肉，上腰肉里脊排，去骨，仅瘦肉，修整至1/8英寸脂肪，精选级，烹制，烤制
+  aliases:
+    - 西冷牛排
+    - 纽约客牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在超市生鲜肉区可买到生的去骨牛排。
+    - 进口牛排在大型超市或会员店更易找到。

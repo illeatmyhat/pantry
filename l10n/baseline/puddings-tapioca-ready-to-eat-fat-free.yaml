@@ -1,0 +1,40 @@
+fdc_id: 168798
+slug: puddings-tapioca-ready-to-eat-fat-free
+description: Puddings, tapioca, ready-to-eat, fat free
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - tapioca pudding cup
+    - fat-free tapioca pudding
+    - ready-to-eat tapioca pudding
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snack or pudding cup aisle alongside gelatin cups and
+      other ready-to-eat desserts.
+    - Fat-free versions are widely available at major supermarkets.
+ja-JP:
+  name: プディング、タピオカ、レディ・トゥ・イート、無脂肪
+  aliases:
+    - タピオカプリン
+    - タピオカプディング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 国内では類似品としてタピオカ入りゼリーカップが代替になる場合があります。
+zh-CN:
+  name: 布丁，木薯，即食，无脂
+  aliases:
+    - 木薯布丁
+    - 西米布丁
+    - 即食布丁杯
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或甜品区可以找到即食布丁杯。
+    - 无脂款式在大型超市较为常见。

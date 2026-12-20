@@ -1,0 +1,39 @@
+fdc_id: 170927
+slug: spices-mace-ground
+description: Spices, mace, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground mace
+    - mace spice
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle; less common than nutmeg but stocked at most
+      supermarkets.
+    - Ground nutmeg is the closest substitute, as mace is the outer covering of
+      the nutmeg seed.
+ja-JP:
+  name: スパイス、メース、粉末
+  aliases:
+    - メースパウダー
+    - 粉末メース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般的なスーパーではあまり取り扱いがなく、輸入食材店やネット通販で入手しやすいです。
+    - 代替品としてはナツメグパウダーが近い風味で使えます。
+zh-CN:
+  name: 香料，肉豆蔻皮，研磨粉
+  aliases:
+    - 肉豆蔻衣粉
+    - 玛斯粉
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市较少见，可在进口超市或网购平台找到。
+    - 肉豆蔻粉是最接近的替代品，风味相似。

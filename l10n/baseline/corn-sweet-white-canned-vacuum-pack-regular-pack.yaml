@@ -1,0 +1,40 @@
+fdc_id: 168542
+slug: corn-sweet-white-canned-vacuum-pack-regular-pack
+description: Corn, sweet, white, canned, vacuum pack, regular pack
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned white corn
+    - vacuum-packed white corn
+    - white sweet corn
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it in the canned vegetable aisle alongside yellow sweet corn;
+      white varieties may be less common than yellow but are stocked by most
+      major supermarkets.
+    - If unavailable, canned yellow sweet corn is a straightforward substitute.
+ja-JP:
+  name: コーン（スイートコーン）、白、缶詰、真空パック、レギュラーパック
+  aliases:
+    - ホワイトコーン缶詰
+    - 白スイートコーン缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内スーパーでは黄色のスイートコーン缶詰が主流で、白コーンの缶詰は輸入食品店やオンラインショップで入手しやすいです。
+    - 代替品として黄色のスイートコーン缶詰が同様に使えます。
+zh-CN:
+  name: 玉米，甜玉米，白色，罐装，真空包装，普通装
+  aliases:
+    - 白甜玉米罐头
+    - 真空装白玉米
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在大型超市罐头区可以找到，但白色甜玉米罐头相比黄色甜玉米较少见，部分门店可能需要在进口食品区寻找。
+    - 若买不到，可用普通黄色甜玉米罐头代替。

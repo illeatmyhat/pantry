@@ -1,0 +1,40 @@
+fdc_id: 174226
+slug: fish-salmon-sockeye-canned-without-salt-drained-solids-with-bone
+description: Fish, salmon, sockeye, canned, without salt, drained solids with bone
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned sockeye salmon
+    - canned salmon
+    - red salmon
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near canned tuna.
+    - Look for 'no salt added' on the label.
+ja-JP:
+  name: 魚、サケ、ベニザケ、缶詰、食塩無添加、固形分のみ（骨含む）
+  aliases:
+    - 紅鮭の缶詰
+    - サケ缶
+    - 鮭水煮缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - ツナ缶の近くの缶詰コーナーにあります。
+    - 食塩無添加タイプは種類が限られる場合があります。
+zh-CN:
+  name: 鱼、鲑鱼、红鲑、罐装、未加盐、沥干固形物（含骨）
+  aliases:
+    - 红鲑鱼罐头
+    - 三文鱼罐头
+    - 鲑鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区金枪鱼罐头附近可以找到。
+    - 无盐款较少，可能需要在进口超市或网购。

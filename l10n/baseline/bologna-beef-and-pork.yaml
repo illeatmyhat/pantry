@@ -1,0 +1,35 @@
+fdc_id: 172013
+slug: bologna-beef-and-pork
+description: Bologna, beef and pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - bologna
+    - beef and pork bologna
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-packaged in the lunch meat case or sliced fresh at the deli
+      counter.
+ja-JP:
+  name: ボロニアソーセージ、牛肉および豚肉
+  aliases:
+    - ボロニアソーセージ
+    - ボロニア
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - ハム・ソーセージ売り場で見つかります。
+zh-CN:
+  name: 博洛尼亚香肠，牛肉及猪肉
+  aliases:
+    - 博洛尼亚香肠
+    - 大红肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠或熟食区可找到，类似的大红肠可作替代。

@@ -1,0 +1,34 @@
+fdc_id: 172382
+slug: chicken-broilers-or-fryers-neck-meat-and-skin-raw
+description: Chicken, broilers or fryers, neck, meat and skin, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - chicken necks
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Often sold for stock or pet food; ask the butcher counter if not on the
+      shelf.
+ja-JP:
+  name: 鶏肉、ブロイラー（若鶏）、首（ネック）、肉と皮、生
+  aliases:
+    - 鶏首肉
+    - 鶏ネック
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店や鶏肉専門店で扱うことが多く、一般のスーパーでは手に入りにくい。
+zh-CN:
+  name: 鸡，肉鸡或炸用仔鸡，颈，肉和皮，生
+  aliases:
+    - 鸡脖
+    - 鸡颈
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生鲜区禽肉处常见，散装或盒装售卖。

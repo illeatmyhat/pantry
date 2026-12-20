@@ -1,0 +1,39 @@
+fdc_id: 169382
+slug: mushrooms-enoki-raw
+description: Mushrooms, enoki, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - enoki mushrooms
+    - enokitake
+    - golden needle mushrooms
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find them in the produce section, often sold in small plastic-wrapped
+      clusters.
+    - If unavailable, shimiji or oyster mushrooms can substitute in most dishes.
+ja-JP:
+  name: キノコ、えのきたけ、生
+  aliases:
+    - えのき
+    - えのきたけ
+    - エノキ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で袋入りのものが通年販売されています。
+zh-CN:
+  name: 蘑菇，金针菇，生
+  aliases:
+    - 金针菇
+    - 冬菇
+    - 金菇
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 超市蔬菜区常年有售，通常以小袋或散装形式出售。

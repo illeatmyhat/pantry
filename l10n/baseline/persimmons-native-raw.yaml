@@ -1,0 +1,40 @@
+fdc_id: 169943
+slug: persimmons-native-raw
+description: Persimmons, native, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - American persimmon
+    - common persimmon
+    - wild persimmon
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Native (American) persimmons are rarely found in mainstream supermarkets;
+      look at farmers' markets or specialty grocers in fall.
+    - Not to be confused with the larger Asian Hachiya or Fuyu varieties
+      commonly sold in stores.
+ja-JP:
+  name: パーシモン（在来種・アメリカ柿）、生
+  aliases:
+    - アメリカ柿
+    - 野生柿
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 日本の一般的なスーパーではほぼ流通していません。輸入食材店や一部のデパ地下で見かけることがある程度です。
+    - 日本の柿（甘柿・渋柿）とは別種で、風味も異なります。
+zh-CN:
+  name: 柿子，美洲原生种，生
+  aliases:
+    - 美洲柿
+    - 野柿
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 美洲原生柿在国内超市几乎无货，可在进口商品店或线上跨境平台寻找。
+    - 与国内常见的磨盘柿、富有柿等品种不同，风味差异较大。

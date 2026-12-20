@@ -1,0 +1,34 @@
+fdc_id: 171115
+slug: chicken-wing-frozen-glazed-barbecue-flavored-heated-conventional-oven
+description: Chicken, wing, frozen, glazed, barbecue flavored, heated (conventional oven)
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - frozen barbecue chicken wings
+    - BBQ wings
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen section near other heat-and-serve chicken products.
+ja-JP:
+  name: 鶏肉、手羽、冷凍、グレーズ仕上げ、バーベキュー味、加熱（オーブン）
+  aliases:
+    - 冷凍バーベキューチキンウィング
+    - 冷凍手羽
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナー、温めるだけの鶏肉製品の近くにあります。
+zh-CN:
+  name: 鸡肉、鸡翅、冷冻、上釉、烧烤味、加热（普通烤箱）
+  aliases:
+    - 冷冻烧烤鸡翅
+    - 冷冻鸡翅
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区即热鸡肉制品附近寻找。

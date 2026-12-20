@@ -1,0 +1,40 @@
+fdc_id: 169999
+slug: corn-sweet-yellow-cooked-boiled-drained-without-salt
+description: Corn, sweet, yellow, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - corn on the cob
+    - sweet corn
+    - yellow corn
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh ears are in the produce section; frozen and canned versions are also
+      widely available year-round.
+    - Boil or steam fresh ears 5–8 minutes; frozen corn kernels are a quick
+      substitute.
+ja-JP:
+  name: スイートコーン、黄色、調理済み、茹でて水を切ったもの、塩なし
+  aliases:
+    - とうもろこし
+    - スイートコーン
+    - コーン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のとうもろこしは夏季に青果売り場で入手できます。冷凍コーンや缶詰コーンは通年スーパーで購入可能です。
+zh-CN:
+  name: 甜玉米、黄色、煮熟、沥水、无盐
+  aliases:
+    - 甜玉米
+    - 黄玉米
+    - 玉米棒
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜甜玉米在蔬菜区有售，冷冻或罐装玉米粒全年均可在超市买到。

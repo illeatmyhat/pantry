@@ -1,0 +1,40 @@
+fdc_id: 168821
+slug: pectin-unsweetened-dry-mix
+description: Pectin, unsweetened, dry mix
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - dry pectin
+    - powdered pectin
+    - fruit pectin
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the canning or baking aisle, often near canning jars and
+      supplies.
+    - Common as a thickener for jams and jellies; also available in liquid form
+      as a substitute.
+ja-JP:
+  name: ペクチン、無糖、粉末ミックス
+  aliases:
+    - 粉末ペクチン
+    - ペクチンパウダー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで取り扱われることがあります。
+    - ジャムやゼリー作りに使用するゲル化剤で、国内ではゼラチンや寒天が代替品として一般的です。
+zh-CN:
+  name: 果胶，无糖，干混合粉
+  aliases:
+    - 果胶粉
+    - 干果胶
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般在烘焙专营店或进口超市的烘焙原料区可以找到。
+    - 常用于制作果酱和果冻的凝固剂，也可在电商平台购买。

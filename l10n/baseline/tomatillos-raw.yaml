@@ -1,0 +1,41 @@
+fdc_id: 168566
+slug: tomatillos-raw
+description: Tomatillos, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - tomatillo
+    - husk tomato
+    - Mexican ground cherry
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the produce section, often near tomatoes or in a Latin foods
+      display; sold with the papery husk still on.
+    - Canned tomatillos are a common substitute and are found in the
+      international or canned goods aisle.
+ja-JP:
+  name: トマティーヨ、生
+  aliases:
+    - トマティージョ
+    - ほおずきトマト
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やラテン系食材を扱うスーパーの青果コーナーで見つかることがあります。
+    - 缶詰のトマティーヨをオンラインで購入するのが確実な入手方法です。
+zh-CN:
+  name: 墨西哥绿番茄（树番茄），生
+  aliases:
+    - 多马提罗
+    - 墨西哥酸浆
+    - 绿番茄
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜墨西哥绿番茄在普通超市较难找到，可前往进口超市或墨西哥食材店购买。
+    - 罐装墨西哥绿番茄可在跨境电商平台或进口食品专区购得，可作为替代品。

@@ -1,0 +1,25 @@
+fdc_id: 170328
+slug: burger-king-hamburger
+description: BURGER KING, Hamburger
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Burger King hamburger
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at Burger King restaurants.
+ja-JP:
+  name: バーガーキング、ハンバーガー
+  aliases:
+    - バーガーキングのハンバーガー
+  errand: null
+  notes:
+    - バーガーキングの店舗でのみ提供されるファストフードのメニュー商品です。
+zh-CN:
+  name: 汉堡王、汉堡包
+  aliases:
+    - 汉堡王汉堡
+  errand: null
+  notes:
+    - 这是仅在汉堡王餐厅提供的快餐菜单食品。

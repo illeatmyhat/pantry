@@ -1,0 +1,36 @@
+fdc_id: 169260
+slug: okra-raw
+description: Okra, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - okra
+    - lady fingers
+    - gumbo
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found fresh in the produce section, especially during summer months; also
+      available frozen year-round.
+    - Common in Southern cooking; frozen okra is a widely available substitute.
+ja-JP:
+  name: オクラ、生
+  aliases:
+    - オクラ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで購入できます。夏が旬ですが、輸入品が通年出回ることもあります。
+zh-CN:
+  name: 秋葵，生
+  aliases:
+    - 秋葵
+    - 羊角豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 大型超市的蔬菜区通常有售，夏秋季节更为常见，部分超市也有冷冻秋葵可选。

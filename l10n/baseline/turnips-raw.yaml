@@ -1,0 +1,40 @@
+fdc_id: 170465
+slug: turnips-raw
+description: Turnips, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - turnip
+    - raw turnip
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the root vegetable section of the produce aisle, often near beets
+      and parsnips.
+    - If unavailable, rutabaga or kohlrabi can work as a substitute in many
+      recipes.
+ja-JP:
+  name: カブ、生
+  aliases:
+    - かぶ
+    - 蕪
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年手に入ります。
+    - 大根やコールラビで代用できる場合があります。
+zh-CN:
+  name: 芜菁，生
+  aliases:
+    - 芜菁
+    - 蔓菁
+    - 圆菜头
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可以找到，有时也出现在农贸市场。
+    - 如买不到，可用萝卜或苤蓝代替。

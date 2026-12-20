@@ -1,0 +1,37 @@
+fdc_id: 172277
+slug: babyfood-vegetables-sweet-potatoes-junior
+description: Babyfood, vegetables, sweet potatoes, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food sweet potatoes
+    - sweet potato baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with the jarred and pouch purees.
+    - '"Junior" indicates a stage for older infants/toddlers.'
+ja-JP:
+  name: ベビーフード、野菜、さつまいも、ジュニア
+  aliases:
+    - さつまいものベビーフード
+    - 赤ちゃん用さつまいも
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場に瓶詰・パウチの離乳食と並んでいます。
+    - 「ジュニア」は月齢が進んだ赤ちゃん向けの段階を指します。
+zh-CN:
+  name: 婴儿食品、蔬菜、红薯、较大婴儿段
+  aliases:
+    - 红薯泥婴儿辅食
+    - 宝宝红薯泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴/婴儿辅食区可找到瓶装或袋装的果蔬泥。
+    - '"较大婴儿段"指适合月龄稍大宝宝的阶段。'

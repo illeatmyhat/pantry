@@ -1,0 +1,39 @@
+fdc_id: 169310
+slug: taro-tahitian-raw
+description: Taro, tahitian, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - Tahitian taro
+    - giant taro
+    - ape
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for Tahitian taro (also called ape or giant taro) at Pacific
+      Islander, Asian, or Caribbean specialty markets. It is distinct from
+      common taro and must be fully cooked before eating.
+ja-JP:
+  name: タロイモ、タヒチアン（ハワイタロ）、生
+  aliases:
+    - タヒチアンタロ
+    - アペ
+    - ジャイアントタロ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系や太平洋諸島系の輸入食材店で入手できることがあります。生のまま食べると有毒なため、必ず十分に加熱してください。
+zh-CN:
+  name: 芋头（塔希提芋），生
+  aliases:
+    - 大野芋
+    - 塔希提芋
+    - 巨型芋头
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 可在东南亚食材店或进口超市的蔬菜区找到，较为少见。此品种生食有毒，须彻底加热后方可食用。

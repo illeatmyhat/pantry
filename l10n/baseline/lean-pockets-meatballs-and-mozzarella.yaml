@@ -1,0 +1,32 @@
+fdc_id: 172109
+slug: lean-pockets-meatballs-and-mozzarella
+description: Lean Pockets, Meatballs & Mozzarella
+category: Meals, Entrees, and Side Dishes
+brand: Lean Pockets
+en-US:
+  aliases:
+    - meatball and mozzarella Lean Pockets
+    - stuffed sandwich
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen sandwiches/snacks section near Hot Pockets.
+ja-JP:
+  name: リーンポケット、ミートボール＆モッツァレラ
+  aliases:
+    - 冷凍ポケットサンド
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本の一般スーパーでは扱いがなく、輸入食品店か通販で探す必要があります。
+zh-CN:
+  name: 瘦肉袋（Lean Pockets），肉丸与马苏里拉奶酪
+  aliases:
+    - 冷冻夹馅面包
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内商超基本不售，需通过进口食品渠道或跨境电商购买。

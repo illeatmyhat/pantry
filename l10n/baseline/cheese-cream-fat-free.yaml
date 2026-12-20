@@ -1,0 +1,37 @@
+fdc_id: 172207
+slug: cheese-cream-fat-free
+description: Cheese, cream, fat free
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - fat-free cream cheese
+    - nonfat cream cheese
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the dairy aisle near regular cream cheese and other soft
+      cheeses.
+    - Fat-free cream cheese can be used as a direct substitute for regular cream
+      cheese in dips and spreads, though it may not melt as well in cooked
+      dishes.
+ja-JP:
+  name: クリームチーズ、脂肪ゼロ
+  aliases:
+    - 無脂肪クリームチーズ
+  errand:
+    store: specialty
+    section: dairy_eggs
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。通常のクリームチーズは国内スーパーでも入手可能です。
+zh-CN:
+  name: 奶油奶酪，脱脂
+  aliases:
+    - 无脂奶油芝士
+    - 脱脂忌廉芝士
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或大型会员制超市的乳品区找到。普通奶油奶酪在部分大型超市也有售。

@@ -1,0 +1,37 @@
+fdc_id: 171898
+slug: beverages-kraft-coffee-instant-french-vanilla-cafe
+description: Beverages, KRAFT, coffee, instant, French Vanilla Cafe
+category: Beverages
+brand: KRAFT
+en-US:
+  aliases:
+    - French vanilla instant coffee
+    - flavored instant coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the coffee aisle alongside instant coffee and flavored coffee
+      mixes.
+ja-JP:
+  name: 飲料、KRAFT、コーヒー、インスタント、フレンチバニラカフェ
+  aliases:
+    - フレンチバニラ インスタントコーヒー
+    - フレーバーコーヒー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - フレーバー付きインスタントコーヒーは輸入食品店で見つかりやすい。
+    - 一般スーパーでは普通のインスタントコーヒーが主流。
+zh-CN:
+  name: 饮料、KRAFT、咖啡、速溶、法式香草咖啡
+  aliases:
+    - 法式香草速溶咖啡
+    - 调味速溶咖啡
+  errand:
+    store: online
+    section: drink_mixes
+  notes:
+    - 进口调味速溶咖啡多见于电商或进口超市。
+    - 普通超市以原味速溶咖啡为主。

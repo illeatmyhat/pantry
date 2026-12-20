@@ -1,0 +1,33 @@
+fdc_id: 169687
+slug: snacks-kellogg-kellogg-s-rice-krispies-treats-squares
+description: Snacks, KELLOGG, KELLOGG'S RICE KRISPIES TREATS Squares
+category: Snacks
+brand: Kellogg's
+en-US:
+  aliases:
+    - Rice Krispies Treats
+    - Rice Krispies Treats Squares
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cereal bar aisle of most supermarkets.
+ja-JP:
+  name: スナック菓子、ケロッグ、ケロッグ・ライスクリスピー・トリーツ・スクエア
+  aliases:
+    - ライスクリスピートリーツ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 日本ではほとんど流通しておらず、輸入食品店か通販での入手となる。
+zh-CN:
+  name: 零食，家乐氏，家乐氏脆米饼方块
+  aliases:
+    - 脆米饼
+    - 米花酥方块
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内超市少见，多通过进口食品店或跨境电商购买。

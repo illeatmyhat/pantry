@@ -1,0 +1,40 @@
+fdc_id: 171542
+slug: soup-chicken-broth-canned-condensed
+description: Soup, chicken broth, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - condensed chicken broth
+    - canned chicken broth
+    - chicken broth concentrate
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup or broth aisle; dilute with water before using as
+      directed on the can.
+    - Ready-to-use chicken broth in cartons is a common substitute if you adjust
+      for concentration.
+ja-JP:
+  name: スープ、チキンブロス、缶詰、濃縮タイプ
+  aliases:
+    - 濃縮チキンスープ
+    - チキンブロス缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 顆粒の鶏がらスープの素や市販のチキンコンソメで代用できます。
+zh-CN:
+  name: 汤，鸡肉清汤，罐装，浓缩型
+  aliases:
+    - 浓缩鸡汤罐头
+    - 浓缩鸡清汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市的罐头食品区可以找到，使用前需按说明加水稀释。
+    - 也可用盒装即饮鸡汤或鸡粉兑水代替，注意调整用量。

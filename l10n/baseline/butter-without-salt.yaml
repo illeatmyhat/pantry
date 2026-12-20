@@ -1,0 +1,38 @@
+fdc_id: 173430
+slug: butter-without-salt
+description: Butter, without salt
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - unsalted butter
+    - sweet cream butter
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle alongside salted butter; look for 'unsalted' or
+      'sweet cream' on the label.
+    - Often preferred for baking since it lets you control the salt level.
+ja-JP:
+  name: バター、食塩不使用
+  aliases:
+    - 無塩バター
+    - 食塩不使用バター
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーで「食塩不使用バター」として販売されています。
+    - 製菓・製パン用途に広く使われており、入手しやすい製品です。
+zh-CN:
+  name: 黄油，无盐
+  aliases:
+    - 无盐黄油
+    - 淡味黄油
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区可找到，通常标注
+    - 烘焙时常用无盐黄油以便控制咸淡。

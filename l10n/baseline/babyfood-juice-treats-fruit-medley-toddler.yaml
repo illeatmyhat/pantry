@@ -1,0 +1,33 @@
+fdc_id: 173478
+slug: babyfood-juice-treats-fruit-medley-toddler
+description: Babyfood, juice treats, fruit medley, toddler
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - fruit medley juice treats
+    - toddler fruit snacks
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby/toddler aisle near other baby snacks and purees.
+ja-JP:
+  name: ベビーフード、ジュース菓子、フルーツメドレー、幼児用
+  aliases:
+    - 幼児用フルーツおやつ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食・幼児食コーナーにあります。
+zh-CN:
+  name: 婴儿食品、果汁软糖、什锦水果、幼儿用
+  aliases:
+    - 幼儿水果零食
+    - 婴儿果汁软糖
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴幼儿零食货架查找；进口品牌可能需网购。

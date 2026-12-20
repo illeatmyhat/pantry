@@ -1,0 +1,40 @@
+fdc_id: 170403
+slug: chayote-fruit-cooked-boiled-drained-without-salt
+description: Chayote, fruit, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - chayote
+    - mirliton
+    - vegetable pear
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look in the produce section, often near other squash or in the Latin
+      American produce area.
+    - Can substitute with zucchini or summer squash in most recipes.
+ja-JP:
+  name: チャヨテ、果実、調理済み、茹で、水切り、塩なし
+  aliases:
+    - チャヨテ
+    - ハヤトウリ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系スーパーの青果コーナーで見つかることがあります。
+    - ズッキーニやはやとうりの水煮で代用できます。
+zh-CN:
+  name: 佛手瓜，果实，烹饪，水煮，沥水，不加盐
+  aliases:
+    - 佛手瓜
+    - 合掌瓜
+    - 洋丝瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在大型超市蔬菜区或农贸市场较容易找到，南方地区更为常见。
+    - 可用西葫芦或冬瓜代替。

@@ -1,0 +1,38 @@
+fdc_id: 169339
+slug: carrots-cooked-boiled-drained-with-salt
+description: Carrots, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled carrots
+    - cooked carrots
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh or frozen carrots in any supermarket; boil and drain at home
+      with salt to match this preparation.
+    - Frozen sliced carrots are a convenient alternative.
+ja-JP:
+  name: にんじん、加熱調理済み、ゆで、水切り、塩味
+  aliases:
+    - ゆでにんじん
+    - 塩ゆでにんじん
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のにんじんは野菜売り場で通年購入できます。塩を加えてゆでて水を切れば同じ状態になります。
+    - 冷凍にんじんでも代用可能です。
+zh-CN:
+  name: 胡萝卜，熟制，水煮，沥水，加盐
+  aliases:
+    - 煮胡萝卜
+    - 水煮胡萝卜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区常年有售新鲜胡萝卜，加盐水煮沥水即可还原此状态。
+    - 冷冻胡萝卜也可作为替代品。

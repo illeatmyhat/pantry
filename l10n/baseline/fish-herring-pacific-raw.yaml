@@ -1,0 +1,38 @@
+fdc_id: 173669
+slug: fish-herring-pacific-raw
+description: Fish, herring, Pacific, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Pacific herring
+    - fresh herring
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh Pacific herring is uncommon in ordinary supermarkets; check a
+      fishmonger or Asian market.
+    - Atlantic herring or sardines are reasonable substitutes.
+ja-JP:
+  name: 魚、ニシン、太平洋産、生
+  aliases:
+    - ニシン
+    - 鰊
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 旬の時期はスーパーの鮮魚コーナーで入手できます。
+    - 見つからない場合は冷凍や干物のニシンも利用できます。
+zh-CN:
+  name: 鱼，鲱鱼，太平洋，生
+  aliases:
+    - 太平洋鲱鱼
+    - 鲱鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜鲱鱼在普通超市不常见，可到海鲜市场或进口超市寻找。
+    - 可用沙丁鱼等小型油性鱼替代。

@@ -1,0 +1,38 @@
+fdc_id: 171969
+slug: crustaceans-crab-queen-raw
+description: Crustaceans, crab, queen, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - queen crab
+    - snow crab
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the fresh seafood counter; queen/snow crab is more often sold
+      cooked or frozen.
+    - A good fishmonger can order it if not in stock.
+ja-JP:
+  name: 甲殻類、カニ、クイーンクラブ（ズワイガニ類）、生
+  aliases:
+    - ズワイガニ
+    - クイーンクラブ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場や鮮魚専門店で扱う。冷凍やボイル済みが一般的。
+    - 生の状態は手に入りにくいため、専門店で取り寄せると確実。
+zh-CN:
+  name: 甲壳类、蟹、雪蟹（女王蟹）、生
+  aliases:
+    - 雪蟹
+    - 皇后蟹
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在水产专柜或海鲜市场购买，多以冷冻或熟制形式出售。
+    - 生鲜不易买到，可通过海鲜专卖店预订。

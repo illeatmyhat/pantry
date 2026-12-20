@@ -1,0 +1,42 @@
+fdc_id: 171411
+slug: oil-soybean-salad-or-cooking
+description: Oil, soybean, salad or cooking
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - soybean oil
+    - vegetable oil
+    - cooking oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle, often labeled simply as 'vegetable oil'
+      since soybean oil is the dominant ingredient in most blended vegetable
+      oils.
+    - Canola or corn oil can substitute in most recipes.
+ja-JP:
+  name: 油、大豆油、サラダ油または料理用
+  aliases:
+    - 大豆油
+    - サラダ油
+    - 植物油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場でサラダ油として広く販売されています。
+    - なたね油やコーン油で代用できます。
+zh-CN:
+  name: 油，大豆油，色拉油或烹饪用油
+  aliases:
+    - 大豆油
+    - 豆油
+    - 色拉油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区可轻松购得，通常标注为大豆油或色拉油。
+    - 也可用玉米油或菜籽油代替。

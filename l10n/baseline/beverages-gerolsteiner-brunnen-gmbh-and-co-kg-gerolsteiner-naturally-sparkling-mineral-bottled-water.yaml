@@ -1,0 +1,39 @@
+fdc_id: 173183
+slug: beverages-gerolsteiner-brunnen-gmbh-and-co-kg-gerolsteiner-naturally-sparkling-mineral-bottled-water
+description: Beverages, GEROLSTEINER BRUNNEN GmbH & Co. KG (Gerolsteiner),
+  naturally sparkling, mineral bottled water
+category: Beverages
+brand: Gerolsteiner
+en-US:
+  aliases:
+    - Gerolsteiner sparkling water
+    - Gerolsteiner mineral water
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the bottled water aisle; imported German sparkling mineral waters
+      are widely stocked.
+    - Larger grocers and gourmet stores carry this specific brand.
+ja-JP:
+  name: 飲料、ゲロルシュタイナー（Gerolsteiner）、天然発泡、ミネラルボトルウォーター
+  aliases:
+    - ゲロルシュタイナー
+    - 炭酸ミネラルウォーター
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 飲料・ミネラルウォーターの棚にあります。
+    - 輸入品のため取り扱いのない店では輸入食品店や通販で入手できます。
+zh-CN:
+  name: 饮料、Gerolsteiner（格罗斯坦纳）、天然气泡、瓶装矿泉水
+  aliases:
+    - 格罗斯坦纳气泡水
+    - 德国气泡矿泉水
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 进口气泡矿泉水多见于进口超市或精品超市的饮料区。
+    - 普通超市可能只售国产气泡水，可在跨境电商购买此品牌。

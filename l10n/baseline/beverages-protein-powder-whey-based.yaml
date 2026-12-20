@@ -1,0 +1,42 @@
+fdc_id: 173180
+slug: beverages-protein-powder-whey-based
+description: Beverages, Protein powder whey based
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - whey protein powder
+    - whey protein
+    - protein powder
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the health/supplement aisle at most supermarkets, big-box stores,
+      and sports nutrition shops.
+    - Can be flavored or unflavored; look for 'whey isolate' or 'whey
+      concentrate' on the label for purity differences.
+ja-JP:
+  name: 飲料、ホエイプロテインパウダー
+  aliases:
+    - ホエイプロテイン
+    - プロテインパウダー
+    - ホエイパウダー
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーやドラッグストアのサプリメント・健康食品コーナーで購入できます。
+    - スポーツ用品店やオンラインでも豊富な種類が揃っています。
+zh-CN:
+  name: 饮料，乳清蛋白粉
+  aliases:
+    - 乳清蛋白粉
+    - 蛋白粉
+    - 乳清粉
+  errand:
+    store: primary
+    section: supplements
+  notes:
+    - 在大型超市的健康食品或保健品区可以找到，健身房周边的运动营养品店也有售。
+    - 线上购买选择更多，可按风味和浓缩/分离乳清类型选择。

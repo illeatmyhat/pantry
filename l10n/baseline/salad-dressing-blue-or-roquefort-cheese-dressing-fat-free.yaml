@@ -1,0 +1,39 @@
+fdc_id: 167699
+slug: salad-dressing-blue-or-roquefort-cheese-dressing-fat-free
+description: Salad dressing, blue or roquefort cheese dressing, fat-free
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free blue cheese dressing
+    - fat-free roquefort dressing
+    - nonfat bleu cheese dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Standard supermarkets carry fat-free varieties of blue cheese dressing
+      near the full-fat options.
+ja-JP:
+  name: サラダドレッシング、ブルーチーズまたはロックフォールチーズドレッシング、脂肪ゼロ
+  aliases:
+    - ブルーチーズドレッシング（ノンファット）
+    - 脂肪ゼロブルーチーズドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内スーパーではブルーチーズ系ドレッシングの脂肪ゼロタイプはほとんど流通していません。
+zh-CN:
+  name: 沙拉酱，蓝纹奶酪或洛克福奶酪沙拉酱，脱脂
+  aliases:
+    - 脱脂蓝纹奶酪沙拉酱
+    - 无脂蓝奶酪酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类脱脂蓝纹奶酪酱在国内普通超市较难找到，可在进口超市或跨境电商平台购买。
+    - 山姆会员店或盒马进口区偶有类似产品。

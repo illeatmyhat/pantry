@@ -1,0 +1,32 @@
+fdc_id: 167669
+slug: cracker-barrel-steak-fries
+description: CRACKER BARREL, steak fries
+category: Restaurant Foods
+brand: CRACKER BARREL
+en-US:
+  aliases:
+    - steak fries
+  errand: null
+  notes:
+    - This is a restaurant menu item from Cracker Barrel and is not sold in
+      stores.
+    - Frozen steak fries are a close at-home substitute, found in the
+      supermarket freezer aisle.
+ja-JP:
+  name: クラッカーバレル、ステーキフライ（厚切りフライドポテト）
+  aliases:
+    - ステーキフライ
+    - 厚切りフライドポテト
+  errand: null
+  notes:
+    - これはクラッカーバレルのレストランメニュー商品で、店舗では販売されていません。
+    - 冷凍の厚切りフライドポテトが家庭での代替品になります。
+zh-CN:
+  name: 克拉克巴雷尔（Cracker Barrel）、厚切薯条
+  aliases:
+    - 厚切薯条
+    - 厚切炸薯条
+  errand: null
+  notes:
+    - 这是克拉克巴雷尔餐厅的菜品，商店不出售。
+    - 冷冻厚切薯条可作为家庭替代品，在超市冷冻区可购买。

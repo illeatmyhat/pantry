@@ -1,0 +1,37 @@
+fdc_id: 174365
+slug: lamb-variety-meats-and-by-products-spleen-cooked-braised
+description: Lamb, variety meats and by-products, spleen, cooked, braised
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb spleen
+    - lamb melt
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked; ask a halal or ethnic butcher to set it aside.
+    - Beef or pork spleen are the closest substitutes.
+ja-JP:
+  name: 羊肉、内臓および副生物、脾臓、調理済み、蒸し煮
+  aliases:
+    - ラムの脾臓
+    - 羊のひもの内臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 一般の店では扱わず、精肉専門店や輸入肉店で要予約。
+    - 入手困難なため牛や豚の脾臓で代用されることが多い。
+zh-CN:
+  name: 羊肉，杂碎及副产品，脾，熟，焖
+  aliases:
+    - 羊脾
+    - 羊连贴
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，需到清真肉铺或专门肉摊预订。
+    - 可用牛脾或猪脾代替。

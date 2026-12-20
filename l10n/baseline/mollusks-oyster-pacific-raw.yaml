@@ -1,0 +1,39 @@
+fdc_id: 174219
+slug: mollusks-oyster-pacific-raw
+description: Mollusks, oyster, Pacific, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - Pacific oysters
+    - raw oysters
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at the fresh seafood counter or a dedicated fish market.
+    - Sold live in the shell or as shucked meat in jars.
+ja-JP:
+  name: 軟体動物、カキ（牡蠣）、太平洋産、生
+  aliases:
+    - 生牡蠣
+    - 真牡蠣
+    - マガキ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚コーナーで殻付きまたはむき身で売られています。
+    - 生食用と加熱用の表示を確認してください。
+zh-CN:
+  name: 软体动物、牡蛎、太平洋牡蛎、生
+  aliases:
+    - 生蚝
+    - 太平洋牡蛎
+    - 海蛎子
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在生鲜水产区可买到带壳或去壳的牡蛎。
+    - 沿海地区供应更充足，内陆可选冷冻或网购。

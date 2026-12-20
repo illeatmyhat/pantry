@@ -1,0 +1,37 @@
+fdc_id: 173877
+slug: kielbasa-fully-cooked-grilled
+description: Kielbasa, fully cooked, grilled
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - kielbasa
+    - Polish sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found near other smoked sausages in the refrigerated meat or deli case.
+    - Already fully cooked; just heat and serve.
+ja-JP:
+  name: キルバサ（ポーランド風ソーセージ）、十分に加熱済み、グリル
+  aliases:
+    - キルバサ
+    - ポーランドソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店や大型スーパーのソーセージ売り場で見つかることがある。
+    - 入手しにくい場合は燻製ソーセージで代用できる。
+zh-CN:
+  name: 波兰熏肠（基尔巴萨），全熟，烤制
+  aliases:
+    - 波兰香肠
+    - 基尔巴萨
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的冷藏香肠区。
+    - 可用普通烟熏肠或火腿肠替代。

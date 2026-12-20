@@ -1,0 +1,38 @@
+fdc_id: 173549
+slug: infant-formula-nestle-good-start-soy-with-dha-and-ara-ready-to-feed
+description: Infant formula, NESTLE, GOOD START SOY, with DHA and ARA, ready-to-feed
+category: Baby Foods
+brand: NESTLE
+en-US:
+  aliases:
+    - soy baby formula
+    - ready-to-feed soy formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle near other infant formulas.
+    - Ready-to-feed bottles cost more than powder; powdered soy formula is a
+      cheaper substitute.
+ja-JP:
+  name: 乳児用調製乳、NESTLE、GOOD START SOY、DHA・ARA配合、そのまま飲める液体タイプ
+  aliases:
+    - 液体ミルク
+    - 大豆ベース乳児用ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆ベースの調製乳は日本の店頭ではほぼ流通しておらず、輸入品として通販で入手するのが現実的です。
+    - 通常の液体ミルクは一部のドラッグストアやベビー用品店にあります。
+zh-CN:
+  name: 婴儿配方奶、NESTLE、GOOD START SOY、添加DHA和ARA、即食液态型
+  aliases:
+    - 大豆婴儿配方奶
+    - 即饮液态奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 大豆基婴儿配方奶在国内超市少见，通常需通过跨境电商购买。
+    - 普通婴儿配方奶粉在母婴店和大型超市可买到。

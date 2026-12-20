@@ -1,0 +1,28 @@
+fdc_id: 170312
+slug: subway-b-l-t-sub-on-white-bread-with-bacon-lettuce-and-tomato
+description: SUBWAY, B.L.T. sub on white bread with bacon, lettuce and tomato
+category: Fast Foods
+brand: SUBWAY
+en-US:
+  aliases:
+    - BLT sub
+    - BLT sandwich
+  errand: null
+  notes:
+    - This is a menu item ordered at Subway restaurants, not a retail product.
+ja-JP:
+  name: SUBWAY、白パンのB.L.T.サブ、ベーコン・レタス・トマト入り
+  aliases:
+    - BLTサブ
+    - サブウェイのBLT
+  errand: null
+  notes:
+    - サブウェイ店舗で注文するメニュー品で、小売販売はされていません。
+zh-CN:
+  name: 赛百味，白面包培根生菜番茄潜艇堡（B.L.T.）
+  aliases:
+    - BLT潜艇堡
+    - 赛百味三明治
+  errand: null
+  notes:
+    - 这是赛百味餐厅的点单食品，零售渠道无法购买。

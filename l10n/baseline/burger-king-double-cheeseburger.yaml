@@ -1,0 +1,25 @@
+fdc_id: 170374
+slug: burger-king-double-cheeseburger
+description: BURGER KING, Double Cheeseburger
+category: Fast Foods
+brand: BURGER KING
+en-US:
+  aliases:
+    - Burger King Double Cheeseburger
+  errand: null
+  notes:
+    - This is a fast-food menu item available only at Burger King restaurants.
+ja-JP:
+  name: バーガーキング、ダブルチーズバーガー
+  aliases:
+    - バーガーキング ダブルチーズバーガー
+  errand: null
+  notes:
+    - バーガーキングの店舗で購入するファストフードメニューです。
+zh-CN:
+  name: 汉堡王，双层芝士汉堡
+  aliases:
+    - 汉堡王双层芝士堡
+  errand: null
+  notes:
+    - 这是汉堡王餐厅的快餐菜品，无法在零售店购买。

@@ -1,0 +1,40 @@
+fdc_id: 171240
+slug: cheese-gjetost
+description: Cheese, gjetost
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - gjetost cheese
+    - brunost
+    - Norwegian brown cheese
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - Look for it at specialty cheese shops, Scandinavian import stores, or
+      well-stocked gourmet grocery stores.
+    - It has a sweet, caramel-like flavor with no common substitute, though some
+      Scandinavian markets carry it regularly.
+ja-JP:
+  name: チーズ、イェトスト
+  aliases:
+    - ブルノスト
+    - ノルウェーブラウンチーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や北欧系食材を扱う専門店で見つかることがあります。
+    - オンラインショッピングでも取り寄せ可能な場合があります。
+zh-CN:
+  name: 奶酪，耶托斯特
+  aliases:
+    - 布鲁诺斯特
+    - 挪威棕色奶酪
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 可在进口超市或北欧食品专卖店找到，也可通过跨境电商购买。
+    - 口感甜腻带有焦糖风味，国内较为少见，无直接替代品。

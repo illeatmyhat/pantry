@@ -1,0 +1,39 @@
+fdc_id: 169244
+slug: lambsquarters-raw
+description: Lambsquarters, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - lamb's quarters
+    - goosefoot
+    - pigweed
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely sold commercially; look at farmers' markets or specialty/natural
+      food stores in spring and early summer.
+    - Often foraged wild — it grows as a common weed in gardens and disturbed
+      soil.
+ja-JP:
+  name: アカザ（シロザ）、生
+  aliases:
+    - シロザ
+    - アカザ
+  errand: null
+  notes:
+    - 日本の一般スーパーではほぼ流通しておらず、山菜として自家採取されることが多い食材です。
+    - 一部の農産物直売所や山菜専門店で季節限定で入手できる場合があります。
+zh-CN:
+  name: 藜（灰灰菜），生
+  aliases:
+    - 灰灰菜
+    - 灰条菜
+    - 藜菜
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较少售卖，春季可在农贸市场或野菜摊位找到。
+    - 常见于田间地头，农村地区多为自采野菜食用。

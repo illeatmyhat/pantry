@@ -1,0 +1,40 @@
+fdc_id: 168471
+slug: squash-summer-zucchini-italian-style-canned
+description: Squash, summer, zucchini, italian style, canned
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned zucchini
+    - Italian-style zucchini
+    - zucchini in tomato sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for it in the canned vegetable aisle, often labeled 'Italian-style
+      zucchini' or 'zucchini in tomato sauce'.
+    - If unavailable, fresh zucchini sautéed with tomatoes and Italian seasoning
+      is a common substitute.
+ja-JP:
+  name: ズッキーニ（夏カボチャ）、イタリア風、缶詰
+  aliases:
+    - ズッキーニ缶詰
+    - イタリア風ズッキーニ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - イタリア食材店や輸入食品を扱うスーパーの缶詰コーナーで見つかることがあります。
+    - 見つからない場合は、生のズッキーニをトマトソースで煮たもので代用できます。
+zh-CN:
+  name: 南瓜（夏南瓜）、意式风味西葫芦、罐装
+  aliases:
+    - 意式西葫芦罐头
+    - 番茄汁西葫芦罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或大型会员店的进口罐头区找到。
+    - 如不易购得，可用新鲜西葫芦加番茄酱自行烹制替代。

@@ -1,0 +1,36 @@
+fdc_id: 174577
+slug: polish-sausage-pork
+description: Polish sausage, pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - kielbasa
+    - Polish sausage
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found near other smoked sausages in the refrigerated meat case or deli
+      section.
+ja-JP:
+  name: ポーリッシュソーセージ、豚肉
+  aliases:
+    - ポーリッシュソーセージ
+    - ケルバサ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食品店や大型スーパーのソーセージ売り場で探すとよい。
+    - 入手しにくい場合は普通の粗びきソーセージで代用できる。
+zh-CN:
+  name: 波兰香肠，猪肉
+  aliases:
+    - 波兰香肠
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多见于进口超市的香肠冷藏区。
+    - 难找时可用普通烟熏粗香肠替代。

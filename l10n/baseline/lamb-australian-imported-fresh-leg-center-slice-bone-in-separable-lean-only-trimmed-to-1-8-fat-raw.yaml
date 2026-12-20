@@ -1,0 +1,39 @@
+fdc_id: 174412
+slug: lamb-australian-imported-fresh-leg-center-slice-bone-in-separable-lean-only-trimmed-to-1-8-fat-raw
+description: Lamb, Australian, imported, fresh, leg, center slice, bone-in,
+  separable lean only, trimmed to 1/8" fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb leg steak
+    - lamb leg center slice
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Australian lamb leg steaks are easiest to find at a butcher shop or a
+      well-stocked supermarket meat counter.
+    - Boneless lamb leg or shoulder chops can substitute.
+ja-JP:
+  name: ラム肉、オーストラリア産、輸入、フレッシュ（非塩漬け）、もも、中心部スライス、骨付き、赤身のみ分離、脂肪を1/8インチに整形、生
+  aliases:
+    - ラムのもも肉
+    - 骨付きラムステーキ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は大型スーパーや精肉店、輸入食材店で扱われています。
+    - 骨なしのラムもも肉やショルダーチョップで代用できます。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，鲜（未腌制），后腿，中段切片，带骨，仅瘦肉，修整至1/8英寸脂肪，生
+  aliases:
+    - 羊腿排
+    - 带骨羊腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口羊腿肉多见于大型超市生鲜区、进口超市或肉铺。
+    - 可用去骨羊腿肉或羊肩肉替代。

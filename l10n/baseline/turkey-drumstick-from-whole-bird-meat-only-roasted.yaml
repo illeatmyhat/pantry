@@ -1,0 +1,35 @@
+fdc_id: 171530
+slug: turkey-drumstick-from-whole-bird-meat-only-roasted
+description: Turkey, drumstick, from whole bird, meat only, roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey drumstick
+    - turkey leg
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw in the poultry case, often near whole turkeys especially around
+      the holidays.
+ja-JP:
+  name: 七面鳥、ドラムスティック（丸鶏由来）、赤身肉のみ、ロースト
+  aliases:
+    - ターキーのもも肉
+    - 七面鳥のドラムスティック
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 七面鳥は一般的なスーパーでは入手しにくく、輸入食材店や精肉専門店、通販が確実です。
+zh-CN:
+  name: 火鸡，琵琶腿（取自整只火鸡），仅瘦肉，烤
+  aliases:
+    - 火鸡腿
+    - 火鸡琵琶腿
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 火鸡腿在普通超市少见，多通过进口超市或电商购买。

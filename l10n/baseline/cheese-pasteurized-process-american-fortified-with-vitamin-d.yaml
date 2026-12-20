@@ -1,0 +1,41 @@
+fdc_id: 170853
+slug: cheese-pasteurized-process-american-fortified-with-vitamin-d
+description: Cheese, pasteurized process, American, fortified with vitamin D
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - American cheese
+    - process cheese
+    - singles
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy section, usually sold as individually wrapped slices or
+      in block form.
+    - Often labeled as 'pasteurized process American cheese' or 'cheese product'
+      depending on the blend.
+ja-JP:
+  name: チーズ、パストライズドプロセス、アメリカン、ビタミンD強化
+  aliases:
+    - アメリカンチーズ
+    - プロセスチーズ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品コーナーでスライスチーズとして販売されていることが多い。
+    - 国産のプロセスチーズで代用可能。
+zh-CN:
+  name: 奶酪，巴氏杀菌再制，美式，强化维生素D
+  aliases:
+    - 美式奶酪
+    - 再制奶酪
+    - 片装奶酪
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区可找到，通常以独立包装切片或块状出售。
+    - 部分产品标注为'再制干酪'，购买时注意查看配料表。

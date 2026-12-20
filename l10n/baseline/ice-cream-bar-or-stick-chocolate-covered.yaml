@@ -1,0 +1,42 @@
+fdc_id: 173466
+slug: ice-cream-bar-or-stick-chocolate-covered
+description: Ice cream, bar or stick, chocolate covered
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - chocolate ice cream bar
+    - chocolate-dipped ice cream bar
+    - ice cream on a stick
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside other ice cream bars and
+      pops.
+    - Many brands and styles available; look for bars with varying chocolate
+      thickness and ice cream flavors.
+ja-JP:
+  name: アイスクリーム、バーまたはスティック、チョコレートコーティング
+  aliases:
+    - チョコアイスバー
+    - チョコレートアイスバー
+    - アイスバー
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーやコンビニのアイスクリームコーナーで広く販売されています。
+    - チョコレートコーティングのスティックアイスは定番商品として年中入手可能です。
+zh-CN:
+  name: 冰淇淋，条或棒，巧克力包衣
+  aliases:
+    - 巧克力冰淇淋棒
+    - 巧克力脆皮雪糕
+    - 脆皮冰淇淋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在各大超市冷冻区雪糕/冰淇淋货柜均可找到。
+    - 超市及便利店常见，品种多样，全年有售。

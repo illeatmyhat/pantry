@@ -1,0 +1,40 @@
+fdc_id: 169661
+slug: syrups-maple
+description: Syrups, maple
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - maple syrup
+    - pure maple syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near pancake syrups and breakfast toppings; look for 'pure maple
+      syrup' on the label to distinguish from imitation syrup.
+    - Grade A (various color/flavor intensities) is the standard retail
+      classification.
+ja-JP:
+  name: シロップ類、メープル
+  aliases:
+    - メープルシロップ
+    - 楓糖蜜
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 輸入食品コーナーやジャム・シロップ売り場に置かれていることが多い。
+    - カナダ産やアメリカ産のものが一般的なスーパーでも手に入る。
+zh-CN:
+  name: 糖浆，枫糖
+  aliases:
+    - 枫糖浆
+    - 枫树糖浆
+    - 纯枫糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常在超市的调味品或早餐食品区可以找到。
+    - 进口超市或大型商超的品类更齐全，可选纯枫糖浆（非调味糖浆）。

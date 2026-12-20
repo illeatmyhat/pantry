@@ -1,0 +1,36 @@
+fdc_id: 171901
+slug: beverages-ocean-spray-diet-cran-cherry
+description: Beverages, OCEAN SPRAY, Diet Cran Cherry
+category: Beverages
+brand: OCEAN SPRAY
+en-US:
+  aliases:
+    - Diet Cran-Cherry juice
+    - sugar-free cranberry cherry juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice aisle alongside other cranberry juice drinks.
+ja-JP:
+  name: 飲料、オーシャンスプレー、ダイエット・クランチェリー(低カロリークランベリー・チェリージュース飲料)
+  aliases:
+    - クランベリージュース
+    - クランチェリージュース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入飲料コーナーで扱われることが多い。
+    - 通常のクランベリージュースで代用できる。
+zh-CN:
+  name: 饮料、优鲜沛(Ocean Spray)、无糖蔓越莓樱桃汁饮料
+  aliases:
+    - 蔓越莓樱桃汁
+    - 无糖蔓越莓汁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市或大型超市的进口饮料区出售。
+    - 可用普通蔓越莓汁替代。

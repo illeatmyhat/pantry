@@ -1,0 +1,41 @@
+fdc_id: 168793
+slug: rennin-vanilla-dry-mix-prepared-with-whole-milk
+description: Rennin, vanilla, dry mix, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - rennet custard
+    - junket mix
+    - vanilla junket
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Rennin-based vanilla custard mix (sometimes sold as 'Junket') is rarely
+      stocked in mainstream supermarkets; look in specialty or gourmet grocery
+      stores in the baking or dessert aisle.
+    - Vanilla pudding mix prepared with whole milk is a widely available
+      substitute at any supermarket.
+ja-JP:
+  name: レンニン（凝乳酵素）、バニラ風味、粉末ミックス、全乳で調製したもの
+  aliases:
+    - ジャンケット
+    - レンネットカスタード
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本の一般的なスーパーではほぼ取り扱いがなく、製菓材料の専門店またはオンラインショップでの購入が現実的です。
+    - バニラ風味のプリンの素や牛乳で作るカスタードプリンミックスが代替品として使えます。
+zh-CN:
+  name: 凝乳酶，香草味，干粉混合物，用全脂牛奶调制
+  aliases:
+    - 朱古特布丁粉
+    - 香草凝乳冻
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内超市基本无售，可在进口食品电商平台或烘焙原料专卖店购买。
+    - 普通香草布丁粉加全脂牛奶冲调可作为替代品，在大型超市烘焙区即可找到。

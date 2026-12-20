@@ -1,0 +1,39 @@
+fdc_id: 172895
+slug: soup-oyster-stew-canned-prepared-with-equal-volume-milk
+description: Soup, oyster stew, canned, prepared with equal volume milk
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - oyster stew
+    - canned oyster stew
+    - creamed oyster soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; prepare by mixing with an equal volume of
+      milk.
+    - Fresh oyster stew from the deli or seafood counter is a richer alternative.
+ja-JP:
+  name: スープ、オイスターシチュー、缶詰、同量の牛乳で調製したもの
+  aliases:
+    - オイスタースープ
+    - かきのクリームスープ
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食材店やオンラインで入手可能です。牛乳と同量を混ぜて温めて使います。
+    - 国内では生牡蠣を使ったクリームスープで代用できます。
+zh-CN:
+  name: 汤，牡蛎奶油浓汤，罐装，以等量牛奶调制
+  aliases:
+    - 牡蛎汤
+    - 奶油牡蛎汤
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 此款罐装牡蛎奶油汤在国内较少见，可在进口超市或跨境电商购买。
+    - 食用前需加入等量牛奶加热调制。

@@ -1,0 +1,41 @@
+fdc_id: 174107
+slug: rolls-dinner-sweet
+description: Rolls, dinner, sweet
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - sweet dinner rolls
+    - Hawaiian rolls
+    - sweet rolls
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Find these in the bread aisle or bakery section; Hawaiian-style rolls are
+      a popular variety widely available.
+    - Often sold in multipacks; also available fresh-baked at the in-store
+      bakery.
+ja-JP:
+  name: ロールパン、ディナー用、甘め
+  aliases:
+    - 甘いロールパン
+    - テーブルロール
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場でテーブルロールとして販売されています。
+    - ハワイアンロールタイプはコストコなどでも入手できます。
+zh-CN:
+  name: 餐包，餐用，甜味
+  aliases:
+    - 甜餐包
+    - 软餐包
+    - 晚餐面包卷
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙区或面包货架上可以找到。
+    - 常见于袋装或盒装多个售卖，部分超市现烤区也有供应。

@@ -1,0 +1,38 @@
+fdc_id: 173822
+slug: veal-leg-top-round-separable-lean-only-cooked-roasted
+description: Veal, leg (top round), separable lean only, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal top round
+    - veal leg
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is sold at full-service butcher counters; many ordinary supermarkets
+      don't stock it.
+    - Ask the butcher for top round or leg cut if not displayed.
+ja-JP:
+  name: 仔牛肉、もも(トップラウンド)、赤身のみ、加熱・ロースト
+  aliases:
+    - 仔牛もも肉
+    - ヴィール
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は輸入食材店や精肉専門店で扱うことが多い。
+    - 一般のスーパーでは入手しにくい。
+zh-CN:
+  name: 小牛肉、后腿(上后腿肉)、仅瘦肉、煮熟、烤制
+  aliases:
+    - 小牛后腿肉
+    - 小牛瘦肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉多在进口超市或高端肉铺销售,普通超市少见。
+    - 可向肉档询问后腿瘦肉部位。

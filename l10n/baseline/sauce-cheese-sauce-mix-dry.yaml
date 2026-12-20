@@ -1,0 +1,40 @@
+fdc_id: 171584
+slug: sauce-cheese-sauce-mix-dry
+description: Sauce, cheese sauce mix, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - dry cheese sauce mix
+    - powdered cheese sauce
+    - cheese sauce packet
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for dry cheese sauce mixes in the condiments or baking aisle, often
+      sold in packets or canisters.
+    - Common in boxed mac and cheese products; standalone dry mixes are also
+      available.
+ja-JP:
+  name: ソース、チーズソースミックス、乾燥
+  aliases:
+    - チーズソースの素
+    - 粉末チーズソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや輸入食品コーナーで見つかることがあります。
+    - マカロニ＆チーズの粉末チーズに近い製品で代用できる場合があります。
+zh-CN:
+  name: 酱料，奶酪酱混合粉，干燥
+  aliases:
+    - 奶酪酱粉
+    - 芝士酱粉包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少单独销售干奶酪酱粉，可在进口超市或跨境电商平台购买。
+    - 通芝士粉（如用于通心粉的奶酪粉）可作为替代。

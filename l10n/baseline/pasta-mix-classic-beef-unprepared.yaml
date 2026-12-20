@@ -1,0 +1,37 @@
+fdc_id: 168954
+slug: pasta-mix-classic-beef-unprepared
+description: Pasta mix, classic beef, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - beef pasta dinner kit
+    - boxed beef pasta mix
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the boxed dinner aisle near pasta and rice mixes.
+    - You add ground beef and water to prepare it.
+ja-JP:
+  name: パスタミックス、クラシックビーフ、未調理
+  aliases:
+    - パスタの素
+    - ビーフパスタキット
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - この種の箱入りパスタミックスは輸入食品店で探すのが確実。
+    - 通常のパスタソースの素で代用できる。
+zh-CN:
+  name: 意面调理包，经典牛肉味，未制作
+  aliases:
+    - 牛肉意面套装
+    - 盒装意面调料包
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这类盒装意面调理包多见于进口超市。
+    - 可用意面酱料配干意面替代。

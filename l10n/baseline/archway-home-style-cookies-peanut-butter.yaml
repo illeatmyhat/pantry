@@ -1,0 +1,37 @@
+fdc_id: 173252
+slug: archway-home-style-cookies-peanut-butter
+description: Archway Home Style Cookies, Peanut Butter
+category: Baked Products
+brand: Archway
+en-US:
+  aliases:
+    - Archway peanut butter cookies
+    - peanut butter cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of most supermarkets.
+    - Archway is widely distributed in the US, though availability varies by
+      region.
+ja-JP:
+  name: アーチウェイ ホームスタイルクッキー、ピーナッツバター
+  aliases:
+    - ピーナッツバタークッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内ではピーナッツバター風味のクッキーは一般スーパーでも代替品が見つかることがあります。
+zh-CN:
+  name: Archway 家常风格曲奇，花生酱口味
+  aliases:
+    - 花生酱饼干
+    - 花生酱曲奇
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内超市的饼干区有时可找到类似花生酱口味曲奇作为替代。

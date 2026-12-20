@@ -1,0 +1,42 @@
+fdc_id: 168879
+slug: rice-white-medium-grain-raw-enriched
+description: Rice, white, medium-grain, raw, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - white rice
+    - medium-grain white rice
+    - enriched white rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find it in the rice and grains aisle alongside long-grain and short-grain
+      varieties.
+    - Medium-grain is slightly stickier than long-grain; short-grain or sushi
+      rice can substitute in most dishes.
+ja-JP:
+  name: 米、白米、中粒種、生、強化米
+  aliases:
+    - 中粒米
+    - うるち米（中粒）
+    - 白米
+  errand:
+    store: primary
+    section: rice
+  notes:
+    - スーパーの米売り場で販売されています。
+    - カリフォルニア米などの中粒種が該当します。
+zh-CN:
+  name: 大米，白米，中粒，生，强化米
+  aliases:
+    - 中粒白米
+    - 精制白米
+    - 白米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区的大米货架上可以找到。
+    - 中粒米口感介于长粒米和短粒米之间，可根据需要互相替代。

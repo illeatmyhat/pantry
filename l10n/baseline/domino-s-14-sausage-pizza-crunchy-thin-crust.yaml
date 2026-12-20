@@ -1,0 +1,29 @@
+fdc_id: 170371
+slug: domino-s-14-sausage-pizza-crunchy-thin-crust
+description: DOMINO'S 14" Sausage Pizza, Crunchy Thin Crust
+category: Fast Foods
+brand: Domino's
+en-US:
+  aliases:
+    - sausage pizza
+    - thin crust sausage pizza
+  errand: null
+  notes:
+    - This is a restaurant menu item from Domino's, ordered for delivery or
+      pickup.
+ja-JP:
+  name: ドミノ・ピザ 14インチ ソーセージピザ、クランチー・シンクラスト
+  aliases:
+    - ソーセージピザ
+    - ドミノピザ
+  errand: null
+  notes:
+    - ドミノ・ピザの店舗メニュー商品で、宅配または店頭受け取りで注文します。
+zh-CN:
+  name: 达美乐 14英寸 香肠披萨，香脆薄底
+  aliases:
+    - 香肠披萨
+    - 达美乐披萨
+  errand: null
+  notes:
+    - 这是达美乐的餐厅菜单产品，需外卖或到店购买。

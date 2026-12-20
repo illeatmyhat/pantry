@@ -1,0 +1,40 @@
+fdc_id: 173595
+slug: oil-industrial-coconut-principal-uses-candy-coatings-oil-sprays-roasting-nuts
+description: Oil, industrial, coconut, principal uses candy coatings, oil
+  sprays, roasting nuts
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - industrial coconut oil
+    - coconut oil (food-grade bulk)
+  errand:
+    store: online
+    section: baking
+  notes:
+    - This is a food-service/industrial grade coconut oil not sold in standard
+      retail consumer sizes; it is available from wholesale or online
+      food-industry suppliers.
+    - Consumer-grade refined or unrefined coconut oil from a supermarket can
+      substitute for most home uses.
+ja-JP:
+  name: 油、業務用、ココナッツ油、主な用途：キャンディコーティング、油スプレー、ナッツのロースト
+  aliases:
+    - 業務用ココナッツオイル
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 業務用グレードのため、一般スーパーでは販売されておらず、食品業務用の通販サイトや卸業者から入手可能です。
+    - 家庭用には市販のリファインドまたはバージンココナッツオイルで代用できます。
+zh-CN:
+  name: 油脂，工业用，椰子油，主要用途：糖果涂层、喷油、坚果烘烤
+  aliases:
+    - 工业椰子油
+    - 食品级工业椰子油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此为食品工业级椰子油，不在普通超市零售，需通过食品原料批发商或线上B2B平台采购。
+    - 家庭使用可用普通超市出售的食用椰子油代替。

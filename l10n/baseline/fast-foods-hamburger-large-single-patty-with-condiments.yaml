@@ -1,0 +1,27 @@
+fdc_id: 170710
+slug: fast-foods-hamburger-large-single-patty-with-condiments
+description: Fast foods, hamburger, large, single patty, with condiments
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - hamburger
+    - cheeseburger
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、ハンバーガー、ラージ、シングルパティ、調味料入り
+  aliases:
+    - ハンバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品で、小売では販売されていません。
+zh-CN:
+  name: 快餐、汉堡包、大份、单层肉饼、含调味料
+  aliases:
+    - 汉堡
+    - 汉堡包
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，零售店不出售。

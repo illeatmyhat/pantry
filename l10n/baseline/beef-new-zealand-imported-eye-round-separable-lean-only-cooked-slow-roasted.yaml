@@ -1,0 +1,37 @@
+fdc_id: 174721
+slug: beef-new-zealand-imported-eye-round-separable-lean-only-cooked-slow-roasted
+description: Beef, New Zealand, imported, eye round, separable lean only,
+  cooked, slow roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - eye round roast
+    - eye of round
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw as a lean roast in the beef section; New Zealand–sourced beef may
+      be labeled as such or substitute any eye round.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、しんたま（アイラウンド）、赤身のみ、調理済み、低温ロースト
+  aliases:
+    - 牛もも肉
+    - ローストビーフ用赤身肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場のもも肉ブロックで購入できます。輸入牛のもも肉ブロックで代用可能です。
+zh-CN:
+  name: 牛肉，新西兰，进口，和尚头（眼肉外侧/牛霖），仅瘦肉部分，烹制，慢烤
+  aliases:
+    - 牛霖
+    - 和尚头
+    - 牛后腿瘦肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区可买到牛后腿瘦肉块，进口牛肉可选大型超市或会员店。

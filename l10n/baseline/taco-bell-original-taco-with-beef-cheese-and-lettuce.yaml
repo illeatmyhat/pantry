@@ -1,0 +1,27 @@
+fdc_id: 170332
+slug: taco-bell-original-taco-with-beef-cheese-and-lettuce
+description: TACO BELL, Original Taco with beef, cheese and lettuce
+category: Fast Foods
+brand: TACO BELL
+en-US:
+  aliases:
+    - Crunchy Taco
+    - beef taco
+  errand: null
+  notes:
+    - Menu item served at Taco Bell restaurants; not sold at retail.
+ja-JP:
+  name: タコベル、オリジナルタコス（ビーフ、チーズ、レタス入り）
+  aliases:
+    - タコス
+  errand: null
+  notes:
+    - タコベルの店舗で提供されるメニューで、小売販売はされていない。
+zh-CN:
+  name: 塔可钟，原味塔可（含牛肉、奶酪和生菜）
+  aliases:
+    - 塔可
+    - 墨西哥卷饼
+  errand: null
+  notes:
+    - 塔可钟餐厅的菜单食品，零售渠道不出售。

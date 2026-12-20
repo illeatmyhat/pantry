@@ -1,0 +1,38 @@
+fdc_id: 173852
+slug: game-meat-bison-separable-lean-only-cooked-roasted
+description: Game meat, bison, separable lean only, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - bison meat
+    - buffalo meat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Some larger supermarkets carry bison, but a butcher or specialty/game meat
+      shop is more reliable.
+    - Lean beef can substitute in most recipes.
+ja-JP:
+  name: ジビエ肉、バイソン、赤身のみ、加熱調理、ロースト
+  aliases:
+    - バイソン肉
+    - バッファロー肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内の一般スーパーではほぼ扱いがなく、輸入精肉店や通販で入手するのが現実的です。
+    - 赤身の牛肉で代用できます。
+zh-CN:
+  name: 野味肉，野牛（美洲野牛），仅瘦肉，熟，烤
+  aliases:
+    - 野牛肉
+    - 美洲野牛肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内普通超市基本没有，多通过进口生鲜电商或专卖店购买。
+    - 可用瘦牛肉替代。

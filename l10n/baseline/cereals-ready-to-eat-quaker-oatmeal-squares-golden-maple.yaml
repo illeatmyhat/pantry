@@ -1,0 +1,34 @@
+fdc_id: 173014
+slug: cereals-ready-to-eat-quaker-oatmeal-squares-golden-maple
+description: Cereals ready-to-eat, QUAKER Oatmeal Squares, Golden Maple
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Quaker Oatmeal Squares Golden Maple
+    - oatmeal squares cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル、そのまま食べられる、QUAKER オートミールスクエア、ゴールデンメープル
+  aliases:
+    - クエーカー オートミールスクエア
+    - シリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この特定銘柄は輸入食品店か通販でないと手に入りにくい。
+zh-CN:
+  name: 即食谷物，QUAKER 桂格燕麦方块，金枫糖味
+  aliases:
+    - 桂格燕麦方块
+    - 即食麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该进口品牌一般需通过跨境电商或进口超市购买。

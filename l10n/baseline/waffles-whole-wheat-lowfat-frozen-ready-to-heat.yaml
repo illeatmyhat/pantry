@@ -1,0 +1,39 @@
+fdc_id: 174085
+slug: waffles-whole-wheat-lowfat-frozen-ready-to-heat
+description: Waffles, whole wheat, lowfat, frozen, ready-to-heat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen whole wheat waffles
+    - low-fat whole wheat waffles
+    - toaster waffles
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast section alongside other toaster waffles and
+      pancakes.
+    - Look for them near frozen French toast and breakfast pastries.
+ja-JP:
+  name: ワッフル、全粒粉、低脂肪、冷凍、加熱調理済み（すぐに温めて食べられるタイプ）
+  aliases:
+    - 冷凍ワッフル
+    - 全粒粉ワッフル
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内のスーパーでは見つかりにくく、オンラインショップでの購入も選択肢の一つです。
+zh-CN:
+  name: 华夫饼，全麦，低脂，冷冻，即热型
+  aliases:
+    - 冷冻全麦华夫饼
+    - 低脂华夫饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 在进口超市或山姆会员店的冷冻早餐区可能有售。
+    - 普通超市较难找到，可考虑在跨境电商平台上购买。

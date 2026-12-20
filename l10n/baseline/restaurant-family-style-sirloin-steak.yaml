@@ -1,0 +1,28 @@
+fdc_id: 169016
+slug: restaurant-family-style-sirloin-steak
+description: Restaurant, family style, sirloin steak
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - sirloin steak
+    - family style sirloin
+  errand: null
+  notes:
+    - This is a restaurant menu item; buy a raw sirloin steak from the meat
+      section to cook at home.
+ja-JP:
+  name: レストラン、ファミリースタイル、サーロインステーキ
+  aliases:
+    - サーロインステーキ
+  errand: null
+  notes:
+    - これはレストランのメニュー項目です。家庭で作る場合は精肉売り場で生のサーロインを購入してください。
+zh-CN:
+  name: 餐厅，家庭式，西冷牛排
+  aliases:
+    - 西冷牛排
+    - 沙朗牛排
+  errand: null
+  notes:
+    - 这是餐厅菜品；如需在家烹饪，可在肉类区购买生西冷牛排。

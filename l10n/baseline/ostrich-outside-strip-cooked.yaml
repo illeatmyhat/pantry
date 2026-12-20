@@ -1,0 +1,38 @@
+fdc_id: 174486
+slug: ostrich-outside-strip-cooked
+description: Ostrich, outside strip, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ostrich steak
+    - ostrich strip
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; check a specialty butcher, game
+      meat purveyor, or order online.
+    - Often sold frozen.
+ja-JP:
+  name: ダチョウ肉、アウトサイドストリップ（外もも）、調理済み
+  aliases:
+    - ダチョウ肉
+    - オーストリッチ
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほとんど扱いがなく、精肉専門店やオンラインでの取り寄せが現実的です。
+    - 冷凍で販売されることが多いです。
+zh-CN:
+  name: 鸵鸟肉，外侧条肉，熟制
+  aliases:
+    - 鸵鸟肉
+    - 鸵鸟排
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本不售，多通过专门肉店或网购获得。
+    - 通常以冷冻形式出售。

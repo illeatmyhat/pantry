@@ -1,0 +1,41 @@
+fdc_id: 171040
+slug: margarine-regular-80-percent-fat-composite-stick-without-salt-with-added-vitamin-d
+description: Margarine, regular, 80% fat, composite, stick, without salt, with
+  added vitamin D
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - margarine stick
+    - unsalted margarine
+    - stick margarine
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy or butter aisle alongside butter and other spreads.
+    - Look for sticks labeled 'unsalted' or 'no salt added'; most major
+      supermarkets carry them.
+ja-JP:
+  name: マーガリン、レギュラー、脂肪分80%、複合、スティック、無塩、ビタミンD添加
+  aliases:
+    - スティックマーガリン
+    - 無塩マーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - バターやファットスプレッドが並ぶ乳製品売り場のチルドコーナーにあります。
+    - 無塩タイプはやや少ないため、店舗によっては取り扱いがない場合もあります。
+zh-CN:
+  name: 人造黄油，普通，脂肪含量80%，混合型，条状，无盐，添加维生素D
+  aliases:
+    - 无盐人造黄油
+    - 植物黄油条
+    - 麦淇淋
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常陈列在超市乳制品区的冷藏货架，与黄油、植物油脂类产品放在一起。
+    - 无盐款式较少见，可在进口超市或网购平台上找到更多选择。

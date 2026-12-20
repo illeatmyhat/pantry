@@ -1,0 +1,38 @@
+fdc_id: 171190
+slug: soup-beef-and-vegetables-canned-ready-to-serve
+description: Soup, beef and vegetables, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef vegetable soup
+    - canned beef soup
+    - vegetable beef soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups.
+    - No preparation needed beyond heating; pairs well with bread or crackers.
+ja-JP:
+  name: スープ、牛肉と野菜、缶詰、そのまま食べられるタイプ
+  aliases:
+    - ビーフ野菜スープ缶
+    - 野菜入り牛肉スープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで見つかることがあります。
+    - 国内では同様の缶詰スープが少ないため、洋風スープ缶の売り場を確認してください。
+zh-CN:
+  name: 汤，牛肉蔬菜，罐头，即食
+  aliases:
+    - 牛肉蔬菜汤罐头
+    - 即食牛肉蔬菜汤
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 大型超市罐头区可找到此类即食汤品。
+    - 开盖加热即可食用，方便快捷。

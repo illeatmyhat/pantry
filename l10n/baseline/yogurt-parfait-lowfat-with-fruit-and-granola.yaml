@@ -1,0 +1,29 @@
+fdc_id: 170355
+slug: yogurt-parfait-lowfat-with-fruit-and-granola
+description: Yogurt parfait, lowfat, with fruit and granola
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - yogurt parfait
+    - fruit and granola parfait
+  errand: null
+  notes:
+    - This is a prepared fast-food item; assemble at home with lowfat yogurt,
+      fruit, and granola from the dairy and cereal aisles.
+ja-JP:
+  name: ヨーグルトパフェ、低脂肪、フルーツとグラノーラ入り
+  aliases:
+    - ヨーグルトパフェ
+    - フルーツグラノーラパフェ
+  errand: null
+  notes:
+    - ファストフードの調理済み商品で、店頭販売はされていない。低脂肪ヨーグルト、フルーツ、グラノーラを買って自宅で作れる。
+zh-CN:
+  name: 酸奶芭菲，低脂，含水果和格兰诺拉麦片
+  aliases:
+    - 酸奶杯
+    - 水果麦片酸奶杯
+  errand: null
+  notes:
+    - 这是快餐店的现制品，零售不单独出售。可买低脂酸奶、水果和格兰诺拉麦片自行搭配。

@@ -1,0 +1,29 @@
+fdc_id: 167745
+slug: turtle-green-raw
+description: Turtle, green, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - green turtle meat
+    - sea turtle meat
+  errand: null
+  notes:
+    - Green sea turtles are an endangered species and their meat is not legally
+      sold at retail in the United States.
+ja-JP:
+  name: カメ、アオウミガメ、生
+  aliases:
+    - アオウミガメの肉
+    - ウミガメ肉
+  errand: null
+  notes:
+    - アオウミガメは絶滅危惧種であり、日本では小売販売されていません。
+zh-CN:
+  name: 龟，绿海龟，生
+  aliases:
+    - 绿海龟肉
+    - 海龟肉
+  errand: null
+  notes:
+    - 绿海龟为濒危保护动物，在中国市场不可合法零售购买。

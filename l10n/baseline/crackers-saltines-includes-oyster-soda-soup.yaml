@@ -1,0 +1,41 @@
+fdc_id: 172746
+slug: crackers-saltines-includes-oyster-soda-soup
+description: Crackers, saltines (includes oyster, soda, soup)
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - saltine crackers
+    - soda crackers
+    - oyster crackers
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack or cracker aisle of any supermarket.
+    - Oyster crackers are a common variety often shelved nearby or in the soup
+      aisle.
+ja-JP:
+  name: クラッカー、ソルティン（オイスタークラッカー、ソーダクラッカー、スープクラッカーを含む）
+  aliases:
+    - ソルティンクラッカー
+    - ソーダクラッカー
+    - オイスタークラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどの大型会員制スーパーで見つかることが多いです。
+    - 国産のクラッカーやリッツで代用できる場合があります。
+zh-CN:
+  name: 饼干，苏打饼干（包括牡蛎饼干、苏打饼干、汤用饼干）
+  aliases:
+    - 苏打饼干
+    - 梳打饼干
+    - 咸味饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的饼干零食区通常可以找到苏打饼干。
+    - 进口超市或线上平台有更多品种可选。

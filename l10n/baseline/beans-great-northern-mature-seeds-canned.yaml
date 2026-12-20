@@ -1,0 +1,39 @@
+fdc_id: 175192
+slug: beans-great-northern-mature-seeds-canned
+description: Beans, great northern, mature seeds, canned
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - great northern beans
+    - canned great northern beans
+    - white beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned beans aisle alongside other white beans like
+      cannellini and navy beans.
+    - Cannellini or navy beans make good substitutes if unavailable.
+ja-JP:
+  name: インゲン豆（グレートノーザン）、完熟種、缶詰
+  aliases:
+    - グレートノーザンビーンズ
+    - 白インゲン豆缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで見つかることが多いです。
+    - カネリーニ豆や白花豆の缶詰で代用できます。
+zh-CN:
+  name: 菜豆（大北方豆），成熟种子，罐装
+  aliases:
+    - 大北方豆罐头
+    - 白芸豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或跨境电商平台上较易找到。
+    - 可用普通白芸豆罐头或鹰嘴豆罐头代替。

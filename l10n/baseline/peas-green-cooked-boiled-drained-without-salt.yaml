@@ -1,0 +1,40 @@
+fdc_id: 170420
+slug: peas-green-cooked-boiled-drained-without-salt
+description: Peas, green, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green peas
+    - boiled peas
+    - cooked peas
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Fresh green peas are in the produce section; frozen peas are a convenient
+      substitute in the freezer aisle.
+    - Canned peas are also available in the canned goods aisle.
+ja-JP:
+  name: グリーンピース、ゆで、塩なし、水切り済み
+  aliases:
+    - グリーンピース
+    - えんどう豆
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のグリーンピースは青果コーナー、冷凍品は冷凍食品コーナーで購入できます。
+    - 缶詰のグリーンピースも缶詰コーナーで手に入ります。
+zh-CN:
+  name: 绿豌豆，煮熟，沸水煮，沥水，不加盐
+  aliases:
+    - 豌豆
+    - 青豆
+    - 青豌豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜豌豆可在蔬菜区购买，冷冻豌豆在冷冻区也有售。
+    - 超市罐头区同样有熟豌豆罐头可选。

@@ -1,0 +1,40 @@
+fdc_id: 167989
+slug: candies-gumdrops-starch-jelly-pieces
+description: Candies, gumdrops, starch jelly pieces
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - gumdrops
+    - spice drops
+    - jelly candies
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Find them in the candy aisle, often sold in bags or bulk bins.
+    - Spice drops are a common variant with a firmer starch base and spiced
+      flavors.
+ja-JP:
+  name: キャンディ、グミドロップ、でんぷんゼリー菓子
+  aliases:
+    - グミドロップ
+    - ソフトキャンディ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入菓子店やコスモス等の輸入食品コーナーで見つかることがあります。
+    - 国内では似た食感のソフトグミで代用できます。
+zh-CN:
+  name: 糖果，软糖，淀粉果冻糖块
+  aliases:
+    - 软糖
+    - 橡皮糖
+    - 果味软糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或糖果区可以找到类似产品。
+    - 国内常见的QQ糖或果汁软糖可作为替代品。

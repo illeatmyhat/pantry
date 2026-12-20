@@ -1,0 +1,37 @@
+fdc_id: 170540
+slug: succotash-corn-and-limas-cooked-boiled-drained-with-salt
+description: Succotash, (corn and limas), cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - succotash
+    - corn and lima bean succotash
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Make it fresh from the produce aisle using corn and lima beans, or look
+      for canned or frozen versions in those respective aisles.
+    - Frozen succotash blends (corn and lima beans) are sold pre-mixed in many
+      supermarkets.
+ja-JP:
+  name: サクタッシュ（コーンとライマ豆）、加熱済み、茹で、水切り、塩味
+  aliases:
+    - コーンとライマ豆の炒め煮
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 日本では冷凍のライマ豆が手に入りにくいため、輸入食材店やネット通販を利用するか、冷凍そら豆やえだ豆で代用できます。
+    - コーンは一般的なスーパーで購入可能ですが、ライマ豆は業務スーパーや輸入食材店を探してみてください。
+zh-CN:
+  name: 萨科塔什（玉米和利马豆），熟制，煮沸，沥水，加盐
+  aliases:
+    - 玉米利马豆杂烩
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 利马豆在中国大陆普通超市较难找到，可在进口超市或网购平台购买，也可用蚕豆或毛豆代替。
+    - 冷冻玉米在各大超市均有售，利马豆可在会员制超市或进口食品店寻找。

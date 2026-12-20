@@ -1,0 +1,40 @@
+fdc_id: 167721
+slug: frozen-novelties-juice-type-juice-with-cream
+description: Frozen novelties, juice type, juice with cream
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - creamsicle
+    - juice bar with cream
+    - orange cream bar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties or ice cream aisle alongside popsicles and
+      ice cream bars.
+    - Classic orange-and-cream bars are the most common variety; other fruit
+      flavors may also be available.
+ja-JP:
+  name: 冷凍菓子、ジュースタイプ、ジュース＆クリーム
+  aliases:
+    - クリームアイスバー
+    - ジュースアイス（クリーム入り）
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - アイスクリームコーナーの棒アイス売り場で見つかります。
+    - オレンジ＆クリーム風味が一般的ですが、他のフルーツ味もあります。
+zh-CN:
+  name: 冷冻甜点，果汁类，果汁加奶油
+  aliases:
+    - 奶油果汁冰棒
+    - 果汁雪糕（含奶油）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋/雪糕货柜中可找到。
+    - 常见为橙味奶油冰棒，部分超市也有其他水果口味。

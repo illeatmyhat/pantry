@@ -1,0 +1,41 @@
+fdc_id: 174944
+slug: cake-yellow-commercially-prepared-with-chocolate-frosting-in-store-bakery
+description: Cake, yellow, commercially prepared, with chocolate frosting, in-store bakery
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - yellow cake with chocolate frosting
+    - chocolate frosted yellow cake
+    - bakery sheet cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find it at the in-store bakery counter at most supermarkets, often sold by
+      the slice or whole cake.
+    - Available in single-serve slices or full sheet/round cakes depending on
+      the store.
+ja-JP:
+  name: ケーキ、イエローケーキ、市販品、チョコレートフロスティング付き、店内ベーカリー製
+  aliases:
+    - イエローケーキ
+    - チョコレートクリームケーキ
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - スーパーの店内ベーカリーや洋菓子店で取り扱いがある場合があります。
+    - 日本ではバタースポンジにチョコレートクリームを塗ったケーキが近い代替品です。
+zh-CN:
+  name: 蛋糕，黄色，商业制备，巧克力糖霜，店内烘焙
+  aliases:
+    - 黄蛋糕
+    - 巧克力奶油蛋糕
+    - 门店现烤蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的店内烘焙区通常有售，可按片或整个购买。
+    - 也可在面包店或西式糕点店找到类似产品。

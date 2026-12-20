@@ -1,0 +1,42 @@
+fdc_id: 173428
+slug: egg-yolk-dried
+description: Egg, yolk, dried
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried egg yolk
+    - powdered egg yolk
+    - egg yolk powder
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Dried egg yolk powder is carried by specialty baking shops, some natural
+      food stores, and is most reliably found online.
+    - It is used in baked goods, pasta, and custards; fresh egg yolks can
+      substitute in most recipes.
+ja-JP:
+  name: 卵、卵黄、乾燥
+  aliases:
+    - 卵黄パウダー
+    - ドライエッグヨーク
+    - 乾燥卵黄
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料専門店や輸入食品店、またはオンラインショップで入手可能です。
+    - 生の卵黄で代用できる場合がほとんどです。
+zh-CN:
+  name: 蛋，蛋黄，干燥（粉状）
+  aliases:
+    - 蛋黄粉
+    - 干燥蛋黄
+    - 蛋黄干粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较少见，建议在烘焙专业店、进口食品超市或网购平台购买。
+    - 大多数食谱中可用新鲜蛋黄代替。

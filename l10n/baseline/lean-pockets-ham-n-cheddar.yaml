@@ -1,0 +1,32 @@
+fdc_id: 172108
+slug: lean-pockets-ham-n-cheddar
+description: LEAN POCKETS, Ham N Cheddar
+category: Meals, Entrees, and Side Dishes
+brand: Lean Pockets
+en-US:
+  aliases:
+    - Ham and Cheddar Hot Pocket
+    - Lean Pockets Ham N Cheddar
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen snacks or frozen handheld meals aisle.
+ja-JP:
+  name: リーンポケッツ、ハム＆チェダー
+  aliases:
+    - 冷凍ハムチーズポケットサンド
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 日本の一般スーパーでは入手困難で、輸入食品の通販が必要です。
+zh-CN:
+  name: 瘦袋（Lean Pockets）、火腿切达奶酪馅饼
+  aliases:
+    - 火腿芝士口袋三明治
+  errand:
+    store: online
+    section: frozen
+  notes:
+    - 国内商超基本无售，需通过进口食品或跨境电商购买。

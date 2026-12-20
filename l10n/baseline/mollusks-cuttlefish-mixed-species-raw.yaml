@@ -1,0 +1,40 @@
+fdc_id: 174215
+slug: mollusks-cuttlefish-mixed-species-raw
+description: Mollusks, cuttlefish, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - cuttlefish
+    - fresh cuttlefish
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked at ordinary US supermarkets; check Asian or Italian fish
+      markets.
+    - Frozen whole cuttlefish or squid is a common substitute.
+ja-JP:
+  name: 軟体動物、コウイカ、混合種、生
+  aliases:
+    - イカ
+    - コウイカ
+    - スミイカ
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - スーパーの鮮魚コーナーで購入できます。
+    - コウイカが無ければヤリイカやスルメイカで代用できます。
+zh-CN:
+  name: 软体动物、墨鱼（乌贼）、混合种、生
+  aliases:
+    - 墨鱼
+    - 乌贼
+    - 花枝
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在超市或菜市场的鲜活水产区可以买到。
+    - 买不到时可用鱿鱼代替。

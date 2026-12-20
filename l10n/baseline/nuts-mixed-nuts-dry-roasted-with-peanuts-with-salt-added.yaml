@@ -1,0 +1,40 @@
+fdc_id: 168599
+slug: nuts-mixed-nuts-dry-roasted-with-peanuts-with-salt-added
+description: Nuts, mixed nuts, dry roasted, with peanuts, with salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - salted mixed nuts
+    - dry roasted mixed nuts
+    - mixed nuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or nut aisle of most supermarkets.
+    - Usually sold in cans or resealable bags; check labels for peanut inclusion
+      if needed.
+ja-JP:
+  name: ナッツ類、ミックスナッツ、ドライロースト、ピーナッツ入り、食塩添加
+  aliases:
+    - ミックスナッツ（有塩）
+    - 塩味ミックスナッツ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・おつまみコーナーで購入できます。
+    - 缶入りや袋入りで広く販売されています。
+zh-CN:
+  name: 坚果，混合坚果，干烤，含花生，加盐
+  aliases:
+    - 咸味混合坚果
+    - 干烤混合坚果
+    - 混合坚果（加盐）
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果专区均可购买。
+    - 通常以罐装或袋装出售，购买时可留意是否含花生。

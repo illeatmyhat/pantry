@@ -1,0 +1,38 @@
+fdc_id: 173048
+slug: beef-top-loin-petite-roast-boneless-separable-lean-only-trimmed-to-1-8-fat-select-cooked-roasted
+description: Beef, top loin petite roast, boneless, separable lean only, trimmed
+  to 1/8" fat, select, cooked, roasted
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top loin roast
+    - strip roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Buy as a raw boneless top loin (strip) roast from the beef case.
+    - Ask the butcher to trim the fat if you want lean only.
+ja-JP:
+  name: 牛肉、トップロイン プチロースト、骨なし、赤身のみ、脂身を1/8インチに整形、セレクト等級、加熱調理、ロースト
+  aliases:
+    - 牛ロース ロースト用
+    - サーロインブロック
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 生の牛ロース（サーロイン）ブロック肉として精肉コーナーで購入できます。
+    - 厚切りステーキ用の塊肉で代用できます。
+zh-CN:
+  name: 牛肉，上腰肉小烤块，去骨，仅瘦肉部分，修整至1/8英寸脂肪，特选级，烹制，烤制
+  aliases:
+    - 西冷烤肉块
+    - 牛外脊肉块
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉柜台买生的去骨西冷（外脊）整块肉即可。
+    - 可用厚切牛排块代替。

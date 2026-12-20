@@ -1,0 +1,37 @@
+fdc_id: 169369
+slug: soybeans-mature-seeds-sprouted-cooked-steamed-with-salt
+description: Soybeans, mature seeds, sprouted, cooked, steamed, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - steamed soybean sprouts
+    - cooked soy sprouts
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find fresh soybean sprouts in the produce section; steam and salt them at
+      home.
+    - Asian grocery stores carry them year-round if your supermarket's stock is
+      limited.
+ja-JP:
+  name: 大豆、成熟種子、もやし、調理済み、蒸し、塩味
+  aliases:
+    - 大豆もやし（蒸し）
+    - 塩味大豆もやし
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生の大豆もやしは野菜売り場で購入できます。蒸して塩で味付けしたものは惣菜コーナーにある場合もあります。
+zh-CN:
+  name: 大豆，成熟种子，豆芽，熟制，蒸，加盐
+  aliases:
+    - 蒸黄豆芽
+    - 大豆芽（蒸）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜黄豆芽在超市蔬菜区常见，购买后自行蒸熟加盐即可。

@@ -1,0 +1,38 @@
+fdc_id: 172727
+slug: cookies-peanut-butter-commercially-prepared-regular
+description: Cookies, peanut butter, commercially prepared, regular
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - peanut butter cookies
+    - peanut butter sandwich cookies
+    - PB cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle alongside other packaged cookies.
+    - Available in both crispy and soft varieties; check the label for regular
+      vs. reduced-fat.
+ja-JP:
+  name: クッキー、ピーナッツバター、市販品、レギュラー
+  aliases:
+    - ピーナッツバタークッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入菓子コーナーや製菓コーナーで見つかることがあります。
+    - 国内スーパーでは取り扱いが限られる場合があり、輸入食品店でも探せます。
+zh-CN:
+  name: 饼干，花生酱，市售，普通型
+  aliases:
+    - 花生酱饼干
+    - 花生饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可找到，部分进口超市品种更丰富。
+    - 也可在网上零售平台购买到多种品牌。

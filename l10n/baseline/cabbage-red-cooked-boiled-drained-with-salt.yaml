@@ -1,0 +1,37 @@
+fdc_id: 168515
+slug: cabbage-red-cooked-boiled-drained-with-salt
+description: Cabbage, red, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - red cabbage
+    - purple cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy a fresh red cabbage head in the produce section; boil and salt at home.
+    - Red and green cabbage are interchangeable in most cooked dishes.
+ja-JP:
+  name: キャベツ、赤、調理済み、茹で、水切り、塩味
+  aliases:
+    - 赤キャベツ
+    - 紫キャベツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで赤キャベツを購入し、自宅で茹でてください。
+    - 見つからない場合は輸入食材店やデパ地下で取り扱いがあることがあります。
+zh-CN:
+  name: 卷心菜，红色，熟制，煮沸，沥干，加盐
+  aliases:
+    - 紫甘蓝
+    - 红甘蓝
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区可购买新鲜紫甘蓝，回家煮熟即可。
+    - 紫甘蓝与普通绿甘蓝可在大多数烹饪场景中互换使用。

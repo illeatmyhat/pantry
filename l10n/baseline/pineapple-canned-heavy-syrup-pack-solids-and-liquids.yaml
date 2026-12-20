@@ -1,0 +1,38 @@
+fdc_id: 169944
+slug: pineapple-canned-heavy-syrup-pack-solids-and-liquids
+description: Pineapple, canned, heavy syrup pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned pineapple in heavy syrup
+    - pineapple in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned fruit aisle alongside other canned tropical fruits.
+    - Pineapple canned in juice is a lower-sugar alternative if heavy syrup is
+      unavailable.
+ja-JP:
+  name: パイナップル、缶詰、ヘビーシロップ漬け、固形分と液汁を含む
+  aliases:
+    - パイナップル缶詰
+    - シロップ漬けパイナップル
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのフルーツ缶詰売り場で見つかります。
+    - シロップの代わりに果汁漬けタイプも販売されています。
+zh-CN:
+  name: 菠萝，罐装，浓糖浆，固形物及液体
+  aliases:
+    - 糖水菠萝罐头
+    - 菠萝罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的水果罐头货架上可找到。
+    - 若找不到浓糖浆装，可用果汁浸泡型菠萝罐头替代。

@@ -1,0 +1,38 @@
+fdc_id: 171241
+slug: cheese-gouda
+description: Cheese, gouda
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - Gouda cheese
+    - Gouda
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Find it in the specialty cheese section or packaged deli cheese area of
+      most supermarkets.
+    - Young Gouda is mild; aged Gouda is firmer and more caramel-like — specify
+      if your recipe calls for one or the other.
+ja-JP:
+  name: チーズ、ゴーダ
+  aliases:
+    - ゴーダチーズ
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーのチーズコーナーや輸入食品コーナーで販売されています。
+    - 熟成度によって風味が大きく異なります。
+zh-CN:
+  name: 奶酪，高达
+  aliases:
+    - 高达奶酪
+    - 高达干酪
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区或进口食品区可以找到。
+    - 年轻高达口味温和，陈年高达质地更硬、风味更浓郁，购买时可按需选择。

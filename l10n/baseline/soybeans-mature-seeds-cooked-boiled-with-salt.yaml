@@ -1,0 +1,40 @@
+fdc_id: 174299
+slug: soybeans-mature-seeds-cooked-boiled-with-salt
+description: Soybeans, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - boiled soybeans
+    - cooked soybeans
+    - edamame (mature)
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned or shelf-stable cooked soybeans in the canned goods or natural
+      foods aisle; dried soybeans can be boiled at home.
+    - Canned white beans or chickpeas are common substitutes if soybeans are
+      unavailable.
+ja-JP:
+  name: 大豆、成熟種子、調理済み、茹で、塩あり
+  aliases:
+    - ゆで大豆
+    - 塩ゆで大豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーや乾物コーナーで水煮大豆（缶詰またはパウチ）として販売されています。
+    - 乾燥大豆を自宅で茹でる場合は乾物コーナーをご利用ください。
+zh-CN:
+  name: 大豆，成熟种子，熟制，水煮，加盐
+  aliases:
+    - 煮黄豆
+    - 水煮大豆
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到即食水煮大豆罐头，干燥大豆则在粮油区出售。
+    - 如买不到，可用鹰嘴豆或其他豆类罐头替代。

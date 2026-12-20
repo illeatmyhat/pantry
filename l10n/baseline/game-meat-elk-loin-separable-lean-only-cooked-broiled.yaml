@@ -1,0 +1,41 @@
+fdc_id: 174427
+slug: game-meat-elk-loin-separable-lean-only-cooked-broiled
+description: Game meat, elk, loin, separable lean only, cooked, broiled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - elk loin
+    - elk steak
+    - elk backstrap
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at game/specialty butchers or ordered online from venison and game
+      suppliers.
+    - Substitute venison or lean beef tenderloin if elk is unavailable.
+ja-JP:
+  name: ジビエ肉、エルク（アメリカアカシカ）、ロース、赤身のみ、調理済み、直火焼き
+  aliases:
+    - エルク肉
+    - ヘラジカ肉
+    - エルクロース
+  errand:
+    store: online
+    section: meat
+  notes:
+    - ジビエ専門の精肉店や通販で取り扱い。
+    - 入手困難な場合は鹿肉（ベニソン）や赤身の牛ヒレで代用できます。
+zh-CN:
+  name: 野味肉，麋鹿（马鹿），里脊，仅瘦肉，烹制，炙烤
+  aliases:
+    - 麋鹿肉
+    - 鹿里脊
+    - 马鹿肉
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市没有，需在野味专卖或跨境电商订购。
+    - 可用鹿肉或瘦牛里脊替代。

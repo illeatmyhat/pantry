@@ -1,0 +1,38 @@
+fdc_id: 169548
+slug: beef-tenderloin-steak-separable-lean-and-fat-trimmed-to-1-8-fat-prime-cooked-broiled
+description: Beef, tenderloin, steak, separable lean and fat, trimmed to 1/8"
+  fat, prime, cooked, broiled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - filet mignon
+    - beef tenderloin steak
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Prime grade is less common; look for it at a butcher counter or upscale
+      grocer.
+ja-JP:
+  name: 牛肉、テンダーロイン（ヒレ）、ステーキ、赤身と脂身、脂身を1/8インチに整形、プライム等級、加熱、ブロイル
+  aliases:
+    - 牛ヒレステーキ
+    - フィレミニョン
+    - ヒレ肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉コーナーでヒレ肉として購入できる。プライム等級相当は専門店や百貨店で探すとよい。
+zh-CN:
+  name: 牛肉、里脊（嫩里脊）、牛排、瘦肉与肥肉、修整至1/8英寸脂肪、特级（prime）、烹制、炙烤
+  aliases:
+    - 菲力牛排
+    - 牛里脊
+    - 嫩牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在超市生鲜肉区可买到牛里脊；高品质等级可到进口超市或专门肉铺寻找。

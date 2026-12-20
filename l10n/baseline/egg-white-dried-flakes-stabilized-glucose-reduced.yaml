@@ -1,0 +1,41 @@
+fdc_id: 173426
+slug: egg-white-dried-flakes-stabilized-glucose-reduced
+description: Egg, white, dried, flakes, stabilized, glucose reduced
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - dried egg whites
+    - powdered egg whites
+    - dehydrated egg whites
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle near meringue powder and other dried egg
+      products.
+    - Commonly used in baking and cocktails as a substitute for fresh egg whites.
+ja-JP:
+  name: 卵白、乾燥、フレーク状、安定化処理済み、グルコース除去
+  aliases:
+    - 乾燥卵白
+    - 粉末卵白
+    - パウダー卵白
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーやメレンゲパウダーの近くで見つかることが多いです。
+    - 生卵白の代替として焼き菓子やカクテルに使われます。
+zh-CN:
+  name: 蛋清、干燥、片状、稳定化处理、去葡萄糖
+  aliases:
+    - 干蛋清
+    - 蛋清粉
+    - 脱水蛋白粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在烘焙原料区可以找到，与蛋白霜粉等产品相邻。
+    - 可用于烘焙或调制饮品，作为新鲜蛋清的替代品。

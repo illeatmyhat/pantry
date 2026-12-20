@@ -1,0 +1,38 @@
+fdc_id: 172721
+slug: cookies-fig-bars
+description: Cookies, fig bars
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - fig bars
+    - fig cookies
+    - fig newtons
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of any supermarket.
+    - Look for them near other soft fruit-filled cookies.
+ja-JP:
+  name: クッキー、イチジクバー
+  aliases:
+    - フィグバー
+    - イチジクのクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・クッキーコーナーで見つかることがあります。
+    - 輸入菓子コーナーや輸入食品店でも取り扱いがあります。
+zh-CN:
+  name: 饼干，无花果条
+  aliases:
+    - 无花果饼干
+    - 无花果夹心饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可以找到。
+    - 进口食品区有时也有销售。

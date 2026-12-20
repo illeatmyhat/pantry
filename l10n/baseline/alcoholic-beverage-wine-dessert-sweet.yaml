@@ -1,0 +1,42 @@
+fdc_id: 173176
+slug: alcoholic-beverage-wine-dessert-sweet
+description: Alcoholic beverage, wine, dessert, sweet
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - dessert wine
+    - sweet wine
+    - port-style wine
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the wine aisle; look for labeled dessert wines such as Sauternes,
+      Muscat, late-harvest Riesling, or Port-style wines.
+    - Most large supermarkets carry at least a small selection; a wider variety
+      is available at specialty wine shops.
+ja-JP:
+  name: アルコール飲料、ワイン、デザートワイン、甘口
+  aliases:
+    - デザートワイン
+    - 甘口ワイン
+    - 貴腐ワイン
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - ワイン売り場の甘口・デザートワインコーナーで見つかります。
+    - 品揃えが少ない場合は、輸入食品店や酒専門店をご利用ください。
+zh-CN:
+  name: 酒精饮料、葡萄酒、甜点酒、甜型
+  aliases:
+    - 甜葡萄酒
+    - 餐后甜酒
+    - 贵腐酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 在超市葡萄酒区的甜型/餐后酒货架上可找到。
+    - 品种较多的可前往进口超市或专业葡萄酒店选购。

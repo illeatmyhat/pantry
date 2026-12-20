@@ -1,0 +1,40 @@
+fdc_id: 168907
+slug: noodles-japanese-soba-cooked
+description: Noodles, japanese, soba, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - soba noodles
+    - buckwheat noodles
+    - Japanese soba
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find dry soba noodles in the Asian or international aisle of most
+      supermarkets; cooked/fresh versions may be in the refrigerated section.
+    - A 1:1 substitute for other thin Asian noodles like somen or thin udon in
+      many dishes.
+ja-JP:
+  name: 麺類・日本・そば・調理済み
+  aliases:
+    - そば
+    - 蕎麦
+  errand:
+    store: primary
+    section: chilled_noodles
+  notes:
+    - ゆでそばはチルド麺コーナー、乾そばは乾物・麺類コーナーに並んでいます。
+zh-CN:
+  name: 面条，日式，荞麦面，熟制
+  aliases:
+    - 荞麦面
+    - 日式荞麦面
+    - そば面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干荞麦面在大型超市面条区可购得，进口超市或网购可找到日式荞麦面。
+    - 可用普通荞麦面条代替。

@@ -1,0 +1,38 @@
+fdc_id: 173947
+slug: blackberry-juice-canned
+description: Blackberry juice, canned
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - blackberry juice
+    - canned blackberry juice
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - Canned blackberry juice is uncommon in mainstream supermarkets; check
+      natural food stores or specialty grocers.
+    - Bottled blackberry juice or blackberry juice blend may be easier to find
+      at a primary supermarket.
+ja-JP:
+  name: ブラックベリージュース、缶詰
+  aliases:
+    - ブラックベリージュース
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 缶入りブラックベリージュースは輸入食品店やオンラインで入手しやすいです。
+    - 瓶入りのブラックベリージュースが代替品として見つかる場合があります。
+zh-CN:
+  name: 黑莓汁，罐装
+  aliases:
+    - 罐装黑莓汁
+    - 黑莓果汁
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 罐装黑莓汁在普通超市较难找到，建议前往进口超市或网购。
+    - 瓶装黑莓汁可作为替代品，在部分大型超市的饮料区有售。

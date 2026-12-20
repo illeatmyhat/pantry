@@ -1,0 +1,39 @@
+fdc_id: 167536
+slug: snacks-beef-jerky-chopped-and-formed
+description: Snacks, beef jerky, chopped and formed
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - beef jerky
+    - jerky
+    - chopped and formed beef jerky
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks aisle at most supermarkets and convenience stores.
+    - Chopped-and-formed jerky is softer and more uniform than whole-muscle
+      jerky — check labels if you prefer one over the other.
+ja-JP:
+  name: スナック、ビーフジャーキー、細切り成形
+  aliases:
+    - ビーフジャーキー
+    - 牛肉ジャーキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスナック菓子コーナーや輸入食品売り場で購入できます。
+    - 細切り成形タイプは食感が均一で柔らかめです。
+zh-CN:
+  name: 零食，牛肉干，碎肉成型
+  aliases:
+    - 牛肉干
+    - 重组牛肉干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区可以找到牛肉干。
+    - 碎肉成型的牛肉干口感较均匀柔软，与整块肌肉制作的牛肉干有所区别。

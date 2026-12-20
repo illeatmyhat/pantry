@@ -1,0 +1,39 @@
+fdc_id: 174860
+slug: beverages-lemonade-flavor-drink-powder
+description: Beverages, lemonade-flavor drink, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - lemonade mix
+    - powdered lemonade
+    - lemonade drink mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the powdered drink mix aisle alongside other beverage powders
+      and drink packets.
+    - Common forms include bulk canisters and individual single-serve packets.
+ja-JP:
+  name: 飲料、レモネードフレーバードリンク、粉末
+  aliases:
+    - レモネードパウダー
+    - 粉末レモネード
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 国内ではレモン系粉末飲料として類似品が販売されている場合があります。
+zh-CN:
+  name: 饮料，柠檬水味饮料，粉末
+  aliases:
+    - 柠檬水冲饮粉
+    - 柠檬味固体饮料
+    - 冲调柠檬粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市冲调饮料区可找到，通常与果珍等固体饮料摆放在一起。

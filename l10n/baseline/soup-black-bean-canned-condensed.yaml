@@ -1,0 +1,39 @@
+fdc_id: 171141
+slug: soup-black-bean-canned-condensed
+description: Soup, black bean, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - black bean soup
+    - canned black bean soup
+    - condensed black bean soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with water or broth before serving
+      as directed on the can.
+    - If unavailable, canned ready-to-serve black bean soup or dried black beans
+      cooked from scratch are common substitutes.
+ja-JP:
+  name: スープ、ブラックビーン（黒いんげん豆）、缶詰、濃縮タイプ
+  aliases:
+    - 黒豆スープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 代替品として、乾燥ブラックビーンズを煮て使用することができます。
+zh-CN:
+  name: 汤，黑豆汤，罐装，浓缩型
+  aliases:
+    - 黑豆汤罐头
+    - 浓缩黑豆汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用自制黑豆汤或其他豆类罐头汤代替。

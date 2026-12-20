@@ -1,0 +1,39 @@
+fdc_id: 174929
+slug: bread-sticks-plain
+description: Bread, sticks, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - breadsticks
+    - plain breadsticks
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread or snack aisle; crispy packaged varieties are in the
+      snack aisle while soft fresh ones are in the bakery section.
+    - Plain breadsticks make a simple substitute for croutons or dinner rolls.
+ja-JP:
+  name: パン、スティック状、プレーン
+  aliases:
+    - グリッシーニ
+    - スティックパン
+    - ブレッドスティック
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場またはお菓子・スナック売り場で見つかります。
+    - グリッシーニとしてイタリア食材店でも取り扱いがあります。
+zh-CN:
+  name: 面包棒，原味
+  aliases:
+    - 面包棒
+    - 原味面包棒
+    - 脆面包棒
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在超市面包区或休闲食品区可以找到，意式脆面包棒（格里西尼）在进口食品区也有售。

@@ -1,0 +1,38 @@
+fdc_id: 172513
+slug: lamb-new-zealand-imported-fore-shank-separable-lean-and-fat-raw
+description: Lamb, New Zealand, imported, fore-shank, separable lean and fat, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shank
+    - lamb fore-shank
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Many supermarkets carry lamb shanks, but New Zealand imported cuts are
+      most reliably found at butcher shops or larger grocers.
+    - If unavailable, hind shanks or domestic lamb shanks substitute well.
+ja-JP:
+  name: 羊肉、ニュージーランド産、輸入、前すね肉、赤身および脂身、生
+  aliases:
+    - ラムシャンク
+    - 仔羊のすね肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は輸入食材店や精肉店、大型スーパーの精肉コーナーで見つかります。
+    - 骨付きすね肉が手に入らない場合はラムのもも肉や肩肉で代用できます。
+zh-CN:
+  name: 羊肉、新西兰、进口、前小腿（前腱）、瘦肉及肥肉、生
+  aliases:
+    - 羊腱
+    - 羔羊前腿腱
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰羊肉多见于进口超市、会员制商超或大型超市的冷柜肉类区。
+    - 若买不到前腱，可用后腱或国产羊腿肉替代。

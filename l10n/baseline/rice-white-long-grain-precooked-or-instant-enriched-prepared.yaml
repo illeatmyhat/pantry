@@ -1,0 +1,39 @@
+fdc_id: 169710
+slug: rice-white-long-grain-precooked-or-instant-enriched-prepared
+description: Rice, white, long-grain, precooked or instant, enriched, prepared
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - instant white rice
+    - quick-cook rice
+    - minute rice
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the rice and grains aisle alongside regular long-grain white rice.
+    - Dry instant rice is widely available; just add boiling water or microwave.
+ja-JP:
+  name: 白米、長粒種、事前調理済みまたはインスタント、栄養強化、調理済み
+  aliases:
+    - インスタントライス
+    - 即席ご飯
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - スーパーのインスタント食品コーナーや米売り場でパックご飯・インスタントライスとして販売されています。
+    - レトルトパックご飯（サトウのごはんなど）が一般的な代替品です。
+zh-CN:
+  name: 白米，长粒，预熟或速食，强化营养，已制备
+  aliases:
+    - 速食米饭
+    - 免煮米
+    - 即食白米
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或方便食品区可找到速食米或方便米饭产品。
+    - 自热米饭或蒸煮袋装米饭是常见的替代选择。

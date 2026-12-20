@@ -1,0 +1,28 @@
+fdc_id: 168087
+slug: restaurant-chinese-sesame-chicken
+description: Restaurant, Chinese, sesame chicken
+category: Restaurant Foods
+brand: null
+en-US:
+  aliases:
+    - sesame chicken
+    - Chinese sesame chicken
+  errand: null
+  notes:
+    - This is a restaurant takeout dish; order it from a Chinese restaurant.
+ja-JP:
+  name: レストラン、中華料理、ごまチキン（セサミチキン）
+  aliases:
+    - ごまチキン
+    - セサミチキン
+  errand: null
+  notes:
+    - 中華料理店のテイクアウトメニューで、小売では販売されていません。
+zh-CN:
+  name: 餐厅、中式、芝麻鸡
+  aliases:
+    - 芝麻鸡
+    - 美式芝麻鸡
+  errand: null
+  notes:
+    - 这是中餐馆的菜肴，需到餐厅点餐，超市不出售。

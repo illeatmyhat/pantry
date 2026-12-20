@@ -1,0 +1,35 @@
+fdc_id: 168333
+slug: pork-cured-ham-with-natural-juices-slice-boneless-separable-lean-only-heated-pan-broil
+description: Pork, cured, ham with natural juices, slice, boneless, separable
+  lean only, heated, pan-broil
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - ham slice
+    - boneless ham
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found packaged near deli or with refrigerated lunch meats.
+ja-JP:
+  name: 豚肉、加工（塩漬け）、天然肉汁入りハム、スライス、骨なし、赤身のみ、加熱、フライパン焼き
+  aliases:
+    - ロースハム
+    - スライスハム
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - スーパーのハム・ソーセージ売り場にあります。
+zh-CN:
+  name: 猪肉，腌制，含天然肉汁火腿，切片，去骨，仅瘦肉部分，加热，平底锅煎
+  aliases:
+    - 火腿片
+    - 去骨火腿
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市冷藏火腿肠区可买到。

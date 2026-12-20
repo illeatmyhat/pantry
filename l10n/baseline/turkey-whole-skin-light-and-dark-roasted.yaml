@@ -1,0 +1,37 @@
+fdc_id: 171082
+slug: turkey-whole-skin-light-and-dark-roasted
+description: Turkey, whole, skin (light and dark), roasted
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - turkey skin
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - This is the skin from a whole roasted turkey; you'd buy a whole turkey and
+      the skin comes with it.
+    - Whole turkeys are most common around Thanksgiving; check the frozen or
+      fresh poultry case.
+ja-JP:
+  name: 七面鳥、丸ごと、皮（白身肉および黒身肉）、ロースト
+  aliases:
+    - ターキーの皮
+    - 七面鳥の皮
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 丸鶏の七面鳥は輸入食材店や大型スーパーでクリスマス前後に入手しやすい。
+    - 皮単体での販売はなく、丸ごとの七面鳥に付属する。
+zh-CN:
+  name: 火鸡，整只，鸡皮（白肉和黑肉部位），烤制
+  aliases:
+    - 火鸡皮
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 整只火鸡多在进口超市或大型卖场圣诞节前后供应，鸡皮随整鸡一起。
+    - 可在跨境电商或冷冻进口区寻找整只火鸡。

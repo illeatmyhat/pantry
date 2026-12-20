@@ -1,0 +1,41 @@
+fdc_id: 167938
+slug: pan-dulce-la-ricura-salpora-de-arroz-con-azucar-cookie-like-contains-wheat-flour-and-rice-flour
+description: Pan Dulce, La Ricura, Salpora de Arroz con Azucar, cookie-like,
+  contains wheat flour and rice flour
+category: Baked Products
+brand: La Ricura
+en-US:
+  aliases:
+    - salpora de arroz
+    - rice flour cookie
+    - pan dulce cookie
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for these Central American sweet cookies at Latin grocery stores or
+      Mexican/Salvadoran markets.
+    - They have a crumbly, shortbread-like texture from the blend of wheat and
+      rice flour.
+ja-JP:
+  name: パン・ドゥルセ、ラ・リクーラ、サルポラ・デ・アロス・コン・アスカル、クッキー状、小麦粉と米粉を含む
+  aliases:
+    - サルポラクッキー
+    - 中米クッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中南米系の輸入食品店やラテン系食材店で取り扱いがある場合があります。
+    - 見つからない場合はオンラインの輸入食品ショップを利用するのが確実です。
+zh-CN:
+  name: 甜面包，La Ricura，含糖米粉饼干（Salpora de Arroz con Azucar），饼干状，含小麦粉和米粉
+  aliases:
+    - 米粉饼干
+    - 中美洲甜饼
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类中美洲特色饼干可在进口食品超市或拉丁美洲食品专卖店找到。
+    - 国内较难购得，建议通过跨境电商平台搜索。

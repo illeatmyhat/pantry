@@ -1,0 +1,39 @@
+fdc_id: 170390
+slug: cabbage-chinese-pak-choi-raw
+description: Cabbage, chinese (pak-choi), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bok choy
+    - pak choi
+    - Chinese cabbage
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section near other Asian greens or specialty
+      vegetables.
+    - Napa cabbage is a common substitute but has a milder flavor.
+ja-JP:
+  name: キャベツ、チンゲンサイ（パクチョイ）、生
+  aliases:
+    - チンゲン菜
+    - パクチョイ
+    - 青梗菜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で通年入手できます。
+zh-CN:
+  name: 卷心菜，小白菜（青梗菜），生
+  aliases:
+    - 小白菜
+    - 青菜
+    - 上海青
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，全年供应稳定。

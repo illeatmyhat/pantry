@@ -1,0 +1,41 @@
+fdc_id: 174531
+slug: sauce-fish-ready-to-serve
+description: Sauce, fish, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - fish sauce
+    - nam pla
+    - nuoc mam
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the international or Asian foods aisle of most supermarkets, as
+      well as Asian grocery stores.
+    - Common in Thai, Vietnamese, and other Southeast Asian cooking; can
+      substitute with soy sauce in a pinch.
+ja-JP:
+  name: ソース、魚、そのまま使用可能
+  aliases:
+    - ナンプラー
+    - ニョクマム
+    - 魚醤
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや輸入食品コーナーで購入できます。
+    - タイ料理・ベトナム料理によく使われ、しょうゆで代用することもできます。
+zh-CN:
+  name: 鱼露，即食型
+  aliases:
+    - 鱼露
+    - 鱼酱油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的调味品区通常可以找到，东南亚食品店也有售。
+    - 常用于泰国菜和越南菜，紧急情况下可用生抽代替。

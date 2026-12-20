@@ -1,0 +1,40 @@
+fdc_id: 174097
+slug: cookies-marshmallow-with-rice-cereal-and-chocolate-chips
+description: Cookies, marshmallow, with rice cereal and chocolate chips
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - marshmallow rice crispy cookies
+    - chocolate chip marshmallow cookies
+    - rice cereal marshmallow cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Look in the cookie and snack aisle near specialty or gourmet cookies, or
+      in the bakery section.
+    - These are also easy to make at home with marshmallows, rice cereal, and
+      chocolate chips.
+ja-JP:
+  name: クッキー、マシュマロ入り、ライスシリアルとチョコレートチップ入り
+  aliases:
+    - マシュマロライスクッキー
+    - チョコチップマシュマロクッキー
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 日本の一般的なスーパーではあまり見かけないため、輸入食品店やオンラインショップをご利用ください。
+    - マシュマロ、ライスシリアル、チョコレートチップで手作りすることもできます。
+zh-CN:
+  name: 饼干，棉花糖，含米脆和巧克力豆
+  aliases:
+    - 棉花糖米脆饼干
+    - 巧克力豆棉花糖饼干
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 此类饼干在国内普通超市较少见，可在进口超市或网购平台购买。
+    - 也可在家用棉花糖、米脆和巧克力豆自制。

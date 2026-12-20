@@ -1,0 +1,38 @@
+fdc_id: 173787
+slug: house-foods-premium-soft-tofu
+description: HOUSE FOODS Premium Soft Tofu
+category: Legumes and Legume Products
+brand: HOUSE FOODS
+en-US:
+  aliases:
+    - soft tofu
+    - silken tofu
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the refrigerated section near produce or with Asian/vegetarian
+      products.
+    - Often shelved alongside other tofu and plant-based proteins.
+ja-JP:
+  name: ハウス食品 プレミアム ソフト豆腐
+  aliases:
+    - 絹ごし豆腐
+    - 柔らかい豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 豆腐売り場の冷蔵コーナーにあります。
+    - 絹ごし豆腐で代用できます。
+zh-CN:
+  name: House Foods 优质嫩豆腐
+  aliases:
+    - 嫩豆腐
+    - 内酯豆腐
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 在冷藏豆制品区可找到。
+    - 可用普通嫩豆腐或内酯豆腐替代。

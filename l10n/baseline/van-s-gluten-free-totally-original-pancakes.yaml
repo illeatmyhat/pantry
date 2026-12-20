@@ -1,0 +1,39 @@
+fdc_id: 167601
+slug: van-s-gluten-free-totally-original-pancakes
+description: Van's, Gluten Free, Totally Original Pancakes
+category: Baked Products
+brand: Van's
+en-US:
+  aliases:
+    - Van's gluten-free pancakes
+    - frozen gluten-free pancakes
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find these in the frozen breakfast section alongside other gluten-free
+      frozen waffles and pancakes.
+    - Most large supermarkets stock Van's; check the natural/gluten-free frozen
+      aisle if not in the main freezer section.
+ja-JP:
+  name: Van's、グルテンフリー、トータリー・オリジナル・パンケーキ
+  aliases:
+    - グルテンフリーパンケーキ
+    - 冷凍パンケーキ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内のグルテンフリー専門店や大型輸入スーパーの冷凍コーナーをご確認ください。
+zh-CN:
+  name: Van's，无麸质，全天然原味松饼
+  aliases:
+    - 无麸质松饼
+    - 冷冻松饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或山姆会员店的冷冻食品区找到，也可通过跨境电商购买。
+    - 国内超市一般不售此品牌，建议在进口食品店或线上渠道选购。

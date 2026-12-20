@@ -1,0 +1,36 @@
+fdc_id: 173860
+slug: corned-beef-loaf-jellied
+description: Corned beef loaf, jellied
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - jellied corned beef loaf
+    - corned beef loaf
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look in the refrigerated deli case near sliced lunch meats.
+    - Sometimes sold sliced at the deli counter.
+ja-JP:
+  name: コンビーフローフ、ゼリー寄せ
+  aliases:
+    - コンビーフ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - ゼリー寄せのコンビーフローフは日本では一般的でなく、輸入食品店で探すとよい。
+    - 通常の缶詰コンビーフで代用できる。
+zh-CN:
+  name: 咸牛肉糕，肉冻
+  aliases:
+    - 咸牛肉
+    - 咸牛肉冻
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这种肉冻咸牛肉糕在国内不常见，可在进口超市或电商寻找。
+    - 可用罐装咸牛肉替代。

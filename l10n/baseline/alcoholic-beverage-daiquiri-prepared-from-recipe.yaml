@@ -1,0 +1,33 @@
+fdc_id: 169574
+slug: alcoholic-beverage-daiquiri-prepared-from-recipe
+description: Alcoholic beverage, daiquiri, prepared-from-recipe
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - daiquiri
+    - rum daiquiri
+  errand: null
+  notes:
+    - A daiquiri is a cocktail made from rum, lime juice, and sugar — not a
+      purchasable retail product. Make it at home using rum from the liquor
+      aisle.
+    - Pre-mixed daiquiri mixes are available at some supermarkets in the
+      beverages or alcohol section.
+ja-JP:
+  name: アルコール飲料、ダイキリ、レシピから調製
+  aliases:
+    - ダイキリ
+  errand: null
+  notes:
+    - ダイキリはラム酒・ライムジュース・砂糖を使ったカクテルで、そのままの形では市販されていません。
+    - レシピに従って自宅で作るか、バーでご注文ください。
+zh-CN:
+  name: 含酒精饮料，代基里，按配方调制
+  aliases:
+    - 代基里
+    - 黛克瑞
+  errand: null
+  notes:
+    - 代基里是一种由朗姆酒、青柠汁和糖调制的鸡尾酒，市场上没有直接销售的成品。
+    - 可购买朗姆酒自行调配，部分超市酒水区有预调鸡尾酒或调酒预混液出售。

@@ -1,0 +1,42 @@
+fdc_id: 174822
+slug: beverages-energy-drink-sugar-free
+description: Beverages, Energy Drink, sugar free
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sugar-free energy drink
+    - zero-sugar energy drink
+    - diet energy drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle alongside regular energy drinks, often near
+      the refrigerated drink section as well.
+    - Most major supermarkets stock a wide variety of sugar-free energy drink
+      brands.
+ja-JP:
+  name: 飲料、エナジードリンク、シュガーフリー
+  aliases:
+    - シュガーフリーエナジードリンク
+    - 糖質ゼロエナジードリンク
+    - カロリーゼロエナジードリンク
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - コンビニやスーパーの飲料コーナーで広く販売されています。
+    - 缶・ペットボトルともに入手しやすい商品です。
+zh-CN:
+  name: 饮料、能量饮料、无糖
+  aliases:
+    - 无糖能量饮料
+    - 零糖能量饮料
+    - 无糖功能饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冷藏柜中均可找到，便利店也有售。
+    - 国内多个品牌均推出了无糖版本，选择较为丰富。

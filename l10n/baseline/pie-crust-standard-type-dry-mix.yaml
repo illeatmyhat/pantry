@@ -1,0 +1,39 @@
+fdc_id: 175022
+slug: pie-crust-standard-type-dry-mix
+description: Pie crust, standard-type, dry mix
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pie crust mix
+    - pie pastry mix
+    - pastry mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near other dry mixes and cake mixes.
+    - Just-add-water or just-add-fat mixes; also available as refrigerated
+      ready-to-roll crusts in the dairy section.
+ja-JP:
+  name: パイクラスト、スタンダードタイプ、ドライミックス
+  aliases:
+    - パイ生地ミックス
+    - パイクラストミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 国内では冷凍パイシートで代用できることが多いです。
+zh-CN:
+  name: 派皮，标准型，干混合料
+  aliases:
+    - 派皮粉
+    - 派皮预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或烘焙专卖店的烘焙原料区找到。
+    - 也可用低筋面粉加黄油自制，或购买冷冻派皮代替。

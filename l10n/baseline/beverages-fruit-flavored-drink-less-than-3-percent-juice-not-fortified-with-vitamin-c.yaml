@@ -1,0 +1,42 @@
+fdc_id: 174179
+slug: beverages-fruit-flavored-drink-less-than-3-percent-juice-not-fortified-with-vitamin-c
+description: Beverages, Fruit flavored drink, less than 3% juice, not fortified
+  with vitamin C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - fruit punch
+    - fruit drink
+    - juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle alongside juice boxes and bottled
+      drinks.
+    - Not fortified, so it lacks added vitamin C — check the label if nutrition
+      matters.
+ja-JP:
+  name: 飲料、フルーツ風味ドリンク、果汁3%未満、ビタミンC強化なし
+  aliases:
+    - フルーツドリンク
+    - フルーツパンチ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - ジュースコーナーや清涼飲料水の棚に置かれていることが多いです。
+    - 果汁3%未満のため、果汁飲料ではなく清涼飲料水に分類されます。
+zh-CN:
+  name: 饮料，水果风味饮品，果汁含量低于3%，未强化维生素C
+  aliases:
+    - 果味饮料
+    - 水果饮料
+    - 果汁饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常陈列在超市饮料区的果汁饮品货架上。
+    - 果汁含量极低，且未添加维生素C，营养价值有限，购买时请注意查看标签。

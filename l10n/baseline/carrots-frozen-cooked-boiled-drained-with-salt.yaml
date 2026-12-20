@@ -1,0 +1,38 @@
+fdc_id: 168519
+slug: carrots-frozen-cooked-boiled-drained-with-salt
+description: Carrots, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen carrots
+    - cooked frozen carrots
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; sold uncooked and you boil or steam
+      at home.
+    - Fresh carrots from the produce section are an easy substitute.
+ja-JP:
+  name: にんじん、冷凍、加熱調理済み、ゆで、水切り、塩使用
+  aliases:
+    - 冷凍にんじん
+    - 冷凍人参
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで購入できます。
+    - 生のにんじんで代用することも簡単です。
+zh-CN:
+  name: 胡萝卜，冷冻，熟制，煮熟，沥水，加盐
+  aliases:
+    - 冷冻胡萝卜
+    - 速冻胡萝卜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到。
+    - 也可购买新鲜胡萝卜自行煮制代替。

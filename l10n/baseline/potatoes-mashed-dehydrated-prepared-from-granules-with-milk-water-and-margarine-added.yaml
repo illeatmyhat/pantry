@@ -1,0 +1,36 @@
+fdc_id: 170042
+slug: potatoes-mashed-dehydrated-prepared-from-granules-with-milk-water-and-margarine-added
+description: Potatoes, mashed, dehydrated, prepared from granules with milk,
+  water and margarine added
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - instant mashed potatoes
+    - dehydrated mashed potatoes
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dry goods aisle near boxed potato mixes and rice. Just add
+      water, milk, and margarine as directed on the package.
+ja-JP:
+  name: ジャガイモ、マッシュ、乾燥（顆粒）、牛乳・水・マーガリン添加で調理済み
+  aliases:
+    - インスタントマッシュポテト
+    - フレークマッシュポテト
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - インスタントコーナーや乾物コーナーで「マッシュポテトの素」として販売されています。
+zh-CN:
+  name: 土豆，马铃薯泥，脱水，由颗粒状制品加牛奶、水和人造黄油调制而成
+  aliases:
+    - 速溶土豆泥
+    - 即食马铃薯泥
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 通常在超市速食/冲调食品区可以找到马铃薯泥粉，按包装说明加入牛奶、水和人造黄油即可。

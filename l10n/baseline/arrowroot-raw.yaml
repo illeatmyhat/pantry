@@ -1,0 +1,36 @@
+fdc_id: 168490
+slug: arrowroot-raw
+description: Arrowroot, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - arrowroot
+    - arrowroot tuber
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh arrowroot tubers can be found at Asian or Caribbean grocery stores.
+      Arrowroot starch/powder is far more common and is sold in the baking aisle
+      of most supermarkets.
+ja-JP:
+  name: クズウコン（アロールート）、生
+  aliases:
+    - アロールート
+    - くず芋
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生の塊茎はアジア系食材店などで見つかることがあります。粉末状のアロールートスターチはネット通販や輸入食材店で入手できます。
+zh-CN:
+  name: 竹芋，生
+  aliases:
+    - 竹芋
+    - 葛粉芋
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜竹芋在普通超市较难见到，可在部分进口超市或农贸市场找到。竹芋淀粉（生粉）则在超市调料或烘焙区较易购得。

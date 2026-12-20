@@ -1,0 +1,41 @@
+fdc_id: 175064
+slug: pie-fried-pies-lemon
+description: Pie, fried pies, lemon
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - lemon fried pie
+    - lemon hand pie
+    - lemon turnover
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section or snack aisle; some regions stock them
+      near the bread aisle as packaged snack pies.
+    - If unavailable, small lemon turnovers or lemon-filled hand pies from the
+      bakery are a close substitute.
+ja-JP:
+  name: パイ、フライドパイ、レモン
+  aliases:
+    - レモンフライドパイ
+    - レモンハンドパイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系の輸入食品店やオンラインショップで見つかることがあります。
+    - 国内では類似品としてレモン風味のアップルパイ型スナックが代替になる場合があります。
+zh-CN:
+  name: 派，油炸派，柠檬味
+  aliases:
+    - 柠檬炸派
+    - 柠檬手工派
+    - 柠檬酥饼
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 在进口超市或大型烘焙连锁店的西式甜点区偶尔可以找到类似产品。
+    - 可用柠檬口味的酥皮点心或蛋挞作为替代。

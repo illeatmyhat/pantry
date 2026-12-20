@@ -1,0 +1,37 @@
+fdc_id: 172090
+slug: beef-macaroni-with-tomato-sauce-frozen-entree-reduced-fat
+description: Beef macaroni with tomato sauce, frozen entree, reduced fat
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen beef macaroni dinner
+    - reduced-fat macaroni & beef
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen meals/entrees aisle alongside other single-serve
+      dinners.
+ja-JP:
+  name: ビーフマカロニ トマトソース、冷凍弁当、低脂肪
+  aliases:
+    - 冷凍ミートマカロニ
+    - 冷凍パスタ弁当
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーの冷凍パスタ・お弁当類の棚にあります。
+    - 低脂肪タイプは品揃えが限られ、輸入食品店の方が見つかりやすい場合があります。
+zh-CN:
+  name: 番茄酱牛肉通心粉、冷冻方便正餐、低脂
+  aliases:
+    - 冷冻牛肉通心粉
+    - 冷冻意面餐
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻速食区寻找单份冷冻正餐。
+    - 低脂版本国内较少见，可在进口超市或电商查找。

@@ -1,0 +1,39 @@
+fdc_id: 169374
+slug: beans-snap-yellow-canned-regular-pack-drained-solids
+description: Beans, snap, yellow, canned, regular pack, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned yellow wax beans
+    - yellow string beans
+    - wax beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned vegetables aisle alongside green beans.
+    - Drain and rinse before use; green snap beans can substitute in most
+      recipes.
+ja-JP:
+  name: いんげん豆（さやいんげん）、黄色、缶詰、通常充填、固形分のみ
+  aliases:
+    - 黄さやいんげん缶詰
+    - ワックスビーンズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入缶詰コーナーで見つかることがあります。
+    - 国内で入手しにくい場合は、緑のさやいんげん缶詰で代用できます。
+zh-CN:
+  name: 菜豆（嫩荚）、黄色、罐装、普通装、固体部分
+  aliases:
+    - 黄豆角罐头
+    - 蜡豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用绿色嫩荚菜豆罐头代替。

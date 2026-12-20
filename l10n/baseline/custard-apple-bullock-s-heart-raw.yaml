@@ -1,0 +1,36 @@
+fdc_id: 171725
+slug: custard-apple-bullock-s-heart-raw
+description: Custard-apple, (bullock's-heart), raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - bullock's heart
+    - custard apple
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for this tropical fruit at Latin American, Caribbean, or Asian
+      specialty markets. It is rarely stocked in ordinary supermarkets.
+ja-JP:
+  name: カスタードアップル（ブロック・ハート）、生
+  aliases:
+    - バンレイシ
+    - カスタードアップル
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系や南米系の輸入食材店、または大型デパ地下の輸入フルーツコーナーで探してください。一般のスーパーではほとんど見かけません。
+zh-CN:
+  name: 牛心番荔枝（公牛心），生
+  aliases:
+    - 牛心果
+    - 番荔枝
+    - 释迦果
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 可在大型进口超市或东南亚食品专卖店的热带水果区找到，普通超市较少见。

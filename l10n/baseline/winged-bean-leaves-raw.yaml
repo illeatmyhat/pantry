@@ -1,0 +1,36 @@
+fdc_id: 170478
+slug: winged-bean-leaves-raw
+description: Winged bean leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winged bean greens
+    - winged bean leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for these at Southeast Asian grocery stores; they are rarely found in
+      mainstream supermarkets.
+    - Young sweet potato leaves can be used as a substitute if unavailable.
+ja-JP:
+  name: シカクマメの葉、生
+  aliases:
+    - シカクマメの葉
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 東南アジア系の食材店で取り扱いがある場合があります。入手困難な場合はサツマイモの葉で代用できます。
+zh-CN:
+  name: 四棱豆叶，生
+  aliases:
+    - 四棱豆叶
+    - 翼豆叶
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 一般超市较难找到，可前往东南亚食材专卖店或农贸市场寻找。
+    - 不易购得时可用地瓜叶代替。

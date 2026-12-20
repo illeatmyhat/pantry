@@ -1,0 +1,38 @@
+fdc_id: 174467
+slug: duck-domesticated-liver-raw
+description: Duck, domesticated, liver, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - duck liver
+    - duck livers
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found at butcher shops, gourmet grocers, or Asian markets; rarely stocked
+      at ordinary supermarkets.
+    - Chicken liver is a common substitute.
+ja-JP:
+  name: アヒル、飼育、肝臓、生
+  aliases:
+    - 鴨レバー
+    - アヒルの肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店や中華・アジア食材店、業務用食材店で扱われることが多い。
+    - 入手しにくい場合は鶏レバーで代用できる。
+zh-CN:
+  name: 鸭，家养，肝，生
+  aliases:
+    - 鸭肝
+    - 鲜鸭肝
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 农贸市场或专营禽类的摊位较易买到，普通超市不一定常备。
+    - 可用鸡肝替代。

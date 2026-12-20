@@ -1,0 +1,40 @@
+fdc_id: 170589
+slug: nuts-pecans-oil-roasted-without-salt-added
+description: Nuts, pecans, oil roasted, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - oil roasted pecans
+    - roasted pecans
+    - unsalted pecans
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack nut aisle or baking section alongside other
+      roasted nuts.
+    - Dry roasted pecans are a common substitute if oil roasted aren't available.
+ja-JP:
+  name: ナッツ、ピーカンナッツ、油で炒り、塩なし
+  aliases:
+    - ピーカンナッツ（ロースト）
+    - ローストピーカン
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スナックナッツコーナーや製菓材料売り場で見つかることが多いです。
+    - 見つからない場合はドライローストのピーカンナッツで代用できます。
+zh-CN:
+  name: 坚果，碧根果，油炸，未加盐
+  aliases:
+    - 油烤碧根果
+    - 无盐烤碧根果
+    - 山核桃仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食坚果区可以找到。
+    - 若找不到油炸款，可用干烤碧根果代替。

@@ -1,0 +1,39 @@
+fdc_id: 169998
+slug: corn-sweet-yellow-raw
+description: Corn, sweet, yellow, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet corn
+    - yellow corn
+    - corn on the cob
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available fresh in summer; frozen and canned year-round in the frozen and
+      canned aisles.
+    - Look for husked ears or pre-packaged cobs in the produce section.
+ja-JP:
+  name: トウモロコシ、スイートコーン、黄色、生
+  aliases:
+    - スイートコーン
+    - とうもろこし
+    - コーン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏場は生のとうもろこしが青果コーナーに並びます。冷凍や缶詰は年中購入可能です。
+zh-CN:
+  name: 玉米，甜玉米，黄色，生
+  aliases:
+    - 甜玉米
+    - 玉米棒
+    - 嫩玉米
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜甜玉米夏季在蔬菜区有售，其余季节可购买冷冻或罐装玉米。

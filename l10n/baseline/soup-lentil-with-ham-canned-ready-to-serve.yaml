@@ -1,0 +1,36 @@
+fdc_id: 171549
+slug: soup-lentil-with-ham-canned-ready-to-serve
+description: Soup, lentil with ham, canned, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - lentil and ham soup
+    - canned lentil soup with ham
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle alongside other ready-to-serve soups.
+    - Available in most major supermarkets year-round.
+ja-JP:
+  name: スープ、レンズ豆とハム入り、缶詰、そのまま食べられるタイプ
+  aliases:
+    - レンズ豆とハムのスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインで入手できます。国内スーパーではほとんど見かけません。
+    - レンズ豆のスープ缶はカルディなどの輸入食品店で見つかることがあります。
+zh-CN:
+  name: 汤，扁豆火腿汤，罐装，即食
+  aliases:
+    - 扁豆火腿汤罐头
+    - 即食扁豆汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用国产扁豆罐头搭配火腿自行制作。

@@ -1,0 +1,38 @@
+fdc_id: 171306
+slug: ice-cream-sundae-cone
+description: Ice cream sundae cone
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - sundae cone
+    - ice cream cone
+    - dipped cone
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen novelties section alongside other ice cream bars and
+      cones.
+    - Single-serve varieties are typically sold in multipack boxes.
+ja-JP:
+  name: アイスクリームサンデーコーン
+  aliases:
+    - サンデーコーン
+    - アイスコーン
+  errand:
+    store: primary
+    section: ice_cream
+  notes:
+    - スーパーのアイスクリームコーナーでマルチパック入りが販売されています。
+zh-CN:
+  name: 冰淇淋圣代脆筒
+  aliases:
+    - 圣代筒
+    - 脆皮甜筒
+    - 蛋卷冰淇淋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻区的冰淇淋货架上可以找到，通常以多支装形式销售。

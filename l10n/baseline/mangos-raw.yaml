@@ -1,0 +1,36 @@
+fdc_id: 169910
+slug: mangos-raw
+description: Mangos, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - mango
+    - fresh mango
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in most supermarkets; peak season is late spring
+      through summer.
+    - Look for Ataulfo (honey) or Tommy Atkins varieties depending on preference.
+ja-JP:
+  name: マンゴー、生
+  aliases:
+    - マンゴー
+    - 生マンゴー
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 国産（沖縄・宮崎産）は初夏が旬で高価。輸入品は年間を通じてスーパーで入手可能。
+zh-CN:
+  name: 芒果，生
+  aliases:
+    - 芒果
+    - 新鲜芒果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 全年均可在超市水果区购买，海南、广西产季为夏季，进口芒果四季皆有。

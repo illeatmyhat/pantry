@@ -1,0 +1,39 @@
+fdc_id: 171256
+slug: cream-sour-reduced-fat-cultured
+description: Cream, sour, reduced fat, cultured
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - reduced fat sour cream
+    - light sour cream
+    - low-fat sour cream
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near regular sour cream and other cultured dairy
+      products.
+    - Full-fat sour cream or Greek yogurt can substitute in most recipes.
+ja-JP:
+  name: サワークリーム、低脂肪、培養乳製品
+  aliases:
+    - 低脂肪サワークリーム
+    - ライトサワークリーム
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがある場合があります。
+    - 代替品として、プレーンヨーグルトやクレームフレーシュが使用できます。
+zh-CN:
+  name: 酸奶油，低脂，培养型
+  aliases:
+    - 低脂酸奶油
+    - 淡酸奶油
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 通常在进口超市或会员制超市（如山姆会员店）的乳制品区可以找到。
+    - 可用全脂酸奶油或希腊酸奶代替。

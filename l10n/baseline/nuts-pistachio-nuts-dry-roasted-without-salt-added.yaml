@@ -1,0 +1,41 @@
+fdc_id: 170185
+slug: nuts-pistachio-nuts-dry-roasted-without-salt-added
+description: Nuts, pistachio nuts, dry roasted, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - dry roasted pistachios
+    - unsalted pistachios
+    - roasted pistachios
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle or bulk foods section; look for bags labeled 'dry
+      roasted, no salt added' or 'unsalted'.
+    - Lightly salted or raw pistachios are common substitutes if unsalted dry
+      roasted are unavailable.
+ja-JP:
+  name: ナッツ、ピスタチオナッツ、乾燥ロースト、無塩
+  aliases:
+    - ピスタチオ
+    - 無塩ピスタチオ
+    - ローストピスタチオ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・ナッツコーナーで販売されていることが多いです。
+    - 無塩タイプは取り扱いが少ない場合があり、その際は輸入食品店やオンラインでも入手できます。
+zh-CN:
+  name: 坚果，开心果，干焙，无盐
+  aliases:
+    - 无盐开心果
+    - 干焙开心果
+    - 原味开心果
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或坚果货架上可以找到，注意选购标注

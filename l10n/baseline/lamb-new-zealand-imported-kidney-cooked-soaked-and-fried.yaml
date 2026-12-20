@@ -1,0 +1,37 @@
+fdc_id: 174439
+slug: lamb-new-zealand-imported-kidney-cooked-soaked-and-fried
+description: Lamb, New Zealand, imported, kidney, cooked, soaked and fried
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb kidney
+    - lamb kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb kidney is an organ meat usually found at a butcher shop or specialty
+      meat counter rather than ordinary supermarkets.
+    - Ask the butcher to order it if not displayed.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、腎臓、調理済み、水に浸して揚げたもの
+  aliases:
+    - ラムのキドニー
+    - 羊の腎臓
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊の内臓肉は精肉専門店や輸入食材店でないと入手が難しいです。
+    - ホルモンを扱う専門店や通販での取り寄せが現実的です。
+zh-CN:
+  name: 羊肉，新西兰，进口，肾，煮熟，浸泡后油炸
+  aliases:
+    - 羊腰子
+    - 羊肾
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊腰子属于内脏，普通超市少见，可在肉铺、清真肉店或专门的内脏摊位购买。

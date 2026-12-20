@@ -1,0 +1,40 @@
+fdc_id: 169648
+slug: puddings-banana-dry-mix-instant
+description: Puddings, banana, dry mix, instant
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - banana pudding mix
+    - instant banana pudding
+    - banana pudding powder
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Usually found in the baking aisle alongside other pudding and gelatin
+      mixes.
+    - Can be used as a filling, topping, or made into a standalone dessert with
+      milk.
+ja-JP:
+  name: プディング、バナナ、粉末ミックス、インスタント
+  aliases:
+    - バナナプリンの素
+    - インスタントバナナプディングミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - 国内では類似のプリンミックスが製菓材料売り場で見つかることがあります。
+zh-CN:
+  name: 布丁，香蕉味，干粉混合料，速溶型
+  aliases:
+    - 香蕉布丁粉
+    - 速溶香蕉布丁粉
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 通常在超市烘焙原料区或冲调食品区可以找到。
+    - 加牛奶搅拌即可食用，也可用作蛋糕夹层或甜品馅料。

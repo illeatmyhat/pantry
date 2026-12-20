@@ -1,0 +1,40 @@
+fdc_id: 175006
+slug: pancakes-plain-dry-mix-complete-prepared
+description: Pancakes, plain, dry mix, complete, prepared
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - pancake mix
+    - complete pancake mix
+    - buttermilk pancake mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking or breakfast aisle; 'complete' mix only requires water
+      — no eggs or milk needed.
+    - Shelf-stable; look for it near other dry baking mixes and waffle mixes.
+ja-JP:
+  name: パンケーキ、プレーン、ドライミックス、コンプリート（完全調合済み）、調理済み
+  aliases:
+    - ホットケーキミックス
+    - パンケーキミックス
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓・製パン材料コーナーのホットケーキミックスに相当します。水を加えるだけで作れるタイプです。
+    - 日本では「ホットケーキミックス」として広く販売されています。
+zh-CN:
+  name: 煎饼（松饼），原味，干混合粉，完全型，已制备
+  aliases:
+    - 松饼粉
+    - 煎饼粉
+    - 华夫饼粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市烘焙原料区或冲调食品区可以找到类似的松饼预拌粉。
+    - "'完全型'混合粉只需加水即可使用，无需额外添加鸡蛋或牛奶。"

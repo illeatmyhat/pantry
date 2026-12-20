@@ -1,0 +1,41 @@
+fdc_id: 174157
+slug: beverages-wine-non-alcoholic
+description: Beverages, Wine, non-alcoholic
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - non-alcoholic wine
+    - alcohol-free wine
+    - dealcoholized wine
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the wine or specialty beverages aisle; some stores stock it
+      near sparkling juices.
+    - A sparkling grape juice can substitute in a pinch.
+ja-JP:
+  name: 飲料、ワイン、ノンアルコール
+  aliases:
+    - ノンアルコールワイン
+    - アルコールフリーワイン
+    - 脱アルコールワイン
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーやノンアルコール飲料コーナーで見つかることが多いです。
+    - 見当たらない場合はスパークリンググレープジュースで代用できます。
+zh-CN:
+  name: 饮料、葡萄酒、无酒精
+  aliases:
+    - 无醇葡萄酒
+    - 无酒精葡萄酒
+    - 脱醇葡萄酒
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 国内普通超市较少见，可前往进口食品超市或通过跨境电商购买。
+    - 可用无醇起泡葡萄汁代替。

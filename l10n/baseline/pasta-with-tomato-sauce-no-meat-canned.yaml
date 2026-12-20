@@ -1,0 +1,34 @@
+fdc_id: 172100
+slug: pasta-with-tomato-sauce-no-meat-canned
+description: Pasta with tomato sauce, no meat, canned
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - canned pasta in tomato sauce
+    - canned spaghetti
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned pasta aisle near soups and canned meals.
+ja-JP:
+  name: パスタ、トマトソース、肉なし、缶詰
+  aliases:
+    - パスタ缶
+    - スパゲッティ缶詰
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 輸入食品店で見つかることが多い。一般のスーパーでは取り扱いが少ない。
+zh-CN:
+  name: 意大利面配番茄酱，无肉，罐装
+  aliases:
+    - 番茄酱罐装意面
+    - 罐头意大利面
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 多见于进口超市的罐头食品区，普通超市较少。

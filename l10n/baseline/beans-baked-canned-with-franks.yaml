@@ -1,0 +1,37 @@
+fdc_id: 175184
+slug: beans-baked-canned-with-franks
+description: Beans, baked, canned, with franks
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - franks and beans
+    - beans and franks
+    - beanie weenies
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find this in the canned goods aisle, often near canned chili and soups.
+    - Common brands come ready to heat and eat straight from the can.
+ja-JP:
+  name: 豆、ベイクドビーンズ、缶詰、フランクフルト入り
+  aliases:
+    - フランクビーンズ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やデパ地下の洋食材コーナーで見つかることがあります。
+    - 国内での一般的な代替品はほとんどないため、オンライン購入も検討してください。
+zh-CN:
+  name: 豆类，烘焙豆，罐装，含法兰克福香肠
+  aliases:
+    - 茄汁香肠豆罐头
+    - 法兰克福肠焗豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员店的进口食品区找到。
+    - 国内普通超市较少见，建议通过跨境电商购买。

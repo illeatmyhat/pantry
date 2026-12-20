@@ -1,0 +1,42 @@
+fdc_id: 171721
+slug: crabapples-raw
+description: Crabapples, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - crabapples
+    - wild crabapples
+    - crab apples
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely sold in mainstream supermarkets; look at farmers markets, farm
+      stands, or specialty grocers in fall.
+    - Can be substituted with tart apples in most recipes, though crabapples are
+      much more sour and astringent.
+ja-JP:
+  name: カラブドウ（クラブアップル）、生
+  aliases:
+    - クラブアップル
+    - 姫リンゴ
+    - ヒメリンゴ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 一般的なスーパーではほとんど見かけず、農産物直売所や輸入食材店で秋季に入手できることがあります。
+    - 姫リンゴや酸味の強いリンゴで代用可能です。
+zh-CN:
+  name: 海棠果（野苹果），生
+  aliases:
+    - 海棠果
+    - 野苹果
+    - 沙果
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 秋季在农贸市场或超市水果区可以找到，部分地区有售。
+    - 可用酸苹果或沙果代替，但海棠果酸涩味更浓。

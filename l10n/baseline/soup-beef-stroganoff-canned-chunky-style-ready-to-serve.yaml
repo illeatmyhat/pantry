@@ -1,0 +1,39 @@
+fdc_id: 171612
+slug: soup-beef-stroganoff-canned-chunky-style-ready-to-serve
+description: Soup, beef stroganoff, canned, chunky style, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef stroganoff soup
+    - chunky beef stroganoff soup
+    - canned stroganoff soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soups aisle alongside other ready-to-serve chunky
+      soups.
+    - Less common than standard canned soups; check major supermarkets or order
+      online if not stocked locally.
+ja-JP:
+  name: スープ、ビーフストロガノフ、缶詰、チャンキースタイル、そのまま食べられるタイプ
+  aliases:
+    - ビーフストロガノフスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 日本のスーパーでは一般的に流通していないため、輸入食材店をお探しください。
+zh-CN:
+  name: 汤，牛肉酸奶油炖牛肉（Beef Stroganoff）风味，罐装，浓厚块状，即食
+  aliases:
+    - 牛肉酸奶油汤罐头
+    - 即食斯特罗加诺夫汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口食品超市或跨境电商平台购买。
+    - 也可尝试自制：用牛肉、蘑菇、酸奶油调制相近口味。

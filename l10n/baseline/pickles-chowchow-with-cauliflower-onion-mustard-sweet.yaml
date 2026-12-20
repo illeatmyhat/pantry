@@ -1,0 +1,38 @@
+fdc_id: 169397
+slug: pickles-chowchow-with-cauliflower-onion-mustard-sweet
+description: Pickles, chowchow, with cauliflower onion mustard, sweet
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - chow chow relish
+    - chowchow
+    - sweet chowchow
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for chowchow near the pickles and relishes in the condiments aisle;
+      it is especially common in Southern US supermarkets.
+    - If not stocked locally, it is widely available online or at Southern
+      specialty food retailers.
+ja-JP:
+  name: ピクルス、チャウチャウ（カリフラワー・玉ねぎ・マスタード入り）、甘口
+  aliases: []
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ南部の甘い野菜ミックスリレッシュで、日本では輸入食品店やオンラインで入手できます。
+    - ピカリリやマスタードピクルスが代替品になることがあります。
+zh-CN:
+  name: 腌菜，什锦甜酸菜（含花椰菜、洋葱、芥末），甜味
+  aliases:
+    - 什锦泡菜
+    - 美式杂菜酸辣酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 这是美国南部特色甜味蔬菜杂泡菜，国内普通超市较难找到，可在进口超市或跨境电商平台购买。
+    - 国内可用糖醋泡菜或芥末什锦咸菜作为替代。

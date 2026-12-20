@@ -1,0 +1,42 @@
+fdc_id: 170892
+slug: nutritional-supplement-for-people-with-diabetes-liquid
+description: Nutritional supplement for people with diabetes, liquid
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - diabetic nutritional shake
+    - diabetes nutrition drink
+    - medical nutrition supplement
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the pharmacy or medical nutrition aisle of most supermarkets and
+      drugstores, often near other nutritional supplements.
+    - Look for formulas specifically labeled for blood sugar management; these
+      are distinct from general meal-replacement shakes.
+ja-JP:
+  name: 糖尿病患者向け栄養補助食品、液体
+  aliases:
+    - 糖尿病用栄養ドリンク
+    - 糖尿病用経腸栄養剤
+    - 糖尿病用栄養補助飲料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ドラッグストアや調剤薬局、または大型スーパーの健康食品コーナーで取り扱いがある場合があります。
+    - 専門の栄養補助食品として、医療機関や介護用品店でも入手できることがあります。
+zh-CN:
+  name: 糖尿病患者营养补充剂，液体
+  aliases:
+    - 糖尿病营养液
+    - 糖尿病专用营养饮品
+    - 糖尿病肠内营养制剂
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 通常在大型超市的特殊医学用途配方食品区或药店可以找到。
+    - 部分产品需处方或在医疗机构购买，建议咨询医生或营养师。

@@ -1,0 +1,42 @@
+fdc_id: 171562
+slug: soup-chicken-broth-or-bouillon-dry
+description: Soup, chicken broth or bouillon, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - chicken bouillon
+    - chicken broth powder
+    - chicken bouillon cubes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the soup aisle alongside canned broths and bouillon cubes or
+      granules.
+    - Dissolve in hot water per package directions; may substitute liquid
+      chicken broth at roughly 1 cup per cube or teaspoon of powder.
+ja-JP:
+  name: スープ、チキンブロスまたはブイヨン、乾燥
+  aliases:
+    - チキンブイヨン
+    - 鶏がらスープの素
+    - チキンコンソメ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・だしコーナーで顆粒や固形タイプが販売されています。
+    - 鶏ガラスープの素（顆粒）で代用できます。
+zh-CN:
+  name: 汤，鸡肉清汤或鸡精，干燥型
+  aliases:
+    - 鸡精
+    - 鸡汤粉
+    - 鸡汤块
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可找到颗粒状或块状鸡精/鸡汤粉。
+    - 可用鸡精或鸡汤粉代替，按包装说明溶于热水使用。

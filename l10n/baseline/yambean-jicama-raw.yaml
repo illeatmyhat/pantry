@@ -1,0 +1,41 @@
+fdc_id: 170073
+slug: yambean-jicama-raw
+description: Yambean (jicama), raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - jicama
+    - Mexican turnip
+    - Mexican yam bean
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Find jicama in the produce section, often near other root vegetables or in
+      the Latin foods display.
+    - If your regular supermarket doesn't carry it, try a Latin or Asian grocery
+      store.
+ja-JP:
+  name: ヤムビーン（ヒカマ）、生
+  aliases:
+    - ヒカマ
+    - メキシカンターニップ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材を扱うスーパーやアジア系食材店で見つかることがあります。
+    - 国内では流通が限られているため、見つからない場合はオンラインでの購入も検討してください。
+zh-CN:
+  name: 豆薯（沙葛），生
+  aliases:
+    - 沙葛
+    - 凉薯
+    - 地瓜（豆薯）
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在大型超市或菜市场的蔬菜区通常可以找到豆薯，南方地区更为常见。
+    - 北方地区若不易购买，可在线上生鲜平台搜索

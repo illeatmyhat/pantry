@@ -1,0 +1,35 @@
+fdc_id: 169929
+slug: peaches-canned-water-pack-solids-and-liquids
+description: Peaches, canned, water pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned peaches in water
+    - water-packed peaches
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside other canned peaches. Look for
+      'water pack' or 'in water' on the label if you want to avoid added sugar.
+ja-JP:
+  name: モモ、缶詰、水煮、固形分および液汁含む
+  aliases:
+    - 缶詰もも（水煮）
+    - 桃の缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで購入できます。シロップ漬けと比べて砂糖が少ないタイプです。
+zh-CN:
+  name: 桃子，罐头，水浸，固形物及汤汁
+  aliases:
+    - 水浸桃罐头
+    - 桃子罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 超市罐头区可购买，水浸型含糖量低于糖水型，注意查看标签区分。

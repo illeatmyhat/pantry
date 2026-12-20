@@ -1,0 +1,40 @@
+fdc_id: 173805
+slug: mothbeans-mature-seeds-cooked-boiled-with-salt
+description: Mothbeans, mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - moth beans
+    - mat beans
+    - dew beans
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look for dried moth beans in South Asian or Indian grocery stores; the
+      dried seeds are boiled to prepare this dish.
+    - Adzuki beans or black-eyed peas can substitute in a pinch.
+ja-JP:
+  name: モスビーン（成熟種子）、塩ゆで
+  aliases:
+    - モスビーン
+    - マットビーン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド食材店や輸入食品店で乾燥豆として販売されていることがあります。
+    - あずきや黒目豆で代用できる場合があります。
+zh-CN:
+  name: 飞蛾豆（成熟种子），加盐煮熟
+  aliases:
+    - 蛾豆
+    - 毛豆角
+    - 马豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在南亚食品专卖店或进口超市可能找到干燥飞蛾豆。
+    - 可用红小豆或眉豆代替。

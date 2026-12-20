@@ -1,0 +1,37 @@
+fdc_id: 171154
+slug: soup-mushroom-barley-canned-condensed
+description: Soup, mushroom barley, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - mushroom barley soup
+    - canned mushroom barley soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned soup aisle; dilute with one can of water before
+      serving.
+    - Less common than cream of mushroom — check stores with wider soup
+      selections.
+ja-JP:
+  name: スープ、マッシュルーム麦、缶詰、濃縮タイプ
+  aliases:
+    - マッシュルーム大麦スープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では一般的でないため、コンソメスープをベースに自作するのが一般的です。
+zh-CN:
+  name: 汤，蘑菇大麦汤，罐装，浓缩
+  aliases:
+    - 蘑菇大麦浓汤罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用普通蘑菇汤罐头加熟大麦自制替代。

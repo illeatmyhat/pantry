@@ -1,0 +1,38 @@
+fdc_id: 170396
+slug: carrots-canned-regular-pack-drained-solids
+description: Carrots, canned, regular pack, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned carrots
+    - canned sliced carrots
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned vegetables aisle alongside other canned veggies like
+      green beans and corn.
+    - Fresh or frozen carrots can substitute in most cooked dishes.
+ja-JP:
+  name: ニンジン、缶詰、レギュラーパック、固形分のみ
+  aliases:
+    - 缶詰にんじん
+    - ニンジン缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰野菜コーナーで購入できます。
+    - 生のにんじんや冷凍にんじんで代用可能です。
+zh-CN:
+  name: 胡萝卜，罐装，普通装，固形物（沥干）
+  aliases:
+    - 罐装胡萝卜
+    - 胡萝卜罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与其他蔬菜罐头摆放在一起。
+    - 可用新鲜或冷冻胡萝卜代替。

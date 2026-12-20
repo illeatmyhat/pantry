@@ -1,0 +1,36 @@
+fdc_id: 174794
+slug: snacks-granola-bar-kashi-tlc-bar-chewy-mixed-flavors
+description: Snacks, granola bar, KASHI TLC Bar, chewy, mixed flavors
+category: Snacks
+brand: KASHI
+en-US:
+  aliases:
+    - Kashi TLC bar
+    - granola bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the granola/cereal bar aisle alongside other snack bars.
+ja-JP:
+  name: スナック菓子、グラノーラバー、KASHI TLCバー、しっとりタイプ、ミックスフレーバー
+  aliases:
+    - グラノーラバー
+    - シリアルバー
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この輸入ブランドは輸入食品店か通販で探すのが確実。
+    - 国産のシリアルバーやグラノーラバーで代用できる。
+zh-CN:
+  name: 零食、燕麦棒、KASHI TLC棒、有嚼劲型、混合口味
+  aliases:
+    - 燕麦棒
+    - 谷物棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 进口品牌一般在进口超市或跨境电商购买。
+    - 可用国产谷物棒或能量棒替代。

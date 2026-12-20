@@ -1,0 +1,28 @@
+fdc_id: 169003
+slug: sea-lion-steller-meat-alaska-native
+description: Sea lion, Steller, meat (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - sea lion meat
+    - Steller sea lion meat
+  errand: null
+  notes:
+    - This is a subsistence food harvested by Alaska Natives and is not sold at
+      retail.
+ja-JP:
+  name: アシカ、トド、肉（アラスカ先住民食）
+  aliases:
+    - トドの肉
+  errand: null
+  notes:
+    - アラスカ先住民の自給自足の食料であり、市販されていません。
+zh-CN:
+  name: 海狮，北海狮，肉（阿拉斯加原住民食物）
+  aliases:
+    - 北海狮肉
+    - 海狮肉
+  errand: null
+  notes:
+    - 这是阿拉斯加原住民自给自足捕猎的食物，市面上无法买到。

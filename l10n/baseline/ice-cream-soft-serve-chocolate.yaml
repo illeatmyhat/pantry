@@ -1,0 +1,34 @@
+fdc_id: 173465
+slug: ice-cream-soft-serve-chocolate
+description: Ice cream, soft serve, chocolate
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - soft serve chocolate ice cream
+    - chocolate soft serve
+    - chocolate swirl
+  errand: null
+  notes:
+    - Soft serve is a restaurant/fast-food item made fresh on-site and is not
+      sold at retail in packaged form.
+    - For a home substitute, look for chocolate ice cream with a soft-serve
+      style texture in the frozen section.
+ja-JP:
+  name: アイスクリーム、ソフトサーブ（ソフトクリーム）、チョコレート
+  aliases:
+    - チョコソフトクリーム
+    - チョコレートソフト
+  errand: null
+  notes:
+    - ソフトクリームはお店で提供される商品であり、一般的にスーパーでは販売されていません。
+    - 代替品として、スーパーの冷凍コーナーでチョコレートアイスクリームをお探しください。
+zh-CN:
+  name: 冰淇淋，软冰淇淋，巧克力口味
+  aliases:
+    - 巧克力软冰淇淋
+    - 巧克力甜筒
+  errand: null
+  notes:
+    - 巧克力软冰淇淋通常为餐厅或快餐店现制产品，超市一般不售卖。
+    - 如需在家享用，可在超市冷冻区选购巧克力口味冰淇淋作为替代。

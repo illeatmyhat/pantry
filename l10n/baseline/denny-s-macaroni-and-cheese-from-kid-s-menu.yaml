@@ -1,0 +1,28 @@
+fdc_id: 168078
+slug: denny-s-macaroni-and-cheese-from-kid-s-menu
+description: DENNY'S, macaroni & cheese, from kid's menu
+category: Restaurant Foods
+brand: DENNY'S
+en-US:
+  aliases:
+    - mac and cheese
+  errand: null
+  notes:
+    - This is a restaurant kid's-menu item, not a retail product. Boxed mac and
+      cheese is the closest grocery substitute.
+ja-JP:
+  name: デニーズ、マカロニ・アンド・チーズ、キッズメニュー
+  aliases:
+    - マカロニチーズ
+    - マック・アンド・チーズ
+  errand: null
+  notes:
+    - これはレストランのキッズメニュー商品で、小売販売はされていません。
+zh-CN:
+  name: 丹尼斯（DENNY'S）、芝士通心粉、儿童菜单
+  aliases:
+    - 芝士通心粉
+    - 奶酪通心粉
+  errand: null
+  notes:
+    - 这是餐厅儿童菜单菜品，并非零售商品。盒装芝士通心粉是最接近的超市替代品。

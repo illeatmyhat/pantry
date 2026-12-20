@@ -1,0 +1,38 @@
+fdc_id: 168120
+slug: turkey-light-or-dark-meat-smoked-cooked-with-skin-bone-removed
+description: Turkey, light or dark meat, smoked, cooked, with skin, bone removed
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - smoked turkey
+    - smoked turkey meat
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Look for smoked turkey at the deli counter or pre-packaged near lunch
+      meats.
+    - Whole smoked turkey may be in the meat case, especially around holidays.
+ja-JP:
+  name: 七面鳥、白身または赤身肉、スモーク、調理済み、皮付き、骨抜き
+  aliases:
+    - スモークターキー
+    - 燻製七面鳥
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 七面鳥自体が日本では入手しにくく、輸入食品店や通販が確実です。
+    - クリスマス時期には大型スーパーや精肉店で扱うこともあります。
+zh-CN:
+  name: 火鸡，白肉或红肉，烟熏，熟制，带皮，去骨
+  aliases:
+    - 烟熏火鸡
+    - 烟熏火鸡肉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 火鸡在普通超市少见，多见于进口超市或电商平台。
+    - 圣诞节前后部分大型超市会上架整只火鸡。

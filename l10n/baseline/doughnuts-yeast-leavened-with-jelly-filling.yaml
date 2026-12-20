@@ -1,0 +1,39 @@
+fdc_id: 172759
+slug: doughnuts-yeast-leavened-with-jelly-filling
+description: Doughnuts, yeast-leavened, with jelly filling
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - jelly donut
+    - jelly-filled doughnut
+    - jelly doughnut
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the bakery section of most supermarkets, often near other
+      doughnuts and pastries.
+    - Also available at doughnut shops and convenience stores.
+ja-JP:
+  name: ドーナツ、イースト発酵、ジェリー入り
+  aliases:
+    - ジャムドーナツ
+    - クリームドーナツ（ジェリー）
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - スーパーのパン売り場やドーナツ専門店で購入できます。
+    - 国内ではジャムドーナツとして販売されることが多いです。
+zh-CN:
+  name: 甜甜圈，酵母发酵，果冻馅
+  aliases:
+    - 果酱甜甜圈
+    - 夹心甜甜圈
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的烘焙区或甜甜圈专卖店可以买到。
+    - 也可在连锁咖啡店或便利店找到类似产品。

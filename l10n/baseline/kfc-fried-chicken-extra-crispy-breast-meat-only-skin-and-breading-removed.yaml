@@ -1,0 +1,28 @@
+fdc_id: 170344
+slug: kfc-fried-chicken-extra-crispy-breast-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, EXTRA CRISPY, Breast, meat only, skin and breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC Extra Crispy chicken breast
+  errand: null
+  notes:
+    - This is a fast-food menu item from KFC, available at their restaurants,
+      not sold in grocery stores.
+ja-JP:
+  name: KFC、フライドチキン、エクストラクリスピー、胸肉、肉のみ、皮と衣を除いたもの
+  aliases:
+    - ケンタッキー
+    - KFCフライドチキン
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）の店舗で販売されるファストフードメニューで、スーパーでは購入できません。
+zh-CN:
+  name: 肯德基，炸鸡，特脆，鸡胸，仅肉，去皮去裹粉
+  aliases:
+    - 肯德基炸鸡
+    - KFC炸鸡
+  errand: null
+  notes:
+    - 这是肯德基门店出售的快餐食品，超市无法买到。

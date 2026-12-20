@@ -1,0 +1,23 @@
+fdc_id: 169008
+slug: applebee-s-double-crunch-shrimp
+description: APPLEBEE'S, Double Crunch Shrimp
+category: Restaurant Foods
+brand: APPLEBEE'S
+en-US:
+  aliases:
+    - Double Crunch Shrimp
+  errand: null
+  notes:
+    - This is a restaurant menu item available only at Applebee's.
+ja-JP:
+  name: アップルビーズ、ダブルクランチシュリンプ（衣付き揚げエビ）
+  aliases: []
+  errand: null
+  notes:
+    - アップルビーズのレストランメニュー商品で、店舗でのみ提供されます。
+zh-CN:
+  name: Applebee's（西式连锁餐厅）、双重香脆炸虾
+  aliases: []
+  errand: null
+  notes:
+    - 这是Applebee's餐厅的菜单菜品，仅在餐厅供应。

@@ -1,0 +1,39 @@
+fdc_id: 169790
+slug: infant-formula-mead-johnson-enfamil-premium-infant-ready-to-feed
+description: Infant Formula, MEAD JOHNSON, ENFAMIL, Premium, Infant, ready-to-feed
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - ready-to-feed baby formula
+    - liquid infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside powdered formula and bottles.
+    - Ready-to-feed comes in bottles or cans; powdered versions are cheaper per
+      ounce.
+ja-JP:
+  name: 乳児用調製乳、MEAD JOHNSON、ENFAMIL、プレミアム、乳児用、そのまま飲める液状タイプ
+  aliases:
+    - 液体ミルク
+    - 乳児用液体ミルク
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場で粉ミルクと並んで置かれています。
+    - このブランドは輸入品のため、取り扱いがない場合は通販を利用してください。
+zh-CN:
+  name: 婴儿配方奶、MEAD JOHNSON、ENFAMIL（美赞臣）、特优、婴儿、即食液态
+  aliases:
+    - 液态奶
+    - 即饮婴儿配方奶
+    - 美赞臣奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内多见美赞臣的奶粉，即食液态版本通常需通过跨境电商购买。
+    - 可用同品牌的婴儿配方奶粉冲调替代。

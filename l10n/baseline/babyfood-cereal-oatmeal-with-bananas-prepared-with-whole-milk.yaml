@@ -1,0 +1,35 @@
+fdc_id: 172297
+slug: babyfood-cereal-oatmeal-with-bananas-prepared-with-whole-milk
+description: Babyfood, cereal, oatmeal, with bananas, prepared with whole milk
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby oatmeal with bananas
+    - infant oatmeal cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Buy the dry infant oatmeal-with-banana cereal in the baby aisle; you mix
+      it with milk at home.
+ja-JP:
+  name: ベビーフード、シリアル、オートミール、バナナ入り、全乳で調製
+  aliases:
+    - 乳児用オートミール（バナナ入り）
+    - 赤ちゃん用オートミール
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の乳児用シリアル（おかゆ・フレーク）を探してください。粉末を牛乳や湯で溶いて使います。
+zh-CN:
+  name: 婴儿食品、谷物、燕麦、加香蕉、用全脂牛奶冲调
+  aliases:
+    - 婴儿燕麦米粉（香蕉味）
+    - 宝宝燕麦糊
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区购买婴儿燕麦米粉（香蕉味），在家用牛奶或温水冲调。

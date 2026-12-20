@@ -1,0 +1,41 @@
+fdc_id: 171880
+slug: beverages-coffee-ready-to-drink-milk-based-sweetened
+description: Beverages, coffee, ready to drink, milk based, sweetened
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - canned coffee
+    - ready-to-drink coffee
+    - RTD coffee
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the beverage aisle alongside other bottled and canned drinks;
+      also available in the refrigerated section in some stores.
+    - Common examples include bottled lattes and canned milk coffee drinks.
+ja-JP:
+  name: 飲料、コーヒー、レディ・トゥ・ドリンク、乳成分入り、加糖
+  aliases:
+    - 缶コーヒー
+    - 乳入りコーヒー
+    - 甘い缶コーヒー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 缶コーヒーや紙パックコーヒーとしてスーパー・コンビニの飲料コーナーで広く販売されています。
+    - 乳入り加糖タイプは自販機でも手軽に購入できます。
+zh-CN:
+  name: 饮料，咖啡，即饮型，含乳，加糖
+  aliases:
+    - 即饮咖啡
+    - 罐装咖啡
+    - 拿铁咖啡饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常以瓶装或罐装形式出售。
+    - 常见为加糖拿铁或牛奶咖啡饮料，便利店也普遍有售。

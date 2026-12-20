@@ -1,0 +1,42 @@
+fdc_id: 168392
+slug: balsam-pear-bitter-gourd-leafy-tips-cooked-boiled-drained-without-salt
+description: Balsam-pear (bitter gourd), leafy tips, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - bitter melon leaves
+    - bitter gourd tips
+    - bitter melon vine tips
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for these leafy vine tips at Asian grocery stores, particularly those
+      specializing in Southeast Asian or Chinese produce.
+    - Bitter melon leaves are distinct from the fruit; if unavailable, other
+      leafy greens like spinach or water spinach can substitute texturally.
+ja-JP:
+  name: ゴーヤ（ニガウリ）・葉先、加熱調理済み、茹で、水切り、食塩不使用
+  aliases:
+    - ゴーヤの葉
+    - 苦瓜の新芽
+    - ゴーヤの新芽
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 沖縄系や東南アジア系の食材店・アジア系スーパーで取り扱いがあることがあります。
+    - 入手が難しい場合は、クウシンサイや小松菜などの青菜で代用できます。
+zh-CN:
+  name: 苦瓜（凉瓜）嫩叶尖，煮熟，水煮，沥干，不加盐
+  aliases:
+    - 苦瓜苗
+    - 苦瓜叶尖
+    - 苦瓜藤尖
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，建议前往农贸市场或专营南方蔬菜的摊位寻找。
+    - 如买不到，可用空心菜嫩尖或地瓜叶代替。

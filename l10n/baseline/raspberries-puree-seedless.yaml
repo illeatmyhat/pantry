@@ -1,0 +1,39 @@
+fdc_id: 167808
+slug: raspberries-puree-seedless
+description: Raspberries, puree, seedless
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - seedless raspberry puree
+    - raspberry puree
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Usually found in the frozen fruit/puree section; shelf-stable versions may
+      appear in the baking or canned goods aisle.
+    - Fresh-made puree can be strained at home from frozen or fresh raspberries
+      if a packaged version isn't available.
+ja-JP:
+  name: ラズベリー、ピューレ、種なし
+  aliases:
+    - ラズベリーピューレ
+    - シードレスラズベリーピューレ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やデパ地下の冷凍コーナーで見つかることが多いです。
+    - 国内スーパーでは冷凍ラズベリーを購入し、裏ごしして代用できます。
+zh-CN:
+  name: 覆盆子果泥，无籽
+  aliases:
+    - 无籽树莓果泥
+    - 覆盆子泥
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 多在进口超市或烘焙原料店的冷冻区有售。
+    - 也可用冷冻覆盆子自行搅打过滤制作。

@@ -1,0 +1,29 @@
+fdc_id: 167607
+slug: moose-meat-raw-alaska-native
+description: Moose, meat, raw (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - moose meat
+    - raw moose
+  errand: null
+  notes:
+    - Moose meat is not sold in ordinary US retail; it is typically obtained
+      through subsistence hunting in Alaska.
+ja-JP:
+  name: ヘラジカ、肉、生（アラスカ先住民）
+  aliases:
+    - ムース肉
+    - ヘラジカの肉
+  errand: null
+  notes:
+    - ヘラジカの肉は日本の小売では販売されておらず、入手は困難です。
+zh-CN:
+  name: 驼鹿，肉，生（阿拉斯加原住民）
+  aliases:
+    - 驼鹿肉
+    - 麋鹿肉
+  errand: null
+  notes:
+    - 驼鹿肉在中国零售市场无法购买，通常来自阿拉斯加原住民的狩猎获取。

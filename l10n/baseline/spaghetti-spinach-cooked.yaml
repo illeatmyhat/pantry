@@ -1,0 +1,42 @@
+fdc_id: 168912
+slug: spaghetti-spinach-cooked
+description: Spaghetti, spinach, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - spinach spaghetti
+    - spinach pasta
+    - green spaghetti
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for dried spinach spaghetti in the pasta aisle; fresh versions may be
+      in the refrigerated section.
+    - Regular spaghetti cooked with fresh spinach stirred in is a common
+      substitute.
+ja-JP:
+  name: スパゲッティ、ほうれん草入り、調理済み
+  aliases:
+    - ほうれん草スパゲッティ
+    - ほうれん草パスタ
+    - 緑のスパゲッティ
+  errand:
+    store: primary
+    section: noodles
+  notes:
+    - 乾麺タイプはパスタ・乾麺コーナーで、生麺タイプは冷蔵コーナーで見つかります。
+    - 通常のスパゲッティにほうれん草を混ぜる代替調理も一般的です。
+zh-CN:
+  name: 菠菜意大利面，熟制
+  aliases:
+    - 菠菜细面
+    - 菠菜意面
+    - 绿色意大利面
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干装菠菜意面通常在面条/粮油区，部分超市冷藏区也有鲜制菠菜意面可选。
+    - 也可用普通意大利面加菠菜一起烹饪代替。

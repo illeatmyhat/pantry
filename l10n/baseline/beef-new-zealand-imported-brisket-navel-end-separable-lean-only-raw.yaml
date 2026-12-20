@@ -1,0 +1,39 @@
+fdc_id: 174718
+slug: beef-new-zealand-imported-brisket-navel-end-separable-lean-only-raw
+description: Beef, New Zealand, imported, brisket navel end, separable lean only, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef brisket navel
+    - brisket navel end
+    - plate brisket
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - The navel end of brisket is a less common cut; ask a butcher or look for
+      whole packer briskets.
+    - Regular brisket flat or point is a common substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ブリスケット（ネーブルエンド）、赤身のみ、生
+  aliases:
+    - 牛ばら肉
+    - ブリスケット
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - この部位は精肉店や輸入肉を扱う店で扱われることが多いです。
+    - 通常の牛ばら肉（ブリスケット）で代用できます。
+zh-CN:
+  name: 牛肉，新西兰，进口，牛胸肉脐端，仅瘦肉，生
+  aliases:
+    - 牛胸肉
+    - 牛腩
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这一部位较少见，可在进口肉店或大型超市的牛肉柜台询问。
+    - 可用普通牛腩或牛胸肉替代。

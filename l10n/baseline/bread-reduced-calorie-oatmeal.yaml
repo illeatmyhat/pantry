@@ -1,0 +1,39 @@
+fdc_id: 174919
+slug: bread-reduced-calorie-oatmeal
+description: Bread, reduced-calorie, oatmeal
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - light oatmeal bread
+    - low-calorie oatmeal bread
+    - diet oatmeal bread
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Look for it in the bread aisle alongside other light or reduced-calorie
+      loaves.
+    - If unavailable, any light whole-grain bread makes a reasonable substitute.
+ja-JP:
+  name: パン、カロリー控えめ、オートミール
+  aliases:
+    - ローカロリーオートミールパン
+    - カロリーオフ食パン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 輸入食品店や大型スーパーの輸入パンコーナーで見つかることがあります。
+    - 国産のカロリーオフ食パンで代用できる場合もあります。
+zh-CN:
+  name: 面包，低热量，燕麦
+  aliases:
+    - 低卡燕麦面包
+    - 减热量燕麦面包
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在大型超市的面包货架上寻找低卡或全谷物面包系列。
+    - 若找不到，可用普通全麦面包代替。

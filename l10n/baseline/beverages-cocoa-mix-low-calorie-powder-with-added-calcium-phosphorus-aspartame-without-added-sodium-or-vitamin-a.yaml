@@ -1,0 +1,40 @@
+fdc_id: 175114
+slug: beverages-cocoa-mix-low-calorie-powder-with-added-calcium-phosphorus-aspartame-without-added-sodium-or-vitamin-a
+description: Beverages, Cocoa mix, low calorie, powder, with added calcium,
+  phosphorus, aspartame, without added sodium or vitamin A
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet hot cocoa mix
+    - sugar-free cocoa mix
+    - low calorie hot chocolate mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the hot cocoa and drink mix aisle alongside regular cocoa mixes.
+    - Look for labels marked 'sugar-free' or 'diet'; aspartame is the sweetener
+      used.
+ja-JP:
+  name: 飲料、ココアミックス、低カロリー、粉末、カルシウム・リン添加、アスパルテーム使用、ナトリウム・ビタミンA無添加
+  aliases:
+    - シュガーフリーココア
+    - ダイエットホットチョコレートミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本では一般的なスーパーでの取り扱いは少なく、輸入食品店やオンラインショップで見つかることが多いです。
+    - 低カロリーのインスタントカカオ飲料として、国内の類似製品（低糖ピュアカカオ等）で代用できる場合もあります。
+zh-CN:
+  name: 饮料，可可冲调粉，低卡路里，粉末，添加钙、磷、阿斯巴甜，未添加钠或维生素A
+  aliases:
+    - 低卡可可粉
+    - 无糖热巧克力冲调粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类低卡无糖可可冲调粉在国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用国内市售的无糖纯可可粉加代糖自行调配作为替代。

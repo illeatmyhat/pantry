@@ -1,0 +1,36 @@
+fdc_id: 174356
+slug: veal-variety-meats-and-by-products-kidneys-raw
+description: Veal, variety meats and by-products, kidneys, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal kidneys
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; order from a butcher.
+    - Beef kidney is the most common substitute.
+ja-JP:
+  name: 仔牛肉、内臓および副生物、腎臓、生
+  aliases:
+    - 仔牛のキドニー
+    - 仔牛の腎臓
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ扱いがなく、精肉専門店やネット通販での入手が現実的です。
+    - 牛の腎臓で代用できます。
+zh-CN:
+  name: 小牛肉、杂碎及副产品、肾、生
+  aliases:
+    - 小牛腰子
+    - 牛犊肾
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市极少售卖，需到专门肉铺或网购。
+    - 可用牛腰子替代。

@@ -1,0 +1,38 @@
+fdc_id: 167516
+slug: waffles-buttermilk-frozen-ready-to-heat
+description: Waffles, buttermilk, frozen, ready-to-heat
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - frozen buttermilk waffles
+    - toaster waffles
+    - frozen waffles
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen breakfast aisle alongside pancakes and French toast.
+    - Common in most supermarkets; just pop them in the toaster or oven to heat.
+ja-JP:
+  name: ワッフル、バターミルク、冷凍、加熱調理済み
+  aliases:
+    - 冷凍ワッフル
+    - トースターワッフル
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店やコストコなどの会員制スーパーの冷凍コーナーで見つかることがあります。
+    - 国内スーパーでは取り扱いが少ないため、輸入食品専門店やオンラインでの購入が確実です。
+zh-CN:
+  name: 华夫饼，白脱牛奶味，冷冻，即热型
+  aliases:
+    - 冷冻华夫饼
+    - 冷冻格子饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在大型超市的冷冻早餐或冷冻烘焙食品区可找到。
+    - 用烤面包机或烤箱加热即可食用，方便快捷。

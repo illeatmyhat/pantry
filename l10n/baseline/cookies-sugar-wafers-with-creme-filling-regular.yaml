@@ -1,0 +1,39 @@
+fdc_id: 172736
+slug: cookies-sugar-wafers-with-creme-filling-regular
+description: Cookies, sugar wafers with creme filling, regular
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - sugar wafers
+    - cream wafers
+    - wafer cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle alongside other packaged cookies.
+    - Widely available in most supermarkets year-round.
+ja-JP:
+  name: クッキー、クリームフィリング入りシュガーウエハース、レギュラー
+  aliases:
+    - ウエハース
+    - クリームウエハース
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子コーナーで手軽に購入できます。
+    - 国内メーカーや輸入品が幅広く流通しています。
+zh-CN:
+  name: 饼干，夹心奶油威化，普通型
+  aliases:
+    - 威化饼干
+    - 夹心威化
+    - 威化
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或饼干专区均可找到。
+    - 国内外品牌均有销售，选择丰富。

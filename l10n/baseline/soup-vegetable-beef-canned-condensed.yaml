@@ -1,0 +1,39 @@
+fdc_id: 171163
+slug: soup-vegetable-beef-canned-condensed
+description: Soup, vegetable beef, canned, condensed
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - vegetable beef soup
+    - canned vegetable beef soup
+    - condensed vegetable beef soup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned soup aisle; dilute with one can of water before
+      serving.
+    - Ready-to-serve (non-condensed) versions are also widely available if you
+      prefer no prep.
+ja-JP:
+  name: スープ、野菜ビーフ、缶詰、濃縮タイプ
+  aliases:
+    - 野菜ビーフスープ缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 使用時は缶と同量の水で薄めてお使いください。
+zh-CN:
+  name: 汤，蔬菜牛肉，罐装，浓缩型
+  aliases:
+    - 蔬菜牛肉浓汤罐头
+    - 浓缩蔬菜牛肉汤
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可购买到。
+    - 食用前需加等量清水稀释。

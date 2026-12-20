@@ -1,0 +1,38 @@
+fdc_id: 174670
+slug: fruit-salad-peach-and-pear-and-apricot-and-pineapple-and-cherry-canned-juice-pack-solids-and-liquids
+description: Fruit salad, (peach and pear and apricot and pineapple and cherry),
+  canned, juice pack, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned fruit salad
+    - mixed fruit in juice
+    - fruit cocktail in juice
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit aisle alongside peaches, pears, and fruit
+      cocktail. Look for 'in juice' or 'in 100% juice' on the label rather than
+      syrup.
+ja-JP:
+  name: フルーツサラダ（桃・洋梨・アプリコット・パイナップル・チェリー）、缶詰、果汁漬け、固形分および液汁含む
+  aliases:
+    - 缶詰フルーツサラダ
+    - ミックスフルーツ缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで販売されています。シロップ漬けではなく果汁漬けのものを選ぶ場合はラベルをご確認ください。
+zh-CN:
+  name: 水果沙拉（桃、梨、杏、菠萝、樱桃），罐装，果汁浸泡，固体和液体
+  aliases:
+    - 什锦水果罐头
+    - 混合水果罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与黄桃罐头、橘子罐头等摆放在一起。注意选择果汁浸泡而非糖浆浸泡的产品。

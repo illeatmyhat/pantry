@@ -1,0 +1,40 @@
+fdc_id: 171608
+slug: potato-soup-instant-dry-mix
+description: Potato soup, instant, dry mix
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - instant potato soup mix
+    - dry potato soup mix
+    - potato soup packet
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Find it in the soup aisle alongside other dry soup mixes and bouillon.
+    - Can be reconstituted with hot water or milk per package directions.
+ja-JP:
+  name: ポテトスープ、インスタント、粉末ミックス
+  aliases:
+    - インスタントポテトスープ
+    - じゃがいもスープの素
+    - 粉末ポテトスープ
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - スーパーのインスタント食品コーナーや乾燥スープの棚で見つけられます。
+    - お湯や牛乳を加えて手軽に作れます。
+zh-CN:
+  name: 土豆汤，速溶，干混合粉
+  aliases:
+    - 速溶土豆汤粉
+    - 土豆汤料包
+    - 即食土豆浓汤粉
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 可在超市速食/方便食品区找到，通常与其他速溶汤料包放在一起。
+    - 按包装说明加热水或牛奶冲调即可食用。

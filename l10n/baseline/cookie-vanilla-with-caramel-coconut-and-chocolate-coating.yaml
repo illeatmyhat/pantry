@@ -1,0 +1,41 @@
+fdc_id: 171835
+slug: cookie-vanilla-with-caramel-coconut-and-chocolate-coating
+description: Cookie, vanilla with caramel, coconut, and chocolate coating
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - Samoa cookie
+    - caramel coconut chocolate cookie
+    - caramel deLites
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie aisle at most supermarkets year-round, though the
+      classic version is most famously a seasonal Girl Scout cookie sold in late
+      winter.
+    - Look for similar varieties from mainstream cookie brands if the seasonal
+      version is unavailable.
+ja-JP:
+  name: クッキー、バニラ、キャラメル・ココナッツ・チョコレートコーティング
+  aliases:
+    - サモアクッキー
+    - キャラメルココナッツチョコクッキー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。
+    - 国内では類似のチョコがけクッキーで代用できる場合があります。
+zh-CN:
+  name: 饼干，香草味，焦糖椰子巧克力涂层
+  aliases:
+    - 萨摩亚饼干
+    - 焦糖椰子巧克力饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类饼干在进口超市或跨境电商平台上可以找到。
+    - 国内市场上可以用类似的巧克力涂层饼干代替。

@@ -1,0 +1,34 @@
+fdc_id: 172936
+slug: salami-cooked-beef-and-pork
+description: Salami, cooked, beef and pork
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - salami
+    - cooked salami
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced in the deli or lunch meat refrigerated case.
+ja-JP:
+  name: サラミ、加熱済み、牛肉および豚肉
+  aliases:
+    - サラミ
+    - サラミソーセージ
+  errand:
+    store: primary
+    section: ham_sausage
+  notes:
+    - 精肉・ハムソーセージの冷蔵コーナーにあります。
+zh-CN:
+  name: 萨拉米香肠，熟制，牛肉和猪肉
+  aliases:
+    - 萨拉米
+    - 萨拉米香肠
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在冷藏火腿肠区或熟食区可找到，多为切片包装。

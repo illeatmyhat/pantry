@@ -1,0 +1,38 @@
+fdc_id: 170055
+slug: tomato-products-canned-sauce-with-mushrooms
+description: Tomato products, canned, sauce, with mushrooms
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato sauce with mushrooms
+    - mushroom tomato sauce
+    - tomato mushroom sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find it in the canned tomato aisle alongside other pasta and pizza sauces.
+    - If unavailable, plain canned tomato sauce plus canned or fresh mushrooms
+      is an easy substitute.
+ja-JP:
+  name: トマト加工品、缶詰、ソース、マッシュルーム入り
+  aliases:
+    - マッシュルーム入りトマトソース缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのトマト加工品売り場で見つかります。
+    - 見当たらない場合は、プレーンのトマトソース缶にマッシュルームを加えて代用できます。
+zh-CN:
+  name: 番茄制品，罐装，酱，含蘑菇
+  aliases:
+    - 蘑菇番茄酱罐头
+    - 含蘑菇的番茄酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区的番茄酱货架上可以找到。
+    - 若买不到，可用普通番茄酱罐头加新鲜或罐装蘑菇代替。

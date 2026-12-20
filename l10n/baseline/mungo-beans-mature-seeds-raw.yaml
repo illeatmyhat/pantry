@@ -1,0 +1,41 @@
+fdc_id: 174259
+slug: mungo-beans-mature-seeds-raw
+description: Mungo beans, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - mung beans
+    - moong beans
+    - green gram
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find dried mung beans in the rice and dried beans aisle or the
+      international foods section of most supermarkets.
+    - Split or hulled versions (moong dal) are available at Indian or Asian
+      grocery stores.
+ja-JP:
+  name: マッシュ豆（ムング豆）、完熟種子、乾燥生
+  aliases:
+    - 緑豆
+    - もやし豆
+    - ムング豆
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの乾物コーナーや国際食品売り場で乾燥緑豆が購入できます。
+    - インド食材店や中華食材店では皮むきタイプ（ムングダール）も手に入ります。
+zh-CN:
+  name: 绿豆，成熟种子，生
+  aliases:
+    - 绿豆
+    - 青豆（绿豆）
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 各大超市粮油区均有干绿豆销售，也可在杂粮专区找到。
+    - 绿豆是常见夏季食材，超市通常有袋装产品。

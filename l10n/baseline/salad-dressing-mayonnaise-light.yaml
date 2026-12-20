@@ -1,0 +1,40 @@
+fdc_id: 173594
+slug: salad-dressing-mayonnaise-light
+description: Salad dressing, mayonnaise, light
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light mayo
+    - reduced-fat mayonnaise
+    - light mayonnaise
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near regular mayonnaise and salad dressings.
+    - Regular mayonnaise can substitute at the cost of more calories and fat.
+ja-JP:
+  name: サラダドレッシング、マヨネーズ、ライト（低脂肪）
+  aliases:
+    - ライトマヨネーズ
+    - カロリーハーフマヨネーズ
+    - 低脂肪マヨネーズ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 調味料コーナーの通常のマヨネーズ売り場付近で見つけられます。
+    - カロリーハーフタイプが一般的な代替品です。
+zh-CN:
+  name: 沙拉酱，蛋黄酱，低脂型
+  aliases:
+    - 低脂蛋黄酱
+    - 轻盈蛋黄酱
+    - 减脂沙拉酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区与普通蛋黄酱摆放在一起。
+    - 可用普通蛋黄酱代替，但热量和脂肪含量会更高。

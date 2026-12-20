@@ -1,0 +1,37 @@
+fdc_id: 168183
+slug: plums-canned-heavy-syrup-drained
+description: Plums, canned, heavy syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned plums in heavy syrup
+    - plums in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find in the canned fruit aisle; drain the syrup before using as directed.
+    - Fresh plums or other canned stone fruits can substitute in most recipes.
+ja-JP:
+  name: プラム、缶詰、濃厚シロップ漬け、固形分のみ
+  aliases:
+    - 缶詰プラム
+    - シロップ漬けプラム
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰フルーツコーナーで見つかります。シロップを切ってからお使いください。
+    - 国内では缶詰の桃や洋梨で代用できることが多いです。
+zh-CN:
+  name: 李子，罐装，浓糖浆，沥干
+  aliases:
+    - 糖水李子罐头
+    - 罐装李子
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头水果区可以找到。
+    - 可用糖水黄桃罐头等其他糖水水果罐头代替。

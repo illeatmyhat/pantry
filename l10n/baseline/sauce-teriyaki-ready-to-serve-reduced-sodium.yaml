@@ -1,0 +1,41 @@
+fdc_id: 172890
+slug: sauce-teriyaki-ready-to-serve-reduced-sodium
+description: Sauce, teriyaki, ready-to-serve, reduced sodium
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - teriyaki sauce
+    - low-sodium teriyaki sauce
+    - reduced sodium teriyaki
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the condiments or Asian foods aisle alongside soy sauce and
+      stir-fry sauces.
+    - Regular teriyaki sauce can substitute with less salt added elsewhere in
+      the dish.
+ja-JP:
+  name: ソース、照り焼き、そのまま使用可能、減塩
+  aliases:
+    - 照り焼きソース
+    - 減塩てりやきソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料コーナーや醤油・たれ売り場で見つかります。
+    - 通常の照り焼きのたれで代用する場合は、醤油の量を減らして調整してください。
+zh-CN:
+  name: 照烧酱，即用型，低钠
+  aliases:
+    - 照烧汁
+    - 低钠照烧酱
+    - 减盐照烧酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常摆放在超市调味品区或进口食品区，与酱油、烧烤酱相邻。
+    - 可用普通照烧酱代替，烹饪时适当减少其他含盐调料的用量。

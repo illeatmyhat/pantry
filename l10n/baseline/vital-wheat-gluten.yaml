@@ -1,0 +1,41 @@
+fdc_id: 168147
+slug: vital-wheat-gluten
+description: Vital wheat gluten
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - wheat gluten
+    - vital wheat gluten flour
+    - seitan flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or natural foods aisle; also sold in bulk bins at
+      health food stores.
+    - Can be used to make seitan or added to bread dough to boost gluten content.
+ja-JP:
+  name: 活性小麦グルテン（バイタル・ウィートグルテン）
+  aliases:
+    - 活性グルテン
+    - 小麦グルテン粉
+    - グルテン粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製パン材料店や自然食品店、輸入食材店で取り扱いがあります。
+    - セイタン（小麦ミート）の材料としても使われます。
+zh-CN:
+  name: 活性小麦面筋粉（谷朊粉）
+  aliases:
+    - 活性谷朊粉
+    - 小麦面筋粉
+    - 面筋粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市烘焙或粮油区可找到，也可在网上购买。
+    - 常用于制作面筋食品或增强面团筋度。

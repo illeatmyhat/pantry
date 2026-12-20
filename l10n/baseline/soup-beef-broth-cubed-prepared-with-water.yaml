@@ -1,0 +1,41 @@
+fdc_id: 172923
+slug: soup-beef-broth-cubed-prepared-with-water
+description: Soup, beef broth, cubed, prepared with water
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - beef broth cubes
+    - beef bouillon cubes
+    - beef stock cubes
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find bouillon cubes in the soup or broth aisle near canned stocks and
+      broths.
+    - Liquid beef broth or beef base paste can be used as a substitute.
+ja-JP:
+  name: スープ、ビーフブロス、キューブ状、水で調製したもの
+  aliases:
+    - ビーフブイヨンキューブ
+    - 固形コンソメ（ビーフ）
+    - ビーフスープの素
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 固形コンソメや顆粒タイプのビーフスープの素として、スーパーの調味料・スープコーナーで購入できます。
+    - 液体タイプのビーフブロスや顆粒ブイヨンで代用可能です。
+zh-CN:
+  name: 汤，牛肉清汤，块状，加水调制
+  aliases:
+    - 牛肉汤块
+    - 牛肉高汤块
+    - 浓缩牛肉汤
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 牛肉汤块通常在超市的调味料或汤料区出售，与鸡精、浓缩汤底等同一货架。
+    - 也可用液体牛肉清汤或牛肉粉代替。

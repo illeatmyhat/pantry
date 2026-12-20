@@ -1,0 +1,36 @@
+fdc_id: 171682
+slug: cereals-quaker-instant-oatmeal-cinnamon-swirl-high-fiber
+description: Cereals, QUAKER, Instant Oatmeal, Cinnamon Swirl, high fiber
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - instant oatmeal
+    - cinnamon oatmeal packets
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal/oatmeal aisle, usually in multi-packet boxes.
+ja-JP:
+  name: シリアル、QUAKER、インスタントオートミール、シナモンスワール、高食物繊維
+  aliases:
+    - インスタントオートミール
+    - オートミール
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 大型スーパーや輸入食品店のシリアル売り場で見つかることが多い。
+    - プレーンなオートミールは普通のスーパーでも入手できる。
+zh-CN:
+  name: 谷物、QUAKER、即食燕麦片、肉桂漩涡味、高纤维
+  aliases:
+    - 即食燕麦片
+    - 桂香燕麦
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 此特定口味多见于进口超市或跨境电商。
+    - 普通桂格原味即食燕麦在大型超市谷物区即可买到。

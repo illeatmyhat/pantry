@@ -1,0 +1,40 @@
+fdc_id: 171728
+slug: beef-australian-imported-grass-fed-external-fat-raw
+description: Beef, Australian, imported, grass-fed,  external fat, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef fat trimmings
+    - beef fat
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Trimmed external beef fat is not a standard supermarket item; ask a
+      butcher for fat trimmings or beef suet.
+    - Grass-fed Australian beef fat specifically would likely need a specialty
+      butcher.
+ja-JP:
+  name: 牛肉、オーストラリア産、輸入、牧草飼育、外部脂肪、生
+  aliases:
+    - 牛脂
+    - 牛の脂身
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉店で牛脂や脂身を分けてもらう形になります。
+    - スーパーで「牛脂」が無料配布されている場合もあります。
+zh-CN:
+  name: 牛肉，澳大利亚产，进口，草饲，外部脂肪，生
+  aliases:
+    - 牛脂
+    - 牛油
+    - 牛肥膘
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 这是修剪下来的牛外层脂肪，普通超市不单卖，需到肉铺或市场向摊主索取或购买。
+    - 草饲澳洲牛的脂肪更需到进口肉商或专门肉铺购买。

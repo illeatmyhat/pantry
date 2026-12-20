@@ -1,0 +1,41 @@
+fdc_id: 170655
+slug: snacks-trail-mix-regular-with-chocolate-chips-unsalted-nuts-and-seeds
+description: Snacks, trail mix, regular, with chocolate chips, unsalted nuts and seeds
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - trail mix
+    - GORP
+    - hiking mix
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or nuts aisle of most supermarkets; also common at
+      outdoor/camping retailers.
+    - Look for unsalted varieties — many trail mixes are salted, so check the
+      label.
+ja-JP:
+  name: スナック、トレイルミックス、レギュラー、チョコチップ入り、無塩ナッツ・種子入り
+  aliases:
+    - トレイルミックス
+    - ナッツ＆チョコミックス
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのスナックコーナーやナッツ売り場で見つかることが多い。
+    - チョコチップ入りの無塩タイプは輸入食品店やオンラインの方が選択肢が広い場合がある。
+zh-CN:
+  name: 零食，什锦干果，普通，含巧克力豆、无盐坚果和种子
+  aliases:
+    - 什锦坚果
+    - trail mix
+    - 坚果巧克力混合零食
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在大型超市的零食或坚果区通常可以找到。
+    - 无盐款式在进口超市或网购平台选择更丰富。

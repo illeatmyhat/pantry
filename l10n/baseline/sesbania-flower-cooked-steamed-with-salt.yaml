@@ -1,0 +1,40 @@
+fdc_id: 169368
+slug: sesbania-flower-cooked-steamed-with-salt
+description: Sesbania flower, cooked, steamed, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - agati flower
+    - hummingbird flower
+    - sesbania blossom
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look in Southeast Asian or South Asian grocery stores, usually in the
+      fresh or sometimes frozen produce section.
+    - No widely available substitute; fresh edible flowers from Asian markets
+      are the closest option.
+ja-JP:
+  name: セスバニアの花、調理済み、蒸し、塩味
+  aliases:
+    - アガティの花
+    - シャンプーフラワー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - タイ食材店やアジア系食料品店の野菜コーナーで見つかることがあります。
+    - 国内では流通が少なく、冷凍品としてアジア系専門店やオンラインで入手できる場合があります。
+zh-CN:
+  name: 田菁花，熟制，清蒸，加盐
+  aliases:
+    - 木田菁花
+    - 锡兰田菁花
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 在东南亚食材店或部分大型进口超市的蔬菜区偶有销售，也可在网上购买冷冻产品。
+    - 国内流通较少，可在云南、广西等南方地区的农贸市场或东南亚特色食品店找到。

@@ -1,0 +1,37 @@
+fdc_id: 169605
+slug: puddings-rice-dry-mix-prepared-with-whole-milk
+description: Puddings, rice, dry mix, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - rice pudding mix
+    - rice pudding
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for dry rice pudding mix boxes in the baking or dessert aisle
+      alongside other pudding mixes.
+    - Can also be made from scratch with rice, milk, sugar, and vanilla.
+ja-JP:
+  name: プリン・ライスプディング・ドライミックス・全乳で調製したもの
+  aliases:
+    - ライスプディング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーでは入手しにくく、輸入食品店や製菓材料専門店で探すか、オンラインショッピングが便利です。
+    - 牛乳と砂糖、米で手作りすることも可能です。
+zh-CN:
+  name: 布丁、米布丁、即食干粉、全脂牛奶调制
+  aliases:
+    - 米布丁粉
+    - 米布丁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内超市较少见，可在进口超市或跨境电商平台购买。
+    - 也可用大米、牛奶和糖自制米布丁。

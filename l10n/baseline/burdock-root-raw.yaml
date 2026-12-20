@@ -1,0 +1,37 @@
+fdc_id: 169974
+slug: burdock-root-raw
+description: Burdock root, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - burdock root
+    - gobo root
+    - gobo
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for fresh gobo in Japanese or Asian grocery stores, typically in the
+      produce section.
+    - Parsnip is a mild substitute, though the flavor and texture differ.
+ja-JP:
+  name: ゴボウ、生
+  aliases:
+    - ごぼう
+    - 牛蒡
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの野菜売り場で年中入手できます。
+zh-CN:
+  name: 牛蒡根，生
+  aliases:
+    - 牛蒡
+    - 牛蒡根
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 普通超市较少见，可在日韩食品专卖店或大型进口超市的蔬菜区找到。

@@ -1,0 +1,31 @@
+fdc_id: 170721
+slug: mcdonald-s-french-fries
+description: McDONALD'S, french fries
+category: Fast Foods
+brand: McDONALD'S
+en-US:
+  aliases:
+    - McDonald's fries
+    - McDonald's french fries
+  errand: null
+  notes:
+    - This is a fast-food menu item, available only at McDonald's restaurants.
+    - For a grocery substitute, frozen french fries are sold in the freezer
+      aisle.
+ja-JP:
+  name: マクドナルド、フライドポテト
+  aliases:
+    - マックフライポテト
+    - マックのポテト
+  errand: null
+  notes:
+    - マクドナルドの店舗で提供されるメニュー品です。
+    - 市販品で代用するなら、冷凍フライドポテトが冷凍食品コーナーにあります。
+zh-CN:
+  name: 麦当劳、炸薯条
+  aliases:
+    - 麦当劳薯条
+  errand: null
+  notes:
+    - 这是麦当劳餐厅的菜单食品，只能在门店购买。
+    - 若想在超市替代，可购买冷冻食品区的冷冻薯条。

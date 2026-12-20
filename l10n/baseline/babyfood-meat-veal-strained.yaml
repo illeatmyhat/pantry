@@ -1,0 +1,35 @@
+fdc_id: 172245
+slug: babyfood-meat-veal-strained
+description: Babyfood, meat, veal, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby food veal
+    - strained veal baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle; pureed meat jars are less common than
+      fruit/vegetable varieties and may need a larger store.
+ja-JP:
+  name: ベビーフード、肉、子牛肉、裏ごし
+  aliases:
+    - ベビーフード 子牛肉
+    - 裏ごし子牛肉
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - 日本では子牛肉単体の瓶詰ベビーフードはほぼ流通しておらず、入手は難しい。
+zh-CN:
+  name: 婴儿食品，肉类，小牛肉，过滤泥状
+  aliases:
+    - 小牛肉泥
+    - 婴儿小牛肉泥
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 国内超市少见纯肉类婴儿泥，多需通过电商或进口渠道购买。

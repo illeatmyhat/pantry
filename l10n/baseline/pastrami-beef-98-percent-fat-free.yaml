@@ -1,0 +1,37 @@
+fdc_id: 172959
+slug: pastrami-beef-98-percent-fat-free
+description: Pastrami, beef, 98% fat-free
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - pastrami
+    - lean beef pastrami
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Found pre-sliced in the deli or refrigerated lunch meat section.
+    - The deli counter can slice it fresh to order.
+ja-JP:
+  name: パストラミ、牛肉、脂肪98%カット
+  aliases:
+    - パストラミ
+    - ビーフパストラミ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下の精肉・ハムコーナーで見つかりやすい。
+    - 一般スーパーでは取り扱いが少なく、ローストビーフで代用することもある。
+zh-CN:
+  name: 五香烟熏牛肉（帕斯特拉米），98%脱脂
+  aliases:
+    - 帕斯特拉米
+    - 烟熏牛肉
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 多见于进口超市或精品超市的冷藏熟食区。
+    - 普通超市较少销售，可用酱牛肉或熏牛肉替代。

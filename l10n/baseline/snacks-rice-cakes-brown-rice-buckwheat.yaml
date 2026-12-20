@@ -1,0 +1,40 @@
+fdc_id: 167967
+slug: snacks-rice-cakes-brown-rice-buckwheat
+description: Snacks, rice cakes, brown rice, buckwheat
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - rice cakes
+    - buckwheat rice cakes
+    - brown rice cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snack or health food aisle alongside other rice cakes
+      and light snacks.
+    - Plain brown rice cakes can substitute if the buckwheat variety is
+      unavailable.
+ja-JP:
+  name: スナック、ライスケーキ、玄米・そば入り
+  aliases:
+    - そば玄米ライスケーキ
+    - 玄米そばせんべい
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 米菓・せんべいコーナーで見つかることが多いです。
+    - そば入りタイプがなければ、玄米ライスケーキで代用できます。
+zh-CN:
+  name: 零食，糙米米饼，荞麦味
+  aliases:
+    - 荞麦糙米饼
+    - 糙米米饼
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区或健康食品区可以找到。
+    - 若无荞麦口味，可用普通糙米饼代替。

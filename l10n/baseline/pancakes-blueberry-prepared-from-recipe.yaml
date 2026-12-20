@@ -1,0 +1,37 @@
+fdc_id: 172773
+slug: pancakes-blueberry-prepared-from-recipe
+description: Pancakes, blueberry, prepared from recipe
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - blueberry pancakes
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found fresh in the bakery or deli section; also available frozen in the
+      frozen aisle.
+    - You can make these at home with a basic pancake mix and fresh or frozen
+      blueberries.
+ja-JP:
+  name: パンケーキ、ブルーベリー、レシピから調製
+  aliases:
+    - ブルーベリーパンケーキ
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 冷凍食品コーナーに冷凍ブルーベリーパンケーキが販売されていることがあります。
+    - パンケーキミックスと冷凍ブルーベリーを使って自宅で作ることもできます。
+zh-CN:
+  name: 松饼，蓝莓，按食谱制作
+  aliases:
+    - 蓝莓松饼
+    - 蓝莓薄饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 超市冷冻区通常有速冻蓝莓松饼可购买。
+    - 也可用松饼预拌粉加新鲜或冷冻蓝莓在家自制。

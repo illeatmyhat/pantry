@@ -1,0 +1,39 @@
+fdc_id: 174656
+slug: incaparina-dry-mix-corn-and-soy-flours-unprepared
+description: Incaparina, dry mix (corn and soy flours), unprepared
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - Incaparina
+    - corn-soy flour blend
+    - CSB dry mix
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Incaparina is a fortified corn-and-soy flour blend developed in Latin
+      America; look for it at Latin grocery stores or international markets.
+    - Masa harina or soy-fortified cornmeal are partial substitutes, though
+      nutrient profiles differ.
+ja-JP:
+  name: インカパリナ、ドライミックス（コーンフラワーと大豆粉）、未調理
+  aliases:
+    - インカパリナ
+  errand:
+    store: online
+    section: international
+  notes:
+    - 中南米発祥の栄養強化コーン・大豆粉ブレンドで、国内では輸入食品の通販サイトで入手できます。
+    - ラテン系食材を扱う輸入食品店でも取り扱う場合があります。
+zh-CN:
+  name: 印卡帕里纳，干混合粉（玉米粉与大豆粉），未调制
+  aliases:
+    - 印卡帕里纳
+    - 玉米大豆混合粉
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这是一种源自拉丁美洲的强化营养玉米大豆混合粉，国内超市较难买到，建议通过跨境电商购买。
+    - 部分进口超市或会员制仓储店的国际食品区偶有售卖。

@@ -1,0 +1,37 @@
+fdc_id: 173261
+slug: pillsbury-crusty-french-loaf-refrigerated-dough
+description: Pillsbury, Crusty French Loaf, refrigerated dough
+category: Baked Products
+brand: Pillsbury
+en-US:
+  aliases:
+    - refrigerated French bread dough
+    - crusty French loaf dough
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dough case, often near biscuits and crescent
+      rolls by the dairy section.
+ja-JP:
+  name: ピルズベリー、クラスティ・フレンチローフ、冷蔵生地
+  aliases:
+    - 冷蔵パン生地
+    - フレンチパン生地
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 日本の一般スーパーではほぼ流通しておらず、輸入食品店や通販で探す必要があります。
+    - 代用として冷凍パン生地やベイクオフ用パンが利用できます。
+zh-CN:
+  name: 皮尔斯伯里，脆皮法式面包，冷藏面团
+  aliases:
+    - 冷藏法式面包面团
+    - 即烤面包面团
+  errand:
+    store: online
+    section: international
+  notes:
+    - 国内普通超市基本不售，需通过进口超市或跨境电商购买。
+    - 可用冷冻面包胚或自制面团替代。

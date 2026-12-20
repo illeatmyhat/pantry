@@ -1,0 +1,41 @@
+fdc_id: 171878
+slug: beverages-lemonade-fruit-juice-drink-light-fortified-with-vitamin-e-and-c
+description: Beverages, Lemonade fruit juice drink light, fortified with vitamin E and C
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - light lemonade drink
+    - vitamin-fortified lemonade
+    - lemonade fruit drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle alongside other bottled or
+      refrigerated juice drinks.
+    - Look for labels indicating 'light' (reduced sugar) and added vitamins E
+      and C.
+ja-JP:
+  name: 飲料、レモネードフルーツジュースドリンク ライト、ビタミンEおよびCで強化
+  aliases:
+    - ライトレモネード
+    - ビタミン入りレモネード
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーのジュース・飲料コーナーで販売されています。
+    - 「ライト」タイプのため糖分が控えめで、ビタミンEとCが添加されています。
+zh-CN:
+  name: 饮料，柠檬水果汁饮料 低糖型，强化维生素E和C
+  aliases:
+    - 低糖柠檬水
+    - 维生素柠檬饮料
+    - 清淡柠檬果汁饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区找到，通常与果汁饮料摆放在一起。
+    - 注意包装上标注

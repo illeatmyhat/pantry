@@ -1,0 +1,41 @@
+fdc_id: 170240
+slug: beef-loin-top-loin-steak-boneless-lip-off-separable-lean-and-fat-trimmed-to-0-fat-choice-cooked-grilled
+description: Beef, loin, top loin steak, boneless, lip off, separable lean and
+  fat, trimmed to 0" fat, choice, cooked, grilled
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - top loin steak
+    - strip steak
+    - New York strip
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold raw at the butcher counter; choice grade is the common supermarket
+      grade.
+    - Also labeled NY strip or Kansas City strip.
+ja-JP:
+  name: 牛肉、ロイン、トップロインステーキ、骨なし、リップオフ、赤身と脂身、脂肪0インチにトリミング、チョイス等級、調理済み、グリル
+  aliases:
+    - サーロインステーキ
+    - ストリップステーキ
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で生のステーキ用肉として購入できます。
+    - ニューヨークストリップとも呼ばれる部位です。
+zh-CN:
+  name: 牛肉、上腰、上腰排（去骨、去边、瘦肉带脂、修去脂肪至0英寸、特选级、熟制、烤制）
+  aliases:
+    - 西冷牛排
+    - 纽约客牛排
+    - 上腰肉牛排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜肉区购买生牛排，回家自行烤制。
+    - 进口超市或牛排专卖处更易买到分切好的西冷牛排。

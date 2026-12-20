@@ -1,0 +1,41 @@
+fdc_id: 175099
+slug: beverages-carbonated-low-calorie-cola-or-pepper-type-with-aspartame-contains-caffeine
+description: Beverages, carbonated, low calorie, cola or pepper-type, with
+  aspartame, contains caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet cola
+    - diet pepper soda
+    - diet carbonated soft drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside regular carbonated beverages.
+    - Common examples include diet cola and diet pepper-style sodas sweetened
+      with aspartame.
+ja-JP:
+  name: 飲料、炭酸入り、低カロリー、コーラまたはペッパータイプ、アスパルテーム入り、カフェイン含有
+  aliases:
+    - ダイエットコーラ
+    - ダイエットペッパーソーダ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで炭酸飲料と並んで販売されています。
+    - アスパルテームを使用した低カロリー炭酸飲料です。
+zh-CN:
+  name: 饮料，碳酸，低卡路里，可乐或胡椒型，含阿斯巴甜，含咖啡因
+  aliases:
+    - 健怡可乐
+    - 低卡碳酸饮料
+    - 无糖可乐
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，与普通碳酸饮料摆放在一起。
+    - 此类产品以阿斯巴甜代替蔗糖，适合控制热量摄入的消费者。

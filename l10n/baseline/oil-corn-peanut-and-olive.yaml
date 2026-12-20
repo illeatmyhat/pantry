@@ -1,0 +1,41 @@
+fdc_id: 167737
+slug: oil-corn-peanut-and-olive
+description: Oil, corn, peanut, and olive
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cooking oil blend
+    - mixed vegetable oil
+    - blended oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside other vegetable and olive oils.
+    - Pure corn, peanut, or olive oils can substitute if this specific blend is
+      unavailable.
+ja-JP:
+  name: 油、コーン・ピーナッツ・オリーブ混合
+  aliases:
+    - ブレンドオイル
+    - 調合油
+    - ミックス食用油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 食用油売り場でサラダ油や調合油として販売されています。
+    - 単品のコーン油・ピーナッツ油・オリーブ油で代用可能です。
+zh-CN:
+  name: 油，玉米油、花生油与橄榄油混合
+  aliases:
+    - 调和油
+    - 混合食用油
+    - 植物调和油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市食用油货架上可找到玉米油、花生油与橄榄油的调和油产品。
+    - 如无混合油，可分别用玉米油、花生油或橄榄油代替。

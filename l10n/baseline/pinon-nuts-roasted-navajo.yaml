@@ -1,0 +1,39 @@
+fdc_id: 169821
+slug: pinon-nuts-roasted-navajo
+description: Pinon Nuts, roasted (Navajo)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - pinyon nuts
+    - pine nuts
+    - piñon
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Roasted piñon (pine nuts) are sold at Southwestern specialty shops,
+      farmers markets, or online.
+    - Regular pine nuts from the baking or snack aisle are a common substitute.
+ja-JP:
+  name: ピニョン（松の実）、ロースト（ナバホ族）
+  aliases:
+    - 松の実
+    - パインナッツ
+  errand:
+    store: online
+    section: dry_goods
+  notes:
+    - ローストしたピニョン松の実は専門店か通販で入手しやすい。
+    - 一般的な松の実は製菓材料売り場や輸入食品店にある。
+zh-CN:
+  name: 松子，烤制（纳瓦霍族）
+  aliases:
+    - 松子
+    - 松仁
+  errand:
+    store: online
+    section: dried_goods
+  notes:
+    - 烤松子可在炒货、干果区或网购购买。
+    - 普通松仁可作替代。

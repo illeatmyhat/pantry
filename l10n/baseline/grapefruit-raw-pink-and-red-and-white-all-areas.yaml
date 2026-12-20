@@ -1,0 +1,39 @@
+fdc_id: 173033
+slug: grapefruit-raw-pink-and-red-and-white-all-areas
+description: Grapefruit, raw, pink and red and white, all areas
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - grapefruit
+    - fresh grapefruit
+    - whole grapefruit
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Available year-round in the produce section; peak season is winter through
+      early spring.
+    - Pink and red varieties are sweeter than white; all are interchangeable in
+      most recipes.
+ja-JP:
+  name: グレープフルーツ、生、ピンク・赤・白、全産地
+  aliases:
+    - グレープフルーツ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。
+    - ピンク・赤果肉は白果肉より甘みが強く、用途はほぼ同じです。
+zh-CN:
+  name: 葡萄柚，生鲜，粉红、红肉及白肉，所有产区
+  aliases:
+    - 西柚
+    - 葡萄柚
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 大型超市生鲜区全年有售，冬春季节品质最佳。
+    - 粉红和红肉品种甜度较高，白肉品种略带苦味，三者可互相替代。

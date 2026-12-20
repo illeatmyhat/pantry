@@ -1,0 +1,37 @@
+fdc_id: 173916
+slug: cereals-farina-unenriched-dry
+description: Cereals, farina, unenriched, dry
+category: Breakfast Cereals
+brand: null
+en-US:
+  aliases:
+    - farina
+    - cream of wheat
+    - hot wheat cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the hot cereal aisle alongside oatmeal and grits. Unenriched
+      versions may be harder to find than enriched; check natural food stores if
+      needed.
+ja-JP:
+  name: シリアル、ファリーナ（小麦粉粗挽き）、非強化、乾燥
+  aliases:
+    - ファリーナ
+    - 小麦粥の素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 日本の一般的なスーパーではほぼ取り扱いがないため、輸入食品店やオンラインショップでの購入が現実的です。オートミールで代用することも可能です。
+zh-CN:
+  name: 谷物，粗粒小麦粉（farina），未强化，干燥
+  aliases:
+    - 粗麦粉
+    - 小麦热麦片
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较难找到，可在进口超市或跨境电商平台购买。可用普通小麦粉或燕麦片替代。

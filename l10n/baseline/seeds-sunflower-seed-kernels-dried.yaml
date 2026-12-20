@@ -1,0 +1,42 @@
+fdc_id: 170562
+slug: seeds-sunflower-seed-kernels-dried
+description: Seeds, sunflower seed kernels, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - sunflower seeds
+    - shelled sunflower seeds
+    - sunflower kernels
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle or bulk bins; also stocked near nuts and trail
+      mix.
+    - Raw dried kernels can substitute for roasted in most recipes with minimal
+      flavor difference.
+ja-JP:
+  name: 種子、ひまわりの種（皮なし）、乾燥
+  aliases:
+    - ひまわりの種
+    - サンフラワーシード
+    - ひまわりシード
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 製菓材料コーナーや乾物コーナーで見つかることが多い。
+    - ナッツ類の売り場に置かれている場合もある。
+zh-CN:
+  name: 种子，葵花籽仁，干燥
+  aliases:
+    - 葵花籽仁
+    - 生葵花籽
+    - 瓜子仁
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在零食区或坚果炒货区可以找到。
+    - 也可在烘焙材料区找到袋装生葵花籽仁。

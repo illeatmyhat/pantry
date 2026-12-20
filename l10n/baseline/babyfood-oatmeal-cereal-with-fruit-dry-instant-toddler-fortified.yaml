@@ -1,0 +1,37 @@
+fdc_id: 171367
+slug: babyfood-oatmeal-cereal-with-fruit-dry-instant-toddler-fortified
+description: Babyfood, oatmeal cereal with fruit, dry, instant, toddler fortified
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - baby oatmeal cereal with fruit
+    - toddler oatmeal cereal
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle near infant cereals.
+    - Mix with water, milk, or formula before serving.
+ja-JP:
+  name: ベビーフード、果物入りオートミールシリアル、乾燥、インスタント、幼児用栄養強化
+  aliases:
+    - ベビーオートミール
+    - 幼児用オートミールシリアル
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 国内では種類が少なく、輸入品店や通販の方が見つけやすい場合があります。
+zh-CN:
+  name: 婴儿食品、含水果燕麦米粉、干粉、速溶、幼儿强化型
+  aliases:
+    - 婴儿燕麦米粉
+    - 幼儿水果燕麦粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区或婴儿辅食货架查找。
+    - 用温水、牛奶或配方奶冲调后食用。

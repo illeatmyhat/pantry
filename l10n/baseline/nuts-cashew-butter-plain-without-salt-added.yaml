@@ -1,0 +1,35 @@
+fdc_id: 170163
+slug: nuts-cashew-butter-plain-without-salt-added
+description: Nuts, cashew butter, plain, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - cashew butter
+    - unsalted cashew butter
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it near peanut butter or in the natural/health foods aisle. Can
+      substitute almond butter or peanut butter in most recipes.
+ja-JP:
+  name: ナッツ、カシューバター、プレーン、無塩
+  aliases:
+    - カシューバター
+    - 無塩カシューバター
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や自然食品店で取り扱いがあります。ピーナッツバターやアーモンドバターで代用できます。
+zh-CN:
+  name: 坚果，腰果酱，原味，无盐
+  aliases:
+    - 腰果酱
+    - 无盐腰果酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或健康食品店找到，也可在网上购买。可用花生酱或杏仁酱代替。

@@ -1,0 +1,37 @@
+fdc_id: 172611
+slug: lamb-new-zealand-imported-breast-separable-lean-only-raw
+description: Lamb, New Zealand, imported, breast, separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb breast
+    - New Zealand lamb breast
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Lamb breast is uncommon at ordinary supermarkets; ask a butcher or check
+      the frozen lamb section.
+    - Imported New Zealand lamb is often sold frozen.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、ブレスト（バラ）、赤身のみ、生
+  aliases:
+    - ラムバラ肉
+    - ニュージーランド産ラム
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - ラムのバラ肉は一般スーパーでは入手しにくく、輸入食材店や精肉店、冷凍コーナーを探すとよい。
+zh-CN:
+  name: 羊肉，新西兰，进口，胸肉（羊腩），仅瘦肉部分，生
+  aliases:
+    - 羊胸肉
+    - 新西兰羊肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 羊胸肉在普通超市较少见，可在进口超市或冷冻肉区寻找。
+    - 进口新西兰羊肉多为冷冻销售。

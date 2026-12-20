@@ -1,0 +1,39 @@
+fdc_id: 168422
+slug: mushrooms-chanterelle-raw
+description: Mushrooms, Chanterelle, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - chanterelle mushrooms
+    - golden chanterelles
+    - girolle
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh chanterelles are seasonal (summer–fall) and typically found at
+      farmers markets, specialty grocers, or well-stocked natural food stores.
+      Dried chanterelles are more widely available online or at gourmet shops.
+ja-JP:
+  name: きのこ、シャンテレル、生
+  aliases:
+    - シャンテレル
+    - アンズタケ
+    - ジロール茸
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生のアンズタケは国内では流通が限られており、輸入食材店や高級スーパーで取り扱われることがあります。乾燥品はオンラインで入手しやすいです。
+zh-CN:
+  name: 蘑菇，鸡油菌，生
+  aliases:
+    - 鸡油菌
+    - 杏黄菌
+    - 金喇叭菌
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 新鲜鸡油菌在国内普通超市较难见到，可在进口超市、高端生鲜店或线上渠道购买。干制鸡油菌在部分干货店也有售。

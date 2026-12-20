@@ -1,0 +1,38 @@
+fdc_id: 168962
+slug: turnover-meat-and-cheese-filled-tomato-based-sauce-reduced-fat-frozen
+description: Turnover, meat- and cheese-filled, tomato-based sauce, reduced fat, frozen
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - frozen meat and cheese turnover
+    - reduced-fat hot pocket-style turnover
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen single-serve meals and sandwiches section.
+    - Reduced-fat versions sit alongside the standard frozen turnovers and
+      pockets.
+ja-JP:
+  name: ターンオーバー、肉・チーズ入り、トマトベースソース、低脂肪、冷凍
+  aliases:
+    - 冷凍ミート＆チーズパイ
+    - ホットスナック
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍食品売り場で扱うことがある。
+    - 一般的なスーパーでは入手しにくいため輸入系店舗を当たるとよい。
+zh-CN:
+  name: 翻角派，肉与奶酪馅，番茄底酱汁，低脂，冷冻
+  aliases:
+    - 冷冻肉酪派
+    - 冷冻馅饼
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或会员制商店的冷冻食品区找到。
+    - 普通超市少见，建议到进口食品渠道选购。

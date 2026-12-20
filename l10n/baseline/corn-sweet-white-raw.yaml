@@ -1,0 +1,39 @@
+fdc_id: 168538
+slug: corn-sweet-white-raw
+description: Corn, sweet, white, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - white sweet corn
+    - sweet corn
+    - white corn
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for it at the produce section, especially in summer months.
+    - Yellow sweet corn is far more common; white varieties may be seasonal or
+      regional.
+ja-JP:
+  name: とうもろこし、スイート、白、生
+  aliases:
+    - 白いとうもろこし
+    - ホワイトコーン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 夏季を中心に青果コーナーで販売されます。
+    - 白いスイートコーンは黄色いものより流通量が少なく、見つけにくい場合があります。
+zh-CN:
+  name: 玉米，甜，白色，生
+  aliases:
+    - 白糯玉米
+    - 白甜玉米
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 蔬菜区可购买，主要在夏季上市。
+    - 白色甜玉米较黄色甜玉米少见，部分超市可能仅售黄玉米。

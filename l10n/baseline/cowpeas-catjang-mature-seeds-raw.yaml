@@ -1,0 +1,40 @@
+fdc_id: 175208
+slug: cowpeas-catjang-mature-seeds-raw
+description: Cowpeas, catjang, mature seeds, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - catjang beans
+    - cowpeas
+    - black-eyed peas
+  errand:
+    store: specialty
+    section: dry_goods
+  notes:
+    - Catjang is a small, compact variety of cowpea; look for it at Indian or
+      African grocery stores in the dried legumes section.
+    - Regular black-eyed peas or other cowpea varieties are a widely available
+      substitute at most supermarkets.
+ja-JP:
+  name: ササゲ・キャットジャン種、完熟豆、乾燥（生）
+  aliases:
+    - ささげ豆
+    - キャットジャン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - インド食材店やアフリカ系食材店の乾燥豆コーナーで見つかることがあります。
+    - 一般的なささげ豆や黒目豆（ブラックアイドピー）で代用できます。
+zh-CN:
+  name: 豇豆（猫眼豆品种），成熟干豆，生
+  aliases:
+    - 猫眼豆
+    - 饭豇豆
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 此品种较少见，可在印度或非洲食品专卖店找到。
+    - 普通豇豆或黑眼豆可作为替代品，在大型超市干货区有售。

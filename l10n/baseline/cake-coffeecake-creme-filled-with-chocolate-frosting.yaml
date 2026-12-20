@@ -1,0 +1,40 @@
+fdc_id: 174936
+slug: cake-coffeecake-creme-filled-with-chocolate-frosting
+description: Cake, coffeecake, creme-filled with chocolate frosting
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cream-filled coffee cake
+    - creme-filled coffee cake with chocolate frosting
+    - filled coffee cake
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Found in the snack cake or bakery aisle; often sold individually wrapped
+      or in multipack boxes.
+    - Similar to cream-filled snack cakes with chocolate coating found near
+      checkout or in the snack section.
+ja-JP:
+  name: ケーキ、コーヒーケーキ、クリーム入りチョコレートフロスティング
+  aliases:
+    - クリーム入りコーヒーケーキ
+    - チョコがけクリームケーキ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカンスナックケーキに相当する商品で、輸入食品店やコストコなどで見つかることがあります。
+    - 国内では類似品としてチョコがけシュークリームやロールケーキが代用になることもあります。
+zh-CN:
+  name: 蛋糕，咖啡蛋糕，奶油夹心配巧克力糖霜
+  aliases:
+    - 奶油夹心咖啡蛋糕
+    - 巧克力糖霜夹心蛋糕
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 在大型超市的烘焙区或零食区可以找到类似的奶油夹心蛋糕。
+    - 也可在进口超市或山姆会员店找到类似的美式夹心蛋糕。

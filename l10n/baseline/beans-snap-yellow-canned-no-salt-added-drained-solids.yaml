@@ -1,0 +1,40 @@
+fdc_id: 169375
+slug: beans-snap-yellow-canned-no-salt-added-drained-solids
+description: Beans, snap, yellow, canned, no salt added, drained solids
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned yellow wax beans
+    - no-salt-added wax beans
+    - yellow string beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for these in the canned vegetable aisle alongside green beans; the
+      no-salt-added variety may be on a dedicated low-sodium shelf.
+    - Canned green snap beans are a straightforward substitute if yellow wax
+      beans are unavailable.
+ja-JP:
+  name: インゲン豆、さやいんげん、黄色、缶詰、食塩無添加、固形分のみ
+  aliases:
+    - ワックスビーンズ缶詰
+    - 黄色さやいんげん缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで見つかることが多いです。
+    - 代替品として国産の缶詰さやいんげん（グリーン）が一般的なスーパーで入手可能です。
+zh-CN:
+  name: 菜豆，嫩荚，黄色，罐装，无盐，固体部分（沥干）
+  aliases:
+    - 黄色四季豆罐头
+    - 蜡豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 可用普通绿色四季豆罐头代替。

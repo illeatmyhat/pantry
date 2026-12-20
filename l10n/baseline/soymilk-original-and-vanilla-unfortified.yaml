@@ -1,0 +1,40 @@
+fdc_id: 172446
+slug: soymilk-original-and-vanilla-unfortified
+description: Soymilk, original and vanilla, unfortified
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - soy milk
+    - soymilk
+    - soy beverage
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated dairy aisle alongside other plant-based milks,
+      or shelf-stable versions in the natural foods or beverage aisle.
+    - Unfortified versions may be harder to find than fortified; check natural
+      foods stores if your supermarket only carries fortified varieties.
+ja-JP:
+  name: 豆乳、オリジナル・バニラ風味、無添加（栄養強化なし）
+  aliases:
+    - 豆乳
+    - 無調整豆乳
+    - バニラ豆乳
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - スーパーの豆乳・大豆製品コーナーで購入できます。栄養強化なしのタイプは成分無調整豆乳に近いですが、バニラ風味は調製豆乳として販売されていることが多いです。
+zh-CN:
+  name: 豆浆，原味及香草味，未强化
+  aliases:
+    - 豆浆
+    - 原味豆浆
+    - 香草豆浆
+  errand:
+    store: primary
+    section: soy_products
+  notes:
+    - 大型超市豆制品区或饮料区均有售，盒装常温豆浆较为普遍。未添加营养强化剂的版本与普通豆浆差别不大，可在有机食品区或进口超市找到。

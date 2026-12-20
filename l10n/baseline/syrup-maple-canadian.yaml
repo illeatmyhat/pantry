@@ -1,0 +1,39 @@
+fdc_id: 170276
+slug: syrup-maple-canadian
+description: Syrup, maple, Canadian
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - maple syrup
+    - Canadian maple syrup
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the pancake/syrup aisle alongside honey and other syrups.
+    - Canadian-origin maple syrup is widely available; look for 100% pure maple
+      syrup labels.
+ja-JP:
+  name: シロップ、メープル、カナダ産
+  aliases:
+    - メープルシロップ
+    - カナダ産メープルシロップ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのシロップ・ジャム売り場に置かれていることが多い。
+    - カナダ産の純粋メープルシロップは輸入食品コーナーでも見つかる。
+zh-CN:
+  name: 枫糖浆，加拿大产
+  aliases:
+    - 枫糖浆
+    - 枫树糖浆
+    - 加拿大枫糖浆
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常陈列于超市调味品区或进口食品区。
+    - 建议选购标注

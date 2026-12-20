@@ -1,0 +1,35 @@
+fdc_id: 172004
+slug: fish-trout-mixed-species-cooked-dry-heat
+description: Fish, trout, mixed species, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - trout
+    - trout fillet
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold fresh or frozen at the seafood counter.
+ja-JP:
+  name: 魚、マス（鱒）、混合種、調理済み、乾熱調理
+  aliases:
+    - マス
+    - トラウト
+    - ニジマス
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 鮮魚売り場で生または冷凍で販売されている。
+zh-CN:
+  name: 鱼，鳟鱼，混合品种，烹饪，干热法
+  aliases:
+    - 鳟鱼
+    - 虹鳟
+  errand:
+    store: primary
+    section: seafood
+  notes:
+    - 在水产区购买鲜鱼或冷冻鱼。

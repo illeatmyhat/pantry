@@ -1,0 +1,39 @@
+fdc_id: 167584
+slug: syrups-table-blends-pancake-with-butter
+description: Syrups, table blends, pancake, with butter
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - pancake syrup with butter
+    - butter-flavored pancake syrup
+    - table syrup with butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found near maple syrup and pancake mixes in the breakfast or condiments
+      aisle.
+    - This is a butter-flavored blended syrup, not pure maple syrup.
+ja-JP:
+  name: シロップ、テーブルブレンド、パンケーキ用、バター入り
+  aliases:
+    - パンケーキシロップ（バター風味）
+    - バター入りテーブルシロップ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 国内では純粋なメープルシロップが一般的で、代替品として使用できます。
+zh-CN:
+  name: 糖浆，餐桌调合型，煎饼用，含黄油
+  aliases:
+    - 黄油煎饼糖浆
+    - 黄油风味餐桌糖浆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买。
+    - 国内较难找到此类产品，可用枫糖浆加少量黄油代替。

@@ -1,0 +1,36 @@
+fdc_id: 171996
+slug: fish-monkfish-cooked-dry-heat
+description: Fish, monkfish, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - monkfish
+    - monkfish fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look at the fresh fish counter; monkfish is not always stocked, so a good
+      fishmonger or seafood market is your best bet.
+ja-JP:
+  name: 魚、アンコウ、調理済み、乾熱
+  aliases:
+    - あんこう
+    - アンコウ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 鮮魚売り場で扱うが、冬が旬で通年は出回りにくい。専門の鮮魚店が確実。
+zh-CN:
+  name: 鱼，安康鱼，烹制，干热法
+  aliases:
+    - 安康鱼
+    - 琵琶鱼
+    - 蛤蟆鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 在水产柜台或海鲜市场购买，普通超市不一定有现货。

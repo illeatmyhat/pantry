@@ -1,0 +1,35 @@
+fdc_id: 168588
+slug: nuts-almond-butter-plain-without-salt-added
+description: Nuts, almond butter, plain, without salt added
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - almond butter
+    - unsalted almond butter
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it near peanut butter in the nut butters aisle. Look for jars labeled
+      'no salt added' or 'unsalted'.
+ja-JP:
+  name: ナッツ、アーモンドバター、プレーン、食塩不使用
+  aliases:
+    - アーモンドバター
+    - 無塩アーモンドバター
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - ジャムやピーナッツバターの近くに置かれていることが多いです。「食塩不使用」と表示されたものを選んでください。
+zh-CN:
+  name: 坚果，杏仁酱，原味，不加盐
+  aliases:
+    - 杏仁酱
+    - 无盐杏仁酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常与花生酱摆放在同一货架区域。购买时注意选择标注'不含盐'或'无盐'的产品。

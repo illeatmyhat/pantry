@@ -1,0 +1,37 @@
+fdc_id: 170414
+slug: onion-rings-breaded-par-fried-frozen-unprepared
+description: Onion rings, breaded, par fried, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen onion rings
+    - breaded onion rings
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen appetizers or frozen sides aisle of most supermarkets.
+    - Prepare by baking or air frying for best crispiness.
+ja-JP:
+  name: オニオンリング、衣付き、半揚げ済み、冷凍、未調理
+  aliases:
+    - 冷凍オニオンリング
+    - フライドオニオンリング
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで見つかります。
+    - オーブンやエアフライヤーで調理すると仕上がりがカリッとします。
+zh-CN:
+  name: 洋葱圈，裹粉，半炸，冷冻，未烹制
+  aliases:
+    - 冷冻洋葱圈
+    - 裹粉洋葱圈
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可找到。
+    - 可用烤箱或空气炸锅加热，口感更酥脆。

@@ -1,0 +1,36 @@
+fdc_id: 171378
+slug: babyfood-dessert-tropical-fruit-junior
+description: Babyfood, dessert, tropical fruit, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - tropical fruit baby food
+    - junior tropical fruit dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle with jarred and pouch purees.
+ja-JP:
+  name: ベビーフード、デザート、トロピカルフルーツ、ジュニア
+  aliases:
+    - 離乳食 トロピカルフルーツ
+    - ベビーフード フルーツ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 果物系の市販離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品，甜点，热带水果，较大婴儿（junior）
+  aliases:
+    - 热带水果泥
+    - 婴儿水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可找到。
+    - 可用其他瓶装或袋装水果泥替代。

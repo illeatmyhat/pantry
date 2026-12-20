@@ -1,0 +1,40 @@
+fdc_id: 171177
+slug: soup-ramen-noodle-any-flavor-dry
+description: Soup, ramen noodle, any flavor, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - instant ramen
+    - ramen noodle packet
+    - ramen soup mix
+  errand:
+    store: primary
+    section: international
+  notes:
+    - Found in the instant noodles or dry soup aisle of any supermarket.
+    - Sold in single-serve brick or cup form in a wide variety of flavors.
+ja-JP:
+  name: スープ、ラーメン（インスタント）、フレーバー問わず、乾燥
+  aliases:
+    - インスタントラーメン
+    - 袋麺
+    - 即席ラーメン
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - スーパーの即席麺コーナーで幅広いフレーバーが揃っています。
+    - 袋麺・カップ麺など様々なタイプがあります。
+zh-CN:
+  name: 汤，拉面（方便面），任意口味，干燥（未冲泡）
+  aliases:
+    - 方便面
+    - 速食拉面
+    - 袋装泡面
+  errand:
+    store: primary
+    section: instant
+  notes:
+    - 各大超市均有销售，通常陈列于方便食品或方便面货架。
+    - 口味多样，袋装和杯装均有。

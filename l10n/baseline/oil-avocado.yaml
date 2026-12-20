@@ -1,0 +1,34 @@
+fdc_id: 173573
+slug: oil-avocado
+description: Oil, avocado
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - avocado oil
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the cooking oils aisle alongside olive and vegetable oils.
+    - Works as a neutral high-heat substitute for other refined cooking oils.
+ja-JP:
+  name: 油、アボカド
+  aliases:
+    - アボカドオイル
+    - アボカド油
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの食用油売り場でオリーブオイルなどと並んで販売されています。
+zh-CN:
+  name: 油，牛油果
+  aliases:
+    - 牛油果油
+    - 鳄梨油
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市食用油区可以找到，通常与橄榄油摆放在一起。

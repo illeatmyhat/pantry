@@ -1,0 +1,34 @@
+fdc_id: 174663
+slug: cereals-ready-to-eat-post-honey-bunches-of-oats-pecan-bunches
+description: Cereals ready-to-eat, POST, HONEY BUNCHES OF OATS, pecan bunches
+category: Breakfast Cereals
+brand: POST
+en-US:
+  aliases:
+    - Honey Bunches of Oats with pecans
+    - pecan cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられるタイプ）、ポスト、ハニーバンチズ・オブ・オーツ、ピーカン入り
+  aliases:
+    - コーンフレーク（甘味タイプ）
+    - グラノーラ風シリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - アメリカ系の輸入食品で、輸入食品店や通販で入手しやすいです。
+zh-CN:
+  name: 即食谷物早餐，POST，蜂蜜燕麦脆，山核桃口味
+  aliases:
+    - 蜂蜜燕麦片
+    - 早餐麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 美国进口品牌，多在进口超市或跨境电商购买。

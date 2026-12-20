@@ -1,0 +1,40 @@
+fdc_id: 174222
+slug: mollusks-scallop-mixed-species-imitation-made-from-surimi
+description: Mollusks, scallop, mixed species, imitation, made from surimi
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - imitation scallops
+    - mock scallops
+    - surimi scallops
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Found in the seafood case or freezer; more common at Asian markets.
+    - Real bay scallops are a substitute if imitation isn't available.
+ja-JP:
+  name: 貝類、ホタテガイ、混合種、模造品、すり身製
+  aliases:
+    - ホタテ風かまぼこ
+    - カニカマ風ホタテ
+    - 練り製品のホタテ風
+  errand:
+    store: primary
+    section: pickles_surimi
+  notes:
+    - かまぼこ・練り製品の売り場にあります。
+    - 本物のホタテは鮮魚売り場で代用できます。
+zh-CN:
+  name: 软体动物、扇贝、混合品种、仿制品、鱼糜制成
+  aliases:
+    - 仿扇贝
+    - 鱼糜扇贝
+    - 素扇贝丁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 多在冷冻区或火锅食材区出售。
+    - 可用真扇贝或蟹棒替代。

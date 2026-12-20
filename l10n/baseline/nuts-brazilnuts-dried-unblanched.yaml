@@ -1,0 +1,40 @@
+fdc_id: 170569
+slug: nuts-brazilnuts-dried-unblanched
+description: Nuts, brazilnuts, dried, unblanched
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - Brazil nuts
+    - dried Brazil nuts
+    - brazilnuts
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found in the snack nut aisle or bulk bins; also common in mixed
+      nut assortments.
+    - If your store doesn't carry them loose, check the baking aisle near other
+      shelled nuts.
+ja-JP:
+  name: ナッツ、ブラジルナッツ、乾燥、皮付き
+  aliases:
+    - ブラジルナッツ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 製菓材料コーナーやナッツ・ドライフルーツ売り場で見つかることが多いです。
+    - 取り扱いが少ない場合は輸入食品店やオンラインでの購入も検討してください。
+zh-CN:
+  name: 坚果，巴西坚果，干燥，未去皮
+  aliases:
+    - 巴西坚果
+    - 巴西栗
+    - 鲍鱼果
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 通常在超市坚果零食区或散装干货区可以找到。
+    - 部分超市可能库存有限，也可在进口食品店或电商平台购买。

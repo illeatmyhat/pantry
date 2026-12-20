@@ -1,0 +1,40 @@
+fdc_id: 170044
+slug: potatoes-hash-brown-frozen-plain-prepared-pan-fried-in-canola-oil
+description: Potatoes, hash brown, frozen, plain, prepared, pan fried in canola oil
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - hash browns
+    - frozen hash browns
+    - shredded hash browns
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find plain shredded or patty-style hash browns in the frozen potato
+      section of any supermarket.
+    - Cook from frozen in a skillet with oil for best results.
+ja-JP:
+  name: ポテト、ハッシュブラウン、冷凍、プレーン、調理済み、キャノーラ油でフライパン揚げ
+  aliases:
+    - ハッシュブラウン
+    - 冷凍ハッシュポテト
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーのフライドポテト・ハッシュブラウン売り場で見つかります。
+    - プレーンタイプはスーパーで広く販売されています。
+zh-CN:
+  name: 土豆，哈希布朗（薯饼），冷冻，原味，烹制，用菜籽油煎制
+  aliases:
+    - 哈希布朗
+    - 冻薯饼
+    - 土豆饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区的速冻薯制品货架上可以找到。
+    - 也可用普通食用油代替菜籽油煎制。

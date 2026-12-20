@@ -1,0 +1,36 @@
+fdc_id: 172995
+slug: cereals-ready-to-eat-malt-o-meal-honey-graham-squares
+description: Cereals ready-to-eat, MALT-O-MEAL, HONEY GRAHAM SQUARES
+category: Breakfast Cereals
+brand: Malt-O-Meal
+en-US:
+  aliases:
+    - honey graham cereal
+    - graham squares cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle, often in bagged value packs.
+ja-JP:
+  name: シリアル（そのまま食べられる）、MALT-O-MEAL、ハニーグラハムスクエア
+  aliases:
+    - グラハムシリアル
+    - ハニーグラハムシリアル
+  errand:
+    store: online
+    section: jam_cereal
+  notes:
+    - この銘柄は輸入食品店やオンラインで入手することが多い。
+    - 一般的な市販シリアルで代用できる。
+zh-CN:
+  name: 即食谷物早餐，MALT-O-MEAL，蜂蜜全麦方块
+  aliases:
+    - 蜂蜜全麦谷物圈
+    - 即食麦片
+  errand:
+    store: online
+    section: international
+  notes:
+    - 该品牌多见于进口超市或跨境电商。
+    - 可用普通即食麦片替代。

@@ -1,0 +1,39 @@
+fdc_id: 173737
+slug: beans-cranberry-roman-mature-seeds-canned
+description: Beans, cranberry (roman), mature seeds, canned
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - roman beans
+    - cranberry beans
+    - borlotti beans
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look for canned cranberry or borlotti beans in the canned goods aisle near
+      other canned legumes.
+    - Canned pinto or cannellini beans are close substitutes if unavailable.
+ja-JP:
+  name: インゲン豆（クランベリー／ローマン）、完熟種、缶詰
+  aliases:
+    - ボルロッティ豆缶詰
+    - クランベリービーンズ缶詰
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 代替品として花豆や白いんげん豆の缶詰が使えます。
+zh-CN:
+  name: 蔓越莓豆（罗曼豆），成熟种子，罐装
+  aliases:
+    - 波罗蒂豆罐头
+    - 蔓越莓豆罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或网购平台可以找到。
+    - 可用红腰豆罐头或花豆罐头代替。

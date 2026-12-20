@@ -1,0 +1,39 @@
+fdc_id: 167645
+slug: fish-salmon-red-sockeye-canned-smoked-alaska-native
+description: Fish, salmon, red, (sockeye), canned, smoked (Alaska Native)
+category: American Indian/Alaska Native Foods
+brand: null
+en-US:
+  aliases:
+    - canned smoked sockeye salmon
+    - smoked red salmon
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - Look for canned smoked salmon in gourmet grocers or order online; ordinary
+      supermarkets may stock canned salmon but rarely the smoked Alaska Native
+      style.
+    - Plain canned salmon or vacuum-packed smoked salmon are common substitutes.
+ja-JP:
+  name: 魚、サケ、ベニザケ（紅鮭）、缶詰、スモーク（アラスカ先住民）
+  aliases:
+    - 紅鮭の燻製缶詰
+    - スモークサーモン缶
+  errand:
+    store: online
+    section: canned
+  notes:
+    - スモークサーモンの缶詰は輸入食品店やオンラインで入手しやすい。
+    - 普通のサケ缶やスモークサーモンのパックで代用できる。
+zh-CN:
+  name: 鱼、鲑鱼、红鲑（红大马哈鱼）、罐头、烟熏（阿拉斯加原住民）
+  aliases:
+    - 烟熏红鲑鱼罐头
+    - 烟熏三文鱼罐头
+  errand:
+    store: online
+    section: canned
+  notes:
+    - 烟熏三文鱼罐头多需在进口超市或电商购买。
+    - 可用普通三文鱼罐头或真空包装烟熏三文鱼替代。

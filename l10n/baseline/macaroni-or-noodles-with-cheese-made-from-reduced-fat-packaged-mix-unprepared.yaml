@@ -1,0 +1,37 @@
+fdc_id: 169774
+slug: macaroni-or-noodles-with-cheese-made-from-reduced-fat-packaged-mix-unprepared
+description: Macaroni or noodles with cheese, made from reduced fat packaged mix, unprepared
+category: Meals, Entrees, and Side Dishes
+brand: null
+en-US:
+  aliases:
+    - mac and cheese mix
+    - reduced fat macaroni and cheese box
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found on the boxed pasta/dinner-kit shelf alongside regular mac and cheese
+      mixes.
+ja-JP:
+  name: マカロニまたはヌードルのチーズ和え、低脂肪パッケージミックスから調理、未調理
+  aliases:
+    - マカロニ＆チーズの素
+    - マカロニチーズミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店や大型スーパーの輸入食品コーナーで扱われることが多い。
+    - 通常版のマカロニ＆チーズの素で代用できる。
+zh-CN:
+  name: 通心粉或面条配奶酪，用低脂袋装料包制作，未制备
+  aliases:
+    - 奶酪通心粉料包
+    - 芝士通心粉拌料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 多在进口超市或大型超市的进口食品区可找到。
+    - 可用普通版芝士通心粉料包替代。

@@ -1,0 +1,40 @@
+fdc_id: 168874
+slug: quinoa-uncooked
+description: Quinoa, uncooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - quinoa
+    - raw quinoa
+    - dry quinoa
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the grain or natural foods aisle; also available in bulk bins at
+      many stores.
+    - White, red, and tri-color varieties are widely available; rinse before
+      cooking to remove bitterness.
+ja-JP:
+  name: キヌア、未調理
+  aliases:
+    - キヌア
+    - 生キヌア
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーの自然食品コーナーや輸入食品コーナーで見つかることが多いです。
+    - 調理前にしっかり水洗いすることで、苦味を取り除けます。
+zh-CN:
+  name: 藜麦，未煮熟
+  aliases:
+    - 藜麦
+    - 生藜麦
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或进口食品区可以找到，大型商超通常有售。
+    - 烹饪前需充分淘洗，以去除表面皂苷的苦涩味。

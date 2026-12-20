@@ -1,0 +1,35 @@
+fdc_id: 172255
+slug: babyfood-tropical-fruit-medley
+description: Babyfood, tropical fruit medley
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - tropical fruit baby food
+    - baby food fruit medley
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle, often in pouches or jars.
+ja-JP:
+  name: ベビーフード、トロピカルフルーツミックス
+  aliases:
+    - ベビーフード フルーツ
+    - 果物の離乳食
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 果物のピューレやパウチタイプが一般的です。
+zh-CN:
+  name: 婴儿食品，热带水果什锦
+  aliases:
+    - 婴儿水果泥
+    - 宝宝辅食水果
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架查找，多为果泥或袋装。

@@ -1,0 +1,40 @@
+fdc_id: 169230
+slug: garlic-raw
+description: Garlic, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - garlic
+    - fresh garlic
+    - garlic bulb
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section, sold as whole bulbs or pre-peeled cloves.
+    - Garlic powder or jarred minced garlic can substitute in a pinch.
+ja-JP:
+  name: ニンニク、生
+  aliases:
+    - にんにく
+    - 大蒜
+    - ガーリック
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで一年中購入できます。
+    - チューブ入りおろしにんにくで代用することもできます。
+zh-CN:
+  name: 大蒜，生
+  aliases:
+    - 大蒜
+    - 蒜头
+    - 鲜蒜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区常年有售，整头或散瓣均可购买。
+    - 也可用瓶装蒜蓉或蒜粉代替。

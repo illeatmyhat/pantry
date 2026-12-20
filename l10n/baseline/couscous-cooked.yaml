@@ -1,0 +1,38 @@
+fdc_id: 169700
+slug: couscous-cooked
+description: Couscous, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - couscous
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Sold dry; just add boiling water or broth to prepare. Look in the pasta or
+      grain aisle.
+    - Plain dry couscous is widely available; pearl (Israeli) couscous is also
+      common in most supermarkets.
+ja-JP:
+  name: クスクス、調理済み
+  aliases:
+    - クスクス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店や大型スーパーの輸入食品コーナーで乾燥クスクスが見つかります。
+    - 代替品としてパスタや米が使えます。
+zh-CN:
+  name: 库斯库斯（蒸粗麦粉），熟
+  aliases:
+    - 古斯古斯
+    - 北非小米
+    - 蒸粗麦粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较少见，可在进口超市或跨境电商购买干制库斯库斯。
+    - 烹饪时只需加入热水或热汤焖泡即可。

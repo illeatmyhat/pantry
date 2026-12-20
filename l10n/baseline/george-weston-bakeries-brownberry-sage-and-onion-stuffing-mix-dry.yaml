@@ -1,0 +1,40 @@
+fdc_id: 173254
+slug: george-weston-bakeries-brownberry-sage-and-onion-stuffing-mix-dry
+description: George Weston Bakeries, Brownberry Sage and Onion Stuffing Mix, dry
+category: Baked Products
+brand: Brownberry
+en-US:
+  aliases:
+    - Brownberry stuffing mix
+    - sage and onion stuffing mix
+    - herb stuffing mix
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Usually shelved near bread or in the stuffing/dressing aisle alongside
+      other boxed stuffing mixes.
+    - Most large grocery chains carry this seasonally; availability increases
+      around Thanksgiving.
+ja-JP:
+  name: ジョージ・ウェストン・ベーカリーズ、ブラウンベリー セージ＆オニオン スタッフィングミックス、乾燥
+  aliases:
+    - スタッフィングミックス
+    - 詰め物用パンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - アメリカ系輸入食材店やオンラインショップで入手可能です。
+    - 代替品として、食パンを乾燥させてセージや玉ねぎで味付けする手作りスタッフィングが一般的です。
+zh-CN:
+  name: 乔治·韦斯顿烘焙，布朗贝里鼠尾草洋葱填料混合粉，干燥
+  aliases:
+    - 火鸡填料粉
+    - 鼠尾草洋葱填馅料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台购买，国内普通超市较难找到。
+    - 国内无直接替代品，可用白面包片烤干后加鼠尾草和洋葱自制。

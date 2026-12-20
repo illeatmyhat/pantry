@@ -1,0 +1,40 @@
+fdc_id: 169131
+slug: plantains-yellow-baked
+description: Plantains, yellow, baked
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - baked plantains
+    - ripe plantains
+    - sweet plantains
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for yellow or black-skinned plantains in the produce section; bake at
+      home.
+    - Ripe (yellow to black) plantains are sweeter and softer than green ones.
+ja-JP:
+  name: プランテーン、黄色、焼き
+  aliases:
+    - プラントゥーン
+    - バナナプランテーン
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 輸入食材店やアジア系スーパーの青果コーナーで黄色いプランテーンを探してください。
+    - 熟した黄色〜黒色のものが甘みが強く、焼きプランテーンに適しています。
+zh-CN:
+  name: 大蕉，黄色，烘烤
+  aliases:
+    - 烤大蕉
+    - 熟大蕉
+    - 芭蕉
+  errand:
+    store: specialty
+    section: fruits
+  notes:
+    - 大蕉在普通超市较少见，可在进口超市或东南亚食品店的水果区找到黄皮大蕉。
+    - 黄色至黑色外皮的大蕉甜度更高，适合烘烤食用。

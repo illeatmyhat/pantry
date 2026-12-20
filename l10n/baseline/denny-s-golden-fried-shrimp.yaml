@@ -1,0 +1,25 @@
+fdc_id: 168077
+slug: denny-s-golden-fried-shrimp
+description: DENNY'S, golden fried shrimp
+category: Restaurant Foods
+brand: DENNY'S
+en-US:
+  aliases:
+    - golden fried shrimp
+  errand: null
+  notes:
+    - This is a Denny's restaurant menu item; order it at the restaurant.
+ja-JP:
+  name: デニーズ、黄金色のフライドシュリンプ（エビフライ）
+  aliases:
+    - エビフライ
+  errand: null
+  notes:
+    - デニーズのレストランメニュー品です。
+zh-CN:
+  name: 丹尼斯（DENNY'S），金黄炸虾
+  aliases:
+    - 炸虾
+  errand: null
+  notes:
+    - 这是丹尼斯餐厅的菜单食品。

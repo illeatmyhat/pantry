@@ -1,0 +1,26 @@
+fdc_id: 170692
+slug: fast-foods-cheeseburger-single-regular-patty-with-condiments-and-vegetables
+description: Fast foods, cheeseburger; single, regular patty, with condiments and vegetables
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - cheeseburger
+  errand: null
+  notes:
+    - This is a fast-food menu item, not a retail product.
+ja-JP:
+  name: ファストフード、チーズバーガー、シングル、レギュラーパティ、調味料と野菜入り
+  aliases:
+    - チーズバーガー
+  errand: null
+  notes:
+    - ファストフード店のメニュー品であり、小売販売されていません。
+zh-CN:
+  name: 快餐、芝士汉堡、单层、普通肉饼、含调味料和蔬菜
+  aliases:
+    - 芝士汉堡
+    - 起司汉堡
+  errand: null
+  notes:
+    - 这是快餐店的菜单食品，零售店不出售。

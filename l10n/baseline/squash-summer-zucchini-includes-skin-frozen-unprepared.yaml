@@ -1,0 +1,38 @@
+fdc_id: 168469
+slug: squash-summer-zucchini-includes-skin-frozen-unprepared
+description: Squash, summer, zucchini, includes skin, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen zucchini
+    - zucchini squash frozen
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, often sold as sliced or diced
+      zucchini.
+    - Fresh zucchini is widely available in the produce section if you prefer an
+      unprocessed option.
+ja-JP:
+  name: ズッキーニ（皮つき）、冷凍、未調理
+  aliases:
+    - 冷凍ズッキーニ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで見つかります。
+    - 生のズッキーニは青果コーナーでも手に入ります。
+zh-CN:
+  name: 夏南瓜（西葫芦，带皮，冷冻，未烹制）
+  aliases:
+    - 冷冻西葫芦
+    - 冷冻角瓜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，通常为切片或切丁包装。
+    - 若买不到冷冻品，新鲜西葫芦在蔬菜区普遍有售。

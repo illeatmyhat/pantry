@@ -1,0 +1,35 @@
+fdc_id: 174130
+slug: beverages-coffee-instant-regular-prepared-with-water
+description: Beverages, coffee, instant, regular, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - instant coffee
+    - instant black coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the coffee aisle; just add hot water. Widely available in
+      single-serve packets or jars.
+ja-JP:
+  name: 飲料、コーヒー、インスタント、レギュラー、水で調製したもの
+  aliases:
+    - インスタントコーヒー
+    - 溶きコーヒー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのコーヒー・紅茶売り場でインスタントコーヒーの粉末や瓶入りが購入できます。
+zh-CN:
+  name: 饮料，咖啡，速溶，普通，用水冲泡
+  aliases:
+    - 速溶咖啡
+    - 即溶咖啡
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料或冲调饮品区可找到罐装或袋装速溶咖啡粉。

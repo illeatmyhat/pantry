@@ -1,0 +1,38 @@
+fdc_id: 174340
+slug: lamb-new-zealand-imported-fore-shank-separable-lean-only-raw
+description: Lamb, New Zealand, imported, fore-shank, separable lean only, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb shank
+    - lamb fore-shank
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Often available at butcher shops or the meat counter; New Zealand imported
+      lamb is common in well-stocked supermarkets.
+    - Ask the butcher to trim off fat for lean-only.
+ja-JP:
+  name: ラム肉、ニュージーランド産、輸入、すね肉(フォアシャンク)、赤身のみ、生
+  aliases:
+    - ラムシャンク
+    - 仔羊のすね肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入ラム肉は精肉店や輸入食材店、大型スーパーの精肉コーナーで扱われる。
+    - 脂身を除いた赤身は精肉店で調整してもらえる。
+zh-CN:
+  name: 羊肉，新西兰，进口，前小腿（前腱），仅瘦肉，生
+  aliases:
+    - 羊腱子
+    - 羊前腿小腿肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口羊肉常见于大型超市或进口食品超市的肉类柜台。
+    - 可请肉档师傅去除肥肉只留瘦肉部分。

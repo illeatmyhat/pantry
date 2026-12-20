@@ -1,0 +1,38 @@
+fdc_id: 174126
+slug: beverages-coffee-instant-regular-half-the-caffeine
+description: Beverages, coffee, instant, regular, half the caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - half-caf instant coffee
+    - half caffeinated instant coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for blends labeled 'half-caf' in the instant coffee aisle; less
+      common than full-strength or decaf but stocked by most major supermarkets.
+    - You can also make your own by mixing regular and decaf instant coffee 1:1.
+ja-JP:
+  name: 飲料、コーヒー、インスタント、レギュラー、カフェイン半減
+  aliases:
+    - ハーフカフェインインスタントコーヒー
+    - 低カフェインインスタントコーヒー
+  errand:
+    store: specialty
+    section: tea_coffee
+  notes:
+    - 日本ではハーフカフェインのインスタントコーヒーは一般スーパーではあまり見かけず、輸入食品店やオンラインショップでの取り扱いが主流です。
+    - 通常のインスタントコーヒーとデカフェインスタントコーヒーを1:1でブレンドすることで代用できます。
+zh-CN:
+  name: 饮料，咖啡，速溶，普通型，半因（含一半咖啡因）
+  aliases:
+    - 半因速溶咖啡
+    - 低咖啡因速溶咖啡
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 半因速溶咖啡在国内普通超市较难找到，建议在进口超市、山姆/Costco或跨境电商平台上购买。
+    - 也可将普通速溶咖啡与无因速溶咖啡按1:1混合自行调配。

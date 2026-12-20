@@ -1,0 +1,37 @@
+fdc_id: 172308
+slug: infant-formula-mead-johnson-enfamil-nutramigen-with-lgg-with-iron-powder-not-reconstituted-with-ara-and-dha
+description: Infant formula, MEAD JOHNSON, ENFAMIL, NUTRAMIGEN WITH LGG, with
+  iron, powder, not reconstituted, with ARA and DHA
+category: Baby Foods
+brand: Enfamil
+en-US:
+  aliases:
+    - Nutramigen with LGG
+    - hypoallergenic infant formula
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle with other infant formulas.
+    - This is a hypoallergenic, hydrolyzed formula; larger supermarkets and
+      pharmacies stock it.
+ja-JP:
+  name: 乳児用調製粉乳、ミードジョンソン、エンファミル、ニュートラミゲン LGG入り、鉄分強化、粉末、未調乳、ARAおよびDHA配合
+  aliases:
+    - 乳児用粉ミルク
+    - アレルギー対応ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - アレルギー対応の加水分解ミルクで、日本の店頭では入手しにくいため、通販や輸入店での購入が現実的です。
+zh-CN:
+  name: 婴儿配方奶粉，美赞臣，安婴儿，铂睿（NUTRAMIGEN 含 LGG），加铁，粉状，未冲调，添加 ARA 和 DHA
+  aliases:
+    - 美赞臣深度水解奶粉
+    - 低敏配方奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 深度水解低敏配方，常通过跨境电商或母婴专卖店购买。

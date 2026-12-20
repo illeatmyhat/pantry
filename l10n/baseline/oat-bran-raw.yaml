@@ -1,0 +1,41 @@
+fdc_id: 168872
+slug: oat-bran-raw
+description: Oat bran, raw
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - oat bran
+    - raw oat bran
+    - uncooked oat bran
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Usually found in the hot cereal or natural foods aisle alongside oatmeal
+      and other bran products.
+    - Also sold in bulk bins at natural food stores.
+ja-JP:
+  name: オートブラン（オーツ麦ふすま）、生
+  aliases:
+    - オートブラン
+    - オーツブラン
+    - 麦ふすま
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。国内大手スーパーでは見つかりにくい場合があります。
+    - オンラインショップでも購入可能です。
+zh-CN:
+  name: 燕麦麸，生
+  aliases:
+    - 燕麦麸皮
+    - 麦麸
+    - 燕麦皮
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 通常在超市的粮油区或健康食品区可以找到。
+    - 也可在网上超市购买，品类更丰富。

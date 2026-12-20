@@ -1,0 +1,37 @@
+fdc_id: 171099
+slug: chicken-canned-meat-only-with-broth
+description: Chicken, canned, meat only, with broth
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - canned chicken
+    - chicken in broth
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned meat aisle near canned tuna and other shelf-stable
+      proteins.
+ja-JP:
+  name: 鶏肉、缶詰、肉のみ、ブロス入り
+  aliases:
+    - チキン缶
+    - 鶏肉の缶詰
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 日本の一般スーパーでは扱いが少なく、輸入食品店やネット通販で見つかりやすい。
+    - ツナ缶やサラダチキンで代用できる。
+zh-CN:
+  name: 鸡肉，罐装，仅肉，含肉汤
+  aliases:
+    - 鸡肉罐头
+    - 午餐鸡肉罐头
+  errand:
+    store: specialty
+    section: canned
+  notes:
+    - 普通超市少见，可在进口超市或网购平台购买。
+    - 可用金枪鱼罐头或即食鸡胸肉替代。

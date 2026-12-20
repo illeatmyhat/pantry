@@ -1,0 +1,34 @@
+fdc_id: 170780
+slug: school-lunch-pizza-pepperoni-topping-thin-crust-whole-grain-frozen-cooked
+description: School Lunch, pizza, pepperoni topping, thin crust, whole grain, frozen, cooked
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - pepperoni pizza
+    - thin crust pizza
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look in the frozen pizza aisle; whole grain crust versions are common.
+ja-JP:
+  name: 給食用ピザ、ペパロニトッピング、薄焼きクラスト、全粒粉、冷凍、調理済み
+  aliases:
+    - 冷凍ピザ
+    - ペパロニピザ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品コーナーで探してください。全粒粉生地のものは輸入食品店の方が見つかりやすい場合があります。
+zh-CN:
+  name: 校餐披萨，意大利香肠浇头，薄底，全谷物，冷冻，已烹制
+  aliases:
+    - 冷冻披萨
+    - 意大利香肠披萨
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区可找到；全谷物饼底款式多见于进口超市。

@@ -1,0 +1,39 @@
+fdc_id: 173472
+slug: horseradish-prepared
+description: Horseradish, prepared
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - prepared horseradish
+    - horseradish sauce
+    - jarred horseradish
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle, often near mustard and pickles.
+    - Creamy horseradish sauce is a common substitute if a milder flavor is
+      acceptable.
+ja-JP:
+  name: ホースラディッシュ、調製品
+  aliases:
+    - 西洋わさび（瓶詰め）
+    - ホースラディッシュソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下の輸入調味料コーナーで見つかることがあります。
+    - チューブ入りの練りわさびは風味が異なりますが、代用品として使われることもあります。
+zh-CN:
+  name: 辣根，调制品
+  aliases:
+    - 辣根酱
+    - 山葵酱（辣根）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或会员店的进口调味品区找到。
+    - 国内普通超市较少见，可考虑跨境电商购买。

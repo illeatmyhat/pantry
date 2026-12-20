@@ -1,0 +1,41 @@
+fdc_id: 170436
+slug: potatoes-french-fried-crinkle-or-regular-cut-salt-added-in-processing-frozen-as-purchased
+description: Potatoes, french fried, crinkle or regular cut, salt added in
+  processing, frozen, as purchased
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - frozen fries
+    - crinkle-cut fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside tater tots and hash browns.
+    - Both regular and crinkle-cut varieties are widely available at any
+      supermarket.
+ja-JP:
+  name: ポテト、フライドポテト、波形カットまたはレギュラーカット、加工時に食塩添加、冷凍、購入時の状態
+  aliases:
+    - 冷凍フライドポテト
+    - 冷凍ポテト
+    - フレンチフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで販売されています。
+    - 波形カット・レギュラーカットともに一般的なスーパーで入手可能です。
+zh-CN:
+  name: 土豆，炸薯条，波纹切或普通切，加工时加盐，冷冻，购买时状态
+  aliases:
+    - 冷冻薯条
+    - 冷冻炸薯条
+    - 速冻薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到，通常与其他冷冻蔬菜或冷冻半成品摆放在一起。

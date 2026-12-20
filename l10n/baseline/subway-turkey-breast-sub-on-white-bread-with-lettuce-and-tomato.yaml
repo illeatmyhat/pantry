@@ -1,0 +1,28 @@
+fdc_id: 170711
+slug: subway-turkey-breast-sub-on-white-bread-with-lettuce-and-tomato
+description: SUBWAY, turkey breast sub on white bread with lettuce and tomato
+category: Fast Foods
+brand: SUBWAY
+en-US:
+  aliases:
+    - turkey sub
+    - turkey sandwich
+  errand: null
+  notes:
+    - This is a Subway restaurant menu item, not a grocery product.
+ja-JP:
+  name: サブウェイ、ターキーブレストサブ、白パン、レタス・トマト入り
+  aliases:
+    - ターキーサンド
+    - サブウェイのサンドイッチ
+  errand: null
+  notes:
+    - サブウェイ店舗のメニュー商品で、店頭で購入する食品ではありません。
+zh-CN:
+  name: 赛百味，白面包火鸡胸肉三明治，配生菜和番茄
+  aliases:
+    - 火鸡三明治
+    - 赛百味三明治
+  errand: null
+  notes:
+    - 这是赛百味餐厅的菜单食品，并非超市零售商品。

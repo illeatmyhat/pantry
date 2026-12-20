@@ -1,0 +1,41 @@
+fdc_id: 174118
+slug: beverages-chocolate-syrup-prepared-with-whole-milk
+description: Beverages, chocolate syrup, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - chocolate milk
+    - chocolate syrup milk
+    - homemade chocolate milk
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - This is a prepared drink made by mixing chocolate syrup into whole milk —
+      buy whole milk in the dairy aisle and chocolate syrup in the condiments or
+      baking aisle.
+    - Ready-made chocolate milk is also available pre-packaged in the dairy
+      section if you prefer a convenience option.
+ja-JP:
+  name: 飲料、チョコレートシロップ、全乳で調製したもの
+  aliases:
+    - チョコレートミルク
+    - ミルクセーキ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 牛乳売り場で全乳を、製菓・シロップコーナーでチョコレートシロップを購入して混ぜて作ります。
+    - 市販のチョコレートミルク（乳飲料）でも代用できます。
+zh-CN:
+  name: 饮料，巧克力糖浆，与全脂牛奶调制
+  aliases:
+    - 巧克力牛奶
+    - 巧克力奶
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 可在超市乳品区购买全脂牛奶，在调味品或烘焙区购买巧克力酱自行调制。
+    - 也可直接购买超市乳品区现成的巧克力牛奶饮品代替。

@@ -1,0 +1,33 @@
+fdc_id: 174782
+slug: formulated-bar-mars-snackfood-us-cocoavia-chocolate-almond-snack-bar
+description: Formulated bar, MARS SNACKFOOD US, COCOAVIA, Chocolate Almond Snack Bar
+category: Snacks
+brand: CocoaVia
+en-US:
+  aliases:
+    - chocolate almond snack bar
+    - CocoaVia bar
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - This is a discontinued specialty cocoa-flavanol snack bar; if unavailable,
+      any chocolate almond cereal/protein bar is a substitute.
+ja-JP:
+  name: 加工バー、MARS SNACKFOOD US、COCOAVIA、チョコレートアーモンド・スナックバー
+  aliases:
+    - チョコレートアーモンドバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 米国の専門的なカカオフラバノール入りスナックバーで、日本では通常輸入・通販でのみ入手。
+zh-CN:
+  name: 配方棒、MARS SNACKFOOD US、COCOAVIA、巧克力杏仁零食棒
+  aliases:
+    - 巧克力杏仁能量棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 这是美国的可可黄烷醇零食棒，国内一般需通过跨境电商购买；可用普通巧克力杏仁谷物棒替代。

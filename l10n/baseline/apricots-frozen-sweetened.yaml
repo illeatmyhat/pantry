@@ -1,0 +1,38 @@
+fdc_id: 171703
+slug: apricots-frozen-sweetened
+description: Apricots, frozen, sweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen apricots
+    - sweetened frozen apricots
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen fruit section; less common than fresh or canned
+      apricots and may require a larger supermarket.
+    - Canned apricots in syrup or fresh apricots can substitute in most recipes.
+ja-JP:
+  name: アプリコット、冷凍、加糖
+  aliases:
+    - 冷凍あんず
+    - 冷凍アプリコット（加糖）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍フルーツコーナーで取り扱いがある場合があります。
+    - シロップ漬けの缶詰あんずや生のあんずで代用できます。
+zh-CN:
+  name: 杏，冷冻，加糖
+  aliases:
+    - 冷冻杏子
+    - 冷冻甜杏
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在大型超市的冷冻水果区找到，部分门店可能无货。
+    - 可用糖水罐头杏或新鲜杏代替。

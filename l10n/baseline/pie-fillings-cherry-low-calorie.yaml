@@ -1,0 +1,39 @@
+fdc_id: 169062
+slug: pie-fillings-cherry-low-calorie
+description: Pie fillings, cherry, low calorie
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - cherry pie filling
+    - light cherry pie filling
+    - reduced calorie cherry pie filling
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fruit or baking aisle alongside regular pie fillings.
+    - Look for labels marked 'light' or 'no sugar added' for low-calorie
+      versions.
+ja-JP:
+  name: パイフィリング、チェリー、低カロリー
+  aliases:
+    - チェリーパイフィリング
+    - さくらんぼパイの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手できます。
+    - 通常のチェリーパイフィリングをカロリー控えめにしたい場合は砂糖不使用のチェリージャムで代用できます。
+zh-CN:
+  name: 馅饼馅料，樱桃，低卡路里
+  aliases:
+    - 低卡樱桃派馅
+    - 樱桃馅饼馅
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，建议在进口食品店或跨境电商平台购买。
+    - 可用低糖樱桃果酱或罐装樱桃加少量淀粉自制代替。

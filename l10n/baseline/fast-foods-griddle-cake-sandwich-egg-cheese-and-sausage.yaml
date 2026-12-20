@@ -1,0 +1,26 @@
+fdc_id: 172056
+slug: fast-foods-griddle-cake-sandwich-egg-cheese-and-sausage
+description: Fast foods, griddle cake sandwich, egg, cheese, and sausage
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - breakfast griddle sandwich
+    - sausage egg cheese pancake sandwich
+  errand: null
+  notes:
+    - This is a fast-food breakfast menu item, not sold at retail.
+ja-JP:
+  name: ファストフード、パンケーキサンド、卵・チーズ・ソーセージ入り
+  aliases:
+    - 朝食パンケーキサンド
+  errand: null
+  notes:
+    - ファストフード店の朝食メニューで、小売販売はされていません。
+zh-CN:
+  name: 快餐、煎饼三明治、含鸡蛋、奶酪和香肠
+  aliases:
+    - 早餐煎饼三明治
+  errand: null
+  notes:
+    - 这是快餐店的早餐菜单食品，零售渠道不出售。

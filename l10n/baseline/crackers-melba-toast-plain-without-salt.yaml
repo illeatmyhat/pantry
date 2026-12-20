@@ -1,0 +1,39 @@
+fdc_id: 172822
+slug: crackers-melba-toast-plain-without-salt
+description: Crackers, melba toast, plain, without salt
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - melba toast
+    - plain melba toast
+    - unsalted melba toast
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually shelved near crackers and rice cakes in the snack or cracker aisle.
+    - Salted melba toast is more common; look for 'no salt added' or 'unsalted'
+      on the label.
+ja-JP:
+  name: クラッカー、メルバトースト、プレーン、無塩
+  aliases:
+    - メルバトースト
+    - 薄焼きクラッカー
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では薄焼きクラッカーやラスクで代用できます。
+zh-CN:
+  name: 饼干，梅尔巴吐司，原味，无盐
+  aliases:
+    - 梅尔巴吐司
+    - 薄脆饼干
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或会员店的饼干区可以找到。
+    - 国内普通超市较少见，可用薄脆饼干代替。

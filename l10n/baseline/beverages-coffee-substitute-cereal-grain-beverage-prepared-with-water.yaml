@@ -1,0 +1,42 @@
+fdc_id: 174139
+slug: beverages-coffee-substitute-cereal-grain-beverage-prepared-with-water
+description: Beverages, coffee substitute, cereal grain beverage, prepared with water
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - grain coffee
+    - cereal coffee
+    - coffee substitute drink
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Look for powdered grain-based coffee substitutes (made from roasted
+      barley, chicory, or rye) in the coffee and tea aisle.
+    - Common brands come in instant powder form; simply mix with hot water as
+      directed.
+ja-JP:
+  name: 飲料、コーヒー代替品、穀物系飲料、水で調製したもの
+  aliases:
+    - 穀物コーヒー
+    - 大麦コーヒー
+    - カフェインレス穀物飲料
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - インスタントタイプの穀物コーヒーとして、スーパーのコーヒー・お茶売り場で取り扱いがあります。
+    - 大麦やチコリを原料とした製品が一般的です。
+zh-CN:
+  name: 饮料，咖啡替代品，谷物饮料，用水冲调
+  aliases:
+    - 谷物咖啡
+    - 大麦咖啡
+    - 咖啡替代饮品
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 速溶谷物咖啡可在大型超市的饮料或冲调饮品区找到。
+    - 常见原料为烘焙大麦或菊苣，无咖啡因，适合对咖啡因敏感的人群。

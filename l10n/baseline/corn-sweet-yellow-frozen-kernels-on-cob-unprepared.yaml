@@ -1,0 +1,38 @@
+fdc_id: 168400
+slug: corn-sweet-yellow-frozen-kernels-on-cob-unprepared
+description: Corn, sweet, yellow, frozen, kernels on cob, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen corn on the cob
+    - sweet corn on the cob
+    - frozen cob corn
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen vegetable aisle alongside other frozen corn products.
+    - Look for mini cobs or full-size ears; both are widely available at most
+      supermarkets.
+ja-JP:
+  name: スイートコーン（黄色）、冷凍、粒付き穂軸（未調理）
+  aliases:
+    - 冷凍とうもろこし
+    - 冷凍コーン（棒付き）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されています。
+    - ミニサイズの棒付きコーンが多く流通しており、一般的なスーパーで購入できます。
+zh-CN:
+  name: 甜玉米（黄色）、冷冻、带棒玉米粒（未烹饪）
+  aliases:
+    - 冷冻玉米棒
+    - 冷冻甜玉米棒
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可以找到，通常有整棒或迷你棒两种规格。

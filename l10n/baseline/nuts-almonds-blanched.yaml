@@ -1,0 +1,38 @@
+fdc_id: 170568
+slug: nuts-almonds-blanched
+description: Nuts, almonds, blanched
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - blanched almonds
+    - slivered almonds
+    - sliced almonds
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle, often near other nuts and dried fruits.
+    - Whole blanched, slivered, and sliced forms are all widely available.
+ja-JP:
+  name: ナッツ、アーモンド、皮むき（ブランチ）
+  aliases:
+    - ブランチドアーモンド
+    - 皮むきアーモンド
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - 製菓材料コーナーや乾物コーナーで販売されています。
+    - スライスやスティックタイプも同じ売り場で見つかります。
+zh-CN:
+  name: 坚果，杏仁，去皮（焯水去皮）
+  aliases:
+    - 去皮杏仁
+    - 烫皮杏仁
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 通常在坚果零食区或烘焙原料区可以找到。
+    - 整粒、片状、丝状等多种规格均有销售。

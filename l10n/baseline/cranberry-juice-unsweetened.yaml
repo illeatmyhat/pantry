@@ -1,0 +1,40 @@
+fdc_id: 168117
+slug: cranberry-juice-unsweetened
+description: Cranberry juice, unsweetened
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - unsweetened cranberry juice
+    - pure cranberry juice
+    - 100% cranberry juice
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it in the juice aisle; it is distinct from cranberry juice
+      cocktail, which contains added sugar and other juices.
+    - Often sold alongside other 100% fruit juices; check the label for 'no
+      sugar added' or '100% juice'.
+ja-JP:
+  name: クランベリージュース、無糖
+  aliases:
+    - クランベリージュース（砂糖不使用）
+    - ストレートクランベリージュース
+  errand:
+    store: specialty
+    section: beverages
+  notes:
+    - 輸入食品店や大型スーパーの輸入飲料コーナーで見つかることがあります。
+    - 加糖タイプのクランベリージュースと混同しないよう、ラベルで「無糖」や「砂糖不使用」を確認してください。
+zh-CN:
+  name: 蔓越莓汁，无糖
+  aliases:
+    - 无糖蔓越莓汁
+    - 纯蔓越莓原汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在大型超市饮料区找到，注意区分无糖款与含糖蔓越莓果汁饮料。
+    - 进口超市或电商平台上选择更多，购买时注意查看标签确认无添加糖。

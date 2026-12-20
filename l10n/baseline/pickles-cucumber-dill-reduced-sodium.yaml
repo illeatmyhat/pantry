@@ -1,0 +1,38 @@
+fdc_id: 168563
+slug: pickles-cucumber-dill-reduced-sodium
+description: Pickles, cucumber, dill, reduced sodium
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dill pickles
+    - low sodium dill pickles
+    - reduced sodium pickles
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside regular dill pickles.
+    - If unavailable, standard dill pickles can substitute with added sodium.
+ja-JP:
+  name: ピクルス、きゅうり、ディル、減塩
+  aliases:
+    - きゅうりのピクルス（減塩）
+    - ディルピクルス（低塩）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 通常のきゅうりのピクルスで代用可能ですが、塩分量が高くなります。
+zh-CN:
+  name: 腌黄瓜，莳萝，低钠
+  aliases:
+    - 低钠莳萝腌黄瓜
+    - 减盐黄瓜泡菜
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市较难找到，可在进口超市或跨境电商平台购买。
+    - 可用普通莳萝腌黄瓜代替，但钠含量会更高。

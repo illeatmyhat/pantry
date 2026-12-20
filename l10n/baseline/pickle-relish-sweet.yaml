@@ -1,0 +1,37 @@
+fdc_id: 168561
+slug: pickle-relish-sweet
+description: Pickle relish, sweet
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet pickle relish
+    - sweet relish
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near mustard and ketchup.
+    - A good substitute for sweet relish is finely chopped sweet pickles.
+ja-JP:
+  name: ピクルスレリッシュ、スイート
+  aliases:
+    - スイートレリッシュ
+    - 甘口ピクルスレリッシュ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがあります。
+    - 代替品として細かく刻んだ甘口ピクルスが使えます。
+zh-CN:
+  name: 泡菜调味酱，甜味
+  aliases:
+    - 甜味泡菜酱
+    - 甜酸黄瓜酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或大型会员店的调味品区可以找到。
+    - 也可用细切甜味腌黄瓜代替。

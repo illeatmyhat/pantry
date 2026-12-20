@@ -1,0 +1,39 @@
+fdc_id: 169264
+slug: potatoes-french-fried-all-types-salt-added-in-processing-frozen-home-prepared-oven-heated
+description: Potatoes, french fried, all types, salt added in processing,
+  frozen, home-prepared, oven heated
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - oven fries
+    - frozen fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside other frozen sides and
+      appetizers.
+    - Many cuts and styles available; cook from frozen per package directions.
+ja-JP:
+  name: ポテト、フライドポテト、全種類、加工時に食塩添加、冷凍、家庭調理、オーブン加熱
+  aliases:
+    - 冷凍フライドポテト
+    - フレンチフライ（冷凍）
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品売り場で「冷凍ポテト」として販売されています。
+    - 細切り・くし形など様々なカットがあります。
+zh-CN:
+  name: 土豆，炸薯条，各种类型，加工时加盐，冷冻，家庭烹制，烤箱加热
+  aliases:
+    - 冷冻薯条
+    - 速冻薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可找到，通常按包装说明用烤箱或空气炸锅加热即可食用。

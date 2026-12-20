@@ -1,0 +1,41 @@
+fdc_id: 167684
+slug: creamy-dressing-made-with-sour-cream-and-or-buttermilk-and-oil-reduced-calorie
+description: Creamy dressing, made with sour cream and/or buttermilk and oil,
+  reduced calorie
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - light creamy dressing
+    - reduced calorie creamy dressing
+    - low-calorie ranch-style dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside regular creamy dressings; look
+      for labels reading 'light' or 'reduced calorie'.
+    - Common in most supermarkets; full-fat versions with sour cream or
+      buttermilk can substitute if calories are not a concern.
+ja-JP:
+  name: クリーミードレッシング、サワークリームまたはバターミルクと油使用、カロリー低減タイプ
+  aliases:
+    - ライトクリーミードレッシング
+    - 低カロリークリーミードレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品を扱うスーパーや輸入専門店のドレッシングコーナーで見つかることがあります。
+    - 国産のサワークリームベースのドレッシングは少なく、カロリーオフのシーザードレッシングなどで代用可能です。
+zh-CN:
+  name: 奶油沙拉酱，以酸奶油和/或白脱牛奶与食用油制成，低卡路里
+  aliases:
+    - 低卡奶油沙拉酱
+    - 轻卡奶油酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般大型超市进口食品区或山姆会员店可能有售，也可通过跨境电商购买。
+    - 国内市场上此类产品较少，可用低脂沙拉酱或低卡千岛酱替代。

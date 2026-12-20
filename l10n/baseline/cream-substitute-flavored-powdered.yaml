@@ -1,0 +1,40 @@
+fdc_id: 172214
+slug: cream-substitute-flavored-powdered
+description: Cream substitute, flavored, powdered
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - powdered coffee creamer
+    - flavored creamer powder
+    - non-dairy creamer
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found on the coffee and tea aisle next to creamers and sweeteners.
+    - Common flavors include hazelnut, French vanilla, and caramel.
+ja-JP:
+  name: クリーム代替品、フレーバー付き、粉末
+  aliases:
+    - 粉末コーヒークリーマー
+    - フレーバーパウダークリーマー
+    - コーヒーフレッシュ（粉末）
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - インスタントコーヒーや紅茶のコーナーで販売されています。
+    - ネスレなどのブランドから各種フレーバーが販売されています。
+zh-CN:
+  name: 奶精替代品，调味，粉末状
+  aliases:
+    - 植脂末
+    - 调味咖啡伴侣
+    - 奶茶粉
+  errand:
+    store: primary
+    section: drink_mixes
+  notes:
+    - 通常陈列在冲调饮品区或咖啡/茶叶货架附近。
+    - 常见口味有榛果、香草和焦糖等。

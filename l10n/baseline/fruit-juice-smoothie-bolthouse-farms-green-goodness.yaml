@@ -1,0 +1,36 @@
+fdc_id: 167798
+slug: fruit-juice-smoothie-bolthouse-farms-green-goodness
+description: Fruit juice smoothie, BOLTHOUSE FARMS, GREEN GOODNESS
+category: Fruits and Fruit Juices
+brand: Bolthouse Farms
+en-US:
+  aliases:
+    - Green Goodness smoothie
+    - green juice smoothie
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find it in the refrigerated juice/smoothie case, often near produce or
+      dairy.
+ja-JP:
+  name: フルーツジュース スムージー、ボルトハウスファームズ、グリーングッドネス
+  aliases:
+    - グリーンスムージー
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - この銘柄は日本ではほぼ流通しておらず、輸入品の取り寄せが現実的。
+    - 代わりに市販のグリーンスムージーやチルド野菜・果実ジュースで代用できる。
+zh-CN:
+  name: 果汁冰沙，博尔特豪斯农场，绿色能量
+  aliases:
+    - 绿色蔬果冰沙
+    - 绿色果蔬汁
+  errand:
+    store: online
+    section: beverages
+  notes:
+    - 该品牌主要靠跨境电商或进口超市购买。
+    - 可用国产冷藏绿色蔬果汁或冰沙替代。

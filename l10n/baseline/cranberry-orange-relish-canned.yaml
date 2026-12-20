@@ -1,0 +1,38 @@
+fdc_id: 173962
+slug: cranberry-orange-relish-canned
+description: Cranberry-orange relish, canned
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - cranberry orange relish
+    - canned cranberry relish
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found near canned cranberry sauce and pie fillings, often in the baking or
+      canned fruit aisle.
+    - Fresh whole-berry cranberry sauce or homemade relish (cranberries blended
+      with orange zest and sugar) can substitute.
+ja-JP:
+  name: クランベリー・オレンジレリッシュ、缶詰
+  aliases:
+    - クランベリーオレンジソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで取り扱いがあります。
+    - 代替品として、生のクランベリーにオレンジを加えて砂糖で煮たソースを手作りすることもできます。
+zh-CN:
+  name: 蔓越莓橙子酱，罐装
+  aliases:
+    - 蔓越莓橙子果酱
+    - 蔓越莓酱罐头
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在进口超市或跨境电商平台上找到。
+    - 可用新鲜蔓越莓加橙子和糖自制替代品。

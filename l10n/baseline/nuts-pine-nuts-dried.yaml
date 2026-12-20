@@ -1,0 +1,39 @@
+fdc_id: 170591
+slug: nuts-pine-nuts-dried
+description: Nuts, pine nuts, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - pine nuts
+    - pignoli
+    - pinon nuts
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking or bulk nuts aisle; also often stocked near salad
+      toppings.
+    - Toasted in a dry pan, they add richness to pesto, salads, and pasta dishes.
+ja-JP:
+  name: ナッツ、松の実、乾燥
+  aliases:
+    - 松の実
+    - パインナッツ
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのナッツ・乾物コーナーで購入できます。
+    - イタリア料理や中華料理に使われるほか、製菓材料としても利用されます。
+zh-CN:
+  name: 坚果，松子，干燥
+  aliases:
+    - 松子
+    - 松仁
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市坚果或干货区通常有售，也可在烘焙食材区找到。
+    - 常用于炒菜、糕点及西餐中，是常见的食用坚果。

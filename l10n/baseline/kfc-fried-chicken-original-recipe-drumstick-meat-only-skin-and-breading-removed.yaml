@@ -1,0 +1,26 @@
+fdc_id: 170740
+slug: kfc-fried-chicken-original-recipe-drumstick-meat-only-skin-and-breading-removed
+description: KFC, Fried Chicken, ORIGINAL RECIPE, Drumstick, meat only, skin and
+  breading removed
+category: Fast Foods
+brand: KFC
+en-US:
+  aliases:
+    - KFC fried chicken drumstick (meat only)
+  errand: null
+  notes:
+    - This is a fast-food menu item from KFC, not a retail product.
+ja-JP:
+  name: KFC、フライドチキン、オリジナルレシピ、ドラムスティック（骨付きもも）、肉のみ、皮と衣を除く
+  aliases:
+    - ケンタッキーのフライドチキン（ドラム、肉のみ）
+  errand: null
+  notes:
+    - KFC（ケンタッキーフライドチキン）の店舗で提供されるメニューで、小売販売はされていません。
+zh-CN:
+  name: 肯德基，炸鸡，原味（秘制配方），鸡腿，仅肉，去皮去裹粉
+  aliases:
+    - 肯德基炸鸡腿（仅鸡肉）
+  errand: null
+  notes:
+    - 这是肯德基门店的快餐菜品，无法在零售商店购买。

@@ -1,0 +1,40 @@
+fdc_id: 170522
+slug: potatoes-microwaved-cooked-in-skin-flesh-with-salt
+description: Potatoes, microwaved, cooked in skin, flesh, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - microwaved potato
+    - baked potato
+    - jacket potato
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy whole russet or Yukon Gold potatoes from the produce section and
+      microwave at home.
+    - Red or yellow-flesh varieties work equally well for microwaving.
+ja-JP:
+  name: じゃがいも、電子レンジ調理、皮ごと加熱、果肉のみ、塩使用
+  aliases:
+    - 電子レンジじゃがいも
+    - ふかしいも
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで生のじゃがいもを購入し、自宅で電子レンジ調理します。
+    - 男爵やメークインなど好みの品種をお選びください。
+zh-CN:
+  name: 土豆，微波炉烹饪，带皮加热，薯肉，加盐
+  aliases:
+    - 微波炉土豆
+    - 蒸土豆
+    - 微波薯
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在超市蔬菜区购买新鲜土豆，回家用微波炉加热即可。
+    - 可选用黄心土豆或普通土豆，口感各有不同。

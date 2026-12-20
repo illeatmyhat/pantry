@@ -1,0 +1,38 @@
+fdc_id: 173563
+slug: oil-cupu-assu
+description: Oil, cupu assu
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cupuassu oil
+    - cupuaçu oil
+  errand:
+    store: online
+    section: baking
+  notes:
+    - Cupuassu (cupuaçu) oil is rarely found in physical stores; order from
+      specialty cosmetic or natural food online retailers.
+    - Sometimes used as a cocoa butter substitute in baking and confectionery.
+ja-JP:
+  name: 油脂、クプアス油
+  aliases:
+    - クプアスオイル
+    - クプアス脂
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内での店頭販売はほぼなく、通販での購入が現実的です。
+    - カカオバターの代替として製菓用途に使われることがあります。
+zh-CN:
+  name: 油脂，古布阿苏油
+  aliases:
+    - 库普阿苏油
+    - 古布阿苏脂
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 国内实体店几乎无售，建议通过跨境电商平台购买。
+    - 可用作可可脂的替代品，常见于烘焙和糖果制作中。

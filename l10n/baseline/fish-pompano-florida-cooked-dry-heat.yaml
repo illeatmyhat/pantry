@@ -1,0 +1,39 @@
+fdc_id: 173683
+slug: fish-pompano-florida-cooked-dry-heat
+description: Fish, pompano, florida, cooked, dry heat
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - pompano
+    - Florida pompano
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Pompano is a premium fish usually found at a good fish counter or seafood
+      market rather than every supermarket.
+    - Look for whole or filleted fresh pompano; substitute with other firm
+      white-fleshed fish if unavailable.
+ja-JP:
+  name: 魚、ポンパノ（フロリダ産）、調理済み、乾式加熱
+  aliases:
+    - ポンパノ
+    - シマアジ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - フロリダ産ポンパノは入手困難で、専門の鮮魚店や輸入業者を当たる必要があります。
+    - 近縁のシマアジなどで代用できます。
+zh-CN:
+  name: 鱼，鲳鲹（佛罗里达），熟，干热法烹制
+  aliases:
+    - 鲳鲹
+    - 佛罗里达鲳
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 这种鱼在普通超市少见，需到海鲜市场或进口生鲜店购买。
+    - 可用其他白肉海鱼代替。

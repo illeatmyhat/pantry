@@ -1,0 +1,36 @@
+fdc_id: 171603
+slug: sauce-alfredo-mix-dry
+description: Sauce, alfredo mix, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - alfredo sauce mix
+    - dry alfredo mix
+    - pasta sauce mix
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find it in the pasta aisle or near dry sauce and gravy mixes. Just add
+      butter and milk or cream to prepare.
+ja-JP:
+  name: ソース、アルフレード・ミックス、乾燥
+  aliases:
+    - アルフレードソースの素
+    - パスタソースミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがあります。国内では生クリームとパルメザンチーズで代用可能です。
+zh-CN:
+  name: 酱料，阿尔弗雷多混合粉，干燥
+  aliases:
+    - 阿尔弗雷多酱料包
+    - 白酱调料粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般在进口超市或跨境电商平台可购买到。也可用淡奶油加帕玛森芝士自行调制。

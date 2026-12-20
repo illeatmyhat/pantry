@@ -1,0 +1,39 @@
+fdc_id: 171579
+slug: sauce-pesto-ready-to-serve-refrigerated
+description: Sauce, pesto, ready-to-serve, refrigerated
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - pesto sauce
+    - fresh pesto
+    - refrigerated pesto
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Find it in the refrigerated deli or fresh pasta section near specialty
+      cheeses and fresh pasta. Shelf-stable jarred pesto is available in the
+      condiments aisle as a convenient substitute.
+ja-JP:
+  name: ソース、ペスト、調理済み・そのまま使用可、冷蔵
+  aliases:
+    - ペストソース
+    - バジルソース
+    - 冷蔵ペスト
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーの冷蔵デリコーナーや生パスタ売り場付近で見つかります。冷蔵タイプがない場合は、瓶入りの常温ペストソースで代用できます。
+zh-CN:
+  name: 酱料，青酱（罗勒酱），即食，冷藏
+  aliases:
+    - 罗勒青酱
+    - 意式香蒜酱
+    - 冷藏青酱
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 通常放在超市冷藏熟食区或鲜面条旁边。若找不到冷藏款，调味品货架上的瓶装青酱可作替代。

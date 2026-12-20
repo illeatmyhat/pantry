@@ -1,0 +1,39 @@
+fdc_id: 169600
+slug: puddings-chocolate-dry-mix-instant-prepared-with-whole-milk
+description: Puddings, chocolate, dry mix, instant, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - chocolate instant pudding
+    - chocolate pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find the dry mix boxes in the baking or dessert aisle; just add whole milk
+      and chill.
+    - Pre-made cups are in the dairy/refrigerated section if you prefer a
+      ready-to-eat option.
+ja-JP:
+  name: プディング、チョコレート、粉末ミックス、インスタント、全乳で調製済み
+  aliases:
+    - チョコレートプリンミックス
+    - インスタントチョコプリン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで入手可能です。
+    - 日本では市販のチョコレートプリンカップがスーパーの洋菓子コーナーで手軽に購入できます。
+zh-CN:
+  name: 布丁，巧克力，干混合粉，速溶，用全脂牛奶调制
+  aliases:
+    - 巧克力布丁粉
+    - 速溶巧克力布丁
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 国内大型超市或进口超市的烘焙/进口食品区偶有销售，也可通过跨境电商购买。
+    - 可用国产巧克力布丁粉或市售成品布丁杯代替。

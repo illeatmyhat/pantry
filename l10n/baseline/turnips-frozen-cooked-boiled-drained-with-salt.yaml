@@ -1,0 +1,37 @@
+fdc_id: 170548
+slug: turnips-frozen-cooked-boiled-drained-with-salt
+description: Turnips, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen turnips
+    - boiled turnips
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find in the frozen vegetables aisle, often sold as diced or sliced turnips.
+    - Fresh turnips are a common substitute; simply boil and drain before use.
+ja-JP:
+  name: カブ、冷凍、調理済み、茹で、水切り、塩味
+  aliases:
+    - 冷凍かぶ
+    - 茹でかぶ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで取り扱いがある場合がありますが、品揃えは店舗によって異なります。
+    - 生のカブを茹でて代用することが一般的です。
+zh-CN:
+  name: 芜菁，冷冻，熟制，水煮，沥干，加盐
+  aliases:
+    - 冷冻芜菁
+    - 冻芜菁
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 芜菁在中国超市较为少见，可在进口超市或大型商超的冷冻蔬菜区寻找。
+    - 可用新鲜芜菁自行水煮后代替。

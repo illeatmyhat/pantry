@@ -1,0 +1,39 @@
+fdc_id: 170109
+slug: peppers-sweet-green-cooked-boiled-drained-with-salt
+description: Peppers, sweet, green, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - boiled green bell pepper
+    - cooked green pepper
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Buy fresh green bell peppers in the produce section and boil at home; sold
+      year-round in most supermarkets.
+    - No direct substitute, but red or yellow bell peppers can be used
+      interchangeably in most recipes.
+ja-JP:
+  name: ピーマン（甘味種）、緑、加熱調理済み、茹で、水切り、塩味
+  aliases:
+    - ピーマン
+    - グリーンピーマン
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 生のピーマンは野菜売り場で年中購入できます。自宅で塩茹でにして使用します。
+    - 赤や黄色のパプリカで代用することも可能です。
+zh-CN:
+  name: 甜椒，绿色，熟制，水煮，沥水，加盐
+  aliases:
+    - 青椒
+    - 绿柿子椒
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 新鲜青椒在超市蔬菜区常年有售，购回后自行加盐水煮即可。
+    - 可用红椒或黄椒替代，风味略有不同。

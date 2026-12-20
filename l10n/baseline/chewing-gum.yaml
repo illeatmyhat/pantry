@@ -1,0 +1,38 @@
+fdc_id: 168771
+slug: chewing-gum
+description: Chewing gum
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - gum
+    - bubblegum
+    - stick gum
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Found near the checkout lanes or in the candy aisle of any supermarket or
+      convenience store.
+ja-JP:
+  name: チューインガム
+  aliases:
+    - ガム
+    - 板ガム
+    - 風船ガム
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーやコンビニのお菓子コーナー、またはレジ横に置いてあることが多いです。
+zh-CN:
+  name: 口香糖
+  aliases:
+    - 口香糖
+    - 泡泡糖
+    - 咀嚼糖
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市的零食区或收银台附近均可购买。

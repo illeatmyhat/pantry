@@ -1,0 +1,35 @@
+fdc_id: 172886
+slug: sauce-hoisin-ready-to-serve
+description: Sauce, hoisin, ready-to-serve
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - hoisin sauce
+    - Chinese BBQ sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the Asian foods aisle or condiments section of most supermarkets.
+    - Can substitute with a mix of soy sauce, peanut butter, honey, and a dash
+      of hot sauce.
+ja-JP:
+  name: ソース、ホイシン（海鮮醤）、そのまま使用可能
+  aliases:
+    - 海鮮醤
+    - ホイシンソース
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの中華・アジア調味料コーナーで見つかります。
+zh-CN:
+  name: 酱料，海鲜酱，即食
+  aliases:
+    - 海鲜酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在各大超市的调味品区或进口食品区均可购买到。

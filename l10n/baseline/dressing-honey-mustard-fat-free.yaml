@@ -1,0 +1,37 @@
+fdc_id: 171046
+slug: dressing-honey-mustard-fat-free
+description: Dressing, honey mustard, fat-free
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - fat-free honey mustard dressing
+    - honey mustard salad dressing
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the salad dressing aisle alongside other bottled dressings.
+    - Low-fat or regular honey mustard dressing can substitute if fat-free is
+      not available.
+ja-JP:
+  name: ドレッシング、ハニーマスタード、無脂肪
+  aliases:
+    - ハニーマスタードドレッシング
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やコストコなどで取り扱いがある場合があります。
+    - 国内では無脂肪タイプの入手が難しいため、通常のハニーマスタードドレッシングで代用可能です。
+zh-CN:
+  name: 沙拉酱，蜂蜜芥末味，无脂
+  aliases:
+    - 蜂蜜芥末沙拉酱
+    - 无脂蜂蜜芥末酱
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 无脂版本在普通超市较少见，可在进口超市或跨境电商平台购买。
+    - 普通蜂蜜芥末沙拉酱可作为替代品。

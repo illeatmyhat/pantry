@@ -1,0 +1,35 @@
+fdc_id: 172525
+slug: lamb-variety-meats-and-by-products-brain-raw
+description: Lamb, variety meats and by-products, brain, raw
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - lamb brain
+    - lamb brains
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; order from a butcher or ethnic
+      meat market.
+    - Halal and Middle Eastern butchers are the most reliable source.
+ja-JP:
+  name: ラム肉、内臓および副生物、脳、生
+  aliases:
+    - 仔羊の脳
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 一般のスーパーではほぼ流通していないため、精肉専門店やネット通販での取り寄せになる。
+zh-CN:
+  name: 羊肉，杂碎及副产品，脑，生
+  aliases:
+    - 羊脑
+    - 羊脑花
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，需到清真肉店或农贸市场的羊肉摊预订。

@@ -1,0 +1,38 @@
+fdc_id: 174851
+slug: beverages-carbonated-cola-without-caffeine
+description: Beverages, carbonated, cola, without caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - caffeine-free cola
+    - decaf cola
+    - caffeine-free soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside regular colas; look for labels marked
+      'caffeine free'.
+    - Most major cola brands offer a caffeine-free variant.
+ja-JP:
+  name: 飲料、炭酸、コーラ、カフェインなし
+  aliases:
+    - カフェインフリーコーラ
+    - ノンカフェインコーラ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで「カフェインゼロ」や「カフェインフリー」と表示された商品を探してください。
+    - 国内での取り扱いは少ないため、輸入食品店やオンラインでも探せます。
+zh-CN:
+  name: 饮料，碳酸，可乐，无咖啡因
+  aliases:
+    - 无咖啡因可乐
+    - 脱因可乐
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区找到，注意包装上标有

@@ -1,0 +1,38 @@
+fdc_id: 172750
+slug: cracker-meal
+description: Cracker, meal
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cracker meal
+    - cracker crumbs
+    - crushed crackers
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for it in the baking aisle near breadcrumbs and panko. It can
+      substitute for breadcrumbs as a coating or binder.
+ja-JP:
+  name: クラッカー、粉末（ミール）
+  aliases:
+    - クラッカーミール
+    - クラッカーパン粉
+    - クラッカー粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 輸入食材店やオンラインで入手可能です。パン粉で代用できます。
+zh-CN:
+  name: 饼干粉（碎末）
+  aliases:
+    - 饼干碎
+    - 咸饼干粉
+    - 苏打饼干碎
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 一般超市较少见，可在进口食品超市或网购获得。可用面包糠代替。

@@ -1,0 +1,41 @@
+fdc_id: 174824
+slug: beverages-chocolate-powder-no-sugar-added
+description: Beverages, chocolate powder, no sugar added
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - sugar-free hot cocoa mix
+    - no sugar added cocoa powder mix
+    - diet chocolate drink mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Look for it near the hot cocoa and drink mixes aisle, often grouped with
+      diet or sugar-free products.
+    - Can substitute unsweetened cocoa powder with a sugar-free sweetener added
+      separately.
+ja-JP:
+  name: 飲料、チョコレートパウダー、砂糖不使用
+  aliases:
+    - シュガーフリーココアパウダー
+    - 無糖チョコレートドリンクミックス
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 砂糖不使用のインスタントドリンクコーナーや健康食品コーナーで見つかることがあります。
+    - 純ココアパウダーに無糖甘味料を加えることで代用できます。
+zh-CN:
+  name: 饮料，巧克力粉，无糖
+  aliases:
+    - 无糖可可粉冲饮
+    - 无糖热巧克力粉
+    - 代糖巧克力饮料粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 通常陈列在冲调饮料或代餐区，可留意无糖/低糖专区。
+    - 可用无糖可可粉搭配代糖自行调配替代。

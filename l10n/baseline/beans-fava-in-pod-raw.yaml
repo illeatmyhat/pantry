@@ -1,0 +1,41 @@
+fdc_id: 168574
+slug: beans-fava-in-pod-raw
+description: Beans, fava, in pod, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - fava beans
+    - broad beans
+    - horse beans
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for them in the produce section, typically available in spring and
+      early summer.
+    - If unavailable fresh, frozen or canned fava beans can be substituted.
+ja-JP:
+  name: ソラマメ、さやつき、生
+  aliases:
+    - そら豆
+    - 空豆
+    - ソラマメ
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - 春から初夏にかけてスーパーの青果売り場に並びます。
+    - 旬を過ぎた時期は冷凍品で代用できます。
+zh-CN:
+  name: 蚕豆，带荚，生
+  aliases:
+    - 蚕豆
+    - 胡豆
+    - 罗汉豆
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 春季上市，各大超市蔬菜区均有销售，购买时选荚色鲜绿、饱满者为佳。
+    - 过季可用冷冻蚕豆代替。

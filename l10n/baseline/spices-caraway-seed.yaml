@@ -1,0 +1,39 @@
+fdc_id: 170918
+slug: spices-caraway-seed
+description: Spices, caraway seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - caraway seeds
+    - caraway
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle, sold whole or sometimes ground.
+    - Common in rye bread recipes; fennel or anise seed can substitute in a
+      pinch.
+ja-JP:
+  name: スパイス、キャラウェイシード
+  aliases:
+    - キャラウェイ
+    - ヒメウイキョウ
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スパイスコーナーで瓶入りが見つかります。
+    - フェンネルシードやアニスシードで代用できる場合があります。
+zh-CN:
+  name: 香料，葛缕子籽
+  aliases:
+    - 葛缕子
+    - 藏茴香
+    - 凯莱籽
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 普通超市香料区较少见，建议到进口超市或网上购买。
+    - 可用小茴香籽或八角近似替代，但风味有所不同。

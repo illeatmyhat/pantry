@@ -1,0 +1,38 @@
+fdc_id: 174601
+slug: swisswurst-pork-and-beef-with-swiss-cheese-smoked
+description: Swisswurst, pork and beef, with swiss cheese, smoked
+category: Sausages and Luncheon Meats
+brand: null
+en-US:
+  aliases:
+    - swiss cheese sausage
+    - cheese bratwurst
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Look in the fresh sausage case; German-style butcher shops or delis carry
+      cheese-filled smoked sausages.
+    - Cheddar-filled smoked sausage is a common substitute.
+ja-JP:
+  name: スイスヴルスト、豚肉と牛肉、スイスチーズ入り、燻製
+  aliases:
+    - チーズ入りソーセージ
+    - チーズソーセージ
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 輸入食材店やデパ地下のソーセージ売り場で探すとよい。
+    - チーズ入りウインナーで代用できる。
+zh-CN:
+  name: 瑞士肠，猪肉和牛肉，含瑞士奶酪，烟熏
+  aliases:
+    - 芝士肠
+    - 奶酪香肠
+  errand:
+    store: specialty
+    section: deli
+  notes:
+    - 可在进口超市或精品超市的香肠冷藏区寻找。
+    - 可用芝士热狗肠替代。

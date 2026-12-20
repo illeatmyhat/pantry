@@ -1,0 +1,42 @@
+fdc_id: 175252
+slug: cowpeas-common-blackeyes-crowder-southern-mature-seeds-cooked-boiled-with-salt
+description: Cowpeas, common (blackeyes, crowder, southern), mature seeds,
+  cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - black-eyed peas
+    - crowder peas
+    - southern peas
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find dried or canned black-eyed peas in the canned beans or dry goods
+      aisle; frozen versions are also common in the South.
+    - Dried black-eyed peas require soaking and boiling; canned are pre-cooked
+      and ready to use.
+ja-JP:
+  name: ササゲ（ブラックアイドピー・クラウダーピー・サザンピー）、完熟種子、塩ゆで
+  aliases:
+    - ブラックアイドピー
+    - ササゲ豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで乾燥豆または缶詰として入手できます。
+    - 国内では小豆や金時豆で代用されることがあります。
+zh-CN:
+  name: 豇豆（黑眼豆、克劳德豆、南方豆），成熟种子，加盐水煮
+  aliases:
+    - 黑眼豆
+    - 豇豆
+    - 眉豆
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 干豇豆在超市粮油区或杂粮区常见，也可在网上购买罐装成品。
+    - 南方地区超市通常有散装或袋装干豇豆出售。

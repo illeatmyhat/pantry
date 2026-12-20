@@ -1,0 +1,29 @@
+fdc_id: 174532
+slug: soup-shark-fin-restaurant-prepared
+description: Soup, shark fin, restaurant-prepared
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - shark fin soup
+  errand: null
+  notes:
+    - This is a restaurant-prepared dish; it is not sold at retail in any form
+      in the United States, and shark fin products face bans in many U.S.
+      states.
+ja-JP:
+  name: スープ、フカヒレスープ、レストラン調理品
+  aliases:
+    - フカヒレスープ
+    - フカヒレの姿煮
+  errand: null
+  notes:
+    - レストランで提供される料理であり、小売店での購入はできません。
+zh-CN:
+  name: 汤，鱼翅羹，餐厅制作
+  aliases:
+    - 鱼翅汤
+    - 鱼翅羹
+  errand: null
+  notes:
+    - 此为餐厅供应菜肴，不以零售形式出售。

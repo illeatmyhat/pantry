@@ -1,0 +1,38 @@
+fdc_id: 173697
+slug: fish-shark-mixed-species-raw
+description: Fish, shark, mixed species, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - shark steak
+    - shark fillet
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely stocked in ordinary supermarkets; check a dedicated fish market or
+      seafood counter.
+    - Swordfish or mako are common substitutes for grilling.
+ja-JP:
+  name: 魚、サメ、混合種、生
+  aliases:
+    - サメ
+    - ふか
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 一般のスーパーではほとんど扱わず、専門の鮮魚店で探すとよい。
+    - 切り身としてはメカジキなどで代用できる。
+zh-CN:
+  name: 鱼，鲨鱼，混合品种，生
+  aliases:
+    - 鲨鱼肉
+    - 鲨鱼排
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 普通超市少见，需到海鲜市场或专门水产店购买。
+    - 可用旗鱼等大型海鱼代替。

@@ -1,0 +1,41 @@
+fdc_id: 171033
+slug: oil-vegetable-natreon-canola-high-stability-non-trans-high-oleic-70-percent
+description: Oil, vegetable, Natreon canola, high stability, non trans, high oleic (70%)
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - high oleic canola oil
+    - Natreon canola oil
+    - high stability canola oil
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - This is a foodservice/industrial-grade high-oleic canola oil not commonly
+      found on retail supermarket shelves; look at specialty grocery or health
+      food stores or order online.
+    - Standard high-oleic canola oil is a reasonable substitute and may be
+      easier to find at larger supermarkets.
+ja-JP:
+  name: 油、植物油、ネイトレオンキャノーラ、高安定性、非トランス脂肪、高オレイン酸（70%）
+  aliases:
+    - 高オレイン酸キャノーラ油
+    - 高安定性キャノーラ油
+  errand:
+    store: online
+    section: condiments
+  notes:
+    - 業務用・工業用の高オレイン酸キャノーラ油で、一般のスーパーではほぼ流通していません。輸入食品店やオンラインでの購入が現実的です。
+    - 代替品として、市販の高オレイン酸タイプのキャノーラ油や菜種油が利用できます。
+zh-CN:
+  name: 油、植物油、Natreon菜籽油、高稳定性、非反式脂肪、高油酸（70%）
+  aliases:
+    - 高油酸菜籽油
+    - 高稳定性菜籽油
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 该产品为工业/餐饮级高油酸菜籽油，普通超市基本无售，建议通过跨境电商或进口商渠道购买。
+    - 普通市售高油酸菜籽油可作为替代品，在大型超市粮油区可找到。

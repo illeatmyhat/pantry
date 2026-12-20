@@ -1,0 +1,41 @@
+fdc_id: 170926
+slug: spices-ginger-ground
+description: Spices, ginger, ground
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - ground ginger
+    - ginger powder
+    - dried ginger
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Found in the spice aisle alongside other dried herbs and seasonings.
+    - Fresh ginger root is a common substitute when ground ginger is unavailable
+      — use about 1 tablespoon fresh per ¼ teaspoon ground.
+ja-JP:
+  name: スパイス、しょうが、粉末
+  aliases:
+    - 生姜パウダー
+    - 粉しょうが
+    - ジンジャーパウダー
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーの調味料・スパイスコーナーで購入できます。
+    - 生のしょうがで代用する場合、粉末小さじ¼に対し生しょうが約大さじ1が目安です。
+zh-CN:
+  name: 香料，姜，粉末
+  aliases:
+    - 姜粉
+    - 干姜粉
+    - 生姜粉
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品或香料货架上可找到。
+    - 可用新鲜生姜代替，一般以1汤匙鲜姜末替代¼茶匙姜粉。

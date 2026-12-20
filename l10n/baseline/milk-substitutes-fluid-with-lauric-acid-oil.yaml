@@ -1,0 +1,41 @@
+fdc_id: 171264
+slug: milk-substitutes-fluid-with-lauric-acid-oil
+description: Milk substitutes, fluid, with lauric acid oil
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - non-dairy creamer
+    - coffee whitener
+    - liquid milk substitute
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy aisle near coffee creamers; some shelf-stable versions
+      are in the coffee aisle.
+    - Lauric acid oil (e.g. coconut or palm kernel oil) is the fat base — not
+      the same as modern nut milks.
+ja-JP:
+  name: ミルク代替品、液状、ラウリン酸油使用
+  aliases:
+    - コーヒーフレッシュ
+    - 液状クリーマー
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - コーヒーフレッシュとして乳製品・コーヒー用品売り場で販売されています。
+    - ヤシ油やパーム核油を主原料とした非乳製品のクリーマーです。
+zh-CN:
+  name: 牛奶替代品，液态，含月桂酸油
+  aliases:
+    - 液态植脂末
+    - 咖啡伴侣（液态）
+    - 奶精
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 通常在乳品区或咖啡调味品区可找到液态奶精产品。
+    - 以椰子油或棕榈仁油为脂肪来源，非真正乳制品。

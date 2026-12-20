@@ -1,0 +1,41 @@
+fdc_id: 169913
+slug: mulberries-raw
+description: Mulberries, raw
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - mulberries
+    - fresh mulberries
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Fresh mulberries are rarely stocked at mainstream supermarkets; check
+      farmers markets, Asian grocery stores, or specialty produce shops in
+      season (late spring to early summer)
+    - Dried or frozen mulberries may be easier to find online or at health food
+      stores if fresh are unavailable.
+ja-JP:
+  name: マルベリー（桑の実）、生
+  aliases:
+    - 桑の実
+    - マルベリー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 生の桑の実は一般のスーパーではほぼ流通しておらず、農産物直売所や輸入食材店で稀に入手できる程度です。
+    - 乾燥タイプや冷凍品はオンラインショップで比較的入手しやすいです。
+zh-CN:
+  name: 桑葚，新鲜
+  aliases:
+    - 桑葚
+    - 桑果
+    - 桑椹
+  errand:
+    store: primary
+    section: fruits
+  notes:
+    - 新鲜桑葚在国内大型超市和农贸市场于春末夏初季节较易购得。
+    - 非当季时可在网购平台找到冷冻或干制桑葚作为替代。

@@ -1,0 +1,38 @@
+fdc_id: 168179
+slug: blueberries-canned-light-syrup-drained
+description: Blueberries, canned, light syrup, drained
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned blueberries in light syrup
+    - blueberries in syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle alongside peaches and pears.
+    - Drain well before using; fresh or frozen blueberries can substitute in
+      most recipes.
+ja-JP:
+  name: ブルーベリー、缶詰、ライトシロップ漬け、固形分のみ
+  aliases:
+    - 缶詰ブルーベリー
+    - ブルーベリー缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰果物売り場で見つかります。
+    - 水気をよく切ってからご使用ください。生や冷凍ブルーベリーで代用も可能です。
+zh-CN:
+  name: 蓝莓，罐装，淡糖浆，沥干
+  aliases:
+    - 罐装蓝莓
+    - 糖水蓝莓罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头水果区可找到。
+    - 使用前充分沥干；可用新鲜或冷冻蓝莓代替。

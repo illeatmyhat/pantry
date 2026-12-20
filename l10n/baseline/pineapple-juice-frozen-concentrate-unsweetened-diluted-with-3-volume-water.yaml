@@ -1,0 +1,36 @@
+fdc_id: 169128
+slug: pineapple-juice-frozen-concentrate-unsweetened-diluted-with-3-volume-water
+description: Pineapple juice, frozen concentrate, unsweetened, diluted with 3 volume water
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - pineapple juice
+    - pineapple juice from frozen concentrate
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Ready-to-drink pineapple juice (made from frozen concentrate) is sold in
+      the beverage aisle; the frozen concentrate itself is in the frozen juice
+      section.
+    - Shelf-stable 100% pineapple juice in cans or cartons is an easy substitute.
+ja-JP:
+  name: パイナップルジュース、冷凍濃縮、無糖、水3倍希釈
+  aliases:
+    - パイナップルジュース
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 紙パックや缶入りのパイナップルジュースがスーパーの飲料コーナーで購入できます。冷凍濃縮タイプは輸入食品店やオンラインで入手可能です。
+zh-CN:
+  name: 菠萝汁，冷冻浓缩，无糖，加3倍水稀释
+  aliases:
+    - 菠萝汁
+    - 凤梨汁
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 超市饮料区通常有瓶装或利乐包装的菠萝汁出售，冷冻浓缩型较少见，可在进口超市或网购获得。

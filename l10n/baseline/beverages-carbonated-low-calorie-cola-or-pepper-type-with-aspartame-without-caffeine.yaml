@@ -1,0 +1,40 @@
+fdc_id: 174850
+slug: beverages-carbonated-low-calorie-cola-or-pepper-type-with-aspartame-without-caffeine
+description: Beverages, carbonated, low calorie, cola or pepper-type, with
+  aspartame, without caffeine
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet caffeine-free cola
+    - sugar-free decaf cola
+    - low-calorie pepper soda
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda aisle alongside regular cola; look for labels marked
+      'caffeine-free' and 'diet' or 'zero sugar'.
+    - Common examples include caffeine-free diet versions of major cola and
+      pepper-style brands.
+ja-JP:
+  name: 飲料、炭酸、低カロリー、コーラまたはペッパー系、アスパルテーム入り、カフェインなし
+  aliases:
+    - カフェインレスダイエットコーラ
+    - 低カロリー炭酸飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーで「カフェインなし」「低カロリー」と表示された炭酸飲料として販売されています。
+    - 日本ではカフェインレスかつ低カロリーのコーラ系飲料の種類は限られています。
+zh-CN:
+  name: 饮料，碳酸，低卡路里，可乐或胡椒型，含阿斯巴甜，不含咖啡因
+  aliases:
+    - 无咖啡因低卡可乐
+    - 低卡无糖碳酸饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 可在超市饮料区找到，通常标注

@@ -1,0 +1,35 @@
+fdc_id: 171513
+slug: chicken-patty-frozen-cooked
+description: Chicken patty, frozen, cooked
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - frozen chicken patties
+    - breaded chicken patties
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen section near other breaded chicken products like
+      nuggets and tenders.
+ja-JP:
+  name: 鶏肉パティ、冷凍、調理済み
+  aliases:
+    - 冷凍チキンパティ
+    - 冷凍チキンバーガー
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍食品売り場のチキンナゲットなどの近くにあります。
+zh-CN:
+  name: 鸡肉饼，冷冻，熟制
+  aliases:
+    - 冷冻鸡排饼
+    - 冷冻鸡肉饼
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在冷冻食品区，常与鸡块、鸡柳等炸鸡制品摆在一起。

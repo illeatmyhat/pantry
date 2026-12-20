@@ -1,0 +1,41 @@
+fdc_id: 168129
+slug: jellyfish-dried-salted
+description: Jellyfish, dried, salted
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - dried jellyfish
+    - salted jellyfish
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - Look in the refrigerated or dried-seafood section of an Asian (especially
+      Chinese) grocery store.
+    - Usually sold shredded or in sheets that need soaking and rinsing before
+      use.
+ja-JP:
+  name: クラゲ、乾燥、塩蔵
+  aliases:
+    - 塩クラゲ
+    - 乾燥クラゲ
+    - 中華クラゲ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 中華食材店や輸入食品店の乾物・塩蔵品コーナーで見つかります。
+    - 使う前に塩抜き・水戻しが必要です。味付け済みの中華クラゲなら一般スーパーの惣菜コーナーにあることもあります。
+zh-CN:
+  name: 海蜇，干制，盐渍
+  aliases:
+    - 盐渍海蜇
+    - 干海蜇
+    - 海蜇皮
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 多在超市干货或水产腌制品区出售，常见海蜇皮和海蜇头。
+    - 食用前需反复浸泡漂洗去盐去沙。

@@ -1,0 +1,40 @@
+fdc_id: 174880
+slug: veal-leg-top-round-cap-off-cutlet-boneless-cooked-grilled
+description: Veal, leg, top round, cap off, cutlet, boneless, cooked, grilled
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - veal cutlet
+    - veal scallopini
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Veal is uncommon in many US supermarkets; ask a butcher or check Italian
+      markets.
+    - Thin veal cutlets are sold for scallopini or veal piccata.
+ja-JP:
+  name: 仔牛肉、もも、トップラウンド、キャップオフ、カツレツ用、骨なし、加熱調理済み、グリル
+  aliases:
+    - 仔牛肉
+    - ヴィール
+    - 子牛のカツレツ用肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 仔牛肉は一般スーパーではほぼ扱いがなく、輸入食材店や精肉専門店、通販で入手します。
+    - 薄切りはミラノ風カツレツやピカタに使われます。
+zh-CN:
+  name: 小牛肉、后腿、上后腿肉、去盖、肉排、去骨、煮熟、烤制
+  aliases:
+    - 小牛肉
+    - 乳牛肉
+    - 小牛肉排
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 小牛肉在普通超市少见，多见于进口超市、精品肉铺或线上采购。
+    - 薄切片常用于米兰风炸肉排或意式煎肉排。

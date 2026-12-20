@@ -1,0 +1,38 @@
+fdc_id: 170070
+slug: winged-bean-tuber-raw
+description: Winged bean tuber, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - winged bean root
+    - winged bean tuber
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Rarely found even at specialty Asian grocery stores in the US; check
+      Southeast Asian or international markets.
+    - The more common winged bean pods are easier to source; the tuber is
+      largely a subsistence crop.
+ja-JP:
+  name: シカクマメの塊根、生
+  aliases:
+    - シカクマメのいも
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - 東南アジア系の食材店やアジア系スーパーで問い合わせると見つかる場合があります。
+    - 豆のさやに比べて流通量が非常に少なく、入手困難なことが多いです。
+zh-CN:
+  name: 四棱豆块根，生
+  aliases:
+    - 翼豆块根
+    - 四角豆根
+  errand:
+    store: specialty
+    section: vegetables
+  notes:
+    - 四棱豆块根在国内市场极为少见，主要在东南亚地区作为日常食材。
+    - 一般大型超市难以购得，可尝试东南亚特色食材店或网购。

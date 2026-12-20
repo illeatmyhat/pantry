@@ -1,0 +1,42 @@
+fdc_id: 167707
+slug: beverages-fruit-flavored-drink-powder-with-high-vitamin-c-with-other-added-vitamins-low-calorie
+description: Beverages, fruit-flavored drink, powder, with high vitamin C with
+  other added vitamins, low calorie
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - powdered drink mix
+    - low-calorie fruit drink powder
+    - vitamin C drink mix
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find in the beverage aisle near other powdered drink mixes and
+      single-serve packets.
+    - Look for low-calorie or sugar-free varieties labeled with added vitamins.
+ja-JP:
+  name: 飲料、フルーツ風味ドリンク、粉末、高ビタミンCおよびその他のビタミン添加、低カロリー
+  aliases:
+    - 粉末ジュース
+    - ドリンクミックス
+    - フルーツドリンクパウダー
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーの飲料コーナーや輸入食品コーナーで粉末ジュースとして販売されていることがあります。
+    - 低カロリー・ビタミン強化タイプは輸入品が多く、見つからない場合はオンラインでの購入も検討してください。
+zh-CN:
+  name: 饮料，果味饮料，粉末，高维生素C及其他添加维生素，低卡路里
+  aliases:
+    - 果味冲剂
+    - 低卡饮料粉
+    - 维C果汁粉
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或冲调饮品区可找到此类粉末果味饮料。
+    - 低卡路里添加维生素的款式在进口超市或线上平台选择更多。

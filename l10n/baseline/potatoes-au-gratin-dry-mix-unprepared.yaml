@@ -1,0 +1,39 @@
+fdc_id: 170447
+slug: potatoes-au-gratin-dry-mix-unprepared
+description: Potatoes, au gratin, dry mix, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - au gratin potato mix
+    - scalloped potato mix
+    - boxed au gratin potatoes
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Found in the dry potato/pasta aisle near boxed rice and pasta side dishes.
+    - Common brands come in boxes with a foil pouch of sauce mix and dried
+      potato slices.
+ja-JP:
+  name: ポテト、オーグラタン、ドライミックス、未調理
+  aliases:
+    - グラタンポテトミックス
+    - インスタントグラタンポテト
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで見つかることがあります。
+    - 国内では一般的なスーパーでの取り扱いは少ないため、オンライン購入も選択肢の一つです。
+zh-CN:
+  name: 土豆，奶油焗土豆，干混合料，未烹制
+  aliases:
+    - 焗土豆粉
+    - 奥格拉丹土豆混合粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或山姆会员店等可能有售。
+    - 国内普通超市较少见，可考虑在跨境电商平台购买。

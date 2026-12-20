@@ -1,0 +1,35 @@
+fdc_id: 172975
+slug: cereals-ready-to-eat-quaker-quaker-100-percent-natural-granola-with-oats-wheat-honey-and-raisins
+description: Cereals ready-to-eat, QUAKER, QUAKER 100% Natural Granola with
+  Oats, Wheat, Honey, and Raisins
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - granola
+    - honey raisin granola
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle alongside other granolas.
+ja-JP:
+  name: シリアル（そのまま食べられる）、QUAKER、QUAKER 100%ナチュラル グラノーラ オーツ麦・小麦・はちみつ・レーズン入り
+  aliases:
+    - グラノーラ
+  errand:
+    store: primary
+    section: jam_cereal
+  notes:
+    - シリアル売り場のグラノーラのコーナーにあります。
+    - クエーカーブランドが見つからない場合は輸入食品店で扱うこともあります。
+zh-CN:
+  name: 即食谷物、QUAKER（桂格）、QUAKER 100%天然燕麦小麦蜂蜜葡萄干格兰诺拉麦片
+  aliases:
+    - 格兰诺拉麦片
+    - 燕麦片
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市麦片冲饮区可找到，进口品牌可在进口超市或网购获得。

@@ -1,0 +1,39 @@
+fdc_id: 170462
+slug: tomato-products-canned-sauce-with-onions-green-peppers-and-celery
+description: Tomato products, canned, sauce, with onions, green peppers, and celery
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - canned tomato sauce with vegetables
+    - tomato sauce with peppers and onions
+    - vegetable tomato sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Look in the canned tomato aisle alongside plain tomato sauce and diced
+      tomatoes.
+    - Can be substituted with plain tomato sauce plus sautéed onion, green
+      pepper, and celery.
+ja-JP:
+  name: トマト加工品、缶詰、ソース、玉ねぎ・ピーマン・セロリ入り
+  aliases:
+    - 野菜入りトマトソース缶
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで見つかることがあります。
+    - 代替として、プレーンのトマトソース缶に玉ねぎ・ピーマン・セロリを炒めて加えることができます。
+zh-CN:
+  name: 番茄制品，罐装，番茄酱，含洋葱、青椒和芹菜
+  aliases:
+    - 蔬菜番茄酱罐头
+    - 什蔬番茄酱
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 可在超市罐头食品区找到，通常与其他番茄酱罐头放在一起。
+    - 如果找不到，可用普通番茄酱加炒熟的洋葱、青椒和芹菜代替。

@@ -1,0 +1,40 @@
+fdc_id: 168774
+slug: cocoa-dry-powder-unsweetened-hershey-s-european-style-cocoa
+description: Cocoa, dry powder, unsweetened, HERSHEY'S European Style Cocoa
+category: Sweets
+brand: HERSHEY'S
+en-US:
+  aliases:
+    - unsweetened cocoa powder
+    - Dutch-process cocoa
+    - baking cocoa
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Found in the baking aisle near chocolate chips and cake mixes.
+    - European-style means Dutch-processed (alkalized) cocoa.
+ja-JP:
+  name: ココア、ドライパウダー、無糖、ハーシー ヨーロピアンスタイルココア
+  aliases:
+    - 純ココア
+    - 無糖ココアパウダー
+    - ピュアココア
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - 製菓材料コーナーで純ココアとして売られています。
+    - ヨーロピアンスタイルはアルカリ処理（ダッチプロセス）ココアです。
+zh-CN:
+  name: 可可、干粉、无糖、好时欧式可可粉
+  aliases:
+    - 无糖可可粉
+    - 纯可可粉
+    - 烘焙可可粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在烘焙原料区可找到无糖纯可可粉。
+    - 欧式指碱化处理的可可粉。

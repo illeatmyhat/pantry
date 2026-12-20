@@ -1,0 +1,35 @@
+fdc_id: 169208
+slug: asparagus-frozen-unprepared
+description: Asparagus, frozen, unprepared
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen asparagus
+    - asparagus spears frozen
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle, often sold as spears or cuts.
+    - Fresh asparagus is a good substitute when in season.
+ja-JP:
+  name: アスパラガス、冷凍、未調理
+  aliases:
+    - 冷凍アスパラガス
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 冷凍野菜コーナーで販売されています。
+    - 旬の時期は生のアスパラガスで代用できます。
+zh-CN:
+  name: 芦笋，冷冻，未经烹制
+  aliases:
+    - 冷冻芦笋
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻蔬菜区可购买。
+    - 新鲜芦笋在当季也是很好的替代选择。

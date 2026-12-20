@@ -1,0 +1,40 @@
+fdc_id: 175015
+slug: pie-chocolate-mousse-prepared-from-mix-no-bake-type
+description: Pie, chocolate mousse, prepared from mix, no-bake type
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - chocolate mousse pie
+    - no-bake chocolate mousse pie
+    - chocolate mousse pie from mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for no-bake pie filling mixes in the baking aisle near pudding and
+      gelatin mixes.
+    - Instant chocolate pudding mixed with whipped topping can serve as a quick
+      substitute filling.
+ja-JP:
+  name: パイ、チョコレートムース、ミックスから調製、ノーベイクタイプ
+  aliases:
+    - チョコレートムースパイ
+    - ノーベイクチョコレートパイ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ノーベイク式パイミックスは輸入食材店やオンラインで入手できます。
+    - インスタントプリングスやホイップクリームで代用することも可能です。
+zh-CN:
+  name: 派，巧克力慕斯，由预混粉制作，免烤型
+  aliases:
+    - 巧克力慕斯派
+    - 免烤巧克力慕斯馅饼
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 免烤派预混粉在进口超市或烘焙专卖店较易找到，也可在跨境电商平台购买。
+    - 可用即食巧克力布丁粉加淡奶油自制慕斯馅料代替。

@@ -1,0 +1,37 @@
+fdc_id: 169768
+slug: potatoes-mashed-ready-to-eat
+description: Potatoes, mashed, ready-to-eat
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - instant mashed potatoes
+    - mashed potatoes
+    - ready-to-eat mashed potatoes
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find ready-to-eat mashed potatoes in the refrigerated deli or frozen
+      side-dish section. Some stores also carry shelf-stable instant varieties
+      in the dry goods aisle.
+ja-JP:
+  name: ジャガイモ、マッシュポテト、調理済み・すぐ食べられる状態
+  aliases:
+    - マッシュポテト
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - スーパーのデリ（総菜）コーナーや冷凍食品コーナーで取り扱いがあります。インスタントタイプは乾物・加工食品コーナーにあります。
+zh-CN:
+  name: 土豆，土豆泥，即食
+  aliases:
+    - 即食土豆泥
+    - 速食薯泥
+    - 土豆泥
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 即食土豆泥通常在超市冷冻食品区或熟食区有售，部分超市也在冲调食品区售卖速溶马铃薯泥粉。

@@ -1,0 +1,40 @@
+fdc_id: 169654
+slug: puddings-lemon-dry-mix-instant
+description: Puddings, lemon, dry mix, instant
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - lemon instant pudding mix
+    - instant lemon pudding
+    - lemon pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or dessert aisle alongside other Jell-O and pudding
+      mixes.
+    - Can substitute vanilla pudding mix with added lemon extract and zest in
+      most recipes.
+ja-JP:
+  name: プリンミックス、レモン、粉末、インスタント
+  aliases:
+    - レモンプリンの素
+    - インスタントレモンプリンミックス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やインターネット通販で入手できます。
+    - 国内では似た製品として「プリンの素」がありますが、レモン風味のインスタントタイプは限られています。
+zh-CN:
+  name: 布丁粉，柠檬味，干粉，速溶
+  aliases:
+    - 柠檬布丁粉
+    - 速溶柠檬布丁混合粉
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 国内大型超市烘焙区偶有进口布丁粉，但柠檬口味较少见，建议前往进口超市或网购。
+    - 可用香草布丁粉加柠檬精和柠檬皮碎代替。

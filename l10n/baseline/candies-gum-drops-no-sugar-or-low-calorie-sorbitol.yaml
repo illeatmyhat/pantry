@@ -1,0 +1,39 @@
+fdc_id: 169061
+slug: candies-gum-drops-no-sugar-or-low-calorie-sorbitol
+description: Candies, gum drops, no sugar or low calorie (sorbitol)
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - sugar-free gum drops
+    - low calorie gum drops
+    - sorbitol gum drops
+  errand:
+    store: primary
+    section: candy
+  notes:
+    - Look in the sugar-free or diabetic candy section of the supermarket.
+    - Regular gum drops can substitute if sugar restriction is not a concern.
+ja-JP:
+  name: キャンディ、グミドロップ、砂糖不使用または低カロリー（ソルビトール）
+  aliases:
+    - シュガーフリーグミドロップ
+    - 低カロリーグミキャンディ
+  errand:
+    store: specialty
+    section: sweets
+  notes:
+    - 輸入菓子店やオンラインショップで見つかることが多いです。
+    - 国内のシュガーフリーキャンディコーナーでも類似品が手に入る場合があります。
+zh-CN:
+  name: 糖果，软糖（橡皮糖），无糖或低卡路里（山梨糖醇）
+  aliases:
+    - 无糖软糖
+    - 低卡软糖
+    - 山梨糖醇软糖
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - 可在进口超市或健康食品专区找到此类无糖软糖。
+    - 普通软糖可作为替代品，但含糖量较高。

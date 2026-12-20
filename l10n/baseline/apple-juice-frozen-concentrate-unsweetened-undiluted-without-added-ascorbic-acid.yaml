@@ -1,0 +1,40 @@
+fdc_id: 173934
+slug: apple-juice-frozen-concentrate-unsweetened-undiluted-without-added-ascorbic-acid
+description: Apple juice, frozen concentrate, unsweetened, undiluted, without
+  added ascorbic acid
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - frozen apple juice concentrate
+    - apple juice concentrate
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen juice aisle; mix with water per package directions to
+      reconstitute.
+    - No ascorbic acid added, so the juice may discolor more quickly once
+      prepared.
+ja-JP:
+  name: アップルジュース、冷凍濃縮、無糖、未希釈、アスコルビン酸無添加
+  aliases:
+    - 冷凍リンゴジュース濃縮液
+    - アップルジュース濃縮還元（冷凍）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食材店やオンラインで取り扱いがあります。国内では濃縮還元のリンゴジュース（液体）が一般的です。
+    - ビタミンC無添加のため、希釈後は変色しやすい点にご注意ください。
+zh-CN:
+  name: 苹果汁，冷冻浓缩，无糖，未稀释，未添加抗坏血酸
+  aliases:
+    - 冷冻苹果汁浓缩液
+    - 苹果汁浓缩液（冷冻）
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 国内超市较少见，可在进口商超或网购平台购买。
+    - 未添加维生素C，开封稀释后建议尽快饮用，避免变色。

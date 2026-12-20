@@ -1,0 +1,37 @@
+fdc_id: 170686
+slug: buckwheat-groats-roasted-cooked
+description: Buckwheat groats, roasted, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - kasha
+    - roasted buckwheat
+    - toasted buckwheat groats
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Look for kasha (roasted buckwheat groats) in the grains or international
+      aisle of most supermarkets. Unroasted buckwheat groats can be toasted at
+      home as a substitute.
+ja-JP:
+  name: そばの実（ロースト）、調理済み
+  aliases:
+    - ローストそばの実
+    - カーシャ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 自然食品店や輸入食材店で取り扱いがあります。国内の健康食品専門店でも入手できることがあります。
+zh-CN:
+  name: 荞麦米，烘焙，熟制
+  aliases:
+    - 炒荞麦粒
+    - 卡莎
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 大型超市的粮油区通常有荞麦米出售，选购时注意区分生荞麦米和烘焙荞麦米。

@@ -1,0 +1,39 @@
+fdc_id: 173221
+slug: beverages-malted-drink-mix-natural-powder-prepared-with-whole-milk
+description: Beverages, Malted drink mix, natural, powder, prepared with whole milk
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - malted milk drink
+    - malt powder drink
+    - malted beverage
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Find the dry malt powder mix in the beverage or baking aisle; mix with
+      whole milk at home.
+    - Ovaltine and similar brands are the most common forms available.
+ja-JP:
+  name: 飲料、麦芽飲料ミックス、ナチュラル、粉末、全乳で調製したもの
+  aliases:
+    - マルテッドミルクドリンク
+    - 麦芽飲料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで麦芽飲料パウダーを入手できます。
+    - ネスレのミロが代替品として一般的なスーパーで入手しやすいです。
+zh-CN:
+  name: 饮料、麦芽饮料混合粉、天然、粉末、用全脂牛奶冲调
+  aliases:
+    - 麦芽牛奶饮料
+    - 麦乳精
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 麦芽饮料冲调粉在超市饮料冲调品区或进口食品区可以找到。
+    - 国内常见的麦乳精或美禄（Milo）可作为类似替代品。

@@ -1,0 +1,41 @@
+fdc_id: 167736
+slug: mayonnaise-dressing-no-cholesterol
+description: Mayonnaise dressing, no cholesterol
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - cholesterol-free mayo
+    - vegan mayonnaise
+    - eggless mayo
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle alongside regular mayonnaise; often labeled
+      'vegan' or 'cholesterol-free'.
+    - Made with plant-based oils instead of egg yolks; widely available at most
+      supermarkets.
+ja-JP:
+  name: マヨネーズドレッシング、コレステロールなし
+  aliases:
+    - コレステロールゼロマヨネーズ
+    - 植物性マヨネーズ
+    - ビーガンマヨネーズ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - コレステロールフリーのマヨネーズは一般的なスーパーではあまり見かけず、輸入食品店や自然食品店で取り扱われることが多いです。
+    - 通常のマヨネーズの代替として、植物性油脂を使用した製品を探すとよいでしょう。
+zh-CN:
+  name: 蛋黄酱调味料，无胆固醇
+  aliases:
+    - 无胆固醇蛋黄酱
+    - 植物性蛋黄酱
+    - 纯素蛋黄酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在超市调味品区可找到，通常标注

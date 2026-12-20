@@ -1,0 +1,40 @@
+fdc_id: 169391
+slug: cauliflower-green-cooked-with-salt
+description: Cauliflower, green, cooked, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - green cauliflower
+    - broccoflower
+    - romanesco cauliflower
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Look for green cauliflower or broccoflower in the fresh produce section;
+      availability is seasonal and may vary by store.
+    - Regular white cauliflower can substitute in most recipes.
+ja-JP:
+  name: カリフラワー、グリーン、加熱調理済み、塩味
+  aliases:
+    - グリーンカリフラワー
+    - ブロッコフラワー
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - グリーンカリフラワーは一般的なスーパーでは見かけにくく、自然食品店や輸入食材店で取り扱いがある場合があります。
+    - 白いカリフラワーで代用できます。
+zh-CN:
+  name: 花椰菜，绿色，熟制，加盐
+  aliases:
+    - 绿花椰菜
+    - 宝塔花椰菜
+    - 青花菜花椰
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 绿色花椰菜在部分大型超市的蔬菜区有售，供应具有季节性。
+    - 普通白色花椰菜（菜花）可作为替代食材。

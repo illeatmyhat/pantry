@@ -1,0 +1,33 @@
+fdc_id: 169652
+slug: candies-mars-snackfood-us-cocoavia-blueberry-and-almond-chocolate-bar
+description: Candies, MARS SNACKFOOD US, COCOAVIA Blueberry and Almond Chocolate Bar
+category: Sweets
+brand: CocoaVia
+en-US:
+  aliases:
+    - CocoaVia chocolate bar
+    - blueberry almond chocolate bar
+  errand:
+    store: online
+    section: candy
+  notes:
+    - This was a discontinued specialty cocoa-flavanol chocolate bar; if seeking
+      a substitute, any dark chocolate bar with almonds works.
+ja-JP:
+  name: キャンディー、MARS SNACKFOOD US、ココアヴィア ブルーベリー＆アーモンド チョコレートバー
+  aliases:
+    - チョコレートバー
+  errand:
+    store: online
+    section: sweets
+  notes:
+    - 日本ではほぼ流通しておらず、入手は輸入・通販に限られる。代用にはアーモンド入りダークチョコレートが使える。
+zh-CN:
+  name: 糖果，MARS SNACKFOOD US，CocoaVia 蓝莓杏仁巧克力棒
+  aliases:
+    - 巧克力棒
+  errand:
+    store: online
+    section: snacks
+  notes:
+    - 国内基本无售，需海淘或代购。可用含杏仁的黑巧克力代替。

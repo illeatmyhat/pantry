@@ -1,0 +1,41 @@
+fdc_id: 171605
+slug: sauce-chili-peppers-hot-immature-green-canned
+description: Sauce, chili, peppers, hot, immature green, canned
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - green hot sauce
+    - canned green chili sauce
+    - hot green pepper sauce
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Look for it in the condiments or Mexican foods aisle alongside other hot
+      sauces and salsas.
+    - Salsa verde or fresh green hot sauce can substitute if the canned version
+      is unavailable.
+ja-JP:
+  name: ソース、チリ、ピーマン（唐辛子）、辛口、未熟青唐辛子、缶詰
+  aliases:
+    - グリーンチリソース
+    - 青唐辛子ホットソース
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やメキシコ・ラテン系食材を扱う専門店で見つかることが多いです。
+    - タバスコグリーンペッパーソースや市販の青唐辛子ソースで代用できる場合があります。
+zh-CN:
+  name: 酱，辣椒，青椒，辣，未成熟青辣椒，罐装
+  aliases:
+    - 青辣椒酱
+    - 绿辣椒罐头酱
+    - 辣青椒酱
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 通常可在超市调味品区或进口食品区找到。
+    - 也可用新鲜青辣椒自制辣酱，或用市售的绿色辣椒酱代替。

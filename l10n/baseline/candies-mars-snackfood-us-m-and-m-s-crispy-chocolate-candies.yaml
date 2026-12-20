@@ -1,0 +1,33 @@
+fdc_id: 168814
+slug: candies-mars-snackfood-us-m-and-m-s-crispy-chocolate-candies
+description: Candies, MARS SNACKFOOD US, M&M's Crispy Chocolate Candies
+category: Sweets
+brand: M&M's
+en-US:
+  aliases:
+    - M&M's Crispy
+    - Crispy M&M's
+  errand:
+    store: primary
+    section: candy
+  notes: []
+ja-JP:
+  name: キャンディ、マーススナックフード US、M&M'sクリスピーチョコレートキャンディ
+  aliases:
+    - M&M'sクリスピー
+    - エムアンドエムズ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入菓子コーナーや大型スーパーで見つかることが多い。
+zh-CN:
+  name: 糖果，玛氏零食美国，M&M's脆心巧克力豆
+  aliases:
+    - 脆心M豆
+    - M&M脆心巧克力
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 普通超市的进口零食区或糖果区一般有售。

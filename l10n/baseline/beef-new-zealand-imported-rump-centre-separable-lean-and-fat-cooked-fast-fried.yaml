@@ -1,0 +1,39 @@
+fdc_id: 174748
+slug: beef-new-zealand-imported-rump-centre-separable-lean-and-fat-cooked-fast-fried
+description: Beef, New Zealand, imported, rump centre, separable lean and fat,
+  cooked, fast fried
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - rump steak
+    - New Zealand beef rump
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Imported New Zealand rump is uncommon in ordinary US supermarkets; check a
+      butcher or gourmet grocer.
+    - Domestic rump or sirloin steak is an easy substitute.
+ja-JP:
+  name: 牛肉、ニュージーランド産、輸入、ランプ中心部、赤身と脂身、調理済み、強火で短時間焼き
+  aliases:
+    - ランプ肉
+    - ランプステーキ
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 輸入のニュージーランド産ランプ肉は輸入食材店や精肉店で扱われることが多い。
+    - 国産のランプやサーロインのステーキ肉で代用できる。
+zh-CN:
+  name: 牛肉，新西兰，进口，臀肉中心部位，瘦肉与肥肉，烹制，快炒
+  aliases:
+    - 臀肉牛排
+    - 进口新西兰牛肉
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 进口新西兰牛臀肉多见于进口超市或专门肉店。
+    - 可用本地牛臀肉或西冷牛排代替。

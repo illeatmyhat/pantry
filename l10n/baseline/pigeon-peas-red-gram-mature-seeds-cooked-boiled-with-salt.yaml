@@ -1,0 +1,40 @@
+fdc_id: 172472
+slug: pigeon-peas-red-gram-mature-seeds-cooked-boiled-with-salt
+description: Pigeon peas (red gram), mature seeds, cooked, boiled, with salt
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - pigeon peas
+    - red gram
+    - toor dal
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find canned cooked pigeon peas in the international or Latin foods aisle;
+      dried seeds are in the dry beans section.
+    - "Common substitute: cooked yellow split peas or chickpeas."
+ja-JP:
+  name: キマメ（レッドグラム）、成熟種子、調理済み、塩ゆで
+  aliases:
+    - キマメ
+    - ガンドゥール豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やインド・中東系食料品店で乾燥豆または缶詰として入手できます。
+    - 代替品としてひよこ豆や黄色いスプリットピーが使えます。
+zh-CN:
+  name: 木豆（红豆仁），成熟种子，烹熟，盐水煮
+  aliases:
+    - 木豆
+    - 树豆
+    - 鸽豆
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 可在印度食品店或进口超市的干豆/罐头区找到。
+    - 可用鹰嘴豆或黄色裂豌豆代替。

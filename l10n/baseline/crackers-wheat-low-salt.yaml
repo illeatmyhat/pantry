@@ -1,0 +1,39 @@
+fdc_id: 175059
+slug: crackers-wheat-low-salt
+description: Crackers, wheat, low salt
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - low sodium wheat crackers
+    - reduced salt wheat crackers
+    - whole wheat crackers low salt
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snacks or crackers aisle of any supermarket, typically near
+      other whole wheat or reduced-sodium crackers.
+    - Look for the low-sodium label on packaging if sodium intake is a concern.
+ja-JP:
+  name: クラッカー、小麦、低塩
+  aliases:
+    - 低塩小麦クラッカー
+    - 減塩クラッカー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナック売り場で、減塩タイプのクラッカーとして販売されていることがあります。
+    - 輸入食品コーナーや製菓材料コーナーでも見つかる場合があります。
+zh-CN:
+  name: 饼干，小麦，低盐
+  aliases:
+    - 低盐小麦饼干
+    - 减盐全麦饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市零食区或饼干专区可找到低盐款小麦饼干。
+    - 如需严格控盐，可留意包装上的钠含量标注。

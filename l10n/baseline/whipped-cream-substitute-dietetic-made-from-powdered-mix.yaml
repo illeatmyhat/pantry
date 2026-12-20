@@ -1,0 +1,41 @@
+fdc_id: 169899
+slug: whipped-cream-substitute-dietetic-made-from-powdered-mix
+description: Whipped cream substitute, dietetic, made from powdered mix
+category: Dairy and Egg Products
+brand: null
+en-US:
+  aliases:
+    - diet whipped topping mix
+    - low-calorie whipped topping powder
+    - dietetic whipped cream mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle near other powdered dessert mixes and non-dairy
+      toppings.
+    - Standard non-diet whipped topping mix is a common substitute if the
+      dietetic version is unavailable.
+ja-JP:
+  name: ホイップクリーム代替品、ダイエット用、粉末ミックスから調製
+  aliases:
+    - ダイエットホイップミックス
+    - 低カロリーホイップクリームの素
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食品店やオンラインショップで取り扱いがある場合があります。
+    - 国内では低糖質・低カロリー対応のホイップクリームの素として類似品を探すとよいでしょう。
+zh-CN:
+  name: 搅打奶油替代品，减肥型，由粉末混合物制成
+  aliases:
+    - 代餐鲜奶油粉
+    - 低卡鲜奶油粉
+    - 植脂末鲜奶油粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 此类减肥型奶油粉在国内较少见，可在进口超市或跨境电商平台上查找。
+    - 普通植脂奶油粉（如超市烘焙区常见产品）可作为一般替代品使用。

@@ -1,0 +1,36 @@
+fdc_id: 171296
+slug: yogurt-greek-nonfat-vanilla-chobani
+description: Yogurt, Greek, nonfat, vanilla, CHOBANI
+category: Dairy and Egg Products
+brand: CHOBANI
+en-US:
+  aliases:
+    - nonfat vanilla Greek yogurt
+    - fat-free Greek yogurt
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the refrigerated yogurt case alongside other Greek yogurts.
+ja-JP:
+  name: ヨーグルト、ギリシャ風、無脂肪、バニラ風味、CHOBANI
+  aliases:
+    - ギリシャヨーグルト
+    - 水切りヨーグルト
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - 冷蔵のヨーグルト売り場にあります。
+    - CHOBANIが見つからない場合は他のギリシャヨーグルトで代用できます。
+zh-CN:
+  name: 酸奶，希腊式，脱脂，香草味，CHOBANI
+  aliases:
+    - 希腊酸奶
+    - 脱脂希腊酸奶
+  errand:
+    store: specialty
+    section: dairy
+  notes:
+    - 进口超市或大型超市的冷藏酸奶区可能有售，普通超市较难找到。
+    - 可用其他品牌的希腊酸奶替代。

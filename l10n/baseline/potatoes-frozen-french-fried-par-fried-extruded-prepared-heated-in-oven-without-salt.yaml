@@ -1,0 +1,39 @@
+fdc_id: 169268
+slug: potatoes-frozen-french-fried-par-fried-extruded-prepared-heated-in-oven-without-salt
+description: Potatoes, frozen, french fried, par fried, extruded, prepared,
+  heated in oven, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen french fries
+    - oven fries
+    - frozen fries
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen potato section alongside tater tots and hash browns.
+    - Extruded fries have a smoother, more uniform shape than cut fries.
+ja-JP:
+  name: ジャガイモ、冷凍、フレンチフライ、下揚げ済み、押し出し成形、調理済み、オーブン加熱、食塩不使用
+  aliases:
+    - 冷凍フライドポテト
+    - 冷凍フレンチフライ
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍食品コーナーで購入できます。
+    - 成形タイプのため、均一な形状が特徴です。
+zh-CN:
+  name: 土豆，冷冻，炸薯条，预炸，挤压成型，已制备，烤箱加热，不加盐
+  aliases:
+    - 冷冻薯条
+    - 冷冻炸薯条
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 在超市冷冻食品区可以找到。
+    - 挤压成型薯条形状均匀，与切条薯条口感略有不同。

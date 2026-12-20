@@ -1,0 +1,36 @@
+fdc_id: 170494
+slug: spinach-souffle
+description: Spinach souffle
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - spinach soufflé
+    - baked spinach soufflé
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Look for it in the frozen vegetables or frozen entrées aisle; Stouffer's
+      is a common brand.
+    - Can also be made fresh at home with spinach, eggs, and cheese.
+ja-JP:
+  name: ほうれん草スフレ
+  aliases:
+    - ほうれんそうスフレ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍コーナーで見つかることがあります。
+    - 自家製する場合はほうれん草・卵・チーズで作れます。
+zh-CN:
+  name: 菠菜舒芙蕾
+  aliases:
+    - 菠菜蛋奶酥
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 在进口超市或大型会员店的冷冻区偶尔可以找到。
+    - 也可在家用菠菜、鸡蛋和奶酪自制。

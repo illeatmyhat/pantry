@@ -1,0 +1,41 @@
+fdc_id: 168558
+slug: pickles-cucumber-dill-or-kosher-dill
+description: Pickles, cucumber, dill or kosher dill
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - dill pickles
+    - kosher dill pickles
+    - pickle spears
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Found in the condiments aisle near relish and olives; also sometimes in
+      the refrigerated deli section for fresh-pack varieties.
+    - Kosher dill and regular dill pickles are interchangeable in most recipes —
+      kosher dill tends to have more garlic flavor.
+ja-JP:
+  name: ピクルス、きゅうり、ディルまたはコーシャーディル
+  aliases:
+    - きゅうりのピクルス
+    - ディルピクルス
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあります。国内スーパーの輸入食品コーナーでも見つかることがあります。
+    - 代替品として、国産のきゅうりの漬物（浅漬けなど）を使う場合もありますが、風味は異なります。
+zh-CN:
+  name: 泡菜，黄瓜，莳萝或犹太莳萝风味
+  aliases:
+    - 莳萝泡黄瓜
+    - 酸黄瓜
+    - 腌黄瓜
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - 在大型超市的调味品区或进口食品区可以找到瓶装酸黄瓜。
+    - 与国内常见的酱腌黄瓜风味不同，莳萝版本带有西式香草风味。

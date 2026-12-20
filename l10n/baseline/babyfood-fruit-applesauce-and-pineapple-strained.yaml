@@ -1,0 +1,36 @@
+fdc_id: 171343
+slug: babyfood-fruit-applesauce-and-pineapple-strained
+description: Babyfood, fruit, applesauce and pineapple, strained
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - applesauce and pineapple baby food
+    - strained apple pineapple baby food
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Find it in the baby food aisle with the jarred and pouch fruit purees.
+ja-JP:
+  name: ベビーフード、果物、アップルソースとパイナップル、裏ごし
+  aliases:
+    - 離乳食 りんごとパイナップル
+    - ベビーフード フルーツ
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビー用品売り場の離乳食コーナーにあります。
+    - 同種の輸入品が少ない場合は国産のりんご系裏ごし離乳食で代用できます。
+zh-CN:
+  name: 婴儿食品，水果，苹果泥加菠萝，过滤细腻型
+  aliases:
+    - 苹果菠萝果泥婴儿辅食
+    - 婴儿水果泥
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴用品区的婴儿辅食货架可以找到果泥类产品。
+    - 进口口味较少时可用国产苹果味婴儿果泥替代。

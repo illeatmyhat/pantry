@@ -1,0 +1,38 @@
+fdc_id: 168265
+slug: pork-fresh-variety-meats-and-by-products-brain-cooked-braised
+description: Pork, fresh, variety meats and by-products, brain, cooked, braised
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - pork brain
+    - pig brains
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold by butcher shops or ethnic markets; rarely stocked at ordinary
+      supermarkets.
+    - Ask a butcher to order it if not on display.
+ja-JP:
+  name: 豚肉、生鮮、内臓および副生物、脳、調理済み、蒸し煮
+  aliases:
+    - 豚の脳
+    - ポークブレイン
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 精肉専門店や食肉卸でないと入手が難しい部位です。
+    - 一般のスーパーではほぼ扱っていません。
+zh-CN:
+  name: 猪肉，鲜，杂碎及副产品，脑，熟，焖
+  aliases:
+    - 猪脑
+    - 猪脑花
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 多见于菜市场或专门的肉摊，普通超市较少售卖。
+    - 可向卖肉摊位预订。

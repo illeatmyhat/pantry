@@ -1,0 +1,38 @@
+fdc_id: 172294
+slug: toddler-drink-mead-johnson-puramino-toddler-powder-with-ara-and-dha-not-reconstituted
+description: Toddler drink, MEAD JOHNSON, PurAmino Toddler Powder, with ARA and
+  DHA, not reconstituted
+category: Baby Foods
+brand: Mead Johnson
+en-US:
+  aliases:
+    - PurAmino Toddler formula
+    - toddler amino acid formula
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - This is a specialized hypoallergenic amino acid-based formula, usually
+      stocked behind the pharmacy counter or ordered online.
+    - Regular grocery baby aisles rarely carry it; ask the pharmacy or order
+      direct.
+ja-JP:
+  name: 幼児用飲料、MEAD JOHNSON、PurAmino幼児用粉末、ARA・DHA配合、未調乳
+  aliases:
+    - アミノ酸ベース幼児用ミルク
+    - アレルギー対応幼児用粉ミルク
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 日本ではこのアミノ酸ベースの特殊ミルクは一般販売されておらず、輸入・通販での入手が現実的です。
+zh-CN:
+  name: 幼儿饮品，MEAD JOHNSON（美赞臣），PurAmino 幼儿配方粉，含 ARA 和 DHA，未冲调
+  aliases:
+    - 氨基酸配方粉
+    - 深度水解/氨基酸幼儿奶粉
+  errand:
+    store: online
+    section: baby
+  notes:
+    - 这类氨基酸特殊医学用途配方在普通超市少见，多通过跨境电商或母婴专卖渠道购买。

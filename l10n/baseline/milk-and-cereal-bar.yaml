@@ -1,0 +1,41 @@
+fdc_id: 174650
+slug: milk-and-cereal-bar
+description: Milk and cereal bar
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - milk and cereal bar
+    - cereal bar
+    - breakfast bar
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Find these in the snack or granola bar aisle, often near other breakfast
+      bars and cereal-based snacks.
+    - Similar to other cereal/granola bars if unavailable.
+ja-JP:
+  name: ミルク＆シリアルバー
+  aliases:
+    - シリアルバー
+    - ミルクシリアルバー
+    - 朝食バー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - シリアルバーやグラノーラバーのコーナーで見つかることが多いです。
+    - 輸入菓子コーナーや大型スーパーでも取り扱いがあります。
+zh-CN:
+  name: 牛奶谷物棒
+  aliases:
+    - 麦片棒
+    - 谷物棒
+    - 早餐棒
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市的零食区或谷物棒/燕麦棒货架上可以找到。
+    - 也可在进口食品区找到类似产品。

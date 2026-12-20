@@ -1,0 +1,36 @@
+fdc_id: 173546
+slug: infant-formula-abbott-nutrition-similac-with-iron-powder-not-reconstituted
+description: Infant formula, ABBOTT NUTRITION, SIMILAC, with iron, powder, not reconstituted
+category: Baby Foods
+brand: Similac
+en-US:
+  aliases:
+    - baby formula
+    - infant formula powder
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby aisle alongside diapers and baby food.
+ja-JP:
+  name: 乳児用粉ミルク、アボットニュートリション、シミラック、鉄分添加、粉末、未調乳
+  aliases:
+    - 粉ミルク
+    - 乳児用調製粉乳
+  errand:
+    store: specialty
+    section: baby
+  notes:
+    - この海外ブランドは輸入店やオンラインで入手することが多い。
+    - 国内ブランドの粉ミルクは一般のスーパーやドラッグストアのベビー用品売り場にある。
+zh-CN:
+  name: 婴儿配方奶粉，雅培营养，喜康宝，含铁，粉状，未冲调
+  aliases:
+    - 婴儿奶粉
+    - 配方奶粉
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在超市的母婴用品区或母婴专卖店均有售。
+    - 进口版本可通过跨境电商购买。

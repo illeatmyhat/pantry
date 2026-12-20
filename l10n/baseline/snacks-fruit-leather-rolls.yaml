@@ -1,0 +1,41 @@
+fdc_id: 167541
+slug: snacks-fruit-leather-rolls
+description: Snacks, fruit leather, rolls
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - fruit roll-ups
+    - fruit leather rolls
+    - fruit snacks
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the snack aisle alongside chips and granola bars, often near
+      other packaged fruit snacks.
+    - A common substitute is flat fruit leather sheets, which have the same
+      ingredients but a different shape.
+ja-JP:
+  name: スナック、フルーツレザー、ロール状
+  aliases:
+    - フルーツロール
+    - フルーツレザーロール
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - 輸入菓子コーナーや大型スーパーのお菓子売り場で見つかることがあります。
+    - 見当たらない場合は、フルーツレザーのシートタイプが代替品として利用できます。
+zh-CN:
+  name: 零食，水果皮，卷状
+  aliases:
+    - 水果卷
+    - 果丹皮卷
+    - 水果果丹皮
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区可以找到，国内常见的果丹皮卷与之类似。
+    - 若买不到进口款，可用国产果丹皮或山楂卷代替。

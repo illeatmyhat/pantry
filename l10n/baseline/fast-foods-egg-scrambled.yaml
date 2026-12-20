@@ -1,0 +1,27 @@
+fdc_id: 173272
+slug: fast-foods-egg-scrambled
+description: Fast foods, egg, scrambled
+category: Fast Foods
+brand: null
+en-US:
+  aliases:
+    - fast food scrambled eggs
+  errand: null
+  notes:
+    - This is a fast-food menu item; buy eggs at the store to make scrambled
+      eggs at home.
+ja-JP:
+  name: ファストフード、卵、スクランブルエッグ
+  aliases:
+    - スクランブルエッグ
+  errand: null
+  notes:
+    - これはファストフードのメニュー品です。家庭で作る場合は卵を購入してください。
+zh-CN:
+  name: 快餐、鸡蛋、炒蛋
+  aliases:
+    - 炒鸡蛋
+    - 西式炒蛋
+  errand: null
+  notes:
+    - 这是快餐店餐品；如需自制可购买鸡蛋。

@@ -1,0 +1,41 @@
+fdc_id: 172016
+slug: wheat-flour-white-industrial-9-percent-protein-bleached-enriched
+description: Wheat flour, white (industrial), 9% protein, bleached, enriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - bleached all-purpose flour
+    - white flour
+    - enriched bleached flour
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look for bleached, enriched all-purpose flour in the baking aisle; most
+      national brands meet this ~9% protein spec.
+    - Unbleached all-purpose flour is a common substitute, though it may
+      slightly affect texture in delicate baked goods.
+ja-JP:
+  name: 小麦粉、白色（業務用）、タンパク質9%、漂白済み、栄養強化済み
+  aliases:
+    - 薄力粉
+    - 強力粉（低たんぱく）
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - スーパーの製菓・製パン材料コーナーで薄力粉として販売されているものがこのタンパク質含量に近い。
+    - 日本では漂白処理された小麦粉は一般的ではないため、未漂白の薄力粉で代用可能。
+zh-CN:
+  name: 小麦粉，白色（工业用），蛋白质含量9%，漂白，营养强化
+  aliases:
+    - 低筋面粉
+    - 漂白面粉
+    - 精制白面粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙原料区可找到低筋面粉，蛋白质含量约9%，适合制作蛋糕、饼干等。
+    - 国内市售面粉多为未漂白产品，可直接替代使用，对普通烘焙影响不大。

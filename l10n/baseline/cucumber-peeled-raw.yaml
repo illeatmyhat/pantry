@@ -1,0 +1,36 @@
+fdc_id: 169225
+slug: cucumber-peeled-raw
+description: Cucumber, peeled, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - cucumber
+    - peeled cucumber
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Found in the produce section; sold whole and you peel at home, or
+      occasionally pre-peeled in the packaged salad area.
+    - English cucumbers are often sold pre-wrapped and naturally lower in seeds.
+ja-JP:
+  name: キュウリ、皮むき、生
+  aliases:
+    - きゅうり
+    - 胡瓜
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - スーパーの青果コーナーで通年購入できます。皮むき済みのものは少ないため、自宅で皮をむいてご使用ください。
+zh-CN:
+  name: 黄瓜，去皮，生
+  aliases:
+    - 黄瓜
+    - 嫩黄瓜
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 各大超市蔬菜区均有销售，通常整根出售，回家自行去皮即可。

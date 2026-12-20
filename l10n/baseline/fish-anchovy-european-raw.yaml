@@ -1,0 +1,38 @@
+fdc_id: 174182
+slug: fish-anchovy-european-raw
+description: Fish, anchovy, european, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - fresh anchovies
+    - raw anchovies
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Fresh anchovies are hard to find; most US shoppers will only find canned
+      or salt-cured anchovies in the canned aisle.
+    - Try a well-stocked fish market or Mediterranean grocer for the fresh fish.
+ja-JP:
+  name: 魚、アンチョビ（カタクチイワシ）、ヨーロッパ産、生
+  aliases:
+    - カタクチイワシ
+    - 生アンチョビ
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 生のカタクチイワシは鮮魚売り場で旬の時期に手に入ることがあります。
+    - 加工品はアンチョビの塩漬け・オイル漬け缶として缶詰売り場にあります。
+zh-CN:
+  name: 鱼，鳀鱼，欧洲鳀，生
+  aliases:
+    - 鳀鱼
+    - 凤尾鱼
+  errand:
+    store: specialty
+    section: seafood
+  notes:
+    - 新鲜鳀鱼较难买到，可在海鲜市场碰运气。
+    - 常见的是腌制或油浸的凤尾鱼罐头，在罐头区可找到。

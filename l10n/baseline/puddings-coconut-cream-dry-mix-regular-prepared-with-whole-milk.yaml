@@ -1,0 +1,38 @@
+fdc_id: 168829
+slug: puddings-coconut-cream-dry-mix-regular-prepared-with-whole-milk
+description: Puddings, coconut cream, dry mix, regular, prepared with whole milk
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - coconut cream pudding
+    - coconut pudding mix
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find the dry pudding mix packets in the baking aisle near Jell-O and other
+      instant desserts.
+    - Prepared with whole milk as directed on the package.
+ja-JP:
+  name: プリン、ココナッツクリーム、粉末ミックス、レギュラー、全乳で調製済み
+  aliases:
+    - ココナッツプリンの素
+    - ココナッツクリームプリン
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - ドライプリンミックスは輸入食品店やオンラインで入手できます。
+    - 全乳で調製して仕上げるタイプです。
+zh-CN:
+  name: 布丁，椰子奶油，干粉混合料，普通型，全脂牛奶调制
+  aliases:
+    - 椰子布丁粉
+    - 椰奶布丁预拌粉
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 干粉布丁预拌料在大陆普通超市较少见，可在进口超市或网购平台找到。
+    - 按包装说明用全脂牛奶冲调即可。

@@ -1,0 +1,40 @@
+fdc_id: 172662
+slug: lamb-australian-imported-fresh-rack-roast-frenched-denuded-bone-in-separable-lean-and-fat-trimmed-to-0-fat-cooked-roasted
+description: Lamb, Australian, imported, fresh, rack, roast, frenched, denuded,
+  bone-in, separable lean and fat, trimmed to 0" fat, cooked, roasted
+category: Lamb, Veal, and Game Products
+brand: null
+en-US:
+  aliases:
+    - rack of lamb
+    - frenched lamb rack
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Sold fresh or frozen in the lamb section; larger supermarkets and butcher
+      counters carry frenched racks.
+    - Imported Australian lamb is common in US stores.
+ja-JP:
+  name: ラム肉、オーストラリア産、輸入、フレッシュ(非塩漬け)、ラック、ロースト用、フレンチカット、脂肪除去、骨付き、赤身と脂肪、脂肪0インチにトリミング、調理済み、ロースト
+  aliases:
+    - ラムラック
+    - 骨付きラム背肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場で冷蔵または冷凍で販売、オーストラリア産は入手しやすい。
+    - フレンチカットのラックは大型スーパーや精肉店で扱う。
+zh-CN:
+  name: 羊肉，澳大利亚产，进口，新鲜（未腌制），肋排，烤制用，法式修整，去膜，带骨，瘦肉与脂肪，修整至0英寸脂肪，已烹制，烤
+  aliases:
+    - 羊排
+    - 法式羊排
+    - 带骨羊肋排
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜或冷冻肉区购买，澳洲进口羊排较常见。
+    - 大型超市或进口超市更易买到法式修整的羊排。

@@ -1,0 +1,37 @@
+fdc_id: 175044
+slug: bread-rice-bran-toasted
+description: Bread, rice bran, toasted
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - rice bran bread
+    - toasted rice bran bread
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - Look for this at health food stores or specialty bakeries; it is uncommon
+      in mainstream supermarkets.
+    - Whole wheat or multigrain bread with added bran can serve as a substitute.
+ja-JP:
+  name: パン、米ぬか、トースト済み
+  aliases:
+    - 米ぬかパン
+  errand:
+    store: specialty
+    section: bread
+  notes:
+    - 健康食品店や自然食品店で取り扱いがある場合があります。
+    - 一般のスーパーでは入手困難なことが多く、通販も選択肢の一つです。
+zh-CN:
+  name: 面包，米糠，烤制
+  aliases:
+    - 米糠面包
+    - 烤米糠面包
+  errand:
+    store: specialty
+    section: bakery
+  notes:
+    - 此类面包在普通超市较为少见，可在健康食品店或进口食品店寻找。
+    - 可用全麦面包或添加麸皮的杂粮面包代替。

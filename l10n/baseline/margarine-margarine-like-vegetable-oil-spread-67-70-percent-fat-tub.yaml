@@ -1,0 +1,38 @@
+fdc_id: 171431
+slug: margarine-margarine-like-vegetable-oil-spread-67-70-percent-fat-tub
+description: Margarine, margarine-like vegetable oil spread, 67-70% fat, tub
+category: Fats and Oils
+brand: null
+en-US:
+  aliases:
+    - vegetable oil spread
+    - margarine spread
+    - soft margarine
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - Found in the dairy case near butter. Look for tubs labeled '67–70% fat' or
+      similar; lower-fat spreads are a different product.
+ja-JP:
+  name: マーガリン・マーガリン類植物油スプレッド、脂肪分67〜70%、タブ容器
+  aliases:
+    - マーガリン
+    - 植物油スプレッド
+    - ソフトマーガリン
+  errand:
+    store: primary
+    section: dairy_eggs
+  notes:
+    - スーパーの乳製品・卵コーナーでバターの近くに陳列されています。脂肪分67〜70%のタブ入り製品を選んでください。
+zh-CN:
+  name: 人造黄油・类人造黄油植物油涂抹酱，脂肪含量67-70%，桶装
+  aliases:
+    - 植物黄油
+    - 人造黄油
+    - 植物涂抹酱
+  errand:
+    store: primary
+    section: dairy
+  notes:
+    - 在超市乳制品区黄油附近可以找到桶装植物涂抹酱。注意区分脂肪含量，低脂款与此不同。

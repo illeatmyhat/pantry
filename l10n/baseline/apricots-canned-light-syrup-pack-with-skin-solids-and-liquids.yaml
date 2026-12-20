@@ -1,0 +1,37 @@
+fdc_id: 173939
+slug: apricots-canned-light-syrup-pack-with-skin-solids-and-liquids
+description: Apricots, canned, light syrup pack, with skin, solids and liquids
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - canned apricots in light syrup
+    - apricots in light syrup
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Find these in the canned fruit aisle alongside peaches and pears.
+    - Drain and substitute fresh or frozen apricots if available.
+ja-JP:
+  name: アプリコット、缶詰、ライトシロップ漬け、皮付き、固形分および液汁含む
+  aliases:
+    - アプリコット缶詰
+    - あんず缶詰
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - スーパーの缶詰コーナーで桃缶などと並んで販売されています。
+    - 国産の黄桃缶詰で代用することもできます。
+zh-CN:
+  name: 杏，罐装，淡糖水，带皮，固形物及糖水
+  aliases:
+    - 糖水杏罐头
+    - 淡糖水杏罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在超市罐头区可找到，通常与黄桃罐头等水果罐头摆放在一起。
+    - 可用糖水黄桃罐头代替。

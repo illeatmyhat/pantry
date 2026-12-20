@@ -1,0 +1,40 @@
+fdc_id: 175034
+slug: sweet-rolls-cinnamon-commercially-prepared-with-raisins
+description: Sweet rolls, cinnamon, commercially prepared with raisins
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - cinnamon raisin rolls
+    - cinnamon rolls with raisins
+    - sweet rolls
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - Find these in the bakery section, either freshly baked or in the bread
+      aisle as packaged rolls.
+    - Raisin-free cinnamon rolls are widely available if this variety is hard to
+      locate.
+ja-JP:
+  name: スイートロール、シナモン、レーズン入り、市販品
+  aliases:
+    - シナモンレーズンロール
+    - レーズン入りシナモンロール
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 製パン売り場またはパンコーナーで見つけられます。
+    - レーズン入りはあまり一般的でないため、輸入食品店やオンラインで探すと見つかりやすい場合があります。
+zh-CN:
+  name: 甜面包卷，肉桂味，含葡萄干，商业制品
+  aliases:
+    - 肉桂葡萄干卷
+    - 肉桂卷（葡萄干）
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 可在超市烘焙区或面包货架找到。
+    - 普通肉桂卷较常见，含葡萄干款式相对少见，可在进口超市或网购选购。

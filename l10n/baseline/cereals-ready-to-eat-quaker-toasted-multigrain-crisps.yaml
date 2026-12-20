@@ -1,0 +1,35 @@
+fdc_id: 172974
+slug: cereals-ready-to-eat-quaker-toasted-multigrain-crisps
+description: Cereals ready-to-eat, QUAKER, Toasted Multigrain Crisps
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - multigrain cereal
+    - breakfast cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+ja-JP:
+  name: シリアル（そのまま食べられるタイプ）、クエーカー、トーステッド・マルチグレイン・クリスプ
+  aliases:
+    - シリアル
+    - マルチグレインシリアル
+  errand:
+    store: specialty
+    section: jam_cereal
+  notes:
+    - 国産のシリアルが朝食コーナーにありますが、この輸入ブランドは輸入食品店やオンラインが確実です。
+zh-CN:
+  name: 即食谷物，桂格，烤多谷物脆片
+  aliases:
+    - 麦片
+    - 多谷物麦片
+    - 早餐谷物
+  errand:
+    store: specialty
+    section: grain_oil
+  notes:
+    - 普通超市有国产即食麦片，此进口品牌建议在进口超市或网购。

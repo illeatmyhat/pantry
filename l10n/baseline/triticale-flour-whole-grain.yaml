@@ -1,0 +1,37 @@
+fdc_id: 168888
+slug: triticale-flour-whole-grain
+description: Triticale flour, whole-grain
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - whole grain triticale flour
+    - triticale whole wheat flour
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - Look for it at natural food stores or well-stocked health food shops; less
+      common in mainstream supermarkets.
+    - Whole wheat flour or spelt flour can substitute in most recipes.
+ja-JP:
+  name: トリティカーレ粉、全粒
+  aliases:
+    - 全粒トリティカーレ粉
+  errand:
+    store: online
+    section: baking
+  notes:
+    - 国内での流通は非常に限られており、自然食品の通販サイトなどで入手するのが現実的です。
+    - 代替品として全粒小麦粉やスペルト小麦粉が使えます。
+zh-CN:
+  name: 黑小麦粉，全谷物
+  aliases:
+    - 全麦黑小麦粉
+    - 小黑麦全粉
+  errand:
+    store: online
+    section: grain_oil
+  notes:
+    - 国内超市几乎不售，建议通过电商平台或进口食品店购买。
+    - 可用全麦面粉或斯佩耳特小麦粉代替。

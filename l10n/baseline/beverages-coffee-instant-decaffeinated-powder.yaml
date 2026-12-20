@@ -1,0 +1,40 @@
+fdc_id: 174133
+slug: beverages-coffee-instant-decaffeinated-powder
+description: Beverages, coffee, instant, decaffeinated, powder
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - decaf instant coffee
+    - instant decaf coffee
+    - decaffeinated instant coffee
+  errand:
+    store: primary
+    section: coffee_tea
+  notes:
+    - Found in the coffee and tea aisle alongside regular instant coffee.
+    - Widely available at most grocery stores; look for small jars or
+      single-serve packets.
+ja-JP:
+  name: 飲料、コーヒー、インスタント、デカフェ、粉末
+  aliases:
+    - デカフェインスタントコーヒー
+    - カフェインレスインスタントコーヒー
+  errand:
+    store: primary
+    section: tea_coffee
+  notes:
+    - スーパーのコーヒー・紅茶コーナーで瓶入りや個包装タイプが見つかります。
+    - カフェインレス製品は取り扱いが少ない店舗もあるため、輸入食品店やオンラインも選択肢です。
+zh-CN:
+  name: 饮料，咖啡，速溶，脱咖啡因，粉末
+  aliases:
+    - 脱咖啡因速溶咖啡
+    - 无咖啡因即溶咖啡
+    - 低咖啡因速溶咖啡
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区或咖啡专区可找到瓶装或袋装产品。
+    - 脱咖啡因品种在部分超市货架较少，大型商超或进口食品店选择更多。

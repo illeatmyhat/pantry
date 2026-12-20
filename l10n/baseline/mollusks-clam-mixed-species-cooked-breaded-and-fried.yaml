@@ -1,0 +1,37 @@
+fdc_id: 171974
+slug: mollusks-clam-mixed-species-cooked-breaded-and-fried
+description: Mollusks, clam, mixed species, cooked, breaded and fried
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - fried clams
+    - breaded clams
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Breaded fried clams are usually sold frozen in the seafood freezer.
+    - Fresh clams to bread yourself are at the seafood counter.
+ja-JP:
+  name: 貝類、ハマグリ類、各種混合、加熱調理、パン粉付けして揚げたもの
+  aliases:
+    - アサリフライ
+    - クラムフライ
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - パン粉付けの揚げ済み貝はあまり一般的でなく、冷凍コーナーや輸入食材店を探す必要があります。
+    - 生のアサリやハマグリは鮮魚コーナーで入手できます。
+zh-CN:
+  name: 软体动物，蛤蜊，混合品种，熟，裹面包屑油炸
+  aliases:
+    - 炸蛤蜊
+    - 面包屑蛤蜊
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 裹粉油炸的蛤蜊不常见，可在进口超市冷冻区或网购寻找。
+    - 新鲜蛤蜊在水产区有售，可自行裹粉油炸。

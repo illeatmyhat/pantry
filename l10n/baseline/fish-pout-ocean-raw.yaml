@@ -1,0 +1,28 @@
+fdc_id: 173677
+slug: fish-pout-ocean-raw
+description: Fish, pout, ocean, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - ocean pout
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Rarely sold at retail; ask a fishmonger or substitute a mild white fish
+      like cod or pollock.
+ja-JP:
+  name: 魚、オーシャンパウト（ゲンゲ類）、生
+  aliases:
+    - ゲンゲ
+  errand: null
+  notes:
+    - 一般には流通しておらず、タラなど淡白な白身魚で代用する。
+zh-CN:
+  name: 鱼，绵鳚（海洋绵鳚），生
+  aliases:
+    - 海洋绵鳚
+  errand: null
+  notes:
+    - 市面几乎没有零售，可用鳕鱼等清淡白肉鱼替代。

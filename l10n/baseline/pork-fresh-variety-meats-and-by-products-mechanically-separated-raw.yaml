@@ -1,0 +1,26 @@
+fdc_id: 168272
+slug: pork-fresh-variety-meats-and-by-products-mechanically-separated-raw
+description: Pork, fresh, variety meats and by-products, mechanically separated, raw
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - mechanically separated pork
+  errand: null
+  notes:
+    - This is an industrial meat ingredient used in processed sausages and hot
+      dogs; it is not sold to consumers at retail.
+ja-JP:
+  name: 豚肉、生、内臓および副生物、機械分離肉、生
+  aliases:
+    - 機械分離豚肉
+  errand: null
+  notes:
+    - ソーセージなどの加工に使われる工業用原料で、一般の小売では販売されていません。
+zh-CN:
+  name: 猪肉，鲜，杂碎及副产品，机械分离肉，生
+  aliases:
+    - 机械分离猪肉
+  errand: null
+  notes:
+    - 这是用于香肠等加工食品的工业原料，零售市场不向消费者出售。

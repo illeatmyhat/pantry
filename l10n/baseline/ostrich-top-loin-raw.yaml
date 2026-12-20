@@ -1,0 +1,35 @@
+fdc_id: 174489
+slug: ostrich-top-loin-raw
+description: Ostrich, top loin, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - ostrich loin
+    - ostrich steak
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Sold at specialty butchers, game-meat suppliers, or online; rarely in
+      ordinary supermarkets.
+ja-JP:
+  name: ダチョウ肉、ロース、生
+  aliases:
+    - オーストリッチ肉
+    - ダチョウのロース
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内ではほとんど流通しておらず、専門店や通販で入手するのが現実的です。
+zh-CN:
+  name: 鸵鸟肉、上腰肉（里脊）、生
+  aliases:
+    - 鸵鸟肉
+    - 鸵鸟里脊
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 普通超市基本买不到，多通过专营禽肉/特种肉的商家或网购获取。

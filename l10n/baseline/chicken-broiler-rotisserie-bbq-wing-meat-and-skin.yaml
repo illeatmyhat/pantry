@@ -1,0 +1,39 @@
+fdc_id: 172830
+slug: chicken-broiler-rotisserie-bbq-wing-meat-and-skin
+description: Chicken, broiler, rotisserie, BBQ, wing, meat and skin
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - rotisserie chicken wings
+    - BBQ chicken wings
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - Sold hot in the deli or prepared-foods section, usually as part of a whole
+      rotisserie chicken.
+    - To make your own, buy raw wings in the meat section and season with BBQ
+      rub.
+ja-JP:
+  name: 鶏肉、ブロイラー、ロティサリー、バーベキュー、手羽、肉と皮
+  aliases:
+    - ローストチキンの手羽
+    - BBQチキンウィング
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 惣菜コーナーでロティサリーチキンの一部として販売されています。
+    - 自作する場合は精肉コーナーで生の手羽を買い、バーベキュー味付けで焼きます。
+zh-CN:
+  name: 鸡肉，肉用仔鸡，旋转烤，烧烤味，鸡翅，肉和皮
+  aliases:
+    - 烤鸡翅
+    - BBQ鸡翅
+  errand:
+    store: primary
+    section: deli
+  notes:
+    - 在超市熟食区作为整只烤鸡的一部分出售。
+    - 若想自制，可在生鲜肉区购买生鸡翅并用烧烤调料腌制后烤制。

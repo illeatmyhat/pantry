@@ -1,0 +1,33 @@
+fdc_id: 175140
+slug: fish-sardine-pacific-canned-in-tomato-sauce-drained-solids-with-bone
+description: Fish, sardine, Pacific, canned in tomato sauce, drained solids with bone
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - canned sardines in tomato sauce
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - Found in the canned fish aisle near tuna and salmon.
+ja-JP:
+  name: 魚、いわし、太平洋産、トマトソース缶詰、固形分のみ（骨つき）
+  aliases:
+    - いわしトマト煮缶
+    - オイルサーディン缶
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 缶詰コーナーのツナ缶やさば缶の近くにあります。
+zh-CN:
+  name: 鱼，沙丁鱼，太平洋，番茄汁罐头，沥干固形物（带骨）
+  aliases:
+    - 茄汁沙丁鱼罐头
+    - 番茄沙丁鱼罐头
+  errand:
+    store: primary
+    section: canned
+  notes:
+    - 在罐头区，靠近金枪鱼和鲭鱼罐头处可找到。

@@ -1,0 +1,38 @@
+fdc_id: 169935
+slug: peaches-dried-sulfured-stewed-without-added-sugar
+description: Peaches, dried, sulfured, stewed, without added sugar
+category: Fruits and Fruit Juices
+brand: null
+en-US:
+  aliases:
+    - stewed dried peaches
+    - sulfured dried peaches, stewed
+  errand:
+    store: primary
+    section: produce
+  notes:
+    - Dried sulfured peaches are sold in the dried fruit aisle; stew them at
+      home by simmering in water.
+    - Look near other dried fruits like apricots and prunes.
+ja-JP:
+  name: 桃、乾燥、硫黄処理、砂糖不使用で煮たもの
+  aliases:
+    - ドライピーチ（煮もの）
+    - 硫黄処理乾燥桃
+  errand:
+    store: primary
+    section: dry_goods
+  notes:
+    - スーパーのドライフルーツコーナーで硫黄処理済みの乾燥桃を購入し、自宅で砂糖を加えずに煮て使用します。
+    - 乾燥あんずや乾燥プルーンの近くに置かれていることが多いです。
+zh-CN:
+  name: 桃子，干制，硫磺处理，炖煮，不加糖
+  aliases:
+    - 炖干桃
+    - 硫磺熏干桃（炖）
+  errand:
+    store: primary
+    section: dried_goods
+  notes:
+    - 超市干果区通常有售硫磺处理的干桃，购买后在家用清水炖煮即可。
+    - 可在干杏或西梅附近找到。

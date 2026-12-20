@@ -1,0 +1,41 @@
+fdc_id: 173242
+slug: tortillas-ready-to-bake-or-fry-flour-without-added-calcium
+description: Tortillas, ready-to-bake or -fry, flour, without added calcium
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - flour tortillas
+    - raw flour tortillas
+    - uncooked tortillas
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Found in the bread aisle or refrigerated section near other tortillas and
+      flatbreads.
+    - Look for packages labeled 'uncooked' or 'ready to cook' if you want the
+      fresh-bake style.
+ja-JP:
+  name: トルティーヤ、焼成または揚げ調理用（生地の状態）、小麦粉製、カルシウム無添加
+  aliases:
+    - フラワートルティーヤ
+    - 小麦粉トルティーヤ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やコストコなどで取り扱いがあります。
+    - 冷凍または常温の既製品（焼き済み）であれば一部スーパーの輸入食品コーナーでも見つかります。
+zh-CN:
+  name: 玉米薄饼（墨西哥卷饼皮），即烤或即炸型，面粉制，无添加钙
+  aliases:
+    - 面粉墨西哥饼皮
+    - 面粉卷饼皮
+    - 玉米饼皮
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 大型超市的烘焙或进口食品区通常有售，也可在进口超市找到。
+    - 也可在网上购买，品种较多。

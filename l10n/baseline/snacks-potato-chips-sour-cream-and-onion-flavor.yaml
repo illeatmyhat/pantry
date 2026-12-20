@@ -1,0 +1,38 @@
+fdc_id: 167963
+slug: snacks-potato-chips-sour-cream-and-onion-flavor
+description: Snacks, potato chips, sour-cream-and-onion-flavor
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - sour cream and onion chips
+    - potato chips
+    - flavored chips
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the chips and snacks aisle of any supermarket.
+    - Available in many bag sizes from single-serve to family size.
+ja-JP:
+  name: スナック、ポテトチップス、サワークリーム＆オニオン味
+  aliases:
+    - ポテトチップス サワークリームオニオン味
+    - ポテチ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで購入できます。
+    - コンビニでも手に入ることが多いです。
+zh-CN:
+  name: 零食，薯片，酸奶油洋葱味
+  aliases:
+    - 酸奶油洋葱味薯片
+    - 薯片
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在各大超市零食区均可找到。
+    - 多种品牌和包装规格可供选择。

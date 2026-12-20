@@ -1,0 +1,36 @@
+fdc_id: 167550
+slug: snacks-popcorn-cakes
+description: Snacks, popcorn, cakes
+category: Snacks
+brand: null
+en-US:
+  aliases:
+    - popcorn cakes
+    - popcorn rice cakes
+    - corn cakes
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Usually found near rice cakes and light snacks. A common substitute is
+      regular rice cakes.
+ja-JP:
+  name: スナック、ポップコーンケーキ
+  aliases:
+    - ポップコーンケーキ
+    - コーンケーキ
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・スナックコーナーで見つかります。ライスケーキで代用可能です。
+zh-CN:
+  name: 零食，爆米花饼
+  aliases:
+    - 爆米花饼
+    - 玉米饼干
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 通常在超市零食区可以找到，也可用普通米饼代替。

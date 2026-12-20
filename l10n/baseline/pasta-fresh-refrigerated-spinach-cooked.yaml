@@ -1,0 +1,40 @@
+fdc_id: 169730
+slug: pasta-fresh-refrigerated-spinach-cooked
+description: Pasta, fresh-refrigerated, spinach, cooked
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - fresh spinach pasta
+    - refrigerated spinach pasta
+    - spinach pasta
+  errand:
+    store: primary
+    section: pasta_rice
+  notes:
+    - Find fresh refrigerated spinach pasta in the refrigerated pasta section,
+      often near specialty cheeses and deli items.
+    - Dried spinach pasta is a common substitute if the fresh variety is
+      unavailable.
+ja-JP:
+  name: パスタ、生・冷蔵、ほうれん草入り、調理済み
+  aliases:
+    - ほうれん草パスタ
+    - 生パスタ（ほうれん草）
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やデパ地下のデリコーナーで取り扱いがある場合があります。
+    - 乾燥ほうれん草パスタで代用することも可能です。
+zh-CN:
+  name: 意大利面，新鲜冷藏，菠菜味，熟制
+  aliases:
+    - 菠菜鲜意面
+    - 冷藏菠菜意大利面
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 在进口超市或大型会员店的冷藏区可能有售。
+    - 如无法购得，可用普通干意大利面替代。

@@ -1,0 +1,34 @@
+fdc_id: 168145
+slug: jellies-reduced-sugar-home-preserved
+description: Jellies, reduced sugar, home preserved
+category: Sweets
+brand: null
+en-US:
+  aliases:
+    - low-sugar jelly
+    - reduced sugar jelly
+    - homemade jelly
+  errand: null
+  notes:
+    - This is a home-preserved product; it is not sold at retail. Make it
+      yourself using low-sugar pectin and your choice of fruit juice.
+    - Store-bought reduced-sugar jellies are available in the jam/jelly aisle at
+      most supermarkets as a close substitute.
+ja-JP:
+  name: ゼリー（ジャム類）、砂糖控えめ、自家製保存
+  aliases:
+    - 手作りジェリー
+    - 低糖ゼリー保存食
+  errand: null
+  notes:
+    - これは自家製の保存食品であり、市販品ではありません。低糖用ペクチンを使って自宅で作ります。
+    - 市販の低糖ジャム・ゼリーはスーパーのジャム売り場で代替品として購入できます。
+zh-CN:
+  name: 果冻（果冻类），低糖，家庭自制保存
+  aliases:
+    - 低糖自制果冻
+    - 低糖果冻酱
+  errand: null
+  notes:
+    - 此为家庭自制保存食品，市面上无相同产品出售。可用低糖果胶自行制作。
+    - 超市果酱区有市售低糖果冻酱可作为替代品。

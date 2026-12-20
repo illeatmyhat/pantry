@@ -1,0 +1,38 @@
+fdc_id: 170513
+slug: peas-and-carrots-frozen-cooked-boiled-drained-with-salt
+description: Peas and carrots, frozen, cooked, boiled, drained, with salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen peas and carrots
+    - peas and carrots
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Found in the frozen vegetables aisle; buy the plain frozen mix and cook
+      with salt at home.
+    - Fresh or canned peas and carrots can substitute in most recipes.
+ja-JP:
+  name: グリンピースとにんじん、冷凍、調理済み、ゆで、水切り、塩味
+  aliases:
+    - 冷凍グリンピースにんじんミックス
+    - 冷凍野菜ミックス
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - スーパーの冷凍野菜コーナーで「グリンピース＆にんじん」ミックスとして販売されています。
+    - 缶詰の豆とにんじんでも代用可能です。
+zh-CN:
+  name: 豌豆和胡萝卜，冷冻，熟制，煮，沥水，加盐
+  aliases:
+    - 冷冻豌豆胡萝卜
+    - 速冻豌豆胡萝卜混合蔬菜
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - 可在超市冷冻蔬菜区找到豌豆胡萝卜混合装。
+    - 新鲜豌豆和胡萝卜或罐装蔬菜均可替代。

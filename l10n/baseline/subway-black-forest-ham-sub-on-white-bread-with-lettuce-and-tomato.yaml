@@ -1,0 +1,26 @@
+fdc_id: 170712
+slug: subway-black-forest-ham-sub-on-white-bread-with-lettuce-and-tomato
+description: SUBWAY, black forest ham sub on white bread with lettuce and tomato
+category: Fast Foods
+brand: SUBWAY
+en-US:
+  aliases:
+    - Subway ham sub
+    - black forest ham sandwich
+  errand: null
+  notes:
+    - This is a made-to-order sandwich from Subway, not a retail product.
+ja-JP:
+  name: サブウェイ、ホワイトブレッドのブラックフォレストハムサブ、レタス・トマト入り
+  aliases:
+    - サブウェイのハムサンド
+  errand: null
+  notes:
+    - サブウェイ店舗で注文する商品で、小売販売はされていません。
+zh-CN:
+  name: 赛百味，白面包黑森林火腿潜艇堡，配生菜和番茄
+  aliases:
+    - 赛百味火腿三明治
+  errand: null
+  notes:
+    - 这是赛百味门店现做的三明治，超市无售。

@@ -1,0 +1,35 @@
+fdc_id: 168383
+slug: canadian-bacon-cooked-pan-fried
+description: Canadian bacon, cooked, pan-fried
+category: Pork Products
+brand: null
+en-US:
+  aliases:
+    - Canadian bacon
+    - back bacon
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found near other bacon and breakfast meats, often pre-sliced in vacuum
+      packs.
+ja-JP:
+  name: カナディアンベーコン、調理済み、フライパン焼き
+  aliases:
+    - カナディアンベーコン
+    - ロースハム
+  errand:
+    store: specialty
+    section: ham_sausage
+  notes:
+    - 日本では入手しにくく、輸入食材店やオンラインが確実。ロースハムが近い代用品。
+zh-CN:
+  name: 加拿大培根、熟、煎制
+  aliases:
+    - 加拿大培根
+    - 背培根
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 普通超市少见，进口超市或电商较易购得，可用里脊火腿替代。

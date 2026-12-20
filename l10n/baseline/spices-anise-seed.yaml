@@ -1,0 +1,40 @@
+fdc_id: 171316
+slug: spices-anise-seed
+description: Spices, anise seed
+category: Spices and Herbs
+brand: null
+en-US:
+  aliases:
+    - anise seed
+    - aniseed
+    - anise
+  errand:
+    store: primary
+    section: spices
+  notes:
+    - Find it in the spice aisle, sold whole or ground.
+    - Fennel seed looks similar but has a milder flavor; star anise is a
+      different plant entirely.
+ja-JP:
+  name: スパイス、アニスシード
+  aliases:
+    - アニスシード
+    - アニス
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - スーパーのスパイスコーナーで取り扱いがあります。
+    - フェンネルシードと混同されやすいですが、別のスパイスです。
+zh-CN:
+  name: 香料，茴芹籽
+  aliases:
+    - 茴芹籽
+    - 欧洲大茴香籽
+    - 洋茴香籽
+  errand:
+    store: specialty
+    section: condiments
+  notes:
+    - 国内超市较少见，可在进口食品店或网购平台购买。
+    - 注意与八角茴香（star anise）和小茴香区分，三者为不同香料。

@@ -1,0 +1,40 @@
+fdc_id: 171915
+slug: beverages-tropical-punch-ready-to-drink
+description: Beverages, Tropical Punch, ready-to-drink
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - tropical punch drink
+    - fruit punch
+    - tropical punch juice drink
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the juice and drinks aisle, often in bottles, jugs, or pouches.
+    - Look for both shelf-stable and refrigerated versions depending on the
+      brand.
+ja-JP:
+  name: 飲料、トロピカルパンチ、飲みきりタイプ
+  aliases:
+    - トロピカルパンチドリンク
+    - フルーツパンチ飲料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 輸入食品コーナーや飲料コーナーで見つかることがあります。
+    - 国内ではフルーツミックスジュースが代替品として使えます。
+zh-CN:
+  name: 饮料，热带宾治，即饮型
+  aliases:
+    - 热带宾治饮料
+    - 果味宾治饮料
+    - 热带水果饮料
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到类似的即饮果味饮料。
+    - 进口超市或线上渠道可购得热带风味宾治饮料。

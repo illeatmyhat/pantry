@@ -1,0 +1,39 @@
+fdc_id: 169480
+slug: beef-shoulder-pot-roast-or-steak-boneless-separable-lean-only-trimmed-to-0-fat-all-grades-raw
+description: Beef, shoulder pot roast or steak, boneless, separable lean only,
+  trimmed to 0" fat, all grades, raw
+category: Beef Products
+brand: null
+en-US:
+  aliases:
+    - beef shoulder roast
+    - boneless shoulder steak
+    - chuck shoulder roast
+  errand:
+    store: primary
+    section: meat_seafood
+  notes:
+    - Found in the fresh beef case; ask the butcher to trim the fat if needed.
+    - Boneless chuck roast is an easy substitute.
+ja-JP:
+  name: 牛肉、肩ポットロースト用またはステーキ用、骨なし、赤身のみ分離、脂肪0インチにトリミング、全等級、生
+  aliases:
+    - 牛肩肉
+    - 牛肩ロース
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 精肉売り場の牛肉コーナーにあります。
+    - かたまり肉が見当たらない場合は肩ロースブロックで代用できます。
+zh-CN:
+  name: 牛肉、肩部炖肉块或牛排、去骨、仅分离瘦肉、修剪至0英寸脂肪、所有等级、生
+  aliases:
+    - 牛肩肉
+    - 牛前腿肉
+  errand:
+    store: primary
+    section: meat
+  notes:
+    - 在生鲜牛肉区可买到整块肩肉。
+    - 买不到时可用牛腱或牛腩等炖煮部位替代。

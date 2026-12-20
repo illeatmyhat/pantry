@@ -1,0 +1,38 @@
+fdc_id: 174470
+slug: goose-domesticated-meat-and-skin-raw
+description: Goose, domesticated, meat and skin, raw
+category: Poultry Products
+brand: null
+en-US:
+  aliases:
+    - whole goose
+    - raw goose
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - Most often found around the holidays; otherwise ask a butcher or order
+      from a specialty meat shop.
+    - Some larger supermarkets stock frozen whole goose seasonally.
+ja-JP:
+  name: ガチョウ、家禽、肉と皮、生
+  aliases:
+    - ガチョウ肉
+    - がちょう
+  errand:
+    store: online
+    section: meat
+  notes:
+    - 国内ではほとんど流通しないため、精肉専門店や通販で取り寄せるのが現実的です。
+    - 入手しにくい場合は鴨肉が代替になります。
+zh-CN:
+  name: 鹅，家养，肉和皮，生
+  aliases:
+    - 鹅肉
+    - 整鹅
+  errand:
+    store: specialty
+    section: meat
+  notes:
+    - 大型超市或农贸市场偶有售卖，更多需到禽类专卖店或网购。
+    - 买不到时可用鸭肉替代。

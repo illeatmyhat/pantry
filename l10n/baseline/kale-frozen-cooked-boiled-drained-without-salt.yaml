@@ -1,0 +1,37 @@
+fdc_id: 169240
+slug: kale-frozen-cooked-boiled-drained-without-salt
+description: Kale, frozen, cooked, boiled, drained, without salt
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - frozen kale
+    - cooked kale
+  errand:
+    store: primary
+    section: frozen
+  notes:
+    - Find it in the frozen vegetables aisle; sold as chopped kale bags.
+    - Fresh kale can be substituted — blanch and drain before using.
+ja-JP:
+  name: ケール、冷凍、調理済み、茹で、水切り、塩なし
+  aliases:
+    - 冷凍ケール
+    - ゆでケール
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 輸入食品店や大型スーパーの冷凍野菜コーナーで取り扱いがある場合があります。
+    - 代替品として生のケールを茹でて水切りしたものが使えます。
+zh-CN:
+  name: 羽衣甘蓝，冷冻，熟制，水煮，沥干，不加盐
+  aliases:
+    - 冷冻羽衣甘蓝
+    - 焯水羽衣甘蓝
+  errand:
+    store: specialty
+    section: frozen
+  notes:
+    - 可在进口超市或大型会员店的冷冻蔬菜区找到。
+    - 也可用新鲜羽衣甘蓝焯水沥干代替。

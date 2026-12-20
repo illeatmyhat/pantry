@@ -1,0 +1,37 @@
+fdc_id: 169303
+slug: sweet-potato-leaves-raw
+description: Sweet potato leaves, raw
+category: Vegetables and Vegetable Products
+brand: null
+en-US:
+  aliases:
+    - sweet potato greens
+    - sweet potato tops
+    - camote leaves
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - Look for them at Asian or Latin grocery stores, often sold in bunches.
+      Young tender leaves are preferred for cooking.
+ja-JP:
+  name: さつまいもの葉、生
+  aliases:
+    - さつまいもの葉っぱ
+    - スイートポテトリーフ
+  errand:
+    store: specialty
+    section: produce
+  notes:
+    - アジア系スーパーや沖縄産品を扱う店で見かけることがあります。沖縄では「んーばの葉」として比較的入手しやすいです。
+zh-CN:
+  name: 红薯叶，生
+  aliases:
+    - 地瓜叶
+    - 番薯叶
+    - 红薯秧
+  errand:
+    store: primary
+    section: vegetables
+  notes:
+    - 在农贸市场和大型超市蔬菜区均可购得，春夏季节较为常见。嫩叶口感更佳，适合清炒或烫食。

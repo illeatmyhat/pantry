@@ -1,0 +1,38 @@
+fdc_id: 170186
+slug: nuts-walnuts-black-dried
+description: Nuts, walnuts, black, dried
+category: Nut and Seed Products
+brand: null
+en-US:
+  aliases:
+    - black walnuts
+    - dried black walnuts
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Look in the baking aisle with other nuts and dried fruit; also available
+      in the snack nut section.
+    - Black walnuts have a stronger, earthier flavor than common English walnuts
+      and are not interchangeable in most recipes.
+ja-JP:
+  name: ナッツ、クルミ、ブラッククルミ、乾燥
+  aliases:
+    - ブラックウォールナッツ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 輸入食材店やオンラインショップで入手可能です。
+    - 一般的なウォールナッツより風味が強く、独特の香りがあります。
+zh-CN:
+  name: 坚果、核桃、黑核桃、干制
+  aliases:
+    - 黑核桃
+    - 美国黑核桃
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 一般超市较少见，可在进口食品超市或网购平台购买。
+    - 风味比普通核桃更浓郁，不可随意替换。

@@ -1,0 +1,40 @@
+fdc_id: 169695
+slug: corn-flour-yellow-degermed-unenriched
+description: Corn flour, yellow, degermed, unenriched
+category: Cereal Grains and Pasta
+brand: null
+en-US:
+  aliases:
+    - yellow corn flour
+    - degermed corn flour
+    - masa harina substitute
+  errand:
+    store: primary
+    section: baking
+  notes:
+    - Find it in the baking or natural foods aisle; look for bags labeled 'corn
+      flour' (not cornmeal or cornstarch, which are different products).
+    - If unavailable unenriched, enriched degermed corn flour is the closest
+      substitute and widely stocked.
+ja-JP:
+  name: コーンフラワー、黄色、胚芽除去、非強化
+  aliases:
+    - コーンフラワー
+    - 黄色コーンフラワー
+  errand:
+    store: specialty
+    section: baking
+  notes:
+    - 製菓材料店や輸入食品店のベーキングコーナーで見つかることがあります。
+    - 国内スーパーではコーンスターチは入手しやすいですが、コーンフラワー（微粉砕）は別物なので注意してください。
+zh-CN:
+  name: 玉米粉，黄色，去胚芽，未强化
+  aliases:
+    - 黄玉米粉
+    - 去胚玉米粉
+  errand:
+    store: primary
+    section: grain_oil
+  notes:
+    - 在超市粮油区或烘焙原料区可找到，注意区分玉米粉（细粉）与玉米淀粉（生粉）及玉米面（粗粉）。
+    - 若找不到未强化产品，强化型去胚玉米粉可替代使用。

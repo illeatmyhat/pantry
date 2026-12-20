@@ -1,0 +1,42 @@
+fdc_id: 173663
+slug: alcoholic-beverage-distilled-all-gin-rum-vodka-whiskey-94-proof
+description: Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 94 proof
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - liquor
+    - spirits
+    - distilled spirits
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - Found in the liquor aisle or a dedicated liquor store depending on your
+      state's laws.
+    - 94 proof means 47% ABV; this applies to gin, rum, vodka, or whiskey at
+      that strength.
+ja-JP:
+  name: アルコール飲料、蒸留酒、全種類（ジン、ラム、ウォッカ、ウイスキー）94プルーフ
+  aliases:
+    - スピリッツ
+    - 蒸留酒
+    - ハードリカー
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - スーパーや酒販店のアルコールコーナーで購入できます。
+    - 94プルーフはアルコール度数47%に相当します。
+zh-CN:
+  name: 酒精饮料，蒸馏酒，所有种类（金酒、朗姆酒、伏特加、威士忌）94普鲁夫
+  aliases:
+    - 烈酒
+    - 蒸馏酒
+    - 洋酒
+  errand:
+    store: primary
+    section: alcohol
+  notes:
+    - 大型超市或专卖店的酒类区域可购买到。
+    - 94普鲁夫即酒精度约47%，适用于金酒、朗姆酒、伏特加或威士忌。

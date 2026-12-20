@@ -1,0 +1,36 @@
+fdc_id: 171373
+slug: babyfood-dessert-cherry-vanilla-pudding-junior
+description: Babyfood, dessert, cherry vanilla pudding, junior
+category: Baby Foods
+brand: null
+en-US:
+  aliases:
+    - cherry vanilla baby pudding
+    - baby dessert
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - Found in the baby food aisle alongside jarred and pouch baby desserts.
+ja-JP:
+  name: ベビーフード、デザート、チェリーバニラプリン、ジュニア
+  aliases:
+    - ベビーフードデザート
+    - 赤ちゃん用プリン
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - ベビーフード売り場で瓶詰めやパウチのデザートとして売られています。
+    - 日本ではチェリーバニラ味は珍しく、品揃えが限られる場合があります。
+zh-CN:
+  name: 婴儿食品，甜点，樱桃香草布丁，幼儿装
+  aliases:
+    - 婴儿布丁
+    - 宝宝甜点
+  errand:
+    store: primary
+    section: baby
+  notes:
+    - 在母婴食品区可找到瓶装或袋装的婴儿甜点。
+    - 国内此类樱桃香草口味较少见，可能需在进口超市或线上选购。

@@ -1,0 +1,41 @@
+fdc_id: 174967
+slug: cookies-shortbread-commercially-prepared-plain
+description: Cookies, shortbread, commercially prepared, plain
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - shortbread cookies
+    - shortbread biscuits
+    - butter cookies
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - Found in the cookie and snack aisle of any supermarket.
+    - Look for individually wrapped varieties or classic tins near seasonal
+      displays.
+ja-JP:
+  name: クッキー、ショートブレッド、市販品、プレーン
+  aliases:
+    - ショートブレッド
+    - バタークッキー
+    - ショートブレッドクッキー
+  errand:
+    store: primary
+    section: sweets
+  notes:
+    - スーパーのお菓子・焼き菓子コーナーで見つかります。
+    - 輸入菓子コーナーに缶入りのものが並ぶこともあります。
+zh-CN:
+  name: 曲奇饼干，黄油酥饼，商业预制，原味
+  aliases:
+    - 黄油酥饼
+    - 苏格兰黄油饼干
+    - 奶油曲奇
+  errand:
+    store: primary
+    section: snacks
+  notes:
+    - 在超市饼干零食区可以找到，常见盒装或铁罐装。
+    - 进口食品区有时也有苏格兰原装进口款。

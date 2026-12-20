@@ -1,0 +1,41 @@
+fdc_id: 171613
+slug: soup-bouillon-cubes-and-granules-low-sodium-dry
+description: Soup, bouillon cubes and granules, low sodium, dry
+category: Soups, Sauces, and Gravies
+brand: null
+en-US:
+  aliases:
+    - low sodium bouillon cubes
+    - low-sodium broth granules
+    - low sodium soup base
+  errand:
+    store: primary
+    section: condiments
+  notes:
+    - Find these near regular bouillon cubes and soup bases in the
+      broth/condiments aisle.
+    - Regular bouillon can substitute if sodium restriction is not critical;
+      low-sodium broth concentrate packets are another option.
+ja-JP:
+  name: スープ、ブイヨンキューブおよび顆粒、低ナトリウム、乾燥
+  aliases:
+    - 減塩ブイヨン
+    - 低塩ブイヨンキューブ
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低ナトリウムタイプは輸入食品店やオンラインで取り扱いがある場合があります。
+    - 一般的なブイヨンキューブはスーパーの洋風調味料コーナーで入手できますが、低ナトリウム品は流通が限られています。
+zh-CN:
+  name: 汤，低钠固体汤块和颗粒，干燥
+  aliases:
+    - 低钠浓汤宝
+    - 低盐高汤块
+    - 低钠汤料
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - 低钠款在普通超市较少见，可在进口超市或电商平台购买。
+    - 普通浓汤宝可作替代，但含钠量较高。

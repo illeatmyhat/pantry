@@ -1,0 +1,37 @@
+fdc_id: 171649
+slug: cereals-ready-to-eat-quaker-sweet-crunch-quisp
+description: Cereals ready-to-eat, QUAKER, SWEET CRUNCH/QUISP
+category: Breakfast Cereals
+brand: QUAKER
+en-US:
+  aliases:
+    - Quisp cereal
+    - sweet crunch cereal
+  errand:
+    store: primary
+    section: cereal
+  notes:
+    - Found in the breakfast cereal aisle.
+    - Quisp is a niche brand; some stores stock it only intermittently.
+ja-JP:
+  name: そのまま食べられるシリアル、QUAKER（クエーカー）、SWEET CRUNCH/QUISP
+  aliases:
+    - コーンシリアル
+    - 朝食シリアル
+  errand:
+    store: online
+    section: international
+  notes:
+    - この特定の米国ブランドは輸入食品店やオンライン通販でないと入手困難です。
+    - 一般的な甘いコーンシリアルで代用できます。
+zh-CN:
+  name: 即食谷物（早餐麦片），QUAKER（桂格），SWEET CRUNCH/QUISP
+  aliases:
+    - 即食麦片
+    - 早餐谷物圈
+  errand:
+    store: online
+    section: international
+  notes:
+    - 这个美国品牌一般需通过进口超市或跨境电商购买。
+    - 可用普通甜味玉米早餐麦片替代。

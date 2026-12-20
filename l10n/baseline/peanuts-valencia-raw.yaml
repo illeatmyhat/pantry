@@ -1,0 +1,40 @@
+fdc_id: 172432
+slug: peanuts-valencia-raw
+description: Peanuts, valencia, raw
+category: Legumes and Legume Products
+brand: null
+en-US:
+  aliases:
+    - Valencia peanuts
+    - raw peanuts
+    - raw Valencia peanuts
+  errand:
+    store: specialty
+    section: snacks
+  notes:
+    - Valencia peanuts are a sweet, three-kernel variety; look for them at
+      natural food stores, bulk bins, or farmers markets in peanut-growing
+      regions.
+    - Online retailers are often the most reliable source if not found locally.
+ja-JP:
+  name: ピーナッツ、バレンシア種、生
+  aliases:
+    - バレンシアピーナッツ
+    - 生落花生
+  errand:
+    store: specialty
+    section: international
+  notes:
+    - バレンシア種の生落花生は国内での流通が少なく、輸入食材店やオンラインショップでの入手が現実的です。
+    - 一般的な生落花生で代用できる場合があります。
+zh-CN:
+  name: 花生，瓦伦西亚种，生
+  aliases:
+    - 瓦伦西亚花生
+    - 生花生
+  errand:
+    store: specialty
+    section: dried_goods
+  notes:
+    - 瓦伦西亚花生在国内较为少见，可在进口超市或网购平台购买。
+    - 普通生花生可作为替代品。

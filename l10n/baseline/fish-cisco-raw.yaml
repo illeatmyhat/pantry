@@ -1,0 +1,33 @@
+fdc_id: 171953
+slug: fish-cisco-raw
+description: Fish, cisco, raw
+category: Finfish and Shellfish Products
+brand: null
+en-US:
+  aliases:
+    - cisco
+    - lake herring
+    - raw cisco
+  errand:
+    store: specialty
+    section: meat_seafood
+  notes:
+    - A freshwater whitefish relative found mainly near the Great Lakes; check
+      local fish markets.
+    - Whitefish or lake herring can substitute.
+ja-JP:
+  name: 魚、シスコ（イトヨリ近縁の淡水白身魚）、生
+  aliases:
+    - シスコ
+  errand: null
+  notes:
+    - 北米五大湖周辺の淡水魚で、日本の店頭ではまず入手できません。
+zh-CN:
+  name: 鱼，西斯科白鲑（湖鲱），生
+  aliases:
+    - 湖鲱
+    - 西斯科鱼
+  errand: null
+  notes:
+    - 北美五大湖区域的淡水白鲑，国内基本无零售供应。
+    - 可用其他白身淡水鱼替代。

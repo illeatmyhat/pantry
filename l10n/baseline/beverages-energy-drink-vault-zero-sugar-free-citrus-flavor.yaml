@@ -1,0 +1,26 @@
+fdc_id: 174177
+slug: beverages-energy-drink-vault-zero-sugar-free-citrus-flavor
+description: Beverages, Energy drink, VAULT Zero, sugar-free, citrus flavor
+category: Beverages
+brand: VAULT
+en-US:
+  aliases:
+    - Vault Zero
+    - sugar-free energy drink
+  errand: null
+  notes:
+    - Vault Zero was discontinued in the U.S. and is no longer sold at retail.
+ja-JP:
+  name: 飲料、エナジードリンク、VAULT Zero、無糖、柑橘風味
+  aliases:
+    - ヴォルト ゼロ
+  errand: null
+  notes:
+    - Vault Zeroは販売終了しており、日本では入手できません。
+zh-CN:
+  name: 饮料、能量饮料、VAULT Zero、无糖、柑橘味
+  aliases:
+    - 无糖能量饮料
+  errand: null
+  notes:
+    - Vault Zero已停产，市面上已无销售。

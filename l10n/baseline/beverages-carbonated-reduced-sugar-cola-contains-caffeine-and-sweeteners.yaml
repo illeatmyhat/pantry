@@ -1,0 +1,41 @@
+fdc_id: 174853
+slug: beverages-carbonated-reduced-sugar-cola-contains-caffeine-and-sweeteners
+description: Beverages, carbonated, reduced sugar, cola, contains caffeine and sweeteners
+category: Beverages
+brand: null
+en-US:
+  aliases:
+    - diet cola
+    - reduced sugar cola
+    - low-calorie cola
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - Found in the soda/beverage aisle alongside regular colas, often labeled
+      'diet', 'zero sugar', or 'reduced sugar'.
+    - Available in cans, bottles, and multi-packs.
+ja-JP:
+  name: 飲料、炭酸、糖分控えめ、コーラ、カフェインおよび甘味料含有
+  aliases:
+    - ダイエットコーラ
+    - カロリーオフコーラ
+    - 低糖コーラ
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - スーパーやコンビニの飲料コーナーで「カロリーオフ」「ゼロ」などの表記で販売されています。
+    - 缶・ペットボトルなど様々なサイズが揃っています。
+zh-CN:
+  name: 饮料，碳酸，减糖，可乐，含咖啡因和甜味剂
+  aliases:
+    - 无糖可乐
+    - 低糖可乐
+    - 健怡可乐
+  errand:
+    store: primary
+    section: beverages
+  notes:
+    - 在超市饮料区可找到，通常标注
+    - " 零糖"

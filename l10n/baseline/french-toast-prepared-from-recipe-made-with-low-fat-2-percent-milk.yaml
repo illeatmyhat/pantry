@@ -1,0 +1,35 @@
+fdc_id: 174998
+slug: french-toast-prepared-from-recipe-made-with-low-fat-2-percent-milk
+description: French toast, prepared from recipe, made with low fat (2%) milk
+category: Baked Products
+brand: null
+en-US:
+  aliases:
+    - French toast
+    - homemade French toast
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - Made from sliced bread, eggs, and 2% milk — find all ingredients in any
+      supermarket. Pre-made frozen French toast is also available in the frozen
+      section if you prefer convenience.
+ja-JP:
+  name: フレンチトースト、レシピから調製、低脂肪（2%）牛乳使用
+  aliases:
+    - フレンチトースト
+  errand:
+    store: primary
+    section: bread
+  notes:
+    - 食パン、卵、低脂肪牛乳があれば自宅で作れます。冷凍フレンチトーストはスーパーの冷凍コーナーでも販売されています。
+zh-CN:
+  name: 法式吐司，按食谱制作，使用低脂（2%）牛奶
+  aliases:
+    - 法式吐司
+    - 西多士
+  errand:
+    store: primary
+    section: bakery
+  notes:
+    - 所需食材（切片面包、鸡蛋、低脂牛奶）在普通超市均可购得。部分超市烘焙区或冷冻区也有预制法式吐司出售。
